@@ -2,8 +2,8 @@
 <html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>KOMA | ניהול</title><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#0C0C0B"><meta name="referrer" content="strict-origin">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://drnistmypvaeghqzpbyy.supabase.co; style-src 'self' 'unsafe-inline'; img-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
-<link rel="icon" href="/koma/symbol.svg" type="image/svg+xml"><link rel="stylesheet" href="admin.css?v=144c4c088d24f4ecbda02975">
-<script type="application/json" id="t">{}</script><script src="admin.js?v=144c4c088d24f4ecbda02975" defer></script></head>
+<link rel="icon" href="/koma/symbol.svg" type="image/svg+xml"><link rel="stylesheet" href="admin.css?v=17bfc8a926c7de06293e3e5a">
+<script type="application/json" id="t">{}</script><script src="admin.js?v=17bfc8a926c7de06293e3e5a" defer></script></head>
 <body>
 <form id="login" class="login" hidden>
   <img src="/koma/logo.svg" alt="KOMA" width="160" height="60">
@@ -30,7 +30,10 @@
       </div></section>
 
     <section data-panel="stats" hidden><h1>נתונים</h1><div class="tiles" data-tiles></div>
-      <div class="cards"><div class="card wide"><h2>הרשמות ב-30 הימים האחרונים</h2><div class="days" data-days></div><details><summary>להציג כטבלה</summary><div class="scroll" tabindex="0" role="region" aria-label="טבלה"><table data-daytable></table></div></details></div>
+      <div class="cards"><div class="card wide"><div class="row head"><h2>מאיפה נכנסים לאתר</h2><label class="inline">תקופה<select data-period><option value="7">7 ימים</option><option value="30" selected>30 ימים</option><option value="">הכול</option></select></label></div>
+          <p data-visitnote></p><div class="four" data-visits><div><h3>האתר שהגיעו ממנו</h3><div class="bars" data-bars="source"></div></div><div><h3>מכשיר</h3><div class="bars" data-bars="device"></div></div><div><h3>דפדפן</h3><div class="bars" data-bars="browser"></div></div><div><h3>מערכת</h3><div class="bars" data-bars="system"></div></div></div>
+          <p class="dim">המספר הגדול הוא כניסות, ולידו כמה מהן נרשמו. הספירה אנונימית, ותצוגה מקדימה לא נספרת. "כניסה ישירה" היא גם מי שהגיע מאפליקציה שלא מוסרת מאיפה, כמו וואטסאפ.</p></div>
+        <div class="card wide"><h2>הרשמות ב-30 הימים האחרונים</h2><div class="days" data-days></div><details><summary>להציג כטבלה</summary><div class="scroll" tabindex="0" role="region" aria-label="טבלה"><table data-daytable></table></div></details></div>
         <div class="card"><h2>ערים</h2><div class="bars" data-bars="by_city"></div></div><div class="card"><h2>מכשירים</h2><div class="bars" data-bars="by_platform"></div><h2 class="next">שפות</h2><div class="bars" data-bars="by_lang"></div></div></div></section>
 
     <section data-panel="people" hidden><h1>נרשמים</h1>

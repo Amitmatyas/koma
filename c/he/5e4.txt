@@ -1,0 +1,1178 @@
+90	פריז	FR	Paris
+90	פריז	FR	Paris		פריס
+956	בייג'ינג	CN	Beijing		פקין
+1085	פראג	CZ	Prague
+1780	ברטיסלאבה	SK	Bratislava		פרשבורג
+1780	ברטיסלאבה	SK	Bratislava		פרסבורג
+1794	פרנקפורט על המיין	DE	Frankfurt
+1794	פרנקפורט על המיין	DE	Frankfurt		פרנקפורט דמיין
+1794	פרנקפורט על המיין	DE	Frankfurt		פפדם
+1794	פרנקפורט על המיין	DE	Frankfurt		פרנקפורט על הנהר מיין
+18808	פיונגיאנג	KP	Pyongyang
+1345	פילדלפיה	US	Philadelphia	פנסילבניה
+1345	פילדלפיה	US	Philadelphia	פנסילבניה	פילדלפיה פנסילבניה
+2044	פירנצה	IT	Florence
+3926	פרטוריה	ZA	Pretoria
+1850	פנום פן	KH	Phnom Penh
+16556	פיניקס	US	Phoenix
+3183	פרת'	AU	Perth
+3183	פרת'	AU	Perth		פרת אוסטרליה המערבית
+3183	פרת'	AU	Perth		פרת מערב אוסטרליה
+3183	פרת'	AU	Perth		פרת אוסטרליה
+23564	פודגוריצה	ME	Podgorica
+2656	פלרמו	IT	Palermo
+3306	פנמה סיטי	PA	Panama City
+34261	פורט-או-פרנס	HT	Port-au-Prince
+34261	פורט-או-פרנס	HT	Port-au-Prince		פורט או פרינס
+3780	פריטאון	SL	Freetown
+16520	פוסאן	KR	Busan
+16520	פוסאן	KR	Busan		פוסן
+3001	פרמריבו	SR	Paramaribo
+3799	פורטו נובו	BJ	Porto-Novo
+25270	פרישטינה	XK	Pristina
+36526	פורט מורסבי	PG	Port Moresby
+36526	פורט מורסבי	PG	Port Moresby		פורט מורזבי
+3751	פראיה	CV	Praia
+3929	פור לואי	MU	Port Louis
+1342	פיטסבורג	US	Pittsburgh	פנסילבניה
+13375	פיזה	IT	Pisa
+1538	פונה	IN	Pune
+1711	פוטסדאם	DE	Potsdam
+268	פוזנן	PL	Poznań
+6106	פורטלנד	US	Portland	אורגון
+915	פרם	RU	Perm
+36433	פורטו	PT	Porto
+19520	פודולסק	RU	Podolsk
+26600	פוקואוקה	JP	Fukuoka
+26600	פוקואוקה	JP	Fukuoka		פוקוקה
+16558	פורט וורת'	US	Fort Worth
+40269	פורטו אלגרה	BR	Porto Alegre
+80985	פאס	MA	Fez
+162442	אללהאבאד	IN	Prayagraj		פראיאגראג
+617	פדובה	IT	Padua
+617	פדובה	IT	Padua		פאדובה
+617	פדובה	IT	Padua		פדואה
+18383	פרובידנס	US	Providence
+80484	פטנה	IN	Patna
+80484	פטנה	IN	Patna		פאטנה
+39178	פורט אוף ספיין	TT	Port of Spain
+37806	פורט וילה	VU	Port Vila
+2833	פרייבורג	DE	Freiburg im Breisgau
+68481	פוג'ואו	CN	Fuzhou	פוג'יין
+68481	פוג'ואו	CN	Fuzhou	פוג'יין	פוזו
+68481	פוג'ואו	CN	Fuzhou	פוג'יין	פוגואו פוגיין
+43301	פרזנו	US	Fresno
+43301	פרזנו	US	Fresno		פרסנו
+2683	פארמה	IT	Parma
+1113311	פשאוור	PK	Peshawar
+8826	פלמה דה מיורקה	ES	Palma de Mallorca
+459	פלובדיב	BG	Plovdiv
+459	פלובדיב	BG	Plovdiv		פלובדייב
+28603	פרנקפורט	US	Frankfort	קנטקי
+12411	פונטבדרה	ES	Pontevedra
+43453	פלזן	CZ	Plzeň
+173985	פייסלאבאד	PK	Faisalabad
+125293	פואבלה	MX	Puebla
+190828	פתח תקווה		Petah Tikva
+6730	פרפיניאן	FR	Perpignan
+40747	פיר	US	Pierre
+8131	פלמבאנג	ID	Palembang
+8131	פלמבאנג	ID	Palembang		פלמבנג
+8131	פלמבאנג	ID	Palembang		פאלמבאנג
+72259	פורטסמות'	GB	Portsmouth
+43382	פלימות'	GB	Plymouth
+2214	פסקוב	RU	Pskov
+13362	פרארה	IT	Ferrara
+6616	פואטייה	FR	Poitiers
+13377	פראטו	IT	Prato
+156747	פולטבה	UA	Poltava
+156747	פולטבה	UA	Poltava		פולטאבה
+156747	פולטבה	UA	Poltava		פולטווה
+156747	פולטבה	UA	Poltava		פולטאווה
+13329	פיאצ'נצה	IT	Piacenza
+45779	פץ'	HU	Pécs
+13464	פוג'יה	IT	Foggia
+165972	פורט לודרדייל	US	Fort Lauderdale
+1895	פטרוזבודסק	RU	Petrozavodsk
+190897	פייר	AL	Fier
+5540	פנזה	RU	Penza
+34412	פושאן	CN	Foshan
+2704	פסקארה	IT	Pescara
+34126	פנאפוטי	TV	Funafuti
+81621	פור-דה-פראנס	FR	Fort-de-France
+81621	פור-דה-פראנס	FR	Fort-de-France		פורט דה פראנס
+125434	פורט אליזבת	ZA	Gqeberha
+132997	פלוריאנופוליס	BR	Florianópolis
+3543	פוטנצה	IT	Potenza
+2971	פאדרבורן	DE	Paderborn
+2971	פאדרבורן	DE	Paderborn		פדרבורן
+134509	פורט סעיד	EG	Port Said
+133123	פטרס	GR	Patras
+133123	פטרס	GR	Patras		פטראס
+51599	פונטה ארנס	CL	Punta Arenas
+36214	פוארטו מונט	CL	Puerto Montt
+42751	פליקיר	FM	Palikir
+58976	פיראוס	GR	Piraeus
+485176	פסדינה	US	Pasadena	קליפורניה
+485176	פסדינה	US	Pasadena	קליפורניה	פאסדינה
+182378	פוטרג'איה	MY	Putrajaya
+25315	פאן ת'יט	VN	Phan Thiết
+49268	פורט ויין	US	Fort Wayne
+3046	פפורצהיים	DE	Pforzheim
+3798	פלנסבורג	DE	Flensburg
+102365	פרנו	EE	Pärnu
+170919	פאטאיה	TH	Pattaya
+7951	פטרופבלובסק-קמצ'טסקי	RU	Petropavlovsk-Kamchatsky
+3075	פירט	DE	Fürth
+3075	פירט	DE	Fürth		פיורדה
+3075	פירט	DE	Fürth		פיורדא
+7253	פדאנג	ID	Padang
+7253	פדאנג	ID	Padang		פאדאנג
+34109	פארגו	US	Fargo
+156717	חמלניצקי	UA	Khmelnytskyi		פרוסקרוב
+156717	חמלניצקי	UA	Khmelnytskyi		פרוסקורוב
+49201	פורטלנד	US	Portland	מיין
+13367	פורלי	IT	Forlì
+132671	פו	FR	Pau
+200663	פרידאבד	IN	Faridabad
+4656	פולה	HR	Pula
+130800	פפאטה	FR	Papeete
+217432	פורט הרקורט	NG	Port Harcourt
+51689	פלאנו	US	Plano	טקסס
+47265	פאלו אלטו	US	Palo Alto
+4190	פסאו	DE	Passau
+79638	פיירבנקס	US	Fairbanks
+180233	פורי	FI	Pori
+4024	פרנקפורט על האודר	DE	Frankfurt
+161176	פוקושימה	JP	Fukushima
+25304	פיצ'ילמו	CL	Pichilemu
+486329	פרגנה	UZ	Fergana
+1719466	פוניבז'	LT	Panevėžys
+35045	פוטוסי	BO	Potosí
+7786	פקאנבארו	ID	Pekanbaru
+160750	פצ'וקה	MX	Pachuca
+179585	פלוישט	RO	Ploiești
+179585	פלוישט	RO	Ploiești		פלוישטי
+179585	פלוישט	RO	Ploiești		פלויישטי
+172438	פיטרבורו	GB	Peterborough
+26119	פרשוב	SK	Prešov
+6640	פוקהרה	NP	Pokhara
+486282	פבלודר	KZ	Pavlodar
+223920	פואנט נואר	CG	Pointe-Noire
+49220	פרמונט	US	Fremont
+172512	פורטו וליו	BR	Porto Velho
+79842	פלגסטף	US	Flagstaff
+79842	פלגסטף	US	Flagstaff		פלגסטאף
+79842	פלגסטף	US	Flagstaff		פלאגסטף
+36378	פריבור	CH	Fribourg
+36378	פריבור	CH	Fribourg		פריבורג
+36378	פריבור	CH	Fribourg		פרייבורג
+178188	פריאסלאבל-זלסקי	RU	Pereslavl-Zalessky
+483522	פילאך	AT	Villach
+483522	פילאך	AT	Villach		פילך
+2138	פרדריקטון	CA	Fredericton
+41970	פיאטיגורסק	RU	Pyatigorsk
+203476	פורט בלייר	IN	Srivijayapuram
+180918	פאפוס	CY	Paphos
+180918	פאפוס	CY	Paphos		פפוס
+158491	פאודוסיה		Feodosiia
+165420	פלבן	BG	Pleven
+125378	פודונג	CN	Pudong New Area
+44213	פרנה	AR	Paraná
+193367	פורבו	FI	Porvoo
+3963	פולדה	DE	Fulda
+214681	פאנאג'י	IN	Panaji
+187938	פיטשט	RO	Pitești
+138391	פטרסון	US	Paterson	ניו ג'רזי
+23443	פרובו	US	Provo
+51111	פריירה	CO	Pereira
+75026	פושון	CN	Fushun
+36989	פרדוביצה	CZ	Pardubice
+26509	פאלון	SE	Falun
+179046	פטהפור סיקרי	IN	Fatehpur Sikri
+179046	פטהפור סיקרי	IN	Fatehpur Sikri		פאטפור סיקרי
+52981	פאאנצה	IT	Faenza
+178993	פלמס	BR	Palmas
+14168	פונטיאנק	ID	Pontianak
+207799	פורי	IN	Puri
+4051	פרידריכסהאפן	DE	Friedrichshafen
+488004	פאלם ספרינגס	US	Palm Springs
+200061	פריזרן	XK	Prizren
+146695	פו קווק	VN	Phú Quốc
+189043	פטרופוליס	BR	Petrópolis
+51678	פאגו פאגו	US	Pago Pago
+208718	פורט סודאן	SD	Port Sudan
+184090	פרסטון	GB	Preston
+104725	פלוצק	PL	Płock
+360584	פו-יאנג	CN	Fuyang	אנחווי
+233129	פאוריה	US	Peoria
+208473	פשמישל	PL	Przemyśl
+490732	פורט קולינס	US	Fort Collins
+193190	פמגוסטה	CY	Famagusta
+271417	פונבאשי	JP	Funabashi
+203299	פיום	EG	Faiyum
+201618	פוקואי	JP	Fukui
+15826	פאלו	ID	Palu
+491128	פונטנה	US	Fontana
+223966	פיורה	PE	Piura
+223154	פשקופיה	AL	Peshkopi
+68579	פוטיין	CN	Putian
+675576	פואבלו	US	Pueblo
+26393	פופרד	SK	Poprad
+208162	פטיאלה	IN	Patiala
+3952	פלאואן	DE	Plauen
+183104	פלדקירך	AT	Feldkirch
+486306	פנסקולה	US	Pensacola
+661038	פוקויאמה	JP	Fukuyama
+404116	פינגדינגשאן	CN	Pingdingshan
+185345	פותי	GE	Poti
+207998	פטהייה	TR	Fethiye
+203349	פול	GB	Poole
+44238	פוסאדאס	AR	Posadas
+488379	פטרופבל	KZ	Petropavl
+335135	פופאיאן	CO	Popayán
+6998	פרייזינג	DE	Freising
+486868	פומונה	US	Pomona
+331104	פאייטוויל	US	Fayetteville	קרוליינה הצפונית
+204150	פינסק	BY	Pinsk
+157032	פרילפ	MK	Prilep
+488940	פאלמדייל	US	Palmdale
+490584	פלינט	US	Flint
+219526	פאייטוויל	US	Fayetteville	ארקנסו
+200797	פולאצק	BY	Polatsak
+109188	פלוטאס	BR	Pelotas
+494723	פולרטון	US	Fullerton
+44214	פורמוסה	AR	Formosa
+501715	פורט-גנטיל	GA	Port-Gentil
+34750	פושין	CN	Fuxin
+203000	פרת'	GB	Perth
+3015863	פיראנשהר	IR	Piranshahr
+667749	פורט סנט לוסי	US	Port St. Lucie
+79535	פורט סמית'	US	Fort Smith
+404484	פו-יאנג	CN	Puyang	חנאן
+68120	פרוינפלד	CH	Frauenfeld
+386661	פוג'יסאווה	JP	Fujisawa
+191170	פלוג'ה	IQ	Fallujah
+202316	פוז דו איגואסו	BR	Foz do Iguaçu
+323986	פריידור	BA	Prijedor
+128269	פריסקו	US	Frisco
+2292517	פיליפוויל	DZ	Skikda
+244139	פינאר דל ריו	CU	Pinar del Río
+8179	פנגקל פיננג	ID	Pangkal Pinang
+362865	פינגשיאנג	CN	Pingxiang
+79931	פרסקוט	US	Prescott
+1197771	פושימי-קו	JP	Fushimi-ku
+205432	פנצ'בו	RS	Pančevo
+75230	פאנג'ין	CN	Panjin
+158004	פיוטרקוב טריבונלסקי	PL	Piotrków Trybunalski
+671458	פומפנו ביץ'	US	Pompano Beach
+14819	פרייברג	DE	Freiberg
+14409	פאלנגקה ראיה	ID	Palangka Raya
+241767	פלסנסיה	ES	Plasencia
+533985	פינגליאנג	CN	Pingliang
+370972	פמברוק פיינס	US	Pembroke Pines
+323432	פיירפילד	US	Fairfield	קליפורניה
+383622	פקסה	LA	Pāksē
+326295	פלימות'	US	Plymouth	מסצ'וסטס
+111739	פוארטו פרינססה	PH	Puerto Princesa
+9954	פורמרנד	NL	Purmerend
+496765	פו'אר	CN	Pu'er City
+42157	פוהאנג	KR	Pohang
+208818	פוצ'ו	JP	Fuchū
+363391	פוג'ואו	CN	Fuzhou	ג'יאנגשי
+330175	פיראסיקבה	BR	Piracicaba
+328613	פוג'י	JP	Fuji
+17189	פאסאי	PH	Pasay
+986984	פרודניק	PL	Prudnik
+187945	פיאטרה ניאמץ	RO	Piatra Neamț
+262684	פיסן	DE	Füssen
+15906	פטוי	SI	Ptuj
+158893	פרידריכסהיין-קרויצברג	DE	Friedrichshain-Kreuzberg
+844430	פוקט	TH	Phuket
+48194	פרידק	CZ	Frýdek-Místek	מחוז משנה פרידק-מיסטק
+425415	פאנג'ה-חווה	CN	Panzhihua
+853258	פוארטו ואיארטה	MX	Puerto Vallarta
+3172	פמרן	DE	Fehmarn
+2047414	פלאנגה	LT	Palanga
+6905	פרנקנטל	DE	Frankenthal
+472675	פרדריק	US	Frederick	מרילנד
+185289	פרניק	BG	Pernik
+506451	פורט מאיירס	US	Fort Myers
+237206	פאבלוהראד	UA	Pavlohrad
+477148	פול-י ח'ומרי	AF	Pul-e Khomri
+192265	פוקשאן	RO	Focșani
+6477	פירנה	DE	Pirna
+14849	פירמזנס	DE	Pirmasens
+184147	פרוקופייבסק	RU	Prokopyevsk
+186576	פאזארדז'יק	BG	Pazardzhik
+320007	פולאווי	PL	Puławy
+156558	פאיזאבאד	AF	Fayzabad
+42153	פאג'ו	KR	Paju
+459369	פרנסוויל	GA	Franceville
+51695	פסדינה	US	Pasadena	טקסס
+320729	פוקטלו	US	Pocatello
+311204	פאשיר	SD	Al-Fashir
+5323	פורץ'	HR	Poreč
+639839	פריאסלאב	UA	Pereiaslav
+212289	פלמרסטון נורת'	NZ	Palmerston North
+184322	פושקינו	RU	Pushkino
+747444	פלזנטון	US	Pleasanton
+21181	פרדריסיה	DK	Fredericia
+571712	פאנגצ'נגגאנג	CN	Fangchenggang
+816809	פאלם ביי	US	Palm Bay
+178093	פוקיפסי	US	Poughkeepsie
+399976	פאלם דזרט	US	Palm Desert
+163012	פנקו	DE	Pankow
+112657	פץ'		Peja
+2475182	פרדס חנה-כרכור		Pardes Hanna-Karkur
+639421	פודוצ'רי	IN	Pondicherry
+49194	פול ריבר	US	Fall River
+49184	פיטספילד	US	Pittsfield
+849859	פלורנסיה	CO	Florencia
+984542	פרדייס	US	Paradise
+208750	פרייבידזה	SK	Prievidza
+79743	פלורנס	US	Florence	אלבמה
+844016	פסקו	US	Pasco
+1000446	פוקרובסק	UA	Pokrovsk
+1382	פיראן	SI	Piran
+556200	פילה	PL	Piła
+42154	פיונגטהאק	KR	Pyeongtaek
+342803	פורטסמות'	US	Portsmouth	וירג'יניה
+7977	פריאוזרסק	RU	Priozersk
+80012	פיין בלאף	US	Pine Bluff
+4113	פולהיים	DE	Pulheim
+211870	פייזלי	GB	Paisley
+49200	פוטאקט	US	Pawtucket
+158589	פביאניצה	PL	Pabianice
+7074	פינברג	DE	Pinneberg
+525618	פרזידנטה פרודנטה	BR	Presidente Prudente
+867579	פיטסאנולוק	TH	Phitsanulok
+720087	פטלומה	US	Petaluma
+3840	פלברט	DE	Velbert
+51594	פואנטה אלטו	CL	Puente Alto
+1840	פייננדאל	NL	Veenendaal
+45400	פורט ארתור	US	Port Arthur
+984677	פלנטיישן	US	Plantation
+73639	פוגרדץ	AL	Pogradec
+830149	פריז	US	Paris	טקסס
+870103	פאטיין	MM	Pathein
+982550	פירלנד	US	Pearland
+335322	פואנט-א-פיטר	FR	Pointe-à-Pitre
+734432	פוג'יאדה	JP	Fujieda
+16003	פירסטנפלדברוק	DE	Fürstenfeldbruck
+847596	פונטיאק	US	Pontiac
+630805	פנג'אקנט	TJ	Panjakent
+6850	פיינה	DE	Peine
+1771762	פורניה	IN	Purnia
+170433	פסאיק	US	Passaic
+989988	פלאיה דל כרמן	MX	Playa del Carmen
+470380	פז'רוב	CZ	Přerov
+3902	פירזן	DE	Viersen
+82838	פרוידנשטאדט	DE	Freudenstadt
+985592	פרת' אמבוי	US	Perth Amboy
+161984	פסטוב	UA	Fastiv
+158488	פיקארי שלסקי	PL	Piekary Śląskie
+11450	פרובולינגו	ID	Probolinggo
+273114	פוז'גה	HR	Požega
+321074	פיישטיאני	SK	Piešťany
+379509	פוארטו לה קרוס	VE	Puerto La Cruz
+45114	פאידה	EE	Paide
+525647	פאסו פונדו	BR	Passo Fundo
+851292	פראייה גראנדה	BR	Praia Grande
+738901	פריז'י	XK	Uroševac
+208209	פנזנס	GB	Penzance
+14876	פלקלינגן	DE	Völklingen
+281248	פיטסבורג	US	Pittsburg	קליפורניה
+30096	פרדריקסברג	DK	Frederiksberg
+2284046	פישרס	US	Fishers
+821112	פדרל ווי	US	Federal Way
+470445	פרוסטיוב	CZ	Prostějov
+623549	פוארטו דה לה קרוס	ES	Puerto de la Cruz
+537214	פרנצלאו	DE	Prenzlau
+862711	פארמה	US	Parma
+329485	פרקרסבורג	US	Parkersburg
+4045	פוג'יירה	AE	Fujairah
+133037	פישמה עילית	RU	Verkhnyaya Pyshma
+179387	פצ'ורה	RU	Pechora
+16116	פורשהיים	DE	Forchheim
+54136	פיבודי	US	Peabody
+14842	פאלקנזה	DE	Falkensee
+5870	פרייטאל	DE	Freital
+548441	פורטוגלטה	ES	Portugalete
+158245	פיסק	CZ	Písek
+49191	פורטסמות', ניו המפשייר	US	Portsmouth
+516485	פרידברג	DE	Friedberg	הסן
+652895	פריסטרי	GR	Peristeri
+1209404	פא-אן	MM	Hpa-An
+54182	פיטשבורג	US	Fitchburg
+838769	פאונטיין ואלי	US	Fountain Valley
+849292	פדרו חואן קבאיירו	PY	Pedro Juan Caballero
+496072	פוג'ינומיה	JP	Fujinomiya
+721937	פרושקוב	PL	Pruszków
+514136	פיונגסונג	KP	Pyongsong
+7032	פילדרשטאדט	DE	Filderstadt
+21169	פיטיו	SE	Piteå
+79252	פניקס סיטי	US	Phenix City
+925925	פסיפיקה	US	Pacifica
+1568095	פונטה קאנה	DO	Punta Cana
+984264	פרנקלין	US	Franklin	טנסי
+623687	פאלקירק	GB	Falkirk
+197386	פריאזינו	RU	Fryazino
+749170	פושקר	IN	Pushkar
+54766	פאלקנברג	SE	Falkenberg
+540727	פאוויי	US	Poway
+841296	פריבראם	CZ	Příbram
+1028231	פסגת זאב		Pisgat Ze'ev
+828706	פיקו ריברה	US	Pico Rivera
+79509	פראטוויל	US	Prattville
+179407	פצ'ורי	RU	Pechory
+936753	פלימות'	US	Plymouth	מינסוטה
+720952	פירוזאבאד	IR	Firuzabad
+251325	פקלברוק	AT	Vöcklabruck
+204091	פלדיסקי	EE	Paldiski
+177908	פבלובסקי פוסד	RU	Pavlovsky Posad
+544890	פליינפילד	US	Plainfield	ניו ג'רזי
+27452	פרדריקסהאבן	DK	Frederikshavn
+1000404	פרילוקי	UA	Pryluky
+486551	פרדן	DE	Verden
+988568	פרמינגהאם	US	Framingham
+184200	פרוחלאדני	RU	Prokhladny
+15901	פוסטוינה	SI	Postojna
+30687	פונטרנס	CR	Puntarenas
+56069	פונטה דל אסטה	UY	Punta del Este
+988691	פוסטר סיטי	US	Foster City
+590205	פרינס ג'ורג'	CA	Prince George
+593156	פראה	AF	Farah
+983540	פולמן	US	Pullman
+748028	פוארטו מדרין	AR	Puerto Madryn
+16064	פירסטנוולד	DE	Fürstenwalde
+754635	פיירפילד	US	Fairfield	קונטיקט
+541435	פוארטו מלדונדו	PE	Puerto Maldonado
+14954	פורטה וסטפאליקה	DE	Porta Westfalica
+211968	פאזין	HR	Pazin
+1011538	פוריידיס		Fureidis
+876191	פיקסקיל	US	Peekskill
+126624	פורט מקמרי	CA	Fort McMurray
+983761	פורט דודג'	US	Fort Dodge
+889588	פודילסק	UA	Podilsk
+7022	פלבאך	DE	Fellbach
+45100	פילבה	EE	Põlva
+1012695	פרמינגטון	US	Farmington	ניו מקסיקו
+202272	פלורינה	GR	Florina
+1025181	פרבומייסק	UA	Pervomaisk
+572545	פורסט	DE	Forst
+821337	פוקורוי	JP	Fukuroi
+985584	פון דו לק	US	Fond du Lac
+375314	פולקסטון	GB	Folkestone
+211343	פלייבליה	ME	Pljevlja
+989919	פרמינגטון הילס	US	Farmington Hills
+974642	פינדמוניינגבה	BR	Pindamonhangaba
+830669	פוקסבורו	US	Foxborough
+926713	פרינטינס	BR	Parintins
+385825	פארקר	US	Parker	קולורדו
+776930	פטרבורו	CA	Peterborough
+165422	פרנסיסטאון	BW	Francistown
+1006240	פאלאקאד	IN	Palakkad
+991400	פוארטו באריוס	GT	Puerto Barrios
+695411	פאלם ביץ'	US	Palm Beach
+995695	פוארטו קביו	VE	Puerto Cabello
+1000222	פורט הורון	US	Port Huron
+584340	פורט פירס	US	Fort Pierce
+659424	פזינוק	SK	Pezinok
+547071	פארנבורו	GB	Farnborough	אנגליה
+576273	פארק רידג'	US	Park Ridge
+852591	פנמה סיטי	US	Panama City
+9875	פלדהובן	NL	Veldhoven
+214945	פאפה	HU	Pápa
+213898	פרבזה	GR	Preveza
+817216	פוסוס דה קלדס	BR	Poços de Caldas
+30980	פלאיינג פיש קואוב	AU	Flying Fish Cove
+994159	פאלם ביץ' גארדנס	US	Palm Beach Gardens
+913225	פסקגולה	US	Pascagoula
+30958	פיליפסבורג	SX	Philipsburg
+954855	פרגוסון	US	Ferguson
+507194	פרידברג	DE	Friedberg	בוואריה
+559010	פרכים	DE	Parchim
+3355306	פוקוצ'יאמה	JP	Fukuchiyama
+605167	פוצ'פסטרום	ZA	Potchefstroom
+647508	פוג'יושידה	JP	Fujiyoshida
+977255	פלונגה	LT	Plungė
+754768	פרטיזנסקה	SK	Partizánske
+182871	פולבסקוי	RU	Polevskoy
+984377	פאדוקה	US	Paducah
+375020	פאטסא	TR	Fatsa
+842472	פלורידה	UY	Florida
+501785	פיירפקס	US	Fairfax	וירג'יניה
+492342	פרדריקסבורג	US	Fredericksburg
+586710	פיבדנה	UA	Pivdenne
+985301	פורט אורנג'	US	Port Orange
+653613	פרימונט, נברסקה	US	Fremont
+586528	פאסו רובלס	US	Paso Robles
+7263152	פילוס	GR	Pylos
+82917	פולנדורף	DE	Pfullendorf
+697548	פאבוריטן	AT	Favoriten
+191099	פטריץ'	BG	Petrich
+1018144	פארל	ZA	Paarl
+516500	פפונגשטאדט	DE	Pfungstadt
+588905	פינסטרוואלדה	DE	Finsterwalde
+721034	פסא	IR	Fasa
+597842	פלורנס	US	Florence	קרוליינה הדרומית
+7261	פאיאקומבוה	ID	Payakumbuh
+202828	פריפורט	US	Freeport	אילינוי
+1013568	פיבדנואוקראינסק	UA	Pivdennoukrainsk
+720714	פאכדשת	IR	Pakdasht
+852584	פורט אנג'לס	US	Port Angeles
+79940	פייג'	US	Page
+1646103	פרנסיסקו מוראטו	BR	Francisco Morato
+636684	פלוריסאנט	US	Florissant
+13765	פגסרדה	ES	Puigcerdà
+845754	פלורנס	US	Florence	אריזונה
+2915001	פקיעין		Peki'in
+1003392	פורמוזה	BR	Formosa
+264645	פלורידסדורף	AT	Floridsdorf
+478029	פלמות'	GB	Falmouth
+588338	פרקלנד	US	Parkland
+178105	פווק	RU	Pevek
+51093	פנקו	CL	Penco
+55378	פוארטו איגואסו	AR	Puerto Iguazú
+492503	פריצלאר	DE	Fritzlar
+998669	פלטסברג	US	Plattsburgh
+490319	פאפנהופן אן דר אילם	DE	Pfaffenhofen an der Ilm
+498540	פרלברג	DE	Perleberg
+1018875	פרדסיה		Pardesiya
+617602	פלסטיין	US	Palestine
+644663	פורטמור	JM	Portmore
+164488	פלקרמארקט	AT	Völkermarkt
+386626	פיקרינג	CA	Pickering
+927485	פלייסרוויל	US	Placerville
+177861	פריבולט	US	Faribault
+511964	פיטרסבורג	US	Petersburg
+180333	פוצ'ה	BA	Foča
+867573	פריפורט	BS	Freeport
+982448	פליינוויו	US	Plainview	טקסס
+497060	פלן	DE	Plön
+976478	פמפה	US	Pampa
+3367868	פולהאם	GB	Fulham
+2917294	פסוטה		Fassuta
+507533	פלדקירשן אין קארנטן	AT	Feldkirchen in Kärnten
+671431	פרינס אלברט	CA	Prince Albert
+934308	פרימונט	US	Fremont
+627742	פרידריכסדורף	DE	Friedrichsdorf
+1018913	פקועה		Faqqua
+685335	פורטסמות'	US	Portsmouth	אוהיו
+182857	פטרסהאגן	DE	Petershagen
+683165	פודבראדי	CZ	Poděbrady
+973923	פרדריקסברג	US	Fredericksburg
+1856408	פיידראס נגראס	MX	Piedras Negras
+254271	פנצברג	DE	Penzberg
+942254	פרנקלין	US	Franklin	מסצ'וסטס
+31820343	פאונטיין הילס	US	Fountain Hills
+938238	פטרסון	US	Patterson	קליפורניה
+572052	פרל סיטי	US	Pearl City
+951602	פור-דה-פה	HT	Port-de-Paix
+2467256	פיצ'טרי סיטי	US	Peachtree City
+990122	פאדה נגורמה	BF	Fada N’Gourma
+578328	פקין	US	Pekin
+746041	פטרוז'ן	RO	Petroșani
+849835	פראי בנטוס	UY	Fray Bentos
+79849	פאלמר	US	Palmer
+1027800	פוטסוויל	US	Pottsville
+270656	פלונסק	PL	Płońsk
+2001693	פיירמונט	US	Fairmont
+139706	פניפט	IN	Panipat
+998726	פאלאטיין	US	Palatine
+179439	פיונרסקי	RU	Pionersky
+183145	פוצ'פ	RU	Pochep
+1778752	פונקה סיטי	US	Ponca City
+5542	פלטנברג	DE	Plettenberg
+79265	פוליי	US	Foley
+502418	פויכטוונגן	DE	Feuchtwangen
+613701	פיקסמקי	FI	Pieksämäki
+741876	פיאסצ'נו	PL	Piaseczno
+541161	פיליפסבורג	DE	Philippsburg
+500107	פורט פורטל	UG	Fort Portal
+1010503	פוסה ריקה	MX	Poza Rica de Hidalgo
+1015773	פורירואה	NZ	Porirua
+570301	פידמונט	US	Piedmont
+5988644	פנדרו	IQ	Pendro
+6419912	פורבאנדר	IN	Porbandar
+983769	פרנקלין	US	Franklin	אינדיאנה
+985235	פרידלי	US	Fridley
+216307	פירחוס	GR	Pyrgos
+1012894	פיניקה	TR	Finike
+117514	פסיפיק גרוב	US	Pacific Grove
+269523	פיריאטין	UA	Pyriatyn
+740800	פקש	HU	Paks
+634011	פוג'יידרה	JP	Fujiidera
+396512	פטריניה	HR	Petrinja
+782494	פאייטוויל	US	Fayetteville	ג'ורג'יה
+178857	פטרובסק	RU	Petrovsk
+544908	פיטלינגן	DE	Püttlingen
+1003250	פוונטין	US	Fountain
+985524	פאלון	US	Fallon
+1018317	פיירבורן	US	Fairborn
+243616	פרסלב	BG	Veliki Preslav
+330678	פרינוויל	US	Prineville
+839802	פולטון	US	Fulton
+1273644	פיקין	SN	Pikine
+606153	פורט מקווארי	AU	Port Macquarie
+742835	פלמה סוריאנו	CU	Palma Soriano
+279629	פוקינג	DE	Pocking
+482993	פארק סיטי	US	Park City
+691747	פיאי	MM	Pyay
+246685	פולקוביצה	PL	Polkowice
+225375	פרל	DE	Verl
+948304	פשצ'ינה	PL	Pszczyna
+935482	פורט אורצ'רד	US	Port Orchard
+386657	פרו	US	Peru	אינדיאנה
+143140	פריישטאט	AT	Freistadt
+642856	פרמט	AL	Përmet
+671367	פרכטולדסדורף	AT	Perchtoldsdorf
+408744	פולס צ'רץ'	US	Falls Church
+998596	פיקווה	US	Piqua
+998689	פליינסוויל	US	Painesville
+997351	פולונה	UA	Polonne
+82053	פולינגן	DE	Pfullingen
+639476	פוקרוב	UA	Pokrov
+986304	פלם ספרינגס	US	Palm Springs
+797036	פרייפוליה	RS	Prijepolje
+654019	פרייברג	CZ	Příbor
+570287	פיזמו ביץ'	US	Pismo Beach
+660453	פויצברג	AT	Voitsberg
+368856	פולוהי	UA	Polohy
+18863	פרין אם קימיזה	DE	Prien am Chiemsee
+482941	פייסון	US	Payson
+320629	פומיי	FR	Fumay
+325708	פסגות		Psagot
+606288	פורט אוגוסטה	AU	Port Augusta
+1000656	פליקסטוו	GB	Felixstowe
+1913953	פיטסבורג	US	Pittsburg	קנזס
+668422	פרי	US	Perry	ג'ורג'יה
+1978857	פורסט לייק	US	Forest Lake
+889579	פרבומייסקיי	UA	Zlatopil
+501636	פאטנזן	DE	Pattensen
+776662	פיינטון	GB	Paignton
+15235	פיקאליובו	RU	Pikalyovo
+606268	פורט לינקולן	AU	Port Lincoln
+862041	פארו	BT	Paro
+985486	פארמפ	US	Pahrump
+848909	פורט ויליאם	GB	Fort William
+500171	פריץ	DE	Preetz
+509952	פריצוואלק	DE	Pritzwalk
+1072019	פורט טלבוט	GB	Port Talbot
+1000073	פלהרימוב	CZ	Pelhřimov
+690335	פנצינג	AT	Penzing
+512293	פויכט	DE	Feucht
+733744	פילדלפיה	PY	Filadelfia
+4165324	פרעון		Far'un
+79403	פורסט סיטי	US	Forrest City
+2320761	פרסננסקי ראיון	RU	Presnensky District
+984368	פורט וולטון ביץ'	US	Fort Walton Beach
+755844	פוטומק	US	Potomac
+1084372	פלזנטוויל	US	Pleasantville
+985259	פרלייר	US	Parlier
+955907	פלטקה	US	Palatka
+1523514	פלמות'	US	Falmouth
+130304	פוארטו קרניו	CO	Puerto Carreño
+69738	פילי	CH	Pully
+643326	פורט קוקויטלם	CA	Port Coquitlam
+505185	פסנק	DE	Pößneck
+1964822	פאלם הארבור	US	Palm Harbor
+62937	פולטוסק	PL	Pułtusk
+2895719	פארעה אל-ג'יפתליק		Al-Jiftlik
+2907877	פנדקומיה		Fandaqumiya
+327764	פראחטיצה	CZ	Prachatice
+420157	פמוקלה	TR	Pamukkale district
+1004747	פיירויו פארק	US	Fairview Park
+499318	פרינאי	LT	Prienai
+821023	פקין	AL	Peqin
+202726	פרנקלין	US	Franklin	ניו המפשייר
+672964	פשאסניש	PL	Przasnysz
+3181341	פריז	US	Paris	קנטקי
+7258	פאריאמן	ID	Pariaman
+134790	פאריצ'ה	RU	Demidov
+178870	פטרובסק-זבאיקלסקי	RU	Petrovsk-Zabaykalsky
+921239	פרגמינו	AR	Pergamino
+182892	פולסק	RU	Polessk
+771214	פאראל	MX	Hidalgo del Parral
+1913937	פיירפילד, איווה	US	Fairfield
+18709	פאטוס	AL	Patos
+1975746	פרננדינה ביץ'	US	Fernandina Beach
+986631	פליינפילד	US	Plainfield	אינדיאנה
+2890011	פדואל		Peduel
+387183	פרדייז	US	Paradise
+756581	פרנטישקובי לאזנייה	CZ	Františkovy Lázně
+983875	פשבורסק	PL	Przeworsk
+503763	פפנהיים	DE	Pappenheim
+783854	פורט הוד	US	Fort Hood
+2561181	פארידפור	BD	Faridpur
+407372	פומוריה	BG	Pomorie
+253696	פרים	DE	Prüm
+1001828	פורט טאונסנד	US	Port Townsend
+79722	פיירפילד, אלבמה	US	Fairfield
+935334	פילדלפיה	US	Philadelphia	מיסיסיפי
+2415663	פטוסקי	US	Petoskey
+179454	פיטקיאראנטה	RU	Pitkyaranta
+247620	פילקובו	SK	Fiľakovo
+5509818	פרוש בית דג'ן		Furush Beit Dajan
+985005	פיש	PL	Pisz
+504499	פריישטאדט	DE	Freystadt
+1242441	פרום	GB	Frome
+6730925	פליטנה	IN	Palitana
+1018504	פריס	US	Paris	טנסי
+974074	פקטאני	NZ	Whakatāne
+499588	פופרינגה	BE	Poperinge
+46863	פאלקנשטיין	DE	Falkenstein
+694109	פוארטו בקריסו מורנו	EC	Puerto Baquerizo Moreno
+275592	פינצ'וב	PL	Pińczów
+69780	פראינבאך	CH	Freienbach
+1017943	פרהאם, המפשייר	GB	Fareham
+2094222	פרסונס	US	Parsons
+826112	פונקה	BT	Punakha
+5948920	פרדיס	IR	Fardis
+985208	פונטוטוק	US	Pontotoc
+509925	פרסברג	DE	Parsberg
+213065	פוהרבישצ'ה	UA	Pohrebyshche
+51590	פוקון	CL	Pucón
+720397	פירדווס	IR	Ferdows
+564988	פורטורוז'	SI	Portorož
+406222	פנגיורישטה	BG	Panagyurishte
+2108879	פיירפקס	US	Fairfax	קליפורניה
+2384761	פרנקפורט	US	Frankfort	אילינוי
+1003910	פאלו	TR	Palu
+607417	פרדריק	US	Frederick	קולורדו
+252320	פליינפלד	DE	Pleinfeld
+1256993	פריבוי	RS	Priboj
+575061	פלאנו	US	Plano	אילינוי
+183162	פוצ'ינוק	RU	Pochinok
+1428659	פיסקטווי	US	Piscataway
+743287	פרמינגטון	US	Farmington	קונטיקט
+1024900	פונטיפריד	GB	Pontypridd
+398115	פאקראץ	HR	Pakrac
+1012507	פליטווד	GB	Fleetwood
+956159	פרוז'ני	BY	Pružany
+539012	פסטאווי	BY	Pastavy
+71145	פניג	DE	Penig
+966306	פלטסמות'	US	Plattsmouth
+260619	פורטייג'	US	Portage
+2232317	פורט סקוט	US	Fort Scott
+938229	פורסט	US	Forest
+1015639	פרינס רופרט	CA	Prince Rupert
+502780	פורכטנברג	DE	Forchtenberg
+3287287	פינוויל	US	Pineville
+1753143	פיונקי	PL	Pionki
+578625	פאלוס הייטס	US	Palos Heights
+1279784	פולברוק	US	Fallbrook
+1656936	פרסידנסיה רוקה סאנס פניה	AR	Presidencia Roque Sáenz Peña
+985596	פרסלוס	GR	Farsala
+1006289	פול-י עלם	AF	Pol-e Alam
+256810	פירסטנצל	DE	Fürstenzell
+69525	פאיירן	CH	Payerne
+2540208	פסאיל		Fasayil
+949596	פארק פורסט	US	Park Forest
+856162	פונצ'ולינג	BT	Phuntsholing
+311539	פירסטנברג	DE	Fürstenberg/Havel
+550465	פורט הדלנד	AU	Port Hedland
+156244	פטיקול	PH	Patikul
+755020	פייקסוויל	US	Pikesville
+973970	פיירפילד, טקסס	US	Fairfield
+776261	פורט מודי	CA	Port Moody
+197356	פאטז'	RU	Fatezh
+976675	פורט ג'רוויס	US	Port Jervis
+1393019	פייר אוקס	US	Fair Oaks
+986077	פרידלנט	CZ	Frýdlant
+996509	פורפאר	GB	Forfar
+2209169	פנטון	US	Fenton
+5435373	פרח'ה		Farkha
+2037513	פורט צ'סטר	US	Port Chester
+1016944	פיטרהאד	GB	Peterhead
+685357	פורט רויאל	JM	Port Royal
+1406927	פרנדייל	US	Ferndale
+846589	פאולה	MT	Paola
+935519	פנטיקטון	CA	Penticton
+639340	פנדו	UY	Pando
+129980	פילמור	US	Fillmore
+1991268	פורט פואד	EG	Port Fuad
+657637	פרוגרסו	MX	Progreso de Castro
+643160	פרנהאם	GB	Farnham
+2249295	פאורי	IN	Pauri
+502947	פרסאת	DE	Pressath
+21065	פרידריכשטדט	DE	Friedrichstadt
+1010673	פלמינגטון	US	Flemington
+41974	פרנקר	NL	Franeker
+2465220	פאטני	GB	Putney
+959375	פריפורט	US	Freeport	טקסס
+149060	פוצ'יוב	UA	Pochaiv
+51083	פַּרָל	CL	Parral
+430470	פאטיק	SN	Fatick
+798906	פנרית'	GB	Penrith
+1807259	פורטלנד	US	Portland	אינדיאנה
+555876	פלשב	PL	Pleszew
+520025	פרידריכרודה	DE	Friedrichroda
+1251087	פוארטו ויליאמס	CL	Puerto Williams
+299987	פוצה די פאסה	IT	Pozza di Fassa
+981537	פלורסוויל	US	Floresville
+1410885	פולסקי	US	Pulaski
+809821	פורבורך	NL	Voorburg
+695360	פלנה	RU	Palana
+1992191	פיווקי	US	Pewaukee
+497115	פרומבורק	PL	Frombork
+997462	פרמישלן	UA	Peremyshliany
+858476	פריילי	LV	Preiļi
+867480	פאס כריסטיאן	US	Pass Christian
+79213	פיידמונט	US	Piedmont
+532344	פרסיפני-טרוי הילס	US	Parsippany-Troy Hills
+916314	פארקר	US	Parker	אריזונה
+508358	פרונט רויאל	US	Front Royal
+1022127	פורט אלבני	CA	Port Alberni
+1001326	פיסקוביצה	PL	Pyskowice
+222964	פצל	HU	Pécel
+1000115	פאוורשאם	GB	Faversham
+407570	פשטרה	BG	Peshtera
+746968	פוארטו פניאסקו	MX	Puerto Peñasco
+523119	פולקסטון	US	Folkston
+265012	פויאנה צאפולוי	RO	Bușteni
+504062	פישאך	DE	Fischach
+2797403	פאולס ואלי	US	Pauls Valley
+590620	פורקרסדורף	AT	Purkersdorf
+1200999	פאראפני	GM	Farafenni
+1026270	פאיטה	PE	Paita
+1000129	פינספונג	SE	Finspång
+565523	פררן	DE	Freren
+2228008	פרינסטון	US	Princeton
+842934	פישפקלדאן	HU	Püspökladány
+184242	פוסטושקה	RU	Pustoshka
+150217	פינצ'לי	GB	Finchley
+1013526	פוארטו איורה	EC	Puerto Ayora
+14201950	פוליגירוס	GR	Polygyros
+668695	פרנקשטט פוד רדהושטם	CZ	Frenštát pod Radhoštěm
+666577	פרסבאום	AT	Pressbaum
+80816	פולדשהר	IR	Fuladshahr
+403100	פולניצה-זדרוי	PL	Polanica-Zdrój
+991194	פלאטוודס	US	Flatwoods
+1456064	פריה	GN	Fria
+511363	פילסטינג	DE	Pilsting
+1369658	פרמינגטון	US	Farmington	מישיגן
+2117001	פאולה	US	Paola
+842923	פומאז	HU	Pomáz
+985728	פוקושימה-קו	JP	Fukushima-ku
+2072887	פלורשט	MD	Florești
+1570350	פורט אטקינסון	US	Fort Atkinson
+768714	פורטאדון	GB	Portadown
+506444	פרצפלד	DE	Pretzfeld
+27774	פלן	SE	Flen
+755039	פארקוויל	US	Parkville
+771447	פרקנט	UZ	Parkent
+861701	פלאסטאס	CU	Placetas
+2916666	פוריה עילית		Poria Illit
+575496	פינקניוויל	US	Pinckneyville
+1009235	פונטפרקט	GB	Pontefract
+50978	פושצ'יקובו	PL	Puszczykowo
+594276	פישאמנד	AT	Fischamend
+2776285	פורת		Porat
+74394	פרזנו, קליפורניה	US	Fresno
+119542	פיינהארסט	US	Pinehurst
+754010	פורט וושינגטון	US	Fort Washington
+706544	פולי	TW	Puli Township
+65506	פלוויל	CH	Flawil
+530634	פילישוורשוואר	HU	Pilisvörösvár
+2888780	פוריה - נווה עובד		Poria – Neve Oved
+3315681	פלמה	MZ	Palma
+1953119	פאסו דה לוס ליברס	AR	Paso de los Libres
+2078145	פיג'ון פורג'	US	Pigeon Forge
+1023529	פלאטוויל	US	Platteville
+427792	פנארת'	GB	Penarth
+2686587	פראג 4	CZ	Prague 4
+324903	פודמביצה	PL	Poddębice
+516769	פאיה-לארגו	TD	Faya-Largeau
+129989	פרוואן	US	Parowan
+2354644	פורטלנד, טנסי	US	Portland
+1183864	פן הילס	US	Penn Hills
+1787188	פורטסמות'	US	Portsmouth	רוד איילנד
+832807	פלוריאנה	MT	Floriana
+908546	פורס	BE	Puurs
+1014155	פרירי דו שיין	US	Prairie du Chien
+1570359	פלימות'	US	Plymouth	ויסקונסין
+2343396	פרצ'ב	PL	Parczew
+1191972	פארק גראמרסי	US	Gramercy Park
+1007407	פורט ססקצ'ואן	CA	Fort Saskatchewan
+637647	פאסטו, הונגריה	HU	Pásztó
+258359	פרוחורובקה	RU	Prokhorovka, Belgorod Oblast
+988169	פראבוטי	PL	Prabuty
+973057	פרארי וויו	US	Prairie View
+747388	פרינסטון, וירג'יניה המערבית	US	Princeton
+851048	פג'ט	RO	Făget
+842239	פראובראז'נסקויה	RU	Preobrazhenskoye District
+1247815	פיטרספילד	GB	Petersfield
+1635196	פורט לוקו	SL	Port Loko
+641383	פט בורי	TH	Phetchaburi
+955717	פטריקוב	BY	Pietrykaŭ
+2304224	פטרסבורג	US	Petersburg
+1025788	פנרין	GB	Penryn
+2004387	פול-י דוח'תר	IR	Pol-e Dokhtar
+996786	פורט אורפורד	US	Port Orford
+288160	פריוויליה	UA	Pryvillia
+206197	פיישיצה	PL	Pieszyce
+1014296	פרובידנייה	RU	Provideniya
+998027	פילובסקי פארק	RU	Filyovsky Park District
+603592	פונטה אלטה	AR	Punta Alta
+1762242	פמברוק	GB	Pembroke
+2367394	פצ'אטניקי	RU	Pechatniki District
+1013914	פוליצ'קה	CZ	Polička
+2029607	פיינוויל	US	Pineville
+945484	פסווליס	LT	Pasvalys
+734696	פליט	GB	Fleet
+1453617	פריפורט	US	Freeport	מיין
+252814	פואבלו דה טאוס	US	Taos Pueblo
+3476984	פליינוויו	US	Plainview	ניו יורק
+911558	פוטנוק	HU	Putnok
+986912	פוניאטובה	PL	Poniatowa
+39480	פורת'קאול	GB	Porthcawl
+2321858	פרידון-שהר	IR	Fereydunshahr
+1963181	פילי-דאווידקובו	RU	Fili-Davydkovo District
+405801	פרובאדיה	BG	Provadia
+19258	פרניאס	AL	Prrenjas
+1015146	פיופט	KH	Poipet
+522494	פרניוס	BR	Paranhos
+76785	פלמניקן	RU	Yantarny
+2010576	פניסטון	GB	Penistone
+988658	פולנייץ	PL	Połaniec
+2419449	פולגאר	HU	Polgár
+2300469	פרמינגטון	US	Farmington	מיין
+577602	פראג 5	CZ	Prague 5
+883362	פונטה גורדה	BZ	Punta Gorda
+661811	פורכדורף	AT	Vorchdorf
+1375202	פארמוויל	US	Farmville
+406068	פופובו	BG	Popovo
+934294	פריס	US	Paris	מיין
+950398	פיסק	PE	Písac
+1192007	פורט-שבצ'נקו	KZ	Fort-Shevchenko
+2325495	פרסאן	IR	Farsan
+52896	פינה	PL	Pniewy
+899454	פאנצ'ו	RO	Panciu
+994245	פודוייבו		Podujeva
+138873	פרייזרבורג	GB	Fraserburgh
+1896233	פלבורווה	ZA	Phalaborwa
+958159	פלהאם	US	Pelham
+51076	פאנגואיפואי	CL	Panguipulli
+405663	פאבליקני	BG	Pavlikeni
+2076191	פארמינגטון	US	Farmington
+923254	פונדולה	RO	Fundulea
+51585	פוסו אלמונטה	CL	Pozo Almonte
+405991	פרבומאי	BG	Parvomay
+966990	פונגסאלי	LA	Phongsālī
+55385	פלפלה	AR	Palpalá
+325631	פאיינצ'נו	PL	Pajęczno
+932806	פולגארדי	HU	Polgárdi
+1756940	פלאנה	CZ	Planá
+275981	פודו אילואיי	RO	Podu Iloaiei
+939049	פרסטוויק	GB	Prestwick
+1021395	פיטרבורו	US	Peterborough
+2005247	פאייט	US	Fayette
+2545812	פלטהאם	GB	Feltham
+637175	פלסצק	RU	Plesetsk
+1542741	פלמארס	BR	Palmares
+667020	פטנבאך	AT	Pettenbach
+569938	פראשקה	PL	Praszka
+1397011	פארנוורת'	GB	Farnworth
+922329	פיסה	GR	Pisa
+175909	פיטספורד	US	Pittsford
+1020874	פז'שטיצה	CZ	Přeštice
+851021	פנקוטה	RO	Pâncota
+2056505	פונטה ודרה ביץ'	US	Ponte Vedra Beach
+745657	פהרדיארמט	HU	Fehérgyarmat
+985528	פשיסחה	PL	Przysucha
+840381	פלטבוש	US	Flatbush
+275904	פלמנזי	RO	Flămânzi
+2430755	פלסנטוויל	US	Pleasantville
+1076130	פילישצ'אבה	HU	Piliscsaba
+405654	פירדופ	BG	Pirdop
+1641736	פוהרליץ	CZ	Pohořelice
+39616	פידיג	PH	Piddig
+911642	פיזשאבון	HU	Füzesabony
+988612	פילהן	PL	Wieleń
+13062	פוטרונו	CL	Futrono
+707110	פורט בליס	US	Fort Bliss
+2367649	פוקרובסקויה-סטרשנבו	RU	Pokrovskoye-Streshnevo District
+985562	פאדה	TD	Fada
+1002823	פומבוני	KM	Fomboni
+1009290	פודסי	GB	Pudsey
+2104746	פורט ג'פרסון	US	Port Jefferson
+2054961	פרטילה	SE	Partille
+602739	פורט קרסון	US	Fort Carson
+1022943	פוטסדאם	US	Potsdam
+162782	פורט אנטוניו	JM	Port Antonio
+430494	פַרימָאן	IR	Fariman
+1280603	פיבניצ'נה	PL	Piwniczna-Zdrój
+2453742	פינר	GB	Pinner
+263005	פנטה מקאסאר	TL	Pante Macassar
+923541	פוארטו דסאדו	AR	Puerto Deseado
+29102	פידיגאן	PH	Pidigan
+3569718	פלסבורג	US	Fallsburg
+2737048	פארמינגדייל	US	Farmingdale
+1369892	פיט מדוז	CA	Pitt Meadows
+789794	פרס בלצן	MT	Balzan
+964399	פורט ליאונרד ווד	US	Fort Leonard Wood
+3461541	פרדוניה	US	Fredonia
+537692	פילטון	GB	Filton
+1796191	פרידריקסוורק	DK	Frederiksværk
+2046587	פייקנהם	AU	Pakenham
+1438754	פורט סטיוארט	US	Fort Stewart
+368429	פלשז'ולצה	HU	Felsőzsolca
+955668	פוארטו סן חוליאן	AR	Puerto San Julián
+1017247	פודבוז'ני	CZ	Podbořany
+1003559	פרסטוויץ'	GB	Prestwich
+4166604	פארסכור	EG	Faraskur
+2569221	פורמבי	GB	Formby
+276128	פראסין	RO	Frasin
+1077969	פריהולד	US	Freehold Township
+51598	פוניטאקי	CL	Punitaqui
+1962831	פרוספקט ורנדסקוגו	RU	Prospekt Vernadskogo District
+1323063	פיירפורט	US	Fairport
+1932982	פיינסבורו	US	Plainsboro
+664156	פאסו דה לוס טורוס	UY	Paso de los Toros
+2049147	פאנאוטי	NP	Panauti
+2690524	פקהאם	GB	Peckham
+2000499	פופוקיאה	US	Pūpūkea
+1019429	פודור	SN	Podor
+666831	פלין פלון	CA	Flin Flon
+1021638	פורט מתהורין	MU	Port Mathurin
+1005428	פרזמקוב	PL	Przemków
+597843	פאראנה	GN	Faranah
+2571410	פיחיחיאפן	MX	Pijijiapan
+1935259	פיסהייבן	GB	Peacehaven
+1303800	פורשגה, שוודיה	SE	Forshaga
+1786145	פורט גלאזגו	GB	Port Glasgow
+1010531	פורס	GB	Forres
+324880	פרושוביצה	PL	Proszowice
+1395079	פמאייה	AR	Famaillá
+2079502	פיטרלי	GB	Peterlee
+1478888	פריסטאדן	SE	Färjestaden
+2464851	פרודשם	GB	Frodsham
+1976655	פרסקוט	GB	Prescot
+1087169	פורט דיקס	US	Fort Dix
+580140	פתצ'וג	US	Patchogue
+589347	פוזיליפו	IT	Posillipo
+997079	פג'וורנק	HU	Fegyvernek
+1011428	פיניקויק	GB	Penicuik
+988522	פריבולנויה	RU	Privolnoye
+1656032	פורסט גייט	GB	Forest Gate
+1471709	פריאס	AR	Frías, Santiago del Estero
+1186235	פאטי	HU	Páty
+946533	פלאמסטיד	GB	Plumstead
+1270755	פאונד רידג'	US	Pound Ridge
+7205889	פלימפטון	GB	Plympton
+3452762	פלהם מאנור	US	Pelham Manor
+170254	פרו	US	Peru	ניו יורק
+81562	פיקו טרונקדו	AR	Pico Truncado
+3451609	פיירפילד	US	Fairfield	מיין
+1375761	פורט בלוור	US	Fort Belvoir
+2031369	פירנה	AR	Pirané
+663599	פרינגדון	GB	Faringdon
+1424548	פרימלי	GB	Frimley
+256494	פאקו	PH	Paco
+748243	פקנוק	US	Pequannock
+1439847	פומבאן	CM	Foumban
+2092533	פידבולוצ'יסק	UA	Pidvolochysk
+2370892	פונס	AR	Funes
+18632	פוינטון	GB	Poynton
+2587941	פרפ	TM	Farap
+153518	פרספלד	NL	Varsseveld
+1747381	פוליקסטרו	GR	Polykastro
+1736327	פרסטורפ	SE	Perstorp
+1020309	פקסן	LA	Pakxan
+1238552	פורטצ'סטר	GB	Portchester
+2061265	פריטו מורנו	AR	Perito Moreno
+1234233	פורדינגברידג'	GB	Fordingbridge
+2407244	פלייסטו	GB	Plaistow
+2030641	פונטרדאו	GB	Pontardawe
+3709168	פטרסון	US	Patterson	ניו יורק
+1017376	פופונדטה	PG	Popondetta
+2602993	פרהינסקה	UA	Perehinske
+2530831	פוארטו ריקו	AR	Puerto Rico
+122566	פינשבארי פארק	GB	Finsbury Park
+579610	פילותיי	GR	Filothei
+1918003	פמברי	GB	Pembury
+3708790	פאטנם ואלי	US	Putnam Valley
+24012745	פואנלברדה	ES	Fuenlabrada
+3708701	פומפיי	US	Pompey
+3709170	פנדלטון	US	Pendleton
+525730	פרי	US	Perry	ניו יורק
+1743985	פיס ריבר	CA	Peace River
+5466574	פוטסקריי	AU	Footscray
+984079	פלוטן	NL	Vleuten
+6080540	פלז'ר פוינט	US	Pleasure Point
+3397684	פונטרדולאיס	GB	Pontarddulais
+5445148	פרנטרי גלי	AU	Ferntree Gully
+1973731	פונינקה	UA	Poninka
+5430219	פיירפילד	AU	Fairfield	ניו סאות' ויילס
+1383404	פאיד	EG	Fayed
+2659496	פלשצ'ניצי	BY	Plieščanicy
+83294	פריווייל	GB	Perivale
+2428909	פרשווטר	GB	Freshwater
+5062158	פולווד	GB	Fulwood
+123229	פארנבורו	GB	Farnborough	אנגליה
+9264038	פרידק	CZ	Frýdek	מוראביה-שלזיה
+48741061	פאלם טרי	US	Palm Tree
+7264669	פרס	AR	Pérez
+4819	פרילאדוז'סקי	RU	Priladozhsky
+1249698	פנדינו	IT	Pendino
+4361999	פצ'נגי	UA	Pechenihy
+7127972	פאלם ביץ'	AU	Palm Beach
+2472092	פרקלטון	GB	Freckleton
+4375705	פויארקובו	RU	Poyarkovo
+3899034	פנדלברי	GB	Pendlebury
+2916104	פירמונט	AU	Pyrmont
+824473	פנסהרסט	AU	Penshurst
+642275	פרצ'ס	US	Purchase
+2081189	פצ'ניז'ין	UA	Pechenizhyn
+3305306	פריז	CA	Paris
+2918803	פוטס פוינט	AU	Potts Point
+6271175	פנצ'בול	AU	Punchbowl
+1006101	פוינילה דה סוב מונטה	RO	Poienile de sub Munte
+5503096	פרשווטר	AU	Freshwater
+1623026	פורט מלבורן	AU	Port Melbourne
+2089640	פורינגלנד	GB	Poringland
+3073288	פלמיניו	IT	Flaminio
+7261605	פורטון	GB	Purton
+149662	פרירן ברנט	GB	Friern Barnet
+4364540	פלאסטונובסקאיה	RU	Plastunovskaya
+24011934	פוארטו ריאל	ES	Puerto Real
+8273446	פיקהרסט	AU	Peakhurst
+30025769	פוליניו	IT	Foligno
+24013882	פוארטו דל רוסריו	ES	Puerto del Rosario
+7263111	פימבל	AU	Pymble
+1008934	פלמה נובה	ES	Palma Nova
+5455716	פיטצרוי נורת'	AU	Fitzroy North
+1424946	פייב דוק	AU	Five Dock
+5430288	פיירפילד הייטס	AU	Fairfield Heights
+7242057	פרסונס	AU	Prestons
+2920346	פארק וימבלדון	GB	Wimbledon Park
+2292222	פארסונס גרין	GB	Parsons Green
+5430228	פיירפילד	AU	Fairfield	ויקטוריה
+7165336	פנטריץ'	GB	Pentyrch
+5502737	פרנצ'ס פורסט	AU	Frenchs Forest
+5469295	פורסטוויל	AU	Forestville
+516010	פיקטון	AU	Picton
+6270744	פננט הילס	AU	Pennant Hills
+16898352	פשקאן	RO	Pașcani
+5430549	פיירלייט	AU	Fairlight
+16898545	פלטיצ'ן	RO	Fălticeni
+7138722	פארקסטון	GB	Parkstone
+15273086	פרז'מר	RO	Prejmer
+5430277	פיירפילד איסט	AU	Fairfield East
+7205460	פלומפון	AU	Plumpton
+7130032	פנניה	AU	Panania
+965020	פטרשהם	AU	Petersham
+484865	פורט פרי	CA	Port Perry
+5430412	פיירפילד וסט	AU	Fairfield West
+3437291	פנדל היל	AU	Pendle Hill
+19827003	פני	RU	Peny
+5447970	פיגטרי	AU	Figtree
+24013376	פרגה	ES	Fraga
+7195076	פיין ברוק	US	Pine Brook
+7190982	פיקניק פוינט	AU	Picnic Point
+23982870	פולנסה	ES	Pollença
+14935516	פארק מאונט וורן	AU	Mount Warren Park
+7162048	פמולווי	AU	Pemulwuy
+141455539	פרנסיסקו פלביסיני	NI	Francisco Palavicini

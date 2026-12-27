@@ -1,0 +1,1439 @@
+60	Нью-Йорк	US	New York City		город нью иорк
+60	Нью-Йорк	US	New York City		город большого яблока
+8646	Гонконг	CN	Hong Kong
+1757	Хельсинки	FI	Helsinki		гельсингфорс
+1757	Хельсинки	FI	Helsinki		гельсинки
+656	Санкт-Петербург	RU	Saint Petersburg		город на неве
+656	Санкт-Петербург	RU	Saint Petersburg		град петров
+9248	Баку	AZ	Baku		город ветров
+1492	Барселона	ES	Barcelona		город барселона
+5838	Кабул	AF	Kabul		гаофу
+1055	Гамбург	DE	Hamburg
+1563	Гавана	CU	Havana
+1410	Гибралтар	GB	Gibraltar
+16572	Гуанчжоу	CN	Guangzhou
+18094	Гонолулу	US	Honolulu
+9022	Гвадалахара	MX	Guadalajara
+36600	Гаага	NL	The Hague
+1449	Генуя	IT	Genoa
+36036	Львов	UA	Lviv		город льва
+4093	Глазго	GB	Glasgow
+1715	Ганновер	DE	Hanover
+1715	Ганновер	DE	Hanover		ганновер город
+1792	Гданьск	PL	Gdańsk
+47492	Газа		Gaza City
+1842	Люксембург	LU	Luxembourg		город люксембург
+25287	Гётеборг	SE	Gothenburg
+25287	Гётеборг	SE	Gothenburg		готебург
+35493	Алма-Ата	KZ	Almaty		гурбан алматы
+1555	Гватемала	GT	Guatemala City
+1555	Гватемала	GT	Guatemala City		гватемала город
+3919	Габороне	BW	Gaborone
+3919	Габороне	BW	Gaborone		габеронес
+13298	Грац	AT	Graz
+891	Нижний Новгород	RU	Nizhny Novgorod		горькии
+1296	Гент	BE	Ghent
+894	Самара	RU	Samara		г самара
+911	Уфа	RU	Ufa		город трех шурупов
+2966	Гейдельберг	DE	Heidelberg
+1289	Гренобль	FR	Grenoble
+226	Нуук	GL	Nuuk		готхоб
+226	Нуук	GL	Nuuk		годтааб
+226	Нуук	GL	Nuuk		годтхааб
+81788	Эль-Гиза	EG	Giza		гиза
+93338	Газиантеп	TR	Gaziantep
+43509	Гуаякиль	EC	Guayaquil
+5196	Грозный	RU	Grozny
+2423	Ярославль	RU	Yaroslavl		городскои округ город ярославль
+25280	Гаррисберг	US	Harrisburg	Пенсильвания
+25280	Гаррисберг	US	Harrisburg	Пенсильвания	гаррисбург
+5972	Медан	ID	Medan		город медан
+20927	Тэгу	KR	Daegu		город прямого подчинения тэгу
+42810	Гавр	FR	Le Havre
+2814	Галле	DE	Halle
+2814	Галле	DE	Halle		галле на зале
+2814	Галле	DE	Halle		галле саксония анхальт
+3033	Гёттинген	DE	Göttingen
+156732	Херсон	UA	Kherson		г херсон
+5582862	Куско	PE	Cusco		город куско
+749	Гронинген	NL	Groningen
+45313	Герат	AF	Herat
+2765	Гельзенкирхен	DE	Gelsenkirchen
+192271	Гуйян	CN	Guiyang
+83189	Гояния	BR	Goiânia
+199605	Гувахати	IN	Guwahati
+199605	Гувахати	IN	Guwahati		гаухати
+385	Гдыня	PL	Gdynia
+41572	Николаев	UA	Mykolaiv	Николаевская область	город корабелов
+181376	Гродно	BY	Hrodna
+181376	Гродно	BY	Hrodna		гродна
+131290	Гянджа	AZ	Ganja
+131290	Гянджа	AZ	Ganja		ганджа
+2678	Гомель	BY	Gomel
+83324	Сибиу	RO	Sibiu		германштадт
+133116	Гамильтон	CA	Hamilton
+133116	Гамильтон	CA	Hamilton		гамильтон онтарио
+125434	Гцгебеха	ZA	Gqeberha
+158467	Гвалиор	IN	Gwalior
+158467	Гвалиор	IN	Gwalior		гвалияр
+140075	Голд-Кост	AU	Gold Coast
+160544	Ираклион	GR	Heraklion	Крит	гераклион
+189633	Гуйлинь	CN	Guilin
+93358	Орадя	RO	Oradea		гроссвардеин
+199500	Гюмри	AM	Gyumri
+199500	Гюмри	AM	Gyumri		гюмрь
+199500	Гюмри	AM	Gyumri		гумры
+152491	Герцлия		Herzliya
+173690	Гирокастра	AL	Gjirokastër
+173690	Гирокастра	AL	Gjirokastër		гирокастер
+167551	Гитега	BI	Gitega
+39971	Джела	IT	Gela		гела
+134703	Кахраманмараш	TR	Kahramanmaraş		германикия
+186141	Гангток	IN	Gangtok
+207098	Газиабад	IN	Ghaziabad
+131233	Южная Тарава	KI	South Tarawa		городскои совет теинаинано
+128147	Кингстон-апон-Халл	GB	Kingston upon Hull		гулль
+128147	Кингстон-апон-Халл	GB	Kingston upon Hull		гулл
+3750	Гера	DE	Gera
+129610	Голуэй	IE	Galway
+129610	Голуэй	IE	Galway		голвэи
+11910	Гандинагар	IN	Gandhinagar
+184587	Гранд-Рапидс	US	Grand Rapids	Мичиган
+184587	Гранд-Рапидс	US	Grand Rapids	Мичиган	гранд рэпидс
+184587	Гранд-Рапидс	US	Grand Rapids	Мичиган	грэнд рэпидс
+170996	Галац	RO	Galați
+170497	Глостер	GB	Gloucester
+170497	Глостер	GB	Gloucester		глочестер
+178405	Лариса	GR	Larissa		город ларисса
+485716	Глендейл	US	Glendale	Калифорния
+485716	Глендейл	US	Glendale	Калифорния	глендеил калифорния
+49238	Гринсборо	US	Greensboro	Северная Каролина
+486913	Атырау	KZ	Atyrau		гурьев
+51682	Глендейл	US	Glendale	Аризона
+45798	Гифу	JP	Gifu
+105084	Гливице	PL	Gliwice
+105084	Гливице	PL	Gliwice		глеивице
+105084	Гливице	PL	Gliwice		глеивиц
+105084	Гливице	PL	Gliwice		гляивиц
+170457	Айдын	TR	Aydın		гузелхисар
+243322	Гуджранвала	PK	Gujranwala
+173731	Газни	AF	Ghazni
+173731	Газни	AF	Ghazni		газна
+19583	Гори	GE	Gori
+92277	Гирин	CN	Jilin City
+184409	Гуарульюс	BR	Guarulhos
+188155	Горган	IR	Gorgan
+26521	Хальмстад	SE	Halmstad		гальмстад
+204381	Гома	CD	Goma
+200028	Гамильтон	NZ	Hamilton
+41970	Пятигорск	RU	Pyatigorsk		горячие воды
+5832	Аксум	ET	Axum		город аксум
+47430	Грин-Бей	US	Green Bay
+6596	Гориция	IT	Gorizia
+3120966	Гунтур	IN	Guntur
+152413	Гиватаим		Givatayim
+251329	Гая	IN	Gaya
+62337	Ванадзор	AM	Vanadzor		гараклиса
+62337	Ванадзор	AM	Vanadzor		гараклис
+33345	Евпатория		Yevpatoriya		гезлев
+238508	Гургаон	IN	Gurgaon
+3802	Ханау	DE	Hanau		ганау
+184116	Гэри	US	Gary
+4098	Грайфсвальд	DE	Greifswald
+51432	Гнезно	PL	Gniezno
+4077	Гёрлиц	DE	Görlitz
+363166	Ганьчжоу	CN	Ganzhou
+185156	Гуантанамо	CU	Guantánamo
+180139	Градец-Кралове	CZ	Hradec Králové
+104731	Гожув-Велькопольски	PL	Gorzów Wielkopolski
+157260	Горловка	UA	Horlivka
+6025	Горно-Алтайск	RU	Gorno-Altaysk
+15758	Анапа	RU	Anapa		горгиппия
+141844	Гатино	CA	Gatineau
+3896	Гослар	DE	Goslar
+487999	Гейнсвилл	US	Gainesville	Флорида
+44811	Гагра	GE	Gagra
+44811	Гагра	GE	Gagra		гагры
+5584396	Горакхпур	IN	Gorakhpur
+49274	Гарленд	US	Garland
+7436	Гатчина	RU	Gatchina
+206116	Гебзе	TR	Gebze
+201095	Гиресун	TR	Giresun
+3874	Гисен	DE	Giessen
+135744	Галвестон	US	Galveston
+218861	Гондэр	ET	Gondar
+61306	Гуанахуато	MX	Guanajuato
+193190	Фамагуста	CY	Famagusta		газимагуса
+127043	Гармиш-Партенкирхен	DE	Garmisch-Partenkirchen
+30985	Гамильтон	BM	Hamilton
+6986	Гота	DE	Gotha
+319366	Галле	LK	Galle
+51684	Гилберт	US	Gilbert
+51694	Гранд-Прейри	US	Grand Prairie
+157915	Гаруа	CM	Garoua
+3771	Гютерсло	DE	Gütersloh
+50054	Гарден-Гров	US	Garden Grove
+571808	Гуйган	CN	Guigang
+152641	Гиват-Шмуэль		Giv'at Shmuel
+29245	Гастингс	GB	Hastings
+34144	Гранд-Форкс	US	Grand Forks
+490587	Галфпорт	US	Gulfport	Миссисипи
+101825	городской округ Великие Луки	RU	Velikiye Luki
+15775	Геленджик	RU	Gelendzhik
+180131	Габрово	BG	Gabrovo
+63912	Гларус	CH	Glarus
+4072	Гёппинген	DE	Göppingen
+179385	Гринвич	GB	Greenwich
+3038	Гельголанд	DE	Heligoland
+216372	Гейтсхед	GB	Gateshead
+938835	Гуадалупе	MX	Guadalupe	Нуэво-Леон
+123511	Грудзёндз	PL	Grudziądz
+66013	Глогув	PL	Głogów
+2460416	Газипур	BD	Gazipur
+271374	Гуаружа	BR	Guarujá
+609024	Гилгит	PK	Gilgit
+192904	Гавиржов	CZ	Havířov
+427367	Гуанъань	CN	Guang'an
+426237	Гуанъюань	CN	Guangyuan
+94274	Грили	US	Greeley
+504114	Гуэлф	CA	Guelph
+134433	Глазов	RU	Glazov
+466190	Грейт-Фолс	US	Great Falls	Монтана
+574192	Гринвилл	US	Greenville	Южная Каролина
+921505	Гедера		Gedera
+430449	Гмунден	AT	Gmunden
+214303	Гюмюшхане	TR	Gümüşhane
+213465	Гилфорд	GB	Guildford
+167744	Грыфице	PL	Gryfice
+989903	Гранд-Джанкшен	US	Grand Junction
+134693	Гудермес	RU	Gudermes
+594275	Генерал-Сантос	PH	General Santos
+3973	Гревенброх	DE	Grevenbroich
+826561	Галифакс	GB	Halifax
+14525	Горонтало	ID	Gorontalo
+81844	Грешем	US	Gresham
+2369607	Гиват-Зеев		Giv'at Ze'ev
+16147	Гюстров	DE	Güstrow
+3905	Гладбек	DE	Gladbeck
+319735	Горис	AM	Goris
+186142	Гардабайр	IS	Garðabær
+42234	городской округ Бузулук	RU	Buzuluk
+462218	Говернадор-Валадарис	BR	Governador Valadares
+34112	Густавия	FR	Gustavia
+461826	Гранд-Айленд	US	Grand Island	Небраска
+864827	Глухов	UA	Hlukhiv
+104703	городское поселение Белебей	RU	Belebey
+217831	Гринок	GB	Greenock
+134735	Гусь-Хрустальный	RU	Gus-Khrustalny
+489685	Гюнцбург	DE	Günzburg
+79950	Гувер	US	Hoover
+929062	Гуджрат	PK	Gujrat
+852673	Гамильтон	US	Hamilton	Огайо
+399316	Гверу	ZW	Gweru
+216907	Гелиболу	TR	Gelibolu
+837097	Гилрой	US	Gilroy
+14813	Гифхорн	DE	Gifhorn
+581379	Гулу	UG	Gulu City
+81220	Гус	NL	Goes
+157058	Гостивар	MK	Gostivar
+10780	Гримма	DE	Grimma
+604625	Гуюань	CN	Guyuan
+4181	Гуммерсбах	DE	Gummersbach
+39565	Гавар	AM	Gavar
+694822	Граватаи	BR	Gravataí
+622841	Гардая	DZ	Ghardaia
+335708	Город им. 6 Октября	EG	6th of October City
+752719	Гейтерсберг	US	Gaithersburg
+79457	Гудиер	US	Goodyear
+311199	Гедареф	SD	Al Qadarif
+842806	Гулимин	MA	Guelmim
+846409	Гардина	US	Gardena
+761130	Геническ	UA	Henichesk
+157458	городское поселение Лениногорск	RU	Leninogorsk
+134679	Губкин	RU	Gubkin
+582922	Гран-Басам	CI	Grand-Bassam
+333559	Гранвиль	FR	Granville
+1989904	Гринвилл	US	Greenville	Северная Каролина
+580533	Гвадар	PK	Gwadar
+1975291	Гомбеде-Кавус	IR	Gonbad-e Kavus
+5663	Гусев	RU	Gusev
+609649	Гулистан	UZ	Guliston
+79389	Гадсден	US	Gadsden
+49202	Гринуич	US	Greenwich
+179406	Гримсби	GB	Grimsby
+494733	Гельнхаузен	DE	Gelnhausen
+943775	Гастония	US	Gastonia
+851041	Глендора	US	Glendora
+651051	Гейнсвилл	US	Gainesville	Джорджия
+502264	Гуменне	SK	Humenné
+242593	Гудаута	GE	Gudauta
+165380	Ганн. Мюнден	DE	Hann. Münden
+924849	Ган-Явне		Gan-Yavne
+739808	Гнилане	XK	Gjilan
+319276	Госпич	HR	Gospić
+1209135	Гаочжоу	CN	Gaozhou
+852550	Гонаив	HT	Gonaïves
+134699	Гуково	RU	Gukovo
+963782	Гуйпин	CN	Guiping
+1775128	Гомес-Паласио	MX	Gómez Palacio
+983543	Голден	US	Golden
+196678	городской округ Торжок	RU	Torzhok
+600405	Гусау	NG	Gusau
+609871	Гельма	DZ	Guelma
+782574	Гейлсберг	US	Galesburg
+326354	Гуарапуава	BR	Guarapuava
+988112	Гринвилл	US	Greenville	Миссисипи
+14898	Гермеринг	DE	Germering
+134318	Гагарин	RU	Gagarin
+867102	Гарьян	LY	Gharyan
+209988	Гёдёллё	HU	Gödöllő
+105413	Георгиевск	RU	Georgiyevsk
+4001	Гарбсен	DE	Garbsen
+858250	Голмуд	CN	Golmud
+11331	Гефельсберг	DE	Gevelsberg
+143405	Грантс-Пасс	US	Grants Pass
+591598	Гомбе	NG	Gombe
+14917	Гревен	DE	Greven
+268638	Гадяч	UA	Hadiach
+733005	Гуанаре	VE	Guanare
+27162	Гёльджюк	TR	Gölcük
+496702	Госёгавара	JP	Goshogawara
+20071	Глаухау	DE	Glauchau
+694930	Гамагори	JP	Gamagōri-shi
+490883	Ганганагар	IN	Sri Ganganagar
+47585	Гарда	IT	Garda
+845717	Гарисса	KE	Garissa
+647982	Губа	AZ	Guba
+976490	Гринвилл	US	Greenville	Техас
+954596	Гавличкув-Брод	CZ	Havlíčkův Brod
+4131	Гамильтон	GB	Hamilton
+927455	Гленвуд-Спрингс	US	Glenwood Springs
+592065	Гинован	JP	Ginowan
+502710	Грайц	DE	Greiz
+694550	Геттисберг	US	Gettysburg
+766974	Годс	IR	Qods
+494747	Губен	DE	Guben
+16006	Гох	DE	Goch
+1778812	Гошен	US	Goshen	Индиана
+264620	Гархинг-бай-Мюнхен	DE	Garching bei München
+830631	Гисеньи	RW	Gisenyi
+135427	городской округ Донской	RU	Donskoy
+5668	Гвардейск	RU	Gvardeysk
+233467	Гисборн	NZ	Gisborne
+244236	Габала	AZ	Qabala
+49156	Глостер	US	Gloucester	Массачусетс
+16024	Гельдерн	DE	Geldern
+8714	Гросенхайн	DE	Großenhain
+134506	Городец	RU	Gorodets
+522115	Гадаг-Бетигери	IN	Gadag-Betageri
+642900	Гранд-Прери	CA	Grande Prairie
+68248	Гренхен	CH	Grenchen
+237253	Грейт-Ярмут	GB	Great Yarmouth
+80836	Гайслинген-ан-дер-Штайге	DE	Geislingen an der Steige
+983840	Голита	US	Goleta
+18592055	Ганьоа	CI	Gagnoa
+1261045	Гаджар		Ghajar
+735175	Готемба	JP	Gotemba
+2537446	Гарчак	IR	Qarchak
+134663	Грязи	RU	Gryazi
+1708114	Годхра	IN	Godhra
+658437	Гёкчеада	TR	Imbros	Чанаккале
+6924	Гронау	DE	Gronau	Северный Рейн-Вестфалия
+357038	Гостомель	UA	Hostomel
+1707857	Гондия	IN	Gondia
+22629	Гермерсхайм	DE	Germersheim
+464454	Гел	BE	Geel
+1359997	Гунъи	CN	Gongyi
+134732	Гусиноозёрск	RU	Gusinoozyorsk
+905157	Гуаратингета	BR	Guaratinguetá
+267439	Гуарапари	BR	Guarapari
+185216	Грейпвайн	US	Grapevine
+467632	Гардез	AF	Gardez
+504780	Геретсрид	DE	Geretsried
+377277	Глюкштадт	DE	Glückstadt
+842011	Гандлова	SK	Handlová
+1207108	Гунчжулин	CN	Gongzhuling
+494790	Гестахт	DE	Geesthacht
+1856565	Городской округ Бухта Нельсона Манделы	ZA	Nelson Mandela Bay Metropolitan Municipality
+205050	Гайленкирхен	DE	Geilenkirchen
+504058	Горажде	BA	Goražde
+321778	Годонин	CZ	Hodonín
+1006321	Гхазипур	IN	Ghazipur
+503640	Гунценхаузен	DE	Gunzenhausen
+134396	Гдов	RU	Gdov
+936263	Госпорт	GB	Gosport
+134531	Горячий Ключ	RU	Goryachy Klyuch
+998227	Горишние Плавни	UA	Horishni Plavni
+577981	Галлап	US	Gallup
+574553	Гайсин	UA	Haisyn
+61843	Герлинген	DE	Gerlingen
+367400	Голдсборо	US	Goldsboro
+2629477	Голестан	IR	Golestan
+1778780	Гринвуд	US	Greenwood	Индиана
+857243	Гудзё	JP	Gujō-shi
+134707	Гурьевск	RU	Guryevsk	Калининградская область
+1012372	Гриффин	US	Griffin
+547710	Гинген-на-Бренце	DE	Giengen an der Brenz
+676689	Грейвзенд	GB	Gravesend
+771575	Гараньюнс	BR	Garanhuns
+146450	Галич	UA	Halych
+749187	Гирга	EG	Girga
+492374	Гарделеген	DE	Gardelegen
+504451	Гаггенау	DE	Gaggenau
+157061	Гевгелия	MK	Gevgelija
+11102	Гезеке	DE	Geseke
+134528	Гороховец	RU	Gorokhovets
+922959	Глифада	GR	Glyfada
+1015618	Гызыларбат	TM	Gyzylarbat
+841356	Гижицко	PL	Giżycko
+983784	Гарден-Сити	US	Garden City	Канзас
+852697	Грасия	ES	Gràcia
+616236	Гринфилд	US	Greenfield	Индиана
+176907	Гранит-Сити	US	Granite City
+134371	Гай	RU	Gai
+159230	городской округ Моршанск	RU	Morshansk
+2464943	Галлатин	US	Gallatin
+834337	Грасс-Валли	US	Grass Valley
+511935	Гаррисонберг	US	Harrisonburg
+5967	Гунунгситоли	ID	Gunungsitoli
+16078	Георгсмариенхютте	DE	Georgsmarienhütte
+460767	Галанта	SK	Galanta
+590713	Гров-Сити	US	Grove City
+1829193	Гарднер	US	Gardner
+755877	Гринбелт	US	Greenbelt
+846683	Грантем	GB	Grantham
+115998	Горна-Оряховица	BG	Gorna Oryahovitsa
+222762	Ганнисон	US	Gunnison
+979889	Гейнсвилл	US	Gainesville	Техас
+210891	Гластонбери	GB	Glastonbury
+1006668	Глен-Ков	US	Glen Cove
+986376	Гринвуд	US	Greenwood	Миссисипи
+520119	Гернсбах	DE	Gernsbach
+1086053	Гарфилд	US	Garfield
+983538	Грин-Ривер	US	Green River
+134670	Губаха	RU	Gubakha
+284317	Гентин	DE	Genthin
+1626	Гамбург-Митте	DE	Hamburg-Mitte
+985262	Голт	US	Galt
+753752	Гемлик	TR	Gemlik
+1961298	Гуадалупе	MX	Guadalupe	Сакатекас
+64004	Гриндельвальд	CH	Grindelwald
+569685	Грисхайм	DE	Griesheim
+909146	Годалминг	GB	Godalming
+134375	Галич	RU	Galich
+860659	Гёда	JP	Gyōda-shi
+1530924	Гринфилд	US	Greenfield	Массачусетс
+985543	Гренада	US	Grenada
+249480	Гераклеополь	EG	Herakleopolis Magna
+502767	Герстхофен	DE	Gersthofen
+134446	Голицыно	RU	Golitsyno
+336330	Гаррисон	US	Harrison	Нью-Джерси
+990948	Гринэйкрс	US	Greenacres
+980595	Гейтсвилл	US	Gatesville
+930449	Городок	UA	Horodok	Львовская область
+2234599	Голубовка	UA	Holubivka
+1020643	Гёльбаши	TR	Gölbaşı	Анкара
+1006116	Гемена	CD	Gemena
+134315	Гаврилов-Ям	RU	Gavrilov-Yam
+62606729	Гиват-Харсина		Givat Harsina
+516474	Грос-Умштадт	DE	Groß-Umstadt
+579832	Гоалпара	IN	Goalpara
+134686	Губкинский	RU	Gubkinsky
+102659	городской округ Белокуриха	RU	Belokurikha
+1379621	Гленс-Фолс	US	Glens Falls
+1065459	Грейт-Бенд	US	Great Bend
+499532	Герардсберген	BE	Geraardsbergen
+1537768	Гус-Крик	US	Goose Creek
+16969	Гулькевичи	RU	Gulkevichi
+494617	Глюксбург	DE	Glücksburg
+943351	Гленротес	GB	Glenrothes
+202132	Гиридих	IN	Giridih
+244347	Горе	SN	Gorée
+79823	Глоб	US	Globe
+765552	Гонзалес	US	Gonzales	Техас
+1189982	Годой-Крус	AR	Godoy Cruz
+947521	Горлице	PL	Gorlice
+141881	Гранби	CA	Granby
+329597	Голенюв	PL	Goleniów
+157395	городской округ Лангепас	RU	Langepas
+819639	Геро	JP	Gero
+1924937	Гаханна	US	Gahanna
+647464	Грир	US	Greer
+251689	Грос-Герау	DE	Groß-Gerau
+505495	Генгенбах	DE	Gengenbach
+958781	Гранд-Рапидс	US	Grand Rapids	Миннесота
+180731	Градишка	BA	Gradiška
+80314	Гаррисон	US	Harrison	Арканзас
+1531184	Гленвью	US	Glenview
+795092	Гермсар	IR	Garmsar
+923474	Гранбери	US	Granbury
+605235	Гоулберн	AU	Goulburn
+698573	Гётцис	AT	Götzis
+236673	Гали	GE	Gali
+81811	Гайльдорф	DE	Gaildorf
+49662	Гамприн	LI	Gamprin
+182877	Гринфилд	US	Greenfield	Висконсин
+968179	Гладстон	US	Gladstone	Миссури
+328795	Гийе	FR	Guilers
+868848	Голден-Валли	US	Golden Valley
+259272	Гаргждай	LT	Gargždai
+1822209	Гёйчай	AZ	Goychay
+833866	Гбадолите	CD	Gbadolite
+844779	Газипаша	TR	Gazipaşa
+3345331	Газипур-Садар	BD	Gazipur Sadar Upazila
+69300	Глан	CH	Gland
+52585	Гуалегуайчу	AR	Gualeguaychú
+141903	Гаспе	CA	Gaspé
+509648	Гундельфинген-на-Дунае	DE	Gundelfingen an der Donau
+762656	Гамбела	ET	Gambela
+734974	Гринсберг	US	Greensburg	Пенсильвания
+858364	Госэн	JP	Gosen
+777577	Гатри	US	Guthrie
+924078	Гродзиск-Мазовецкий	PL	Grodzisk Mazowiecki
+10385027	Гротон	US	Groton	Коннектикут
+655771	Гиссар	TJ	Hisor
+505332	Гемюнден-на-Майне	DE	Gemünden am Main
+754773	Глоговец	SK	Hlohovec
+740687	Гекеду	GN	Guéckédougou
+209393	Гат	LY	Ghat
+504246	Гроссостайм	DE	Großostheim
+158257	Глучин	CZ	Hlučín
+1003256	Гринвуд-Виллидж	US	Greenwood Village
+853677	Гранд-Террас	US	Grand Terrace
+216982	Гревена	GR	Grevena
+336204	Граево	PL	Grajewo
+1920861	Гаймон	US	Guymon
+705699	Гладстон	AU	Gladstone
+2890575	Гева-Биньямин		Geva Binyamin
+763080	Гринвилл	US	Greenville	Огайо
+996478	Гуаренас	VE	Guarenas
+457141	Гоце-Делчев	BG	Gotse Delchev
+79362	Гринвилл	US	Greenville	Алабама
+2652788	Грин	US	Green
+1778831	Гладстон	US	Gladstone	Орегон
+991532	Грейс	GB	Grays
+520251	Гринвуд	US	Greenwood	Южная Каролина
+312061	Губин	PL	Gubin
+643600	Глайсдорф	AT	Gleisdorf
+960005	Грандвью	US	Grandview
+760224	Голая Пристань	UA	Hola Prystan
+1010273	Гарни	AM	Garni
+24335	Гуадалупе	US	Guadalupe
+81736	Гросрёрсдорф	DE	Großröhrsdorf
+186441	Грыфино	PL	Gryfino
+1007032	Гарфилд-Хайтс	US	Garfield Heights
+69777	Госсау	CH	Gossau
+37149	Гштад	CH	Gstaad
+55596	Гапан	PH	Gapan
+571992	Гриммен	DE	Grimmen
+134366	Гаджиево	RU	Gadzhiyevo
+847334	Госе	JP	Gose
+472822	Гриндавик	IS	Grindavík
+200640	Гешер	DE	Gescher
+1516892	Гарден-Сити	US	Garden City	Айдахо
+2018766	Гринсберг	US	Greensburg	Индиана
+134667	Грязовец	RU	Gryazovets
+79556	Гантерсвилл	US	Guntersville
+2350125	Гудивада	IN	Gudivada
+1525029	Гингуг	PH	Gingoog
+522469	Грюнберг	DE	Grünberg
+569696	Глинде	DE	Glinde
+264464	Гуаранда	EC	Guaranda
+576252	Гаррисберг	US	Harrisburg	Иллинойс
+837170	Гура-Хуморулуй	RO	Gura Humorului
+822679	Гароуэ	SO	Garowe
+220090	Грюнвальд	DE	Grünwald
+549864	Герден	DE	Gehrden
+638306	Границе	CZ	Hranice
+201659	Гото	JP	Goto
+1762833	Глазго	US	Glasgow
+983810	Гуажара-Мирин	BR	Guajará-Mirim
+1000609	Гобабис	NA	Gobabis
+422286	Гостынь	PL	Gostyń
+514509	Гронау	DE	Gronau	Нижняя Саксония
+6696	Гласхютте	DE	Glashütte
+602571	Годзё	JP	Gojō
+2046382	Гёнен	TR	Gönen	Балыкесир
+967351	Гиринг	US	Gering
+219856	Городок	UA	Horodok	Хмельницкая область
+145715	Гусар	AZ	Qusar
+847572	Гобо	JP	Gobō-shi
+325251	Голюб-Добжинь	PL	Golub-Dobrzyń
+1015891	Габу	GW	Gabu
+2028273	Гарнер	US	Garner	Северная Каролина
+146984	Грусбек	NL	Groesbeek
+4622385	Геита	TZ	Geita
+1026987	Гуатире	VE	Guatire
+753857	Гилфорд	US	Guilford
+754724	Георгени	RO	Gheorgheni
+259579	Гензерндорф	AT	Gänserndorf
+1903250	Гриннелл	US	Grinnell
+612815	Гарачико	ES	Garachico
+80106	Гринвуд	US	Greenwood	Арканзас
+134483	Горнозаводск	RU	Gornozavodsk
+1380511	Гловерсвилл	US	Gloversville
+52829	Гродзиск-Велькопольский	PL	Grodzisk Wielkopolski
+1023649	Гафни	US	Gaffney
+155818	городской округ Октябрьск	RU	Oktyabrsk
+165285	Гуйттинен	FI	Huittinen
+195197	Гиулнган	PH	Guihulngan
+954812	Горки	BY	Horki
+583896	Гарволин	PL	Garwolin
+134651	Грайворон	RU	Grayvoron
+153183	Грейам	US	Graham	Северная Каролина
+586758	Газах	AZ	Gazakh
+252595	Графенвёр	DE	Grafenwöhr
+22956	Грюнштадт	DE	Grünstadt
+978924	Грейам	US	Graham	Техас
+862689	Гонзалес	US	Gonzales	Калифорния
+754452	Глен-Берни	US	Glen Burnie
+517353	Гревесмюлен	DE	Grevesmühlen
+1020058	Городня	UA	Horodnia
+31606	Графинг-Мюнхен	DE	Grafing
+55702	Гуагуа	PH	Guagua
+2616818	Гампаха	LK	Gampaha
+534651	Грединг	DE	Greding
+1007911	Гринкасл	US	Greencastle
+588844	Гросрешен	DE	Großräschen
+277066	Гарни	US	Gurnee
+69600	Грюйер	CH	Gruyères
+1447290	Гхорахи	NP	Ghorahi
+281079	Горем	US	Gorham
+1002631	Гринвилл	US	Greeneville	Теннесси
+134717	Гурьевск	RU	Guryevsk	Кемеровская область
+61830	Гросботтвар	DE	Großbottwar
+1018280	Гранд-Хейвен	US	Grand Haven
+748191	Гретна	US	Gretna
+545727	Грантс	US	Grants
+985291	Гбарнга	LR	Gbarnga
+1530761	Глен-Эллин	US	Glen Ellyn
+72991	Грунло	NL	Groenlo
+1025587	Графтон	AU	Grafton
+720298	Генаве	IR	Bandar Ganaveh
+955640	Гласгоу	US	Glasgow	Монтана
+134493	Горняк	RU	Gornyak
+591848	Гайворон	UA	Haivoron
+50880	Гоммерн	DE	Gommern
+2153200	Галфпорт	US	Gulfport	Флорида
+526353	Гарцгероде	DE	Harzgerode
+642031	Гардонь	HU	Gárdony
+1026062	Гурзуф		Hurzuf
+720421	Гольпайеган	IR	Golpayegan
+1250076	Годжра	PK	Gojra
+134519	Городовиковск	RU	Gorodovikovsk
+1026631	Гёйгёль	AZ	Goygol
+954871	Грейн-Валли	US	Grain Valley
+558516	Гайзенхайм	DE	Geisenheim
+1542478	Гран-Попо	BJ	Grand-Popo
+1004454	Гёле	TR	Göle
+2561339	Грасиас	HN	Gracias
+939677	Гёксун	TR	Göksun district
+653326	Голич	SK	Holíč
+22454	Гаттико	IT	Gattico
+1010960	Гардабани	GE	Gardabani
+994917	Гонсалес-Катан	AR	González Catán
+1552562	Гуакара	VE	Guacara
+155330	Гнивань	UA	Hnivan
+664293	Герасдорф-бай-Вин	AT	Gerasdorf bei Wien
+963493	Гергер	TR	Gerger
+10766	Гройч	DE	Groitzsch
+1011748	Гиг-Харбор	US	Gig Harbor
+850395	Гоцу	JP	Gōtsu-shi
+54589	Гуигуинто	PH	Guiguinto
+1496685	Газиэмир	TR	Gaziemir district
+576219	Гринвилл	US	Greenville	Иллинойс
+988944	Грин-Ков-Спрингс	US	Green Cove Springs
+279823	Гюссинг	AT	Güssing
+1017662	Гах	AZ	Qakh
+134656	Гремячинск	RU	Gremyachinsk
+2330467	Гуерсиф	MA	Guercif
+519859	Гёльбаши	TR	Gölbaşı	Адыяман
+1708042	Гумла	IN	Gumla
+10765	Гайтхайн	DE	Geithain
+605113	Госфорд	AU	Gosford
+519134	Герольцхофен	DE	Gerolzhofen
+14217100	Гриффит	AU	Griffith
+983735	Гостынин	PL	Gostynin
+577903	Галина	US	Galena
+2739389	Гелиополис	EG	Heliopolis
+55042	Гуардия-Ломбарди	IT	Guardia Lombardi
+2777945	Гивон-ха-Хадаша		Giv'on HaHadasha
+83088	Гаммертинген	DE	Gammertingen
+964431	Гаррисонвилл	US	Harrisonville
+871555	Гросэнцерсдорф	AT	Groß-Enzersdorf
+671293	Гмюнд	AT	Gmünd
+1023011	Гленпул	US	Glenpool
+79462	Гамильтон	US	Hamilton	Алабама
+867358	Гловно	PL	Głowno
+507945	Графенау	DE	Grafenau
+732349	Гиддингс	US	Giddings
+1022767	Гринберг	US	Greenburgh
+502597	Грефенберг	DE	Gräfenberg
+632097	Гзира	MT	Gżira
+373077	Грефенхайнихен	DE	Gräfenhainichen
+270297	Гуинес	CU	Güines
+3345822	Габтали	BD	Gabtali Upazila
+8710	Грёдиц	DE	Gröditz
+1004597	Геваш	TR	Gevaş district
+551378	Гладенбах	DE	Gladenbach
+1553776	Гигло	CI	Guiglo
+391461	Груец	PL	Grójec
+53803	Гюглинген	DE	Güglingen
+1011882	Гауа	BF	Gaoua
+1000740	Гул	GB	Goole
+506571	Гайзинген	DE	Geisingen
+4141095	Годагари	BD	Godagari Upazila
+28220814	Ганей-Модиин		Ganei Modi'in
+1516672	Гудинг	US	Gooding
+73570	Гелен	NL	Geleen
+55862	Гойя	AR	Goya
+4142895	Гомастапур	BD	Gomastapur Upazila
+1569527	Глендейл	US	Glendale	Висконсин
+2248743	Гейве	TR	Geyve district
+504562	Гефрес	DE	Gefrees
+753943	Гластонбери	US	Glastonbury
+1924173	Гленко	US	Glencoe	Миннесота
+982465	Гилмер	US	Gilmer
+753010	Гулбене	LV	Gulbene
+1017952	Грачаница	BA	Gračanica
+134512	Городище	RU	Gorodishche	Пензенская область
+3112862	Гоз-Бейда	TD	Goz Beïda
+625091	Гернсхайм	DE	Gernsheim
+1578769	Гуатапе	CO	Guatapé
+528700	Гаймерсхайм	DE	Gaimersheim
+602520	Гамильтон	US	Hamilton	Монтана
+4134295	Гаффаргаон	BD	Gafargaon Upazila
+148974	Горохов	UA	Horokhiv
+1516646	Грейнджвилл	US	Grangeville
+1525224	Гадвал	IN	Gadwal
+1011047	Гурджаани	GE	Gurjaani
+2709827	Гридли	US	Gridley
+4153174	Гхатайл	BD	Ghatail Upazila
+588515	Гуасаве	MX	Guasave
+1931362	Гудленд	US	Goodland
+2889845	Гиват-Йеарим		Giv'at Ye'arim
+71117	Гросширма	DE	Großschirma
+1004448	Герменджик	TR	Germencik
+83199	Гераброн	DE	Gerabronn
+61845	Грюнсфельд	DE	Grünsfeld
+507319	Гёсвайнштайн	DE	Gößweinstein
+1903406	Гарнер	US	Garner	Айова
+535267	Гайслинген	DE	Geislingen
+1027045	Гиждуван	UZ	Gijduvan
+934790	Греймут	NZ	Greymouth
+947414	Голдап	PL	Gołdap
+585627	Гранзе	DE	Gransee
+1772501	Графтон	US	Grafton
+955459	Галацион	GR	Galatsi
+746395	Гура	PL	Góra
+967324	Глендайв	US	Glendive
+950921	Гути	IN	Gutti
+755788	Гласгоу	US	Glasgow	Делавэр
+560940	Гедерн	DE	Gedern
+1533793	Годфри	US	Godfrey
+1017710	Губадлы	AZ	Gubadly
+157520	Городенка	UA	Horodenka
+693554	Гандажика	CD	Gandajika
+134306	Гаврилов Посад	RU	Gavrilov Posad
+828850	Гнуштя	SK	Hnúšťa
+2544149	Гастингс	US	Hastings
+206045	Гаспра		Gaspra
+3139514	Гонзалес	US	Gonzales	Луизиана
+6710593	Гёреме	TR	Göreme
+766896	Гая	NE	Gaya
+1417170	Горийский муниципалитет	GE	Gori Municipality
+4152506	Гурудаспур	BD	Gurudaspur Upazila
+14007	Годеверсвельд	FR	Godewaersvelde
+1708134	Гудур	IN	Gudur
+57891	Гайер	DE	Geyer
+739452	Гарден-Сити	US	Garden City	Нью-Йорк
+537997	Гундельсхайм	DE	Gundelsheim
+2004082	Гуаира	BR	Guaíra
+529937	Гросс-Пойнт-Фармс	US	Grosse Pointe Farms
+591052	Гриффит	US	Griffith
+257324	Грёдиг	AT	Grödig
+1023000	Гас-Сити	US	Gas City
+389985	Герольштайн	DE	Gerolstein
+583110	Гогуну	BJ	Gogounou
+219869	Городище	UA	Horodyshche
+558498	Гуденсберг	DE	Gudensberg
+961325	Голешов	CZ	Holešov
+962841	Гленвуд	US	Glenwood	Айова
+2375873	Грейтер-Сан-Сентер	US	Sun City Center
+256996	Грискирхен	AT	Grieskirchen
+507637	Гурон	US	Huron
+859319	Ганзи	BW	Ghanzi
+2484567	Грегорио-де-Лаферрере	AR	Gregorio de Laferrere
+503000	Гейлакс	US	Galax
+721046	Гонабад	IR	Gonabad
+999955	Голдендейл	US	Goldendale
+383912	Глоссоп	GB	Glossop
+1023310	Гюроймак	TR	Güroymak
+503133	Гольдкронах	DE	Goldkronach
+2384475	Гюрсу	TR	Gürsu district
+50891	Гербштедт	DE	Gerbstedt
+2684665	Гарретт	US	Garrett
+125604	Гэешти	RO	Găești
+57897	Грюнхайн-Байерфельд	DE	Grünhain-Beierfeld
+268791	Глобино	UA	Hlobyne
+571925	Грёнинген	DE	Gröningen
+1817096	Голден-Глейдс	US	Golden Glades
+717947	Глубчице	PL	Głubczyce
+1991013	Гринвилл	US	Greenville	Кентукки
+5617890	Гулшан	PK	Gulshan Town
+639519	Гинсхайм-Густавсбург	DE	Ginsheim-Gustavsburg
+506665	Гадебуш	DE	Gadebusch
+2916651	Гиват-Хайим		Givat Haim	Центральный округ
+1009549	Габела	AO	Gabela
+757049	Гробиня	LV	Grobiņa
+2028024	Гаррисберг	US	Harrisburg	Северная Каролина
+713314	Гуйшань	TW	Guishan District
+1000060	Гумполец	CZ	Humpolec
+209794	Гардинер	US	Gardiner
+980571	Гросбек	US	Groesbeck
+679328	Глогниц	AT	Gloggnitz
+553756	Гайзельхёринг	DE	Geiselhöring
+3776991	Гротон	US	Groton	Массачусетс
+1562063	Гюрпынар	TR	Gürpınar
+498192	Горока	PG	Goroka
+578972	Голден-Гейт	US	Golden Gate
+28464440	Гивельд	FR	Ghyvelde
+1017756	Головинский район	RU	Golovinsky District
+290634	Гереде	TR	Gerede
+954114	Глубокое	BY	Hlybokaye
+2443686	Гленвар-Хайтс	US	Glenvar Heights
+3345789	Гопалгандж-Садар	BD	Gopalganj Sadar Upazila
+27324	Гардинг	DE	Garding
+536433	Гибельштадт	DE	Giebelstadt
+71111	Герингсвальде	DE	Geringswalde
+268814	Гребёнка	UA	Hrebinka
+288082	Гейнсборо	GB	Gainsborough
+1780032	Гойоэре	BR	Goioerê
+1921314	Гёреле	TR	Görele
+593813	Герсфельд	DE	Gersfeld
+1065556	Голд-Бич	US	Gold Beach
+948369	Гран-Санти	FR	Grand-Santi
+260708	Гребенштайн	DE	Grebenstein
+3348599	Гангни	BD	Gangni Upazila
+79571	Генсвилл	US	Hanceville
+2592625	Готки	PK	Ghotki
+2613825	Гимзо		Gimzo
+2510570	Грейтер-Нортдейл	US	Northdale
+1004312	Гарлява	LT	Garliava
+1138378	Голливуд-Хиллз	US	Hollywood Hills
+533032	Гайзенхаузен	DE	Geisenhausen
+856402	Гурбаново	SK	Hurbanovo
+1497761	Гестланд	DE	Geestland
+2512996	Гардабанский муниципалитет	GE	Gardabani Municipality
+1017167	Гарбахаррей	SO	Garbahaareey
+516238	Гольдбах	DE	Goldbach
+1025664	Гитхорн	NL	Giethoorn
+950639	Григишкес	LT	Grigiškės
+13068	Гранерос	CL	Graneros
+1916460	Гранд-Марей	US	Grand Marais
+2657932	Грейнджер	US	Granger
+604258	Гёд	HU	Göd
+846431	Гринёва	SK	Hriňová
+978707	Горжовице	CZ	Hořovice
+865586	Галькайо	SO	Galkayo
+956470	Ганцевичи	BY	Hancavičy
+678425	Глухолазы	PL	Głuchołazy
+1018496	Горси	FR	Gorcy
+1011837	Густавсберг	SE	Gustavsberg
+661877	Гунтрамсдорф	AT	Guntramsdorf
+975411	Гамильтон	US	Hamilton	Техас
+570316	Гау-Альгесхайм	DE	Gau-Algesheim
+15870	Гросупле	SI	Grosuplje
+1911143	Гринфилд	US	Greenfield	Айова
+572873	Гёсниц	DE	Gößnitz
+671233	Гальнойкирхен	AT	Gallneukirchen
+1026253	Гуаярамерин	BO	Guayaramerín
+3011822	Гринвилл	US	Greenville	Мичиган
+571998	Гарц	DE	Gartz
+713319	Гуви	BE	Gouvy
+1144518	Грейт-Баррингтон	US	Great Barrington
+2248859	Гюмюшхаджыкёй	TR	Gümüşhacıköy
+1710379	Годда	IN	Godda
+982665	Глен-Роз	US	Glen Rose
+538635	Гросальмероде	DE	Großalmerode
+982494	Голиад	US	Goliad
+396566	Глина	HR	Glina
+972543	Грейт-Фолс	US	Great Falls	Виргиния
+990669	Грыбув	PL	Grybów
+1003894	Гюльнар	TR	Gülnar
+615845	Гибсонтон	US	Gibsonton
+541739	Грёмиц	DE	Grömitz
+942395	Гранд-Айленд	US	Grand Island	Нью-Йорк
+498582	Гюцков	DE	Gützkow
+79658	Гринбрир	US	Greenbrier
+842028	Гелница	SK	Gelnica
+720672	Гераш	IR	Gerash
+2010308	Грейтер-Кэрролвуд	US	Carrollwood
+1827015	Гёрдес	TR	Gördes
+552683	Гройсен	DE	Greußen
+1191972	Грамерси	US	Gramercy Park
+2482588	Гленко	US	Glencoe	Иллинойс
+1557796	Гванда	ZW	Gwanda
+536826	Грабов	DE	Grabow
+3049021	Гуджар Хан	PK	Gujar Khan
+2352148	Геранбой	AZ	Goranboy
+1005637	Гранит-Фолс	US	Granite Falls
+985642	Гура-Кальвария	PL	Góra Kalwaria
+4143340	Гопалпур	BD	Gopalpur Upazila
+1558442	Гимпи	AU	Gympie
+581591	Гангофен	DE	Gangkofen
+927541	Горжице	CZ	Hořice
+1924412	Гленвуд	US	Glenwood	Миннесота
+990215	Гёльхисар	TR	Gölhisar
+629629	Глонн	DE	Glonn
+572527	Гросшёнау	DE	Großschönau
+79254	Гринсборо	US	Greensboro	Алабама
+1025271	Гокарна	IN	Gokarna
+4134245	Гаурипур	BD	Gauripur Upazila	Маймансингх
+1433206	Глинско	CZ	Hlinsko
+954265	Городок	BY	Haradok
+704033	Градек-над-Нисоу	CZ	Hrádek nad Nisou
+67572	Гров-Хилл	US	Grove Hill
+522963	Граткорн	AT	Gratkorn
+1869357	Гросс-Пойнт	US	Grosse Pointe
+3295695	Гранд-Ледж	US	Grand Ledge
+1001750	Гранби	US	Granby
+2464131	Глейдвью	US	Gladeview
+2631365	Гузар	UZ	G‘uzor
+1537327	Гонсалес	US	Gonzalez
+938017	Грейстонс	IE	Greystones
+1004503	Гюзельюрт	TR	Güzelyurt
+575321	Генри	US	Henry
+147816	Гаррахов	CZ	Harrachov
+134473	Горбатов	RU	Gorbatov
+1913499	Гатри-Сентер	US	Guthrie Center
+1003182	Гюльшехир	TR	Gülşehir
+52602	Гуалегуай	AR	Gualeguay
+1873660	Гёкдепе	TM	Gökdepe
+2469849	Гумбольдт	US	Humboldt
+726961	Гамильтон	US	Hamilton Township	Нью-Джерси
+1552906	Гуасдуалито	VE	Guasdualito
+2570951	Герми	IR	Germi
+3098591	Генриетта	US	Henrietta
+2193397	Гриндейл	US	Greendale
+2901102	Гёльяка	TR	Gölyaka
+2636411	Гелдроп	NL	Geldrop
+305067	Гнев	PL	Gniew
+399127	Гарешница	HR	Garešnica
+1374751	Глен-Аллен	US	Glen Allen
+744673	Годе	ET	Gode
+941844	Гродкув	PL	Grodków
+179698	Грассау	DE	Grassau
+1560942	Гурджаанский муниципалитет	GE	Gurjaani Municipality
+2428864	Голденрод	US	Goldenrod
+2621513	Горняк	UA	Hirnyk
+1362324	Гонохе	JP	Gonohe
+4131643	Газария	BD	Gazaria Upazila
+1707629	Гурдаспур	IN	Gurdaspur
+683068	Гарстен	AT	Garsten
+1010144	Глубока-над-Влтавой	CZ	Hluboká nad Vltavou
+2024144	Глостер	US	Gloucester Township	Нью-Джерси
+4146357	Госайрхат	BD	Gosairhat Upazila
+1001307	Гоголин	PL	Gogolin
+1016935	Гиффнок	GB	Giffnock
+1027758	Гамильтон	US	Hamilton	Джорджия
+617845	Гранджемут	GB	Grangemouth
+713055	Гушань	TW	Gushan District
+745871	Гоба	ET	Goba
+1138618	Гхиор	BD	Ghior Upazila
+2443480	Гулдс	US	Goulds
+1555366	Гусине	ME	Gusinje
+1624693	Голице	CZ	Holice
+1999606	Гьянгдзе	CN	Gyantse town
+1011935	Гюрюн	TR	Gürün
+1522211	Гиагинская	RU	Giaginskaya
+954748	Глогувек	PL	Głogówek
+1630623	Гостивице	CZ	Hostivice
+1765809	Гулария	NP	Gulariya
+1552698	Гуамучиль	MX	Guamúchil
+3619316	Грено	DK	Grenaa
+4165945	Город Шейхов	EG	Sheikh Zayed City
+1025938	Гнеста	SE	Gnesta
+1023875	Густопече	CZ	Hustopeče
+988179	Грыфув-Слёнский	PL	Gryfów Śląski
+2279712	Гейтуэй	US	Gateway	Флорида
+1535079	Голден-Вэлли	US	Golden Valley
+679801	Грубишно-Поле	HR	Grubišno Polje
+615633	Гуастатоя	GT	Guastatoya
+603115	Гуира-де-Мелена	CU	Güira de Melena
+5622929	Гучжень	CN	Guzhen Town
+2292609	Глодяны		Glodeni
+114977	Гуанахай	CU	Guanajay
+762430	Гамильтон	AU	Hamilton
+2159878	Гюмюшан	IR	Gomishan
+693133	Гнас	AT	Gnas
+1004664	Гори	IE	Gorey
+1018872	Глену	TL	Gleno
+990799	Гневково	PL	Gniewkowo
+764030	Гобустан	AZ	Gobustan
+2005439	Глеу	AR	Glew, Buenos Aires
+706517	Ганшань	TW	Gangshan District
+891863	Газалкент	UZ	Gazalkent
+1025805	Григориополь	MD	Grigoriopol
+4140832	Гоаландагхат	BD	Goalanda Upazila
+1799361	Гуарасиаба	BR	Guaraciaba
+1019248	Галифакс	US	Halifax
+1102140	Гран-Лау	CI	Grand-Lahou
+4908712	Галагайын	AZ	Qalaqayın
+615274	Гулистон	TJ	Guliston	Согдийская область
+668190	Градец-над-Моравици	CZ	Hradec nad Moravicí
+1025309	Глогув-Малопольский	PL	Głogów Małopolski
+405390	Генерал-Тошево	BG	General Toshevo
+1624461	Голешовице	CZ	Holešovice
+3294097	Говсан	AZ	Hövsan
+916156	Гимбав	RO	Ghimbav
+1019365	Гронов	CZ	Hronov
+18777	Грамши	AL	Gramsh
+1958579	Гюлагач	TR	Gülağaç
+688534	Гунскирхен	AT	Gunskirchen
+3475569	Гринлон	US	Greenlawn
+1234847	Гиллингем	GB	Gillingham
+166255	Горшовски-Тин	CZ	Horšovský Týn
+1962788	Гагаринский район	RU	Gagarinsky District
+1203575	Годо	JP	Gōdo-chō
+745257	Гандер	CA	Gander
+712931	Гуаньинь	TW	Guanyin District
+4698659	Гадап	PK	Gadap Town
+1540219	Гурси	BF	Gourcy
+2598762	Гёмеч	TR	Gömeç district
+1007201	Голер	AU	Gawler
+2639110	Гетвенд	IR	Gotvand
+2443721	Гиффорд	US	Gifford
+2560256	Грейт Дунмоу	GB	Great Dunmow
+1023286	Герджюш	TR	Gercüş
+541071	Гулин	CZ	Hulín
+405736	Гылыбово	BG	Galabovo
+316037	Гинатилан	PH	Ginatilan
+2342139	Гайзли	GB	Guiseley
+38855	Габане	BW	Gabane
+769370	Гагарин	UZ	Gagarin
+425786	Гравензанде	NL	's-Gravenzande
+708718	Гуйжэнь	TW	Gueiren District
+641158	Гораждёвице	CZ	Horažďovice
+679153	Грамаштеттен	AT	Gramastetten
+2661229	Гумдаг	TM	Gumdag
+1547107	Гризуолд	US	Griswold
+1204285	Гинан	JP	Ginan
+225480	Гейтуэй	US	Gateway	Аляска
+1016925	Галашилс	GB	Galashiels
+20809757	Гокарнешвар	NP	Gokarneshwor
+1022899	Гринвилл	LR	Greenville
+83475	Гринфорд	GB	Greenford
+325732	Гэтаия	RO	Gătaia
+1193968	Гамильтон	US	Hamilton	Массачусетс
+937901	Грейвенхёрст	CA	Gravenhurst
+279871	Гаурипур	IN	Gauripur
+719094	Галикеш	IR	Galikash
+389397	Габчиково	SK	Gabčíkovo
+2429043	Галф-Гейт-Истейтс	US	Gulf Gate
+363310	Гэллоуэй	US	Galloway Township
+889013	Гилан-э-Герб	IR	Gilan-e Gharb
+952490	Гисборо	GB	Guisborough
+2513453	Гнилане		Gjilan Municipality
+535537	Гуане	CU	Guane
+1014093	Гёкчебей	TR	Gökçebey
+3347768	Гульшан	BD	Gulshan Thana
+1533868	Годманчестер	GB	Godmanchester
+2658391	Горадиз	AZ	Horadiz
+1615957	Голборн	GB	Golborne
+10950572	Гошен	US	Goshen	Нью-Йорк
+924085	Горни-Славков	CZ	Horní Slavkov
+1000143	Гиге	VE	Güigüe
+1018180	Гарм	TJ	Gharm
+701606	Глушица	PL	Głuszyca
+4145545	Городское поселение Мытищи	RU	Mytishchi urban settlement
+349340	Гермасойя	CY	Germasogeia
+108804105	Гелон	UZ	Gelon
+683441	Гульча	KG	Gülchö
+187977	Гафуров	TJ	Ghafurov
+1708160	Голагхат	IN	Golaghat
+2038816	Гуна	IN	Guna
+1625820	Голишов	CZ	Holýšov
+3626259	Гамильтон	US	Hamilton	Нью-Йорк
+2993542	Глеваха	UA	Hlevakha
+2476794	Гимры	RU	Gimry
+8264065	Гампола	LK	Gampola
+327508	Гюндогмуш	TR	Gündoğmuş
+1377368	Гиконгоро	RW	Gikongoro
+68399	Глатфельден	CH	Glattfelden
+2430924	Гермдерре	IR	Garmdarreh
+1236908	Гизо	SB	Gizo
+650352	Галаасия	UZ	Galaasiya
+732759	Гинда	ER	Ghinda
+128957	Горний Град — Медвещак	HR	Gornji Grad–Medveščak
+149684	Голдерс-Грин	GB	Golders Green
+2485187	Гранвилл	US	Granville
+2097291	Гази	GR	Gazi
+1027277	Гючлюконак	TR	Güçlükonak
+534166	Гран-Береби	CI	Grand-Béréby
+5575256	Гоасо	GH	Goaso
+860365	Глоговац		Drenas Municipality
+80825	Гез	IR	Gaz
+2559795	Гарфорт	GB	Garforth
+3779859	Гурлен	UZ	Gurlan
+3560293	Галляарал	UZ	Gallorol
+1538386	Городище	RU	Gorodishche, Volgograd Oblast	Волгоградская область
+2656617	Гёйтепе	AZ	Göytəpə
+2597228	Грейт-Санки	GB	Great Sankey
+1904018	Гумбольдт	CA	Humboldt
+957163	Герреро-Негро	MX	Guerrero Negro
+1205432	Годзёме	JP	Gojome
+1026845	Гаммельстад	SE	Gammelstaden
+41543	Гандхидхам	IN	Gandhidham
+80824	Гольдешт	IR	Goldasht
+1038323	Гарабогаз	TM	Garabogaz
+4131635	Газаджак	TM	Gazojak
+2372542	Гент	US	Ghent
+15615482	Герейда	SD	Gereida
+843017	Горячеводский	RU	Goryachevodsky
+2617075	Галледар	IR	Galleh Dar
+713582	Гунгуань	TW	Gongguan Township
+680056	Гока	JP	Goka
+2428556	Гонда	IN	Gonda
+2995174	Глуск	BY	Hlusk
+710273	Гукэн	TW	Gukeng Township
+2919041	Гуирия	VE	Güiria
+1644288	Гёрбю	SE	Hörby
+1186591	Гуаньмяо	TW	Guanmiao District
+844404	Гума	CN	Guma
+1492877	Гамба	GA	Gamba
+1546203	Грибановский	RU	Gribanovsky
+4140418	Глушково	RU	Glushkovo
+2668534	Гаранго	BF	Garango
+1542592	Гранд-Фолс-Уинсор	CA	Grand Falls-Windsor
+13063	Гальварино	CL	Galvarino
+9274901	Гунди	TD	Goundi
+1817504	Грейт-Миссенден	GB	Great Missenden
+3095240	Гауаль	GN	Gaoual
+2977840	Гёроглы	TM	Görogly
+2394414	Гвардейское		Hvardiiske
+3307123	Гамбома	CG	Gamboma
+597409	Гор	NZ	Gore
+4131907	Гайбандха	BD	Gaibandha
+2630650	Герме	IR	Garmeh
+2741540	Горсайнон	GB	Gorseinon
+1776550	Грейт-Линфорд	GB	Great Linford
+1011787	Герван	GB	Girvan
+2634612	Гуриан	AF	Ghurian
+820767	городское поселение Берёзово	RU	Beryozovo
+2469984	Гурок	GB	Gourock
+983824	Гулва	AU	Goolwa
+786622	Гоща	UA	Hoshcha
+5594127	Гранадеро-Байгоррия	AR	Granadero Baigorria
+991626	Гроу	GB	Grove
+708010	Гуанфу	TW	Guangfu Township
+11062249	Гуанфу	CN	Guangfu
+3401140	Геллигер	GB	Gelligaer
+1380087	Гельта-Земмур		Guelta Zemmur
+1242349	Грейт-Торрингтон	GB	Great Torrington
+2779410	Гуайманго	SV	Guaymango
+1708149	Гокак	IN	Gokak
+1027171	Гюней	TR	Güney
+2636125	Геховит	AM	Geghhovit
+1499635	Гелендост	TR	Gelendost
+32510020	Гросбрайтенбах	DE	Großbreitenbach
+962947	Гамбула	CF	Gamboula
+4145526	Городское поселение Красногорск	RU	Krasnogorsk Urban Settlement
+3120701	Гитри	CI	Guitry
+1997268	Гуачочи	MX	Guachochi
+4151853	Гулистан	PK	Gulistan, Balochistan
+570097	Гунляо	TW	Gongliao District
+1554825	Ганнеда	AU	Gunnedah
+171264	Горссел	NL	Gorssel
+170752	Гвета	BW	Gweta
+10298710	Гильермо-Энрике-Удсон	AR	Hudson
+3565377	Гыйон	ET	Waliso
+987235	Гымби	ET	Gimbi
+2578083	Гребёнки	UA	Hrebinky
+2453038	Горностаевка	UA	Hornostaivka
+4134241	Гаурнади	BD	Gaurnadi
+709018	Гуаньтянь	TW	Guantian District
+887858	Гуйом	IR	Guyim
+630271	городское поселение Юрино	RU	Yurino
+4145579	Городское поселение Раменское	RU	Ramenskoye settlement
+4353452	город Тельмана	RU	Telmana
+4140877	Говлар	AZ	Qovlar
+2532088	Глика-Нера	GR	Glyka Nera
+797827	Газли	UZ	Gazli
+1964065	Гопалгандж	BD	Gopalganj
+4358639	Гольсар	IR	Golsar
+4141272	Гойты	RU	Goyty
+4120954	Гаджи-Зейналабдин	AZ	Hacı Zeynalabdin
+719253	Гийан	IR	Giyan
+3025896	Гитен	NL	Gieten
+10913612	Гутао	CN	Gutao
+2438142	Герат	IR	Herat
+3122483	Гейо	CI	Guéyo
+2429530	Голованевск	UA	Holovanivsk
+2305059	Грейт-Харвуд	GB	Great Harwood
+4145619	Городское поселение Щёлково	RU	Shchyolkovsky District
+2364102	Гадонг A	BN	Mukim Gadong 'A'
+1001512	городское поселение Приобье	RU	Priobye
+2054185	Гор	NL	Goor
+5765917	Гиндарх	AZ	Hindarkh
+3067120	Гуанта	VE	Guanta
+888388	Гендоман	IR	Gandoman
+5575238	Гоаланда	BD	Goalundo Ghat
+4145557	Городское поселение Ногинск	RU	Noginsk Urban Settlement
+708664	Госин	TW	Guosing Township
+4145500	Городское поселение Воскресенск	RU	Voskresensk urban settlement
+1203012	Гинодза	JP	Ginoza
+1976006	Грэсовский		Gresivsky
+1125942	Грамотеино	RU	Gramoteino
+4145524	Городское поселение Клин	RU	Klin urban settlement
+303020	городское поселение Нарышкино	RU	Naryshkino
+1615351	Гравеланд	NL	's-Graveland
+2714638	Гочалковице-Здруй	PL	Goczałkowice-Zdrój
+1772726	Гримари	CF	Grimari
+5623567	Гвэсилт	GB	Gwersyllt
+1896496	Грейт-Баддоу	GB	Great Baddow
+1525244	Гаирката	IN	Gairkata
+2670476	Городница	UA	Horodnytsia
+2607247	Гехру	IR	Gahru
+6390992	Гулистон	TJ	Guliston
+4145546	Городское поселение Наро-Фоминск	RU	Naro-Fominsk urban settlement
+2687381	Гольшехр	IR	Golshahr
+2085616	Грейт-Корнард	GB	Great Cornard
+2659615	Ганчи	TJ	Ghonchi
+2687385	Гугед	IR	Guged
+5619871	Гуразала	IN	Gurazala
+708090	Гаошу	TW	Gaoshu Township
+5597359	Грейпенхол	GB	Grappenhall
+1983221	Гленфилд	GB	Glenfield
+50735	Гатчинское городское поселение	RU	Gatchinskoye urban settlement
+5613370	Гуалакиса	EC	Gualaquiza
+2117510	Гуадалупе	PE	Guadalupe
+3497842	Грейт-Уорли	GB	Great Wyrley
+603086	Гичон	UY	Guichón
+974374	Голышманово	RU	Golyshmanovo
+18800799	Габриель-Лейва-Солано	MX	Gabriel Leyva Solano
+2379474	Гирей	RU	Girey
+27498533	Городское поселение Пушкино	RU	Pushkino urban settlement
+708996	Гуаньшань	TW	Guanshan Township
+1989574	Губиниха	UA	Hubynykha
+1021725	Гундивинди	AU	Goondiwindi
+23898751	Городское поселение город Елабуга	RU	Yelabuga urban settlement
+4140125	Глубокое	KZ	Glubokoe
+2954373	Гадстоун	GB	Godstone
+1538372	Горный	RU	Gorny, Toguchinsky District, Novosibirsk Oblast
+1206926	Генкай	JP	Genkai
+171237	Гендт	NL	Gendt
+3655958	Грачаницкий округ	XK	Gračanica Municipality
+4134237	Гаурипур	BD	Gauripur	Маймансингх
+4151204	Гуадалупе-Виктория	MX	Ciudad Guadalupe Victoria
+1494236	Гаргальяни	GR	Gargalianoi
+5595006	Грант-Рэпидс	US	Grand Rapids Charter Township
+4120384	Глубокий	RU	Gluboky
+10913286	Гучжоу	CN	Guzhou Town
+854713	Грушево	UA	Hrushovo
+4144854	Город Ишимбай	RU	Gorod Ishimbay
+3115965	Грейт-Нек	US	Great Neck
+1942855	Гудмэйз	GB	Goodmayes
+4145601	Городское поселение Ступино	RU	Stupino urban settlement
+2416566	Гольбаф	IR	Golbaf
+4145495	Городское поселение Видное	RU	Vidnoe settlement
+5521417	Ганнаварам	IN	Gannavaram
+15982096	Галт	CA	Galt
+4657516	Гызылхаджилы	AZ	Qızılhacılı
+4144076	Горенка	UA	Horenka
+950541	Гобернадор-Грегорес	AR	Gobernador Gregores
+1811143	Глубочепы	CZ	Hlubočepy
+1559368	Гёнен	TR	Gönen	Ыспарта
+5596852	Гранвиль	AU	Granville
+3110811	Горноуральский	RU	Gornouralsky
+1156401	Гёкуто	JP	Gyokuto
+956999	Гишовец	PL	Giszowiec
+1525215	Гаджапатинагарам	IN	Gajapathinagaram
+4137129	Гергебиль	RU	Gergebil
+2167911	Голден-Лейкс	US	Golden Lakes
+985219	Глэйдсвилл	AU	Gladesville
+615182	Горонда	UA	Goronda
+2075571	Головчино	RU	Golovchino
+3110215	Горе	ET	Gore
+12687388	Гёйляр Даг	AZ	Göylər Dağ
+3462771	Гигант	RU	Gigant, Rostov Oblast
+961164	Гонзенхайм	DE	Gonsenheim
+984128	Гроуби	GB	Groby
+1968493	Гостагаевская	RU	Gostagayevskaya
+1009833	Горбридж	GB	Gorebridge
+2472524	Городнее	UA	Horodnie
+2725983	Гринхэм	GB	Greenham
+3563146	Гайе	CZ	Háje
+1992557	Грисли	GB	Greasley
+2713891	Грейт-Нотли	GB	Great Notley
+4134421	Гвардейский	KZ	Gvardeyskiy
+751858	Глубокий Поток	UA	Glibokii Potik
+21195218	Городское поселение город Бирск	RU	Urban settlement Birsk
+20282302	Галахия-Бонито-Халиско	MX	Galaxia Bonito Jalisco
+4137310	Герменчук	RU	Germenchuk
+3917600	Гатово	BY	Hatava
+2901793	Гайдук	RU	Gáiduk
+2672203	Гёйнюк	TR	Göynük
+4145521	городское поселение Кандалакша	RU	Kandalaksha urban settlement
+3401198	Говертон	GB	Gowerton
+3563211	Гостиварж	CZ	Hostivař
+4133523	Гараджамирли	AZ	Qaracəmirli
+2062843	Гиль	AZ	Hil
+2066286	Горагорск	RU	Goragorsky
+20659137	Городское поселение город Балахна	RU	Human settlement in Balakhninsky District
+4134978	Гелдагана	RU	Geldagana
+5604620	Гринвейл	AU	Greenvale
+1615455	Герцогство Мирандола	IT	Duchy of Mirandola
+4131016	Гавань	RU	Gavan Municipal Okrug
+4137814	Гехи	RU	Gekhi
+18606411	Городское поселение Учалы	RU	Urban settlement Uchaly
+4145517	Городское поселение Калининец	RU	Kalininets urban settlement
+3266286	Гидроторф	RU	Gidrotorf
+3105416	Гидоле	ET	Gidole
+5521848	Гарабекевюл	TM	Garabekewül
+5516653	Гаер	GB	Gaer
+4134447	Гвардейское	RU	Gvardeyskoe
+28589955	Городское поселение город Дюртюли	RU	Urban settlement Dyurtyuli
+27769204	Гутьеррес-Самора	MX	Gutiérrez Zamora
+5527537	Гатумба	BI	Gatumba
+2064434	Городковка	UA	Horodkivka
+4146158	Горьковское	RU	Gorkovskoye
+122353	Грисби	GB	Greasby
+1010944	Гизель	RU	Gizel
+4145529	Городское поселение Кубинка	RU	Kubinka urban settlement
+3490551	Горни Почернице	CZ	Horní Počernice
+4145617	Городское поселение Шатура	RU	Shatura urban settlement
+7266723	Гарамарьям	AZ	Qaraməryəm
+2526969	Гожице	PL	Gorzyce
+23898731	Городское поселение город Нурлат	RU	Nurlat urban settlement
+1594002	Гейдельберг	AU	Heidelberg
+2320562	Глоубетин	CZ	Hloubětín
+4150638	Грунь	UA	Hrun
+5586893	Гослас	GB	Gorslas
+3509815	Горни Мехолупы	CZ	Horní Měcholupy
+4134737	Геджух	RU	Gedzhukh
+3406264	Гресфорд	GB	Gresford
+5031504	Гейливуд	GB	Galleywood
+2634063	Гилдесом	GB	Gildersome
+3276746	Григорополисская	RU	Grigoropolisskaya
+5625912	Гями	TM	Gämi
+4145608	Городское поселение Томилино	RU	Tomilino Urban Settlement
+4137303	Герматюк	AZ	Gərmətük
+4145499	Городское поселение Волоколамск	RU	Volokolamsk settlement
+5604891	Гринвич Тауншип	US	Greenwich Township
+18405809	Городское поселение Нарткала	RU	Nartkala urban settlement
+5564250	Гирия	IN	Giria
+4440588	Городское поселение город Старая Русса	RU	Urban Settlement of the City of Staraya Russa
+16638581	Городское поселение «Город Гусиноозёрск»	RU	Urban settlement Gorod Gusinoozyorsk
+4145477	Городское поселение Апрелевка	RU	Aprelevka urban settlement
+11037354	Габасумдо	CN	Gabasumdo
+4145533	Городское поселение Луховицы	RU	Lukhovitsy urban settlement
+4151311	Губден	RU	Gubden
+21335795	Городище	RU	Gorodishche, Starooskolsky District, Belgorod Oblast	Белгородская область
+4119440	Гельмязов	UA	Helmiaziv
+4148265	Гребенская	RU	Grebenskaya
+7723900	Гонсалес	MX	González
+4145530	Городское поселение Лесной городок	RU	Lesnoy Gorodok urban settlement
+5577727	Гоиндвал	IN	Goindwal Sahib
+19836184	Городское поселение город Карасук	RU	Karasuk Municipality
+15696286	Городское поселение Майский	RU	Maysky urban settlement
+20143051	Гуадалупе-и-Кальво	MX	Guadalupe y Calvo
+19614643	Гульхона	TJ	Gulkhona	Согдийская область
+4133117	Гамово	RU	Gamovo
+4143682	Горбунки	RU	Gorbunki
+5605205	Гритлэнд	GB	Greetland
+4145613	Городское поселение Хотьково	RU	Hotkovo urban settlement
+4137186	Герзель-Аул	RU	Gerzel-Aul
+1974837	Голубицкая	RU	Golubitskaya
+3776704	Грицовский	RU	Gritsovsky
+5604822	Гринвич	AU	Greenwich
+4120917	Гасанабад	AZ	Həsənabad
+2190583	Гусиное Озеро	RU	Gusinoye Ozero
+12229720	Гурбуки	RU	Gurbuki
+4148565	Гремячево	RU	Gremyachevo
+4137888	Гиагинское сельское поселение	RU	Giaginskoye rural settlement
+5567956	Глен-Парва	GB	Glen Parva
+2631216	Гидигич	MD	Ghidighici
+23898732	Городское поселение город Буинск	RU	Buinsk Municipality
+4145589	Городское поселение Селятино	RU	Selyatino Settlement
+4139646	Глебовский	RU	Glebovskoe
+23898713	Городское поселение посёлок Арск	RU	Arça urban settlement
+4145502	Городское поселение Голицыно	RU	Golitsyno urban settlement
+20923999	Гамурзиевский административный округ	RU	Gamurziyevsky Administrative Okrug
+20659073	Городское поселение город Алдан	RU	Urban settlement Aldan
+5617696	Гульхона	TJ	Gulkhona	Согдийская область
+2540328	Горный Щит	RU	Mountain Shield
+2365021	Гривенская	RU	Grivenskaya
+4148203	Грачёвка	RU	Grachyovka, Stavropol Krai	Ставропольский край
+4147288	Грабово	RU	Grabovo
+19836225	Городское поселение Чегем	RU	Chegem urban settlement
+4145598	Городское поселение Софрино	RU	Sofrino urban settlement
+4148199	Грачёвка	RU	Grachyovka	Оренбургская область
+21195575	Городское поселение «Город Кяхта»	RU	Urban settlement Gorod Kyakhta
+4144333	Горки-10	RU	Gorki-10
+19836235	Городское поселение Терек	RU	Terek urban settlement
+4142701	Голынь	UA	Golin'
+9293187	Годоланец	CZ	Hodolany
+16638602	Городское поселение Яхрома	RU	Yakhroma Settlement
+13647404	Гульдала	KZ	Guldala
+18405815	Городское поселение Тырныауз	RU	Tyrnyauz urban settlement
+15221505	Гедлинг	GB	Gedling
+4145591	Городское поселение Светлогорск	RU	Svetlogorsk human settlement
+21195641	Городское поселение «Нерчинское»	RU	Nerchinskoye gorodskoye poseleniye
+18343427	город Кизел	RU	Kizel City
+4145604	Городское поселение Талдом	RU	Taldom urban settlement
+17266249	Городское поселение город Кодинск	RU	Kodinsk, Krasnoyarsk Krai
+1778450	Ганддал	NO	Ganddal
+13651909	Геолог	KZ	Geolog
+5578460	Голкар	GB	Golcar
+4120383	Горняцкий	RU	Gornyatsky
+16020195	Городское поселение Правдинский	RU	Pravdinsky urban settlement
+4145490	Городское поселение Большие Вязёмы	RU	Bolshie Vyazyomy settlement
+4143281	Гончаровское сельское поселение	RU	Goncharovskoye rural settlement
+4145528	Городское поселение Кратово	RU	Kratovo settlement
+12863069	Гегути	GE	Geguti
+4145561	Городское поселение Ожерелье	RU	Ozherelye human settlement
+2443742	Глиное	MD	Hlinaia
+4145478	Городское поселение Ашукино	RU	Ashukino urban settlement
+4145611	Городское поселение Фряново	RU	Fryanovo settlement
+97345773	Гулбутта	TJ	Gulbutta
+20659132	Городское поселение «Город Закаменск»	RU	Urban settlement Gorod Zakamensk
+19836186	Городское поселение «Посёлок Онохой»	RU	Urban settlement Posyolok Onokhoy
+16016656	Грановщина	RU	Granovshchina
+2614059	Грэйт-Берстед	GB	Great Burstead
+4147093	Гофицкое	RU	Gofitskoe
+4141250	Гой-Чу	RU	Goy-Chu
+16332238	Гастуни	GR	Gastoúni
+2387827	Гратиешты	MD	Grătiești
+23898749	Городское поселение Вилюйск	RU	Vilyuysk Urban Settlement
+18346201	Гремячинское городское поселение	RU	Gremyachinskoye Urban Settlement
+4143678	Горбунковское сельское поселение	RU	Gorbunkovskoye rural settlement
+21195934	Городское поселение «Посёлок Таксимо»	RU	Urban settlement Posyolok Taksimo
+18613585	Городское поселение Залукокоаже	RU	Zalukokoazhe urban settlement
+4145513	городское поселение Зеленоборский	RU	Zelenoborsky urban settlement
+20624912	Григорьевка	KG	Grigor'yevka
+4145330	Городовиковское городское поселение	RU	Gorodovikovskoye urban municipal division
+4145586	городское поселение Печенга	RU	Pechenga urban settlement
+5568473	Гленелг-Норт	AU	Glenelg North
+4145575	Городское поселение Поварово	RU	Povarovo Urban Settlement
+23898741	Городское поселение рабочий посёлок Колышлей	RU	Kolyshley Rural Council
+4145493	Городское поселение Вербилки	RU	Verbilki urban settlement
+4152154	Гундоровский	RU	Gundorovsky
+19836221	Городское поселение «Каменское»	RU	Urban settlement Kamenskoye
+20659074	Городское поселение город Томмот	RU	Urban settlement Tommot
+4307361	Городское поселение «Посёлок Усть-Баргузин»	RU	Urban settlement Posyolok Ust-Barguzin
+4145550	Городское поселение Новоивановское	RU	Novoivanovskoye urban settlement
+4145543	городское поселение Молочный	RU	Molochny urban settlement
+4145494	Городское поселение Верея	RU	Vereya urban settlement
+60333953	Гулрез	TJ	Gulrez
+4145515	Городское поселение Икша	RU	Iksha Settlement
+13219717	городское поселение Кильдинстрой	RU	Kildinstroy rural settlement
+4150904	Грушевское	RU	Grushevskoye
+18772195	Гаянщина	RU	Gayanshchina
+25590170	Гуриёт	TJ	Ghuriyot
+18405805	Городское поселение Кашхатау	RU	Kashkhatau urban settlement
+20659076	Городское поселение посёлок Нижний Куранах	RU	Urban settlement Nizhny Kuranakh
+19836188	Городское поселение «Посёлок Заиграево»	RU	Urban settlement Posyolok Zaigrayevo
+4145615	Городское поселение Черусти	RU	Cherusti settlement
+19836239	Городское поселение Нижнеангарск	RU	Urban settlement Posyolok Nizhneangarsk
+4146454	Гостилицкое сельское поселение	RU	Gostilitskoye rural settlement

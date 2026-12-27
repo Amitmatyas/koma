@@ -1,0 +1,819 @@
+220	روما	IT	Rome
+220	روما	IT	Rome		روميه
+220	روما	IT	Rome		رومه
+8678	ريو دي جانيرو	BR	Rio de Janeiro
+8678	ريو دي جانيرو	BR	Rio de Janeiro		ريو دي جنيرو
+8678	ريو دي جانيرو	BR	Rio de Janeiro		ريو دي جينيرو
+8678	ريو دي جانيرو	BR	Rio de Janeiro		ريو دو جانيرو
+8678	ريو دي جانيرو	BR	Rio de Janeiro		ريو ديجينيرو
+8678	ريو دي جانيرو	BR	Rio de Janeiro		ريودي جانيرو
+1773	ريغا	LV	Riga
+3692	الرياض	SA	Riyadh
+1764	ريكيافيك	IS	Reykjavík
+1764	ريكيافيك	IS	Reykjavík		ريجيافيك
+3551	الرباط	MA	Rabat
+3551	الرباط	MA	Rabat		رباط الفتح
+34001	روبيه	FR	Roubaix
+34001	روبيه	FR	Roubaix		روباي
+34370	روتردام	NL	Rotterdam
+34370	روتردام	NL	Rotterdam		رتردام
+34370	روتردام	NL	Rotterdam		روتيردام
+37995	يانغون	MM	Yangon		رانغون
+37995	يانغون	MM	Yangon		رانجون
+158119	رام الله		Ramallah
+908	رُستوف على الدون	RU	Rostov-on-Don
+908	رُستوف على الدون	RU	Rostov-on-Don		روستوف اون دون
+908	رُستوف على الدون	RU	Rostov-on-Don		روستوف نا دونو
+908	رُستوف على الدون	RU	Rostov-on-Don		روستوف علي نهر الدون
+908	رُستوف على الدون	RU	Rostov-on-Don		روستوف علي الدون
+908	رُستوف على الدون	RU	Rostov-on-Don		رستوف علي نهر الدون
+30974	روان	FR	Rouen
+48344	ريسيفي	BR	Recife
+41087	رالي	US	Raleigh
+41087	رالي	US	Raleigh		رولي كارولينا الشماليه
+41087	رالي	US	Raleigh		رالي كارولينا الشماليه
+41087	رالي	US	Raleigh		رولي نورث كارولينا
+41087	رالي	US	Raleigh		رالي نورث كارولاينا
+41087	رالي	US	Raleigh		رالي نورث كارولينا
+41087	رالي	US	Raleigh		رولي كارولاينا الشماليه
+41087	رالي	US	Raleigh		رالي كارولاينا الشماليه
+41087	رالي	US	Raleigh		راليغ كارولاينا الشماليه
+43421	ريتشموند	US	Richmond	فرجينيا
+43421	ريتشموند	US	Richmond	فرجينيا	ريشموند
+43421	ريتشموند	US	Richmond	فرجينيا	ريتشموند ڤرجينيا
+43421	ريتشموند	US	Richmond	فرجينيا	ريتشموند فرجينيا
+43421	ريتشموند	US	Richmond	فرجينيا	ريتشموند فيرجينيا
+52535	روساريو	AR	Rosario
+52535	روساريو	AR	Rosario		روزاريو
+13364	ربنة	IT	Ravenna
+13364	ربنة	IT	Ravenna		رافينا
+41876	رانس	FR	Reims
+2978	ريغنسبورغ	DE	Regensburg
+2861	روستوك	DE	Rostock
+8471	رية قلورية	IT	Reggio Calabria
+8471	رية قلورية	IT	Reggio Calabria		ريدجو كالابريا
+201051	ريشون لتسيون		Rishon LeZion
+192807	رمات غان		Ramat Gan
+13369	ريميني	IT	Rimini
+93230	راولبندي	PK	Rawalpindi
+43048	رودس	GR	Rhodes
+43048	رودس	GR	Rhodes		رودوس
+2746	ريازان	RU	Ryazan
+36281	روسو	DM	Roseau
+172343	رفح		Rafah
+103717	روفانييمي	FI	Rovaniemi
+13360	ريدجو إميليا	IT	Reggio Emilia
+372773	رايبور	IN	Raipur
+372773	رايبور	IN	Raipur		راي بور
+174461	رانشي	IN	Ranchi
+49218	روتشستر	US	Rochester	نيويورك
+1647	رييكا	HR	Rijeka
+49225	رينو	US	Reno	نيفادا
+221447	الرملة		Ramla
+156739	روفنو	UA	Rivne
+200030	اللاذقية	SY	Latakia		راميتا
+200030	اللاذقية	SY	Latakia		راماثا
+178373	رشت	IR	Rasht
+3085	رويتلينغن	DE	Reutlingen
+49243	ريفرسايد	US	Riverside	كاليفورنيا
+49243	ريفرسايد	US	Riverside	كاليفورنيا	ريفيرسايد كاليفورنيا
+2123	ريجاينا	CA	Regina
+25302	راسيبورز	PL	Racibórz
+207350	رحوفوت		Rehovot
+161491	ريدنغ	GB	Reading
+161491	ريدنغ	GB	Reading		ريدينغ
+11854	راجكوت	IN	Rajkot
+160173	روسه	BG	Ruse
+171612	ريو برانكو	BR	Rio Branco
+309164	رعنانا		Ra'anana
+3050	ركلنهاوزن	DE	Recklinghausen
+283368	الرقة	SY	Raqqa
+3097	رمشايد	DE	Remscheid
+4582	رانكاغوا	CL	Rancagua
+104740	رادوم	PL	Radom
+26563	روسكيلدا	DK	Roskilde
+182521	روستاوي	GE	Rustavi
+233892	روكفورد	US	Rockford	إلينوي
+4007	روزنهايم	DE	Rosenheim
+201101	ريزة	TR	Rize
+193413	رايبانسك	RU	Rybinsk
+167617	رهط		Rahat
+44206	ريسيستينسيا	AR	Resistencia
+168202	روش هاعين		Rosh HaAyin
+845866	رامات هاشارون		Ramat HaSharon
+192961	الرمادي	IQ	Ramadi
+322155	راجشاهي	BD	Rajshahi
+193920	روي-مالميزون	FR	Rueil-Malmaison
+486479	روشستر	US	Rochester
+188892	ريبيراو بريتو	BR	Ribeirão Preto
+107094	ريبنيك	PL	Rybnik
+193342	روستوف	RU	Rostov Veliky
+108679	رودا شلاسكا	PL	Ruda Śląska
+33561	روزويل	US	Roswell	نيو مكسيكو
+27168	راندرس	DK	Randers
+495365	رانتشو كوكامونغا	US	Rancho Cucamonga
+180379	ريزكني	LV	Rēzekne
+191889	راكفير	EE	Rakvere
+373101	ريتشاو	CN	Rizhao
+491340	روزفيل	US	Roseville	كاليفورنيا
+6832	رافنسبورغ	DE	Ravensburg
+221734	راسون	KP	Rason
+478675	ريوبامبا	EC	Riobamba	مقاطعة تشيمبورازو
+223718	ريدموند	US	Redmond	واشنطن
+501796	روانوك	US	Roanoke
+502141	ريشيكيش	IN	Rishikesh
+40340	راسين	US	Racine
+213325	رابيد سيتي	US	Rapid City
+738303	رينوسا	MX	Reynosa
+237896	ريدينغ	US	Reading	بنسيلفانيا
+327022	روكفيل	US	Rockville	ماريلند
+192758	رمينكو فيلتشا	RO	Râmnicu Vâlcea
+4031	روسلزهايم أم ماين	DE	Rüsselsheim am Main
+193380	روبتسوفسك	RU	Rubtsovsk
+44242	ريو غاليغوس، سانتا كروز	AR	Río Gallegos
+208948	روتوروا	NZ	Rotorua
+179431	رود تاون	GB	Road Town
+6874	راستات	DE	Rastatt
+826566	ريوهاتشا	CO	Riohacha
+75634	ريشيتسا	RO	Reșița
+994514	رنكبور	BD	Rangpur
+3890	راينه	DE	Rheine
+243699	رشيد	EG	Rosetta
+3791	راتينغن	DE	Ratingen
+37013	راوما	FI	Rauma
+163643	رامنسكوي	RU	Ramenskoye
+23025	رد دير	CA	Red Deer
+505549	ريدوود	US	Redwood City
+495377	ريتشموند	US	Richmond	كاليفورنيا
+153494	روتنبورغ أب دير تاوبر	DE	Rothenburg ob der Tauber
+9783	رورموند	NL	Roermond
+495361	ردينغ	US	Redding
+236837	ريتشموند، كولومبيا البريطانية	CA	Richmond
+193293	ريوتوف	RU	Reutov
+1639492	راجا ماهندري	IN	Rajahmundry
+33555	ريو رانتشو	US	Rio Rancho
+289661	ريالتو	US	Rialto
+128375	ريتشاردسون	US	Richardson
+128334	راوند روك	US	Round Rock
+1453180	روهتاك	IN	Rohtak
+217039	روثرهام	GB	Rotherham
+6903267	روسيندال	NL	Roosendaal
+211037	روسلاريه	BE	Roeselare
+652376	راتلام	IN	Ratlam
+646498	ريفيرا	UY	Rivera
+5316	ريغنو	HR	Rovinj
+82960	روتفايل	DE	Rottweil
+679952	رينتون	US	Renton
+191465	رجيف	RU	Rzhev
+200908	ريثيمنو	GR	Rethymno
+44208	روسون	AR	Rawson
+840678	ريدوندو بيتش	US	Redondo Beach
+2126436	رأس الخيمة	AE	Ras al-Khaimah
+951051	رامسر	IR	Ramsar
+8775	ريزا	DE	Riesa
+1012706	روكيلا	IN	Rourkela
+507517	روتشستر	GB	Rochester
+326453	ريزي	FR	Rezé
+53952	روسانو	IT	Rossano
+490457	رندسبورغ	DE	Rendsburg
+863683	راجغير	IN	Rajgir
+193328	روسلافل	RU	Roslavl
+27541	روجومبيروك	SK	Ružomberok
+2361176	الرصيفة	JO	Russeifa
+506745	رايسفايك	NL	Rijswijk
+753830	ريدلاندس	US	Redlands
+158796	رآدومسكو	PL	Radomsko
+693638	ريتشلاند	US	Richland	واشنطن
+182049	روستنبرغ	ZA	Rustenburg
+585176	روزويل	US	Roswell	جورجيا
+8762	رادبويل	DE	Radebeul
+983451	ريو كوارتو	AR	Río Cuarto
+220668	روكيوبرون	FR	Roquebrune-Cap-Martin
+79497	روجرز	US	Rogers	أركنساس
+989297	رحيم يار خان	PK	Rahim Yar Khan
+490025	راتسهبورغ	DE	Ratzeburg
+737689	ريبيرو داس نيفيس	BR	Ribeirão das Neves
+378071	روك سبرينغز	US	Rock Springs
+189650	رازغراد	BG	Razgrad
+54154	رفير	US	Revere
+623765	رغبي	GB	Rugby
+818311	ريكسبورغ	US	Rexburg
+193333	روسوش	RU	Rossosh
+1570801	روابي		Rawabi
+474605	روتشديل	GB	Rochdale
+486548	رماغن	DE	Remagen
+222220	ريدركيرك	NL	Ridderkerk
+993444	روتشستر هيلز	US	Rochester Hills
+1435144	راميشورم	IN	Rameswaram
+6580	روما	US	Rome	جورجيا
+984599	روكلين	US	Rocklin
+983714	روندونوبوليس	BR	Rondonópolis
+1771398	الرفاع	BH	Riffa
+6896	ريدا-فيدنبروك	DE	Rheda-Wiedenbrück
+606162	روكهامبتون	AU	Rockhampton
+577878	روك أيلاند	US	Rock Island
+910851	روسيميد	US	Rosemead
+2655682	الرينة		Reineh
+517107	رودولشتات	DE	Rudolstadt
+846170	روزبيرغ	US	Roseburg
+161994	رومني	UA	Romny
+525649	روش بينا		Rosh Pinna
+922375	روبيجني	UA	Rubizhne
+548664	ريتشموند	US	Richmond	إنديانا
+146510	راخيف	UA	Rakhiv
+986928	رانتشو كوردوفا	US	Rancho Cordova
+525425	راتينو	DE	Rathenow
+681893	رينتيريا	ES	Errenteria
+506446	رانتشو ميراج	US	Rancho Mirage
+7078	روتنبورغ آم نكار	DE	Rottenburg am Neckar
+960774	روك هيل	US	Rock Hill
+661529	ريبون	GB	Ripon
+16113	رادولفتسل	DE	Radolfzell am Bodensee
+869571	ريو غراندي، ريو غراندي دو سول	BR	Rio Grande
+16086	راينبرغ	DE	Rheinberg
+1980885	الرشيدية	MA	Errachidia
+1336	ريموسكي	CA	Rimouski
+180226	رانتشو بالوس فيرديس	US	Rancho Palos Verdes
+529165	رويال أوك	US	Royal Oak
+503469	ريف كاهول	MD	Cahul
+135485	رخاسيم		Rekhasim
+429864	ريهيماكي	FI	Riihimäki
+6586	رومي	US	Rome
+662291	روندو	NA	Rundu
+865716	ريديتش	GB	Redditch
+193277	ريفدا	RU	Revda
+736439	رامزغيت	GB	Ramsgate
+713357	رويان	CN	Rui'an
+383014	روكوول	US	Rockwall
+546468	ريد بلوف	US	Red Bluff
+52998	ريتشموند هيل	CA	Richmond Hill
+215971	رابلا	EE	Rapla
+7053	رودغاو	DE	Rodgau
+193371	رتيشتشيفو	RU	Rtishchevo
+942064	ريو فيردي	BR	Rio Verde
+1207131	روزهو	CN	Ruzhou
+193403	روزايافكا	RU	Ruzayevka
+913390	ريزندي	BR	Resende
+505967	ريدلينغن	DE	Riedlingen
+757390	ريتشموند	US	Richmond	كنتاكي
+985344	رانتشو سانتا مارغاريتا	US	Rancho Santa Margarita
+2915661	الرامَة، عكا		Rameh
+955386	رولا	US	Rolla	ميزوري
+985354	روتشستر	US	Rochester	نيوهامبشير
+12547	راينباخ	DE	Rheinbach
+5262	ريهين	CH	Riehen
+575804	رفسنجان	IR	Rafsanjan
+983979	روزفيل	US	Roseville	منيسوتا
+2209	روكساس	PH	Roxas City
+73532	روهبولدينج	DE	Ruhpolding
+498571	رينتلن	DE	Rinteln
+372075	رايسيو	FI	Raisio
+1008853	روندي	KZ	Rudny
+1190403	الرها	TR	Edessa
+1021026	روكي ماونت	US	Rocky Mount
+622592	رآهي	FI	Raahe
+291277	ريو كلارو	BR	Rio Claro
+862704	ريدجكريست	US	Ridgecrest
+986835	روهنيرت بارك	US	Rohnert Park
+25893	روتلاند	US	Rutland
+665489	رويال تونبريدج ولز	GB	Royal Tunbridge Wells
+79424	راسلفيل	US	Russellville	أركنساس
+569688	رودرمارك	DE	Rödermark
+516405	راينبك	DE	Reinbek
+752348	الرباط	MT	Rabat
+933165	ريكونكيستا	AR	Reconquista
+1375280	ريستون	US	Reston
+498560	روتنبورغ أن در فومه	DE	Rotenburg an der Wümme
+988916	ريتشفيلد	US	Richfield	منيسوتا
+81729	رادهبرغ	DE	Radeberg
+986100	ريدر	KZ	Ridder
+2615322	رمات يشاي		Ramat Yishai
+31594	الرمثا	JO	Ar Ramtha
+16077	راينفلدن	DE	Rheinfelden
+892431	ريدجلاند	US	Ridgeland
+193425	رايلسك	RU	Rylsk
+844138	ريوغاساكي	JP	Ryūgasaki-shi
+1650600	ريدموند	US	Redmond	أوريغن
+714628	روموي	JP	Rumoi
+917838	رأس العين	TR	Ceylanpınar district
+129965	ريفرتون	US	Riverton	يوتا
+268219	رنز	BE	Ronse
+193396	روزا	RU	Ruza
+927935	ريبيراو بيريس	BR	Ribeirão Pires
+503295	إلرتيسن	DE	Illertissen
+984609	ريدلي	US	Reedley
+1007924	رينولدزبورغ	US	Reynoldsburg
+1019424	روفسك	SN	Rufisque
+139427	ريبنتينيي	CA	Repentigny
+1979566	روكليدج	US	Rockledge
+628118	روديشيم أم راين	DE	Rüdesheim am Rhein
+1693963	روكيسكيس	LT	Rokiškis
+1787668	ريو داس أوستراس	BR	Rio das Ostras
+225621	ريتبرغ	DE	Rietberg
+54191	راندولف	US	Randolph
+245376	روسرات	DE	Rösrath
+193269	راسكازوفو	RU	Rasskazovo
+1017220	إلرينو	US	El Reno	أوكلاهوما
+976950	روليت	US	Rowlett
+862727	ريد وينغ	US	Red Wing
+861580	روصو	MR	Rosso
+184562	رادوجني، فلاديمير أوبلاست	RU	Raduzhny
+945375	الريحانية	TR	Reyhanlı
+985465	راكوفنيك	CZ	Rakovník
+1986505	روسيماونت	US	Rosemount
+520595	راينشتيتن	DE	Rheinstetten
+1011120	ريفيربانك	US	Riverbank
+829812	ريمافسكا سوبوتا	SK	Rimavská Sobota
+1207486	روزفيل	US	Roseville	ميشيغان
+773225	ريوبامبا	EC	Quevedo	مقاطعة لوس ريوس
+823785	رونوبي	SE	Ronneby
+130167	روي	US	Roy
+572701	رودنتال	DE	Rödental
+11114	روتن	DE	Rüthen
+174185	راياجسك	RU	Ryazhsk
+46849	رايشنباخ إم فوغتلاند	DE	Reichenbach im Vogtland
+994772	ريفييرا بيتش	US	Riviera Beach
+1355911	رويلي	CN	Ruili
+182979	رادن	DE	Rahden
+986098	ريبون	US	Ripon	كاليفورنيا
+61668	رمزك	DE	Remseck am Neckar
+550676	رنينغن	DE	Renningen
+193288	ريج	RU	Rezh
+494627	رولا	DE	Ruhla
+11039	رادهفورمفالد	DE	Radevormwald
+270463	ريكوزينتاكاتا	JP	Rikuzentakata
+49659	روغل	LI	Ruggell
+2273536	ريفل	US	Rifle
+871383	رانكفايل	AT	Rankweil
+1992875	رامسي	US	Ramsey
+267888	روجنافا	SK	Rožňava
+569656	ريدشتات	DE	Riedstadt
+2915530	رأس الناقورة		Rosh HaNikra
+1017387	روجا، أوروغواي	UY	Rocha
+218768	رابول	PG	Rabaul
+2271328	روستون	US	Ruston
+184617	رايتشيخينسك	RU	Raychikhinsk
+857310	ريتو	JP	Rittō-shi
+959906	رايتاون	US	Raytown
+243474	ريز ألمانيا	DE	Rees
+193363	روشال	RU	Roshal
+558631	روتنبورغ أن در فولدا	DE	Rotenburg an der Fulda
+79929	راسلفيل	US	Russellville	ألاباما
+603240	ريفرتون	US	Riverton	وايومنغ
+193318	رودنيكي	RU	Rodniki
+22867	رامشتاين-ميزنباخ	DE	Ramstein-Miesenbach
+637444	روزنبرغ	US	Rosenberg
+1015123	رايونج	TH	Rayong
+273702	روكروا	FR	Rocroi
+483319	ريتشفيلد	US	Richfield	يوتا
+1924299	روجرز	US	Rogers	منيسوتا
+506775	روجايي	ME	Rožaje
+571959	ريبنيتس-دامغارتن	DE	Ribnitz-Damgarten
+737634	روزدلينا	UA	Rozdilna
+161827	رسنه	MK	Resen
+555643	روننبرغ	DE	Ronnenberg
+2385234	رويال بالم بيتش	US	Royal Palm Beach
+991318	رادوفيتش	MK	Radoviš
+2166182	روديبورت	ZA	Roodepoort
+1003654	رادكليف	US	Radcliff
+961272	ريتشموند	US	Richmond	تكساس
+958137	رولينز	US	Rawlins
+1003082	راهواي	US	Rahway
+428366	ريفرسايد	US	Riverside	أوهايو
+184537	رادوجني، أوكروغ خانتي-مانسي الذاتية	RU	Raduzhny
+943652	ريف إينونغو	CD	Inongo
+967688	رباط كريم	IR	Robat Karim
+200581	ريدة	DE	Rhede
+1379757	ري	US	Rye
+982338	روكبورت	US	Rockport	تكساس
+985257	ريو فيستا	US	Rio Vista
+122753	راينهايم	DE	Reinheim
+990990	راتون	US	Raton
+1677925	ريدجوود	US	Ridgewood
+1949395	راجوري	IN	Rajauri
+273949	ردينغ ألمانيا	DE	Roding
+981868	ريو غراندي سيتي	US	Rio Grande City
+489059	ريغن	DE	Regen
+1023330	رأس العين	SY	Ras al-Ayn
+49814	رهاو	DE	Rehau
+582006	رولينج ميدوز	US	Rolling Meadows
+2560260	رمة الهيب		Rumat al-Heib
+71180	روخليتس	DE	Rochlitz
+888697	رامهرمز	IR	Ramhormoz
+95138	رو	IT	Ro
+633371	رآسيبوري	FI	Raseborg
+1009316	رانكورن	GB	Runcorn
+193388	رودنايا	RU	Rudnya
+586070	رادفورد	US	Radford
+658562	راسينياي	LT	Raseiniai
+953528	رولينغ هيلس إستاتيس	US	Rolling Hills Estates
+141804	رووان نوراندا	CA	Rouyn-Noranda
+267220	ريبابلك	US	Republic
+68227	ريكترسفيل	CH	Richterswil
+989843	رافينا	US	Ravenna
+1004761	روكي ريفير	US	Rocky River
+1544846	رومولوس	US	Romulus
+753930	ريغفيلد	US	Ridgefield
+193419	رايبنوي	RU	Rybnoye
+503737	راين	DE	Rain
+521204	روتنباخ آن در بغنيتز	DE	Röthenbach an der Pegnitz
+2916856	الريحانية		Rehaniya
+79710	رينبو سيتي	US	Rainbow City
+65125	رومانسهورن	CH	Romanshorn
+487513	ريوت	AT	Reutte
+64205	ريغنسدورف	CH	Regensdorf
+7282406	رافات، سلفيت		Rafat, Salfit
+2028322	رونوك رابيدز	US	Roanoke Rapids
+1012403	روميوفيل	US	Romeoville
+504255	روتاش-إيجرن	DE	Rottach-Egern
+2045704	روبينسدل	US	Robbinsdale
+269015	ريدسفيل	US	Reidsville
+2076464	راموس ميخيا	AR	Ramos Mejía
+2903530	راس كركر		Ras Karkar
+955130	رايمور	US	Raymore
+1867822	الرستن	SY	Al-Rastan
+985276	روبيرت	US	Rupert
+1991004	روسلفيل	US	Russellville
+1022512	ريف كارونجا	MW	Karonga
+539386	رايناو	DE	Rheinau
+2078053	روكلاند	US	Rockland
+1018266	روتشستر	US	Rochester	ميشيغان
+745981	رفيفيم		Revivim
+3260888	ريفرديل	US	Riverdale	جورجيا
+1516471	راثدروم	US	Rathdrum
+847213	روفيتسا	SK	Revúca
+537268	راينسبرغ	DE	Rheinsberg
+1848450	ريدينغ	US	Reading	أوهايو
+2233322	ريفرفيو	US	Riverview
+2916585	رشبون		Rishpon
+991186	روتشستر	US	Rochester	إنديانا
+979250	رايموندفيل	US	Raymondville
+2049990	راند ليك بيتش	US	Round Lake Beach
+581910	ريتشموند هيل	US	Richmond Hill
+541873	ريهبورغ-لوكوم	DE	Rehburg-Loccum
+2916818	رموت منشيه		Ramot Menashe
+1928388	رامونا	US	Ramona
+635806	رونكل	DE	Runkel
+538643	روتسهايم	DE	Rutesheim
+986189	ريد واك	US	Red Oak
+7215298	راوجان	BD	Raozan Upazila
+142024	ريفري دو لوب	CA	Rivière-du-Loup
+732538	راموت هشافيم		Ramot HaShavim
+8770	رادهبورغ	DE	Radeburg
+386988	ريتشاني	CZ	Říčany
+986072	روكيتساني	CZ	Rokycany
+69752	روتي	CH	Rüti
+157462	رايشنباخ	DE	Reichenbach
+2547954	رمانة، الناصرة		Rumana
+2508487	روسلي	US	Roselle
+1924130	ريدوود فولز	US	Redwood Falls
+71148	روسفاين	DE	Roßwein
+1000091	ريخنوف ناد كنيجنو	CZ	Rychnov nad Kněžnou
+2534964	ريدفورد	US	Redford
+2318684	ريدينج	US	Reading
+575294	روشيل	US	Rochelle
+79264	روبرتسديل	US	Robertsdale
+1399102	رشافيم		Reshafim
+961954	ريتشموند هايتس	US	Richmond Heights
+2296366	راندبورغ	ZA	Randburg
+536247	ردألبن	DE	Rodalben
+1001416	روسو	US	Roseau
+970506	روسك	US	Rusk
+371281	روبنسون	US	Robinson	إلينوي
+846589	الرحل الجديد	MT	Paola
+584055	رادزيونكوف	PL	Radzionków
+1002641	رينلاندر	US	Rhinelander
+1516448	ريغبي	US	Rigby
+1878991	الرس	SA	Ar Rass
+1202986	ريفو	JP	Rifu
+700050	ريهوبوث	NA	Rehoboth
+623474	راونهايم	DE	Raunheim
+1380769	رينسيلار	US	Rensselaer	نيويورك
+44573	رحل الزبوج	MT	Żebbuġ
+10039	رينسفاوده	NL	Renswoude
+157095	روتنبرج	DE	Rothenburg
+10776	روتا	DE	Rötha
+22955	روكنهاوزن	DE	Rockenhausen
+79278	رونوك	US	Roanoke	ألاباما
+15911	رافنه ناد كروشكيم	SI	Ravne na Koroškem
+2674767	روشفيل	US	Rushville
+744001	رحل طرشان	MT	Tarxien
+1931592	روسيل	US	Russell
+625828	ريتشلاند	US	Richland	مسيسيبي
+1569304	ريفر فولز	US	River Falls
+46900	رودهفيش	DE	Rodewisch
+2483900	راسي	IN	Reasi
+405742	رادومير	BG	Radomir
+975173	رويز سيتي	US	Royse City
+958163	ريف أوست-أوردينسكي	RU	Ust-Ordynsky
+3240333	رينسيلار	US	Rensselaer	إنديانا
+42024	روسالس	PH	Rosales
+621237	روزباخ فور در هويه	DE	Rosbach vor der Höhe
+43983	رانغل	US	Wrangell
+2471226	رفائيل كاستيلو	AR	Rafael Castillo
+755604	راندالستاون	US	Randallstown
+981477	روبنسون	US	Robinson	تكساس
+1924440	ريبلي	US	Ripley	مسيسيبي
+7292932	رانجونية أوبازيلة	BD	Rangunia Upazila
+506282	روتس	DE	Rötz
+253472	رامسآو	DE	Ramsau bei Berchtesgaden
+765391	روسفورد	US	Rossford
+565492	رودنبرغ	DE	Rodenberg
+60556	راونبرغ	DE	Rauenberg
+535758	رومهيلد	DE	Römhild
+1193749	ردكار	GB	Redcar
+955399	ريتشموند	US	Richmond	ميزوري
+3285866	ريدسبورت	US	Reedsport
+93022	روما	US	Roma	تكساس
+961808	روكفيل سنتر	US	Rockville Centre
+111677	ريزال	PH	Rizal
+2267331	روزدال	US	Rosedale
+1489677	رانتشو سان دييغو	US	Rancho San Diego
+58462	راس لانوف	LY	Ras Lanuf
+1000495	ريوا	IN	Rewa
+129941	ريفرديل	US	Riverdale	يوتا
+2005156	روساموند	US	Rosamond
+539463	راينفلد	DE	Reinfeld
+534613	رنشن	DE	Renchen
+578614	روك فولز	US	Rock Falls
+1505990	ريدجفيلد	US	Ridgefield
+2272529	ريد بانك	US	Red Bank	تينيسي
+1005678	ريتمان	US	Rittman
+2049746	ريفر روغ	US	River Rouge
+572601	روهلاند	DE	Ruhland
+2666736	راند ليك	US	Round Lake
+969223	رونوك	US	Roanoke	تكساس
+3110231	رومنغي	BI	Rumonge
+1890612	روكسبورو	US	Roxboro
+1963086	ريو برافو	MX	Río Bravo
+2500974	ريتشموند	GB	Richmond
+967881	ريتشموند هايهتس	US	Richmond Heights
+1025333	ريبون	US	Ripon	ويسكونسن
+2029773	روكنغهام	US	Rockingham
+1929828	ريبلي	US	Ripley	تينيسي
+1570007	رايز ليك	US	Rice Lake
+1025637	رانتول	US	Rantoul
+979142	ريد اوك	US	Red Oak
+653358	راين	US	Rayne
+13279	راب	HR	Rab
+2299339	ريفر فورست	US	River Forest
+615693	رينفرو	GB	Renfrew
+959349	ريد لودج	US	Red Lodge
+2592299	رولاند بارك	US	Roeland Park
+656442	ريدجفيلد بارك	US	Ridgefield Park
+766923	ركريو	AR	Recreo
+929605	رازلوغ	BG	Razlog
+168420	رغبي	US	Rugby
+2396741	رينكون	US	Rincon
+18746	روسكوفيك	AL	Roskovec
+909333	راجتس	SK	Rajec
+2148211	ريتشون بارك	US	Richton Park
+7293075	رانيشنكيل	BD	Ranisankail Upazila
+2544177	ريو ديل	US	Rio Dell
+2380585	رويدوسو	US	Ruidoso
+959304	رالستون	US	Ralston
+79346	رينسفيل	US	Rainsville
+9611	ريكمانسوورث	GB	Rickmansworth
+1573527	روبستاون	US	Robstown
+1404020	رأس غارب	EG	Ras Gharib
+2287588	روثرجلين	GB	Rutherglen
+2154437	ريوليندا	US	Rio Linda
+990888	روك رابيدز	US	Rock Rapids
+552481	رانسباخ-باومباخ	DE	Ransbach-Baumbach
+628635	رايشلسهايم	DE	Reichelsheim
+1248027	رانغاماتي	BD	Rangamati
+507487	رينك	DE	Rieneck
+1487593	رامبور	IN	Rampur
+552513	رافنشتاين	DE	Ravenstein
+129946	روزفلت	US	Roosevelt	يوتا
+2248599	رشدية	TR	Reşadiye
+139639	روسكو	US	Roscoe
+1004602	رشمل	TR	Yeşilli
+783421	ريفر غروف	US	River Grove
+776556	رايد	GB	Ryde
+7289513	رامغتي	BD	Ramgati Upazila
+1029634	الرطبة	IQ	Ar Rutba
+506515	روتينغن	DE	Röttingen
+2747056	روس	US	Ross
+969867	ريتشلاند هيلز	US	Richland Hills
+975650	ريفيوجيو	US	Refugio
+280304	ريغاو	AT	Regau
+112733	رولفيل	US	Ruleville
+1925666	روكويل سيتي	US	Rockwell City
+754812	ريدلاند	US	Redland	ماريلند
+2546441	ريف تشيوكاي	MY	Chukai
+1512748	ريتزفيل	US	Ritzville
+955369	راوندأب	US	Roundup
+177080	ريفر أوكس	US	River Oaks
+958507	رولينغ هيلس	US	Rolling Hills
+1006165	ريو برانكو	UY	Río Branco
+765726	رودسر	IR	Rudsar
+1779125	ريموند	US	Raymond
+1018116	رويجي	BI	Ruyigi
+1921486	رايزينغ صن	US	Rising Sun
+1569965	ريتشلاند سنتر	US	Richland Center
+2127223	رافينا، أتيكي	GR	Rafina
+754985	روسفيل	US	Rossville
+772856	رولينغ فورك	US	Rolling Fork
+1014296	ريف بروفيدينيا	RU	Provideniya
+2291654	ريميديوس دي إسكالادا	AR	Remedios de Escalada
+755824	روكفيل	US	Rockville	كونيتيكت
+1649551	روسمور	US	Rossmoor
+979056	روكوود	US	Rockwood
+250276	رشتان	UZ	Rishton
+3240362	روكبورت	US	Rockport	إنديانا
+754948	ريفرديل بارك	US	Riverdale Park
+1590880	روكفورد	US	Rockford	ميشيغان
+1069835	الربوة	PK	Rabwah
+2065882	روسدل	US	Rosedale
+2166239	روتردام	US	Rotterdam
+990994	ريد ليك فولز	US	Red Lake Falls
+1858363	ريتشموند	US	Richmond	ميشيغان
+246069	روتانا	BI	Rutana
+2131826	رأس لفان	QA	Ras Laffan Industrial City
+1922254	رايجاره	IN	Raigarh
+862341	رامشير	IR	Ramshir
+2462183	ريفرسايد	US	Riverside	إلينوي
+499375	ريف دارو	PG	Daru
+2668893	ريفرديل	US	Riverdale	إلينوي
+673185	ريف باتوري	CM	Batouri
+372592	روزندال	NL	Rozendaal
+994351	ريو ترسيرو	AR	Río Tercero
+1570118	ريدسبورغ	US	Reedsburg
+376329	روسيث	GB	Rosyth
+287722	ريف نشيلنجي	ZM	Nchelenge
+2457100	رفح	EG	Rafah
+3459768	رونكونكوما	US	Ronkonkoma
+970214	ريندون	US	Rendon
+1002638	روبيو	VE	Rubio
+889039	رفانسر	IR	Ravansar
+1023298	رفاهية	TR	Refahiye
+981773	روكليد	US	Rockdale
+701011	راغون-يسنيتس	DE	Raguhn-Jeßnitz
+2630688	رضوان شهر	IR	Rezvanshahr
+604194	رادوفليجيتسا	SI	Radovljica
+1926981	روتشفورد	GB	Rochford
+2271446	ريد هيل	US	Red Hill
+1949364	رواري	IN	Rewari
+2195778	رافائيل كالسادا	AR	Rafael Calzada
+3451834	روزفلت	US	Roosevelt	نيويورك
+14230710	رانجسيت	TH	Rangsit
+749372	روريناباكوي	BO	Rurrenabaque
+766927	رودبار	IR	Rudbar
+2339403	راكتون	US	Rockton
+643726	رولا	US	Rolla	داكوتا الشمالية
+97291034	رفحاء	SA	Rafha
+2282491	روكيريك	US	Rockcreek
+753965	روزاريفيل	US	Rosaryville
+2025227	روليسفيل	US	Rolesville
+2490142	رانتشو كالافيراس	US	Rancho Calaveras
+1234718	رومزي	GB	Romsey
+918830	ريف خاتانغا	RU	Khatanga
+1975525	ريتفيك	SE	Rättvik
+56126	ريو بينو	CL	Río Bueno
+2001490	روزملين	NL	Rosmalen
+789794	رحل بلزان	MT	Balzan
+2154341	راسلاند	US	Raceland
+1893229	ريفيلستوك، كولومبيا البريطانية	CA	Revelstoke
+2731777	رامبان	IN	Ramban
+1358642	رانزان	JP	Ranzan
+980999	راند ليك بارك	US	Round Lake Park
+1019529	روزنبرخ	NL	Rozenburg
+14208650	ريف تاكسيمو	RU	Taksimo
+1206630	روكونوه	JP	Rokunohe
+1373601	ريتشلاندز	US	Richlands
+2579166	رالي هيلز	US	Raleigh Hills
+1087560	ريو	JP	Ryūō-chō
+3321405	رينالا خورد	PK	Renala Khurd
+1934124	ريف أوست كامتشاتسك	RU	Ust-Kamchatsk
+1505161	روتشستر	US	Rochester	واشنطن
+141954	روبيرفال	CA	Roberval
+3316248	ريد تشوت	US	Red Chute
+3459765	روكي بوينت	US	Rocky Point
+3461788	ريدج	US	Ridge
+2991100	ريف بانوكو	MX	Pánuco
+2151254	ريتشموند	US	Richmond	رود آيلاند
+985566	روكيه غونزاليس، ريو غراندي دو سول	BR	Roque Gonzales, Rio Grande do Sul
+1754005	رستم أباد	IR	Rostamabad
+1020718	روركي	IN	Roorkee
+2571410	ريف بيهيهيابان	MX	Pijijiapan
+2576971	رينهام	GB	Rainham
+1771945	رودهن	IR	Rudehen
+2462685	ريتفورد	GB	Retford
+705809	ريف نوغليكي	RU	Nogliki
+142196	روزميري	CA	Rosemère
+1942363	رانشيتس	US	Ranchettes
+1362335	روكاشو	JP	Rokkasho
+3453021	راي بروك	US	Rye Brook
+2628801	راور	IR	Ravar
+2886632	روثرهايت	GB	Rotherhithe
+3246396	رتوديرو	PK	Ratodero
+170714	راموتسوا	BW	Ramotswa
+1187345	روثرفورد	US	Rutherford
+3088462	روسلين هايهتس	US	Roslyn Heights
+2048572	ريد بانك	US	Red Bank	كارولاينا الجنوبية
+2072096	ريمايندرفيل	US	Reminderville
+615773	رازان	IR	Razan
+1275240	ريف سونتار	RU	Suntar
+614798	ريفرسايد	US	Riverside	ماريلند
+797824	راميتان	UZ	Romitan
+912758	ريف ماغداغاتشي	RU	Magdagachi
+1087147	رامبلوود	US	Ramblewood
+2630596	راميان	IR	Ramian
+2034575	رانغيورا	NZ	Rangiora
+3057456	روهمبتون	GB	Roehampton
+1018495	راييفسكي	RU	Rayevsky
+2416555	رابر	IR	Rabor
+909858	رندويك	AU	Randwick
+2427575	رحيم أباد	IR	Rahimabad
+1087257	رامتاون	US	Ramtown
+1023540	روساريو	UY	Rosario
+2354244	راوة	IQ	Rawa
+960119	روفينو	AR	Rufino
+2137857	رستاق	AF	Rostaq
+2565349	روغون	TJ	Roghun
+657012	الرهد	SD	Ar Rahad
+3015885	روكاواي	US	Rockaway Township
+7283492	الرحمانية	EG	Rahmaniya
+537826	روتشيلد	US	Rothschild
+2783970	رانسون	US	Ranson
+7285815	راجستلي	BD	Rajasthali Upazila
+498130	راين	IR	Rayen
+2633238	رستمكلا	IR	Rostamkola
+1012076	ريتشموند	AU	Richmond	فكتوريا
+1570804	ريب ماونتن	US	Rib Mountain
+2143987	رنفرو	CA	Renfrew
+4121918	ربط	IR	Rabat
+910276	ريف نوفي أويان	RU	Novy Uoyan
+765659	رونيز	IR	Roniz
+1743575	روكي ماونتن هاوس	CA	Rocky Mountain House
+2125362	رداع	YE	Rada'a
+1410272	ريو كولورادو	AR	Río Colorado
+3446117	رويان	IR	Royan
+4846263	روستوف	AZ	Rustov
+10879828	روتشينغ	CN	Rucheng
+581373	رشتخوار	IR	Roshtkhar
+936543	راسك	IR	Rask
+1263367	ريدلاند	US	Redland	ألاباما
+24896685	الركبان	SY	Rukban
+1184688	ريهوكو	JP	Reihoku
+2063327	روما	AU	Roma
+3434314	روب، بال	ET	Robe
+2724644	راز	IR	Raz
+1737281	ريف كافاليروفو	RU	Kavalerovo
+1006309	رايد	AU	Ryde
+4197720	ريف أغريم	RU	Igrim
+985467	ريدة	YE	Raydah
+1770199	ريوش	IR	Rivash
+97291030	رابغ	SA	Rabigh
+4401600	ريبناية سلوبودة	RU	Rybnaya Sloboda
+1004716	رأس الماء	MA	Ras Kebdana
+3441236	الرماني	MA	Rommani
+606345	ريف شامفا	ZW	Shamva
+4349550	راجاماكى	FI	Rajamäki
+12214073	ريصانة الجنوبية	MA	Rissana Janoubia
+7294639	راس بعلبك	LB	Ras Baalbek
+23993047	ريبوليت	ES	Ripollet
+195028	ريحان أباد	IR	ReihanAbad
+19921114	راس العين	MA	Ras El Ain
+3442852	روسو	SN	Rosso
+7376766	رودكي	TJ	Rudaki
+1770186	رضويه	IR	Razaviyeh
+7294653	رأس البر	EG	Ras El Bar
+3400385	روكديل	AU	Rockdale
+12214072	ريصانة الشمالية	MA	Rissana Chamalia
+12212743	رأس العين الشاوية	MA	Ras El Ain Chaouia
+20403827	رأس عين الرحامنة	MA	Ras Ain Rhamna
+12187698	الرتبة	MA	Ratba
+1184885	ريتشموند	AU	Richmond	نيوساوث ويلز
+1897654	روتستاون	US	Rootstown Township
+7294686	رأس الواد	MA	Ras el Oued
+3419779	راس تابودا	MA	Ras Tabouda
+3432017	ريسبيرغن	NL	Rijsbergen
+3055936	الرتب	MA	Er Rteb
+12213975	رياح	MA	Riyah
+16862201	الربع الفوقي	MA	Rbaa El Fouki
+3423400	الرڭادة	MA	Reggada
+16862005	راس القصر	MA	Ras Laksar
+97291686	رماح	SA	Rumah
+5392456	الرميلة	MA	Ermila
+7334353	ريمة	MA	Rima
+20386361	الروحة	MA	Errouha
+97291683	رنية	SA	Ranyah
+7283388	رحالة	MA	Rahhala
+12212727	رأس الخشوفة	SY	Ras al-Khashufah
+12187648	الراهدة، تعز	YE	Ar Rahidah
+12212719	رأس اجري	MA	Ras Ijerri
+97291738	رياض الخبراء	SA	Riyadh Al Khabra
+7332423	ريدينغز	GB	Riddings
+5810970	رضوان	IR	Rezvan
+7379131	الرميلة	SA	Rumailah
+21053581	ريو بلانكو	NI	Río Blanco
+4783078	الركوبة	SA	Ar Rukubah
+21053585	روسيتا	NI	Rosita
+138166505	الربيضة	IQ	ar Rubaydha
+22928906	رأس الماء	DZ	Ras El Ma
+12187948	الروضة	YE	Ar Rawdah
+12213196	رحاب، إب	YE	Rihab
+138208311	الربط	IQ	ar Ribut
+141337783	روبيرتو غونساليس	NI	Roberto González

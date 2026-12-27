@@ -1,0 +1,1393 @@
+3630	Джакарта	ID	Jakarta
+3766	Дамаск	SY	Damascus
+1354	Дакка	BD	Dhaka
+1761	Дублин	IE	Dublin	Ленстер
+612	Дубай	AE	Dubai
+612	Дубай	AE	Dubai		дубаи город
+612	Дубай	AE	Dubai		дубаиск
+1353	Дели	IN	Delhi
+1877	Донгхой	VN	Đồng Hới
+3861	Доха	QA	Doha
+16554	Денвер	US	Denver
+1731	Дрезден	DE	Dresden
+36600	Гаага	NL	The Hague		ден хаг
+3718	Дакар	SN	Dakar
+9365	Душанбе	TJ	Dushanbe
+9365	Душанбе	TJ	Dushanbe		дюшамбе
+16557	Даллас	US	Dallas	Техас
+374365	Джидда	SA	Jeddah
+12439	Детройт	US	Detroit
+12439	Детройт	US	Detroit		детроит город
+12439	Детройт	US	Detroit		детроит мичиган
+12439	Детройт	US	Detroit		детроит сша
+1718	Дюссельдорф	DE	Düsseldorf
+1792	Гданьск	PL	Gdańsk		данциг
+83285	Дуррес	AL	Durrës
+83285	Дуррес	AL	Durrës		дураццо
+83285	Дуррес	AL	Durrës		диррахии
+83285	Дуррес	AL	Durrës		драч
+83285	Дуррес	AL	Durrës		диррахиум
+83285	Дуррес	AL	Durrës		дратч
+83285	Дуррес	AL	Durrës		дурц
+83285	Дуррес	AL	Durrës		дуресси
+66485	Джайпур	IN	Jaipur
+1960	Дар-эс-Салам	TZ	Dar es Salaam
+1295	Дортмунд	DE	Dortmund
+9310	Дили	TL	Dili
+1947	Джуба	SS	Juba
+3866	Додома	TZ	Dodoma
+25282	Дананг	VN	Da Nang
+43070	Донецк	UA	Donetsk
+3604	Джибути	DJ	Djibouti
+48256	Днепр	UA	Dnipro
+48256	Днепр	UA	Dnipro		днепропетровск
+48256	Днепр	UA	Dnipro		днепрослав
+16568	Джэксонвилл	US	Jacksonville	Флорида
+10717	Джорджтаун	GY	Georgetown
+39709	Де-Мойн	US	Des Moines	Айова
+5468	Дурбан	ZA	Durban
+16959	Урумчи	CN	Ürümqi		дихуа
+28198	Джэксон	US	Jackson	Миссисипи
+28198	Джэксон	US	Jackson	Миссисипи	джексон
+7003	Дижон	FR	Dijon
+7003	Дижон	FR	Dijon		дижон город
+7003	Дижон	FR	Dijon		дижон коммуна
+11568	Дарвин	AU	Darwin
+2100	Дуйсбург	DE	Duisburg
+2100	Дуйсбург	DE	Duisburg		дюисбург
+40811	Сухуми	GE	Sukhumi		диоскуриада
+5196	Грозный	RU	Grozny		джохар
+13972	Тарту	EE	Tartu		дерпт
+74881	Далянь	CN	Dalian
+74881	Далянь	CN	Dalian		даирэн
+74881	Далянь	CN	Dalian		дальнии
+25804	Тронхейм	NO	Trondheim		дронгеим
+25804	Тронхейм	NO	Trondheim		дронтгеим
+79880	Дебрецен	HU	Debrecen
+79880	Дебрецен	HU	Debrecen		дебречин
+33518	Довер	US	Dover	Делавэр
+2973	Дармштадт	DE	Darmstadt
+22690	Мец	FR	Metz		диводур
+132830	Дуала	CM	Douala
+28180	Джефферсон-Сити	US	Jefferson City	Миссури
+1722	Дубровник	HR	Dubrovnik
+83387	Диярбакыр	TR	Diyarbakır
+83387	Диярбакыр	TR	Diyarbakır		диярбакир
+83387	Диярбакыр	TR	Diyarbakır		диарбекир
+7568	Джокьякарта	ID	Yogyakarta
+2746	Рязань	RU	Ryazan		десантная столица
+11506	Денпасар	ID	Denpasar
+59218	Дунгуань	CN	Dongguan	Гуандун
+25281	Далат	VN	Đà Lạt
+5239	Владикавказ	RU	Vladikavkaz		дзауджикау
+13678	Агридженто	IT	Agrigento		джирдженти
+200019	Джодхпур	IN	Jodhpur
+168866	Эскишехир	TR	Eskişehir		дорилеи
+690	Делфт	NL	Delft
+134494	Дьёр	HU	Győr
+134494	Дьёр	HU	Győr		дьор
+170967	Денизли	TR	Denizli
+43475	Дерби	GB	Derby
+231318	Джохор-Бару	MY	Johor Bahru
+231318	Джохор-Бару	MY	Johor Bahru		джохор бахру
+26339	Джерси-Сити	US	Jersey City
+26339	Джерси-Сити	US	Jersey City		джерси cити
+80021	Даугавпилс	LV	Daugavpils
+80021	Даугавпилс	LV	Daugavpils		дюнабург
+80021	Даугавпилс	LV	Daugavpils		двинск
+80021	Даугавпилс	LV	Daugavpils		динабург
+1473	Давао	PH	Davao City
+199528	Дехрадун	IN	Dehradun
+199528	Дехрадун	IN	Dehradun		дехра дун
+123709	Данди	GB	Dundee
+131416	Дербент	RU	Derbent
+39971	Джела	IT	Gela
+160320	Эд-Даммам	SA	Dammam		даммам
+200054	Джамшедпур	IN	Jamshedpur
+200878	Джабалпур	IN	Jabalpur
+374748	Дженин		Jenin
+61092	Джорджтаун	MY	George Town
+26421	Дордрехт	NL	Dordrecht
+169997	Дарджилинг	IN	Darjeeling
+169997	Дарджилинг	IN	Darjeeling		дарджилинг город
+33377	Джаландхар	IN	Jalandhar
+137271	Кота-Кинабалу	MY	Kota Kinabalu		джесселтон
+10396	Депок	ID	Depok
+271911	Диспур	IN	Dispur
+34739	Дейтон	US	Dayton	Огайо
+34739	Дейтон	US	Dayton	Огайо	дэитон
+1015472	Джебалия		Jabalia	Северная Газа
+133073	Данидин	NZ	Dunedin
+133073	Данидин	NZ	Dunedin		донедин
+133073	Данидин	NZ	Dunedin		данедин
+163584	Дерри	GB	Derry
+242995	Джханси	IN	Jhansi
+27860	Джаяпура	ID	Jayapura
+152396	Димона		Dimona
+18569	Дуглас	IM	Douglas
+49229	Дарем	US	Durham	Северная Каролина
+485708	Дулут	US	Duluth	Миннесота
+68097	Давос	CH	Davos
+72125	Джульяно-ин-Кампанья	IT	Giugliano in Campania
+183303	Джелалабад	AF	Jalalabad
+75110	Даньдун	CN	Dandong
+72877	Датун	CN	Datong
+255455	Джамму	IN	Jammu
+179815	Дарем	GB	Durham
+179815	Дарем	GB	Durham		дарэм
+179815	Дарем	GB	Durham		дергем город в англии
+179815	Дарем	GB	Durham		дархем
+193486	Дыре-Дауа	ET	Dire Dawa
+26887	Давенпорт	US	Davenport	Айова
+231765	Джелонг	AU	Geelong
+1154	Джамнагар	IN	Jamnagar
+239097	Дайр-эз-Заур	SY	Deir ez-Zor
+179224	Дувр	GB	Dover
+179224	Дувр	GB	Dover		дувер
+168668	Добрич	BG	Dobrich
+3922	Детмольд	DE	Detmold
+3907	Дельменхорст	DE	Delmenhorst
+7077	Дахау	DE	Dachau
+7077	Дахау	DE	Dachau		дахау город
+206885	Дюздже	TR	Düzce
+490595	Дейтона-Бич	US	Daytona Beach
+557383	Дейр аль-Балах		Deir al-Balah
+1020637	Джехром	IR	Jahrom
+33271	Донгнай	VN	Đồng Nai
+189383	Думьят	EG	Damietta
+321079	Джос	NG	Jos
+304848	Дацин	CN	Daqing
+135466	Дубна	RU	Dubna	Московская область
+186182	Дхарамсала	IN	Dharamshala
+186182	Дхарамсала	IN	Dharamshala		дхармасала
+186182	Дхарамсала	IN	Dharamshala		дарамсала
+186182	Дхарамсала	IN	Dharamshala		дхармсала
+186182	Дхарамсала	IN	Dharamshala		дхармшала
+76493	Дзержинск	RU	Dzerzhinsk
+40345	Джолиет	US	Joliet
+487672	Дашогуз	TM	Daşoguz
+7578	Джамби	ID	Jambi
+430464	Дирборн	US	Dearborn
+193021	Дуки-ди-Кашиас	BR	Duque de Caxias
+108672	Домброва-Гурнича	PL	Dąbrowa Górnicza
+162880	Дэчжоу	CN	Dezhou
+11864	Джунагадх	IN	Junagadh
+215277	Джафна	LK	Jaffna
+1884	Дюрен	DE	Düren
+185346	Джейхан	TR	Ceyhan
+172996	Джорджтаун	KY	George Town
+128306	Дентон	US	Denton
+58900	Донкастер	GB	Doncaster
+425996	Дэян	CN	Deyang
+135285	Димитровград	RU	Dimitrovgrad
+238217	Даръа	SY	Daraa
+242898	Джайсалмер	IN	Jaisalmer
+146307	Дечин	CZ	Děčín
+152831	Дахук	IQ	Duhok
+328153	Даманхур	EG	Damanhur
+372414	Дунъин	CN	Dongying
+427488	Дачжоу	CN	Dazhou
+501709	Джинджа	UG	Jinja
+158821	Дрогобыч	UA	Drohobych
+63896	Делемон	CH	Delémont
+102334	Дмитров	RU	Dmitrov
+605142	Дизфуль	IR	Dezful
+135410	Домодедово	RU	Domodedovo
+169247	Добой	BA	Doboj
+193890	Дробета-Турну-Северин	RO	Drobeta-Turnu Severin
+5088	Дургапур	IN	Durgapur
+235571	Дархан	MN	Darkhan
+395863	Дисук	EG	Desouk
+49198	Данбери	US	Danbury
+2794758	Джельфа	DZ	Djelfa
+79519	Дотан	US	Dothan
+61455	Джонсборо	US	Jonesboro	Арканзас
+30951	Джалгаон	IN	Jalgaon
+186006	Динси	CN	Dingxi
+488946	Дауни	US	Downey
+79750	Декейтер	US	Decatur	Алабама
+3828	Дессау-Рослау	DE	Dessau-Roßlau
+187812	Дунауйварош	HU	Dunaújváros
+370925	Дейли-Сити	US	Daly City
+13122	Дендермонде	BE	Dendermonde
+135394	Долгопрудный	RU	Dolgoprudny
+16083	Деггендорф	DE	Deggendorf
+6910	Дюльмен	DE	Dülmen
+211950	Данфермлин	GB	Dunfermline
+268915	Дахран	SA	Dhahran
+1026616	Джанг	PK	Jhang
+668546	Дейвис	US	Davis
+919040	Джиллетт	US	Gillette
+202351	Джурджу	RO	Giurgiu
+317865	Джоплин	US	Joplin
+572380	Джизак	UZ	Jizzakh
+161978	Джанкой	UA	Dzhankoi
+1015132	Даньчжоу	CN	Danzhou
+30970	Джеймстаун	SH	Jamestown
+821363	Джизре	TR	Cizre
+849535	Догубаязит	TR	Doğubayazıt
+345204	Дахла		Dakhla
+773603	Дхуле	IN	Dhule
+121551	Джелам	PK	Jhelum
+493794	Дубьюк	US	Dubuque
+582289	Дзёэцу	JP	Jōetsu-shi
+211866	Дерна	LY	Derna
+651891	Диадема	BR	Diadema
+204956	Дандолк	IE	Dundalk
+53742	Донаувёрт	DE	Donauwörth
+12052	Делич	DE	Delitzsch
+83062	Донауэшинген	DE	Donaueschingen
+3939	Динслакен	DE	Dinslaken
+853945	Диндигул	IN	Dindigul
+651874	Дорадус	BR	Dourados
+1266637	Дибругарх	IN	Dibrugarh
+755763	Джиджига	ET	Jijiga
+3978	Дормаген	DE	Dormagen
+63139	Дасмариньяс	PH	Dasmariñas
+26155	Джуния	LB	Jounieh
+506325	Декейтер	US	Decatur	Иллинойс
+36027	Дьенбьенфу	VN	Điện Biên Phủ
+860304	Далоа	CI	Daloa
+503331	Дорчестер	GB	Dorchester
+1025475	Джаунпур	IN	Jaunpur
+207223	Дроэда	IE	Drogheda
+213181	Дарлингтон	GB	Darlington
+3886	Дорстен	DE	Dorsten
+204850	Дева	RO	Deva
+31565	Джараш	JO	Jerash
+580478	Де-Калб	US	DeKalb
+403446	Дума	SY	Douma
+768449	Дайамонд-Бар	US	Diamond Bar
+39569	Дилижан	AM	Dilijan
+837109	Даблин	US	Dublin	Калифорния
+956602	Дург	IN	Durg
+386961	Дес-Плейнс	US	Des Plaines
+474651	Джяковица	XK	Gjakova
+145333	Дзама	JP	Zama
+213832	Дадли	GB	Dudley
+824100	Делрей-Бич	US	Delray Beach
+1023720	Джалинго	NG	Jalingo
+999076	Дера-Гази-Хан	PK	Dera Ghazi Khan
+1192453	Деогарх	IN	Deoghar	Джаркханд
+868198	Джугу	BJ	Djougou
+135482	Дудинка	RU	Dudinka
+54614	Джоя-Тауро	IT	Gioia Tauro
+1012665	Дуранго	US	Durango
+27660	Джизан	SA	Jizan
+48215	Довер	US	Dover	Нью-Гэмпшир
+932184	Дубно	UA	Dubno
+846586	Данвилл	US	Danville	Калифорния
+770571	Джонсон-Сити	US	Johnson City	Теннесси
+2435966	Дура		Dura, Hebron
+990898	Джорджтаун	US	Georgetown	Техас
+647127	Додж-Сити	US	Dodge City
+212841	Драма	GR	Drama
+9913	Димен	NL	Diemen
+7782	Думай	ID	Dumai
+378649	Джанакпур	NP	Janakpurdham
+108247	Динан	BE	Dinant
+244159	Дханбад	IN	Dhanbad
+985409	Джэксон	US	Jackson	Теннесси
+1937201	Джорхат	IN	Jorhat
+385341	Джимма	ET	Jimma
+584849	Дирфилд-Бич	US	Deerfield Beach
+926606	Дивинополис	BR	Divinópolis
+386668	Дайто	JP	Daitō-shi
+755752	Дэссе	ET	Dessie
+977206	Джефферсонвилл	US	Jeffersonville
+230843	Дзуси	JP	Zushi
+764601	Джиср-аз-Зарка		Jisr az-Zarqa
+817247	Дварка	IN	Dwarka
+157795	Дружковка		Druzhkivka
+2667061	Далият-аль-Кармель		Daliyat al-Karmel
+105433	Донецк	RU	Donetsk
+988937	Даблин	US	Dublin	Огайо
+135189	Дзержинский	RU	Dzerzhinsky
+1261509	Друскининкай	LT	Druskininkai
+613180	Джудейда-Макр		Jadeidi-Makr
+1898798	Делтона	US	Deltona
+996830	Долтон	US	Dalton
+257536	Джейнсвилл	US	Janesville
+652035	Дамфрис	GB	Dumfries
+985438	Дейви	US	Davie
+1784180	Дорал	US	Doral
+29019	Дендера	EG	Dendera
+494702	Диллинген-на-Дунае	DE	Dillingen an der Donau
+631849	Диу	IN	Diu
+847295	Даламан	TR	Dalaman
+983861	Джеймстаун	US	Jamestown	Нью-Йорк
+34779	Дамбартон	GB	Dumbarton
+491743	Динкельсбюль	DE	Dinkelsbühl
+71163	Дёбельн	DE	Döbeln
+2000455	Дериндже	TR	Derince
+947404	Дембица	PL	Dębica
+775868	Делано	US	Delano	Калифорния
+61658	Дитцинген	DE	Ditzingen
+135549	Дюртюли	RU	Dyurtyuli
+1023713	Дуце	NG	Dutse
+986183	Делавэр	US	Delaware
+24697413	Дагомба	GH	Dagbon
+30771	Джална	IN	Jalna
+175923	Джабла	SY	Gabala
+852638	Дейна-Пойнт	US	Dana Point
+986398	Дарыджа	TR	Darıca district
+706105	Даббо	AU	Dubbo
+318961	Джяково	HR	Đakovo
+573096	Дезерт-Хот-Спрингс	US	Desert Hot Springs
+214938	Дьюла	HU	Gyula
+2915655	Джальджулия		Jaljulia
+986369	Джэксонвилл	US	Jacksonville	Северная Каролина
+517381	Дилленбург	DE	Dillenburg
+64070	Дитикон	CH	Dietikon
+279009	Давид	PA	David
+134786	Дедовск	RU	Dedovsk
+853559	Дикинсон	US	Dickinson
+14845	Драйайх	DE	Dreieich
+970792	Дель-Рио	US	Del Rio
+986200	Декейтер	US	Decatur	Джорджия
+577334	Данвилл	US	Danville	Иллинойс
+610238	Джиллингем	GB	Gillingham
+225909	Дингольфинг	DE	Dingolfing
+534669	Денисон	US	Denison	Техас
+612599	Дейр-аль-Асад		Deir al-Asad
+695920	Дайсен	JP	Daisen	Акита
+134760	Дальнереченск	RU	Dalnerechensk
+209983	Дьёндьёш	HU	Gyöngyös
+246554	Долизи	CG	Dolisie
+986329	Джупитер	US	Jupiter
+432169	Диполог	PH	Dipolog
+482888	Дрейпер	US	Draper
+405279	Дупница	BG	Dupnitsa
+1191460	Джонс-Крик	US	Johns Creek
+258333	Донауштадт	AT	Donaustadt
+370456	Джордж	ZA	George
+927189	Дуарти	US	Duarte
+463252	Даман	IN	Daman
+720007	Джирофт	IR	Jiroft
+14940	Даттельн	DE	Datteln
+1688300	Джессор	BD	Jashore
+855645	Дурасно	UY	Durazno
+740499	Дэбрэ-Зэйт	ET	Bishoftu
+612483	Дейр-Ханна		Deir Hanna
+498596	Дудерштадт	DE	Duderstadt
+1010360	Дирборн-Хайтс	US	Dearborn Heights
+958144	Дидим	TR	Didim
+50960	Деммин	DE	Demmin
+877247	Джорджтаун	US	Georgetown	Кентукки
+858775	Дартфорд	GB	Dartford
+955523	Дамар	YE	Dhamar
+1017696	Джейкобабад	PK	Jacobabad
+165736	Дусбург	NL	Doesburg
+135386	Добрянка	RU	Dobryanka
+2371760	Дебальцево		Debaltseve
+157472	Долина	UA	Dolyna
+988324	Дёртйол	TR	Dörtyol
+64082	Дюбендорф	CH	Dübendorf
+817276	Дзёё	JP	Jōyō-shi
+1948999	Джеханабад	IN	Jehanabad
+1023722	Даматуру	NG	Damaturu
+499313	Дейнзе	BE	Deinze
+728218	Дадзайфу	JP	Dazaifu
+1208436	Данвуди	US	Dunwoody
+125172	Дагестанские Огни	RU	Dagestanskiye Ogni
+134770	Данилов	RU	Danilov
+720053	Дамган	IR	Damghan
+525493	Дибург	DE	Dieburg
+134740	Давлеканово	RU	Davlekanovo
+1070763	Джонстаун	US	Johnstown	Пенсильвания
+15865	Домжале	SI	Domžale
+16033	Дитценбах	DE	Dietzenbach
+1136189	Дарбханга	IN	Darbhanga
+135559	Дятьково	RU	Dyatkovo
+1527236	Джиш		Jish
+113602	Диксон	US	Dixon	Иллинойс
+2856147	Дугласвилл	US	Douglasville
+377343	Дамбулла	LK	Dambulla
+1949125	Джалпайгури	IN	Jalpaiguri
+135161	Десногорск	RU	Desnogorsk
+975768	Думас	US	Dumas
+238375	Доруд	IR	Dorud
+2911762	Джат		Jatt
+79461	Дафни	US	Daphne
+7054	Дальнегорск	RU	Dalnegorsk
+285751	Дулут	US	Duluth	Джорджия
+988934	Де-Ленд	US	DeLand
+646393	Дунайска-Стреда	SK	Dunajská Streda
+984374	Джэксон	US	Jackson	Мичиган
+511922	Данвилл	US	Danville	Виргиния
+79688	Джэксонвилл	US	Jacksonville	Арканзас
+1006363	Джагдалпур	IN	Jagdalpur
+589309	Долны Кубин	SK	Dolný Kubín
+917838	Джейланпынар	TR	Ceylanpınar district
+135213	Дивногорск	RU	Divnogorsk
+79878	Дуглас	US	Douglas	Аризона
+778251	Дзержонюв	PL	Dzierżoniów
+1020939	Дигос	PH	Digos
+8254	Дхаран	NP	Dharan
+1966879	Джэксон	US	Jackson	Калифорния
+1052658	Джеймстаун	US	Jamestown	Северная Дакота
+1007680	Дадаэб	KE	Dadaab
+481528	Дубница-над-Вагом	SK	Dubnica nad Váhom
+1249888	Дера-Исмаил-Хан	PK	Dera Ismail Khan
+498534	Дипхольц	DE	Diepholz
+871285	Джэксон	US	Jackson	Вайоминг
+577853	Джэксонвилл	US	Jacksonville	Иллинойс
+2601777	Джулис		Julis
+651108	Дефайанс	US	Defiance
+605267	Джералдтон	AU	Geraldton
+743587	Дивриги	TR	Divriği
+24462	Дехивала-Маунт-Лавиния	LK	Dehiwala-Mount Lavinia
+16146	Дельбрюк	DE	Delbrück
+135275	Дигора	RU	Digora
+970904	Дапаон	TG	Durum Town
+3041247	Дункан	US	Duncan
+141940	Драммондвилл	CA	Drummondville
+1007011	Даунерс-Гров	US	Downers Grove
+851149	Дзёсо	JP	Jōsō-shi
+1781699	Джанкшен-Сити	US	Junction City
+858423	Дате	JP	Date	Фукусима
+1120810	Дуран	EC	Durán
+1262380	Даход	IN	Dahod
+981394	Данкавилл	US	Duncanville
+981771	Де-Сото	US	DeSoto	Техас
+2415973	Доброполье		Dobropillia
+264395	Дорфен	DE	Dorfen
+3736036	Джурупа-Вэлли	US	Jurupa Valley
+743236	Дист	BE	Diest
+755197	Дерби	US	Derby	Коннектикут
+630985	Даллас	US	Dallas	Орегон
+135406	Долинск	RU	Dolinsk
+6462	Диппольдисвальде	DE	Dippoldiswalde
+573106	Дойчландсберг	AT	Deutschlandsberg
+1159273	Данао	PH	Danao	Центральные Висайи
+4159797	Джамалпур	BD	Jamalpur
+1758615	Дедем	US	Dedham
+576152	Дженива	US	Geneva	Иллинойс
+688654	Дубоссары	MD	Dubăsari
+1530295	Диво	CI	Divo
+1055850	Дерри	US	Derry
+705705	Девонпорт	AU	Devonport
+755901	Джермантаун	US	Germantown	Мэриленд
+997821	Дельмас	HT	Delmas
+79766	Джаспер	US	Jasper	Алабама
+745989	Дун-Лэаре	IE	Dún Laoghaire
+689820	Дебар	MK	Debar
+1518127	Джером	US	Jerome
+1066487	Данверс	US	Danvers
+934436	Дедугу	BF	Dédougou
+134776	Данков	RU	Dankov
+822808	Даланзадгад	MN	Dalanzadgad
+191300	Дзенцудзи	JP	Zentsūji-shi
+990918	Данидин	US	Dunedin
+188950	Демре	TR	Demre
+547479	Дунакеси	HU	Dunakeszi
+974953	Дьюрант	US	Durant
+165613	Дариен	US	Darien	Коннектикут
+986068	Домажлице	CZ	Domažlice
+331048	Димитровград	BG	Dimitrovgrad
+158408	Диллинген	DE	Dillingen
+39556	Джермук	AM	Jermuk
+851838	Делта	CA	Delta
+651793	Делта	US	Delta
+988813	Деминг	US	Deming
+80874	Донцдорф	DE	Donzdorf
+497697	Дюрбюи	BE	Durbuy
+986903	Диксон	US	Dixon	Калифорния
+2267472	Джаба		Jaba
+2671021	Даблин	US	Dublin	Джорджия
+649955	Дум-Дум	IN	Dum Dum
+504031	Диц	DE	Diez
+219767	Дунаевцы	UA	Dunaivtsi
+137775	Дерби	US	Derby	Канзас
+497138	Дарлово	PL	Darłowo
+588898	Джермантаун	US	Germantown	Теннесси
+1023685	Деория	IN	Deoria, Uttar Pradesh
+135370	Дно	RU	Dno
+768439	Дервента	BA	Derventa
+983720	Дзялдово	PL	Działdowo
+1075299	Дагенем	GB	Dagenham
+1911175	Джонстон	US	Johnston	Айова
+693178	Дате	JP	Date	Хоккайдо
+988923	Данвилл	US	Danville	Кентукки
+163325	Де-Мойн	US	Des Moines	штат Вашингтон
+135456	Дрезна	RU	Drezna
+941441	Джаспер	US	Jasper	Индиана
+910973	Диурбель	SN	Diourbel
+2156427	Дестин	US	Destin
+2713	Дренштайнфурт	DE	Drensteinfurt
+719977	Дараб	IR	Darab
+206649	Дитенхайм	DE	Dietenheim
+985620	Досо	NE	Dosso
+2888698	Дел-Сити	US	Del City
+959843	Джэксон	US	Jackson	Миссури
+591822	Долинская	UA	Dolynska
+323408	Дамме	BE	Damme
+4161769	Динаджпур	BD	Dinajpur
+919778	Данстейбл	GB	Dunstable
+1811258	Дартмут	US	Dartmouth
+105425	Дегтярск	RU	Degtyarsk
+135446	Дорогобуж	RU	Dorogobuzh
+1781710	Декора	US	Decorah
+267360	Дёблинг	AT	Döbling
+1014775	Дапитан	PH	Dapitan
+1003667	Даллас	US	Dallas	Джорджия
+982372	Далхарт	US	Dalhart
+755587	Джорджтаун	US	Georgetown	Делавэр
+2237107	Дженкс	US	Jenks
+578758	Дариен	US	Darien	Иллинойс
+932913	Диядин	TR	Diyadin
+978937	Джаспер	US	Jasper	Техас
+1088760	Довер	US	Dover	Нью-Джерси
+134752	Далматово	RU	Dalmatovo
+951804	Дейрут	EG	Dairut
+674954	Де-Панне	BE	De Panne
+1022305	Данапур	IN	Danapur
+990927	Довер	US	Dover	Огайо
+669566	Доулю	TW	Douliou City
+936464	Далтонгандж	IN	Medininagar
+523394	Дамме	DE	Damme
+486556	Дассель	DE	Dassel
+356655	Даэт	PH	Daet
+1013454	Джульфа	AZ	Julfa
+215244	Диксмёйде	BE	Diksmuide
+2416554	Докучаевск	UA	Dokuchaievsk
+6474	Дона	DE	Dohna
+986171	Денисон	US	Denison	Айова
+1898538	Детройт-Лейкс	US	Detroit Lakes
+509696	Динклаге	DE	Dinklage
+1189758	Денау	UZ	Denov
+82299	Дорнштеттен	DE	Dornstetten
+798765	Джиср-эш-Шугур	SY	Jisr ash-Shughur
+10799	Джове	IT	Giove
+261243	Дманиси	GE	Dmanisi
+2425651	Дундо	AO	Dundo
+570509	Даньшуй	TW	Tamsui District
+1962715	Делисьяс	MX	Delicias
+745065	Деринкую	TR	Derinkuyu
+674049	Декейтер	US	Decatur	Техас
+983732	Демблин	PL	Dęblin
+674469	Дель-Мар	US	Del Mar
+41976	Доккюм	NL	Dokkum
+1903275	Джексон	US	Jackson	Огайо
+1182147	Дедедо	US	Dededo
+370495	Дахаб	EG	Dahab
+134790	Демидов	RU	Demidov
+10890	Дрольсхаген	DE	Drolshagen
+135358	Дмитровск	RU	Dmitrovsk
+79391	Демополис	US	Demopolis
+1004791	Дуглас	US	Douglas	Джорджия
+1012858	Дюзичи	TR	Düziçi
+1173023	Даура	NG	Daura
+195531	Джарамана	SY	Jaramana
+719982	Догонбедан	IR	Dogonbadan
+504639	Деттельбах	DE	Dettelbach
+1320403	Джамейка	US	Jamaica
+1966822	Джефферсон	US	Jefferson	Джорджия
+821321	Донгола	SD	Dongola
+620625	Дикиль	DJ	Dikhil
+1378284	Дженива	US	Geneva	Нью-Йорк
+2002961	Джонстаун	US	Johnstown	Колорадо
+504648	Дитфурт-ан-дер-Альтмюль	DE	Dietfurt
+2374990	Даска	PK	Daska
+1081635	Даду	PK	Dadu
+1003662	Далонега	US	Dahlonega
+1106109	Дергачи	UA	Derhachi
+2603127	Дерик	SY	ديرك المدينة الكوردية
+983438	Дуглас	US	Douglas	Вайоминг
+1267640	Дусит	TH	Dusit
+2016650	Джагтиал	IN	Jagtial
+525508	Дьюсбери	GB	Dewsbury
+530075	Дингельштедт	DE	Dingelstädt
+665502	Джабаль-Али	AE	Jebel Ali
+72360	Дмитриев	RU	Dmitriyev
+603389	Джорджтаун	US	Georgetown	Южная Каролина
+324971	Домброва-Тарновска	PL	Dąbrowa Tarnowska
+1268139	Дуэкуэ	CI	Duékoué
+1020627	Джалилабад	AZ	Jalilabad
+2915531	Дабурия		Daburiyya
+754390	Дандолк	US	Dundalk
+200891	Дзержинск	BY	Dzyarzhynsk
+143664	Двур-Кралове-над-Лабем	CZ	Dvůr Králové nad Labem
+760599	Днепрорудное	UA	Dniprorudne
+135473	Дубовка	RU	Dubovka	Волгоградская область
+506614	Дидорф	DE	Diedorf
+1009209	Деннис	US	Dennis
+1014380	Джанет	DZ	Djanet
+2304016	Джаджар	IN	Jhajjar
+1025468	Джалор	IN	Ajmer
+2890625	Долев		Dolev
+161825	Даун	DE	Daun
+1948238	Дхармаварам	IN	Dharmavaram
+1446993	Дхангадхи	NP	Dhangadhi
+378559	Доншри	FR	Donchery
+2896581	Джаммаин		Jamma'in
+83304	Дорнхан	DE	Dornhan
+176086	Дерик	TR	Derik district
+399430	Дарувар	HR	Daruvar
+275630	Даниловград	ME	Danilovgrad	Даниловград
+1588249	Дабу	CI	Dabou
+1033066	Дарайя	SY	Darayya
+2088489	Джхарсугуда	IN	Jharsuguda
+678980	Димбокро	CI	Dimbokro
+1377991	Джонстаун	US	Johnstown	Нью-Йорк
+11857	Детва	SK	Detva
+157738	Делчево	MK	Delčevo
+372324	Доусон	CA	Dawson City
+371098	Доберлуг-Кирххайн	DE	Doberlug-Kirchhain
+992364	Дикили	TR	Dikili
+252951	Даань	TW	Da'an District
+1251242	Джаранвала	PK	Jaranwala
+1012921	Девели	TR	Develi
+165501	Диссен-ам-Аммерзе	DE	Dießen am Ammersee
+782155	Джарроу	GB	Jarrow
+660921	Дойч-Ваграм	AT	Deutsch-Wagram
+633789	Домбовар	HU	Dombóvár
+79410	Де-Куин	US	De Queen
+729447	Добеле	LV	Dobele
+2348734	Декейтер	US	Decatur	Индиана
+1268670	Дайерсберг	US	Dyersburg
+578496	Джерсивилл	US	Jerseyville
+3177730	Джесуп	US	Jesup
+53252	Диньяно	IT	Dignano
+678299	Диксон	RU	Dikson
+2003309	Дарем	US	Durham	Нью-Гэмпшир
+503971	Динкельшербен	DE	Dinkelscherben
+2184242	Джэксон	US	Jackson	Джорджия
+676305	Дель	FR	Delle
+9894	Дхармапури	IN	Dharmapuri
+135543	Духовщина	RU	Dukhovshchina
+545232	Дафна		Dafna
+1009242	Дидкот	GB	Didcot
+287895	Дирфилд	US	Deerfield	Иллинойс
+2429627	Даксбери	US	Duxbury
+512225	Дрансфельд	DE	Dransfeld
+986543	Де-Фьюниак-Спрингс	US	DeFuniak Springs
+80045	Дженива	US	Geneva	Алабама
+748797	Дорог	HU	Dorog
+2006112	Дрокия	MD	Drochia
+3345230	Джамалпур-Садар	BD	Jamalpur Sadar Upazila
+933815	Динар	TR	Dinar
+2314343	Джоура	IN	Jaura, Madhya Pradesh
+1002133	Данбар	GB	Dunbar
+1065531	Джексон	US	Jackson	Миннесота
+522086	Диссен-ам-Тойтобургер-Вальд	DE	Dissen am Teutoburger Wald
+955026	Диллон	US	Dillon	Монтана
+572518	Дребкау	DE	Drebkau
+719781	Джаск	IR	Jask
+976983	Донна	US	Donna
+1969407	Дахабон	DO	Dajabón
+1772496	Девилс-Лейк	US	Devils Lake
+1749875	Дон-Педриту	BR	Dom Pedrito
+768210	Делфос	US	Delphos
+972748	Де-Риддер	US	DeRidder
+1020730	Дейтон	US	Dayton	Теннесси
+262483	Дедвуд	US	Deadwood
+141998	Доллар-де-Ормо	CA	Dollard-des-Ormeaux
+2609335	Даса-Зуме	BJ	Dassa-Zoumé
+1263751	Дода	IN	Doda
+372872	Дельвина	AL	Delvinë
+205765	Дубровица	UA	Dubrovytsia
+2473572	Дриджат		Drijat
+982086	Дейнджерфилд	US	Daingerfield
+980582	Джердантон	US	Jourdanton
+2355094	Доналдсонвилл	US	Donaldsonville
+854940	Дабаш	HU	Dabas
+911609	Данкерк	US	Dunkirk
+400041	Дуго-Село	HR	Dugo Selo
+2445461	Джуннар	IN	Junnar
+27225	Дуба	SA	Duba
+945447	Джуйбар	IR	Juybar
+1187079	Дженнетт	US	Jeannette
+158584	Духцов	CZ	Duchcov
+2483796	Джангаон	IN	Jangaon
+2156477	Дейд-Сити	US	Dade City
+271564	Душети	GE	Dusheti
+2918650	Дайер	US	Dyer
+528419	Дитмансрид	DE	Dietmannsried Municipality
+3345644	Джайпурхат-Садар	BD	Joypurhat Sadar Upazila
+910985	Дынув	PL	Dynów
+868881	Джонсон-Сити	US	Johnson City	Техас
+2461688	Дженнингс	US	Jennings
+219775	Деражня	UA	Derazhnia
+3345802	Дхунат	BD	Dhunat Upazila
+1266413	Девас	IN	Dewas
+745055	Демавенд	IR	Damavand
+271060	Датун	TW	Datong District	Тайбэй
+1569768	Джефферсон	US	Jefferson	Висконсин
+1003964	Даренде	TR	Darende district
+79316	Дюма	US	Dumas
+1926976	Делано	US	Delano	Миннесота
+999493	Дори	BF	Dori
+1004642	Доганшехир	TR	Doğanşehir
+1992741	Джаванруд	IR	Javanrud
+641756	Девентри	GB	Daventry
+854933	Дунахарасти	HU	Dunaharaszti
+1458001	Дамак	NP	Damak
+782882	Дрейкат	US	Dracut
+490508	Дзёто-ку	JP	Jōtō-ku
+1010979	Дедоплисцкаро	GE	Dedoplistsqaro
+2566827	Догбо-Тота	BJ	Dogbo-Tota
+1922433	Джиханбейли	TR	Cihanbeyli
+537915	Дирдорф	DE	Dierdorf
+1931777	Дейтон	US	Dayton	Миннесота
+58557	Деллигзен	DE	Delligsen
+995477	Дрёбак	NO	Drøbak
+278169	Донауштауф	DE	Donaustauf
+836961	Дрезденко	PL	Drezdenko
+947051	Датча	TR	Datça
+15867	Дравоград	SI	Dravograd
+79248	Дейдвилл	US	Dadeville
+3346168	Джаганнатхпур	BD	Jagannathpur Upazila
+665981	Донгсоай	VN	Đồng Xoài
+575420	Ду-Койн	US	Du Quoin
+778265	Диммитт	US	Dimmitt
+622572	Даме	DE	Dahme/Mark
+540333	Доркинг	GB	Dorking
+503279	Дитенхофен	DE	Dietenhofen
+2473716	Диловасы	TR	Dilovası district
+955474	Добруш	BY	Dobrush
+1011096	Дил	GB	Deal
+975616	Джанкшен	US	Junction
+1004605	Даргечит	TR	Dargeçit
+956471	Дрогичин	BY	Drahichyn
+497373	Дартмут	CA	Dartmouth
+762884	Дрвар	BA	Drvar
+720079	Джульфа	IR	Jolfa
+889008	Деголан	IR	Dehgolan
+79526	Дарданелл	US	Dardanelle
+342186	Джюрджевац	HR	Đurđevac
+670243	Джимбаран	ID	Jimbaran
+4171478	Дхамойрхат	BD	Dhamoirhat Upazila
+1019682	Данн	US	Dunn
+1010232	Дойлстаун	US	Doylestown
+326123	Дравско-Поморске	PL	Drawsko Pomorskie
+22951	Дайдесхайм	DE	Deidesheim
+727520	Далкит	GB	Dalkeith
+779498	Джэксборо	US	Jacksboro
+1769522	Джефферсон	US	Jefferson	Айова
+15212705	Данане	CI	Danané
+370271	Джесмайн-Истейтс	US	Jasmine Estates
+1931717	Дхенканал	IN	Dhenkanal
+268656	Добромиль	UA	Dobromyl
+2287316	Джерада	MA	Jerada
+960518	Дир-Лодж	US	Deer Lodge
+569553	Дали	TW	Dali District
+932648	Дидимотихон	GR	Didymoteicho
+1020984	Дейтон	US	Dayton	Невада
+2375999	Дженсен-Бич	US	Jensen Beach
+842908	Дьяль	HU	Gyál
+2010440	Джаммаламадугу	IN	Jammalamadugu
+536781	Дёмиц	DE	Dömitz
+398131	Дрниш	HR	Drniš
+4170999	Дургапур	BD	Durgapur Upazila	Раджшахи
+396482	Дуга-Реса	HR	Duga Resa
+1026699	Дивайзес	GB	Devizes
+899467	Дарабани	RO	Darabani
+1615161	Дорн	NL	Doorn
+585092	Джеффрис-Бей	ZA	Jeffreys Bay
+3345368	Дупчанчия	BD	Dupchanchia Upazila
+428231	Дарлингтон	US	Darlington
+558638	Димельштадт	DE	Diemelstadt
+1178896	Досонвилл	US	Dawsonville
+279005	Добшина	SK	Dobšiná
+732300	Дьомаэндрёд	HU	Gyomaendrőd
+888300	Дангрига	BZ	Dangriga
+1149502	Джераблус	SY	Jarabulus
+1027545	Дигор	TR	Digor
+982839	Джефферсон	US	Jefferson	Техас
+1005715	Дженива	US	Geneva	Огайо
+12045	Доммич	DE	Dommitzsch
+1014114	Дурсунбей	TR	Dursunbey district
+2713022	Джэксон	US	Jackson	Нью-Джерси
+544801	Дёберн	DE	Döbern
+305182	Дэрмэнешти	RO	Dărmănești
+3476539	Дамаскус	US	Damascus
+17487868	Долорес-Идальго	MX	Dolores Hidalgo
+2777726	Денхам-Спрингс	US	Denham Springs
+1924143	Джордан	US	Jordan
+1007083	Дартмут	GB	Dartmouth
+925426	Дейтон	US	Dayton	штат Вашингтон
+3345663	Девангандж	BD	Dewanganj Upazila
+289267	Джанг	CM	Dschang
+1025883	Дятлово	BY	Dzyatlava
+2352196	Джатни	IN	Jatani
+862457	Дехлоран	IR	Dehloran
+2394006	Джебраил	AZ	Jabrayil
+1516586	Дригс	US	Driggs
+521108	Думбрэвени	RO	Dumbrăveni
+2232393	Де-Сото	US	De Soto	Канзас
+1025602	Данганнон	GB	Dungannon
+79383	Диллингхем	US	Dillingham
+4171485	Дхармапаша	BD	Dharamapasha Upazila
+4116040	Джасим	SY	Jasim
+905423	Дилла	ET	Dila
+1026903	Джайгаон	IN	Jaigaon
+2380846	Дакьюла	US	Dacula
+967338	Дейвид-Сити	US	David City
+368233	Джонстон	US	Johnston	Род-Айленд
+888365	Дехдешт	IR	Dehdasht
+3696182	Дибба Эль-Фуджайра	AE	Dibba Al-Fujairah
+25910	Джеззин	LB	Jezzine
+503001	Дюрванген	DE	Dürrwangen
+888740	Делиджан	IR	Delijan
+2026925	Дейвидсон	US	Davidson
+1757773	Дионизиу-Серкейра	BR	Dionísio Cerqueira
+521067	Дольнштайн	DE	Dollnstein
+854906	Дьёмрё	HU	Gyömrő
+2332472	Дашкесан	AZ	Dashkasan
+952961	Де-Сото	US	De Soto	Миссури
+1022769	Данвилл	US	Danville	Индиана
+2367500	Дмитровский район	RU	Dmitrovsky District
+2276236	Диллон	US	Dillon	Южная Каролина
+141963	Дорваль	CA	Dorval
+1012625	Досон-Крик	CA	Dawson Creek
+1003877	Диджле	TR	Dicle
+502829	Дентлайн-ам-Форст	DE	Dentlein am Forst
+1965179	Денди	US	Dundee
+1017938	Доньи-Вакуф	BA	Donji Vakuf
+1260116	Дройтуич	GB	Droitwich Spa
+755936	Делавэр-Сити	US	Delaware City
+1642645	Догана	SM	Dogana
+130090	Душейн	US	Duchesne
+399261	Дони-Михоляц	HR	Donji Miholjac
+967228	Дженива	US	Geneva	Небраска
+2298596	Доводжак	US	Dowagiac
+1945622	Дивьяка	AL	Divjakë
+2606634	Дохар	BD	Dohar Upazila
+1189964	Дапориджо	IN	Daporijo
+889022	Дивандере	IR	Divandarreh
+503016	Домбюль	DE	Dombühl
+2580077	Дера-Мурад-Джамали	PK	Dera Murad Jamali
+3345764	Дургапур	BD	Durgapur	Маймансингх
+1166842	Даруэн	GB	Darwen
+302893	Дерхэм	GB	Dereham
+2789813	Джефферсон-Сити	US	Jefferson City	Теннесси
+397508	Делнице	HR	Delnice
+917827	Дирксланд	NL	Dirksland
+79916	Де-Арк	US	Des Arc
+2739403	Джэксон	US	Jackson	Кентукки
+1901003	Дондюшаны	MD	Dondușeni
+1024917	Даунпатрик	GB	Downpatrick
+2634212	Джаник	TR	Canik district
+508057	Дрэгэнешти-Олт	RO	Drăgănești-Olt
+1505099	Добре-Място	PL	Dobre Miasto
+862604	Даррешехр	IR	Darreh Shahr
+4157040	Делдуар	BD	Delduar Upazila
+4171493	Дхобаура	BD	Dhobaura Upazila
+979419	Джордж-Уэст	US	George West
+2014152	Джермантаун	US	Germantown	Огайо
+112817	Джамшоро	PK	Jamshoro
+706455	Даци	TW	Daxi District
+932623	Дофин-Айленд	US	Dauphin Island
+1011416	Дингуолл	GB	Dingwall
+79420	Данвилл	US	Danville	Арканзас
+2421878	Доктор-Филлипс	US	Doctor Phillips
+1515095	Давенпорт	US	Davenport	штат Вашингтон
+276135	Дэбулени	RO	Dăbuleni
+2719371	Думат-эд-Джандай	SA	Dumat Al-Jandal
+2985681	Дипалпур	PK	Dipalpur
+6315043	Джурф аль-Сахар	IQ	Jurf Al Sakhar
+1570241	Делаван	US	Delavan
+126670	Диошд	HU	Diósd
+531445	Дудинце	SK	Dudince
+719986	Деррегез	IR	Dargaz
+356019	Думалаг	PH	Dumalag
+3459205	Дикс-Хиллз	US	Dix Hills
+204373	Довер	US	Dover	Массачусетс
+892472	Дрю	US	Drew
+335446	Дембно	PL	Dębno
+601254	Дуби	CZ	Dubí
+141943	Дё-Монтань	CA	Deux-Montagnes
+617987	Дхар	IN	Dhar
+1807935	Джинд	IN	Jind
+505756	Даксбах	DE	Dachsbach
+710281	Дунцюй	TW	Eastern District
+276117	Долхаска	RO	Dolhasca
+1020477	Дэкэмхаре	ER	Dekemhare
+499375	Дару	PG	Daru
+956621	Давид-Городок	BY	Davyd-Haradok
+4160682	Джхенайгати	BD	Jhenaigati Upazila
+2358875	Дорогомилово	RU	Dorogomilovo District
+718384	Даюань	TW	Dayuan District
+1850407	Дел-Норт	US	Del Norte
+16515	Добржиш	CZ	Dobříš
+575651	Джонсборо	US	Jonesboro	Иллинойс
+611982	Дансмьюр	US	Dunsmuir
+1263568	Дхолка	IN	Dholka
+3347814	Даулатпур	BD	Daulatpur Upazila	Маникгандж
+720034	Джаджерм	IR	Jajram
+657290	Догондучи	NE	Dogondoutchi
+1013843	Дачице	CZ	Dačice
+862336	Джем	IR	Jam
+753859	Дарем	US	Durham	Коннектикут
+13035	Доньиуэ	CL	Doñihue
+888682	Дехбарез	IR	Rudan
+954505	Дубровно	BY	Dubroŭna
+713385	Даляо	TW	Daliao District
+911301	Дунафёльдвар	HU	Dunaföldvár
+1006350	Джхунджхуну	IN	Jhunjhunu
+747470	Димитровград		Dimitrovgrad
+1010521	Джорджтаун	US	Georgetown	Колорадо
+1204975	Дайсен	JP	Daisen	Тоттори
+1714838	Джасдан	IN	Jasdan
+270640	Димаро	IT	Dimaro
+47124	Дреццо	IT	Drezzo
+1248368	Доулиш	GB	Dawlish
+851007	Дета	RO	Deta
+1132763	Дрексел-Хилл	US	Drexel Hill
+1268711	Диканька	UA	Dykanka
+1165884	Дариен	US	Darien	Джорджия
+583620	Деваванья	HU	Dévaványa
+2164294	Данбар	US	Dunbar
+3428848	Девдаха	NP	Devadaha
+2338667	Дафни	GR	Dafni
+1509787	Джилиб	SO	Jilib
+2580112	Дера-Аллах-Яр	PK	Dera Allah Yar
+1530717	Дханкута	NP	Dhankuta
+2240072	Джонстон	GB	Johnstone
+2023476	Дентон	GB	Denton
+1524976	Джинджи	IN	Gingee
+2474310	Душетский муниципалитет	GE	Dusheti Municipality
+1823813	Давташен	AM	Davtashen District
+2028099	Дестрехан	US	Destrehan
+68396	Джорджиана	US	Georgiana
+985618	Доба	TD	Doba
+3741507	Даниловград	ME	Danilovgrad Municipality
+569657	Дая	TW	Daya District
+1346817	Дайго	JP	Daigo
+614314	Данблейн	GB	Dunblane
+1254798	Девараконда	IN	Devarakonda
+2616779	Доулетабад	IR	Dowlatabad
+2563156	Дэмбидоло	ET	Dembi Dollo
+53084	Диласаг	PH	Dilasag
+738159	Дунаваршань	HU	Dunavarsány
+3476975	Джерико	US	Jericho	Нью-Йорк
+2498106	Джефферсон	US	Jefferson	Луизиана
+406050	Дряново	BG	Dryanovo
+405640	Девня	BG	Devnya
+1015152	Дзялошин	PL	Działoszyn
+1963381	Даниловский район	RU	Danilovsky District
+4154449	Дамудья	BD	Damudya Upazila
+1193197	Деогарх	IN	Debagarh	Одиша
+745088	Доня-Стубица	HR	Donja Stubica
+1639666	Джаффри	US	Jaffrey
+986406	Домброва-Белостоцкая	PL	Dąbrowa Białostocka
+3015844	Даукро	CI	Daoukro
+2167452	Дженайда	BD	Jhenaidah
+1100543	Дабола	GN	Dabola
+13033	Диего-де-Альмагро	CL	Diego de Almagro
+739353	Дорестад	NL	Dorestad
+1184359	Делятин	UA	Deliatyn
+1021090	Докси	CZ	Doksy
+375905	Дирфилд	US	Deerfield	Массачусетс
+1017982	Джоаджу	RO	Geoagiu
+2708692	Дурлешты	MD	Durlești
+1233173	Доббс-Ферри	US	Dobbs Ferry
+2418377	Дайтон	US	Dighton
+68173	Дабл-Спрингс	US	Double Springs
+1192238	Датия	IN	Datia
+581790	Дангарван	IE	Dungarvan
+2499345	Дронфилд	GB	Dronfield
+1976179	Дакинвилд	GB	Dukinfield
+866022	Джаркурган	UZ	Jarkurghon
+954036	Джалалпур	PK	Jalalpur Jattan
+1026328	Даиль	SY	Da'el
+2625666	Де-Смет	US	De Smet
+404882	Данао	PH	Danao	провинция Бохоль
+1241602	Долний Град	HR	Donji grad
+706284	Дуншань	TW	Dongshan Township	уезд Илань
+569611	Дацзя	TW	Dajia District
+681371	Дманисский муниципалитет	GE	Dmanisi Municipality
+405341	Девин	BG	Devin
+1173008	Дофин	CA	Dauphin
+2614242	Дорче-Пиаз	IR	Dorcheh Piaz
+2569014	Док-Суд	AR	Dock Sud
+1019101	Дегерфорс	SE	Degerfors
+546964	Долорес	UY	Dolores
+2050249	Даллас	US	Dallas	Северная Каролина
+2423815	Джен-Фил-Вилидж	US	Jan Phyl Village
+1008132	Доброта	ME	Dobrota
+5243296	Дейр-Хафир	SY	Dayr Hafir
+1264412	Дхолпур	IN	Dholpur
+1389472	Думка	IN	Dumka
+3815320	Дангара	TJ	Danghara
+954618	Докшицы	BY	Dokshytsy
+1228928	Добрушка	CZ	Dobruška
+862479	Дейер	IR	Bandar Deyr
+970325	Девинска-Нова-Вес	SK	Devínska Nová Ves
+219547	Днестровск	MD	Dnestrovsc
+1027553	Дёшемеалты	TR	Döşemealtı
+2216653	Донской район	RU	Donskoy District
+1210672	Дидсбери	GB	Didsbury
+13031	Далькауэ	CL	Dalcahue
+141393	Дольбо-Мистассини	CA	Dolbeau-Mistassini
+372935	Демянск	RU	Demyansk
+5269732	Дхоне	IN	Dhone
+611046	Дриффилд	GB	Driffield
+1574188	Дженерал-Янкович		Elez Han
+753634	Дарнстаун	US	Darnestown
+1012991	Драмхеллер	CA	Drumheller
+1375743	Дамфрис	US	Dumfries
+6571316	Дабакала	CI	Dabakala
+2706330	Драпецона	GR	Drapetsona
+1019360	Добржани	CZ	Dobřany
+4160819	Дзержинский район	RU	Dzerzhinsky City District	Пермский край
+1186888	Денби	GB	Denbigh
+888633	Дергехан	IR	Dargahan
+2407798	Даран	IR	Daran
+819181	Дорнбург-Камбург	DE	Dornburg-Camburg
+1409818	Джиман	DO	Jimaní
+908208	Дубовое	UA	Dubove
+551422	Дзежгонь	PL	Dzierzgoń
+1490703	Дедоплисцкаройский муниципалитет	GE	Dedoplistsqaro Municipality
+1347874	Дзао	JP	Zao
+1253266	Даунхэм-Маркет	GB	Downham Market
+741991	Дунгарпур	IN	Dungarpur
+3345155	Дхамрай	BD	Dhamrai Upazila	Дакка
+2630618	Дехакан	IR	Dehaqan
+1236987	Доме	GH	Dome
+407319	Дулово	BG	Dulovo
+569652	Даду	TW	Dadu District
+4160814	Дзержинский район	RU	Dzerzhinsky City District	Новосибирская область
+707728	Дунган	TW	Donggang Township
+1920976	Джорджтаун	US	Georgetown Township	Мичиган
+681043	Дурсли	GB	Dursley
+1003279	Добчице	PL	Dobczyce
+1210428	Дидам	NL	Didam
+1229288	Дисс	GB	Diss
+918477	Динская	RU	Dinskaya
+888930	Дженнетшехр	IR	Jannat Shahr
+4160812	Дзержинский район	RU	Dzerzhinskiy District	Волгоградская область
+117712	Джаду	LY	Jadu
+990837	Дебжно	PL	Debrzno
+2024388	Долорес	AR	Dolores
+892020	Джума	UZ	Juma
+1182807	Дэгэх-Бур	ET	Degehabur
+2594860	Джамтара	IN	Jamtara
+3656386	Джяковица		Gjakova Municipality
+3652748	Дейр-Мавас	EG	Deir Mawas
+2613871	Дестгерд	IR	Dastgerd
+138820	Дунши	TW	Dongshi District	Тайчжун
+710264	Дацунь	TW	Dacun Township
+3016777	Денвилл	US	Denville
+305076	Дройлсден	GB	Droylsden
+3040214	Драйден	CA	Dryden
+3100558	Дженезио	US	Geneseo
+142180	Делсон	CA	Delson
+709980	Доунань	TW	Dounan Township
+1352479	Дзинсекикоген	JP	Jinsekikogen
+993721	Джермистон	ZA	Germiston
+2761728	Дхарвад	IN	Dharwad
+525817	Деан-Фунес	AR	Deán Funes
+720647	Джальк	IR	Jaleq
+867028	Джалакудук	UZ	Jalaquduq
+990176	Дагомыс	RU	Dagomys
+1001056	Долби	AU	Dalby
+2670488	Дымер	UA	Dymer
+706696	Дашу	TW	Dashu District
+1023149	Демиркёй	TR	Demirköy district
+2610947	Джунекан	IR	junaghan
+345253	Думайр	SY	Al-Dumayr
+862095	Далеки	IR	Dalaki
+3110186	Джинка	ET	Jinka
+587522	Десна	UA	Desna
+6000830	Дарау	EG	Daraw
+2580968	Дейвице	CZ	Dejvice
+2670870	Джиде	TR	Cide
+1838917	Десборо	GB	Desborough
+407302	Долни-Чифлик	BG	Dolni chiflik
+2617093	Добиран	IR	Dowbaran
+81029	Дизиче	IR	Dizicheh
+891722	Джамбай	UZ	Jomboy
+2873137	Дрюнен	NL	Drunen
+264075	Дьеп	CA	Dieppe
+3016798	Дерлан	US	Delran Township
+6167965	Джеруд	SY	Jayrud
+860148	Дечани		Deçan Municipality
+5249966	Ди Уай	AU	Dee Why
+2429438	Дире	ML	Diré
+4160813	Дзержинский район	RU	Dzerzhinsky District	Оренбургская область
+5309657	Драйден	US	Dryden
+2532526	Джубга	RU	Dzhubga
+116756	Дундональд	GB	Dundonald
+703924	Дуншань	TW	Dongshan District	Тайнань
+4120566	Дурейкиш	SY	Duraykish
+2428588	Данесфехан	IR	Danesfahan
+718381	Далинь	TW	Dalin Township
+1021013	Джаар	YE	Jaʿār
+236348	Джагатай	IR	Joghatai
+640743	Джуреган	IR	Juraqan
+3103735	Джорджтаун	CA	Georgetown
+708219	Дашэ	TW	Dashe District
+3415703	Дакшинкали	NP	Dakshinkali
+3015817	Джефферсон	US	Jefferson Township	Нью-Джерси
+61422	Де-Па	CA	The Pas
+4160815	Дзержинский район	RU	Dzerzhinsky District	Ярославская область
+1157646	Дейр-эль-Берша	EG	Deir el-Bersha
+892038	Дустлик	UZ	Dustlik
+16629473	Джибо	BF	Djibo
+2006535	Джрвеж	AM	Jrvezh
+4172617	Дёмский район	RU	Dyomsky District
+1253665	Доганхисар	TR	Doğanhisar
+634063	Дусамареб	SO	Dusmareb
+1689268	Джимета	NG	Jimeta
+888383	Джуйом	IR	Juyom
+1012505	Данбойн	IE	Dunboyne
+3621	Дойц	DE	Deutz
+1965217	Дубровка	RU	Dubrovka
+1067464	Дебарк	ET	Debarq
+3191420	Драгаш	XK	Dragash Municipality
+3032696	Дьегонефла	CI	Diégonéfla
+3041953	Дылым	RU	Dylym
+10755817	Дионисос	GR	Dionysos
+2613443	Даррингтон	GB	Durrington
+4167209	Доссор	KZ	Dossor
+285778	Датчет	GB	Datchet
+988761	Денхэм	GB	Denham
+989537	Дедовичи	RU	Dedovichi
+2913559	Дьюансберг	US	Duanesburg
+2016879	Джагадхари	IN	Jagadhri
+2474873	Добротвор	UA	Dobrotvir
+1158089	Долтон-ин-Фернесс	GB	Dalton-in-Furness
+2296611	Динингтон	GB	Dinnington
+6131469	Дустабад	UZ	Dustobod
+1022731	Драйтон-Валли	CA	Drayton Valley
+12211943	Думьят-эль-Джадида	EG	New Damietta
+14108797	Десампарадос	CR	Desamparados
+1016601	Джерико	US	Jericho	Вермонт
+950797	Джандарис	SY	Jandairis
+4166142	Дондуковская	RU	Dondukovskaya
+2614267	Дехек	IR	Dehaq
+1157822	Дальбю	SE	Dalby
+263915	Дунши	TW	Dongshi Township	уезд Тайнань
+2652181	Доброслав	UA	Dobroslav
+5542193	Джордж-Мейсон	US	George Mason
+854760	Долгое	UA	Dovhe
+921465	Данневирк	NZ	Dannevirke
+28667621	Дзержинский район	RU	Dzerzhinsky district	Свердловская область
+1253669	Доганкент	TR	Doğankent
+1020251	Данун	GB	Dunoon
+1898781	Джикджилли	TR	Cikcilli
+1003369	Дарлинг	ZA	Darling
+3702806	Даровской	RU	Darovskoy
+1158732	Дамонго	GH	Damongo
+3467446	Далрай	GB	Dalry
+3560309	Даштабад	UZ	Dashtobod
+2569308	Доули	GB	Dawley
+1011478	Дарлингхёрст	AU	Darlinghurst
+695191	Джалиль	RU	Jälil
+1010816	Джибла	YE	Jibla
+4164591	Долгодеревенское	RU	Dolgoderevenskoye
+2624765	Дельберан	IR	Delbaran
+3403308	Динас-Пауис	GB	Dinas Powys
+2181584	Дейвенхэм	GB	Davenham
+8048581	Джаны-Ноокат	KG	Yangi-Naukat
+2905573	Дипенвен	NL	Diepenveen
+712778	Дунхэ	TW	Donghe Township
+1992773	Дайссельсдорп	ZA	Dysselsdorp
+2638381	Дзонья	US	Yona
+3298990	Дарси	IN	Darsi
+2657911	Драбов	UA	Drabiv
+787738	Дунгу	CD	Dungu
+718365	Дачэн	TW	Dacheng Township
+3401722	Диавата	GR	Diavata
+1021042	Дэнбери	GB	Danbury
+5222600	Дарганата	TM	Darganata
+1165841	Даргавилл	NZ	Dargaville
+1854684	Джерадс-Кросс	GB	Gerrards Cross
+4169452	Дубовое	RU	Dubovoye, Belgorod Oblast	Белгородская область
+5302534	Довер	US	Dover Township	Пенсильвания
+3778259	Денни	GB	Denny
+4120924	Джейранбатан	AZ	Ceyranbatan
+3705247	Демьяново	RU	Demyanovo
+81027	Джуздан	IR	Jowzdan
+4872110	Джавад	AZ	Cavad
+2626774	Джоках	IR	Jenah
+3020221	Де-Мерн	NL	De Meern
+2421009	Донахади	GB	Donaghadee
+3012928	Даммадж	YE	Dammaj
+2421547	Дишмук	IR	Dishmok
+4155005	Дарасун	RU	Darasun
+1020100	Добровеличковка	UA	Dobrovelychkivka
+1231668	Дивное	RU	Divnoye
+2000489	Доманёвка	UA	Domanivka
+861878	Дюссельдорф-Бильк	DE	Bilk
+18111544	Даньор	PK	Danyor
+2642561	Дебёсы	RU	Debyosy
+1002118	Дениликуин	AU	Deniliquin
+217042	Дженгель	IR	Jangal
+1021665	Дросья	GR	Drosia
+605318	Джоондалуп	AU	Joondalup
+1766104	Дон-Боско	AR	Don Bosco
+1771468	Декоа	CF	Dekoa
+4620218	Джагри	AZ	Cəhri
+206337	Дромор	GB	Dromore
+55232766	Джалокати	BD	Jhalokati
+3623602	Дергачи	RU	Dergachi, Saratov Oblast
+543032	Дебеляча	RS	Debeljača
+3022297	Денби-Дейл	GB	Denby Dale
+2579978	Дачное	UA	Dachne
+4169243	Дубки	RU	Dubki
+3027248	Дидьеви	CI	Didiévi
+706556	Датун	TW	Datong Township	уезд Илань
+20138719	Дегольядо	MX	Degollado
+3711923	Дивеево	RU	Diveyevo
+678456	Дюссельдорф-Кайзерверт	DE	Kaiserswerth
+5318620	Дыгулыбгей	RU	Dygulybgey
+4120953	Джорат	AZ	Corat
+1242136	Донское	RU	Donskoye, Stavropol Krai	Ставропольский край
+4170592	Думиничи	RU	Duminichi (settlement), Kaluga Oblast
+11110367	Дунчуань	CN	Dongchuan Town
+134892110	Динпур	PK	Dinpur
+3041503	Дурэме	ET	Durame
+2624772	Давудабад	IR	Davudabad
+507335	Деденёво	RU	Dedenevo
+713784	Даху	TW	Dahu Township
+10869511	Дунгуань	CN	Dongguan Town, Baode	Шаньси
+712988	Дау	TW	Dawu Township
+1263024	Дубинино	RU	Dubinino, Sharypovsky District, Krasnoyarsk Krai
+2263416	Дастон	GB	Duston
+2423381	Дамара	CF	Damara
+4168396	Дрожжино	RU	Drozhzhino
+4115946	Давыдов	UA	Davydiv
+4512408	Донец	UA	Donets
+3034265	Доло	ET	Dolo
+2353870	Даначы	AZ	Danaçı
+472141	Дюссельдорф-Герресхайм	DE	Gerresheim
+1770194	Дерруд	IR	Darrud
+5320159	Дянев	TM	Dänew
+3714739	Довольное	RU	Dovolnoye
+650018	Домбург	SR	Domburg
+4118344	Димас	SY	Al-Dimas
+459769	Дюссельдорф-Бенрат	DE	Benrath
+315215	Дюссельдорф-Пемпельфорт	DE	Pempelfort
+2484917	Дженнет-Мекан	IR	Jannat Makan
+4621343	Даг-Кесаман	AZ	Dağ Kəsəmən
+2182993	Даунли	GB	Downley
+4160807	Дзержинский	UA	Lyubymivka
+5313549	Далуич-Хилл	AU	Dulwich Hill
+6136614	Джеймс-Айленд	US	James Island
+1259204	Дюссельдорф-Эллер	DE	Eller
+10870484	Дунцунь	CN	Dongcun
+4165777	Домбаровский	RU	Dombarovsky
+100928375	Димту	ET	Dimtu
+4160828	Дзержинское	RU	Dzerzhinskoe
+3033212	Днепровское	UA	Dniprovske
+676757	Дарфилд	GB	Darfield
+4160277	Джида	RU	Dzhida
+1843258	Долтон	GB	Dalton
+1233430	Добринка	RU	Dobrinka
+2212405	Дипинг-Сент-Джеймс	GB	Deeping St James
+4153831	Давыдовка	RU	Davydovka
+709013	Данэй	TW	Danei District
+896850	Дюссельдорф-Оберкассель	DE	Oberkassel
+2749481	Даффилд	GB	Duffield
+114107	Дизедж-Диз	IR	Dizaj Diz
+1233549	Добровольск	RU	Dobrovolsk
+5278210	Дингл, Ливерпуль	GB	Dingle
+2423607	Дуст-Мохаммед	IR	Dust Mohammad
+458131	Дюссельдорф-Дерендорф	DE	Derendorf
+879822	Дюссельдорф-Штадтмитте	DE	Stadtmitte
+7489747	Джамоат им. Шарипова	TJ	Sharipov
+876278	Дюссельдорф-Дюссельталь	DE	Düsseltal
+4168898	Дружный	BY	Družny
+2448224	Доктор-Мора	MX	Doctor Mora
+2347012	Дженерал-Янкович	XK	Elez Han Municipality
+13202577	дехот Чоркух	TJ	Chorkuh jamoat
+460145	Дюссельдорф-Гарат	DE	Garath
+5934437	Джамкаран	IR	Jamkaran
+4159777	Джалка	RU	Dzhalka
+959905	Долворф	GB	Dodworth
+4170737	Дунай	RU	Dunay, Primorsky Krai
+2498723	Дюссельдорф-Унтеррат	DE	Unterrath
+2779993	Денмид	GB	Denmead
+3712301	Дмитриевка	RU	Dmitriyevka
+15845737	Дербисек	KZ	Derbisek
+4119083	Дивноморское	RU	Divnomorskoe
+2014947	Дриглингтон	GB	Drighlington
+4119170	Давыдово	RU	Davydovo
+368088	Декайед	IR	Deh Qaed
+19359349	Добрянское городское поселение	RU	Dobryanskoye Urban Settlement
+4172539	Дятьковское городское поселение	RU	Dyatkovskoe Urban Settlement
+5242234	Дэвихалм	GB	Davyhulme
+875774	Дюссельдорф-Фридрихштадт	DE	Friedrichstadt
+1975829	Двубратский	RU	Dvubratsky
+2374318	Дайс	GB	Dyce
+4169498	Дубовское	RU	Dubovskoe
+323601	Дюссельдорф-Унтербильк	DE	Unterbilk
+4169981	Дуван	RU	Duvan
+4154261	Дальнее Константиново	RU	Dalnee Konstantinovo
+1263125	Дубна	RU	Dubna	Тульская область
+4162036	Дипкун	RU	Dipkun
+4167307	Досчатое	RU	Doschatoe
+4359081	Джебалбарез	IR	Jebalbarez
+4169056	Дуба-Юрт	RU	Duba-Yurt
+106610461	Джебел	TM	Jebel
+10877350	Даньцзян	CN	Danjiang Town
+589226	Дрейтон	GB	Drayton
+2613901	Джоушекан-и-Каму	IR	Jowsheqan va Kamu
+4991509	Дюз Гырыглы	AZ	Düz Qırıqlı
+1899314	Дриберген	NL	Driebergen
+10950935	Дералок	IQ	Deraluk
+4162862	Дмитриевское	RU	Dmitrievskoe
+2163607	Даулатабад	AF	Dowlatabad
+2540948	Додингтон	GB	Dodington
+5279818	Дипло	PK	Diplo
+4171747	Дышне-Ведено	RU	Dyshne-Vedeno
+5223803	Даркуш	SY	Darkush
+4156373	Девица	RU	Devitsa
+4229885	Докучаевское	UA	Dokuchaievske
+5208711	Дахабан	SA	Dahaban
+4166373	Донское	RU	Donskoye, Lipetsk Oblast	Липецкая область
+10917025	Джартай	CN	Jartai Town
+3714394	Дорридж	GB	Dorridge
+5303097	Даунэнд	GB	Downend
+1975841	Джигинка	RU	Dzhiginka
+4163686	Доброе	RU	Dobroye
+4155342	Дахбед	UZ	Dahbed
+1968591	Должанская	RU	Dolzhanskaya
+4164376	Долаково	RU	Dolakovo
+1279233	Дюссельдорф-Лиренфельд	DE	Lierenfeld
+5307683	Дрингхаусес	GB	Dringhouses
+4165887	Домна	RU	Domna
+876263	Дюссельдорф-Гольцхайм	DE	Golzheim
+4164746	Долгоруково	RU	Dolgorukovo, Lipetsk Oblast
+2500388	Дюссельдорф-Урденбах	DE	Urdenbach
+4166582	Доргели	RU	Dorgeli
+10860749	Джафр	TJ	Jafr
+48767330	Дебе	TT	Debe
+13989485	Дяньга	CN	Dêngga
+3499350	Дольни Хабры	CZ	Dolní Chabry
+3715780	Дубовка	RU	Dubovka	Тульская область
+4157595	Демихово	RU	Demikhovo
+5849008	Досари	IR	Dow Sari
+12863857	Дигоми	GE	Digomi
+368957	Данан	ET	Danan
+10891156	Данчэнвань	CN	Dangchengwan Town
+97346006	Джуйбодом	TJ	Juybodom
+134959558	Джейхун	TM	Jeýhun
+4167029	Дорохово	RU	Dorokhovo
+1879740	Дюссельдорф-Лёрик	DE	Lörick
+4155149	Дарьинское	KZ	Dar'inskoye
+5225758	Дару	SL	Daru
+20625020	Даркан	KG	Darkan
+3036994	Доур	GB	Dore
+2742132	Дворцовый округ	RU	Dvortsovy Municipal Okrug
+4158679	Дербетовка	RU	Derbetovka
+4159513	Детчино	RU	Detchino
+18406414	Дейское	RU	Deyskoe
+4166144	Дондуковское сельское поселение	RU	Dondukovskoye rural settlement
+339549	Дюссельдорф-Графенберг	DE	Grafenberg
+4166338	Донская Балка	RU	Donskaya Balka
+25590174	Дурбат	TJ	Durbat
+18775167	Дружба	RU	Druzhba
+133698455	Дирьямба	NI	Diriamba
+25508276	Дубовое	RU	Dubovoe	Липецкая область
+4169876	Дубровское городское поселение	RU	Dubrovskoye urban settlement
+31891755	Дириомо	NI	Diriomo
+28523051	Дударева	RU	Dudareva
+6768386	Духна	SA	Dukhnah
+12220632	Дауран	YE	Dawran
+31569610	Долорес	NI	Dolores
+50920	Дружногорское городское поселение	RU	Druzhnogorskoye urban settlement
+16645849	Донской сельсовет	RU	Donskoy Selsoviet

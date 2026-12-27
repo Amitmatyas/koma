@@ -1,0 +1,109 @@
+334	Сингапур	SG	Singapore		европа на экваторе
+3646	Краснодар	RU	Krasnodar		екатеринодар
+1953	Ереван	AM	Yerevan
+11194	Сараево	BA	Sarajevo		европеискии иерусалим
+38283	Иокогама	JP	Yokohama		екохама
+887	Екатеринбург	RU	Yekaterinburg
+887	Екатеринбург	RU	Yekaterinburg		екб
+887	Екатеринбург	RU	Yekaterinburg		ебург
+48256	Днепр	UA	Dnipro		екатеринослав
+2746	Рязань	RU	Ryazan		есенинская столица
+131290	Гянджа	AZ	Ganja		елизаветполь
+131290	Гянджа	AZ	Ganja		елисаветполь
+158292	Кропивницкий	UA	Kropyvnytskyi		елисаветград
+158292	Кропивницкий	UA	Kropyvnytskyi		елизаветград
+179830	Елгава	LV	Jelgava
+136217	Эрзинджан	TR	Erzincan		ерзнка
+170415	Стара-Загора	BG	Stara Zagora		ески загра
+5326	Черкесск	RU	Cherkessk		ежово черкесск
+25748	Евле	SE	Gävle
+33345	Евпатория		Yevpatoriya
+102346	Елец	RU	Yelets
+135650	Елабуга	RU	Yelabuga
+147934	Еленя-Гура	PL	Jelenia Góra
+135787	Ессентуки	RU	Yessentuki
+1686835	Енакиево		Yenakiieve
+135616	Ейск	RU	Yeysk
+191120	Екабпилс	LV	Jēkabpils
+175459	Евлах	AZ	Yevlakh
+135572	Егорьевск	RU	Yegoryevsk
+39538	Ехегнадзор	AM	Yeghegnadzor
+135686	Енисейск	RU	Yeniseysk
+135657	Елизово	RU	Yelizovo
+31084	Евер	DE	Jever
+648749	Енагоа	NG	Yenegoa
+135665	Еманжелинск	RU	Yemanzhelinsk
+4165497	Есенице	SI	Jesenice
+135809	Ефремов	RU	Yefremov
+135675	Емва	RU	Yemva
+954611	Есеник	CZ	Jeseník
+259046	Елливаре	SE	Gällivare
+135754	Ершов	RU	Yershov
+1649945	Егвард	AM	Yeghvard
+1775778	Ешильюрт	TR	Yeşilyurt
+102364	Ельня	RU	Yelnya
+1994764	Енишехир	TR	Yenişehir	Бурса
+505985	Еттинген-Шеппах	DE	Jettingen-Scheppach
+1652751	Енишехир	TR	Yenişehir
+249259	Енджеюв	PL	Jędrzejów
+320367	Еретриа	GR	Eretria
+1688290	Есик	KZ	Esik
+490594	Ёдогава-ку	JP	Yodogawa-ku
+990999	Есхейм	NO	Jessheim
+2985985	Ёлётен	TM	Ýolöten
+1150271	Единец	MD	Edineț
+1004602	Ешилли	TR	Yeşilli
+899427	Ернут	RO	Iernut
+406613	Елхово	BG	Elhovo
+1012911	Еркёй	TR	Yerköy
+135696	Ермолино	RU	Yermolino
+32284	Ёдок	KP	Yodok concentration camp
+1025302	Ельч-Лясковице	PL	Jelcz-Laskowice
+955726	Ельск	BY	Yelsk
+588760	Ероскипу	CY	Geroskipou
+1947533	Ешилхисар	TR	Yeşilhisar
+2138861	Ева Бич	US	ʻEwa Beach
+2528063	Е	MM	Ye
+130228	Енидже	TR	Yenice
+406042	Елин-Пелин	BG	Elin Pelin
+721480	Елланду	IN	Yellandu
+2472801	Еракас	GR	Gerakas
+2192982	Есенице	CZ	Jesenice
+27351176	Енбекшинский район	KZ	Enbekshi District
+1238323	Есиль	KZ	Esil
+655210	Едличе	PL	Jedlicze
+1898069	Енипазар	TR	Yenipazar
+1019810	Ерейментау	KZ	Ereymentaw
+252598	Елу	NE	Yélou
+16648877	Есильский район	KZ	Esil District
+1686759	Емельяново	RU	Yemelyanovo
+1582858	Ешилова	TR	Yeşilova
+2636149	Еранос	AM	Yeranos
+2571378	Ермолаево	RU	Yermolayevo
+1004773	Емца	RU	Yemtsa
+1686625	Елань	RU	Yelan
+1680875	Екатеринославка	RU	Yekaterinoslavka
+3415001	Еламанчили	IN	Elamanchili
+1249948	Ессентукская	RU	Yessentukskaya
+4177291	Еткуль	RU	Yetkul
+4174801	Елизаветинская	RU	Yelizavetinskaya
+1000831	Егорлыкская	RU	Yegorlykskaya
+695151	Енотаевка	RU	Yenotayevka
+4176508	Ермаковское	RU	Ermakovskoe
+3623617	Екатериновка	RU	Yekaterinovka
+4824	Ефимовский	RU	Yefimovsky
+8059396	Ёва	TJ	Yova
+2641633	Емильчино	UA	Yemilchyne
+4175207	Ельники	RU	Yelniki, Republic of Mordovia
+2674100	Енифакылы	TR	Yenifakılı
+4176362	Ерзовка	RU	Yerzovka
+1266958	Екатерингофский округ	RU	Yekateringofsky Municipal Okrug
+3428074	Елларедди	IN	Yellareddy
+19788424	Еманжелинское городское поселение	RU	Emanzhelinskoe urban settlement
+2672122	Ежове	PL	Jeżowe
+13648881	Еркин	KZ	Yerkin
+4177020	Ерёмино	BY	Jaromina
+4176631	Ермолинское сельское поселение	RU	Ermolinskoye Urban Settlement
+50924	Елизаветинское сельское поселение	RU	Yelizavetinskoye rural settlement
+12073498	Ефимовское городское поселение	RU	Yefimovskoye urban settlement
+141337779	Ел Калварио	NI	El Calvario

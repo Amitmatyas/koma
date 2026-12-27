@@ -1,0 +1,336 @@
+1218	ירושלים		Jerusalem		ציון
+1520	אסטנה	KZ	Astana		צלינוגרד
+72	ציריך	CH	Zurich
+2471	צנעא	YE	Sanaa
+11725	צ'ונגצ'ינג	CN	Chongqing
+1352	צ'נאי	IN	Chennai
+5826	שיאן	CN	Xi'an		צאנג אן
+5826	שיאן	CN	Xi'an		צאנגאן
+30002	צ'נגדו	CN	Chengdu
+376749	צ'יטגונג	BD	Chittagong
+376749	צ'יטגונג	BD	Chittagong		צוטוגרם
+906	צ'ליאבינסק	RU	Chelyabinsk
+170322	צ'ינגדאו	CN	Qingdao
+170322	צ'ינגדאו	CN	Qingdao		צינגטאו
+40811	סוחומי	GE	Sukhumi		צחומי
+43433	צ'אנדיגאר	IN	Chandigarh
+43433	צ'אנדיגאר	IN	Chandigarh		צאנדיגר
+43433	צ'אנדיגאר	IN	Chandigarh		צנדיגאר
+43433	צ'אנדיגאר	IN	Chandigarh		צנדיגר
+174091	צ'אנגשה	CN	Changsha
+174091	צ'אנגשה	CN	Changsha		צנגשה
+92161	צ'אנגצ'ון	CN	Changchun
+157053	צ'רניהיב	UA	Chernihiv
+157053	צ'רניהיב	UA	Chernihiv		צרניגוב
+5470	צ'בוקסרי	RU	Cheboksary
+44564	צ'ארלסטון	US	Charleston	וירג'יניה המערבית
+485496	שימקנט	KZ	Shymkent		צימקנט
+157725	צ'רנוביץ	UA	Chernivtsi
+157725	צ'רנוביץ	UA	Chernivtsi		צרנאוצי
+52028	צ'יאנג מאי	TH	Chiang Mai
+170616	צ'יבה	JP	Chiba
+82070	צוֹר	LB	Tyre
+82070	צוֹר	LB	Tyre		צר המעטירה
+82070	צוֹר	LB	Tyre		צור המעטירה
+79863	צחינוואלי	GE	Tskhinvali
+79863	צחינוואלי	GE	Tskhinvali		צחינבלי
+79863	צחינוואלי	GE	Tskhinvali		צרבה
+79863	צחינוואלי	GE	Tskhinvali		צחינוולי
+79863	צחינוואלי	GE	Tskhinvali		צחינבאלי
+157055	צ'רקאסי	UA	Cherkasy
+157055	צ'רקאסי	UA	Cherkasy		צרקסי
+53139	צ'יטה	RU	Chita
+6662	צ'זנה	IT	Cesena
+188336	צפת		Safed
+103217	צ'נסטוחובה	PL	Częstochowa
+103217	צ'נסטוחובה	PL	Częstochowa		צנסטוכוב
+103217	צ'נסטוחובה	PL	Częstochowa		צנסטוכובה
+103217	צ'נסטוחובה	PL	Częstochowa		צסטוחובה
+103217	צ'נסטוחובה	PL	Częstochowa		צנסטחוב
+61302	צ'יוואווה	MX	Chihuahua City
+163490	צידון	LB	Sidon
+163490	צידון	LB	Sidon		צדן
+199712	צ'נקלה	TR	Çanakkale
+16506	צ'סקה בודייוביצה	CZ	České Budějovice
+47716	צ'ארלסטון	US	Charleston	קרוליינה הדרומית
+68695	צ'ו'אנג'ואו	CN	Quanzhou
+3774	צ'ייאן	CL	Chillán
+3774	צ'ייאן	CL	Chillán		צילאן
+170263	צ'סטר	GB	Chester
+57970	צ'אנגג'ואו	CN	Changzhou	ג'יאנגסו
+186702	צ'טנוגה	US	Chattanooga
+205922	צ'יצ'יהאר	CN	Qiqihar
+49272	צ'נדלר	US	Chandler
+206900	צ'ורום	TR	Çorum
+2144	צ'רפובץ	RU	Cherepovets
+3778	צוויקאו	DE	Zwickau
+5326	צ'רקסק	RU	Cherkessk
+49270	צ'ולה ויסטה	US	Chula Vista
+129677	צ'רנוביל	UA	Chernobyl
+59227	צ'אוג'ואו	CN	Chaozhou
+260911	צ'יקלאיו	PE	Chiclayo
+49222	צ'ספיק	US	Chesapeake
+243327	צ'נגוון	KR	Changwon
+58675	צ'נגדה	CN	Chengde
+68144	צוג	CH	Zug
+1012	צליה	SI	Celje
+58560	צ'ינחואנגדאו	CN	Qinhuangdao
+109336	צ'ונגג'ין	KP	Chongjin
+416544	צ'אנגדה	CN	Changde
+58695	צאנגג'ואו	CN	Cangzhou	חביי
+3933	צלה	DE	Celle
+207935	צ'ילפנסינגו	MX	Chilpancingo
+143782	צפון לאס וגאס	US	North Las Vegas
+173338	צטיניה	ME	Cetinje
+207639	צ'יצ'סטר	GB	Chichester
+188082	צ'סקי קרומלוב	CZ	Český Krumlov
+114045	צ'וג'ואו	CN	Chuzhou	אנחווי
+203027	צו	JP	Tsu
+210985	צ'למספורד	GB	Chelmsford
+496405	צ'ו'ג'ינג	CN	Qujing
+59213	צ'ינג-יו'אן	CN	Qingyuan
+459553	צ'טומל	MX	Chetumal
+570829	צ'ה-פנג	CN	Chifeng
+214655	צ'ורלו	TR	Çorlu
+72945	צ'אנגג'ה	CN	Changzhi
+206988	צ'לטנהאם	GB	Cheltenham
+416748	צ'נג'ואו	CN	Chenzhou
+209925	צ'נקירי	TR	Çankırı
+572231	צ'ונגדזוו	CN	Chongzuo
+42147	צ'אונג'ו	KR	Cheongju
+208038	צ'אצ'אק	RS	Čačak
+42142	צ'ג'ו	KR	Jeju
+273863	צוקובה	JP	Tsukuba
+571766	צ'ינג'ואו	CN	Qinzhou
+360870	צ'ה-ג'ואו	CN	Chizhou
+75336	צ'או-יאנג	CN	Chaoyang
+432152	צ'יקו	US	Chico
+533764	צ'ינג-יאנג	CN	Qingyang
+310114	צפון ח'רטום	SD	Khartoum North
+42148	צ'ונצ'ון	KR	Chuncheon
+58235	צ'ו'ג'ואו	CN	Quzhou	ג'ג'יאנג
+518431	צ'ימבוטה	PE	Chimbote
+167839	צ'אקובץ	HR	Čakovec
+10394	צ'ימאהי	ID	Cimahi
+198102	צ'יסטופול	RU	Chistopol
+349979	צ'יטאיחה	CN	Qitaihe
+506395	צ'יינו	US	Chino
+1012419	צ'אמדו	CN	Chamdo
+16017	צווייבריקן	DE	Zweibrücken
+944395	צ'אריכאר	AF	Charikar
+823600	צ'סטרפילד	GB	Chesterfield
+195769	צ'ימלהואקאן	MX	Santa María Chimalhuacán
+5655	צ'רניאחובסק	RU	Chernyakhovsk
+321197	צ'שין	PL	Cieszyn
+107582	צסיס	LV	Cēsis
+16087	צייץ	DE	Zeitz
+671812	צ'אפל היל	US	Chapel Hill
+197654	צ'ייקובסקי	RU	Chaykovsky
+27494	צרמט	CH	Zermatt
+852721	צ'ינו הילס	US	Chino Hills
+889530	צ'ורנומורסק	UA	Chornomorsk
+42146	צ'אונאן	KR	Cheonan
+318245	צ'ויבלסאן	MN	Choibalsan
+393171	צורי	PL	Żory
+399119	צ'יטונגוויזה	ZW	Chitungwiza
+1444575	צ'אגואנאס	TT	Chaguanas
+54156	צ'לסי	US	Chelsea
+31094	צ'ונגג'ו	KR	Chungju
+638509	צ'ימויו	MZ	Chimoio
+695591	צ'נדנגאר	IN	Chandannagar
+41827	צ'יטורגר	IN	Chittorgarh
+745051	צ'חאנוב	PL	Ciechanów
+856772	צ'יאנג ראי	TH	Chiang Rai
+431533	צ'ינגולה	ZM	Chingola
+148473	צ'ורטקוב	UA	Chortkiv
+10124	צ'ילגון	ID	Cilegon
+841125	צויאמה	JP	Tsuyama
+693237	צ'יטוסה	JP	Chitose
+913406	צ'ירצ'יק	UZ	Chirchiq
+740863	צ'סקה ליפה	CZ	Česká Lípa
+214948	צגלד	HU	Cegléd
+743535	צ'לסי	GB	Chelsea
+1650454	צ'יקופי	US	Chicopee
+856151	צ'יפאטה	ZM	Chipata
+63986	צופינגן	CH	Zofingen
+155981	צרבסט	DE	Zerbst
+862466	צ'אבהאר	IR	Chabahar
+197860	צ'ברקול	RU	Chebarkul
+337478	צ'אדצה	SK	Čadca
+757133	צ'צ'אפויאס	PE	Chachapoyas
+988739	צ'יליקותי	US	Chillicothe
+226884	צוסן	DE	Zossen
+217443	צ'יאתורה	GE	Chiatura
+729006	צ'טהאם	GB	Chatham
+983026	צ'יליוואק	CA	Chilliwack
+577909	צ'ארלסטון	US	Charleston	אילינוי
+368045	צ'סטר	US	Chester	פנסילבניה
+889618	צ'והוייב	UA	Chuhuiv
+959443	צ'סטרפילד	US	Chesterfield
+1251473	צ'קוול	PK	Chakwal
+219193	צ'ופ	UA	Chop
+72977	צירנדורף	DE	Zirndorf
+991395	צעדה	YE	Saada
+2890554	צור הדסה		Tzur Hadassah
+988909	צפון מיאמי ביץ'	US	North Miami Beach
+161605	צ'לדז	PL	Czeladź
+227156	צקאלטובו	GE	Tsqaltubo
+736276	צ'רנוודה	RO	Cernavodă
+958621	צ'גצ'ראן	AF	Firuzkoh
+985260	צ'אוצ'ילה	US	Chowchilla
+755698	צוויטאו	CZ	Svitavy
+639467	צואמב	NA	Tsumeb
+1017644	צ'אמאן	PK	Chaman
+244506	צווטל	AT	Zwettl
+565795	צ'יאנג'ור	ID	Cianjur
+218691	צוליקון	CH	Zollikon
+775299	צ'יפנהאם	GB	Chippenham
+2794790	צ'יקשה	US	Chickasha
+747362	צורו	JP	Tsuru
+755226	צ'שייר	US	Cheshire
+2898863	צוריף		Surif
+537877	צ'רלס סיטי	US	Charles City
+993200	צ'ילילבומבווה	ZM	Chililabombwe
+263684	צ'כוביצה ג'ג'יצה	PL	Czechowice-Dziedzice
+184481	צהדניק	DE	Zehdenick
+163091	צווייזל	DE	Zwiesel
+987126	צ'מפלין	US	Champlin
+990685	צ'ינצ'ה אלטה	PE	Chincha Alta
+337683	צ'פלינה	BA	Čapljina
+2776779	צור יצחק		Tzur Yitzhak
+341777	צ'אסלב	CZ	Čáslav
+1911118	צ'רמיק	TR	Çermik district
+1012924	צ'דיר לונגה	MD	Ceadîr-Lunga
+197643	צ'אדאן	RU	Chadan
+940349	צ'יפווה פולס	US	Chippewa Falls
+985659	צ'חוצ'ינק	PL	Ciechocinek
+324941	צנין	PL	Żnin
+649214	צ'ונגראד	HU	Csongrád
+862547	צ'אלוס	IR	Chalus
+991032	צושימה	JP	Tsushima
+1009308	צפרו	MA	Sefrou
+1001626	צפון ונקובר	CA	North Vancouver
+61618	צל אם ויזנטל	DE	Zell im Wiesental
+18192125	צורן		Tzoran
+2710598	צ'רי היל	US	Cherry Hill
+189268	צלטווג	AT	Zeltweg
+341056	צ'סקה טרבווה	CZ	Česká Třebová
+595297	צ'ירוקי	US	Cherokee
+717942	צ'בניצה	PL	Trzebnica
+2290501	צ'לטננגו	SV	Chalatenango
+840580	צ'וקומי	JP	Tsukumi
+1014306	צ'יפולטי	AR	Cipolletti
+3098721	צ'וקטאו	US	Choctaw
+2078535	צ'ורלי	GB	Chorley
+19307	צ'ורובודה	AL	Çorovodë
+145127	צאלקה	GE	Tsalka
+247868	צרביג	DE	Zörbig
+1072833	צ'ילסיטו	AR	Chilecito
+843001	צ'ורנה	HU	Csorna
+843035	צלדמלק	HU	Celldömölk
+1774812	צ'טהאם	US	Chatham
+867722	צ'צ'רסק	BY	Chachersk
+771986	צ'פסטו	GB	Chepstow
+955113	צ'אבוסי	BY	Chavusy
+2908691	צופית		Tsofit
+3595678	צ'אנג-אן	CN	Chang'an Town
+2570968	צ'נאראן	IR	Chenaran
+2156023	צ'יפלי	US	Chipley
+943380	צ'ישמי	RU	Chishmy
+2096486	ציאולקובסקי	RU	Tsiolkovsky
+1074444	צ'ינסאלי	ZM	Chinsali
+2367583	צפון מדבדקובו	RU	Severnoye Medvedkovo District
+2570025	צ'סטר-לה-סטריט	GB	Chester-le-Street
+201458	צ'רוון	BY	Červień
+518064	צפון פוטומק	US	North Potomac
+2778037	צלפון		Tzelafon
+737276	צ'כו סילבאניי	RO	Cehu Silvaniei
+2909379	ציפורי		Tzippori
+277749	צרופה		Tzrufa
+953943	צ'רלסטון	US	Charleston
+147938	צארבו	BG	Tsarevo
+2565837	צ'אלצ'ואפה	SV	Chalchuapa
+508433	צאריצינו	RU	Tsaritsyno District
+755851	צ'סטרטאון	US	Chestertown
+962767	צ'שם	GB	Chesham
+3778007	צ'ינגפורד	GB	Chingford
+1070428	צ'רטסי	GB	Chertsey
+1963154	צ'רטאנובו הדרומית	RU	Chertanovo Yuzhnoye District
+407340	צ'ירפאן	BG	Chirpan
+964666	צאנין	ZA	Tzaneen
+341223	צ'סקי ברוד	CZ	Český Brod
+1962823	צ'רטאנובו המרכזית	RU	Chertanovo Tsentralnoye District
+1112926	צ'ריומושקי	RU	Cheryomushki District
+955126	צ'ריקאו	BY	Cherykaw
+795395	צ'סטנט רידג'	US	Chestnut Ridge
+149271	צ'ודניב	UA	Chudniv
+1019479	צ'דר	GB	Cheddar
+407330	צ'רבן בריאג	BG	Cherven bryag
+1962799	צ'רטאנובו הצפונית	RU	Chertanovo Severnoye District
+1962775	צפון אורחובו-בוריסובו	RU	Orekhovo-Borisovo Severnoye District
+657763	צ'יטרה	PA	Chitré
+954421	צ'אשניקי	BY	Chashniki
+117810	צ'ארד	GB	Chard
+1065474	צ'יפינג נורטון	GB	Chipping Norton
+2199102	צ'דרטון	GB	Chadderton
+2884709	צ'יפינג ברנט	GB	Barnet
+1002696	צ'משנו	PL	Trzemeszno
+2901047	צ'ארשיבאשי	TR	Çarşıbaşı district
+217990	צנורי	GE	Tsnori
+2654603	צ'חארי	AR	Chajarí
+1070214	צ'רו	US	Cheraw
+122917	צ'יזלהרסט	GB	Chislehurst
+325736	צ'אקובה	RO	Ciacova
+754443	צ'וורלי	US	Cheverly
+1026307	צ'וי	UY	Chuy
+1066711	צ'רלסטאון	US	Charlestown
+1058698	צ'אדוול הית'	GB	Chadwell Heath
+1067477	צ'רלטון	GB	Charlton
+893085	צ'לטנהאם	US	Cheltenham Township
+1020942	צ'טוורת'	US	Chatsworth
+770553	צ'ינאז	UZ	Chinaz
+875122	צ'אקוואר	HU	Csákvár
+2619996	צ'מישגזק	TR	Çemişgezek
+3313474	צ'סטרלנד	US	Chesterland
+753806	צ'סטר	US	Chester	מרילנד
+666295	צ'יפינג סודברי	GB	Chipping Sodbury
+374060	צ'מולגן	KZ	Shamalgan
+2343015	צ'חורוצקו	GE	Chkhorotsqu
+944734	צ'יגוול	GB	Chigwell
+2972384	צ'יחואטלן	MX	Cihuatlán
+872377	צ'רניחוב	UA	Cherniakhiv
+1873736	צנטורוי	RU	Akhmat-Yurt
+2756901	צ'סטר	US	Chester	ניו יורק
+1111888	צ'וראפצ'ה	RU	Churapcha
+1721808	צ'צ'לניק	UA	Chechelnyk
+2006494	צ'לפונט סנט פטר	GB	Chalfont St Peter
+1117869	צ'יפלון	IN	Chiplun
+3709894	צפון אלבה	US	North Elba
+2597496	צ'ידל הולם	GB	Cheadle Hulme
+52522	צ'ואלה צ'ואל	AR	Choele Choel
+1621837	צ'רלאק	RU	Cherlak
+1024118	צ'ורלטון-קם-הארדי	GB	Chorlton-cum-Hardy
+212477	צ'רניגובקה	RU	Chernigovka
+2648511	צ'וק פארם	GB	Chalk Farm
+1170470	צ'לפונט סנט גילס	GB	Chalfont St Giles
+2240615	צ'ים	GB	Cheam
+2391379	צ'מריבצי	UA	Chemerivtsi
+2344562	צ'ינור	GB	Chinnor
+3071379	צ'נטו	MK	Čento
+2641647	צ'רוונוארמיסק	UA	Pulyny
+2916395	צ'יפנדייל	AU	Chippendale
+1615894	צ'ידל	GB	Cheadle
+5090177	צ'לטנהאם	AU	Cheltenham
+2962633	צ'נצ'ה	ET	Chencha
+4517607	צ'ודיי	UA	Chudei
+2962862	צ'סטר היל	AU	Chester Hill
+128438	צ'ריברוק	AU	Cherrybrook
+4516058	צ'ינגירלאו	KZ	Shyngyrlau
+1074618	צ'יפינג נורטון	AU	Chipping Norton
+4295663	צ'רמן	RU	Chermen
+4710924	צרובאני	GE	Tserovani
+137503076	צ'יצ'יגלפה	NI	Chichigalpa
+3666269	צ'אפלטון, דרום יורקשייר	GB	Chapeltown
+1848958	צ'סטרטון	GB	Chesterton
+30024808	צ'יטה די קאסטלו	IT	Città di Castello
+3572070	צ'ילאי	ET	Yechila

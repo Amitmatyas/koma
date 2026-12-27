@@ -1,0 +1,634 @@
+1404	Итерзен	DE	Uetersen
+23430	Улан-Батор	MN	Ulaanbaatar
+911	Уфа	RU	Ufa
+16959	Урумчи	CN	Ürümqi
+803	Утрехт	NL	Utrecht
+25286	Уппсала	SE	Uppsala
+3012	Ульм	DE	Ulm
+5627	Ульяновск	RU	Ulyanovsk
+2790	Удине	IT	Udine
+6816	Улан-Удэ	RU	Ulan-Ude
+41278	Ульсан	KR	Ulsan
+25579	Умео	SE	Umeå
+156711	Ужгород	UA	Uzhhorod
+179665	Урмия	IR	Urmia
+44254	Ушуая	AR	Ushuaia
+200340	Удайпур	IN	Udaipur	Раджастхан
+200119	Удджайн	IN	Ujjain
+2759	Урбино	IT	Urbino
+156974	Усти-над-Лабем	CZ	Ústí nad Labem
+189134	Ушак	TR	Uşak
+200589	Уцуномия	JP	Utsunomiya
+196934	Уссурийск	RU	Ussuriysk
+194328	Уберландия	BR	Uberlândia
+168245	Умм-эль-Фахм		Umm al-Fahm
+472925	Ургенч	UZ	Urgench
+197018	Ухта	RU	Ukhta
+208499	Умань	UA	Uman
+59473	Ужице	RS	Užice
+326956	Удзи	JP	Uji
+460222	Улхаснагар	IN	Ulhasnagar
+584295	Удупи	IN	Udupi
+381733	Убераба	BR	Uberaba
+2495519	Ютика	US	Utica
+189157	Утена	LT	Utena
+3949	Унна	DE	Unna
+816331	Удонтхани	TH	Udon Thani
+196786	Углич	RU	Uglich
+79809	Барроу	US	Utqiagvik
+571219	Уланчаб	CN	Ulanqab
+319729	Ураясу	JP	Urayasu
+1999000	Уйо	NG	Uyo
+64032	Устер	CH	Uster
+462184	Эрбана	US	Urbana	Иллинойс
+27447	Уддевалла	SE	Uddevalla
+468765	Убе	JP	Ube
+189969	Улцинь	ME	Ulcinj	Улцинь
+273746	Урк	NL	Urk
+42135	Ыйджонбу	KR	Uijeongbu
+846402	Юнион-Сити	US	Union City	Калифорния
+332952	Иберлинген	DE	Überlingen
+738901	Урошевац	XK	Uroševac
+196946	Усть-Илимск	RU	Ust-Ilimsk
+588834	Юнион-Сити	US	Union City	Нью-Джерси
+747466	Апленд	US	Upland
+213127	Укмерге	LT	Ukmergė
+429687	Верхний Вестсайд	US	Upper West Side
+844852	Уэда	JP	Ueda
+399270	Уруапан	MX	Uruapan del Progreso
+196925	Усолье-Сибирское	RU	Usolye-Sibirskoye
+203301	Умуахия	NG	Umuahia
+622823	Уругуаяна	BR	Uruguaiana
+845857	Увадзима	JP	Uwajima
+207295	Уусикаупунки	FI	Uusikaupunki
+196845	Урус-Мартан	RU	Urus-Martan
+868860	Ювалде	US	Uvalde
+842407	Умм-Каср	IQ	Umm Qasr
+455587	Верхний Ист-Сайд	US	Upper East Side
+196904	Усинск	RU	Usinsk
+79982	Уналашка	US	Unalaska
+694313	Урума	JP	Uruma
+15989	Ильцен	DE	Uelzen
+695895	Урасоэ	JP	Urasoe
+59096	Унтершлайсхайм	DE	Unterschleißheim
+923687	Увира	CD	Uvira
+196964	Усть-Кут	RU	Ust-Kut
+197345	Учалы	RU	Uchaly
+335010	Ургюп	TR	Ürgüp
+42134	Ыйван	KR	Uiwang
+27138	Унайза	SA	Unaizah
+502993	Угерске-Градиште	CZ	Uherské Hradiště
+114147	Уса	JP	Usa
+837105	Юкайа	US	Ukiah
+221184	Умаг	HR	Umag
+334985	Унье	TR	Ünye
+985556	Эрбандейл	US	Urbandale
+844133	Усику	JP	Ushiku
+858713	Унгены	MD	Ungheni
+822815	Улаангом	MN	Ulaangom
+132179	Убонратчатхани	TH	Ubon Ratchathani
+196815	Узловая	RU	Uzlovaya
+575780	Апингтон	ZA	Upington
+1000383	Улан-Хото	CN	Ulanhot
+959885	Юниверсити-Сити	US	University City
+105538	Урюпинск	RU	Uryupinsk
+819613	Уодзу	JP	Uozu
+196975	Усть-Лабинск	RU	Ust-Labinsk
+208193	Аксбридж	US	Uxbridge
+196938	Усть-Джегута	RU	Ust-Dzheguta
+196798	Удомля	RU	Udomlya
+326339	Ускюдар	TR	Üsküdar
+321010	Устка	PL	Ustka
+2788830	Умм-эль-Кайвайн	AE	Umm Al Quwain
+9967	Эйтгест	NL	Uitgeest
+622565	Узинген	DE	Usingen
+2318927	Улубериа	IN	Uluberia
+922944	Уба	BR	Ubá
+196907	Усмань	RU	Usman
+775225	Узункёпрю	TR	Uzunköprü
+1924921	Аппер-Арлингтон	US	Upper Arlington
+196792	Удачный	RU	Udachny
+1514808	Юниверсити-Плейс	US	University Place
+782825	Уки	JP	Uki
+196827	Унеча	RU	Unecha
+54343	Уппландс Весбю	SE	Upplands Väsby
+129421	Калифорнийский университет в Девисе	US	University of California, Davis
+1018092	Усулутан	SV	Usulután
+196833	Урай	RU	Uray
+1014511	Уюни	BO	Uyuni
+196953	Усть-Катав	RU	Ust-Katav
+580186	Укё	JP	Ukyō Ward
+996670	Урла	TR	Urla
+159814	Услар	DE	Uslar
+861262	Уто	JP	Uto
+2095241	Uzeir
+1762816	Эрбана	US	Urbana	Огайо
+204966	Ибах-Паленберг	DE	Übach-Palenberg
+43168	Урданета	PH	Urdaneta
+196757	Уварово	RU	Uvarovo
+593948	Умуарама	BR	Umuarama
+943374	Улиастай	MN	Uliastai
+845792	Усуки	JP	Usuki
+877935	Уннан	JP	Unnan
+999453	Ундзен	JP	Unzen
+850352	Уонума	JP	Uonuma
+33510326	Umm an Naşr
+572410	Уффенхайм	DE	Uffenheim
+197006	Устюжна	RU	Ustyuzhna
+863747	Уда	JP	Uda
+80826	Уинген	DE	Uhingen
+3261692	Юнион-Сити	US	Union City	Джорджия
+2672180	Umm Batin
+2317215	Uttarpara Kotrung	IN
+979410	Юниверсити-Парк	US	University Park	Техас
+64171	Уцвиль	CH	Uzwil
+196835	Урень	RU	Uren
+1020192	Эйтенхахе	ZA	Uitenhage
+851030	Уэнохара	JP	Uenohara
+1001297	Устронь	PL	Ustroń
+196839	Уржум	RU	Urzhum
+1938135	Удхампур	IN	Udhampur
+1001710	Юнион	US	Union	Миссури
+2625910	Умеркот	PK	Umerkot
+998604	University Heights	US		Огайо
+4474784	Уллахпара	BD	Ullahpara Upazila	Сираджгандж
+634130	Уресино	JP	Ureshino
+277708	Ожукарай	IN	Uzhavarkarai
+500552	Унеюв	PL	Uniejów
+850373	Укиха	JP	Ukiha
+197351	Уяр	RU	Uyar
+330409	Усти-над-Орлици	CZ	Ústí nad Orlicí
+166002	Аппер-Хатт	NZ	Upper Hutt
+664895	Угерски-Брод	CZ	Uherský Brod
+498589	Ункель	DE	Unkel
+985341	Юниондейл	US	Uniondale
+196803	Ужур	RU	Uzhur
+27999	Ульрисехамн	SE	Ulricehamn
+3348513	Ulipur Upazila	BD
+1187047	Юнионтаун	US	Uniontown	Пенсильвания
+3552816	Аксбридж	GB	Uxbridge
+510455	Улисс	US	Ulysses
+247128	Улвила	FI	Ulvila
+70592	Узин	UA	Uzyn
+979770	Universal City	US
+1089738	Юнион	US	Union	Нью-Джерси
+1913338	Аппер-Сандаски	US	Upper Sandusky
+1512710	Union Gap	US
+196778	Углегорск	RU	Uglegorsk
+6364	Учкудук	UZ	Uchkuduk
+953368	Усера	ES	Usera
+506700	Иккермюнде	DE	Ueckermünde
+2463874	Юниверсити	US	University
+47218	Украинка	UA	Ukrainka
+406015	Ubay	PH
+948334	Union City	US
+2714413	Большой Копенгаген	DK	Urban area of Copenhagen
+993707	Улудере	TR	Uludere
+2331187	Юниверсити-Парк	US	University Park	Флорида
+1637434	Уйрамутан	BR	Uiramutã
+2920013	Удим		Udim
+263808	Ургут	UZ	Urgut
+958163	Усть-Ордынский	RU	Ust-Ordynsky
+43152	Umingan	PH
+196922	Усолье	RU	Usolye
+1906346	Устшики-Дольне	PL	Ustrzyki Dolne
+2862516	Umatilla	US
+517938	Унтергрисбах	DE	Untergriesbach
+682361	Уничов	CZ	Uničov
+2777414	Umm al-Qutuf
+79771	Юнион-Спрингс	US	Union Springs
+2569123	Union	US		Кентукки
+1810731	Юнион	US	Union	Южная Каролина
+2372437	Юнион	US	Union	Огайо
+191636	Uson	PH
+212843	Upi	PH
+1018285	Юриксвилл	US	Uhrichsville
+3348622	Ukhia Upazila	BD
+304175	Аппер-Гранд-Лагун	US	Upper Grand Lagoon
+842279	Утасинай	JP	Utashinai
+1013421	Улунди	ZA	Ulundi
+681025	Университет штата Нью-Йорк в Буффало	US	University at Buffalo
+67097	Унтерзен	CH	Unterseen
+369813	Убберген	NL	Ubbergen
+303160	Упернавик	GL	Upernavik
+2483919	Умария	IN	Umaria
+330171	Уйфехерто	HU	Újfehértó
+747898	Уумманнак	GL	Uummannaq
+2496842	Украинск		Ukrainsk
+1949097	Уттаркаши	IN	Uttarkashi
+1273297	Уб	RS	Ub
+765841	Урлаци	RO	Urlați
+20694	Аппер-Дарби	US	Upper Darby Township
+1514861	Union Hill-Novelty Hill	US
+69109	Урдорф	CH	Urdorf
+3501594	Union	US		Нью-Йорк
+201429	Узда	BY	Uzda
+646809	Уджар	AZ	Ujar
+1355506	Уракава	JP	Urakawa
+204771	Ungkaya Pukan	PH
+736330	Uravakonda	IN
+939610	Уннао	IN	Unnao
+570113	Урикани	RO	Uricani
+2422012	Юнион-Парк	US	Union Park
+3305169	Улцинь	ME	Ulcinj Municipality
+3510262	Уроми	NG	Uromi
+945518	Уми	JP	Umi
+335042	Ушарал	KZ	Usharal
+254928	Уштобе	KZ	Ushtobe
+1018717	Утико	JP	Uchiko-chō
+933467	Иллё	HU	Üllő
+609406	Уч-Курган	UZ	Uchqoʻrgʻon
+335204	Узюмлю	TR	Üzümlü
+969722	Utica	US
+14510650	Ulubey	TR
+2398096	University Park	US
+940082	Upata	VE
+979357	Алверстон	GB	Ulverston
+432027	Утинада	JP	Uchinada
+1113891	Уран	IN	Uran
+2559976	Upton	US
+2618048	Умм-Руваба	SD	Umm Ruwaba
+1018490	Акфилд	GB	Uckfield
+1359241	Уттарадит	TH	Uttaradit
+265068	Унтергизинг-Харлахинг	DE	Untergiesing-Harlaching
+7894478	University	US
+1803032	Ула	TR	Ula district
+1529516	Ulus	TR
+1182315	Upper St. Clair	US
+330259	Упице	CZ	Úpice
+330653	Ували	CZ	Úvaly
+7877316	Udu	NG
+2086137	Ютокситер	GB	Uttoxeter
+1934124	Усть-Камчатск	RU	Ust-Kamchatsk
+1156290	Утадзу	JP	Utazu
+1206051	Уго	JP	Ugo
+167121	Унгени	RO	Ungheni
+2478538	Umm Badr	SD
+3247232	Upminster	GB
+3548253	Уман	MX	Umán
+1843445	Узундере	TR	Uzundere district
+1812809	Ульстейнвик	NO	Ulsteinvik
+1641761	Унгошть	CZ	Unhošť
+973918	Урьянгато	MX	Uriangato
+27894678	Upplands Väsby and Sollentuna	SE
+4006479	Армстрон	GB	Urmston
+623035	Unionville	US
+1525509	Унгия	CO	Unguía
+2229709	Udangudi	IN
+2560609	Ukhra	IN		Западная Бенгалия
+1305638	Угольные Копи	RU	Ugolnye Kopi
+2736169	Юнионтаун	US	Uniontown	Огайо
+1069219	Ирём	HU	Üröm
+276120	Улмени	RO	Ulmeni
+2503912	Ува	RU	Uva
+603565	Újszász	HU
+994485	Усть-Баргузин	RU	Ust-Barguzin
+649969	Алладалла	AU	Ulladulla
+2573267	Усть-Цильма	RU	Ust-Tsilma
+2629780	Ульяновка	RU	Ulyanovka
+4478275	Устиновский район	RU	Ustinovsky District
+3482438	Urbana	US
+1332721	Утхайтхани	TH	Uthai Thani
+2733636	Uttar Bagdogra	IN
+1203224	Удзитавара	JP	Ujitawara
+2169513	Алверстон	AU	Ulverstone
+1027159	Улаш	TR	Ulaş
+926258	Union Township	US		Огайо
+526169	Уджиджи	TZ	Ujiji
+2248438	Удайпур	IN	Udaipur
+107619479	Uttara West Thana	BD
+387839	Ulster	US
+7898783	Upper Merion Township	US
+1012840	Улуборлу	TR	Uluborlu
+2305427	Uğurludağ	TR
+1810924	Уренгой	RU	Urengoy
+2280758	Усогорск	RU	Usogorsk
+3458395	Upper Montclair	US
+1186230	Upper Providence Township	US
+1260625	Ульфт	NL	Ulft
+1019438	Учкекен	RU	Uchkeken
+2557959	Uchana	IN
+2560720	Uttar Raypur	IN
+2502618	Усть-Абакан	RU	Ust-Abakan
+2987234	Ушачи	BY	Ushachy
+18357617	Uttar Khan Thana	BD
+2560670	Uttar Kamakhyaguri	IN
+2733621	Uttar Latabari	IN
+2295780	Upal	CN
+4477943	Успенка	UA	Uspenka
+7898620	Upper Dublin Township	US
+123292	Верхний Норвуд	GB	Upper Norwood
+2723538	Усть-Кулом	RU	Ust-Kulom
+7898809	Upper Moreland Township	US
+3416970	Удаягири	IN	Udayagiri
+1294073	Увельский	RU	Uvelsky
+3552274	Уринья	VE	Ureña
+2498325	Ulrum	NL
+2717157	Унчахар	IN	Unchahar
+4470294	Уйское	RU	Uyskoye
+3091189	Аддингстон	GB	Uddingston
+4477419	Уруссу	RU	Urussu
+585161	Аптон-бай-Честер	GB	Upton-by-Chester
+7898760	Upper Macungie Township	US
+2367211	Урмары	RU	Urmary
+7898360	Uplands	GB
+2473062	Удельная	RU	Udelnaya
+1073974	Upper Township	US		Нью-Джерси
+2989619	Уркос	PE	Urcos
+3277220	Успенское	RU	Uspenskoye, Krasnodar Krai
+916922	Аптон	GB	Upton
+4477615	Усатово	UA	Usatove
+2502627	Усть-Донецкий	RU	Ust-Donetsk
+2630115	Угловка	RU	Uglovka
+4004692	Уни	RU	Uni
+7893828	Unity Township	US		Пенсильвания
+2502487	Ушумун	RU	Ushumun
+4002515	Убинское	RU	Ubinskoye
+2475103	Улькан	RU	Ulkan
+24014323	Utrera	ES
+2341564	Апхолланд	GB	Up Holland
+10868314	Üstün Atux	CN
+7898455	Upper Allen Township	US
+4006355	Уразово	RU	Urazovo
+7898581	Upper Coomera	AU
+7903817	Uwchlan Township	US
+1054780	Узян	RU	Uzyan
+2495795	University Township	US
+6063634	Urimare parish	VE
+7886283	Union Township	US		Индиана
+1894716	Upper Southampton Township	US
+4478585	Усть-Чарышская Пристань	RU	Ust-Charyshskaya Pristan
+7898676	Upper Gwynedd Township	US
+7898563	Upper Chichester Township	US
+20291181	Унион-де-Сан-Антонио	MX	Unión de San Antonio
+3016051	Upper Freehold Township	US
+897283	Untertürkheim	DE
+2733961	Uttar Goara	IN
+4475260	Улёты	RU	Ulyoty
+2733674	Uttar Mahammadpur	IN
+10878032	Uchar	CN
+4476418	Управленческий	RU	Upravlenchesky township
+21195218	Городское поселение город Бирск	RU	Urban settlement Birsk
+1073742	Upper Deerfield Township	US
+4006652	Усть-Уда	RU	Ust'-Uda
+4478440	Усть-Кинельский	RU	Ust-Kinelsky
+7898906	Upper Saucon Township	US
+4478405	Усть-Ишим	RU	Ust-Ishim
+925411	Urbana Township	US		Огайо
+32190969	Umm Lajj	SA
+20291216	Unión Hidalgo	MX
+1027029	Улброка	LV	Ulbroka
+9364523	Ujeścisko-Łostowice	PL
+10878025	Ulugqat	CN
+2733632	Uttar Pirpur	IN
+2499917	Urachiche	VE
+1642052	Uncía	BO
+14713414	University of Virginia	US
+1690898	Уруша	RU	Urusha
+2043683	Унцукуль	RU	Untsukul
+18606411	Городское поселение Учалы	RU	Urban settlement Uchaly
+5938287	Union Township	US		Огайо
+7898977	Upper Uwchlan Township	US
+7898965	Upper Township	US		Огайо
+10877875	Уши	CN	Uqturpan Town
+24013224	Úbeda	ES
+28589955	Городское поселение город Дюртюли	RU	Urban settlement Dyurtyuli
+4166503	Уяйна	SA	'Uyayna
+4002997	Ук	RU	Uk
+4477068	Уркарах	RU	Urkarakh
+3623150	Углеуральский	RU	Ugleuralsky
+4474778	Ullahpara	BD
+3412853	Утнур	IN	Utnur
+2498723	Дюссельдорф-Унтеррат	DE	Unterrath
+4478415	Усть-Калманка	RU	Ust-Kalmanka
+3551341	University Heights	US		Нью-Йорк
+7898428	Uppalaguptam	IN
+107619583	Uttara East Thana	BD
+11088331	Ústí nad Labem-město	CZ
+3417000	Унди	IN	Undi
+3030229	Udenhout	NL
+19638186	Осиново	RU	Usaqlı
+10832103	Union Township	US		Миссури
+4474907	Ульба	KZ	Ulbi
+154530	Аппер-Мейкфилд	US	Upper Makefield Township
+7884567	Unguturu	IN
+1972943	Удобная	RU	Udobnaya
+323601	Дюссельдорф-Унтербильк	DE	Unterbilk
+2503889	Уват	RU	Uvat
+7886209	Union Township	US		Индиана
+933613	Unity Township	US		Огайо
+7886279	Union Township	US		Огайо
+7884040	Undrajavaram	IN
+20291192	Унион-де-Тула	MX	Unión de Tula
+2733973	Uttar Durgapur	IN
+3551040	Um Al-Sahek	SA
+10877989	Uzun	CN
+2068633	Уральский	RU	Uralsky, Perm Krai
+4469400	Удимский	RU	Udimsky
+7886266	Union Township	US		Огайо
+7898628	Upper Edmonton	GB
+7881577	Umina Beach	AU
+7898744	Upper Leacock Township	US
+3101185	Uithuizermeeden	NL
+4440588	Городское поселение город Старая Русса	RU	Urban Settlement of the City of Staraya Russa
+16638581	Городское поселение «Город Гусиноозёрск»	RU	Urban settlement Gorod Gusinoozyorsk
+2915990	Ultimo	AU
+7885492	Union Charter Township	US
+13640272	Упорово	RU	Uporovo
+9045420	Union Township	US		Огайо
+3595444	Upton	GB
+7898679	Upper Hanover Township	US
+4477307	Уртааул	UZ	Urtaaul
+4723951	Новоголовка	AZ	Uzuntəpə
+3072061	Udhailiyah	SA
+1928807	Uttar Kalas	IN
+12609184	Uljin	KR
+2725204	Утарсанда	IN	Utarsanda
+60435917	Umrapur	IN
+4478498	Усть-Мосиха	RU	Ust-Mosikha
+19894359	Ukrah	IN
+11088289	Ústí nad Labem-Neštěmice	CZ
+98120390	Унджи	TJ	Unji
+14124084	Üchqat	CN
+10877973	Ushsharbash	CN
+7886304	Union Township	US		Индиана
+7898421	Uppada	IN
+840751	Угржиневес	CZ	Uhříněves
+7876392	Ubalanka	IN
+12522907	Убуд	ID	Ubud
+5643263	Upper Milford Township	US
+7900212	Urbana Township	US		Иллинойс
+12180484	Umm Walad	SY
+7876658	Uchalan	IN
+12226825	Urdan	YE
+7886346	Union Township	US		Индиана
+12180371	Umm Al-Hamam	SA
+11088309	Ústí nad Labem-Severní terasa	CZ
+20291439	Усмахак	MX	Usmajac
+9347648	Ústí nad Labem-Střekov	CZ
+2233282	Ап-Хатерли	GB	Up Hatherley
+10748572	Utica Township	US
+7898871	Upper Pottsgrove Township	US
+5838563	Union Township	US		Огайо
+2882544	Upper Nazareth Township	US
+14094215	Ürümchilik	CN
+24019805	Utebo	ES
+7877040	Udburu	IN
+18409854	сельское поселение Урвань	RU	Urvan	Кабардино-Балкария
+20659073	Городское поселение город Алдан	RU	Urban settlement Aldan
+4478552	Усть-Таловка	KZ	Ust-Talovka
+7899493	Upwey	AU
+7898810	Upper Mount Gravatt	AU
+7886242	Union Township	US		Нью-Джерси
+7902899	Utkoor	IN
+2500388	Дюссельдорф-Урденбах	DE	Urdenbach
+549994	Upper Mount Bethel Township	US
+21195575	Городское поселение «Город Кяхта»	RU	Urban settlement Gorod Kyakhta
+7995232	Union Township	US		Индиана
+10877888	Ulan Us	CN
+7898166	Upmaka Agraharam	IN
+5945937	Upper Yoder Township	US
+24011925	Ubrique	ES
+2171256	Underwood	AU
+12356278	Unterpfaffenhofen	DE
+7897556	Unsworth	GB
+75152644	Uttampur	IN
+7899637	Urangan	AU
+60624552	Uttar Kasipur	IN
+11449389	Usuki	JP
+7899181	Uppugundur	IN
+60444691	Uttar Lakshmipur	IN
+2467285	Уезд над Лесы	CZ	Újezd nad Lesy
+4479423	Учкекенское сельское поселение	RU	Uchkekenskoye rural settlement
+9092073	Успенская	RU	Uspenskaya
+11088321	Ústí nad Labem-centrum	CZ
+27823215	Unidad Acaquilpan	MX
+7898429	Uppalapadu	IN		Андхра-Прадеш
+16898341	Urziceni	RO
+4476336	Упорная	RU	Upornaya
+60442893	Uttar Harishchandrapur	IN
+21898230	Urraween	AU
+16266797	Урск	RU	Ursk
+9045533	Union Chapel Township	US
+20273832	Úrsulo Galván	MX
+19736422	Uttar Kamarpol	IN
+10877965	Ut Bulag Town	CN
+61989346	Uttar Kusum	IN
+4413557	Селенгинское городское поселение	RU	Urban settlement Selenginskoye
+5493548	Union Township	US		Пенсильвания
+7886220	Union Township	US		Индиана
+2499920	Uracoa	VE
+20291073	Unidades Habitacionales	MX
+4479252	Уцмиюрт	RU	Utsmiyurt
+4477207	Урожайное	RU	Urozhaynoe
+12226811	‘Ubaydah as Suflá	YE
+60801413	Uchal Pukhari	IN
+4475225	Ульяновское городское поселение	RU	Ulyanovskoye urban settlement
+12226820	‘Udaynah	YE
+7878229	Ujlam	IN
+4474786	Уллуая	RU	Ulluaya
+60626206	Uttar Kashinagar	IN
+7943686	Upputur	IN
+33539401	Ümitköy	TR
+13207778	Усады	RU	Usad
+20659132	Городское поселение «Город Закаменск»	RU	Urban settlement Gorod Zakamensk
+24017121	Utiel	ES
+19836186	Городское поселение «Посёлок Онохой»	RU	Urban settlement Posyolok Onokhoy
+60444627	Uttar Dariapur	IN
+1473052	Úšovice	CZ
+10878047	Ulastay Township	CN
+60470418	Uttar Shahapur	IN
+20621865	Uchiza	PE
+111942284	University of California-Santa Barbara	US
+28172919	Udairamsar	IN
+14144782	Üsh Qarasu	CN
+30031400	Umbertide	IT
+24014324	Umbrete	ES
+12915873	Udumalpuram	IN
+19721927	Уйское сельское поселение	RU	Uyskoye rural settlement
+12991946	Utukuru	IN		Андхра-Прадеш
+60444490	Uttar Chandipur	IN
+21195934	Городское поселение «Посёлок Таксимо»	RU	Urban settlement Posyolok Taksimo
+16334696	Untergrombach	DE
+60625877	Uttar Lakshminarayanpur	IN
+4479425	Учкент	RU	Uchkent
+16902405	Upper Caboolture	AU
+60801589	Uttar Bhotbari	IN
+16710816	Учкулан	RU	Uchkulan
+2502183	Уруп	RU	Urup
+6032172	Union City Township	US
+55636831	Uttarparanij	IN
+7897247	Unorganized North Algoma District	CA
+60795494	Ulladabri	IN
+4479054	Утёвка	RU	Utevka
+60750751	Uttarbarh	IN
+12416512	Ulchala	IN
+60616004	Uttar Kalsur	IN
+12416501	Ulindakonda	IN
+7902906	Utley	GB
+60802096	Unish Basa	IN
+61989344	Usthi	IN
+60624584	Uttar Kathalia	IN
+12226836	‘Uţayfah	YE
+12991776	Udumudi	IN
+60478664	Ulanpara	IN
+97294625	Uyun AlJiwa	SA
+7903404	Uttaravilli	IN
+11360077	Uearata-chō	JP
+60444428	Uttar Jadupur	IN
+60610286	Uttar Hajrapota	IN
+29467341	Ukhrid	IN
+20658582	Усть-Коксинское сельское поселение	RU	Ust-Koksinskoye selskoye poseleniye
+19836221	Городское поселение «Каменское»	RU	Urban settlement Kamenskoye
+15690773	Utukuru	IN		Андхра-Прадеш
+20659074	Городское поселение город Томмот	RU	Urban settlement Tommot
+4307361	Городское поселение «Посёлок Усть-Баргузин»	RU	Urban settlement Posyolok Ust-Barguzin
+109318286	Urama	VE
+15690575	Unikili	IN
+7882274	Unanderra	AU
+21196264	Сельсовет Уркарахский	RU	Urkarakhsky selsoviet
+60436203	Upar Fatepur	IN
+12416408	Uppaluru	IN
+60444512	Ugritola	IN
+60616434	Uchildaha	IN
+60790030	Uttar Ramdhan	IN
+15690622	Uppalapadu	IN		Андхра-Прадеш
+7898716	Upper Kedron	AU
+60437507	Udaychandpur	IN
+15690789	Unagatla	IN
+60624867	Uttar Bhag	IN
+7903474	Utukur	IN
+60795531	Uttar Madhabdanga	IN
+60611260	Ukhil Nara	IN
+12226812	‘Ubaydah al ‘Ulyā	YE
+11076042	Ulastay	CN
+60626104	Uttar Sonakhali	IN
+124317819	Ueda, Uedashi	JP
+125777766	Utuado	US
+60624948	Uttar Radhanagar	IN
+20659076	Городское поселение посёлок Нижний Куранах	RU	Urban settlement Nizhny Kuranakh
+60442961	Uttar Kumedpur	IN
+15690600	Upparapalle	IN
+60610840	Usidpur	IN
+18400297	Urvan rural settlement	RU
+60435819	Umarpur	IN
+60794977	Uttar Parokata	IN
+60437702	Usta	IN
+60794714	Uttar Sonapur	IN
+60442821	Uttar Rampur	IN
+19836188	Городское поселение «Посёлок Заиграево»	RU	Urban settlement Posyolok Zaigrayevo
+60435761	Uttar Bhabanipur	IN
+60611577	Uttar Datta Para	IN
+60478111	Uttar Bhatora	IN
+28925579	Uling	PH
+21644769	Уватское сельское поселение	RU	Uvat rural settlement
+60624628	Uttar Angad Baria	IN
+60498649	Uttarbabnan	IN
+60795527	Uttar Khagrabari	IN
+60469976	Uttar Gorasahid	IN
+60790010	Uttar Bansgaon Kismat	IN
+19836239	Городское поселение Нижнеангарск	RU	Urban settlement Posyolok Nizhneangarsk
+60624621	Uttar Redokhali	IN
+28943787	Union	PH
+60816361	Ukhra	IN		Западная Бенгалия
+121358736	Ukopi ekwegbe	NG

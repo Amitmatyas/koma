@@ -1,0 +1,955 @@
+64	برلين	DE	Berlin		عاصمه المانيا
+3692	الرياض	SA	Riyadh		عاصمه السعوديه
+3761	أكرا	GH	Accra		عاصمه غانا
+3805	عَمَّان	JO	Amman
+3805	عَمَّان	JO	Amman		عمون
+23438	عشق آباد	TM	Ashgabat
+87	الإسكندرية	EG	Alexandria		عروس البحر الابيض المتوسط
+3921	هراري	ZW	Harare		عاصمه زيمبابوي
+36036	لفيف	UA	Lviv		عاصمه اوكرانيا الثقافيه
+36036	لفيف	UA	Lviv		عاصمه لفيف اوبلاست
+3792	لومي	TG	Lomé		عاصمه توغو
+3859	كيغالي	RW	Kigali		عاصمه رواندا
+3733	كوناكري	GN	Conakry		عاصمه غينيا
+1842	مدينة لوكسمبورغ	LU	Luxembourg		عاصمه لوكسمبورغ
+1842	مدينة لوكسمبورغ	LU	Luxembourg		عاصمه لوكسمبورج
+3825	ليبرفيل	GA	Libreville		عاصمه الغابون
+3688	نواكشوط	MR	Nouakchott		عاصمه موريتانيا
+3919	غابورون	BW	Gaborone		عاصمه بوتسوانا
+3818	مالابو	GQ	Malabo		عاصمه غينيا الاستواييه
+126084	عكا		Acre
+126084	عكا		Acre		عكو
+93338	عين تاب	TR	Gaziantep
+93338	عين تاب	TR	Gaziantep		عينتاب
+60956	عسقلان		Ashkelon
+131694	عدن	YE	Aden
+47837	العيون	MA	Laayoune
+178663	مكناس	MA	Meknes		عاصمه الاسماعيليه
+173545	حماة	SY	Hama		عروس العاصي
+167551	غيتيغا	BI	Gitega		عاصمه بوروندي
+171810	علانية	TR	Alanya
+171810	علانية	TR	Alanya		علاييه
+234600	العين	AE	Al Ain
+234600	العين	AE	Al Ain		عين اماره ابو ظبي
+201832	عليكرة	IN	Aligarh
+45942	عنابة	DZ	Annaba
+174060	معمورة العزيز	TR	Elazığ		عزيز
+180522	العقبة	JO	Aqaba
+63049	عبادان	IR	Abadan
+63049	عبادان	IR	Abadan		عبدان
+152462	العفولة		Afula
+152473	عراد		Arad
+181379	عثمانية	TR	Osmaniye
+189134	عشاق	TR	Uşak
+530171	عجمان	AE	Ajman
+152399	إلعاد		El'ad
+499470	عيلام	IR	Ilam
+366010	العمارة	IQ	Amarah
+126415	عين العرب	SY	Aïn al-Arab
+3303148	عبسان الكبيرة		Abasan al-Kabira
+238452	العريش	EG	Arish
+2568887	عرابة البطوف		Arraba
+494281	عادل أباد	IN	Adilabad
+204439	العلمين	EG	El Alamein
+757398	عتليت، حيفا		Atlit
+2915935	عرعرة		Ar'ara
+2181579	العيزرية		al-Eizariya
+738496	عصب	ER	Assab
+1141858	عجلون	JO	Ajloun
+606775	العرائش	MA	Larache
+626199	عرعر	SA	Arar
+753906	عطبرة	SD	Atbarah
+2463999	عَرّابة		Arraba
+2061100	عناتا		'Anata
+302268	عفرين	SY	Afrin
+1968636	عومر		Omer
+2915541	عرعرة النقب		Ar'arat an-Naqab
+842854	علي صبيح	DJ	Ali Sabieh
+2462135	عثمان آباد	IN	Dharashiv
+377111	عيلبون		Eilabun
+27138	عنيزة	SA	Unaizah
+2890836	عسفيا		Isfiya
+4703304	العبيدية		al-Ubeidiya
+2701952	عنبتا		Anabta
+2088349	عين البيضاء	DZ	Aïn Beïda
+19588497	العاصمة الجديدة	EG	The New Capital
+730195	عين ماهل		Ein Mahil
+2918963	عزون		Azzoun
+2915756	عيلوط		Ilut
+2905293	عورتا		Awarta
+246431	عَتِّيل		Attil
+1017183	عيرجابو		Erigavo
+2905774	العباسِيَّة		Al-'Abbasiyya
+2915143	عمانوئيل		Immanuel
+13211910	العودة		Madinat al-Awda
+4540438	عقابا		'Aqqaba
+225376	عبري	OM	Ibri
+27242	العُلا	SA	Al-Ula
+1023140	عثمان غازي	TR	Osmangazi
+2095241	العزير		Uzeir
+2597135	عوفرا		Ofra
+380096	عدوة	ET	Adwa
+60977	عنجر	LB	Anjar
+44557	عطار	MT	Attard
+2859313	عارة		'Ara
+4540421	عجّور		'Ajjur
+2916873	عين نقوبا		Ein Naqquba
+2777543	عيتص إفرايم		Etz Efraim
+2917274	عين قنية		Ein Qiniyye
+130470	عودون بازاري	TR	Odunpazarı
+172597	عمران	YE	ʿAmrān
+2896973	عصيرة القبلية		Asira al-Qibliya
+2918965	عين غزال		Ayn Ghazal
+2821768	عابود		Aboud
+312307	العزيزية	LY	‘Aziziya
+4699844	عَجّة		Ajjah
+1014135	عثمانجق	TR	Osmancık
+2845667	علمون		Almon
+4670714	عِبْوين		Abwein
+2920028	عين رافة		Ein Rafa
+2627229	عزريكام		Azrikam
+2777159	عرب العرامشه		Arab al-Aramshe
+2351767	عالي	BH	A'ali
+2159819	علي أباد كتول	IR	Aliabad-e Katul
+2920301	عين سريد		Ein Sarid
+2449546	عروغوت		Arugot
+2920293	عين فيرد		Ein Vered
+719776	العميدية	IR	Omidiyeh
+460736	العمادية	IQ	Amedi
+2843398	عمينداف		Aminadav
+3346376	عالم دانغا	BD	Alamdanga Upazila
+2890894	عين هبسور		Ein HaBesor
+357251	عادل جواز	TR	Adilcevaz
+2889568	عتنائيل		Otniel
+623678	عربان	TR	Araban district
+1283170	عدي	NG	Ede
+2889931	عين أيالا		Ein Ayala
+2920178	عولش		Olesh
+2718461	عجب شير	IR	Ajab Shir
+12222260	عارورة		'Arura
+3345171	عقلفور	BD	Akkelpur Upazila
+55344636	عراق بورين		Iraq Burin
+481427	عامودا	SY	Amoudah
+1029650	عفك	IQ	Afak
+1276081	عتق	YE	Ataq
+12227160	عسلة		Isla
+12244542	عين الشق	MA	Aïn Chock
+356811	عدي قيح	ER	Adi Keyh
+1170305	عين العودة	MA	Ain Aouda
+626165	عربكر	TR	Arapgir
+792769	عيان جق	TR	Ayancık
+1655182	عين قزام	DZ	In Guezzam
+556617	عنكاوا	IQ	Ankawa
+613913	العروي	MA	Al Aaroui
+3347518	علي قدم، باندربان	BD	Ali Kadam Upazila
+2627750	عانة	IQ	Anah
+3696167	عارفيه	TR	Arifiye district
+12225739	عزلة القابل الاسفل	YE	Al-Qabl al-Asfl
+250663	عربين	SY	Arbin
+643944	عسلوية	IR	Asaluyeh
+1010823	عزبة البرج	EG	Ezbet El Borg
+175596	العيون	MR	Ayoun el Atrous
+12229116	عين الشقف	MA	Ain Chkef
+2633198	عباس آباد	IR	Abbasabad
+3049730	العيون الشرقية	MA	El Aioun Sidi Mellouk
+3441110	عالي شهر	IR	Ali Shahr
+26338	عاليه	LB	Aley
+2159887	عنبر أباد	IR	Anbarabad
+12247256	عين عيسى	SY	Ayn Issa
+6488033	العوامرة	MA	Laouamra
+12242255	العياط	EG	El Ayyat
+107649155	عيدجام	BD	Eidgaon Upazila
+2876277	عين الشكاك	MA	Ain Cheggag
+288287	العوامية	SA	Al-Awamiyah
+2843153	عامر	MA	Ameur
+2613921	علويجه	IR	Alavijeh
+12226495	عزلة جعار	YE	Ja‘ār
+2368725	عامر السفلية	MA	Ameur Seflia
+343911	العمرانية	TR	İmranlı
+2859627	عرباوة	MA	Arbaoua
+4697338	عين الدفالي	MA	Ain Dfali
+5664448	عدرا	SY	Adra
+12226688	عزلة زارة	YE	Zārah
+259477	العركوب	EH	El Argoub
+12225364	عزلة الحوطة	YE	Al Ḩawţah
+4058903	عين سفني	IQ	Ain Sifni
+888761	علوان	IR	Alvan
+3214270	العونات	MA	Laaounate
+12225619	عزلة الطرف اليمانى	YE	Aţ Ţarf al Yamānī
+4705043	العيون	SA	Al `Uyun
+12226949	عزلة لبعوس	YE	Lab‘ūs
+12226851	عزلة عمران	YE	‘Amrān
+6021507	عابدين	EG	Abdin
+21619392	علي منجلي	DZ	Ali Mendjeli
+12225530	عزلة الشحر	YE	Ash Shiḩr
+12225776	عزلة القطن	YE	Al Qaţn
+4697344	عين الجمعة	MA	Ain Jemaa
+12225903	عزلة المعاصلة	YE	Al Ma‘āşilah
+4833263	عين عائشة	MA	Aïn Aïcha
+12225742	عزلة القارة	YE	Al Qārah
+12226561	عزلة خدير السلمى	YE	Khadīr as Silmī
+4887910	العوكلية	EG	Elawaklia
+5968571	العوامة	MA	Laaouama
+12226585	عزلة خنوة	YE	Khanwah
+4359837	عنبران	IR	Anbaran
+12225617	عزلة الطرف الشامي	YE	Aţ Ţarf ash Shāmī
+12229075	عين تيزغة	MA	Ain Tizgha
+12226783	عزلة صيف	YE	Şayf
+12225191	عزلة الاقروض	YE	Al Aqrūḑ
+12225330	عزلة الحبيلين	YE	Al Ḩabīlayn
+12226900	عزلة قدس	YE	Qadas
+12226779	عزلة صعدة	YE	Şa‘ḑah
+12226004	عزلة اليوسفين	YE	Al Yūsufayn
+12225690	عزلة العليا	YE	Al ‘Ulyā
+12225381	عزلة الخلفية	YE	Al Khalfīyah
+540643	عين اللوح	MA	Ain Leuh
+6449099	عبد الرحمن جومي	TJ	Kuybyshevsk
+97291157	عفيف	SA	Afif
+12226425	عزلة بيت الفقية	YE	Bayt al Faqīyah
+6466560	العامرية	MA	Laamria	إقليم اليوسفية
+12225418	عزلة الراميه العليا	YE	Ar Rāmīyah al ‘Ulyā
+12225483	عزلة الزهره ربع الوادي	YE	Az Zahrah Rab‘ al Wādī
+122712224	عين حلوان	EG	Ain Helwan
+12225513	عزلة السواء	YE	As Sawā'
+12225493	عزلة السحول	YE	Al-Sahul
+12226153	عزلة بني ثواب	YE	Banī Thawāb
+12226707	عزلة سامع	YE	Sāmi‘
+6466608	العثامنة	MA	Laatamna
+12226668	عزلة ربع همدان	YE	Raba' Hamdan
+12225423	عزلة الربع الشرقي	YE	Ar Rab‘ ash Sharqī	محافظة الحديدة
+20384972	عرب صباح زيز	MA	Aarab Sebbah Ziz
+2828134	عين جنا	JO	Ain Janna
+4697329	عين بيضاء	MA	Ain Beida
+12226559	عزلة خدير البدو	YE	Khadīr al Badw
+12227044	عزلة وادعة	YE	Wada'ah	محافظة صنعاء
+4750735	عندان	SY	Anadan
+4166503	العيينة	SA	'Uyayna
+12225039	عزلة ارياب	YE	Aryab
+12225279	عزلة الجرابح السفلى	YE	Al Jarābiḩ as Suflá
+3313591	علم الدين	KG	Alamüdün
+12225944	عزلة المناصرة	YE	Al Manāşirah
+12226658	عزلة ربع القحم	YE	Rab‘ al Qaḩm
+3049722	العيون	TN	El Ayoun
+12226002	عزلة اليمانية العليا	YE	Al-Yamanyah al-Allya
+1799331	العنوصر	MA	Laanoussar
+12190621	العيلفون	SD	Al Aylafun
+12227053	عزلة وادي الحار	YE	Wādī al Ḩār
+4833287	عين مديونة	MA	Aïn Médiouna
+12226521	عزلة حرض	YE	Ḩaraḑ
+12227030	عزلة نيسا	YE	Nīsā
+12225314	عزلة الجنديه العليا	YE	Al Jundīyah al ‘Ulyā
+12225427	عزلة الربع الغربي	YE	Al-Raba al-Gharbi
+12226511	عزلة حبيل الريدة	YE	Ḩabīl ar Raydah
+12226455	عزلة جبل الدار	YE	Jabal ad Dār
+12225679	عزلة العطاوية	YE	Al ‘Aţāwīyah
+16826304	عين الزهرة	MA	Ain Zohra
+20385454	العامرية	MA	El Aamria	مراكش-آسفي
+12225625	عزلة الظاهر	YE	Az̧ Z̧āhir	محافظة عمران
+12225487	عزلة الزيدية	YE	Az Zaydīyah
+12225307	عزلة الجمادي	YE	Al Jamādī
+12227069	عزلة وادي ضباء	YE	Wadi Dhaba
+12229163	عين معطوف	MA	Ain Maatouf
+12226217	عزلة بني سرحة	YE	Bani Sirhah
+12226787	عزلة ضاعن	YE	Ḑā‘in
+4697336	عين الضربان لحلاف	MA	Ain Dorbane Lahlaf
+27534928	عين قنصرة	MA	Ain Kansra
+4697349	عين لحجر	MA	Ain Lehjer
+12226940	عزلة كشارب	YE	Kashārib
+12229157	عين لكداح	MA	Ain Legdah
+12190035	العجاجرة	MA	Laajajra
+20395058	عين سبيت	MA	Ain Sbit
+12225569	عزلة الشعوبة	YE	Ash Shu‘ūbah
+12225337	عزلة الحرث	YE	Al-Harth
+16121053	عزلة بني منبة	YE	Bani Munabah
+7110285	عين كرمة - واد الرمان	MA	Ain Karma-Oued Rommane
+12226936	عزلة كحلان	YE	Kahlan	محافظة إب
+12226112	عزلة بني الضبيبي	YE	Banī aḑ Ḑubaybī
+16121068	عزلة بني يوسف	YE	Banī Yūsuf	محافظة تعز
+12225750	عزلة القبيطة	YE	Al Qubayţah
+12226185	عزلة بني حماد	YE	Banī Ḩammād
+12226755	عزلة شعب يافع	YE	Sha‘b Yāfi‘
+12225178	عزلة الاعروق	YE	Al A‘rūk
+12226748	عزلة شرقي حمير	YE	Sharqi Himyar
+12225164	عزلة الاشعوب	YE	Al-Asha'wb
+12225605	عزلة الضامر	YE	Aḑ Ḑāmir
+12225426	عزلة الربع الشرقي	YE	Ar Rab‘ ash Sharqī	محافظة عمران
+12226716	عزلة سفل جهران	YE	Safl Jahrān
+3072061	العضيلية	SA	Udhailiyah
+12225342	عزلة الحشابرة	YE	Al Ḩashābirah
+12225309	عزلة الجمعة	YE	Al Jum‘ah
+12226861	عزلة عيال حاتم	YE	‘Ayāl Ḩātim
+12225642	عزلة العاقبة	YE	Al-Aqabah
+12225621	عزلة الطلح	YE	Aţ Ţalḩ
+12226359	عزلة بني معاذ	YE	Banī Mu‘ādh
+12225976	عزلة الهشمة	YE	Al-Hashamah
+12226170	عزلة بني حجاج	YE	Banī Ḩajāj
+123681063	عين جوهرة-سيدي بوخلخال	MA	Ain Johra Sidi Boukhlal
+12226654	عزلة ربع الشام	YE	Rab‘ ash Shām
+12226055	عزلة بلاد الوافي	YE	Bilād al Wāfī
+12226990	عزلة مطولة	YE	Maţūlah
+12226258	عزلة بني ضبيان	YE	Bani Dhabyan
+12225937	عزلة الملاحطة	YE	Al Malāḩiţah
+6466617	العطاوية الشعبية	MA	Laattaouia Ech-Chaybia
+12225245	عزلة التريبة	YE	At Turaybah
+12225490	عزلة السارة	YE	Al-Sarah
+12226513	عزلة حجر	YE	Ḩajar
+12226263	عزلة بني عباد	YE	Banī ‘Abād
+4808363	عسال الورد	SY	Assal al-Ward
+12225194	عزلة الامجود	YE	Al Amjūd
+12226040	عزلة بكال	YE	Bikāl
+12226680	عزلة رعين	YE	Ra'yn
+12226473	عزلة جبل عقد	YE	Jabal Aqd
+20395392	عين تمكناي	MA	Ain Timguenai
+12226238	عزلة بني سيف السافل	YE	Bani Saif as-Safl
+5351723	العرجان	MA	El Orjane
+12226694	عزلة زراجة	YE	Zarājah
+12227081	عزلة وراف	YE	Waraf
+12225886	عزلة المشاولة	YE	Al Mashāwilah
+12226872	عزلة غرب مستباء	YE	Gharb Mustabā'
+12226857	عزلة عنس السلامة	YE	‘Ans as Salāmah
+12226646	عزلة ذيفان	YE	Dhayfān
+12226164	عزلة بني جل	YE	Banī Jall
+12226001	عزلة اليمانية السفلى	YE	Al-Yamanyah al-Sufla
+12226844	عزلة علو جهران	YE	‘Alw Jahrān
+12226478	عزلة جبل معود	YE	Jabal Ma‘ūd
+12226825	عزلة عردن	YE	Urdan
+12225042	عزلة اسلم الوسط	YE	Aslam al Wasaţ
+12227034	عزلة هدفان	YE	Hadfan
+12225181	عزلة الاعمور	YE	Al A‘mūr
+12226745	عزلة شرقي الخميسين	YE	Sharqī al Khamīsīn
+12226961	عزلة مخلاف اسفل	YE	Mikhlāf Asfal
+12226932	عزلة قيفة آل مهدي	YE	Qayfah Āl Mahdī
+12225420	عزلة الربادي	YE	Al-Rabadi
+12225392	عزلة الدامغ	YE	Al-Damgh
+12226482	عزلة جبلة	YE	Jiblah
+12226649	عزلة ربع البوني	YE	Rab‘ al Būnī
+12226014	عزلة انهم الغرب	YE	Anham al Gharb
+12225854	عزلة المراتبة	YE	Al Marātibah
+12225935	عزلة المكتب	YE	Al-Maktab
+12226531	عزلة حقين	YE	Haqin
+12225172	عزلة الاعبوس	YE	Al A‘būs
+12225946	عزلة المنافرة	YE	Al Manāfirah
+12227010	عزلة ميتم	YE	Maytam
+12228971	عين البيضاء	MA	Ain Bida
+12225532	عزلة الشراجة	YE	Ash Sharājah
+12226304	عزلة بني عيسى	YE	Banī ‘Īsá
+12226548	عزلة حورة	YE	Ḩawrah	محافظة حضرموت
+12225969	عزلة الهادس	YE	Al-Hads
+12226878	عزلة غشم	YE	Ghashm
+12226096	عزلة بني الحكم	YE	Banī al Ḩakam
+12226339	عزلة بني مبارز	YE	Bani Mubarez
+12225041	عزلة اسلم الشام	YE	Aslam ash Shām
+17013263	عيون أم الربيع	MA	Oum Rabia
+12225777	عزلة القطيع	YE	Al Quţay‘
+12226764	عزلة شهاب الاسفل	YE	Shihab al-Asfal
+12225310	عزلة الجميمة	YE	Al Jumaymah
+12225419	عزلة الرايه الوسطى	YE	Ar Rāyah al Wusţá
+12226982	عزلة مسروح	YE	Masrūḩ
+12226501	عزلة جياح	YE	Jayāḩ
+12226357	عزلة بني مسلم	YE	Bani Maslam	محافظة إب
+12226342	عزلة بني محمد	YE	Banī Muḩammad
+12226939	عزلة كرش	YE	Kursh
+12226395	عزلة بني هني	YE	Banī Hanī
+12226600	عزلة دلال	YE	Dalal
+12225482	عزلة الزهارى	YE	Az Zahārī
+12225728	عزلة الفج	YE	Al Fijj
+12226616	عزلة ذري	YE	Dharī
+12226916	عزلة قطبة	YE	Quţbah
+12225736	عزلة الفلافلة	YE	Al Falāfilah
+12225884	عزلة المشالحة	YE	Al Mashāliḩah
+12225319	عزلة الجول	YE	Al Jawl
+12225607	عزلة الضباب	YE	Aḑ Ḑabāb
+12226985	عزلة مسور	YE	Maswar	محافظة صنعاء
+12225280	عزلة الجرابح العليا	YE	Al Jarābiḩ al ‘Ulyā
+12227012	عزلة ميراب	YE	Mayrāb
+12229154	عين لحسن	MA	Ain Lahsan
+12225710	عزلة الغربي	YE	Al Gharbī	محافظة عمران
+12226098	عزلة بني الخياط	YE	Banī Khayāţ
+12225749	عزلة القحاف	YE	Al Qaḩāf
+12226849	عزلة عماعمة	YE	‘Amā‘imah
+12226726	عزلة سيران الغربي	YE	Sayrān al Gharbī
+12226983	عزلة مسور	YE	Masawar	محافظة ريمة
+12226259	عزلة بني صلاح	YE	Banī Şalāḩ	محافظة تعز
+12226391	عزلة بني هات	YE	Bani Hat
+12226603	عزلة دمت	YE	Damt
+12226920	عزلة قعطبة	YE	Qa‘ţabah
+12226173	عزلة بني حربي	YE	Banī Ḩarbī
+12225425	عزلة الربع الشرقي	YE	Al-Raba al-Sharqi	محافظة صنعاء
+12225417	عزلة الرامية السفلى	YE	Ar Rāmīyah as Suflá
+12226461	عزلة جبل اللوز	YE	Jabal al-Lawz
+12225949	عزلة المهادلة	YE	Al Mahādilah
+12225177	عزلة الاعشور	YE	Al A‘shūr
+12227045	عزلة وادعة	YE	Wādi‘ah	محافظة صعدة
+12226328	عزلة بني قيس	YE	Bani Qais	محافظة إب
+12226669	عزلة رجام	YE	Rajm
+12226788	عزلة ضلاع الأعلى	YE	Ḑalā‘ al A‘lá
+12226886	عزلة فروه والمهاذر	YE	Farwah wa al Mahādhir
+12226388	عزلة بني نشر	YE	Banī Nashar
+12225653	عزلة العتنة	YE	Al ‘Atnah
+12225671	عزلة العزاعز	YE	Al ‘Azā‘iz
+12225260	عزلة الجبر الاعلى	YE	Al Jabr al A‘lá
+12225958	عزلة النجادة	YE	An Najādah
+12225746	عزلة القبلة	YE	Al Qiblah
+12226586	عزلة خودان	YE	Khawdan
+12225045	عزلة اصرار	YE	Aşrār
+12225623	عزلة الظاهر	YE	Az̧ Z̧āhir	محافظة صعدة
+16121002	عزلة القفلة	YE	Al Qaflah
+2876335	عين كرمة	MA	Ain Karma
+12225804	عزلة الكلائبة	YE	Al Kalā'ibah
+12226682	عزلة ريده ورياد	YE	Raidah Waryad
+12225966	عزلة النقيلين	YE	Al-Naqilayn
+12225835	عزلة المحابشة	YE	Al Maḩābishah
+12226369	عزلة بني مكرم	YE	Bani Makram
+12225867	عزلة المزاحن	YE	Al-Mazahn
+27534254	العوينات	MA	Laaouinate
+12226092	عزلة بني الحداد	YE	Banī al Ḩaddād
+12225790	عزلة القوزى	YE	Al Qawzī
+12225138	عزلة الاحبوب	YE	Al-Ahbub
+12226577	عزلة خميس القديمي	YE	Khamīs al Qadīmī
+12225327	عزلة الحبيبة	YE	Al Ḩubaybah
+12225999	عزلة اليمانية	YE	Al Yamānīyah
+12227089	عزلة ولد عياش	YE	Wald ‘Ayyāsh
+12227037	عزلة هزم	YE	Hizam
+12226138	عزلة بني النمري	YE	Bani al-Nimri
+12225121	عزلة الأهجر	YE	Al Ahjar
+12225264	عزلة الجبلين	YE	Al-Jabalyn
+12225930	عزلة المقاطن	YE	Al Maqāţan
+12226329	عزلة بني قيس	YE	Bani Qais	محافظة صنعاء
+12226977	عزلة مرهبة	YE	Murhibah
+12225388	عزلة الخوخة	YE	Al Khawkhah
+16121093	عزلة ربع المقرني الزعلية	YE	Rab‘ al Muqrinī az Za‘līyah
+12226493	عزلة جشم	YE	Jashm
+12226300	عزلة بني عوير	YE	Banī ‘Uwayr
+12227067	عزلة وادي زبيد	YE	Wādī Zubayd
+12225471	عزلة الزعلية ربع السمعلي	YE	Az Za‘līyah Rab‘ as Sama‘lī
+12225432	عزلة الربيعي	YE	Ar Rabī‘ī
+12227087	عزلة وكية	YE	Wakīyah
+12226833	عزلة عضران	YE	Adhran
+12225205	عزلة الايفوع	YE	Al Ayfū‘
+12226392	عزلة بني نوف	YE	Banī Nawf
+12226922	عزلة قلعة حميد	YE	Qal‘at Ḩamīd
+12227064	عزلة وادي حجاج	YE	Wadi Hajaj
+12225128	عزلة الاثاور	YE	Al Athāwir
+12225169	عزلة الاصرار	YE	Al Aşrār
+12225942	عزلة المنار	YE	Al-Manar
+12227006	عزلة موزع	YE	Mawza‘
+12225445	عزلة الرقابة	YE	Ar Riqābah
+12225123	عزلة الاملوك	YE	Al Amlūk
+12225925	عزلة المغرس	YE	Al Mughriş
+12225770	عزلة القصبة	YE	Al Qaşabah
+12227017	عزلة نخلان	YE	Nakhlan
+12226666	عزلة ربع هفج	YE	Rab‘ Hafj
+12226067	عزلة بني احمد والثلث	YE	Bani Ahmed Wathalth
+12227052	عزلة وادي الاجبار	YE	Wadi al-Ajbar
+12225373	عزلة الحيمة العليا	YE	Al Ḩaymah al ‘Ulyā
+12225250	عزلة الثلث	YE	Ath Thulth	محافظة حجة
+12225604	عزلة الصيح	YE	Aş Şīḩ
+12226156	عزلة بني جبر	YE	Banī Ḩabr
+12225351	عزلة الحمزات	YE	Al Ḩamzāt
+12226865	عزلة عيال مالك	YE	Iyal Malik
+12226663	عزلة ربع الوسط	YE	Rab‘ al Wasaţ
+12225155	عزلة الاسد	YE	Al-Asad
+12226221	عزلة بني سعد	YE	Banī Sa‘d
+12226082	عزلة بني البرة	YE	Banī al Barah
+12225822	عزلة المجاعشة	YE	Al Majā‘ishah
+16121043	عزلة بني عمر	YE	Bani Omar	محافظة إب
+12225338	عزلة الحرف	YE	Al Ḩarf
+12225249	عزلة التويتي	YE	Al-Twayti
+12225991	عزلة الوسط	YE	Al Wasaţ	محافظة حجة
+12225922	عزلة المغارم	YE	Al Maghārim
+12225983	عزلة الوحج	YE	Al Waḩij
+12226506	عزلة حبابة	YE	Ḩabābah
+12226048	عزلة بلاد القبائل	YE	Blad al-Qabayl
+12225254	عزلة الثوابي	YE	Al-Thawabi
+12226467	عزلة جبل خضراء	YE	Jabal Khadhra
+12225565	عزلة الشعبانيه العليا	YE	Ash Sha‘bānīyah al ‘Ulyā
+12225656	عزلة العداني	YE	Al-Adani
+12226978	عزلة مسار	YE	Masar
+12225948	عزلة الموادم	YE	Al Mawādim
+12226522	عزلة حزيب	YE	Hazib
+16121083	عزلة حدنان	YE	Ḩadnān
+12225987	عزلة الوزيرة	YE	Al-Wazyrah
+12226518	عزلة حذران	YE	Ḩadhrān
+12225539	عزلة الشرفة	YE	Al-Sharafh
+12225195	عزلة الامرور	YE	Al Amrūr
+12226010	عزلة انامر اسفل	YE	Anamir Asfal
+12225552	عزلة الشرنمه العليا	YE	Al Sharnimah al-Allia
+12226941	عزلة كعيدنة	YE	Ku‘aydinah
+12226608	عزلة دوبلة	YE	Dūbilah
+12226862	عزلة عيال صياد	YE	Iyal Sayad
+12226988	عزلة مشرعة	YE	Mashra‘ah
+12226499	عزلة جنب	YE	Janab
+12225386	عزلة الخميس الواسط	YE	Al Khamīs al Wāsiţ
+12226656	عزلة ربع العبس	YE	Raba'al-Abs
+6466551	العكارطة	MA	Laakarta
+12226331	عزلة بني قيس	YE	Banī Qays	محافظة عمران
+12227058	عزلة وادي العين	YE	Wādī al ‘Ayn
+12226050	عزلة بلاد المليكي	YE	Blad al-Mulayki
+12226332	عزلة بني كعب	YE	Banī Ka‘b
+12225598	عزلة الصنة	YE	Aş Şanah
+12226129	عزلة بني القدمي	YE	Banī Qadamī
+12225321	عزلة الحازة	YE	Al Ḩāzah
+12225444	عزلة الرعينة	YE	Ar-Ra'inah
+12225043	عزلة اسلم اليمن	YE	Aslam al Yaman
+12225050	عزلة افصر	YE	Afşar
+12225848	عزلة المخلاف	YE	Al Mikhlāf	محافظة حجة
+12225446	عزلة الركب	YE	Ar Rukb
+12226667	عزلة ربع مسعود	YE	Rab‘ Mas‘ūd
+12225115	عزلة ال يزيد	YE	Āl Yazīd
+12225765	عزلة القرشيه السفلى	YE	Al Qurshīyah as Suflá
+12226685	عزلة ريمان	YE	Raymān
+12225535	عزلة الشرف	YE	Al-Sharaf
+12226019	عزلة ايفوع اعلى	YE	Ayfū‘ A‘lá
+12225180	عزلة الاعماس	YE	Al-Amas
+12225267	عزلة الجبوب	YE	Al Jibūb
+12225401	عزلة الدعيس	YE	Al-Da'ais
+12225218	عزلة البريهة	YE	Al Burayhah
+12225371	عزلة الحيمة السفلى	YE	Al Ḩaymah as Suflá
+12226510	عزلة حبير	YE	Habyr
+12226863	عزلة عيال عبد الله	YE	Iyal Abdillah
+12226868	عزلة عيال يحيى	YE	‘Ayāl Yaḩyá
+12226287	عزلة بني عمر	YE	Banī ‘Umar	محافظة تعز
+12225677	عزلة العسيلة	YE	Al ‘Usaylah
+12225842	عزلة المحط	YE	Al Maḩaţţ
+12226807	عزلة عبدان	YE	‘Abdān
+12225635	عزلة العابسية	YE	Al ‘Abbāsīyah
+12226976	عزلة مرعيت	YE	Mar‘īt
+12225821	عزلة المجاملة	YE	Al Majāmilah
+12227095	عزلة يامن	YE	Yāmin
+12225346	عزلة الحضارية	YE	Al Ḩaḑārīyah
+12226824	عزلة عرش	YE	‘Arsh
+12225729	عزلة الفجرة	YE	Al Fajrah
+12225731	عزلة الفرانتة	YE	Al Firānitah
+12226743	عزلة شرق مستباء	YE	Sharq Mustabā'
+12226387	عزلة بني نسر	YE	Banī Nasr
+12226704	عزلة سائله معسج	YE	Sā'ilat Ma‘sakh
+12226402	عزلة بني يعفر	YE	Banī Ya‘far
+12226444	عزلة ثواب الاسفل	YE	Thawab al-Asfal
+12225333	عزلة الحدب	YE	Al Ḩadab
+12226512	عزلة حجاج	YE	Ḩajāj
+12226073	عزلة بني اسعد	YE	Banī Asa‘d
+12225713	عزلة الغربي	YE	Al-Gharbi	محافظة تعز
+12226952	عزلة لهاب	YE	Lahab
+12226290	عزلة بني عمر السافل	YE	Bani Amr s-Safl
+12225816	عزلة المتينة	YE	Al Mutaynah
+12226659	عزلة ربع المحل	YE	Rab‘ al Maḩall
+12226541	عزلة حمدة	YE	Ḩamadah
+12225189	عزلة الاقحوز	YE	Al Aqḩūz
+12226111	عزلة بني الضاحتين	YE	Bani Al-Dhahatin
+12225142	عزلة الاحكوم	YE	Al Aḩkūm
+12226013	عزلة انهم الشرق	YE	Anham ash Sharq
+12226744	عزلة شرق مستباء الاقصى	YE	Sharq Mustabā' al Aqşá
+12226811	عزلة عبيده السفلى	YE	‘Ubaydah as Suflá
+12225564	عزلة الشعبانيه السفلى	YE	Ash Sha‘bānīyah as Suflá
+12226087	عزلة بني الحارث	YE	Banī al Ḩārith	محافظة حجة
+12226051	عزلة بلادالجماعي	YE	Blad Al Juma'i
+12226714	عزلة سعوان	YE	Sa'awan
+12226481	عزلة جبن	YE	Juban
+12226584	عزلة خميس هراش	YE	Khamīs Harāsh
+12226981	عزلة مسفر	YE	Musfir
+12226579	عزلة خميس بني دهش	YE	Khamīs Banī Dahsh
+12226912	عزلة قصع حليان	YE	Qasa' Haliyan
+12226443	عزلة ثواب اعلى	YE	Thawāb A‘lá
+12226018	عزلة ايفوع اسفل	YE	Ayfū‘ Asfal
+12226532	عزلة حضر	YE	Hadhar
+12226086	عزلة بني الحارث	YE	Bani Al-Harth	محافظة إب
+12226341	عزلة بني محرم	YE	Banī Muḩarram
+12226753	عزلة شعب	YE	Sha'ab
+12225202	عزلة الاهمول	YE	Al Ahmūl	محافظة تعز
+12226665	عزلة ربع ظلمة	YE	Rab' Dhalma
+12226820	عزلة عدينة	YE	‘Udaynah
+12225400	عزلة الدعيسة	YE	Ad Du‘aysah
+12226546	عزلة حمير ابزار	YE	Ḩumayr Abzār
+12225199	عزلة الاهمول	YE	Al-Ahmul	محافظة إب
+12226372	عزلة بني منصور	YE	Bani Mansour	محافظة إب
+12226006	عزلة املح ال سالم	YE	Amlaḩ Āl Sālim
+12226653	عزلة ربع الدوس	YE	Rab‘ ad Daws
+12227103	عزلة يعر	YE	Ya‘r
+12226104	عزلة بني السياغ	YE	Bani al-Sayagh
+12226696	عزلة زريقة الشام	YE	Zurayqah ash Shām
+12225902	عزلة المعازبة	YE	Al Ma‘āzibah
+12226901	عزلة قدم	YE	Qadam
+12225118	عزلة الأجشوب	YE	Al-Ajshub
+12225206	عزلة البتارية	YE	Al Batārīyah
+12226283	عزلة بني على	YE	Bani Ali	محافظة صنعاء
+12225356	عزلة الحنشات	YE	Al-Hanashat
+12226834	عزلة عساف مريس	YE	‘Asāf Murays
+12225422	عزلة الربصة	YE	Ar Ribşah
+12225140	عزلة الاحذوف	YE	Al Aḩdhūf
+12226864	عزلة عيال غفير	YE	Iyal Ghafir
+12225473	عزلة الزعلية ربع المحجوب	YE	Az Za‘līyah Rab‘ al Maḩjūb
+12225662	عزلة العربيين	YE	Al-Arbiyin
+12226777	عزلة صرواح	YE	Şirwāḩ
+12225557	عزلة الشعاب	YE	Ash Sha‘āb
+12226655	عزلة ربع الشمري	YE	Rab‘ ash Shammarī
+12226152	عزلة بني جامع	YE	Banī Jāmi‘
+12226942	عزلة كلبة محذرة	YE	Kalbah Maḩdharah
+12225608	عزلة الضبارة	YE	Aḑ Ḑabārah
+12226728	عزلة شاكر	YE	Shakir
+12226375	عزلة بني منصور	YE	Banī Manşūr	محافظة عمران
+12227027	عزلة نوسان	YE	Nawsān
+12225733	عزلة الفروات	YE	Al-Farwat
+12225024	عزلة أخدوع اعلى	YE	Akhdū‘ A‘lá
+12225106	عزلة ال مقبل	YE	Āl Muqbil
+12226043	عزلة بلاد الرقود	YE	Bilād ar Ruqūd
+108883759	عوينات	IQ	Owaynat
+12225261	عزلة الجبزية	YE	Al Jabzīyah
+12226241	عزلة بني شبيب	YE	Banī Shubayb
+12226451	عزلة جبع	YE	Jaba‘
+12225823	عزلة المجانح	YE	Al Majāniḩ
+12225979	عزلة الهياجم	YE	Al-Hayajim
+12226588	عزلة خولان	YE	Khawlān	محافظة حجة
+12227000	عزلة مقنع الاعلى	YE	Maqna'a Al-Alla
+12227018	عزلة نشور	YE	Nashūr
+12226544	عزلة حمير	YE	Hamyar	محافظة إب
+12226633	عزلة ذويب السفلى	YE	Dhuwayb as Suflá
+12225485	عزلة الزواقر	YE	Az Zawāqir
+12225702	عزلة العنسيين	YE	Al-Ansiyin
+12226273	عزلة بني عراف	YE	Bani Araf
+12225409	عزلة الدير	YE	Ad Dayr
+12226720	عزلة سواخ	YE	Suwākh
+12225622	عزلة الظاهر	YE	Az̧ Z̧āhir	محافظة المحويت
+12226094	عزلة بني الحذيفي	YE	Bani al-Hudhyfi
+12226233	عزلة بني سوادة	YE	Banī Sawādah
+12225257	عزلة الجبر	YE	Al Jabr
+12226724	عزلة سير	YE	Sayer
+12226644	عزلة ذي مرمر	YE	Dhi Marmar
+12225317	عزلة الجوالح	YE	Al-Jawalih
+12226723	عزلة سيحوت	YE	Sayḩūt
+12226701	عزلة زندان	YE	Zindan
+12226032	عزلة بروم	YE	Burūm
+12225695	عزلة العمرية	YE	Al ‘Amarīyah
+12225027	عزلة أزال	YE	Azal
+20395652	عين الصفا	MA	Ain Sfa
+12226700	عزلة سائلة زبيد	YE	Sā'ilat Zubayd
+12226398	عزلة بني واقد	YE	Banī Wāqid
+12226171	عزلة بني حذيفة	YE	Banī Ḩudhayfah
+12225221	عزلة البشاري	YE	Al Bashārī
+12225162	عزلة الاشراف	YE	Al-Ashraf
+12226216	عزلة بني سحام	YE	Bani Siham
+12226220	عزلة بني سري	YE	Bani Sari
+12225586	عزلة الشويفة	YE	Ash Shuwayfah
+12227046	عزلة وادعه حاشد	YE	Wādi‘ah Ḩāshid
+12225613	عزلة الضلاع الاسفل	YE	Aḑ Ḑalā‘ al Asfal
+12226293	عزلة بني عمرو	YE	Bani Amr	محافظة صنعاء
+12226385	عزلة بني ميدي	YE	Banī Mīdī
+12226213	عزلة بني سباء	YE	Bani Saba'
+12225763	عزلة القرشة	YE	Al Qurshah
+12226821	عزلة عراس	YE	Aras
+12225880	عزلة المسيل	YE	Al-Masil
+12225626	عزلة الظاهرة	YE	Az̧ Z̧āhirah
+12226556	عزلة خباز	YE	Khabaz
+12225516	عزلة السواد	YE	As Sawād
+12226065	عزلة بني احمد	YE	Banī Aḩmad
+12227025	عزلة نمرة	YE	Namarah
+12225836	عزلة المحامدة	YE	Al Muḩāmidah
+12226383	عزلة بني موهب	YE	Banī Mawhib
+12225874	عزلة المساعيد	YE	Al Masā‘īd
+12226028	عزلة براشة	YE	Barāshah
+12225533	عزلة الشراعي	YE	Al-Shara'i
+12226231	عزلة بني سليمان	YE	Banī Sulaymān	محافظة الحديدة
+12225192	عزلة الاكروف	YE	Al Akrūf
+12226614	عزلة ذبحان	YE	Dhabḩān
+12225704	عزلة العواشقة	YE	Al ‘Awāshiqah
+12225135	عزلة الاجراف	YE	Al Ajrāf
+12225228	عزلة البكرة	YE	Al Bakrah
+12226445	عزلة ثوبان	YE	Thawbān
+12225927	عزلة المفتاح الاعلى	YE	Al Maftah al-Alla
+12225692	عزلة العمارية	YE	Al ‘Ammārīyah
+12226690	عزلة زبيد	YE	Zabid
+12225433	عزلة الرجاعية	YE	Ar Rajā‘īyah
+12226917	عزلة قطعة الصرابي	YE	Qaţ‘at aş Şarābī
+12226621	عزلة ذو خيران	YE	Dhū Khayrān
+12226362	عزلة بني معانس	YE	Banī Ma‘ānis
+12226279	عزلة بني عكاب	YE	Banī ‘Akāb
+12226594	عزلة دباس	YE	Dibbās
+12226853	عزلة عميد الخارج	YE	Amid al-Kharij
+12226867	عزلة عيال منصور	YE	Iyal Mansour
+12225631	عزلة الظهرة	YE	Az̧ Z̧ahrah
+12225384	عزلة الخميس	YE	Al-Khamis
+12226100	عزلة بني الذواد	YE	Banī al Dhawād
+12225468	عزلة الزعازع	YE	Az Za‘āzi‘
+12227098	عزلة يريس	YE	Yarys
+12226380	عزلة بني مهدي	YE	Banī Mahdī
+12226475	عزلة جبل عيان	YE	Jabal ‘Ayyān
+12225721	عزلة الغضيبة	YE	Al-Ghudhaybah
+12227014	عزلة ناشر	YE	Nāshir
+12225362	عزلة الحوج العدنى	YE	Al-Hawj al-Adani
+12226023	عزلة باقم	YE	Baqim
+12225893	عزلة المصانع	YE	Al Maşāni‘
+31288424	عزلة الاعروش	YE	Al-Arwsh
+12225145	عزلة الاخلود	YE	Al Akhlūd
+12226303	عزلة بني عيد	YE	Banī ‘Īd
+12225588	عزلة الصدارة	YE	Aş Şadārah
+12226403	عزلة بني وهبان	YE	Banī Wahbān
+12226266	عزلة بني عبد	YE	Banī ‘Abd
+12226954	عزلة مبين	YE	Mabayn
+12226907	عزلة قروى	YE	Qarwa'
+12225447	عزلة الروحاني	YE	Ar Rawḩānī
+12225149	عزلة الازارق	YE	Al-Azraq
+12226474	عزلة جبل عميقة	YE	Jabal Amiqah
+12225036	عزلة اخرق	YE	Akhraq
+12225660	عزلة العرافة	YE	Al-Arafah
+12226721	عزلة سودان	YE	Sudan
+12226210	عزلة بني زياد	YE	Bani Ziad
+12225467	عزلة الزريبة	YE	Az Zuraybah
+12225431	عزلة الربيعتين	YE	Ar Rabī‘atayn
+30622998	عقيبة	LB	Aaqaybeh
+12226295	عزلة بني عواض	YE	Bani Awadh
+12226926	عزلة قياض	YE	Qiyāḑ
+12226593	عزلة دبع الخارج	YE	Dib‘ al Khārij
+12226240	عزلة بني سيف العالي	YE	Bani Saif al-Alli
+12226027	عزلة بدح	YE	Badiḩ
+12225258	عزلة الجبر الاسفل	YE	Al Jabr al Asfal
+12226887	عزلة فليح	YE	Falīḩ
+12226991	عزلة مطاية	YE	Matayah
+12226915	عزلة قطابر	YE	Qaţābir
+12225397	عزلة الدخال	YE	Al-Dakhal
+12225479	عزلة الزغارير	YE	Az-Zagharir
+12226340	عزلة بني مجيع	YE	Banī Mujay‘
+12226609	عزلة ديان	YE	Diyan
+12226389	عزلة بني نفيع	YE	Banī Nufay‘
+12227086	عزلة ولد عامر	YE	Wald ‘Āmir
+12225369	عزلة الحيقى الاعلى	YE	Al Ḩayqī al A‘lá
+12226580	عزلة خميس حجور	YE	Khamīs Ḩajūr
+12226847	عزلة عمارة السفلى	YE	‘Amārah as Suflá
+12226407	عزلة بني يوسف	YE	Bani Yousef	محافظة صنعاء
+12226480	عزلة جبل نمر	YE	Jabal Nimr
+12226524	عزلة حصبان	YE	Hasban
+12225286	عزلة الجرشة	YE	Al Jarashah
+12225732	عزلة الفرع	YE	Al Far‘
+12226235	عزلة بني سويد	YE	Banī Suwayd
+12225366	عزلة الحيث	YE	Al-Haith
+12226234	عزلة بني سميع	YE	Bani Sumi'
+12226650	عزلة ربع الحمة	YE	Rab‘ al Ḩammah
+12225047	عزلة اعماس الجبل	YE	I‘mās al Jabal
+12225390	عزلة الخياشين	YE	Al Khayāshīn
+12226611	عزلة ذاري عثمان	YE	Dhari Othman
+12225448	عزلة الروس	YE	Ar Rūs
+12227013	عزلة ميفع	YE	Mayfa‘
+12226595	عزلة دبع الداخل	YE	Dib‘ ad Dākhil
+12226677	عزلة ردمان	YE	Radmān
+12226817	عزلة عجيب	YE	Ajayb
+12226587	عزلة خولان	YE	Khawlan	محافظة إب
+12226406	عزلة بني يوسف	YE	Bani Yousef	محافظة إب
+12225759	عزلة القراشية	YE	Al Qarāshīyah
+12225365	عزلة الحيدة	YE	Al Ḩaydah
+12225559	عزلة الشعاثمة	YE	Ash Sha‘āthimah
+12225025	عزلة أخمور	YE	Akhmūr
+12226108	عزلة بني الشومي	YE	Banī ash Shawmī
+12225216	عزلة البدوة	YE	Al Badwah
+12226011	عزلة انامر اعلى	YE	Anamir A'la
+12225124	عزلة الابروة	YE	Al-Abroh
+12226212	عزلة بني ساوي	YE	Bani Sawi
+12227092	عزلة ولد مسعود	YE	Wald Mas‘ūd
+12225699	عزلة العميسى	YE	Al ‘Umaysī
+12226405	عزلة بني يوس	YE	Banī Yūs
+12226554	عزلة حيسان	YE	Ḩaysān
+12226054	عزلة بلادالشعيبي العليا	YE	Blad Asha'abi Al-Allia
+12226017	عزلة اوجوة	YE	Awjuwah
+12225475	عزلة الزعلية ربع عباك	YE	Az Za‘līyah Rab‘ ‘Abāk
+12227015	عزلة نجا	YE	Najā
+12226225	عزلة بني سعيد	YE	Banī Sa‘īd
+12226470	عزلة جبل زبيد	YE	Jabal Zubayd
+12226272	عزلة بني عبدالله	YE	Banī ‘Abd Allāh
+12225643	عزلة العاقر	YE	Al ‘Āqir
+12225993	عزلة الوعارية	YE	Al Wa‘ārīyah
+12226870	عزلة عينان	YE	Aynan
+12226781	عزلة صنمات	YE	Şanmāt
+12226349	عزلة بني مدسم	YE	Banī Madsam
+12226732	عزلة شبام	YE	Shibām
+12226378	عزلة بني مهلهل	YE	Bani Muhalhil
+12225945	عزلة المنصور	YE	Al-Mansur
+12225806	عزلة الكميم	YE	Al Kamīm
+12226433	عزلة تباشعة	YE	Tabāshi‘ah
+12226150	عزلة بني بكاري	YE	Banī Bakārī
+12226766	عزلة شهاب الاعلى	YE	Shihab al-Alla
+12225888	عزلة المشكي	YE	Al-Mashki
+12226057	عزلة بلادشار	YE	Bilād Shār
+12226899	عزلة قداس	YE	Qaddas
+12226449	عزلة جانب اليمن	YE	Jānib al Yaman
+12227073	عزلة وادي علاف	YE	Wādī ‘Alāf
+12226980	عزلة مساهر مور	YE	Masāhir Mawr
+12225348	عزلة الحقل	YE	Al Ḩaql
+12226047	عزلة بلاد الطرف	YE	Bilād aţ Ţarf
+16121023	عزلة بني علي	YE	Banī ‘Alī	محافظة ذمار
+12226523	عزلة حزة سهمان	YE	Haza Sahman
+12225562	عزلة الشعاور	YE	Al-Sha'war
+12225838	عزلة المحجزة	YE	Al Maḩjazah
+12225967	عزلة النوبة	YE	An Nawbah
+12225996	عزلة الوقيش	YE	Al Wuqaysh
+12226836	عزلة عطيفة	YE	‘Uţayfah
+12226578	عزلة خميس اليزيدي	YE	Khamīs al Yazīdī
+12226537	عزلة حليان	YE	Halian
+12226463	عزلة جبل بحري	YE	Jabal Bahri
+12225850	عزلة المخلاف	YE	Al-Mikhlaf	محافظة صنعاء
+12226944	عزلة كنة	YE	Kanah
+12225627	عزلة الظريفة	YE	Az̧ Z̧urayfah
+12225141	عزلة الاحطوب	YE	Al-Ahtub
+12225672	عزلة العزكي	YE	Al ‘Azkī
+12225911	عزلة المعطن	YE	Al Ma‘ţan
+97294625	عيون الجواء	SA	Uyun AlJiwa
+12225380	عزلة الخشم	YE	Al Khushm
+12225781	عزلة القفاعة	YE	Al Qafā‘ah
+12226299	عزلة بني عوف	YE	Banī ‘Awf
+12226276	عزلة بني عضابي	YE	Banī ‘Aḑābī
+12227041	عزلة هوزان	YE	Hawzan
+12225193	عزلة الاكهوم	YE	Al Ak·hūm
+12226053	عزلة بلادالشعيبي السفلى	YE	Bilād ash Shu‘aybī as Suflá
+12225450	عزلة الروضة	YE	Ar Rawḑah
+12225609	عزلة الضبة	YE	Aḑ Ḑabbah
+12225594	عزلة الصفي	YE	Al-Safi
+12225701	عزلة العنان	YE	Al 'Anan
+12225139	عزلة الاحجور	YE	Al Aḩjūr
+12225168	عزلة الاصابح	YE	Al Aşābiḩ
+12226550	عزلة حورة	YE	Ḩawrah	محافظة ريمة
+12225179	عزلة الأعلوم	YE	Al A‘lūm
+12225182	عزلة الاغابرة	YE	Al Aghābirah
+12225154	عزلة الاسلاف	YE	Al Islāf
+12226937	عزلة كحلان	YE	Kuḩlān	محافظة حجة
+12225456	عزلة الريم	YE	Ar Raym
+12226046	عزلة بلاد الشرق	YE	Bilād ash Sharq
+12226446	عزلة جاحر	YE	Jāḩir
+12225044	عزلة اسلم ناشر	YE	Aslam Nāshir
+12225740	عزلة القابلة	YE	Al Qābilah
+12225470	عزلة الزعلاء	YE	Al-Za'ala
+12225466	عزلة الزراري	YE	Az-Zarari
+12225553	عزلة الشريف	YE	Ash Sharīf
+12225773	عزلة القطعة	YE	Al Qaţ‘ah
+12226956	عزلة مجز	YE	Majz
+12226805	عزلة عاهم بني شهر	YE	‘Āhim Banī Shahr
+12225696	عزلة العمشية	YE	Al ‘Amshīyah
+12225137	عزلة الاجعوم	YE	Al-Aja'wm
+12227075	عزلة وادي مذاب	YE	Wādī Madhāb
+12225220	عزلة البروية	YE	Al-Barwayh
+12225988	عزلة الوسط	YE	Al-Wast	محافظة إب
+12225745	عزلة القباعية	YE	Al Qabā‘īyah
+12226363	عزلة بني معين	YE	Bani Ma'ain
+12226163	عزلة بني جماعة	YE	Bani Juma'ah
+12225156	عزلة الاشاعر	YE	Al Ashā‘ir
+12227072	عزلة وادي عصام	YE	Wadi Usam
+12226828	عزلة عروان	YE	Arwan
+12227023	عزلة نقاق	YE	Naqāq
+12225497	عزلة السرار	YE	As Sirar
+12225030	عزلة أقيوس	YE	Aqyūs
+12226775	عزلة صدان	YE	Şadān
+12226774	عزلة صبران	YE	Şabrān
+12226903	عزلة قرضان	YE	Qurḑān
+12225368	عزلة الحيقى الاسفل	YE	Al Ḩayqī as Asfal
+12225909	عزلة المعشار	YE	Al-Ma'shar
+12225738	عزلة الفيدمي	YE	Al Faydamī
+12225952	عزلة الموسطه الغربية	YE	Al Muwasiţah al Gharbīyah
+12226897	عزلة قحزة	YE	Qahzah
+12226199	عزلة بني دهمان	YE	Banī Dahmān
+12225349	عزلة الحماريين	YE	Al Ḩamāriyīn
+12225253	عزلة الثلث	YE	Al-Thulth	محافظة صنعاء
+12226871	عزلة غافرة	YE	Ghāfirah
+12227097	عزلة يحير	YE	Yahayr
+12225031	عزلة ابن احكم	YE	Ibn Aḩkam
+12225224	عزلة البقع	YE	Al Buqa‘
+12225507	عزلة السنة	YE	As Sunnah
+12226866	عزلة عيال مومر	YE	‘Ayāl Mawmar
+12225959	عزلة النجيشة	YE	An Nujayshah
+12226979	عزلة مرية	YE	Murīyah
+12226557	عزلة خاو	YE	Khaw
+12226970	عزلة مذيخرة	YE	Mudhaykhirah
+12226545	عزلة حنبة	YE	Ḩanbah
+12225597	عزلة الصليف	YE	Aş Şulayf
+31290825	عزلة بني سليمان	YE	Bani Sulaiman	محافظة صنعاء
+12226564	عزلة خضم	YE	Khaḑm
+12225618	عزلة الطرف	YE	Al-Daraf
+12225929	عزلة المقارمة	YE	Al Muqārimah
+12226810	عزلة عبيدة	YE	Abidah
+12226207	عزلة بني زهير	YE	Bani Zahir
+12225265	عزلة الجبل	YE	Al Jabal
+12225069	عزلة ال جلال	YE	Āl Jilāl
+12225659	عزلة العذارب	YE	Al-Adharib
+12226754	عزلة شعب المريسي	YE	Sha'b al-Muraysi
+12226571	عزلة خمس بني فضل	YE	Khamis Banī Faḑl
+12226652	عزلة ربع السوق	YE	Rab‘ as Sūq
+12225941	عزلة الملاوحة	YE	Al-Malawhah
+12225378	عزلة الخزاعي	YE	Al Khazā‘ī
+12226115	عزلة بني العباس	YE	Banī ‘Abbās
+12226896	عزلة قبلي بني قشيب	YE	Qiblī Banī Qushayb
+12226370	عزلة بني مليك	YE	Bani Malik
+12226951	عزلة مالك	YE	Malik
+12225093	عزلة ال فجيح	YE	Āl Fujayḩ
+12225281	عزلة الجرادي	YE	Al Jarādī
+12225849	عزلة المخلاف	YE	Al Mikhlāf	محافظة ريمة
+12226770	عزلة شيزر	YE	Shizr
+12225528	عزلة الشبطان	YE	Ash Shibţān
+12226145	عزلة بني الوليد	YE	Banī al Walīd
+12225810	عزلة الكينعة	YE	Al Kayna‘ah
+12226698	عزلة زريقة اليمن	YE	Zurayqah al Yaman
+12225239	عزلة التام	YE	At Tām
+12226453	عزلة جبل الازد	YE	Jabal al Azad
+12226730	عزلة شباع	YE	Shaba'
+12226808	عزلة عبس	YE	‘Abs
+12226526	عزلة حصبان اعلى	YE	Ḩaşbān A‘lá
+12226401	عزلة بني وهب	YE	Banī Wahab
+12226267	عزلة بني عبد الله	YE	Bani Abdullah
+12226955	عزلة متوح	YE	Mutwah
+12225122	عزلة الابارة	YE	Al Abārah
+20387651	عزلة بني عمارة	YE	Banī ‘Amārah
+12226134	عزلة بني المصعب	YE	Banī al Maş‘ab
+12226249	عزلة بني شيبه الشرق	YE	Banī Shībah ash Sharq
+12226725	عزلة سيران الشرقي	YE	Sayrān ash Sharqī
+12225225	عزلة البعجية	YE	Al Ba‘jīyah
+12226804	عزلة عاهم	YE	‘Āhim
+12225934	عزلة المقنزعة	YE	Al Muqniza‘ah
+12225676	عزلة العشملة	YE	Al ‘Ashmalah
+12226319	عزلة بني فاضل	YE	Banī Fāḑil
+12226029	عزلة برداد	YE	Bardād
+12225403	عزلة الدقيمي	YE	Ad Duqaymī
+12225134	عزلة الاثلوث	YE	Al Athlūth
+12226581	عزلة خميس حرمل	YE	Khamīs Ḩarmal
+12225951	عزلة الموسطه الشرقية	YE	Al Muwasiţah ash Sharqīyah
+12226968	عزلة مدوم	YE	Midwam
+12226365	عزلة بني مقبول	YE	Banī Maqbūl
+12225955	عزلة الموية	YE	Al Mawīyah
+12225026	عزلة أذرع	YE	Adhra‘
+12190610	العيساوية	SA	Al Isawiyah
+12226604	عزلة دمام	YE	Damām
+12226353	عزلة بني مرجف	YE	Banī Marjaf
+12226204	عزلة بني ربيعة	YE	Banī Rabī‘ah
+12225641	عزلة العارضة	YE	Al ‘Āriḑah
+12226084	عزلة بني الجعد	YE	Banī al Ja‘d
+12225574	عزلة الشماسنة	YE	Ash Shamāsinah
+12226812	عزلة عبيده العليا	YE	‘Ubaydah al ‘Ulyā
+12226566	عزلة خلاوه سودق	YE	Khilāwah Sawdiq
+12225962	عزلة النصرة	YE	An Nuşrah
+12226589	عزلة خيار	YE	Khayyār
+12226080	عزلة بني البدي	YE	Banī al Badī
+12226281	عزلة بني على	YE	Banī ‘Alī	محافظة المحويت
+12225665	عزلة العرقوب	YE	Al ‘Arqūb
+12226635	عزلة ذويب العليا	YE	Dhuwayb al ‘Ulyā
+12227102	عزلة يعرة	YE	Ya‘rah
+12225434	عزلة الرجم	YE	Ar Rujum
+12226257	عزلة بني صلاح	YE	Banī Şalāḩ	محافظة الحديدة
+12226572	عزلة خمس حزيم	YE	Khamis Ḩuzīm
+12226751	عزلة شرمات	YE	Sharmāt
+12225096	عزلة ال قزعة	YE	Āl Qaz‘ah
+12226706	عزلة ساقين	YE	Sāqayn
+12227009	عزلة موشك	YE	Mawshik
+12225612	عزلة الضعة	YE	Aḑ Ḑa‘ah
+12226139	عزلة بني الواحدي سلا	YE	Banī al Wāḩidī Salā
+12226041	عزلة بكيل	YE	Bakīl
+12226640	عزلة ذي حود	YE	Dhī Ḩawd
+12226835	عزلة عظلة	YE	‘Az̧lah
+12226924	عزلة قماعرة	YE	Qamā‘irah
+12226003	عزلة اليمن	YE	Al Yaman
+12225581	عزلة الشوارق	YE	Ash Shawāriq
+12225201	عزلة الاودية	YE	Al Awdīyah
+12226634	عزلة ذوي محمد	YE	Dhawī Muḩammad
+12225035	عزلة احلال	YE	Aḩlāl
+12225395	عزلة الدانعي	YE	Ad Dāna‘ī
+12226313	عزلة بني غريب	YE	Banī Ghurayb
+12225527	عزلة الشباريق	YE	Ash Shabārīq
+12225899	عزلة المطبابة	YE	Al Muţabābah
+12225918	عزلة المغارب	YE	Al Maghārib
+12226294	عزلة بني عمرو	YE	Banī ‘Amrū	محافظة مأرب
+12226107	عزلة بني الشويشى	YE	Banī ash Shuwayshī
+12226277	عزلة بني عشب	YE	Banī ‘Ushb
+12226237	عزلة بني سيف	YE	Banī Sayf
+12225658	عزلة العدنة	YE	Al ‘Adanah
+31286195	عزلة حمير	YE	Hamyar	محافظة إب

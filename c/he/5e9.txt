@@ -1,0 +1,372 @@
+1297	שיקגו	US	Chicago
+1754	סטוקהולם	SE	Stockholm		שטוקהולם
+8686	שאנגחאי	CN	Shanghai
+8686	שאנגחאי	CN	Shanghai		שנחאי
+8686	שאנגחאי	CN	Shanghai		שנגחאי
+6602	שטרסבורג	FR	Strasbourg
+1022	שטוטגרט	DE	Stuttgart
+5826	שיאן	CN	Xi'an
+5826	שיאן	CN	Xi'an		שי אן
+15174	שנג'ן	CN	Shenzhen
+15174	שנג'ן	CN	Shenzhen		שנזן
+393	שצ'צ'ין	PL	Szczecin
+393	שצ'צ'ין	PL	Szczecin		שטטין
+11720	שניאנג	CN	Shenyang
+11720	שניאנג	CN	Shenyang		שן יאנג
+16565	שארלוט	US	Charlotte
+6397066	שיראז	IR	Shiraz
+42448	שפילד	GB	Sheffield
+5684	בבל	IQ	Babylon		ששך
+39042	שאיין	US	Cheyenne
+58401	שה-ג'יאג'וואנג	CN	Shijiazhuang
+1709	שוורין	DE	Schwerin
+214178	שכם		Nablus
+133118	אורפה	TR	Şanlıurfa		שנלאורפה
+133118	אורפה	TR	Şanlıurfa		שנליאורפה
+485496	שימקנט	KZ	Shymkent
+68744	שיאמן	CN	Xiamen
+69060	שינינג	CN	Xining
+59100	שאנטואו	CN	Shantou
+289693	שארג'ה	AE	Sharjah
+174691	שיזואוקה	JP	Shizuoka
+81046	שרלרואה	BE	Charleroi
+83786	שימלה	IN	Shimla
+134712	שיאוליאי	LT	Šiauliai
+134712	שיאוליאי	LT	Šiauliai		שיאולאי
+134712	שיאוליאי	LT	Šiauliai		שאוול
+134712	שיאוליאי	LT	Šiauliai		שאבלה
+134712	שיאוליאי	LT	Šiauliai		שאוולי
+134712	שיאוליאי	LT	Šiauliai		שאוויל
+134712	שיאוליאי	LT	Šiauliai		שאולאי
+134712	שיאוליאי	LT	Šiauliai		שאבלי
+131638	שקודרה	AL	Shkodër
+207752	שילונג	IN	Shillong
+57719	שו'ג'ואו	CN	Xuzhou
+83236	שאמוני	FR	Chamonix-Mont-Blanc
+83236	שאמוני	FR	Chamonix-Mont-Blanc		שמוני מון בלאן
+83236	שאמוני	FR	Chamonix-Mont-Blanc		שמוני
+83236	שאמוני	FR	Chamonix-Mont-Blanc		שאמוני מון בלאן
+83236	שאמוני	FR	Chamonix-Mont-Blanc		שמוני מון בלן
+83236	שאמוני	FR	Chamonix-Mont-Blanc		שאמוני מון בלן
+9009	שפהאוזן	CH	Schaffhausen
+123196	שדרות		Sderot
+80517	שריבפורט	US	Shreveport
+4065	שטרלזונד	DE	Stralsund
+644	שארם א-שייח'	EG	Sharm el-Sheikh
+569766	שאחריסאבז	UZ	Shahrisabz
+168648	שופרון	HU	Sopron
+168648	שופרון	HU	Sopron		שאפראן
+41599	שווינואוישצ'ה	PL	Świnoujście
+234783	שקי	AZ	Shaki
+2127	שרלוטטאון	CA	Charlottetown
+500033	שה אלם	MY	Shah Alam
+3549	שיבניק	HR	Šibenik
+59107	שאוגואן	CN	Shaoguan
+42666	שאושינג	CN	Shaoxing
+71284	שיאנג-יאנג	CN	Xiangyang
+497341	שיין-יאנג	CN	Xianyang
+58576	שינגטאי	CN	Xingtai
+45197	שוויינטוחלוביצה	PL	Świętochłowice
+45197	שוויינטוחלוביצה	PL	Świętochłowice		שווינטוחלוביצה
+404873	שין-יאנג	CN	Xinyang
+203308	שימונוסקי	JP	Shimonoseki
+185066	שולה	FR	Cholet
+404362	שינשיאנג	CN	Xinxiang
+404817	שאנגצ'יו	CN	Shangqiu
+71227	שה-ין	CN	Shiyan
+322	שאנוויירפושגוונגיש	GB	Llanfairpwllgwyngyll
+215755	שיאנגטאן	CN	Xiangtan
+363479	שאנגז'או	CN	Shangrao
+4126	שווינפורט	DE	Schweinfurt
+51681	שארלוט אמאלי	VI	Charlotte Amalie
+260320	שטייר	AT	Steyr
+404529	שו'צ'אנג	CN	Xuchang
+990657	שפרעם		Shefa-Amr
+181830	שומן	BG	Shumen
+194531	שאו-יאנג	CN	Shaoyang
+105048	שטולפ	PL	Słupsk
+249994	שינג'ו	TW	Hsinchu City
+201970	שרוסברי	GB	Shrewsbury
+269960	שוברא אל-ח'ימה	EG	Shobra Elkhema
+59189	שאן-ויי	CN	Shanwei
+386649	שהרכורד	IR	Shahr-e Kord
+71339	שיאוגאן	CN	Xiaogan
+106268	שטארגרד	PL	Stargard
+360942	שו'אנצ'נג	CN	Xuancheng
+71373	שיין-נינג	CN	Xianning
+49657	שאן	LI	Schaan
+198206	שאחטי	RU	Shakhty
+73119	שינג'ואו	CN	Xinzhou
+189769	שלגוטריאן	HU	Salgótarján
+139473	שרברוק	CA	Sherbrooke
+319813	שדליץ	PL	Siedlce
+1211183	שיגאצה	CN	Shigatse
+198369	שיולקובה	RU	Shchyolkovo
+68155	שווייץ	CH	Schwyz
+7027	שטראובינג	DE	Straubing
+838954	שברגאן	AF	Sheberghan
+123766	שארלוטסוויל	US	Charlottesville
+6949	שטאדה	DE	Stade
+241116	שירוואן	AZ	Shirvan
+501661	שלזוויג	DE	Schleswig
+349973	שוואנג-יאשאן	CN	Shuangyashan
+4037	שווביש גמינד	DE	Schwäbisch Gmünd
+192518	שיבאם	YE	Shibam
+2829277	שאטי		Al-Shati refugee camp
+158095	שרלוטנבורג-וילמרסדורף	DE	Charlottenburg-Wilmersdorf
+14889	שוואבך	DE	Schwabach
+515983	שאנגלוו	CN	Shangluo
+577964	שמפיין	US	Champaign
+362959	שין-יו'	CN	Xinyu
+848680	שה-חדזה	CN	Shihezi
+14910	שוואביש האל	DE	Schwäbisch Hall
+147243	שטיפ	MK	Štip
+849561	שלאף	DZ	Chlef
+73020	שווג'ואו	CN	Shuozhou
+7082	שטנדאל	DE	Stendal
+487500	שפיטל אן דר דראו	AT	Spittal an der Drau
+388224	שמאחי	AZ	Shamakhi
+158903	שושה	AZ	Shusha	שושה
+158083	שפנדאו	DE	Spandau
+4068	שטולברג	DE	Stolberg
+93340	שוגר לנד	US	Sugar Land
+387396	שווידניצה	PL	Świdnica
+61936	שטארנברג	DE	Starnberg
+304448	שוהם		Shoham
+676778	שפשאוון	MA	Chefchaouen
+643386	שושתר	IR	Shushtar
+335708	שישה באוקטובר	EG	6th of October City
+198155	שדרינסק	RU	Shadrinsk
+198358	שויה	RU	Shuya
+1000454	שוסטקה	UA	Shostka
+777171	שאן-נאן	CN	Lhoka
+972756	שייחאופורה	PK	Sheikhupura
+156825	שפטיצקי	UA	Sheptytskyi
+604385	שה-דזווישאן	CN	Shizuishan
+583485	שוואץ	AT	Schwaz
+494283	שטוקראו	AT	Stockerau
+523778	שייוואל	PK	Sahiwal
+31350	שיבין אל-כום	EG	Shibin Al Kawm
+15339	שליסלבורג	RU	Shlisselburg
+643929	שונאן	JP	Shūnan-shi
+2663243	שהריאר	IR	Shahriar
+984834	שבויגן	US	Sheboygan
+158064	שטגליץ-צלנדורף	DE	Steglitz-Zehlendorf
+2345008	שגור		Shaghur
+15922	שקופיה לוקה	SI	Škofja Loka
+318299	שאי-שאי	MZ	Xai-Xai
+594109	שלטון	US	Shelton
+161965	שפטיבקה	UA	Shepetivka
+198163	שאלי	RU	Shali
+6863	שוורטה	DE	Schwerte
+245126	שיופוק	HU	Siófok
+16008	שווט על האודר	DE	Schwedt/Oder
+489972	שווכאט	AT	Schwechat
+59769	שוקאט אס סופי		Shokat as-Sufi
+3232	שווצינגן	DE	Schwetzingen
+14882	שורנדורף	DE	Schorndorf
+572559	שפרמברג	DE	Spremberg
+605002	שאהרוד	IR	Shahrud
+745074	שייראדז	PL	Sieradz
+843999	שוני	US	Shawnee
+388960	שושה	AZ	Shusha District
+489147	שמלקלדן	DE	Schmalkalden
+11293	שוולם	DE	Schwelm
+1065497	שייקר הייטס	US	Shaker Heights
+608120	שלביוויל	US	Shelbyville	אינדיאנה
+135421	שלומי		Shlomi
+818765	שיניינגה	TZ	Shinyanga
+729470	שקופי	US	Shakopee
+16020	שונבק	DE	Schönebeck
+2633019	שגב שלום		Shaqib al-Salam
+862105	שאהינשהר	IR	Shahin Shahr
+848999	שצ'סינק	PL	Szczecinek
+69484	שפיץ	CH	Spiez
+338009	שימה	JP	Shima
+2655669	שעב		Sha'ab
+578277	שיקגו הייטס	US	Chicago Heights
+988162	שאומבורג	US	Schaumburg
+387502	שווייצ'ה	PL	Świecie
+391626	שילוטה	LT	Šilutė
+765571	שהרזא	IR	Shahreza
+325510	שילה		Shilo
+60038	שטורובו	SK	Štúrovo
+4168823	שוש	IR	Shush
+525409	שטספורט	DE	Staßfurt
+225432	שלוס הולטה-שטוקנברוק	DE	Schloß Holte-Stukenbrock
+2029222	שלבי	US	Shelby	קרוליינה הצפונית
+390783	שמקיר	AZ	Şəmkir
+391361	שלה	SK	Šaľa
+847594	שימבארה	JP	Shimabara
+141980	שויניגן	CA	Shawinigan
+11340	שפרוקהבל	DE	Sprockhövel
+198182	שארייה	RU	Sharya
+29109964	שיונג-אן	CN	Xiong'an New Area
+707030	שפרטון	AU	Shepparton
+544501	שטדטהאגן	DE	Stadthagen
+573514	שטאדטאלנדורף	DE	Stadtallendorf
+504746	שרובנהאוזן	DE	Schrobenhausen
+57953	שווארצנברג	DE	Schwarzenberg
+254221	שלאדמינג	AT	Schladming
+82886	שראמברג	DE	Schramberg
+69148	שליירדן	CH	Schlieren
+200567	שטאדטלוהן	DE	Stadtlohn
+522045	שטיין	DE	Stein
+256547	שוואנגאו	DE	Schwangau
+312357	שינגטי	MR	Chinguetti
+49655	שלנברג	LI	Schellenberg
+61734	שופפהיים	DE	Schopfheim
+2601842	שבלי – אום אל-גנם		Shibli-Umm al-Ghanam
+391068	שמורין	SK	Šamorín
+569671	שליכטרן	DE	Schlüchtern
+533241	שימוצומה	JP	Shimotsuma
+79568	שפילד	US	Sheffield
+387463	שווייבודז'ין	PL	Świebodzin
+254626	שילין	TW	Shilin District
+857234	שוברה	JP	Shōbara-shi
+2030552	שושינסק	KZ	Shchuchinsk
+18791	שיאק	AL	Shijak
+255012	שרדינג	AT	Schärding
+57941	שניברק	DE	Schneeberg
+95380	שימה	BE	Chimay
+50991	שוורזנץ	PL	Swarzędz
+478869	שוינוב	PL	Chojnów
+116417	שאטוראליאויהיי	HU	Sátoraljaújhely
+503682	שנאו על אגם המלכים	DE	Schönau am Königsee
+605220	שרונוויל	US	Sharonville
+823526	שינגו	JP	Shingu
+387449	שווייבודז'יצה	PL	Świebodzice
+580487	שיקגו המערבית	US	West Chicago
+26368	שוטן	DE	Schotten
+135434	שיח' דנון		Sheikh Danun
+1969316	שלביוויל	US	Shelbyville	טנסי
+668318	שארושפטק	HU	Sárospatak
+161967	שלאבה	PL	Sławno
+145957	שפולה	UA	Shpola
+478036	שונהובן	NL	Schoonhoven
+506738	שלייץ	DE	Schleiz
+457865	שולצ'וב	PL	Sulechów
+186495	שקלרסקה פורמבה	PL	Szklarska Poręba
+2915514	שפיים		Shefayim
+1325255	שדות ים		Sdot Yam
+249441	שייהאליס	US	Chehalis
+960557	שעלבים		Sha'alvim
+260306	שליירזה	DE	Schliersee
+986923	שאסטה לייק סיטי	US	Shasta Lake
+2559909	שרוברי	US	Shrewsbury
+571191	שבי ציון		Shavei Tzion
+520932	שנייטאך	DE	Schnaittach
+174126	שפין	SE	Köping
+2777785	שדה נחמיה		Sde Nehemia
+52903	שרודה	PL	Środa Wielkopolska
+392704	שורני	SK	Šurany
+69530	שאן-בורגיה	CH	Chêne-Bougeries
+1907695	שניוט	US	Chanute
+3846983	שימלאו סילבאניי	RO	Șimleu Silvaniei
+691504	שרהורוד	UA	Sharhorod
+51427	שמוטולי	PL	Szamotuły
+2031207	שתולים		Shtulim
+528189	שלבי	US	Shelby	אוהיו
+520088	שטאדטרודה	DE	Stadtroda
+680656	שימג	HU	Sümeg
+928392	שרפץ	PL	Sierpc
+730175	שקלוב	BY	Shklov
+2920107	שער אפרים		Sha'ar Efraim
+967384	שלבי	US	Shelby	מונטנה
+238951	שסליץ	DE	Scheßlitz
+843043	שארוואר	HU	Sárvár
+64210	שפרייטנבאך	CH	Spreitenbach
+2776755	שמשית		Shimshit
+263306	שדה ורבורג		Sde Warburg
+713170	שיני	BE	Chiny
+2316326	שדה עוזיהו		Sde Uziyahu
+178365	שטגאוראך	DE	Stegaurach
+392429	שטרנברק	CZ	Šternberk
+390946	שאהי	SK	Šahy
+640368	שטום	PL	Sztum
+502971	שילינגספירסט	DE	Schillingsfürst
+934785	שונלאנקה	PL	Trzcianka
+527783	שטילינגן	DE	Stühlingen
+926336	שאבה	SY	Shahba
+565624	שטרסבורג אוקרמרק	DE	Strasburg
+1184891	שרון	US	Sharon	פנסילבניה
+83039	שילטאך	DE	Schiltach
+2298823	שלבי צ'רטר טאוונשיפ	US	Shelby Charter Township
+431779	שצ'וצ'ין	BY	Shchuchyn
+581609	שצ'ירק	PL	Szczyrk
+551984	שטיינבאך-האלנברג	DE	Steinbach-Hallenberg
+586895	שרבורן	GB	Sherborne
+640402	שוונטיננטל	DE	Schwentinental
+2671223	שירלי	US	Shirley
+8792	שטרלה	DE	Strehla
+1114007	שרון	US	Sharon	מסצ'וסטס
+628667	שפאנגנברג	DE	Spangenberg
+391011	שיילצ'נינקי	LT	Šalčininkai
+61731	שנאו אים שוורצוואלד	DE	Schönau im Schwarzwald
+603733	שרונס	AT	Schruns
+2890648	שורש		Shoresh
+390969	שאקי	LT	Šakiai
+145802	שו	KZ	Shu
+50986	שטפנהאגן	DE	Stavenhagen
+2917084	שדה יעקב		Sde Ya'akov
+974977	שידלובייץ	PL	Szydłowiec
+506082	שופפלוך	DE	Schopfloch
+611919	שאנון	IE	Shannon
+2920039	שריגים		Srigim
+219601	שומסק	UA	Shumsk
+728438	שיקלוש	HU	Siklós
+1435893	שורווד	US	Shorewood
+2159862	שהר באבכ	IR	Shahr-e Babak
+391033	שאמאץ	BA	Šamac
+593314	שארבוגארד	HU	Sárbogárd
+1000438	שצ'אבניקה	PL	Szczawnica
+2374447	שלקר	KZ	Shalkar
+2917993	שדי חמד		Sdei Hemed
+1047741	שרדרה	KZ	Shardara
+198197	שחטיורסק	RU	Shakhtyorsk
+391764	שירווינטוס	LT	Širvintos
+855086	שיוסנטפטר	HU	Sajószentpéter
+743859	שירה	ET	Shire
+188247	שרקד	HU	Sarkad
+1001231	שְצָ'אבְנוֹ-זְדְרוּי	PL	Szczawno-Zdrój
+1004290	שקוד	LT	Skuodas
+1003196	שירנס	GB	Sheerness
+598088	שצ'וקינו	RU	Shchukino District
+665968	שואי	BR	Chuí
+1349448	שיצ'ינוהה	JP	Shichinohe
+999598	שובין	PL	Szubin
+854987	שולטוואדקרט	HU	Soltvadkert
+855073	שולט	HU	Solt
+4165945	שייח' זאיד	EG	Sheikh Zayed City
+2036966	שיבפורי	IN	Shivpuri
+781255	שיטאנג	CN	Xitang
+631444	שאפטסבורי	GB	Shaftesbury
+731020	ששאמנה	ET	Shashamane
+142017	שארלמאן	CA	Charlemagne
+1005414	שטרלנו	PL	Strzelno
+675709	שוורטברג	AT	Schwertberg
+239496	שרינגהאם	GB	Sheringham
+1545679	שפרטון	GB	Shepperton
+387194	שמיגל	PL	Śmigiel
+3667188	שרבור	FR	Cherbourg
+2345424	שיירברוק	GB	Shirebrook
+1018289	שלברן	US	Shelburne
+3472467	שורט הילס	US	Short Hills
+1421532	שיפלי	GB	Shipley
+2659505	שרקובשצ'יזנה	BY	Šarkaŭščyna
+1206790	שין-קמיגוטו	JP	Shinkamigoto
+2575415	שילדון	GB	Shildon
+276154	שטפנשט	RO	Ștefănești
+8082042	שרודמיצ'ה	PL	Śródmieście
+2638835	שאצק	UA	Shatsk
+1020441	שצ'ז'ץ	UA	Shchyrets
+498118	שהדאד	IR	Shahdad
+304613	שומילינה	BY	Šumilina
+708227	שיאוליוקיו	TW	Liouciou Township
+122584	שיידוול	GB	Shadwell
+2313212	שיליטלה	MX	Xilitla
+3653114	שאומיאני	GE	Shaumiani
+7489455	שארד אנד	GB	Shard End
+1072767	שאמונג	US	Shamong Township
+7498554	שיירמור	GB	Shiremoor
+715296	שיריה	RO	Șiria

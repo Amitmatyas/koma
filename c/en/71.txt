@@ -1,0 +1,542 @@
+85	Cairo	EG			qahira
+1461	Manila	PH			queen city of the pacific and others
+16554	Denver	US			queen city of the plains
+16554	Denver	US			queen city of the west
+2900	Quito	EC
+2900	Quito	EC			quito ecuador
+900	Kazan	RU			qazan
+4970	Hangzhou	CN			quinsay
+2145	Quebec City	CA
+2145	Quebec City	CA			quebec quebec
+1538	Pune	IN			queen of the deccan
+170322	Qingdao	CN
+40435	Buffalo	US		New York	queen city of the lakes
+170573	Qom	IR
+170573	Qom	IR			qum
+1475	Quezon City	PH
+62823	Barranquilla	CO			quilla
+484706	Karaganda	KZ			qaraghandy
+484706	Karaganda	KZ			quaraghandy
+69060	Xining	CN			qingtang cheng
+170521	Kashgar	CN			qeshqer
+535534	Hohhot	CN			qingshi
+173121	Querétaro	MX
+173121	Querétaro	MX			queretaro city
+1467	Cebu City	PH			queen city of the philippines
+83786	Shimla	IN			queen of hills
+185458	Quetta	PK
+180078	Kermanshah	IR			qahremanshahr
+68695	Quanzhou	CN
+205922	Qiqihar	CN
+181578	Qazvin	IR
+31058	Burlington	US		Vermont	queen city
+489890	Qoʻqon	UZ
+720937	Qaem Shahr	IR
+58560	Qinhuangdao	CN
+40623	Quedlinburg	DE
+623159	Qalqilya
+334577	Quetzaltenango	GT
+496405	Qujing	CN		Yunnan
+59213	Qingyuan	CN
+644008	Qarshi	UZ
+33396	Quảng Ninh	VN
+168152	Qalansawe
+212757	Qamishli	SY
+49143	Quincy	US		Massachusetts
+571766	Qinzhou	CN
+533764	Qingyang	CN
+336661	Qena	EG
+58235	Quzhou	CN
+349979	Qitaihe	CN
+576368	Quneitra
+318306	Quelimane	MZ
+1899332	Qabatiya
+816420	Quibdó	CO
+828782	Quilmes	AR
+36081	Quy Nhon	VN
+575750	Quincy	US		Illinois
+766974	Qods	IR
+613602	Queenstown	NZ
+244236	Qabala	AZ
+2537446	Qarchak	IR
+1816833	Qonayev	KZ
+33994	Quảng Ngãi	VN
+56110	Quilpué	CL
+2892780	Qaffin
+498219	Quakenbrück	DE
+599333	Qibya
+7267085	Qatanna
+7265686	Qabalan
+12241567	Qalandia Camp
+985299	Queen Creek	US
+39578	Qormi	MT
+3928087	Qusra
+1002090	Quillacollo	BO
+518204	Querfurt	DE
+935454	Qift	EG
+773225	Quevedo	EC
+1800756	Queimados	BR
+221203	Qaqortoq	GL
+56108	Quillota	CL
+765793	Quchan	IR
+516623	Quickborn	DE
+336724	Qalyub	EG
+2897029	Qarawat Bani Hassan
+1003060	Queluz	PT
+7266762	Qarawat Bani Zeid
+2633179	Qasr al-Sir
+145715	Qusar	AZ
+842844	Qajaran	AM
+7266899	Qaryut
+765594	Qorveh	IR
+1816589	Qus	EG
+606385	Queanbeyan	AU
+1017662	Qakh	AZ
+1741227	Quilamba Quiaxi	AO
+1107567	Qula
+7273003	Qusin
+1026436	Qadian	IN
+956246	Quincy	US		Florida
+26396	Qala e Naw	AF
+357342	Quezon	PH		Northern Mindanao
+720028	Qaen	IR
+111662	Quezon	PH		Palawan
+7267910	Qira, Salfit
+1514833	Quincy	US		Washington
+1637478	Quaraí	BR
+974733	Quanah	US
+678525	Quiévrechain	FR
+7266389	Qalqas
+609840	Qorako‘l	UZ
+97290671	Qurayyat	SA
+616404	Quinhamel	GW
+1341194	Quatre Bornes	MU
+888344	Qeshm	IR
+3276918	Quinte West	CA
+18151	Quaregna	IT
+650660	Quvasoy	UZ
+867152	Quva	UZ
+1928358	Quartz Hill	US
+56114	Quintero	CL
+733420	Quilly	FR
+55569	Quezon	PH		Central Luzon
+8139321	Qasr-e Shirin	IR
+7267870	Qingxi Town	CN		Guangdong
+975882	Quitman	US
+668815	Quiévrain	BE
+569614	Qingshui District	TW
+685398	Qaraçuxur	AZ
+1756009	Qarabulaq	KZ
+862549	Qarah Zia od Din	IR
+1979185	Quincy	US		California
+1789499	Qvareli Municipality	GE
+51487	Quezon	PH		Nueva Vizcaya
+125556368	Qla’a Zeta
+4908712	Qalaqayın	AZ
+50145	Quezon	PH		Isabela
+888955	Qir	IR
+921577	Qambar	PK
+50149	Quirino	PH		Cagayan Valley
+1021748	Quíbor	VE
+861898	Qeydar	IR
+2614246	Qahderijan	IR
+314175	Quinapondan	PH
+1154058	Quezaltepeque	SV
+1280049	Qatana	SY
+104020	Quezon	PH
+527318	Qalat	AF
+3414040	Queensbury	US
+1003318	Quthing	LS
+7267919	Qishi Town	CN		Guangdong
+2121778	Qorasuv	UZ
+2367699	Qurman
+7267678	Qiaotou Town	CN		Guangdong
+713087	Qidu District	TW
+2617059	Qaemiyeh	IR
+2067514	Quesnel	CA
+2123580	Quivicán	CU
+888437	Qaderabad	IR
+4118337	Qudsayya	SY
+3926489	Qibray	UZ
+610600	Queenstown	ZA
+2534936	Quillabamba	PE
+12853	Quirino	PH		Ilocos Region
+11179870	Qianling Town	CN
+7272602	Quiroga	MX
+2625858	Qaladiza	IQ
+4214673	Qarğalı	KZ		Almaty Region
+888412	Qotbabad	IR
+1656947	Quitilipi	AR
+2063957	Quzanlı	AZ
+3413990	Queen's Park	GB		Royal Borough of Kensington and Chelsea
+2625218	Qaleh Tall	IR
+770184	Quartier-Militaire	MU
+7265828	Qaha	EG
+967001	Qasr-e Qand	IR
+11113457	Qiaotou Town	CN		Qinghai
+498462	Qaleh Ganj	IR
+7267048	Qasrok	IQ
+7267726	Qila Didar Singh	PK
+31852944	Qingping Town	CN		Guangdong
+4140877	Qovlar	AZ
+11175194	Qilin Town, Puning	CN
+2633385	Qanavat	IR
+2020627	Quedgeley	GB
+369488	Qorveh-e Darjazin	IR
+13922840	Qingzhou	CN		Hebei
+2228918	Quammruddin Nagar	IN
+1010790	Qualicum Beach	CA
+3393088	Quatre Carreres	ES
+4208478	Qazyqurt	KZ
+14432521	Qiandong	CN
+12191403	Qatif	SA
+14013717	Qingyuan Town	CN		Shanxi
+4120862	Qobu	AZ
+2054709	Qoryoley	SO
+13823096	Qingyuan Town	CN		Hebei
+11047970	Qiling	CN
+713742	Qionglin Township	TW
+11073110	Qabqa	CN
+13914060	Qingquan Town	CN
+7273049	Quyangqiao Town	CN
+11062723	Qingcheng Town	CN		Gansu
+13745753	Qinglong Town	CN		Hebei
+14381513	Qinba Town	CN
+3660783	Qorao‘zak	UZ
+4121884	Qabodiyon	TJ
+280123	Qishn	YE
+2076861	Qalat Sukkar	IQ
+2122602	Queeny Township	US
+387285	Quartier des Halles	FR
+10942128	Qitai Town	CN
+4657516	Qızılhacılı	AZ
+7268587	Quakers Hill	AU
+10921395	Qoshawat	CN
+7888876	Qaa	LB
+3845800	Quechultenango	MX
+2633584	Qarah Aghaj	IR
+5731263	Qatur
+11090745	Qujie Town	CN
+11090708	Qujiang Town	CN
+2097405	Qantir	EG
+3360588	Qiemo Town	CN
+13936944	Qingyuan Town	CN		Gansu
+11090600	Quzhou Town	CN
+6853744	Qizilboyi Town	CN
+9043784	Quincy Township	US		Illinois
+13838452	Quanfang Town	CN
+14386459	Qianpai Town	CN
+7267965	Qiutou Town	CN
+11113567	Qiaoling Town	CN
+10904940	Qianhe Town	CN
+11048007	Qishi Town	CN		Guangdong
+11113345	Qiaochong Town	CN
+10899009	Qianzhan	CN
+10864762	Qijing Town	CN
+12226900	Qadas	YE
+10864708	Qiyanqiao Town	CN
+3413219	Quartier des Arts-et-Métiers	FR
+10884799	Qishui	CN
+10864613	Qigong Town	CN
+10879909	Qianwu Town	CN
+146367	Queensbury	GB		London Borough of Brent
+13722240	Qiangbai Town	CN
+5600202	Qutur	EG
+3661518	Qanliko‘l	UZ
+14139911	Qingshuihe Town	CN		Xinjiang
+10898835	Qianwei Town	CN
+14450554	Qiankeng Town	CN
+14304274	Qushan Town	CN
+7266553	Qara Nuru	AZ
+11180258	Qiqiao Town	CN
+10898881	Qianshan Town	CN
+14168857	Qiaojia Town	CN
+11090576	Quting Town	CN
+3739312	Qingfengdian	CN
+1771076	Qasemabad	IR
+4133523	Qaracəmirli	AZ
+14139540	Qingyan	CN
+11137636	Qinhe Town	CN		Shanxi
+10879915	Qiantang Town	CN
+7267712	Qiji, Wuji County	CN
+10923353	Qarasay Town	CN
+13966350	Qukou Town	CN
+10910814	Qingyou Town	CN
+13716153	Qianying Town	CN
+14417787	Qingtang Town	CN
+16661769	Qaratogh	TJ
+11113466	Qiaotou Town, Huaiji	CN
+10904857	Qianguan Town	CN
+11148016	Qianshui Town	CN
+14259415	Qiaoshan Town	CN
+13705696	Qiandong Town	CN
+14170545	Qingshan Town, Pu'an	CN
+2227137	Qapugtang	CN
+14060619	Qingtongxia Town	CN
+20298047	Queréndaro	MX
+11180287	Qizhen Town	CN
+7266723	Qaraməryəm	AZ
+11113498	Qiaodi Town	CN
+11062703	Qingyun Town, Yanshan	CN
+7272470	Quinton	GB
+20231373	Quecholac	MX
+2135515	Qarauylkeldy	KZ
+13925407	Qincun	CN
+12233550	Qiman al-Arus	EG
+11147628	Qiashui Town	CN
+14060731	Qujing	CN		Ningxia
+11090752	Qushi Town	CN
+13725541	Qingtuoying Town	CN
+108113417	Qabr Essit	SY
+11090609	Quzi	CN
+11152165	Qitan Town	CN
+10923311	Qash	CN
+14189478	Qinglong Town	CN		Yunnan
+11180226	Qijiawu Town	CN
+14123715	Qizilbayraq	CN
+987231	Quorn	GB
+10904866	Qianjia Town	CN
+13696342	Qinghua Town	CN
+10864740	Qiying Town	CN
+13882000	Qinchuan Town	CN
+3926338	Qahjavarestan	IR
+11090650	Qucun	CN
+14170176	Qingshuihe Town	CN		Guizhou
+13980950	Qijiaji Town	CN
+7267865	Qingtong	CN
+11143228	Quanhetou Town	CN
+14036077	Qingyang Town	CN
+49279269	Qagan Us	CN
+13772630	Qiucheng Town	CN
+13720750	Qingdong Town	CN
+14042545	Qunke Town	CN
+13759678	Qingshu Town	CN
+10864716	Qiji Town, Weixian	CN
+23987137	Quart de Poblet	ES
+10890893	Qizil Town	CN
+965682	Queensbury	GB		United Kingdom
+20254984	Quesería	MX
+13963223	Qugou Town	CN
+10864540	Qifang Town	CN
+11083793	Qianhai Town	CN
+13703189	Qu'an Town	CN
+11113483	Qiaotou Town, Yingde	CN
+4140315	Qarayeri	AZ
+11153783	Qingliangdian Town	CN
+14100706	Qinghe Town	CN		Shanxi
+14417084	Qinglian	CN
+14189415	Qikou Town	CN
+4992153	Qarabörk	AZ
+14002326	Qinglan Town	CN
+11092812	Qina Town	CN
+10864714	Qiji Town,Linqi	CN
+6404600	Qadiob	TJ
+14044274	Qingshizui	CN
+96972687	Qingfeng Village	TW		Kaohsiung
+10901459	Qinfeng Town	CN
+3413201	Quartier de la Monnaie	FR
+10942185	Qicun Town	CN
+13902871	Qingyuan Town	CN		Gansu
+13942119	Qingshui Town	CN		Gansu
+10878574	Qiaodian Town	CN
+13995906	Qinghan Town	CN
+11150902	Qaylor Town	CN
+13923115	Quanhu Town	CN
+11113472	Qiaotou Town, Chengmai	CN
+2044331	Qiantong	CN
+14157091	Qingchang	CN
+13643750	Qargali	KZ		Aktöbe Region
+7269194	Quarrington	GB
+4507719	Qarakemer	KZ
+11090625	Quyu Town	CN
+10918563	Qimeng Town	CN
+14100898	Qindel Town	CN
+13967685	Qianwang Town	CN
+10864735	Qishe Town	CN
+14157213	Qingshuipu	CN
+11143079	Quanba Town	CN
+11113395	Qiaonan Town	CN
+10864677	Qigou Town	CN
+10355792	Qalʻah-ye Zāl	AF
+7273176	Qızılağac	AZ
+14172622	Qingxi	CN
+10923369	Qarabora	CN
+3926574	Quadraro	IT
+13922714	Qingshui Town	CN		Gansu
+11180225	Qijiazuo Town	CN
+10883926	Qiuzhuang Town	CN
+10898967	Qianmotou Town	CN
+4505840	Qaraoy	KZ
+7267339	Qazyan	AZ
+12226932	Qayfah Āl Mahdī	YE
+13709796	Qiupotou	CN
+14163508	Qinghe Town	CN		Xinjiang
+11104611	Qinghe Town	CN		Hebei
+14040446	Qutan	CN
+11090691	Qushui Town	CN
+10955147	Qarqi Town	CN
+13967812	Qiantun Town	CN
+11180243	Qixinzhuang Town	CN
+11180233	Qijia Town	CN		Gansu
+11113421	Qiaotou Town, Wenxian	CN
+10891558	Quan'an	CN
+13973998	Qigezhuang Town	CN
+10864820	Qili	CN
+7269205	Quarry Bank	GB
+97293119	Qaryat al-Ulya	SA
+12226916	Quţbah	YE
+7272319	Quinns Rocks	AU
+962481	Quincy Township	US		Pennsylvania
+16662036	Qarnaq	KZ
+13876344	Qingtongguan Town	CN
+14246497	Qingshui Town	CN		Yunnan
+12233329	Qufada	EG
+10899076	Qianfeng Town	CN
+12226920	Qa‘ţabah	YE
+14408118	Qingxi Town	CN		Guangdong
+13903915	Qingshui Town	CN		Gansu
+7267706	Qigxin	CN
+13898225	Qianhu Town	CN
+61242875	Quinta Jesu	MX
+11143068	Quankou Town	CN		Qinghai
+14158754	Qingchi Town	CN
+10878547	Qiaoli Town	CN
+13737538	Qinghuabian Town	CN
+11116332	Qipanshan Town	CN
+10864624	Qixing Town	CN
+10923385	Qaradala	CN
+10864667	Qishuzhuang Town	CN
+10901172	Qingxiang Town	CN
+10864678	Qihe Town	CN
+11143190	Quanzhang Town	CN
+20022186	Quillón	CL
+14167424	Qinggangpo Town	CN
+11143061	Quankou Town	CN		Guizhou
+11180196	Qibo	CN
+10878512	Qiaohou Town	CN
+14136785	Qira Town	CN
+11113456	Qiaotou Town, Baode	CN
+13885072	Qingcheng Town	CN		Gansu
+13783558	Qinhe Town	CN		Shaanxi
+11174630	Qu'ershan Town	CN
+13937857	Qijiamiao Town	CN
+7270795	Queens Park	AU
+10923380	Qarasu	CN
+14150112	Qinggangtang Town	CN
+13753887	Qiulin Town	CN
+4206533	Qabanbai
+14159561	Qizil Tash Town	CN
+12226922	Qal‘at Ḩamīd	YE
+20298094	Quila	MX
+27194519	Querecotillo	PE
+14050904	Qinchi Town	CN
+13782459	Qingyun Town	CN
+10922073	Qarabura	CN
+13647349	Qyzylqairat	KZ
+13970156	Qishan	CN
+10864516	Qicha Town	CN
+11180235	Qishou Town	CN
+3927286	Quarto Miglio	IT
+13937503	Qiaoyu Town	CN
+14415170	Qingzhou	CN		Guangdong
+13984464	Qiecang Township	CN
+96977947	Qingpu Village	TW
+3896649	Quanshan	CN
+13971128	Qiushan	CN
+10898852	Qianchang Town	CN
+11062722	Qingping Town	CN		Gansu
+13707373	Quzi Town	CN
+13645841	Qoram	KZ
+13896184	Qinting Town	CN
+13904652	Qingsongling Town	CN
+16661859	Qarashiq	KZ
+16657159	Qaqpaq	KZ
+18384028	Qiyan Village	TW
+14278131	Qinglong Town	CN		Yunnan
+24017294	Quintanar de la Orden	ES
+11057480	Qiaoma Town	CN
+16664433	Qojaqorgan	KZ
+7267711	Qijia Town	CN		Hebei
+12226912	Qasa' Haliyan	YE
+13972558	Qiaotou Town, Lixian	CN
+14076294	Qinquan Town	CN
+27194717	Quilmaná	PE
+12241875	Qiba	SA
+12226901	Qadam	YE
+10923373	Qaratoqay	CN
+13893806	Qinling Town	CN
+13873292	Qingyouhe Town	CN
+16661800	Qaratobe	KZ
+16669441	Qyzylzhar	KZ
+11090599	Qugarna	CN
+7270788	Queens Park	GB		United Kingdom
+13662911	Qyzyl Zhuldyz	KZ
+14097935	Que'ergou Town	CN
+32137992	Qingjiang Village	TW
+10925126	Qigixor Town	CN
+7272007	Quilmes y Los Sueldos	AR
+13663013	Qumshagal	KZ
+11062701	Qingyun	CN
+61272943	Quintín Arauz	MX
+12226917	Qaţ‘at aş Şarābī	YE
+13873588	Qingshan Town	CN
+96977796	Qingxi Village	TW
+10891771	Quanxing Village	TW
+20870966	Quinsaloma	EC
+13710027	Qingyuan Town	CN		Shaanxi
+10864681	Qiquanhu Town	CN
+16661531	Qarabastau	KZ
+12226907	Qarwa'	YE
+11110151	Qaidam Town	CN
+11113320	Qiaoshang Town	CN
+12226926	Qiyāḑ	YE
+12226915	Qaţābir	YE
+13789267	Qingshui Town	CN		Shaanxi
+10923345	Qashajar	CN
+2287642	Querceta	IT
+24011503	Quintanar del Rey	ES
+11062689	Qingyun Town, Congjiang	CN
+12226899	Qaddas	YE
+11147625	Qiachuan Town	CN
+32138393	Qingbai Village	TW
+13792344	Qingyangcha Town	CN
+14182610	Qu'e Town	CN
+11143115	Quanzijie Town	CN
+11180204	Qukama	CN
+11083724	Qinghu Town	CN
+96975544	Qiaotou Village	TW
+11095124	Quanjiawan Town	CN
+12226903	Qurḑān	YE
+11116343	Qipan Town, Yijun	CN
+14077105	Qingcheng Town	CN		Shanxi
+12226897	Qahzah	YE
+10923360	Qara'ëmil Town	CN
+96977921	Qiaxi Village	TW
+16623750	Quiruvilca	PE
+12226896	Qiblī Banī Qushayb	YE
+13779432	Qingshui Town	CN		Shaanxi
+15270396	Quakertown North	US
+10923349	Qarjaw	CN
+32136606	Qingshan Village	TW
+32136350	Qunying Village	TW		Taipei
+96974505	Qingshui Village	TW
+97026726	Qingfeng Village	TW		Hualien County
+13776205	Qingmuchuan Town	CN
+11090578	Qu'ngoin	CN
+12226924	Qamā‘irah	YE
+32134989	Qingguang Village	TW
+96974506	Qinghe Village	TW
+110270167	Qingfeng Village	TW		Taoyuan
+7269188	Quarrendon Estate	GB
+32136358	Qunxian Village	TW
+11090640	Qoh Town	CN
+97027534	Quxi Village	TW
+125777751	Quebradillas	US
+116145579	Quilalí	NI
+96974281	Qingtan Village	TW
+96973548	Qilou Village	TW
+96974427	Qiedong Village	TW
+97021284	Qunying Village	TW		Yilan County
+96974139	Qionglin Village	TW
+96977168	Quannan Village	TW
+64358454	Qiangliao  Village	TW

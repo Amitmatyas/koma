@@ -1,0 +1,1353 @@
+220	Rome	IT			eternal city
+1490	Tokyo	JP			edo
+3130	Sydney	AU			emerald city
+43387	Edirne	TR
+43387	Edirne	TR			edirne city
+3646	Krasnodar	RU			ekaterinodar
+1953	Yerevan	AM			erivan
+34647	Johannesburg	ZA			egoli
+23430	Ulaanbaatar	MN			east huree
+384	Skopje	MK			escopia
+5083	Seattle	US			emerald city
+23436	Edinburgh	GB
+23436	Edinburgh	GB			edinburgh scotland
+23436	Edinburgh	GB			edina
+5831	Melilla	ES			es ml
+887	Yekaterinburg	RU			ekaterinburg
+2096	Edmonton	CA
+2096	Edmonton	CA			edmonton alberta
+2096	Edmonton	CA			edmonton ab
+1729	Erfurt	DE
+2066	Essen	DE		North Rhine-Westphalia
+2066	Essen	DE		North Rhine-Westphalia	essen north rhine westphalia
+6576	Irkutsk	RU			erhuu
+134762	Eilat
+16562	El Paso	US
+16562	El Paso	US			el paso texas
+16562	El Paso	US			el paso del norte
+16562	El Paso	US			el paso tx
+42462	York	GB			eburacum
+42462	York	GB			eboracum
+48338	Kayseri	TR			eusebia
+48338	Kayseri	TR			eusebia at the argaeus
+37066	Bismarck	US			edwinton north dakota
+37066	Bismarck	US			edwinton nd
+5582862	Cusco	PE			empire city of cusco
+131301	Homs	SY			emesa
+9832	Eindhoven	NL
+9832	Eindhoven	NL			eindhoven north brabant
+114257	Elbasan	AL
+132754	Erbil	IQ
+133118	Şanlıurfa	TR			edessa
+47034	Espoo	FI
+47034	Espoo	FI			esbo
+47034	Espoo	FI			espoon kaupunki
+47837	Laayoune	MA			el aiun
+47837	Laayoune	MA			el aaiun
+131290	Ganja	AZ			elisabethpol
+168866	Eskişehir	TR
+168866	Eskişehir	TR			eski shehr
+122803	Erzurum	TR
+3126	Erlangen	DE
+3977	Elista	RU
+173545	Hama	SY			epiphania
+173545	Hama	SY			epiphanea
+173545	Hama	SY			epiphaneia syria
+10002	Enschede	NL
+134672	Exeter	GB
+134672	Exeter	GB			exeter england
+134672	Exeter	GB			exeter devon
+171224	Eugene	US
+171224	Eugene	US			eugene oregon
+171224	Eugene	US			eugene or
+1640	Osijek	HR			esseg
+174060	Elazığ	TR
+174060	Elazığ	TR			elazig city
+174060	Elazığ	TR			elaziz
+126321	Eisenstadt	AT
+56037	East Berlin	DD
+4083	Eschweiler	DE
+122563	Eau Claire	US
+122563	Eau Claire	US			eau claire wisconsin
+122563	Eau Claire	US			eau claire wi
+136217	Erzincan	TR
+136217	Erzincan	TR			erzincan city
+136217	Erzincan	TR			erzingan
+26234	Esbjerg	DK
+167109	Eger	HU
+167109	Eger	HU			erlau
+30317	Ecser	HU
+271395	Scranton	US			electric city
+486459	Evansville	US		Indiana
+486459	Evansville	US		Indiana	evansville indiana
+486459	Evansville	US		Indiana	evansville in
+3786	Esslingen am Neckar	DE
+3786	Esslingen am Neckar	DE			esslingen neckar
+33345	Yevpatoriya				eupatoria
+49162	Lowell	US		Massachusetts	east chelmsford massachusetts
+7070	Eisenach	DE
+26498	Eskilstuna	SE
+4174	Emden	DE
+171353	Esztergom	HU
+104712	Elbląg	PL
+198748	Engels	RU
+234061	Erie	US		Pennsylvania
+26881	Helsingør	DK			elsinore
+183394	Vagharshapat	AM			ejmiatsin
+183394	Vagharshapat	AM			etchmiadzin
+183394	Vagharshapat	AM			echmiadzin
+183394	Vagharshapat	AM			ejmiajin
+183394	Vagharshapat	AM			echmiatsin
+6697	Empoli	IT
+209537	East London	ZA
+216939	Essaouira	MA
+16010	Esch-sur-Alzette	LU
+230628	Erdenet	MN
+208262	Eastbourne	GB
+219583	El Jadida	MA
+138311	Elizabeth	US
+484870	Eisleben	DE
+462799	Evanston	US		Illinois
+465022	Enugu	NG
+198419	Elektrostal	RU
+152399	El'ad
+392599	Everett	US		Washington
+671314	Elk Grove	US
+30996	El Alto	BO
+372454	Escondido	US
+71305	Ezhou	CN
+656189	Ensenada	MX
+209176	Ely	GB		Cambridgeshire
+193050	Érd	HU
+488702	Eureka	US		California
+499887	Elgin	US		Illinois
+595550	El Monte	US
+862519	Eslamshahr	IR
+312723	El Mahalla El Kubra	EG
+239107	Edfu	EG
+309475	El-Obeid	SD
+369947	El Cajon	US
+211970	Entebbe	UG
+322149	Eldoret	KE
+496442	Ekibastuz	KZ
+47138	Encarnación	PY
+626031	Esna	EG
+9306	Eberswalde	DE
+1003496	Eluru	IN
+9824	Erode	IN
+495369	El Centro	US
+978246	Edinburg	US
+61480	Ełk	PL
+204905	Elefsina	GR
+16106	Eisenhüttenstadt	DE
+151831	Eupen	BE
+760617	Enerhodar	UA
+496681	Ebetsu	JP
+4074	Euskirchen	DE
+496567	Eibar	ES
+6845	Elmshorn	DE
+746801	Edison	US
+204439	El Alamein	EG
+532711	Encinitas	US
+9918	Enkhuizen	NL
+494521	Emmendingen	DE
+252772	Eichstätt	DE
+15980	Erding	DE
+149955	Esmeraldas	EC
+57006	Emmerich am Rhein	DE
+988515	East Orange	US
+47244	Einbeck	DE
+695365	Erciş	TR
+490445	Eutin	DE
+651860	Embu das Artes	BR
+932561	Elyria	US
+934135	Elmira	US
+734390	Ebina	JP
+490453	Eckernförde	DE
+862645	Edmond	US
+4195	Erftstadt	DE
+64053	Efrat
+654226	East Kilbride	GB
+14893	Ettlingen	DE
+1642636	El Oued	DZ
+163973	Ellwangen	DE
+64124	Eixample	ES		Catalonia
+984361	Enid	US
+577891	East St. Louis	US
+681893	Errenteria	ES
+982486	Eagle Pass	US
+2008706	Elkhart	US
+1980885	Errachidia	MA
+673073	Eyüpsultan	TR
+983758	Euclid	US
+68950	Einsiedeln	CH
+54151	Everett	US		Massachusetts
+945084	Elko	US
+996056	Ereğli	TR
+210087	Ermoupoli	GR
+7025	Erkelenz	DE
+9833	Etten-Leur	NL
+21167	Enköping	SE
+1055845	Edmonds	US
+1468	Eschwege	DE
+936730	Eagan	US
+198412	Elektrogorsk	RU
+499178	Emeryville	US
+871265	East Lansing	US
+579542	Elmhurst	US
+158523	Ehingen	DE
+12055	Eilenburg	DE
+2915760	Even Yehuda
+988697	East Palo Alto	US
+209978	Edessa	GR
+991177	Englewood	US		Colorado
+1583523	Emporia	US		Kansas
+985558	Eden Prairie	US
+780771	Escuintla	GT
+868684	Ellensburg	US
+14936	Emsdetten	DE
+377111	Eilabun
+1021818	Edremit	TR		Balıkesir Province
+986210	Englewood	US		New Jersey
+217667	Elis	GR
+79260	Enterprise	US		Alabama
+983859	El Segundo	US
+4540	Eschen	LI
+988315	Erdemli district	TR
+648784	El Bayadh	DZ
+6968	Erkrath	DE
+599694	East Chicago	US
+81905	Eislingen/Fils	DE
+1516870	Eagle	US		Idaho
+182691	Espelkamp	DE
+877941	Echizen	JP
+4225	Emmen	CH
+841074	Elgin	GB
+1190403	Edessa	TR
+1056542	Easton	US		Pennsylvania
+260089	Enns	AT
+690991	East Los Angeles	US
+577939	Edwardsville	US
+506450	Eppingen	DE
+311544	eThekwini Metropolitan Municipality	ZA
+733979	Eniwa	JP
+996569	El Cerrito	US		California
+79434	El Mirage	US
+730195	Ein Mahil
+910616	Ebolowa	CM
+642088	Erechim	BR
+165662	Elburg	NL
+8972	Ecatepec de Morelos	MX
+569648	Eschborn	DE
+945363	Ergani	TR
+3046621	Eastvale	US
+11301	Ennepetal	DE
+105344	Etoumbi	CG
+54268	East Providence	US
+209128	Ennis	IE
+22873	Eberbach	DE
+2933940	East Point	US
+1796277	Eunápolis	BR
+871241	Evanston	US		Wyoming
+1029159	Etimesgut district	TR
+754618	East Hartford	US
+1344696	Enterprise	US		Nevada
+198427	Elektrougli	RU
+79489	El Dorado	US		Arkansas
+253003	Ebersberg	DE
+957763	Edina	US
+505920	Erbach	DE		Baden-Württemberg
+650569	Erbaa	TR
+946319	Elizabethtown	US
+77056	Edam	NL
+1632	Eimsbüttel	DE
+82539	Eppelheim	DE
+80844	Ebersbach an der Fils	DE
+79648	Eufaula	US		Alabama
+79237	Eslöv	SE
+1525330	Etah	IN
+1017220	El Reno	US
+81561	El Calafate	AR
+26483	Euless	US
+210065	Eridu	IQ
+1018467	Elizabeth City	US
+985516	Elk River	US
+80072	Eloy	US
+1020297	El Tigre	VE
+844042	Ely	US		Nevada
+1043326	East Village	US
+117181	Elbistan	TR
+1956376	Eli
+11064	Erwitte	DE
+1017183	Erigavo
+12440	Eeklo	BE
+285420	Edremit	TR		Van Province
+53901	Enger	DE
+483165	Eagle Mountain	US		Utah
+506116	East Peoria	US
+578055	East Moline	US
+427646	encampment of Al Marj	LY
+186362	Embu	KE
+819653	Ena	JP
+1022748	Eastpointe	US
+730938	Ellicott City	US
+584473	Elsterwerda	DE
+577958	Effingham	US
+275193	Eltville am Rhein	DE
+2326109	Elkana
+255201	Eggenfelden	DE
+2760	Ennigerloh	DE
+1002900	Edéa	CM
+571748	Erbach	DE		Hesse
+1003798	Erie	US		Colorado
+878237	Etawah	IN
+45347	Eppstein	DE
+4615	Elsdorf	DE
+213071	Elva	EE
+731069	Eastleigh	GB
+918800	Eleşkirt	TR
+867603	El-Tor	EG
+1513207	Enumclaw	US
+754306	Easton	US		Maryland
+83726	Ealing	GB
+1988974	Easthampton	US
+506871	Ettenheim	DE
+911358	Ebibeyin	GQ
+1948681	Evans	US		Colorado
+515527	Engen	DE
+2920239	Elyakhin
+699616	Ebensee am Traunsee	AT
+1022872	Escanaba	US
+168511	Endingen am Kaiserstuhl	DE
+1389138	Elizabethton	US
+988940	Eustis	US
+1904594	Easley	US
+1507694	Ephrata	US
+990109	Enniskillen	GB
+389298	Ebern	DE
+2218053	El Dorado Hills	US
+502401	Erlenbach am Main	DE
+14453	Egilsstaðir	IS
+1007093	Exmouth	GB
+646396	Ebreichsdorf	AT
+630677	El Dorado	US		Kansas
+1325037	Elazar
+525588	Eastlake	US
+1001036	Erenhot	CN
+755413	East Haven	US
+986815	Exeter	US		California
+988279	East Wenatchee	US
+1998355	Erlanger	US
+572392	Erkner	DE
+42284	Esfarayen	IR
+373546	Estherville	US
+2916873	Ein Naqquba
+2777543	Etz Efraim
+504585	Ebermannstadt	DE
+2917274	Ein Qiniyye
+720689	Eslamabad-e Gharb	IR
+486568	Eisenberg	DE		Thuringia
+3593	Eshtaol
+982629	Ennis	US
+503648	Eckental	DE
+1911759	Emirdağ	TR
+286554	Elektrėnai	LT
+998893	East Liverpool	US
+993164	Epsom	GB
+998878	East Cleveland	US
+1069687	East Harlem	US
+1007885	Elk City	US
+990504	Exeter	US		New Hampshire
+754338	Elkton	US
+1086351	East Brunswick	US
+1012929	Erzin	TR
+10037	Eemnes	NL
+57881	Eibenstock	DE
+1901226	East Grand Forks	US
+486603	Eisenberg	DE		Rhineland-Palatinate
+988735	Emmett	US
+506773	Elzach	DE
+670929	Eagle	US		Colorado
+328455	Elk Grove Village	US
+269499	Essenbach	DE
+2026633	East Meadow	US
+1011600	Ellesmere Port	GB
+2075643	Ellsworth	US
+1755395	Epitaciolândia	BR
+1027743	Escalante	PH
+504596	Erbendorf	DE
+198753	Ertil	RU
+537985	Edenkoben	DE
+865506	Etajima	JP
+1283521	Eden	US		North Carolina
+502812	Eggolsheim	DE
+991257	Edmundston	CA
+177298	Erdek	TR
+2890437	Elon Moreh
+504534	Eltmann	DE
+1007665	Esperance	AU
+2227289	Edgewater	US		Florida
+1884002	East Bethel	US
+81656	Esquel	AR
+961919	Eureka	US		Missouri
+14566	Ebikon	CH
+509338	Esens	DE
+1385982	Ezeiza	AR
+264256	Ergolding	DE
+2232881	Englewood	US		Ohio
+1010533	Estes Park	US
+79487	Elba	US
+79214	Eutaw	US
+2084814	Epworth	ZW
+985455	Egaleo	GR
+1013490	Elmwood Park	US
+1025593	East Ham	GB
+959823	Excelsior Springs	US
+1018839	Española	US
+1508050	Edgewood	US		Washington
+1010015	Eatonton	US
+391071	Evergreen Park	US
+720415	Eqlid	IR
+1252788	East San Gabriel	US
+502786	Eschenbach in der Oberpfalz	DE
+724283	Essen	BE
+2229531	Elwood	US		Indiana
+2375832	Estero	US
+1000148	Eaton	US		Ohio
+2323139	Enfield	US
+770653	El Taref	DZ
+1001905	Eksjö	SE
+1023707	Epe	NG
+571423	Essen	DE		Lower Saxony
+2437337	Evans	US		Georgia
+1924957	East Palestine	US
+2920028	Ein Rafa
+1004000	Englewood	US		Florida
+374701	Ebino	JP
+994372	East Hampton	US		New York
+1013462	Elmalı	TR
+504544	Ellingen	DE
+509939	Elsfleth	DE
+3057873	Escalon	US
+518719	Elze	DE
+585963	Evesham	GB
+586387	Eforie	RO
+258844	Ergoldsbach	DE
+952807	Ellisville	US
+320367	Eretria	GR
+486795	Eisfeld	DE
+57876	Ehrenfriedersdorf	DE
+2464022	Egypt Lake-Leto	US
+1913982	Eldridge	US
+503009	Ebensfeld	DE
+162989	Ebersbach-Neugersdorf	DE
+641706	Ejido	VE
+310751	El-Quseir	EG
+502996	Elsenfeld	DE
+1013673	Elkhorn	US		Wisconsin
+1917854	Eskil	TR
+575158	Eureka	US		Illinois
+2920301	Ein Sarid
+81735	Elstra	DE
+617407	Eton	GB
+666238	Enghien	BE
+1688290	Esik	KZ
+481834	Eibelstadt	DE
+2360439	East Ridge	US
+544939	Enfield	GB
+2920293	Ein Vered
+3300920	Elmont	US
+79624	Evergreen	US		Alabama
+1021687	Evosmos	GR
+1278280	Eastman	US
+69716	Ecublens	CH
+754704	Essex	US		Maryland
+284596	Eisenerz	AT
+390360	Erebuni District	AM
+384083	Ekerö	SE
+1869391	Elberton	US
+514934	Ely	US		Minnesota
+2916646	Ein Dor
+2920304	Elishama
+985233	Edgartown	US
+989465	Emmetsburg	US
+4243048	East Honolulu	US
+637482	Esher	GB
+973102	Edna	US
+888711	Estahban	IR
+2890894	Ein HaBesor
+1838999	East Grand Rapids	US
+539565	Emmelshausen	DE
+505214	Emskirchen	DE
+5351808	El Paso–Juárez
+2889278	Even Shmuel
+255175	Eferding	AT
+753922	East Hampton	US		Connecticut
+572034	Eggesin	DE
+990775	Epping	GB
+533374	Enterprise	US		Oregon
+82506	Estancia	PH
+538738	Ensley	US
+2890527	Eilon
+999257	East Greenwich	US
+173414	Esperanza	PH		Soccsksargen
+586434	Eğirdir	TR
+483252	Enoch	US
+195686	El Salvador	PH
+2695538	Edgewood	US		Kentucky
+518929	Eldora	US
+1283170	Ede	NG
+57885	Elterlein	DE
+287204	Erlensee	DE
+649874	Es Senia	DZ
+981858	Eastland	US
+627077	Esperanza	PH		Caraga
+2129231	Edgewater	US		Colorado
+755908	Edgewood	US		Maryland
+46859	Elsterberg	DE
+1024085	El Sobrante	US		California
+1153939	Eunice	US
+2901145	Espiye	TR
+666393	Estaimpuis	BE
+482749	Ephraim	US
+2477380	Elsmere	US		Kentucky
+310844	El Quseyya	EG
+969474	El Campo	US
+2098201	East Lake-Orient Park	US
+755400	Elsmere	US		Delaware
+1020025	Egersund	NO
+976954	East Hemet	US
+518240	Ellrich	DE
+2889931	Ein Ayala
+16632172	Ennedi-Ouest	TD
+976529	Elgin	US		Texas
+2777566	Ein Ya'akov
+952594	Elkins	US
+177678	Emporia	US		Virginia
+755962	Elkridge	US
+1000217	Eveleth	US
+2418423	Easton	US		Massachusetts
+509129	Eichendorf	DE
+1277813	East Rancho Dominguez	US
+503026	Egloffstein	DE
+2888729	Ein HaMifratz
+777733	Eudora	US
+1150271	Edineț	MD
+1277887	East Grinstead	GB
+754876	Eldersburg	US
+659643	Ebstorf	DE
+1190590	Encino	US
+2662130	Eagle Point	US
+2030224	Elon	US
+149651	Edgware	GB
+963723	Ewell	GB
+2514286	Ecorse	US
+1324317	El Limón	VE
+406064	Etropole	BG
+1762858	Eufaula	US		Oklahoma
+287343	En Nahud	SD
+578282	Eaton Rapids	US
+2302480	East Longmeadow	US
+666335	Erquelinnes	BE
+406613	Elhovo	BG
+79824	Eureka Springs	US
+1004540	Eşme	TR
+3709365	Eastchester	US
+284179	Ebenthal in Kärnten	AT
+610751	Enez	TR
+130207	Ermenek	TR
+132385	Eruh	TR
+965101	Emory	US
+629774	Elfers	US
+583542	Eichwalde	DE
+965206	East Lake	US
+2151287	Edgewood	US		New Mexico
+498968	Espargos	CV
+1348788	Engaru	JP
+579332	Ewing Township	US
+368958	Eyvan	IR
+49315	Enrile	PH
+855060	Encs	HU
+700818	East District	TW		Hsinchu City
+1515580	East Hill-Meridian	US
+1004241	Essex	US		Vermont
+1814374	Ellijay	US
+662378	Eberndorf	AT
+754784	East Riverdale	US
+534396	Edwards	US
+153195	Eaton	US		Colorado
+1997321	Edmonton	GB
+2421098	Eqbaliyeh	IR
+842925	Edelény	HU
+1515942	Elk Plain	US
+3459309	East Northport	US
+595811	Earley	GB
+1023322	Eğil district	TR
+16957471	Eyyübiye	TR
+24456	El Pas de la Casa	AD
+5399896	Essien Udim	NG
+1277951	East Lyme	US
+664419	Eldorado	US
+2102831	ʻEwa Gentry	US
+755250	East Windsor	US
+710281	Eastern District	TW
+855040	Ercsi	HU
+286510	El Gouna	EG
+1323928	El Bolsón	AR
+1277933	East Whittier	US
+5404600	Etinan	NG
+146671	Erith	GB
+932507	Elkader	US
+1085753	Echelon	US
+26487	Everman	US
+1332224	Ellington	US
+1973893	East Pasadena	US
+3047556	Edgbaston	GB
+508304	Eisenheim	DE
+2111166	Evergreen	US		Colorado
+2423597	Estelle	US
+785669	Eastport	US
+3058634	Esquipulas	GT
+1988320	Evinayong	GQ
+2235532	Earlimart	US
+1325690	Eldorado	AR
+2901008	Eynesil	TR
+2138861	ʻEwa Beach	US
+2312727	Escárcega	MX
+927021	Epping	US
+3459600	Endicott	US
+20246301	El Pueblito	MX		Querétaro
+1569885	Edgerton	US
+2362433	Ewo	CG
+257523	Eugendorf	AT
+1019060	Eyl	SO
+3472806	El Rosario de Soapire	VE
+2625453	Eshtehard	IR
+3459226	East Patchogue	US
+2303096	Eastham	US
+3250383	East Fishkill	US
+1569954	Evansville	US		Wisconsin
+969154	Elsa	US
+406042	Elin Pelin	BG
+586805	Edgemoor	US
+687622	Eggersdorf bei Graz	AT
+2210877	El-Balyana	EG
+1072737	Evesham Township	US
+674721	Eibiswald	AT
+1324217	El Granada	US
+1240765	Egvekinot	RU
+2323099	Easton	US		Connecticut
+1341134	Enem	RU
+2342197	Eccles	GB
+2429659	East Bridgewater	US
+606458	Enskede-Årsta-Vantör city district	SE
+720652	Evaz	IR
+519420	East Massapequa	US
+6044732	Erenler district	TR
+1508714	East Renton Highlands	US
+4119840	El Manaqil	SD
+1018271	Estevan	CA
+959555	Ellendale	US
+1277727	East Alton	US
+181297	Eidson Road	US
+191501	Esperanza	PH		Bicol Region
+1374795	East Highland Park	US
+5668322	El Zawya El Hamraa	EG
+1858643	El Rosario	MX		Sinaloa
+27351176	Enbekshi District	KZ
+986308	East Greenbush	US
+774264	Eenhana	NA
+1868766	Elburn	US
+1376943	Ettrick	US
+3289449	Erwin	US		Tennessee
+2586305	East End	US
+1238323	Esil	KZ
+2736112	Eastwood	GB		United Kingdom
+2796218	El Rio	US
+13041	El Tabo	CL
+753828	Essex	US		Connecticut
+2419893	Ellettsville	US
+1324181	El Fuerte	MX
+940804	Elassona	GR
+484956	Egg Harbor Township	US
+991600	Echuca	AU
+569465	East District	TW		Taichung
+754445	Edgemere	US
+2023721	Etowah	US
+1324653	El Tocuyo	VE
+1277891	East Haddam	US
+1348738	Esashi	JP		Hokkaido Prefecture
+2272663	Eleftherio-Kordelio	GR
+707815	East District	TW		Chiayi City
+1303631	Eiheiji	JP
+2297559	Ebbw Vale	GB
+13040	El Quisco	CL
+746387	El Vigía	VE
+1574188	Elez Han
+6807568	Emmen	NL
+3544425	El Marsa	MA
+7467918	Escuinapa de Hidalgo	MX
+632146	Enying	HU
+483424	East Gwillimbury	CA
+220669	Erdut	HR
+934086	Empalme	MX
+3784748	East Helsinki	FI
+3451866	East Rockaway	US
+947442	Edenbridge	GB
+1019210	East Aurora	US
+1010823	Ezbet El Borg	EG
+651357	Evergreen	US		Montana
+2893477	Elk Grove Township	US
+1525086	El Tablón	CO
+1368165	Esperanza	AR
+2676537	East Porterville	US
+1296393	Eflani	TR
+1019810	Ereymentaw	KZ
+718428	Erhlin Township	TW
+659728	Elliniko	GR
+13037	El Carmen	CL
+1018536	Ekinözü district	TR
+548805	El Hiba	EG
+27769785	Escuintla	MX
+5350647	El Badari	EG
+3462037	Elwood	US		New York
+2022779	East Flat Rock	US
+1797837	Ekeren	BE
+2442676	Eden Isle	US
+1026412	Exeter	US		Rhode Island
+2861937	Eden	US		New York
+5360068	Elgin Township	US
+3476557	East Rochester	US
+16648877	Esil District	KZ
+3461779	East Glenville	US
+1114457	East Norriton Township	US
+2473978	Ede	NL
+510886	Erdőkertes	HU
+3469029	East Islip	US
+3460473	Endwell	US
+2399343	Eldorado at Santa Fe	US
+1134726	East York	US
+5323931	EPZ thana	BD
+1615318	Escamp	NL
+2378028	Embi	KZ
+1367851	Eskipazar	TR
+1010175	Erskine	GB
+130580	Elst	NL
+2051747	Elmwood	US
+3049730	El Aioun Sidi Mellouk	MA
+888756	Eshkanan	IR
+1018515	Elbeyli	TR
+648356	Essex Junction	US
+2218549	Emirgazi district	TR
+1023153	Eceabat	TR
+20134374	Emiliano Zapata	MX		Morelos
+2499096	Eastwood	US
+1026982	El Salvador	CU
+3645531	El-Maragha	EG
+8771466	East Milton	US
+287731	El-Tod	EG
+1503774	East Port Orchard	US
+746681	Egham	GB
+1019259	Elmsford	US
+5600822	El Santa	EG
+3458276	El Cerrito	US		California
+2423398	Eyvanki	IR
+5599705	El Saff	EG
+10273672	Ermelino Matarazzo District	BR
+523618	Edd	ER
+16957420	Ergene	TR
+2604081	Ezpeleta	AR
+3709369	Evans	US		New York
+1016263	Exton	US
+14944797	Esquimalt	CA
+1002076	El Torno	BO
+5850225	Eucalyptus Hills	US
+5816770	Eastmont	US
+2423545	Esfarvarin	IR
+3449095	East Hills	US
+31916107	Elche	ES
+1132153	Enola	US
+2473420	Echt	NL
+3709136	Elma	US
+4063326	El-Kharga Town	EG
+2265847	Elland	GB
+3462105	East Moriches	US
+1525140	Edakalinadu	IN
+3708337	Erwin	US		New York
+3016087	East Windsor Township	US
+5347902	Eggertsville	US
+1073947	East Hanover	US
+1016311	Edenderry	IE
+12242255	El Ayyat	EG
+1210596	Esashi	JP		Hokkaido Prefecture
+3460492	East Farmingdale	US
+119559	Elkhotovo	RU
+107649155	Eidgaon Upazila	BD
+1002615	Emerald	AU		Queensland
+593824	Eagleton Village	US
+5350619	Eku	NG
+1026799	Ellon	GB
+5352187	El Sobrante	US		California
+2446250	East Granby	US
+25248120	Eruwa	NG
+1346418	Epanomi	GR
+2486621	Egremont	GB
+3709827	Esopus	US
+3461394	East Shoreham	US
+5337831	Edgewater	US		Maryland
+985485	Epping	AU		New South Wales
+2533865	Eliot	US
+597906	Earl's Court	GB
+2686389	Elm Grove	US
+3740854	Everton	GB
+4533133	Etrek	TM
+5353808	Elbridge	US
+1025929	Ekazhevo	RU
+3244057	Elverta	US
+50012179	El Salto	MX		Jalisco
+20134678	Encarnación de Díaz	MX
+3708390	Ellicott	US
+5328334	East Falmouth	US
+1219676	Emsworth	GB
+3415001	Elamanchili	IN
+2502180	Ecclesfield	GB
+5385291	Erdington	GB
+5352072	El Salto	MX		Durango
+2987335	East Cowes	GB
+1515111	East Wenatchee Bench	US
+2418571	Eleftheroupoli	GR
+149654	East Finchley	GB
+1339496	Empuriabrava	ES
+5397608	Esenguly	TM
+3469038	East Quogue	US
+1612134	Earl Shilton	GB
+2448265	Espita	MX
+2448212	Ezequiel Montes	MX
+5414890	Euxton	GB
+3052011	Embarcación	AR
+8772897	El Carmen	EC
+1612862	Eckington	GB
+2123282	Eccleshall	GB
+4165159	East Merrimack	US
+2670191	Emiliano Zapata	MX		Tabasco
+225591	Eelde	NL
+130483288	El Tambo	PE
+718369	Erhshui Township	TW
+1355919	Ermera	TL
+994889	El Colorado	AR
+712925	Erlun Township	TW
+2672821	Eldivan	TR
+259477	El Argoub	EH
+5352545	Ela Township	US
+3720891	El Congo	SV
+5328564	East Harwich	US
+3049816	El Consejo	VE
+20219580	El Grullo	MX
+4119426	Eskhar	UA
+1616997	Edlington	GB
+11967272	Elverum	NO
+2615352	El Talar	AR
+4176508	Ermakovskoe	RU
+1144317	Ejutla de Crespo	MX
+5346164	Edwardsville Township	US
+3142975	eighth sector of Marseille	FR
+1324420	El Palmar	ES
+27940770	Esperanza	MX		Sonora
+830484	Enskede-Årsta	SE
+3461765	East Hampton North	US
+5416018	Evanston Township	US
+5364240	Elkhart Township	US
+950200	Elderslie	GB
+1006767	Eynsham	GB
+3477048	East Garden City	US
+3926683	Ezhvinsky District	RU
+5351356	El Guabo	EC
+493025	Edson	CA
+5328574	East Hempfield Township	US
+683126	Ekali	GR
+3393056	Extramurs	ES
+1893542	Exeter Township	US
+1335200	Embrun	CA
+1047734	Ertis	KZ
+3049763	El Callao	VE
+1072743	Edgewater Park Township	US
+3305828	East Dulwich	GB
+1840716	Eye	GB
+994882	Edwinstowe	GB
+967547	Elkhorn	US		Nebraska
+3392791	Eixample	ES		Province of Valencia
+2420882	Eslamiyeh	IR
+4361932	Ekhtiarabad	IR
+1325042	Elban	RU
+5328386	East Franklin	US
+394888	El Refugio, Baja California	MX
+984366	Eastwood	AU
+22893206	Elenga	BD
+14144540	Emin Town	CN
+5326560	Earlwood	AU
+486670	Ebeye Island	MH
+3046528	East Naples	US
+5368392	Ely	GB		Cardiff
+5329134	East Pennsboro Township	US
+106506398	Eastern Goleta Valley	US
+1368694	Essendon	AU
+5377385	Engadine	AU
+27784800	Etzatlán	MX
+3309131	Emersons Green	GB
+3046829	Ebilassokro	CI
+662172	Egglescliffe	GB
+5332285	Eccleston	GB
+1612793	Eaglescliffe	GB
+1523126	Eksara	IN
+5351492	El Koudia El Beida	MA
+4887910	Elawaklia	EG
+5350699	El Afweyn
+3051316	El Kebab	MA
+20238407	Emiliano Zapata	MX		State of Mexico
+24008518	Elda	ES
+27785387	El Oro de Hidalgo	MX
+2437209	Eltham	AU
+4531837	Endirey	RU
+5328475	East Goshen Township	US
+1334377	Elwood	AU
+5328778	East Lampeter Township	US
+974997	Eagle Mountain	US		Texas
+5375990	Endeavour Hills	AU
+20276997	Ébano	MX
+23692958	El Banco	CO
+5383865	Epping	AU		Victoria
+20217935	El Arenal	MX
+20413900	El Ghiate	MA
+5329679	East Whiteland Township	US
+3016077	East Greenwich Township	US
+1259204	Eller	DE
+3709273	Entronque de Herradura	CU
+2779429	El Refugio	SV
+7998192	Etna Township	US
+77321125	El Frutal, Villa Nueva	GT
+27769743	El Bosque	MX
+31916251	Estepona	ES
+1751204	Elizabeth Township	US
+211489	Espoon keskus	FI
+11174572	Echeng Town	CN
+20394261	Ezzhiliga	MA
+2657567	Earls Barton	GB
+5382376	Ephrata Township	US
+3051658	Elorza	VE
+1807493	East Leake	GB
+5392453	Ermilate	MA
+19931	Elstree	GB
+150212	East Barnet	GB
+1360265	Etchojoa	MX
+1910635	Eston	GB
+20281728	Exhacienda Santa Inés	MX
+5325279	Eagle Township	US
+1084983	Erlton-Ellisburg	US
+5347071	Eel Township	US
+5328732	East Kildonan	CA
+5331561	Ebbsfleet Valley	GB
+2342582	Eastwood	GB		England
+24001303	Esplugues de Llobregat	ES
+20242016	El Llano	MX
+20385749	El Gantour	MA
+914443	El Sombrero	VE
+24009297	El Ejido	ES
+1612237	Enderby	GB
+3058383	Espanola	CA
+12184310	El Beddouza	MA
+5328282	East Elmhurst	US
+10758641	Epitacio Huerta	MX
+1072705	Eastampton Township	US
+2347012	Elez Han Municipality	XK
+23987299	Écija	ES
+3059404	Ettrokro	CI
+648218	Enge	CH
+12191863	El Ganzra	MA
+1610804	East Preston	GB
+14127043	Elishqu Town	CN
+3720968	El Paraíso	SV
+2001259	East Perrine	US
+5327830	East Bay Township	US
+3846844	El Carmen	MX
+1019312	Eygelshoven	NL
+581142	el-Bahnasa	EG
+124037	Eden Park	GB
+1612831	Easington Colliery	GB
+3049722	El Ayoun	TN
+12194327	el-Nazla	EG
+31576423	El Viejo	NI
+11072980	Enle Town	CN
+5347748	Egelston Township	US
+1520611	Eaton Socon	GB
+49349466	East Setauket	US
+5338773	Edlapadu	IN
+5330958	Easttown Township	US
+5375920	Endabash	TZ
+1748301	Earlestown	GB
+4531373	El Campanario y Oradel	MX
+5328154	East Cocalico Township	US
+5360139	Elhayi	IR
+20421098	Esbiaat	MA
+5327899	East Bradford Township	US
+1325224	Elberfeld-West	DE
+11051400	Ekou Town	CN
+20385454	El Aamria	MA
+20207060	Empalme Escobedo	MX
+1610789	Englefield Green	GB
+603986	Emmett Charter Township	US
+61260695	Exhacienda Santa Rosa	MX
+4532481	Erken-Shakhar	RU
+2879445	East Brandywine Township	US
+20404751	El Marbouh	MA
+5352068	El Salahaia El Gadeda	EG
+2672413	El Manantial	AR
+2840240	East Earl Township	US
+5332226	Eccleshill	GB
+20238431	Ex Rancho San Dimas	MX
+3055936	Er Rteb	MA
+5351260	El Faid	MA
+146408	East Wickham	GB
+3720981	El Porvenir	SV
+5392481	Ermington	AU
+3059226	Etelä-Haaga	FI
+5848300	Escuque	VE
+5329065	East Nottingham Township	US
+24906054	Ellamanda	IN
+2165074	Elm Park	GB
+10880493	Erli Town	CN
+2412778	El Roble	CR
+3891411	El Higo	MX
+19788424	Emanzhelinskoe urban settlement	RU
+12184780	el-Bayahu	EG
+61242805	El Capulín	MX
+20226880	Estación Manuel	MX
+5338966	Edmondson Park	AU
+5328242	East Donegal Township	US
+10887166	Egerchi Town	CN
+5377308	Enfield Lock	GB
+3717803	Eastham	GB
+5332366	Echeandía	EC
+5329137	East Perth	AU
+20140670	Ecatzingo de Hidalgo	MX
+136063493	El Jaral	MX
+5327775	East Bakersfield	US
+5329151	East Pikeland Township	US
+61233993	Ejido Tequisistlán	MX
+5397756	Esh	GB
+20384841	El Hammam	MA
+23991945	El Vendrell	ES
+2900716	Erskineville	AU
+20280977	El Sauzal de Rodríguez	MX
+20419409	Eddachra	MA
+5347870	Eggbuckland	GB
+20134233	Emiliano Zapata	MX		Hidalgo
+5821891	El Espinal	MX
+3059406	Etuéboué	CI
+20265947	El Tejar	MX
+56612915	Evington	GB
+5832423	Encontrados	VE
+4531402	El Triunfo	MX
+20384439	El Gouraani	MA
+5365097	Ellenbrook	AU
+12104115	Eski Yakkabog‘	UZ
+5328330	East Fallowfield Township	US
+11052111	Eman Town	CN
+3057422	Erp	NL
+1333074	Elmschenhagen	DE
+3050250	El Socorro	VE
+20239391	El Mirador	MX
+5329624	East Vincent Township	US
+121309739	Erattayar	IN
+19836848	Ekazhevo rural settlement	RU
+3717828	Eaton	AU
+5325228	Eagle River	US
+5328941	East Marlborough Township	US
+5417412	Everton Park	AU
+20280003	El Niño	MX
+2266985	Essington	GB
+5328922	East Maitland	AU
+3050154	El Palmar	VE
+2244887	Eastfield	GB
+5326128	Earl Township	US
+20238228	El Pino	MX
+5823453	El Súchil	MX
+1579107	El Sauzalito	AR
+5328182	East Coventry Township	US
+5377306	Enfield Highway	GB
+14218406	el-Qala	EG
+5330820	Easton	GB
+20237650	El Colomo	MX
+20247543	Emiliano Zapata	MX		Baja California
+5331377	Eaton Township	US
+1894794	East Rockhill Township	US
+1867842	Exhall	GB
+12056834	Earlsdon	GB
+5820813	El Algar	ES
+15691218	Eti Koppaka	IN
+24001286	Esparreguera	ES
+11051453	Eshan Town	CN
+6162154	Estación Chontalpa	MX
+61248097	El Dorado Huehuetoca	MX
+1648699	El Chañar	AR
+5367746	Elsternwick	AU
+24009570	El Masnou	ES
+3717659	East Fremantle	AU
+5336609	Eddir	MA
+5328837	East Lincoln Township	US
+20277797	El Cerrillo Vista Hermosa	MX
+5328633	East Huntingdon Township	US
+5351723	El Orjane	MA
+14129819	Eshme Town	CN
+1009541	Estherville Township	US
+5350973	El Centenario	MX
+5347510	Efford	GB
+2918794	Elizabeth Bay	AU
+20228584	Esqueda	MX
+5821001	El Bercial	ES
+5328632	East Hunsbury	GB
+1610396	Egham Hythe	GB
+3115718	El Grau de Gandia	ES
+3050074	El Menzeh	MA
+10880185	Ergong Town	CN
+20258900	El Diez	MX
+3437562	Emu Plains	AU
+20246330	El Sauz	MX
+5328931	East Manchester Township	US
+5392456	Ermila	MA
+10880148	Ertang Town, Weining	CN
+1610452	Earlswood	GB
+5367827	Elton	GB
+14275004	Ejia Town	CN
+10880102	Ertai Town	CN
+20222798	El Castillo	MX
+947802	East Union Township	US
+61289521	El Refugio	MX		Querétaro
+3046868	Ebounou	CI
+5821456	El Coacoyul	MX
+5364334	Elkins Park	US
+10757873	East St. Louis Township	US
+20388858	Ezzaouite	MA
+20386361	Errouha	MA
+3894879	Edissiya	RU
+5367801	Eltham North	AU
+5378987	Enjil	MA
+20298189	Ejido Cahuacán	MX
+61297902	El Naranjo	MX
+5353990	Elderslie	AU
+5398227	Eslamabad	IR
+5330972	Eastville	GB
+20248604	Ejido Benito Juárez	MX
+16966952	El Gouzate	MA
+5329604	East Victoria Park	AU
+20278190	El Cóporo	MX
+12184451	El Bsabsa	MA
+5327983	East Caln Township	US
+27825334	El Saucillo	MX
+10880091	Ershilidian	CN
+5327968	East Buffalo Township	US
+5337013	Edensor Park	AU
+2429446	East Albury	AU
+5377280	Enfield	AU
+5366792	Elmira	CA
+5327978	East Calder	GB
+5367927	Elurupadu	IN
+49927555	El Parral	MX
+20416059	Es-Sfalat	MA
+5353669	Elba Township	US
+5820892	El Astillero	ES
+20135088	Entronque	MX
+5672060	El Dividive	VE
+19017191	El Ángel	EC
+5328396	East Fulton Township	US
+11072991	Enhe Town	CN
+19934508	Erkhirik	RU
+20004026	El Refugio	MX		Jalisco
+11186060	Eidsvoll	NO
+5328548	East Hanover Township	US
+10880449	Erlang	CN
+3732457	Eroi	IT
+12416666	Edurumondi	IN
+5338774	Edlapalle	IN
+5351619	El Mollar	AR
+24015557	El Viso del Alcor	ES
+5338982	Edmonton	AU
+5370390	Emerald	AU		Victoria
+2881292	East Ballina	AU
+5330718	Eastlakes	AU
+12184731	El Bibane	MA
+28234687	El Rosario	MX		Oaxaca
+5348998	Eight Mile Plains	AU
+20237894	Ejido Santa María Tianguistenco	MX
+20295609	Ejido Isla Mujeres	MX
+5373439	Emmer Green	GB
+10880400	Erjie Town	CN
+20255636	El Rincón Citlaltépetl	MX
+985145	Ejido de Treinta y Tres	UY
+5353454	Elanora	AU
+5328936	East Marion Precinct	US
+3401129	Ewloe	GB
+10880043	Erliugong Town	CN
+3734793	Europa	IT
+24019979	Ejea de los Caballeros	ES
+20134432	Emiliano Zapata	MX		Nuevo León
+4531766	Engel-Yurt	RU
+5338704	Edithvale	AU
+4532712	Escalerillas	MX
+5337773	Edgeley	GB
+20239487	El Salitre	MX		Querétaro
+20225370	Estación Santa Engracia	MX
+22908175	Enyellé	CG
+61296705	Esperanza	MX		Puebla
+5351532	El Maader El Kabir	MA
+1323899	El Baúl	VE
+5325321	Eagleby	AU
+5330812	Eastney	GB
+20273976	Emilio Carranza	MX
+11073003	Encha Town	CN
+20253066	El Pedregal de Guadalupe Hidalgo	MX
+19891421	Emani	IN
+10880487	Erli Town, Xishui	CN
+5406748	Eudora Township	US
+61248103	Exhacienda de Xalpa	MX
+5366928	Elmton	GB
+5327994	East Cannington	AU
+60444558	Enayetpur	IN
+60739742	Egara	IN
+607820	East Eldorado Township	US
+4170062	Eznav	IR
+24014371	Estepa	ES
+5402856	Ethamukkala	IN
+25280939	El Milagro	HN
+21054015	El Rama	NI
+73359730	Erzhong Village	TW
+4176631	Ermolinskoye Urban Settlement	RU
+118399245	El Eneal	VE
+5389242	Erina	AU
+61259739	El Pueblito	MX		Veracruz
+5341323	Edulabad	IN
+56349245	Ebie	JP
+61235085	Ejido Coyotepec	MX
+20238307	El Salitre	MX		State of Mexico
+61249274	Emiliano Zapata	MX		State of Mexico
+1323834	El Amparo	VE
+518754	Epsom	AU
+5327688	East Allen Township	US
+12991663	Edara	IN
+24943996	Epuru	IN
+5364195	Elkathurthy	IN
+8777488	Es Coll d'en Rabassa	ES
+3049796	El Chaparro	VE
+12415926	Edupugallu	IN
+60816864	Eruar	IN
+5351246	El Espinillo	AR
+5856805	East Republic Township	US
+5376121	Endibir	ET
+964729	El Pao	VE
+4533373	Eshanguzar	UZ
+60437864	Edrakpur	IN
+3050187	El Pilar	VE
+3055088	Enticho	ET
+5553995	El Parador de las Hortichuelas	ES
+110671293	El Campillo del Moro	ES
+140901868	El Furrial	VE
+61244818	Ejido de San Francisco Chimalpa	MX
+5353341	Elakurichi	IN
+10880184	Ergong Town, Jimushar	CN
+5329547	East Toowoomba	AU
+61246377	Ejido de la Y	MX
+61258728	El Naranjito	MX
+9038540	East Finley Township	US
+5325294	Eagle Vale	AU
+5341409	Edwalton	GB
+5678160	Emamzadeh Abdollah	IR
+60616236	Eojnagar	IN
+516923	Evatt	AU
+11037333	Erlintu Town	CN
+5358602	Eleebana	AU
+113972517	El Tejero	VE
+126540816	Entitat Oest d'Abrera	ES
+5639815	El Pangui	EC
+61296852	El Zacatón	MX
+24012787	El Álamo	ES
+14213384	el-Kufur	EG
+61259255	El Porvenir	MX
+5404976	Ettalong Beach	AU
+5359454	Elermore Vale	AU
+5843882	Estación Naranjo	MX
+5820826	El Alto	PE
+3050199	El Playón	VE
+31986090	Eichenau	DE
+20966341	Ettelbruck	LU
+6028426	Edwards Township	US
+10880459	Erlangba Town	CN
+5400901	Estella	AU
+5331410	Eatons Hill	AU
+12415878	E. Thandrapadu	IN
+3734597	Eur	IT
+61243537	El Vado	MX
+24014372	Espartinas	ES
+48886443	El Escorial	ES
+61299248	Estación Bamoa	MX
+5821876	El Esparragal	ES		Region of Murcia
+19716004	Enkuru	IN
+15691272	Elchur	IN
+5329483	East Tamworth	AU
+15691021	Erraballe	IN
+65064770	Erashal	IN
+21893480	Encounter Bay	AU
+106900217	East Kapolei	US
+5821873	El Esparragal	ES		Region of Murcia
+61272984	El Cedro	MX
+5336598	Eddington	GB
+15691220	Etukuru	IN
+15690948	Enamadala	IN
+5823041	El Raal	ES
+5325327	Eaglehawk	AU
+5417404	Everton Hills	AU
+15690921	Edupuram	IN
+5395851	Erskine Park	AU
+61940987	Erwang Village	TW
+31576409	El Sauce	NI
+118955474	El Rosario	MX		State of Mexico
+64493124	Erqiao Village	TW
+5337932	Edgeworth	AU
+5822997	El Puntal	ES
+25283295	El Pino	HN
+24017142	El Puig de Santa Maria	ES
+12991658	Edarapalle	IN
+21812831	el Poblenou	ES
+12416661	Emboy	IN
+12416668	Edula Mustur	IN
+120173627	El Cuervo de Sevilla	ES
+60437385	Eroali	IN
+5379357	Enoggera	AU
+24045698	El Manteco	VE
+24017525	Esquivias	ES
+138308274	Estaka	PH
+12992141	Erraguntapalle	IN
+21053638	El Ayote	NI
+73356049	Erhe Village	TW
+18400319	Elbrus rural settlement	RU
+5327944	East Brisbane	AU
+25280934	El Marañón	HN
+89425316	El Palqui	CL
+26260834	Eberhard-Wildermuth projects	DE
+5337009	Edens Landing	AU
+141337779	El Calvario	NI
+109954564	Els Monjos	ES
+60815596	Ehiapur	IN
+60443139	Elangi	IN
+12992070	Edatam	IN
+23978074	Es Castell	ES
+31995220	Emmering	DE
+4532494	Erken-Shakharskoye rural settlement	RU
+12992330	Eletipalem	IN
+126519750	el Pla	ES
+12991672	Epuru Bit-I-A	IN
+5362693	Elizabeth Downs	AU
+60624468	Erenda	IN
+31545653	El Jícaro	NI
+141353461	El Coyolar	NI
+137660243	Esquipulas	NI
+64496151	Erjia Village	TW
+120172083	El Espinar	ES

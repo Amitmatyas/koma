@@ -1,0 +1,398 @@
+649	Москва	RU	Moscow		златоглавая
+1435	Загреб	HR	Zagreb
+35493	Алма-Ата	KZ	Almaty		заилииское
+34713	Зальцбург	AT	Salzburg
+13666	Мессина	IT	Messina		занкла
+157835	Запорожье	UA	Zaporizhzhia
+793	Зволле	NL	Zwolle
+3370	Задар	HR	Zadar
+3370	Задар	HR	Zadar		зара
+158292	Кропивницкий	UA	Kropyvnytskyi		зиновьевск
+2942	Золинген	DE	Solingen
+3167	Зиген	DE	Siegen
+68136	Сьон	CH	Sion		зиттен
+140561	Захедан	IR	Zahedan
+104720	Зелёна-Гура	PL	Zielona Góra
+3200	Зальцгиттер	DE	Salzgitter
+165413	Байконур	KZ	Baikonur		звездоград
+103892	Забже	PL	Zabrze
+26432	Зутермер	NL	Zoetermeer
+2222874	Занзибар	TZ	Zanzibar City
+146699	Зенджан	IR	Zanjan
+68965	Золотурн	CH	Solothurn
+171018	Злин	CZ	Zlín
+1629	Замбоанга	PH	Zamboanga
+145972	Замосць	PL	Zamość
+184046	Зеница	BA	Zenica
+60037	Залаэгерсег	HU	Zalaegerszeg
+187895	Зонгулдак	TR	Zonguldak
+144786	Закопане	PL	Zakopane
+140087	Златоуст	RU	Zlatoust
+14891	Зуль	DE	Suhl
+147975	Зариа	NG	Zaria
+4019	Зиндельфинген	DE	Sindelfingen
+144880	Закинф	GR	Zakynthos
+185336	Зугдиди	GE	Zugdidi
+14950	Зинсхайм	DE	Sinsheim
+109535	Зютфен	NL	Zutphen
+11874	Зволен	SK	Zvolen
+198399	Зихрон-Яаков		Zichron Yaakov
+26569	Захла	LB	Zahlé
+201125	Зренянин	RS	Zrenjanin
+6149	Зост	DE	Soest
+204365	Зиндер	NE	Zinder
+14912	Зарлуи	DE	Saarlouis
+104407	Згеж	PL	Zgierz
+214956	Зноймо	CZ	Znojmo
+136834	Звенигород	RU	Zvenigorod
+219117	Зомба	MW	Zomba
+139743	Зеленодольск	RU	Zelenodolsk
+138986	Забид	YE	Zabid
+14870	Зигбург	DE	Siegburg
+63964	Зарнен	CH	Sarnen
+82858	Зигмаринген	DE	Sigmaringen
+202776	Зигиншор	SN	Ziguinchor
+155984	Зальфельд	DE	Saalfeld
+491754	Зенфтенберг	DE	Senftenberg
+145292	Залэу	RO	Zalău
+167800	Заху	IQ	Zakho
+486985	Зальцведель	DE	Salzwedel
+231167	Зувара	LY	Zuwara
+6979	Зинген	DE	Singen
+183228	Зальфельден-ам-Штайнернен-Мер	AT	Saalfelden am Steinernen Meer
+184454	Зеволде	NL	Zeewolde
+502434	Зангерхаузен	DE	Sangerhausen
+517407	Зондерсхаузен	DE	Sondershausen
+136576	Заинск	RU	Zäy
+148827	Заверце	PL	Zawiercie
+149024	Звягель		Zviahel
+147929	Згожелец	PL	Zgorzelec
+211260	Зандам	NL	Zaandam
+623594	Золочев	UA	Zolochiv	Львовская область
+499278	Зоннеберг	DE	Sonneberg
+494631	Засниц	DE	Sassnitz
+139024	Заболь	IR	Zabol
+189419	Земун	RS	Zemun	Белград
+244692	Звейндрехт	NL	Zwijndrecht
+169237	Здуньская-Воля	PL	Zduńska Wola
+5584	Зеленоградск	RU	Zelenogradsk
+516529	Зелигенштадт	DE	Seligenstadt
+59704	Зеленогорск	RU	Zelenogorsk	Красноярский край
+504754	Зольтау	DE	Soltau
+162845	Зонтхофен	DE	Sonthofen
+136715	Заречный	RU	Zarechny	Пензенская область
+1915576	Зиния	US	Xenia
+146811	Зейнсвилл	US	Zanesville
+5408	Запрешич	HR	Zaprešić
+6015	Зундерн	DE	Sundern
+136692	Зарайск	RU	Zaraysk
+530794	Зёммерда	DE	Sömmerda
+207259	Злитен	LY	Zliten
+141290	Знаменск	RU	Znamensk	Астраханская область
+503633	Зульцбах-Розенберг	DE	Sulzbach-Rosenberg
+139867	Зея	RU	Zeya
+10935	Зельм	DE	Selm
+136792	Заринск	RU	Zarinsk
+1532373	Залтбоммел	NL	Zaltbommel
+734315	Зестафони	GE	Zestaponi
+136471	Заводоуковск	RU	Zavodoukovsk
+279028	Зиммеринг	AT	Simmering
+139840	Зерноград	RU	Zernograd
+2920220	Земер		Zemer
+219769	Золотоноша	UA	Zolotonosha
+231517	Зворник	BA	Zvornik
+140012	Зима	RU	Zima
+183515	Зальцкоттен	DE	Salzkotten
+203018	Зиле	TR	Zile
+49812	Зельб	DE	Selb
+502627	Зенден	DE	Senden
+2658228	Зарзир		Zarzir
+503751	Зике	DE	Syke
+16052	Зельце	DE	Seelze
+136585	Закаменск	RU	Zakamensk
+147548	Загатала	AZ	Zagatala
+204391	Зинджибар	YE	Zinjibar
+136528	Заволжье	RU	Zavolzhye
+592145	Знаменка	UA	Znamianka
+39518	Заббар	MT	Żabbar
+136813	Звенигово	RU	Zvenigovo
+548989	Зинциг	DE	Sinzig
+147697	Зарафшан	UZ	Zarafshon
+139794	Зеленокумск	RU	Zelenokumsk
+253236	Зимбах-на-Инне	DE	Simbach am Inn
+625095	Зенде	DE	Sehnde
+136669	Заполярный	RU	Zapolyarny
+249166	Злотув	PL	Złotów
+61920	Заксенхайм	DE	Sachsenheim
+145719	Замбрув	PL	Zambrów
+136629	Заозёрск	RU	Zaozyorsk
+136758	Заречный	RU	Zarechny	Свердловская область
+136490	Заволжск	RU	Zavolzhsk
+10026	Звартеватерланд	NL	Zwartewaterland
+226941	Зоттегем	BE	Zottegem
+566156	Зольмс	DE	Solms
+275636	Зиммерн	DE	Simmern/Hunsrück
+540934	Зезен	DE	Seesen
+46850	Зеленогорск	RU	Zelenogorsk	Санкт-Петербург
+889579	Златополь	UA	Zlatopil
+161899	Злоторыя	PL	Złotoryja
+2740	Зенденхорст	DE	Sendenhorst
+83167	Зульц-на-Неккаре	DE	Sulz am Neckar
+205332	Зайон	US	Zion
+219836	Звенигородка	UA	Zvenyhorodka
+558620	Зарштедт	DE	Sarstedt
+248999	Зомбки	PL	Ząbki
+6483	Зебниц	DE	Sebnitz
+7123	Зурзее	CH	Sursee
+246693	Зомбковице-Слёнске	PL	Ząbkowice Śląskie
+1106097	Змиёв	UA	Zmiiv
+136848	Зверево	RU	Zverevo
+248959	Зэрнешти	RO	Zărnești
+200917	Заславль	BY	Zaslaŭje
+587069	Зелов	DE	Seelow
+2794	Зассенберг	DE	Sassenberg
+80849	Зюссен	DE	Süßen
+136551	Задонск	RU	Zadonsk
+475802	Зарандж	AF	Zaranj
+203929	Зимнича	RO	Zimnicea
+582033	Золотое	UA	Zolote
+141342	Зубцов	RU	Zubtsov
+140117	Злынка	RU	Zlynka
+616258	Зульцбах	DE	Sulzbach
+15930	Загорье-об-Сави	SI	Zagorje ob Savi
+669778	Зугрэс		Zuhres
+44392	Зейтун	MT	Żejtun
+136456	Завитинск	RU	Zavitinsk
+44417	Зуррик	MT	Żurrieq
+2670140	Западный Йоркшир	GB	West Yorkshire Built-up Area
+917690	Зуунмод	MN	Zuunmod
+3240452	Закари	US	Zachary
+141373	Зуевка	RU	Zuyevka
+971153	Зайонсвилл	US	Zionsville
+141260	Змеиногорск	RU	Zmeinogorsk
+136656	Западная Двина	RU	Zapadnaya Dvina
+335565	Звёздный городок	RU	Zvyozdny Gorodok
+218259	Зутервауде	NL	Zoeterwoude
+572667	Зеслах	DE	Seßlach
+72373	Заозёрный	RU	Zaozyorny
+266915	Зигсдорф	DE	Siegsdorf
+218375	Зографу	GR	Zografou
+268485	Зулинген	DE	Sulingen
+280588	Зеекирхен-ам-Валлерзее	AT	Seekirchen am Wallersee
+213183	Залещики	UA	Zalishchyky
+505849	Зульцбург	DE	Sulzburg
+120357	Зульцбах-на-Майне	DE	Sulzbach am Main
+2392142	Зифта	EG	Zefta
+147750	Зарасай	LT	Zarasai
+60090	Зельбиц	DE	Selbitz
+8063414	Заатари	JO	Zaatari refugee camp
+44573	Зеббудж	MT	Żebbuġ
+640713	Зеленодольск	UA	Zelenodolsk
+148928	Зборов	UA	Zboriv
+199017	Зелёнка	PL	Zielonka
+1962272	Зитакуаро	MX	Zitácuaro
+513395	Зехаузен	DE	Seehausen
+2176973	Зугдидский муниципалитет	GE	Zugdidi Municipality
+147736	Зеренд	IR	Zarand
+269547	Зеньков	UA	Zinkiv
+147630	Зара	TR	Zara
+165195	Зайфхеннерсдорф	DE	Seifhennersdorf
+149035	Заставна	UA	Zastavna
+765759	Зерриншехр	IR	Zarrin Shahr
+246634	Забржег	CZ	Zábřeh
+1633740	Зимогорье	UA	Zymohiria
+555604	Зальцхеммендорф	DE	Salzhemmendorf
+660576	Зеебоден	AT	Seeboden am Millstätter See
+549971	Зонтра	DE	Sontra
+2885796	Зандерсдорф-Брена	DE	Sandersdorf-Brehna
+2227857	Зиммерман	US	Zimmerman
+1924219	Замброта	US	Zumbrota
+544969	Зонневальде	DE	Sonnewalde
+16632172	Западный Эннеди	TD	Ennedi-Ouest
+81076	Зирикзе	NL	Zierikzee
+61102	Зинтан	LY	Zintan
+249049	Злоценец	PL	Złocieniec
+139018	Забок	HR	Zabok
+207100	Зембице	PL	Ziębice
+2626861	Западное Дегунино	RU	Zapadnoye Degunino District
+65195	Зур	CH	Suhr
+662097	Зоринск	UA	Zorynsk
+511929	Зоммерхаузен	DE	Sommerhausen
+862107	Замоскворечье	RU	Zamoskvorechye District
+15229190	Занджира	BD	Zajira Upazila
+269438	Заводское	UA	Zavodske
+2464187	Зестафонский муниципалитет	GE	Zestaponi Municipality
+676241	Зигхартскирхен	AT	Sieghartskirchen
+205607	Зирц	HU	Zirc
+189273	Зелюв	PL	Zelów
+71151	Зайда	DE	Sayda
+4024698	Зона 9	IT	Municipio 9
+994239	Завидовичи	BA	Zavidovići
+1963114	Зябликово	RU	Zyablikovo District
+227072	Зуэрат	MR	Zouérat
+2008454	Зюзино	RU	Zyuzino District
+396550	Златор	HR	Zlatar
+1002944	Здзешовице	PL	Zdzieszowice
+50856	Зеланд	DE	Seeland
+166009	Зирнинг	AT	Sierning
+207196	Златна	RO	Zlatna
+379030	Заласентгрот	HU	Zalaszentgrót
+967558	Запата	US	Zapata
+4118131	Залингей	SD	Zalingei
+24690	Забайкальск	RU	Zabaykalsk
+2043177	Заводской район	BY	Zavodski District
+231399	Звишаване	ZW	Zvishavane
+69393	Зеннвальд	CH	Sennwald
+1790862	Златоград	BG	Zlatograd
+888646	Зеркан	IR	Zarqan
+168905	Збоншинь	PL	Zbąszyń
+1881641	Зайсан	KZ	Zaysan
+876227	Зеевальхен-ам-Аттерзее	AT	Seewalchen am Attersee
+2647784	Зона 7	IT	Municipio 7
+1897640	Зволень	PL	Zwoleń
+219827	Зомергем	BE	Zomergem
+4024693	Зона 4	IT	Municipio 4
+2493917	Зона 2	IT	Municipio 2
+291211	Золленау	AT	Sollenau
+1840466	Зиленд	US	Zeeland
+4024691	Зона 3	IT	Municipio 3
+747796	Зардаб	AZ	Zardab
+4024696	Зона 8	IT	Municipio 8
+167731	Завадзке	PL	Zawadzkie
+227614	Зубржи	CZ	Zubří
+76960	Зевенберген	NL	Zevenbergen
+4024695	Зона 6	IT	Municipio 6
+2268181	Зеленчукская	RU	Zelenchukskaya
+2648246	Зона 5	IT	Municipio 5
+1865961	Зеферхиллс-Уэст	US	Zephyrhills West
+2241166	Зуни-Пуэбло	US	Zuni Pueblo
+69612	Зефелен	CH	Sevelen
+1946049	Загуж	PL	Zagórz
+224635	Зендлинг-Вестпарк	DE	Sendling-Westpark
+2084833	Замын-Уудэ	MN	Zamyn-Üüd
+4184110	Заельцовский район	RU	Zayeltsovsky City District
+23090991	Зуэнула	CI	Zuénoula
+139595	Захаро	GR	Zacharo
+4187834	Засвияжский район	RU	Zasviyazhsky District, Ulyanovsk
+4183259	Заволжский район	RU	Zavolzhsky District, Ulyanovsk	Ульяновская область
+3296894	Зафаробод	TJ	Zafarobod
+227017	Зуан-Уньен	CI	Zouan-Hounien
+4186573	Западный округ	RU	Zapadniy okrug
+1028289	Зуунэхараа	MN	Züünkharaa
+16652734	Заводской район	RU	Zavodskoy District
+891867	Заамин	UZ	Zaamin
+2618952	Зельва	BY	Zeĺva
+2007480	Зираб	IR	Zirab
+1149071	Знаменское	RU	Znamenskoye, Chechen Republic	Чечня
+1020492	Зубова Поляна	RU	Zubova Polyana
+4183260	Заволжский район	RU	Zavolzhskiy District	Тверская область
+587738	Заболи	IR	Mehrestan
+167783	Завоя	PL	Zawoja
+2628600	Зеленоборский	RU	Zelenoborsky
+909067	Залари	RU	Zalari
+4183182	Заводский район	RU	Zavodsky District
+2423427	Захак	IR	Zehak
+2511110	Завьялово	RU	Zavyalovo	Алтайский край
+228666	Зёйдларен	NL	Zuidlaren
+3499406	Забеглице	CZ	Záběhlice
+4183258	Заволжский район	RU	Zavolzhsky City District, Yaroslavl	Ярославская область
+1779185	Знаменск	RU	Znamensk	Калининградская область
+1863045	Земетчино	RU	Zemetchino
+3187639	Зандерсдорф	DE	Sandersdorf
+1000856	Зимовники	RU	Zimovniki
+1020017	ЗАТО Горный	RU	Gorny
+2636133	Золакар	AM	Zolakar
+145470	Замбези	ZM	Zambezi
+1025983	Заводской	RU	Zavodskoy, Republic of North Ossetia-Alania
+2614183	Зеваре	IR	Zavareh
+2010577	Золочев	UA	Zolochiv, Kharkiv Oblast	Харьковская область
+2616762	Захедшехр	IR	Zahedshahr
+4186206	Заневское городское поселение	RU	Zanevskoye urban settlement
+2586396	Зуар	TD	Zouar
+1409442	Залукокоаже	RU	Zalukokoazhe
+377431	Завийе	IR	Zaviyeh
+1988802	Зимняя Вода	UA	Zymna Voda
+1616224	Зелхем	NL	Zelhem
+4192310	Зиря	AZ	Zirə
+2222274	Зовуни	AM	Zovuni
+3143543	Заречное	UA	Zarichne
+138977	Забежув	PL	Zabierzów
+2652127	Захарьевка	UA	Zakharivka
+2562216	Зуя		Zuya
+84572977	Збраслав	CZ	Zbraslav
+2754055	Зёйдволде	NL	Zuidwolde
+1001865	Запрудня	RU	Zaprudnya
+629448	Заветы Ильича	RU	Zavety Ilyicha
+2474296	Заокский	RU	Zaoksky
+3889732	Заозёрное		Zaozerne
+80830	Зибашехр	IR	Zibashahr
+4185212	Залесово	RU	Zalesovo
+80828	Заянде-Руд	IR	Zayandeh Rud
+2422793	Зиаабад	IR	Ziaabad
+988815	Знаменка	RU	Znamenka	Орловская область
+3623612	Зауральский	RU	Zauralsky
+2273055	Зелёнки	PL	Zielonki, Lesser Poland Voivodeship
+4846469	Зардаби	AZ	Zərdabi
+675946	Зеленовка	UA	Zelenivka
+2629412	Зерринруд	IR	Zarrin Rud
+4189600	Звериноголовское	RU	Zverinogolovskoye
+4184166	Заиграево	RU	Zaigrayevo
+2026647	Зилаир	RU	Zilair
+2420214	Зейдабад	IR	Zeydabad
+2500688	Зубин-Поток		Zubin Potok Municipality
+27575641	Зенковский район	RU	Zenkovsky District
+169521	Зебжидовице	PL	Zebrzydowice
+4189131	Заюково	RU	Zayukovo
+4194435	Зубово	RU	Zubovo
+6410528	Зайнабобод	TJ	Zainabobod
+4023883	Заречье	RU	Zarechye
+2351813	Зазеран	IR	Zazeran
+4024608	Знаменка	RU	Znamenka, Znamensky District, Tambov Oblast	Тамбовская область
+110961720	замок Кагосима	JP	Castle town of Kagoshima
+4192775	Знаменка Вторая	UA	Znamyanka Druga
+4193644	Золотухино	RU	Zolotukhino
+4189828	Звёздный	RU	Zvyozdny
+4023650	Загорянский	RU	Zagoryansky
+2381488	Зюдштат-Бульт	DE	Südstadt-Bult
+18777684	Засечное	RU	Zasechnoe
+3024221	Знаменское	RU	Znamenskoye	Омская область
+4120382	Заветное	RU	Zavetnoye
+4119461	Злынка	UA	Zlinka
+4194911	Зырянское	RU	Zyryanskoye
+4026832	Зых	AZ	Zığ
+4023885	Зерган-э-Керане	IR	Zargan-e Karaneh
+84593853	Зличин	CZ	Zličín
+5013586	Заям-Джирдахан	AZ	Zəyəm Cırdaxan
+4189998	Здолбица	UA	Zdovbitsia
+4188355	Затеречный	RU	Zaterechny
+4189307	Званное	RU	Zvannoye
+4187199	Зареченск	RU	Zarechensk
+4187761	Заря	UA	Zoria
+4184611	Закан-Юрт	RU	Zakan-Yurt
+2322523	Зентпетер	AT	Sentpeter
+4024098	Зеленоградский	RU	Zelenogradsky
+2025858	Заветный	RU	Zavetnyy
+4119174	Зашеек	RU	Zasheyek, Murmansk Oblast
+7271631	Займище	RU	Zaymishche
+16369284	Загэс	GE	Zahesi
+4186184	Зандак	RU	Zandak
+24728407	Зудилово	RU	Zudilovo
+4120132	Змейская	RU	Zmeyskaya
+5837933	Заг-Мерз	IR	Zaghmarz
+4193745	Зольская	RU	Zolskaya
+4190450	Зеленчукское сельское поселение	RU	Zelenchukskoye rural settlement
+4194504	Зубутли-Миатли	RU	Zubutli-Miatli
+4195019	Зязиков-Юрт	RU	Zyazikov-Yurt
+23896186	Зареченский сельсовет	RU	Zarech
+14629335	Зидды	TJ	Ziddi
+16653317	Заречный	KZ	Zarechnyi
+4182751	Заброды	RU	Zabrody
+4194860	Зыково	RU	Zykovo
+13662682	Заворонежское	RU	Zavoronezhskoe
+24685108	Завальное	RU	Zaval'noye
+19837838	Заворонежский сельсовет	RU	Zavoronezhskiy rural settlement
+4186320	Заозерье	RU	Zaozerye
+16016757	Заярск	RU	Zayarsk
+12241871	Залим	SA	Zalim
+4184700	Заклинское сельское поселение	RU	Zaklinskoye rural settlement
+131694015	Зауия-Дебаг	DZ	Zaouiet Debbagh

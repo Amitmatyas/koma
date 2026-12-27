@@ -1,0 +1,368 @@
+1435	زغرب	HR	Zagreb
+72	زيورخ	CH	Zurich
+34713	سالزبورغ	AT	Salzburg		زالتسبورج
+34713	سالزبورغ	AT	Salzburg		زالتسبورغ
+1724	ساربروكن	DE	Saarbrücken		زاربروكن
+157835	زاباروجيا	UA	Zaporizhzhia
+157835	زاباروجيا	UA	Zaporizhzhia		زابوريزيا
+157835	زاباروجيا	UA	Zaporizhzhia		زابوروزي
+157835	زاباروجيا	UA	Zaporizhzhia		زابوريزهزهيا زابوريزكا
+81581	سيجد	HU	Szeged		زيجيد
+156713	جيتومير	UA	Zhytomyr		زهيتومير زهيتوميرسكا
+793	زفوله	NL	Zwolle
+3370	زادار	HR	Zadar
+2942	زولينغن	DE	Solingen	شمال الراين-وستفاليا
+59095	زوهاي	CN	Zhuhai
+3167	زيغن	DE	Siegen
+42007	زومباثلي	HU	Szombathely
+59223	زونغشان	CN	Zhongshan
+140561	زاهدان	IR	Zahedan
+170415	زغرة العتيقة	BG	Stara Zagora
+25797	جيلينا	SK	Žilina		زيلينا
+3200	زالتسغيتر	DE	Salzgitter
+59144	زانجيانغ	CN	Zhanjiang
+103892	زابجه	PL	Zabrze
+68814	زهانغزهو	CN	Zhangzhou
+26432	زوترمير	NL	Zoetermeer
+146699	زنجان	IR	Zanjan
+59164	زاوشينغ	CN	Zhaoqing
+28994	زونيي	CN	Zunyi
+198370	زيبو	CN	Zibo
+171018	زلين	CZ	Zlín
+68144	زوغ	CH	Zug
+145972	زاموشتش	PL	Zamość
+184046	زينيتسا	BA	Zenica
+197379	زانغجياجي	CN	Zhangjiajie
+60037	زالاجيرسيج	HU	Zalaegerszeg
+148062	الزرقاء	JO	Zarqa
+187895	زنغلداق	TR	Zonguldak
+198061	زهوكو	CN	Zhoukou
+144786	زكوبن	PL	Zakopane
+140087	زلاتؤوست	RU	Zlatoust
+140304	الزقازيق	EG	Zagazig
+139242	زاكاتيكاس	MX	Zacatecas
+14891	زول	DE	Suhl
+147975	زاريا	NG	Zaria
+4019	زيندلفينغن	DE	Sindelfingen
+144880	زاكينثوس	GR	Zakynthos
+197402	زهانغي	CN	Zhangye
+185336	زوغديدي	GE	Zugdidi
+29015	زيجونج	CN	Zigong
+58324	زهوشان	CN	Zhoushan
+109535	زوتفن	NL	Zutphen
+11874	زفولن	SK	Zvolen
+198399	زخرون يعكوف		Zichron Yaakov
+26569	زحلة	LB	Zahlé
+201125	زرنيانين	RS	Zrenjanin
+6149	زوست	DE	Soest
+204365	زندر	NE	Zinder
+14912	زارلوييس	DE	Saarlouis
+104407	زجيرز	PL	Zgierz
+214956	زنويمو	CZ	Znojmo
+158459	زاجان	PL	Żagań
+136834	زفينيغورود	RU	Zvenigorod
+219117	زومبا	MW	Zomba
+139743	زيلينودولسك	RU	Zelenodolsk
+138986	زبيد	YE	Zabid
+14870	زيغبورغ	DE	Siegburg
+207030	زيانج	CN	Ziyang
+221503	الزاوية	LY	Zawiya
+82858	زيغمارينغن	DE	Sigmaringen
+202776	زيغنشور	SN	Ziguinchor
+155984	زالفلد	DE	Saalfeld
+491754	زنفتنبيرغ	DE	Senftenberg
+145292	زالاو	RO	Zalău
+27494	زيرمات	CH	Zermatt
+167800	زاخو	IQ	Zakho
+14907	زانكت إنغبرت	DE	Sankt Ingbert
+59623	الزوايدة		Az-Zawayda
+145333	زاما، كاناغاوا	JP	Zama
+231167	زوارة	LY	Zuwara
+6979	زينغن	DE	Singen
+184454	زيفولده	NL	Zeewolde
+502434	زانغرهاوزن	DE	Sangerhausen
+4090	زانكت آوغستين	DE	Sankt Augustin
+517407	زوندرسهاوزن	DE	Sondershausen
+136576	زاينسك	RU	Zäy
+147929	زغورجيلتس	PL	Zgorzelec
+230843	زوشي، كاناغاوا	JP	Zushi
+211260	زاندام	NL	Zaandam
+623594	زولوتشيف	UA	Zolochiv
+499278	زونهبرغ	DE	Sonneberg
+569676	زانكت فندل	DE	Sankt Wendel
+494631	زاسنيتس	DE	Sassnitz
+139024	زابل	IR	Zabol
+189419	زمون	RS	Zemun
+244692	زفايندريخت	NL	Zwijndrecht
+227509	الزبير	IQ	Az Zubayr
+63986	زوفينجين	CH	Zofingen
+5584	زيلينوغرادسك	RU	Zelenogradsk
+516529	زيلينغنشتات	DE	Seligenstadt
+59704	زيلينوغورسك، كراسنويارسك كراي	RU	Zelenogorsk
+504754	زولتاو	DE	Soltau
+162845	زونتهوفن	DE	Sonthofen
+136715	زاريتشني	RU	Zarechny	بانزا أوبلاست
+1915576	زينيا	US	Xenia
+226884	زوسين	DE	Zossen
+146811	زانيسفيل	US	Zanesville
+5408	زابرشيتش	HR	Zaprešić
+6015	زوندرن	DE	Sundern
+136692	زارايسك	RU	Zaraysk
+530794	زومردا	DE	Sömmerda
+207259	زليتن	LY	Zliten
+141290	زنامينسك	RU	Znamensk	أوبلاست أستراخان
+503633	زولتسباخ-روزنبرغ	DE	Sulzbach-Rosenberg
+139867	زييا	RU	Zeya
+10935	زيلم	DE	Selm
+136792	زارينسك	RU	Zarinsk
+1532373	زالتبومل	NL	Zaltbommel
+734315	زيستابوني	GE	Zestaponi
+136690	الزبابدة		Zababdeh
+136471	زافودوكوفسك	RU	Zavodoukovsk
+139840	زيرنوغراد	RU	Zernograd
+2920220	زيمر		Zemer
+219769	زولوتونوشا	UA	Zolotonosha
+231517	زفورنيك	BA	Zvornik
+140012	زيما	RU	Zima
+183515	زالتسكوتن	DE	Salzkotten
+203018	زيلة	TR	Zile
+49812	زيلب	DE	Selb
+502627	زندن	DE	Senden
+310110	الزهراء		Al-Zahra
+2658228	زرزير		Zarzir
+503751	زوكة	DE	Syke
+16052	زيلتسه	DE	Seelze
+136585	زاكامينسك	RU	Zakamensk
+2898722	زعترة، بيت لحم		Za'atara
+191300	زينتسوجي، كاغاوا	JP	Zentsūji-shi
+172146	زونغلي	TW	Zhongli District
+147548	زكتالا	AZ	Zagatala
+204391	زنجبار	YE	Zinjibar
+136528	زافولجيي، نيجني نوفغورود	RU	Zavolzhye
+592145	زناميانكا	UA	Znamianka
+136813	زفينيغوفو	RU	Zvenigovo
+548989	زينتسيغ	DE	Sinzig
+147697	زرافشان	UZ	Zarafshon
+139794	زيلينوكومسك	RU	Zelenokumsk
+253236	زيمباخ آم إن	DE	Simbach am Inn
+625095	زيندة	DE	Sehnde
+136669	زابوليارني	RU	Zapolyarny
+61920	زاكسنهايم	DE	Sachsenheim
+136629	زاوزيورسك	RU	Zaozyorsk
+136758	زاريتشني	RU	Zarechny	أوبلاست سفردلوفسك
+136490	زافولجسك	RU	Zavolzhsk
+10026	زفارتافاترلاند	NL	Zwartewaterland
+9163181	الزاوية، سلفيت		Az-Zawiya, Salfit
+226941	زوتيجيم	BE	Zottegem
+566156	زولمس	DE	Solms
+275636	زيمرن	DE	Simmern/Hunsrück
+540934	زيزن	DE	Seesen
+46850	زيلينوغورسك، سانت بطرسبرغ	RU	Zelenogorsk
+918800	زیدکان	TR	Eleşkirt
+161899	زووتوريا	PL	Złotoryja
+2155683	زيفيرهيلز	US	Zephyrhills
+2740	زندنهورست	DE	Sendenhorst
+83167	زولتس آم نكا	DE	Sulz am Neckar
+205332	زيون	US	Zion
+163091	زفيزيل	DE	Zwiesel
+219836	زفينيهورودكا	UA	Zvenyhorodka
+558620	زارشتيت	DE	Sarstedt
+514179	زانكت أندريه	AT	Sankt Andrä
+6483	زبنيتس	DE	Sebnitz
+571136	زانطة	RS	Senta
+83036	زانكت غيورغن	DE	St. Georgen im Schwarzwald
+1106097	زمييف	UA	Zmiiv
+136848	زفيريفو	RU	Zverevo
+405317	زغرة الجديدة	BG	Nova Zagora
+1012531	زابوري	BR	Xapuri
+587069	زيهلو	DE	Seelow
+2794	زاسنبرغ	DE	Sassenberg
+80849	زوسن	DE	Süßen
+136551	زادونسك	RU	Zadonsk
+475802	زرنج	AF	Zaranj
+246956	زاراتي، بوينس آيرس	AR	Zárate
+582033	زولوتي	UA	Zolote
+141342	زوبتسوف	RU	Zubtsov
+140117	زلينكا	RU	Zlynka
+616258	زولتسباخ	DE	Sulzbach
+15930	زاغري أب سافي	SI	Zagorje ob Savi
+12214541	زلفة		Zalafa
+44392	الزيتون	MT	Żejtun
+136456	زافيتينسك	RU	Zavitinsk
+44417	الزراق	MT	Żurrieq
+917690	زونمود	MN	Zuunmod
+543639	زاربورغ	DE	Saarburg
+103466	ألزاماي	RU	Alzamay
+2231416	زاركينت	KZ	Zharkent
+3240452	زاكاري	US	Zachary
+141373	زوييفكا	RU	Zuyevka
+971153	زيونسفيل	US	Zionsville
+141260	زمينوغورسك	RU	Zmeinogorsk
+136656	زابادنايا دفينا	RU	Zapadnaya Dvina
+218259	زوترفاوده	NL	Zoeterwoude
+572667	زسلاخ	DE	Seßlach
+72373	زاوزيورني	RU	Zaozyorny
+218375	زوغرافو	GR	Zografou
+268485	زولينغن	DE	Sulingen	سكسونيا السفلى
+4831966	الزبيدات		az-Zubaidat
+213183	زاليشتشيكي	UA	Zalishchyky
+509939	الزفلس	DE	Elsfleth
+505849	زولتسبورغ	DE	Sulzburg
+393860	زيبشي	BA	Žepče
+2392142	زفتى	EG	Zefta
+187252	زخاريا		Zekharia
+60090	زيلبيتس	DE	Selbitz
+640713	زيلينودولسك، دنيبروبيتروفسكا	UA	Zelenodolsk
+148928	زبوريف	UA	Zboriv
+394166	زيفينتش	BA	Živinice
+374768	الزبداني	SY	Al-Zabadani
+186037	زانكت غوار	DE	Sankt Goar
+1004642	زبطرة	TR	Doğanşehir
+513395	زيهاوزن	DE	Seehausen
+781706	زيلاه	US	Zillah
+147736	زرند	IR	Zarand
+269547	زينكيف	UA	Zinkiv
+147630	زارة	TR	Zara
+147332	زآبفيندورف	DE	Zapfendorf
+165195	زايفهنرسدورف	DE	Seifhennersdorf
+149035	زاستافنا	UA	Zastavna
+765759	زرين شهر	IR	Zarrin Shahr
+1633740	زيموهيريا	UA	Zymohiria
+2665223	زوب	PK	Zhob
+564757	زانكت غوارسهاوزن	DE	Sankt Goarshausen
+549971	زونترا	DE	Sontra
+2885796	زاندرسدوف-برينا	DE	Sandersdorf-Brehna
+2227857	زيمرمان	US	Zimmerman
+1924219	زومبروتا	US	Zumbrota
+544969	زونهفالدة	DE	Sonnewalde
+81076	زيريك زي	NL	Zierikzee
+61102	الزنتان	LY	Zintan
+147196	زابالا	AR	Zapala
+2139924	زيريانوفسك	KZ	Altai
+31614	زيل إم فيشتيلغيبيرغه	DE	Zell im Fichtelgebirge
+703023	زودليشس آنهالت	DE	Südliches Anhalt
+71151	زايدا	DE	Sayda
+994239	زافيدوفيتشي	BA	Zavidovići
+227072	الزويرات	MR	Zouérat
+50856	زيلند ألمانيا	DE	Seeland
+967558	زابتا	US	Zapata
+4118131	زالنجي	SD	Zalingei
+24690	زابايكالسك	RU	Zabaykalsk
+231399	زفيشافان	ZW	Zvishavane
+888646	زرقان	IR	Zarqan
+169536	زبولون	US	Zebulon
+1881641	زايسان	KZ	Zaysan
+1840466	زيلاند	US	Zeeland
+5668322	الزاوية الحمراء	EG	El Zawya El Hamraa
+144416	زايو	MA	Zaio
+76960	زيفين بيرخين	NL	Zevenbergen
+2268181	زيلينتشوكسكايا، كاراكاج-سيركيسيجا	RU	Zelenchukskaya
+147782	زارازا، فنزويلا	VE	Zaraza
+2241166	زوني بويبلو	US	Zuni Pueblo
+1347874	زاو	JP	Zao
+139595	زاخارو	GR	Zacharo
+891867	زامين	UZ	Zaamin
+2007480	زيرأب	IR	Zirab
+1149071	زنامينسكويي، سيسينيجا	RU	Znamenskoye, Chechen Republic
+2628600	زيلينوبورسكي	RU	Zelenoborsky
+909067	زالاري، إركوتسك	RU	Zalari
+2423427	زهك	IR	Zehak
+2511110	زافيالوفو	RU	Zavyalovo	كراي ألطاي
+228666	زاودلارن	NL	Zuidlaren
+2450195	زارتش	IR	Zarch
+3574797	زاوية سوسة	TN	Zaouiet Sousse
+1779185	زنامينسك	RU	Znamensk	أوبلاست كالينينغرادسكايا
+1863045	زيميتتشينو، بينزا	RU	Zemetchino
+1000856	زيموفنيكي	RU	Zimovniki
+3123958	زلطن	LY	Zaltan
+1025983	زافودسكوي، ألانيجا	RU	Zavodskoy, Republic of North Ossetia-Alania
+2614183	زواره	IR	Zavareh
+2010577	زولوتشيف، كاركيفسكا	UA	Zolochiv, Kharkiv Oblast
+2616762	زاهد شهر	IR	Zahedshahr
+2586396	زوار	TD	Zouar
+1409442	زالوكوكواجي	RU	Zalukokoazhe
+4116151	الزلفي	SA	Al-Zulfi
+377431	زاوية	IR	Zaviyeh
+8074648	زومي	MA	Zoumi
+1988802	زيمنا فودا، لفيفسكا	UA	Zymna Voda
+10874909	زهونجتشينج	CN	Zhongcheng Town
+4192310	زيرا	AZ	Zirə
+8069420	زرقطن	MA	Zerkten
+84572977	زبراسلاف	CZ	Zbraslav
+2754055	زاوثفولده	NL	Zuidwolde
+12214560	زمران الشرقية	MA	Zemrane Charqia
+1001865	زابرودنيا	RU	Zaprudnya
+629448	زافيتي إليتشا	RU	Zavety Ilyicha
+2474296	زاوكسكيي	RU	Zaoksky
+3889732	زاوزيرني، كريم		Zaozerne
+80830	زيبا شهر	IR	Zibashahr
+4185212	زاليسوفو	RU	Zalesovo
+4120441	زافودا موسرينتجن	RU	Mosrentgen
+80828	زايندة رود	IR	Zayandeh Rud
+12188056	الزبيدية	IQ	Az Zubaydiyah
+988815	زنامينكا	RU	Znamenka
+3623612	زاورالسكيي	RU	Zauralsky
+675946	زيلينيفكا	UA	Zelenivka
+12214765	زوادة	MA	Zouada
+2629412	زرين رود	IR	Zarrin Rud
+4189600	زفيرينوغولوفسكويي، كورغان	RU	Zverinogolovskoye
+4184166	زيغراييفو	RU	Zaigrayevo
+2026647	زيلاير	RU	Zilair
+2420214	زيدأباد	IR	Zeydabad
+2541521	زكزل	MA	Zegzel
+3574981	زايدة	MA	Zaida
+4189131	زايوكوفو	RU	Zayukovo
+4023883	زاريتشي	RU	Zarechye
+8066337	زاوية أحنصال	MA	Zaouiat Ahansal
+2351813	زازران	IR	Zazeran
+4024608	زنامينكا، تامبوف	RU	Znamenka, Znamensky District, Tambov Oblast
+719511	زرنق	IR	Zarnaq
+498142	زنغي أباد	IR	Zangiabad
+4192775	زناميانكا دروها، كيروفوهرادسكا	UA	Znamyanka Druga
+4894815	زاوية سلطان	EG	Zawyet el-Maiyitin
+3575180	زمران	MA	Zemrane
+4193644	زولوتوكينو، كورسك	RU	Zolotukhino
+4023650	زاغوريانسكيي	RU	Zagoryansky
+553133	زيرارة	MA	Zirara
+2275300	زيفيري	GR	Zefyri
+3024221	زنامينسكويي، أومسك	RU	Znamenskoye
+4120382	زافيتنويي	RU	Zavetnoye
+8064382	زكوطة	MA	Zaggota
+8063409	زعرورة	MA	Zaaroura
+4119461	زلينكا، كيروفوهرادسكا	UA	Zlinka
+8066338	الزاوية النحلية	MA	Zaouia Annahlia
+4023885	زرقان غرانة	IR	Zargan-e Karaneh
+8071339	زيايدة	MA	Ziaida
+4189998	زدوفبيتسيا، ريفنينسكا	UA	Zdovbitsia
+12214854	زيتون	MA	Zaitoune
+8066336	زاوية سيدي الطاهر	MA	Zaouia Sidi Tahar
+628903	زنادة	MA	Snada
+12214252	زاوية سيدي بنحمدون	MA	Zaouiat Sidi Ben Hamdoun
+4188355	زاتيريتشنيي، ستافروبول	RU	Zaterechny
+4189307	زوانويه	RU	Zvannoye
+8074757	زراردة	MA	Zrarda
+12214246	زاوية سايس	MA	Zaouiat Saiss
+12214261	زاوية القواسم	MA	Zaouiat Lakouacem
+14286145	زهيداو	CN	Zhedao Town
+2855805	زواننبورخ	NL	Zwanenburg
+4184611	زاكان-يورت، سيسينيجا	RU	Zakan-Yurt
+4024098	زيلينوغرادسكيي	RU	Zelenogradsky
+8064399	زڭموزن	MA	Zagmouzen
+20419878	زاوية بن احميدة	MA	Zaouiat Ben Hmida
+2025858	زافيتنيي	RU	Zavetnyy
+4119174	زاشييك	RU	Zasheyek, Murmansk Oblast
+7271631	زايميشتشي	RU	Zaymishche
+4186184	زانداك	RU	Zandak
+4120132	زميسكايا، ألانيجا	RU	Zmeyskaya
+5837933	زاغمرز	IR	Zaghmarz
+20388858	الزاويت	MA	Ezzaouite
+2262442	زيلند	NL	Zeeland
+4193745	زولسكايا، ستافروبول	RU	Zolskaya
+8066828	زرقت	MA	Zarkt
+12188091	الزريزر	MA	Zrizer
+12188202	الزينات	MA	Sebt Azzinate
+11145375	زكوي	CN	Zêqu
+12214253	زاوية سيدي حمزة	MA	Zaouiat Sidi Hamza
+3445658	زاروقوملي	IN	Zarugumilli
+12188149	الزهره، الحديدة	YE	Az Zuhrah
+131694015	زاوية دباغ	DZ	Zaouiet Debbagh

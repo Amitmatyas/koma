@@ -1,0 +1,590 @@
+1218	ירושלים		Jerusalem		הר המוריה
+60	ניו יורק	US	New York City		התפוח הגדול
+8646	הונג קונג	CN	Hong Kong
+1757	הלסינקי	FI	Helsinki
+1854	הו צ'י מין סיטי	VN	Ho Chi Minh City
+1055	המבורג	DE	Hamburg
+1858	האנוי	VN	Hanoi
+987	ניו דלהי	IN	New Delhi		המועצה המוניציפלית ניו דלהי
+1563	הוואנה	CU	Havana
+1563	הוואנה	CU	Havana		הבאנה
+1563	הוואנה	CU	Havana		הוונה
+8652	מיאמי	US	Miami		העיר מיאמי
+18094	הונולולו	US	Honolulu
+3921	הארארה	ZW	Harare
+36600	האג	NL	The Hague
+1715	הנובר	DE	Hanover
+1715	הנובר	DE	Hanover		האנובר
+1361	היידראבאד	IN	Hyderabad
+34664	הירושימה	JP	Hiroshima
+4970	האנגג'ואו	CN	Hangzhou
+2966	היידלברג	DE	Heidelberg
+33486	הרטפורד	US	Hartford
+40191	הובארט	AU	Hobart
+40191	הובארט	AU	Hobart		הוברט
+40191	הובארט	AU	Hobart		הובארט טאון
+40191	הובארט	AU	Hobart		הובארטון
+40191	הובארט	AU	Hobart		הובארט טסמניה
+40191	הובארט	AU	Hobart		הובארט טזמניה
+40191	הובארט	AU	Hobart		הובארט אוסטרליה
+25280	האריסברג	US	Harrisburg
+25280	האריסברג	US	Harrisburg		הריסבורג
+25280	האריסברג	US	Harrisburg		האריסבורג
+25280	האריסברג	US	Harrisburg		הריסברג
+40921	הוניארה	SB	Honiara
+2814	האלה	DE	Halle
+38733	הלנה	US	Helena	מונטנה
+185684	חפיי	CN	Hefei		הפיי
+45313	הראת	AF	Herat
+45313	הראת	AF	Herat		הראט
+36399	הואה	VN	Huế
+9920	הארלם	NL	Haarlem
+168652	הרגייסה		Hargeisa
+72818	היפונג	VN	Haiphong
+189823	האיקואו	CN	Haikou
+181376	גרודנו	BY	Hrodna		הרודנה
+181376	גרודנו	BY	Hrodna		הורודנה
+181376	גרודנו	BY	Hrodna		הורדנא
+181376	גרודנו	BY	Hrodna		הורדנה
+2678	הומל	BY	Gomel
+83324	סיביו	RO	Sibiu		הערמאנשטאדט
+83324	סיביו	RO	Sibiu		הרמנשטאט
+82070	צוֹר	LB	Tyre		היושבת על מבואות ים
+133116	המילטון	CA	Hamilton
+715	היילברון	DE	Heilbronn
+535534	חוחחוט	CN	Hohhot		הוההוט
+535534	חוחחוט	CN	Hohhot		הוהוט
+160544	הרקליון	GR	Heraklion
+160544	הרקליון	GR	Heraklion		הירקליון
+152491	הרצליה		Herzliya
+3185	הילדסהיים	DE	Hildesheim
+79860	האנטסוויל	US	Huntsville	אלבמה
+185125	הממאצו	JP	Hamamatsu
+25411	הלסינגבורג	SE	Helsingborg
+179351	הסיטי של וסטמינסטר	GB	City of Westminster
+28587	המדאן	IR	Hamadan
+1640079	היידראבאד	PK	Hyderabad
+1640079	היידראבאד	PK	Hyderabad		היידראבאד פקיסטן
+128147	האל	GB	Kingston upon Hull
+2880	האם	DE	Hamm
+2871	האגן	DE	Hagen
+172267	בודרום	TR	Bodrum		הליקרנאסוס
+187284	ע'רדקה	EG	Hurghada		הורגדה
+187284	ע'רדקה	EG	Hurghada		הורגאדה
+2904	הרנה	DE	Herne
+58570	האנדאן	CN	Handan
+26418	הקודאטה	JP	Hakodate
+49267	הנדרסון	US	Henderson
+178835	בעלבכ	LB	Baalbek		הליופוליס
+40626	טקלובן	PH	Tacloban		העיר של טקלובן
+26521	האלמסטד	SE	Halmstad
+26521	האלמסטד	SE	Halmstad		הלמסטד
+26521	האלמסטד	SE	Halmstad		האלמסטאד
+200028	המילטון	NZ	Hamilton
+207322	הואמבו	AO	Huambo
+58780	האסלט	BE	Hasselt
+3802	הנאו	DE	Hanau
+103725	הפנרפיירדיר	IS	Hafnarfjörður
+180139	הראדץ קראלובה	CZ	Hradec Králové
+109356	המהונג	KP	Hamhung
+209801	הימג'י	JP	Himeji
+157260	הורליבקה	UA	Horlivka
+103483	העיר אלמטיבסק	RU	Almetyevsk
+190184	הרר	ET	Harar
+5917	הנטינגטון ביץ'	US	Huntington Beach
+202158	המנלינה	FI	Hämeenlinna
+152379	הוד השרון		Hod HaSharon
+9934	הילברסום	NL	Hilversum
+204720	הרפורד	GB	Hereford
+190235	הורסנס	DK	Horsens
+30985	המילטון	BM	Hamilton
+49276	הייליה	US	Hialeah
+6869	היידנהיים	DE	Heidenheim an der Brenz
+4062	המלין	DE	Hamelin
+208863	האצ'יוג'י	JP	Hachiōji-shi
+201812	הדרספילד	GB	Huddersfield
+9844	הלמונד	NL	Helmond
+491114	הייוורד	US	Hayward
+138578	הובוקן	US	Hoboken
+29245	הייסטינגס	GB	Hastings
+515573	האנג'ונג	CN	Hanzhong
+191914	האצ'ינוהה	JP	Hachinohe
+234453	הוליווד	US	Hollywood
+36160	הוי אן	VN	Hội An
+10006	הנגלו	NL	Hengelo
+6938	הוף	DE	Hof
+243863	היגשיאוסקה	JP	Higashiōsaka-shi
+216258	הילו	US	Hilo
+42160	הוואסאונג	KR	Hwaseong
+7072	הלברשטאדט	DE	Halberstadt
+3038	הלגולנד	DE	Heligoland
+270912	הירקאטה	JP	Hirakata
+193103	הרצג נובי	ME	Herceg Novi
+342043	המפטון	US	Hampton	וירג'יניה
+502199	הירצוקה	JP	Hiratsuka
+31610	הרזדאן	AM	Hrazdan
+191106	האפסלו	EE	Haapsalu
+192904	האבירוב	CZ	Havířov
+194087	הירוסאקי	JP	Hirosaki
+27393	הרנינג	DK	Herning
+27136	הופוף	SA	Hofuf
+81824	הילסבורו	US	Hillsboro	אורגון
+651286	האד-יאי	TH	Hat Yai
+255684	האליין	AT	Hallein
+21159	הוזום	DE	Husum
+391980	האזור החופשי של טריאסטה	IT	Free Territory of Trieste
+688596	הות'ורן	US	Hawthorne
+124375	הודמזוושרהיי	HU	Hódmezővásárhely
+3971	הרפורד	DE	Herford
+241808	הנטינגטון	US	Huntington	וירג'יניה המערבית
+826561	הליפקס	GB	Halifax
+8336	הוקנהיים	DE	Hockenheim
+755559	הייגרסטאון	US	Hagerstown
+7040	הומבורג	DE	Homburg
+236197	הינו	JP	Hino
+63970	הריזאו	CH	Herisau
+27425	הילרוד	DK	Hillerød
+4082	האטינגן	DE	Hattingen
+79924	הוט ספרינגס	US	Hot Springs
+984788	האידונג	CN	Haidong
+864827	הלוחיב	UA	Hlukhiv
+79950	הובר	US	Hoover
+852673	המילטון	US	Hamilton	אוהיו
+386635	היקונה	JP	Hikone
+375185	הנפורד	US	Hanford
+273030	הארידוואר	IN	Haridwar
+3240427	הרנוסאנד	SE	Härnösand
+384464	האטיסבורג	US	Hattiesburg
+989892	האמי	CN	Hami
+948188	המט	US	Hemet
+633922	היטאצ'י	JP	Hitachi
+4060	הירט	DE	Hürth
+463171	הנדה	JP	Handa
+3985	הרטן	DE	Herten
+2889503	הר ברכה		Har Brakha
+138458	האקנסק	US	Hackensack
+215829	הרוגייט	GB	Harrogate
+653372	היגשיהירושימה	JP	Higashihiroshima
+486562	הלמשטדט	DE	Helmstedt
+856860	האמונד	US	Hammond
+1615401	הרצוגנאורך	DE	Herzogenaurach
+631194	היי פוינט	US	High Point
+868869	הרלינגן	US	Harlingen
+761130	הניצ'סק	UA	Henichesk
+54132	הוורהיל	US	Haverhill
+1104	המר	DE	Hemer
+4094	הילדן	DE	Hilden
+215752	הרטליפול	GB	Hartlepool
+698591	הוהנמס	AT	Hohenems
+852729	הרלאו	GB	Harlow
+317827	הנמאקי	JP	Hanamaki
+16100	הרנברג	DE	Herrenberg
+207753	היווינקה	FI	Hyvinkää
+1637790	הוליוק	US	Holyoke
+460806	הדנו	JP	Hadano
+14833	היינסברג	DE	Heinsberg
+1583289	המפסטד	US	Hempstead	ניו יורק
+502264	הומנה	SK	Humenné
+864885	האנטסוויל	US	Huntsville	טקסס
+524407	הופנהיים	DE	Heppenheim
+9928	הימסטד	NL	Heemstede
+165380	האן-מינדן	DE	Hann. Münden
+714865	הג'ו	KP	Haeju
+6916	הרצוגנרט	DE	Herzogenrath
+30994	הוואלי	AI	The Valley
+489829	הייסאן	KP	Hyesan
+576671	היילנד פארק	US	Highland Park
+240891	היגשיאומי	JP	Higashiōmi-shi
+9926	הימסקרק	NL	Heemskerk
+14900	האלטרן אם זה	DE	Haltern am See
+64116	היי וייקומב	GB	High Wycombe
+276859	היינווקה	PL	Hajnówka
+695221	הר אבו	IN	Aburaj
+492322	היידה	DE	Heide
+280557	הומסטד	US	Homestead
+156024	הולו	PH	Jolo
+68286	הורגן	CH	Horgen
+494529	הכינגן	DE	Hechingen
+828712	הרמוסה ביץ'	US	Hermosa Beach
+268638	הדיאץ'	UA	Hadiach
+367780	המינה	FI	Hamina
+849934	הינולה	FI	Heinola
+954596	הבליצ'קוב ברוד	CZ	Havlíčkův Brod
+4131	המילטון	GB	Hamilton
+16107	הקסטר	DE	Höxter
+27678	הולסטברו	DK	Holstebro
+233369	האנגה רואה	CL	Hanga Roa
+9939	הויזן	NL	Huizen
+631265	הלואין	FR	Halluin
+999123	הנטינגטון	US	Huntington	ניו יורק
+216790	האנקו	FI	Hanko
+36354	האי זואונג	VN	Hải Dương
+982421	הוודלנדס	US	The Woodlands
+10044	האוטן	NL	Houten
+82690	הורב אם נקאר	DE	Horb am Neckar
+959512	הסטינגס	US	Hastings
+1994691	היינסוויל	US	Hinesville
+696407	האקוסן	JP	Hakusan
+165140	הרנהוט	DE	Herrnhut
+958555	האצ'ינסון	US	Hutchinson
+211033	הרסטל	BE	Herstal
+378225	האגי	JP	Hagi
+357038	הוסטומל	UA	Hostomel
+503181	הרצברג על ההרץ	DE	Herzberg am Harz
+642964	הודיסקבל	SE	Hudiksvall
+624352	הולאברון	AT	Hollabrunn
+842011	הנדלובה	SK	Handlová
+1057071	הייז	US	Hays
+615006	הו	GH	Ho
+79441	הומר	US	Homer	אלסקה
+14896	הופהיים	DE	Hofheim am Taunus
+961975	האניבל, מיזורי	US	Hannibal
+321778	הודונין	CZ	Hodonín
+257446	הוליהד	GB	Holyhead
+335955	הנדרסונוויל	US	Hendersonville
+162717	האמינקלן	DE	Hamminkeln
+845461	הופקינסוויל	US	Hopkinsville
+55425	הולצמינדן	DE	Holzminden
+10013	הארדנברך	NL	Hardenberg
+29868	הדרסלב	DK	Haderslev
+998227	הורישני פלבני	UA	Horishni Plavni
+574553	האיסין	UA	Haisyn
+25610	המפסטד	GB	Hampstead
+9681	הרטפורד	GB	Hertford
+1010782	הובס	US	Hobbs
+981218	הרפורד	US	Hereford
+10003	האקסברגן	NL	Haaksbergen
+18998	הרבורן	DE	Herborn
+146450	האליץ'	UA	Halych
+11285	הטאודה	NP	Hetauda
+504348	הילדבורגהאוזן	DE	Hildburghausen
+277162	האמרסמית'	GB	Hammersmith
+1001742	הולנד	US	Holland
+328601	היראדו	JP	Hirado
+302785	המלבורג	DE	Hammelburg
+2993461	העיר העתיקה של קהיר	EG	Old Cairo
+511935	הריסונבורג	US	Harrisonburg
+825272	הוקוטו	JP	Hokuto
+177544	הורשם	GB	Horsham
+1999235	הובארט	US	Hobart
+48888	הואריונג	KP	Hoeryong
+959425	הוור	US	Havre
+490449	הופגייסמר	DE	Hofgeismar
+1012388	הופמן אסטייטס	US	Hoffman Estates
+386968	היטא	JP	Hita
+583462	הניגסדורף		Hennigsdorf
+828736	היבלינג	US	Hibbing
+850388	היוגה	JP	Hyūga-shi
+1626	המבורג-מיטה	DE	Hamburg-Mitte
+1186937	הזלטון	US	Hazleton
+823502	היקארי	JP	Hikari
+249480	הרקליאופוליס מגנה	EG	Herakleopolis Magna
+1635	הרבורג	DE	Harburg
+80008	הופ	US	Hope
+861255	היגשיקגווה	JP	Higashikagawa
+383723	הרנטלס	BE	Herentals
+336330	הריסון	US	Harrison	ניו ג'רזי
+11337	הרדקה	DE	Herdecke
+930449	הורודוק	UA	Horodok
+3532	המל המפסטיד	GB	Hemel Hempstead
+685640	הנטינגדון	GB	Huntingdon
+219417	הוסאוויק	IS	Húsavík
+668897	הר אדר		Har Adar
+1013717	המטרמק	US	Hamtramck
+577973	הארווי	US	Harvey	אילינוי
+924103	הרוביישוב	PL	Hrubieszów
+1001134	הילטון הד	US	Hilton Head Island
+510543	הוכשטדט	DE	Höchstadt an der Aisch
+20073	הוהנשטיין-ארנסטאל	DE	Hohenstein-Ernstthal
+842098	השימוטו	JP	Hashimoto
+80314	הריסון	US	Harrison	ארקנסו
+79912	הולברוק	US	Holbrook
+15716	היאוקי	JP	Hioki
+747545	הנטינגטון	US	Huntington	אינדיאנה
+432055	המאדה	JP	Hamada
+750935	היילנדס ראנץ'	US	Highlands Ranch
+985355	האוויאן גרדנס	US	Hawaiian Gardens
+492659	האספורט	DE	Haßfurt
+982462	הילסבורו	US	Hillsboro	טקסס
+505909	הכשטדט על הדנובה	DE	Höchstädt an der Donau
+1015690	הנסטינגס	NZ	Hastings
+282461	הימאודאן	NL	IJmuiden
+679224	היידובסרמן	HU	Hajdúböszörmény
+1778806	האפי ואלי	US	Happy Valley
+502865	הרסברוק	DE	Hersbruck
+527883	הולצגרלינגן	DE	Holzgerlingen
+579848	הדסון	US	Hudson	אוהיו
+504820	האר	DE	Haar
+81012	המסבך	DE	Hemsbach
+620804	הושנגאבאד	IN	Narmadapuram
+2028564	הירוקי	US	Hickory
+1992894	הופקינס	US	Hopkins
+663011	הדסונד	DK	Hadsund
+852598	הילדסבורג	US	Healdsburg
+158257	הלוצ'ין	CZ	Hlučín
+1517614	היילי	US	Hailey
+752107	היינבורג אן דר דונאו	AT	Hainburg an der Donau
+388503	הומה	US	Houma
+3476507	הריסון	US	Harrison	ניו יורק
+482520	הולאדיי	US	Holladay
+755271	האמדן	US	Hamden
+1120621	הר גילה		Har Gilo
+990616	הארוויץ'	GB	Harwich
+754367	היאטסוויל	US	Hyattsville
+754475	הברה דה גרייס	US	Havre de Grace
+11038	הוקסווגן	DE	Hückeswagen
+10949	הילכנבאך	DE	Hilchenbach
+629849	הטבן	HU	Hatvan
+19788	הטפילד	GB	Hatfield
+628190	הרידן	DE	Herrieden
+2273202	הולי ספרינגס	US	Holly Springs
+632750	הוכהיים אם מיין	DE	Hochheim am Main
+494110	הלמברכטס	DE	Helmbrechts
+79242	הרטסל	US	Hartselle
+638306	הראניצה	CZ	Hranice
+2422345	הית	IQ	Hīt
+12891494	הנדרסון, קרוליינה הצפונית	US	Henderson
+577450	הסיינדה הייטס	US	Hacienda Heights
+840133	הל'ס קיטצ'ן	US	Hell's Kitchen
+565611	האגנו	DE	Hagenow
+2027902	האבלוק	US	Havelock
+131908	הנובר	US	Hanover	ניו המפשייר
+868666	הרשי	US	Hershey
+1268519	האזור הסמוך לים	RU	Primorsky District
+613167	הר פלסנט	US	Mount Pleasant
+368598	הארטברג	AT	Hartberg
+602629	הונגן	DE	Hungen
+165285	הוטינן	FI	Huittinen
+1084539	המונטון	US	Hammonton
+954812	הורקי	BY	Horki
+326437	הויבך	DE	Heubach
+504040	האוולברג	DE	Havelberg
+671040	הקונה	JP	Hakone
+988554	הייד פארק	US	Hyde Park
+20835	הירשהולם	DK	Hørsholm
+947405	הארודסבורג	US	Harrodsburg
+6031	הבאר	HR	Hvar
+558616	הומברג	DE	Homberg
+990621	הוקוויאם	US	Hoquiam
+591848	הייוורון	UA	Haivoron
+391077	הנובר פארק	US	Hanover Park
+526353	הארצגרודה	DE	Harzgerode
+123624	הוברן	GB	Holborn
+19798	היצ'ין	GB	Hitchin
+1373962	הרנדון	US	Herndon
+653326	האליטש	SK	Holíč
+2305817	הינגהאם	US	Hingham
+830404	היידוסובוסלו	HU	Hajdúszoboszló
+753289	הרובע הקטן	CZ	Malá Strana
+572535	היצאקר	DE	Hitzacker
+1001183	הדמורה	SE	Hedemora
+738563	האקה	MM	Hakha
+155330	הניוואן	UA	Hnivan
+3452166	היקסוויל	US	Hicksville
+1378011	הורנל	US	Hornell
+1009192	הופקינטון	US	Hopkinton	מסצ'וסטס
+69383	הינוויל	CH	Hinwil
+989616	הוב	GB	Hove
+659918	הורן	AT	Horn
+2739389	הליופוליס	EG	Heliopolis
+271014	הרובע המרכזי	RU	Tsentralny District
+964431	האריסונויל	US	Harrisonville
+612260	הלסואן	GB	Halesowen
+742785	המבורג	US	Hamburg
+2916622	הרדוף		Harduf
+1019389	הדסון	US	Hudson	ויסקונסין
+1144544	היילנד הפארק	US	Highland Park
+817118	הרפ	IS	Höfn
+2427450	הפשתר	IR	Hashtpar
+945362	המפטון	US	Hampton	ניו המפשייר
+1020362	הינקלי	GB	Hinckley
+1025283	האמבאנטוטה	LK	Hambantota
+519928	האג אין אוברבאיים	DE	Haag in Oberbayern
+939529	הינסדייל	US	Hinsdale
+148974	הורוכוב	UA	Horokhiv
+1393804	הפארק הלאומי מפלי ויקטוריה	ZW	Victoria Falls
+753219	העיר החדשה	CZ	New Town
+149787	הנדון	GB	Hendon
+515356	הינטרצארטן	DE	Hinterzarten
+522390	הוהנמולזן	DE	Hohenmölsen
+2890269	הושעיה		Hoshaya
+157520	הורודנקה	UA	Horodenka
+534476	הכנבורג	DE	Hachenburg
+828850	הנושטה	SK	Hnúšťa
+1628817	הרוואס	ES	Hervás
+1922641	המפטון	US	Hampton	איווה
+990253	הנלי על התמזה	GB	Henley-on-Thames
+961325	הולשוב	CZ	Holešov
+739304	היידוננש	HU	Hajdúnánás
+73542	הרולדסברג	DE	Heroldsberg
+1012303	הייזלהרסט	US	Hazlehurst
+520821	הרפיפור	PK	Haripur
+507581	הורנברג	DE	Hornberg
+2889380	הזורעים		HaZor'im
+1629019	הורשם	AU	Horsham
+520240	הרדורף	DE	Herdorf
+2022317	האונסלו	GB	Hounslow
+547313	הודג'נוויל	US	Hodgenville
+1007088	הלנסבוראו	GB	Helensburgh
+2002161	הנטינגבורג	US	Huntingburg
+168701	הויה	DE	Hoya
+14433	הואצ'ורבה	CL	Huechuraba
+990103	הוורפורדווסט	GB	Haverfordwest
+1138378	הוליווד הילס	US	Hollywood Hills
+2890599	הגושרים		HaGoshrim
+856402	הורבנובו	SK	Hurbanovo
+920646	הייוורדס הית'	GB	Haywards Heath
+855011	הווש	HU	Heves
+978707	הוז'וביצה	CZ	Hořovice
+28042	הולבק	DK	Holbæk
+956470	הנצביצ'י	BY	Hancavičy
+678138	הייז	GB	Hayes
+975411	המילטון, טקסס	US	Hamilton
+2281658	האדינגטון	GB	Haddington
+80186	האנטסוויל	US	Huntsville	ארקנסו
+3710418	הייבסטרו	US	Haverstraw
+947400	הקסהאם	GB	Hexham
+1089749	הילסייד	US	Hillside
+2181592	הארווי	US	Harvey	לואיזיאנה
+974187	האסקל	US	Haskell
+285202	הואק היל	US	Oak Hill
+2461671	הוב סאונד	US	Hobe Sound
+768903	הדסון	US	Hudson	פלורידה
+2713588	הרלינגהאם	AR	Hurlingham
+1015916	הדיבו	YE	Hadibu
+927541	הוז'יצה	CZ	Hořice
+1342807	הייאמה	JP	Hayama
+913153	הולטון	US	Houlton
+1001505	האלסברג	SE	Hallsberg
+19785	הרפנדן	GB	Harpenden
+1433206	הלינסקו	CZ	Hlinsko
+552692	הרמסדורף	DE	Hermsdorf
+954265	הרדוק	BY	Haradok
+129993	הלפר	US	Helper
+570334	הרינגן	DE	Heringen
+2429617	הנסון	US	Hanson
+2559867	הולדן	US	Holden
+434165	האות'	IE	Howth
+20694	העיירה דרבי עילית	US	Upper Darby Township
+147816	הארחוב	CZ	Harrachov
+124394	הייבורי	GB	Highbury
+252325	היידודורוג	HU	Hajdúdorog
+3098591	הנרייטה	US	Henrietta
+911650	היידושאמשון	HU	Hajdúsámson
+1075622	הילסבורו	US	Hillsboro	דקוטה הצפונית
+1203004	היראיזומי	JP	Hiraizumi
+981699	הית'	US	Heath
+492217	הל-ויל	MG	Andoany
+911530	היידוהדהאז	HU	Hajdúhadház
+503055	הילטפולטשטיין	DE	Hiltpoltstein
+2449644	הייזלמיר	GB	Haslemere
+66256	היננברג	CH	Hünenberg
+1023875	הוסטופצ'ה	CZ	Hustopeče
+2466316	הנטינגטון וודס	US	Huntington Woods
+2282928	הלסטד	GB	Halstead
+2076252	הילסבורו	US	Hillsborough	ניו המפשייר
+1637841	הונגרפורד	GB	Hungerford
+1013970	הייווד	GB	Heywood
+1639484	הוייטאון	GB	Huyton
+1592114	הזלט	US	Hazlet
+2280939	הורלי	GB	Horley
+1624461	הולושוביצה	CZ	Holešovice
+1019365	הרונוב	CZ	Hronov
+62329	הופורס	SE	Hofors
+1885566	המלט	US	Hamlet
+73084	הויסן	NL	Huissen
+747807	הורספורת'	GB	Horsforth
+123947	הייגייט	GB	Highgate
+971198	העיר העתיקה של מינכן	DE	Altstadt-Lehel
+1017610	הורגוש	RS	Horgoš
+3248527	הייסטינגס על ההדסון	US	Hastings-on-Hudson
+675816	הרשינג	AT	Hörsching
+674669	הסוול	GB	Heswall
+2198178	הלווד, לנקשייר	GB	Halewood
+1193968	המילטון	US	Hamilton	מסצ'וסטס
+598615	הניקר	US	Henniker
+1035210	הלווציה	HU	Helvécia
+888643	הורמוז	IR	Hormuz
+1625366	הוליווד	GB	Holywood
+2417249	המפסטד	US	Hampstead	ניו המפשייר
+14422	הואסקו	CL	Huasco
+3784748	הלסינקי/מזרח מרכז הלסינקי	FI	East Helsinki
+679084	הלנה	US	Helena	ארקנסו
+809550	האמבר	GB	Barton-upon-Humber
+10861606	האקני מרכז	GB	Hackney Central
+3458109	המפדן	US	Hampden
+560668	הוהנשנהאוזן	DE	Hohenschönhausen
+1016908	הוביו	SO	Hobyow
+30413	הונגדואן	PH	Hungduan
+691566	הטון לה הול	GB	Hetton-le-Hole
+2556975	המסוורת'	GB	Hemsworth
+1627686	הופקינטון	US	Hopkinton	רוד איילנד
+927713	הוברו	DK	Hobro
+710268	הנגצ'ון	TW	Hengchun Township
+635862	האדו	AR	Haedo
+1285433	הארלי	US	Hurley
+1266964	הפי ואלי-גוס ביי	CA	Happy Valley-Goose Bay
+3050619	הוליוול	GB	Holywell
+1061677	הירנפיין	NL	Heerenveen
+663350	האטפילד	GB	Hatfield
+384570	הווארת'	GB	Haworth
+2995174	הלוסק	BY	Hlusk
+3016895	הנובר	US	Hanover Township	ניו ג'רזי
+1617039	היישאם	GB	Heysham
+486566	הומר	US	Homer	ניו יורק
+519026	היגרוטה	VE	Higuerote
+1612253	הולביץ'	GB	Holbeach
+721374	המרפסט	NO	Hammerfest
+993667	היש	NL	Heesch
+5901240	הופרס קרוסינג	AU	Hoppers Crossing
+786622	הושץ'	UA	Hoshcha
+470577	הרנהאוזן	DE	Herrenhausen-Stöcken
+2398901	האוורדן	GB	Hawarden
+3496549	הרסטוויל	AU	Hurstville
+1007874	הורנסבי	AU	Hornsby
+1110037	האגגארו	ET	Agaro
+10518562	הייגסון	NO	Haugesund
+2258479	הית'פילד	GB	Heathfield
+766353	המפטון	GB	Hampton
+2454407	הורנסי	GB	Hornsey
+5759224	היילנד טאונשיפ	US	Highland
+3029267	הרמלן	NL	Harmelen
+4496047	הארפורהיי	GB	Harpurhey
+18691547	הוחפיין	NL	Hoogeveen
+3051137	האלם	GB	Hulme
+5685475	הות'ורן	AU	Hawthorn
+2919185	היימרקט	AU	Haymarket
+739011	הרבור סיטי	US	Harbor City
+142633	העיירה ביתאל	US	Bethel Township
+847452	האבלוק נורת'	NZ	Havelock North
+2146341	האגרסטון	GB	Haggerston
+4576305	הייאמס פארק	GB	Highams Park
+3243365	הארטלי	GB	Hartley
+3699290	הרבורן	GB	Harborne
+2174493	הארטלי וינטני	GB	Hartley Wintney
+2243312	הרפילד	GB	Harefield
+12715526	הורטן	NO	Horten
+3531585	הומבוש	AU	Homebush
+693454	הוטינגן	CH	Hottingen
+5944784	האנטרז היל	AU	Hunters Hill
+1594002	היידלברג	AU	Heidelberg
+5649461	הנובר	US	Hanover Township	פנסילבניה
+938446	הברפילד	AU	Haberfield
+3068077	הסלינגטון	GB	Heslington
+5550649	הית'קוט	AU	Heathcote
+5647672	הנדסוורת'	GB	Handsworth
+5478784	הנדשוורט'	GB	Handsworth
+3042998	הרלסטון פארק	AU	Hurlstone Park
+3635148	האריס פארק	AU	Harris Park
+12060438	הולסוורת'י	AU	Holsworthy
+5765710	הינצ'ינברוק	AU	Hinchinbrook
+14934824	הרינגטון פארק	AU	Harrington Park
+2975775	הילסדייל	AU	Hillsdale
+5889325	הומבוש וסט	AU	Homebush West
+5904503	הורנסבי הייטס	AU	Hornsby Heights
+12059873	הנלי ביץ'	AU	Henley Beach
+5765741	הינצ'לי ווד	GB	Hinchley Wood
+5695744	הברשהאם	AU	Hebersham
+28786228	היידלסהיים	DE	Heidelsheim
+142338411	הוגו צ'אווס	NI	Hugo Chávez
+141337779	הל קאלבאריו	NI	El Calvario

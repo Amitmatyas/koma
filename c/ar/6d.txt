@@ -1,0 +1,4378 @@
+649	موسكو	RU	Moscow
+2807	مدريد	ES	Madrid
+235	موناكو	MC	Monaco
+1489	مدينة مكسيكو	MX	Mexico City
+1156	مومباي	IN	Mumbai
+1726	ميونخ	DE	Munich
+5806	مكة المكرمة	SA	Mecca
+2280	مينسك	BY	Minsk
+490	ميلانو	IT	Milan
+14773	ماكاو	CN	Macau
+3141	ملبورن	AU	Melbourne
+1461	مانيلا	PH	Manila
+1335	مونتفيدو	UY	Montevideo
+340	مونتريال	CA	Montreal
+8652	ميامي	US	Miami	فلوريدا
+23482	مرسيليا	FR	Marseille
+18125	مانشستر	GB	Manchester
+2449	مقديشو	SO	Mogadishu
+6022566	جبل النسر	CL	Monte Águila
+3748	مونروفيا	LR	Monrovia
+3889	مابوتو	MZ	Maputo
+35484	المدينة المنورة	SA	Medina
+3882	المنامة	BH	Manama
+3826	مسقط	OM	Muscat
+5831	مليلية	ES	Melilla
+48278	ميديلين	CO	Medellín
+3818	مالابو	GQ	Malabo
+3909	ماسيرو	LS	Maseru
+8851	مالقة	ES	Málaga
+2211	مالمو	SE	Malmö
+9347	ماليه	MV	Malé
+101625	مراكش	MA	Marrakech
+36091	منيابولس	US	Minneapolis
+6441	مونبلييه	FR	Montpellier
+1720	ماينتس	DE	Mainz
+16563	ممفيس	US	Memphis	تينيسي
+37836	ميلواكي	US	Milwaukee
+29364	مونتغومري	US	Montgomery	ألاباما
+1733	مغدبورغ	DE	Magdeburg
+40236	ماناوس	BR	Manaus
+121157	مشهد	IR	Mashhad
+3901	موروني	KM	Moroni
+13666	مسينة	IT	Messina
+3904	مبابان	SZ	Mbabane
+37133	ماريوبول	UA	Mariupol
+81033	مونتيري	MX	Monterrey
+83317	الموصل	IQ	Mosul
+2119	منهايم	DE	Mannheim
+43788	ماديسون	US	Madison	ويسكونسن
+225641	منباسة	KE	Mombasa
+2742	مونستر	DE	Münster
+5168	محج قلعة	RU	Makhachkala
+5972	ميدان	ID	Medan
+1309	ماستريخت	NL	Maastricht
+1763	مورمانسك	RU	Murmansk
+22690	متز	FR	Metz
+23551	ماردة	VE	Mérida
+279	مُودِنة	IT	Modena
+6252	مُنزَة	IT	Monza
+12919	ماجورو	MH	Majuro
+185518	ماندالاي	MM	Mandalay
+79815	ميلوز	FR	Mulhouse
+14634	ماكاسار	ID	Makassar
+228405	مادوراي	IN	Madurai
+102397	ميشكولتس	HU	Miskolc
+171632	ماراكايبو	VE	Maracaibo
+10086	ميسور	IN	Mysore
+41572	ميكولايف	UA	Mykolaiv
+134291	مرسين	TR	Mersin
+26426	مونبلييه	US	Montpelier
+2758	مونشنغلادباخ	DE	Mönchengladbach
+154835	موجيلوف	BY	Mahilyow
+3752	مايكوب	RU	Maykop
+49261	ميسا	US	Mesa
+1010	ماريبور	SI	Maribor
+7968	ماغادان	RU	Magadan
+178663	مكناس	MA	Meknes
+199440	مكسيكالي	MX	Mexicali
+93347	موستار	BA	Mostar
+130469	مزار شريف	AF	Mazar-i-Sharif
+200237	ميرت	IN	Meerut
+127041	منغلور	IN	Mangaluru
+79875	موبيل	US	Mobile
+165204	ماردة	MX	Mérida
+52607	مار دل بلاتا	AR	Mar del Plata
+185453	ملتان	PK	Multan
+2899	مولهايم أن در رور	DE	Mülheim an der Ruhr
+147089	مانيسا	TR	Manisa
+44237	ميندوزا	AR	Mendoza
+200252	موريليا	MX	Morelia
+50816	ميسيساغا	CA	Mississauga
+61089	مدينة ملقا	MY	Malacca
+165995	ملطية	TR	Malatya
+83407	مُنْس	BE	Mons
+200022	ماتسوياما	JP	Matsuyama
+34267	ميتسيرزيك بودلاسكي	PL	Międzyrzec Podlaski
+95449	مغنيتاغورسك	RU	Magnitogorsk
+3132	مويرس	DE	Moers
+48370	مانشستر	US	Manchester	نيوهامبشير
+3869	ماربورغ	DE	Marburg
+171866	ميدلزبرة	GB	Middlesbrough
+165867	موديعين-مكابيم-ريعوت		Modi'in-Maccabim-Re'ut
+200077	موريوكا، إيواته	JP	Morioka
+221436	ميدغري	NG	Maiduguri
+180083	منتون	FR	Menton
+11445	مالانغ	ID	Malang
+52101	ميديلبورخ	NL	Middelburg
+319660	مبوجي-مايي	CD	Mbuji-Mayi
+180215	ماكابا	BR	Macapá
+204561	موديستو	US	Modesto
+131323	مصراتة	LY	Misrata
+162022	مِشِلين	BE	Mechelen
+118995	موش	TR	Muş
+187826	موستولس	ES	Móstoles
+188022	ماردين	TR	Mardin
+38927	ماومينغ	CN	Maoming	غوانغدونغ
+110218	موانزا	TZ	Mwanza
+15847	مانادو	ID	Manado
+69354	مونترو	CH	Montreux
+131605	ميرانو	IT	Merano
+157134	ماكيفكا	UA	Makiivka
+201613	مايه-باشي	JP	Maebashi
+162677	موروم	RU	Murom
+23185	مايتشي	RU	Mytishchi
+332319	ميكيلي	ET	Mekele
+201516	ميامي بيتش	US	Miami Beach
+170313	نيلسبرويت	ZA	Mbombela
+8738	مايسن	DE	Meissen
+204308	ميازاكي، ميازاكي	JP	Miyazaki
+59184	ماوزو	CN	Meizhou
+235190	مانيزاليس	CO	Manizales
+204234	ميلتون كينز	GB	Milton Keynes
+486860	ماونتن فيو	US	Mountain View	كاليفورنيا
+204249	ميتو	JP	Mito
+190583	ميكيلي	FI	Mikkeli
+209908	مرمريس	TR	Marmaris
+13135	مشراتة	IT	Macerata
+33349	ميليتوبول	UA	Melitopol
+14825	ميمينجين	DE	Memmingen
+426130	ميانيانغ	CN	Mianyang
+333928	ماراكاي	VE	Maracay
+19300	ملفنت	IT	Molfetta
+330643	مراد آباد	IN	Moradabad
+217646	مودانجيانغ	CN	Mudanjiang
+5713	ماري	TM	Mary
+223587	المنصورة	EG	Mansoura
+230932	مينجا تشيفير	AZ	Mingachevir
+502272	معاليه أدوميم		Ma'ale Adumim
+219656	ماكون	US	Macon
+213324	ماتسوموتو	JP	Matsumoto
+213180	ميدستون	GB	Maidstone
+243319	موروغورو	TZ	Morogoro
+387047	ماليبو	US	Malibu
+487689	جلال آباد	KG	Manas
+207321	ماتسوا، شيمانه	JP	Matsue
+1508	ماكاتي	PH	Makati
+194332	موجي داس كروزيز	BR	Mogi das Cruzes
+189602	ميسولا	US	Missoula
+5222	ماغاس	RU	Magas
+360235	مانشان	CN	Ma'anshan
+146820	مالبورك	PL	Malbork
+487201	مينوت	US	Minot
+494720	مورينو فالي	US	Moreno Valley
+180810	محمية المدينة ومتحف متسخيتا	GE	Mtskheta
+842779	ماتورين	VE	Maturín
+146363	موست	CZ	Most
+1351046	ماريامبوله	LT	Marijampolė
+487315	مونتيري	US	Monterey
+168337	مجدال هعيمق		Migdal HaEmek
+272471	ماتانزاس	CU	Matanzas
+335548	مبيا	TZ	Mbeya
+152385	معالوت ترشيحا		Ma'alot-Tarshiha
+27001	مارتن	SK	Martin
+211073	ماتادي	CD	Matadi
+221914	ناميبي	AO	Moçâmedes
+852725	مونتيريا	CO	Montería
+211070	مبانداكا	CD	Mbandaka
+105455	مياس	RU	Miass
+16665897	منطقة ليون الحضرية	FR	Metropolis of Lyon
+51697	ماككيني	US	McKinney
+146456	موكاجيفا	UA	Mukachevo
+210628	ماتشيدا	JP	Machida
+3846	مندن	DE	Minden	شمال الراين-وستفاليا
+14126	ماتارام	ID	Mataram
+685941	ماولاميين	MM	Mawlamyine
+178168	ميتروفيتسا		Mitrovica
+621001	مالانج	AO	Malanje
+40194	مازاتلان	MX	Mazatlán
+320943	ماتسودو	JP	Matsudo
+208669	مارينغا	BR	Maringá
+25462	مولنليكي	SE	Mölnlycke
+457334	مونكتون	CA	Moncton
+500189	مبانزا كونغو	AO	M'banza-Kongo
+216912	مغلة	TR	Muğla
+333074	موندو	TD	Moundou
+605021	مراغة	IR	Maragheh
+158936	منرالني فودي	RU	Mineralnye Vody
+721455	ميامي غاردنز	US	Miami Gardens
+215080	ماتشالا	EC	Machala
+210661	موساشينو	JP	Musashino
+1453196	مظفربور	IN	Muzaffarpur
+242885	ميتاكا	JP	Mitaka
+191805	ملادا بوليسلاف	CZ	Mladá Boleslav
+74195	مينلو بارك	US	Menlo Park
+499189	ميرسيد	US	Merced
+211055	مافكينج	ZA	Mahikeng
+109949	ماتولا	MZ	Matola
+745168	ميرامار	US	Miramar
+261076	مرغلان	UZ	Margilan
+501766	مورفريسبورو	US	Murfreesboro
+51696	مسكيت	US	Mesquite
+44016	ماركام	CA	Markham
+208715	المنستير	TN	Monastir
+165247	مايوود	US	Maywood
+51698	ماكالين	US	McAllen
+11994	ميراندا دي إيبرو	ES	Miranda de Ebro
+14925	مولهاوزن	DE	Mühlhausen/Thuringia
+1006303	ميمينسينغ	BD	Mymensingh
+128321	مدلاند	US	Midland
+81643	منوغات	TR	Manavgat
+838787	مورريتا	US	Murrieta
+487929	ميلاتسو	IT	Milazzo
+14945	مرزيبورغ	DE	Merseburg
+203675	مازيكياي	LT	Mažeikiai
+163966	ميته	DE	Mitte
+275635	مصوع	ER	Massawa
+637555	مونتيغو باي	JM	Montego Bay
+386487	مازير	BY	Mazyr
+845662	ماتشيليباتنام	IN	Machilipatnam
+310117	المنيا	EG	Minya
+189059	ميتيليني	GR	Mytilene
+601142	ماسفينغو	ZW	Masvingo
+664550	مرادي	NE	Maradi
+20188	موندوفي	IT	Mondovì
+68956	مارتيني	CH	Martigny
+1006343	ميرا-بياندار	IN	Mira-Bhayandar
+158990	مينوسينسك	RU	Minusinsk
+461307	مظفر أباد	PK	Muzaffarabad
+159124	ميتشورينسك	RU	Michurinsk
+888908	ميرزابور	IN	Mirzapur-cum-Vindhyachal
+496667	موروان	JP	Muroran
+580965	ماليغاؤن	IN	Malegaon
+427097	ميشان	CN	Meishan
+487278	ماينينغن	DE	Meiningen
+1062370	ميتكيينا	MM	Myitkyina
+849524	مستغانم	DZ	Mostaganem
+335518	مهاباد	IR	Mahabad
+211227	موبتي	ML	Mopti
+3813	مارل	DE	Marl
+647417	المحمدية	MA	Mohammedia
+180775	سينت-يانس-مولينبيك	BE	Molenbeek-Saint-Jean/Sint-Jans-Molenbeek
+46639	موزدوك	RU	Mozdok
+506428	ميسيون فيجو	US	Mission Viejo
+1025294	مفسيرت تصيون		Mevaseret Zion
+738353	ماتاموروس	MX	Matamoros
+271411	ماليندي	KE	Malindi
+741793	متسبي ريمون		Mitzpe Ramon
+1085274	ميريديان	US	Meridian	أيداهو
+399322	موتاري	ZW	Mutare
+739908	مانزانيلو	MX	Manzanillo
+993859	مردان	PK	Mardan
+990738	مانتا، الإكوادور	EC	Manta
+331300	مويا	BR	Mauá
+927510	ميلبيتاس	US	Milpitas
+36796	مونجر	IN	Munger
+818824	ماروا	CM	Maroua
+310772	المكلا	YE	Mukalla
+986803	ميري	MY	Miri
+852684	ماريتا	US	Marietta
+848672	مانوكواري	ID	Manokwari
+1774606	موتيهاري	IN	Motihari
+309345	میمنه	AF	Maymana
+220145	Mouscron	BE
+499927	موسكو	US	Moscow
+460925	ميخالوفتسى	SK	Michalovce
+460835	ماروغامه، كاغاوا	JP	Marugame
+851000	ماديرا	US	Madera	كاليفورنيا
+17175	ماريكينا	PH	Marikina
+930847	المغار		Maghar
+835831	ماونت فيرنون	US	Mount Vernon	نيويورك
+664503	مونتيبيلو	US	Montebello
+16258	مالدونادو	UY	Maldonado
+836663	ميدفورد	US	Medford	أوريغن
+161595	ميسوفيتسه	PL	Myslowice, Silesian Voivodeship
+506439	مارتينز	US	Martinez
+994096	ماكوردي	NG	Makurdi
+731039	مبارارا	UG	Mbarara City
+460829	ماتسوساكا	JP	Matsusaka
+670612	مجدل شمس		Majdal Shams
+272009	ماكارسكا	HR	Makarska
+118152	ميريديان	US	Meridian	مسيسيبي
+495730	منزيني	SZ	Manzini
+393829	مرسى مطروح	EG	Marsa Matruh
+159139	موجايسك	RU	Mozhaysk
+685318	جزيرة ماكتان	PH	Mactan
+277965	مودلينغ	AT	Mödling
+220049	ملكال	SS	Malakal
+31356	مينجورا	PK	Mingora
+206555	ماردو	EE	Maardu
+651906	مونتيس كلاروس	BR	Montes Claros
+15977	مبن	DE	Meppen
+495547	منديلو	CV	Mindelo
+54145	ميدفورد	US	Medford	ماساتشوستس
+592338	مدينة مراوي	PH	Marawi
+658861	Mielec	PL
+200605	ماريغو	FR	Marigot
+220121	مونتانا	BG	Montana
+193420	ميركورا تشيوك	RO	Miercurea Ciuc
+49192	ميدلتاون	US	Middletown	كونيتيكت
+502216	مزوزو	MW	Mzuzu
+932981	مونسي	US	Muncie
+515117	مارغاو	IN	Margao
+4086	Menden	DE
+927213	مونتيري بارك	US	Monterey Park
+638301	مياكونوجو، ميازاكي	JP	Miyakonojō
+839805	ميرتل بيتش	US	Myrtle Beach	كارولاينا الجنوبية
+184864	ميغارا	GR	Megara
+704371	ماكاي	AU	Mackay
+42094	موكبو	KR	Mokpo
+54149	مالدن	US	Malden
+16937	موجا	IT	Muggia
+12443	ماركيت	US	Marquette
+17176	مونتنلوبا	PH	Muntinlupa
+737660	ماريليا	BR	Marília
+2768828	مظفر نگر	IN	Muzaffarnagar
+8861	مالابون	PH	Malabon
+271733	موشي	TZ	Moshi
+368241	مدسين هات	CA	Medicine Hat
+467498	مانغالايا	RO	Mangalia
+668180	Muhanga	RW
+54357	موتالا	SE	Motala
+16130	مرتسيغ	DE	Merzig
+694845	موسورو	BR	Mossoró
+568610	مانهاتان بيتش	US	Manhattan Beach
+997469	موهيليف بوديليسكي	UA	Mohyliv-Podilskyi
+158751	ميجدوريتشينسك	RU	Mezhdurechensk
+4105	ميربوش	DE	Meerbusch
+653478	ميشيما	JP	Mishima
+11249	ميدتاون مانهاتن	US	Midtown Manhattan
+856841	مانهاتن	US	Manhattan	كانساس
+159217	مونتشيغورسك	RU	Monchegorsk
+853061	ميساتو	JP	Misato	محافظة سايتاما
+157955	مالغوبك	RU	Malgobek
+913243	مانكيتو	US	Mankato
+91228	مونتيريجوني	IT	Monteriggioni
+572951	Mörön	MN
+743601	مديات	TR	Midyat
+15899	موسكا سوبوتا	SI	Murska Sobota
+750573	مايزورو	JP	Maizuru
+1146939	منبج	SY	Manbij
+105477	ميرني، جمهورية ساخا	RU	Mirny
+11017	مجلانغ	ID	Magelang
+158798	مليوز	RU	Meleuz
+3079750	مخيم المغازي		Maghazi Camp
+201203	مالادزيشنا	BY	Maladzyechna
+952097	مسكيغون	US	Muskegon
+170732	ماون	BW	Maun
+949779	ملبورن	US	Melbourne	فلوريدا
+54220	ميريديان	US	Meriden	كونيتيكت
+985515	ميدلتاون	US	Middletown	أوهايو
+1889017	مانداوي	PH	Mandaue
+755798	ميلفورد	US	Milford	كونيتيكت
+54189	مارلبورو	US	Marlborough	ماساتشوستس
+79987	ماديسن	US	Madison
+31002	ماتا-أوتو	FR	Mata-Utu
+9085	ماندالويونغ	PH	Mandaluyong
+374465	مدياس	RO	Mediaș
+1949069	مهالي	IN	Mohali
+487328	ماركتل	DE	Marktl
+52996	مارشال	US	Marshall	تكساس
+161961	Myrhorod	UA
+983754	مورهد	US	Moorhead
+657428	مركا	SO	Merca
+665097	مينوه	JP	Minoh
+119284	Marzahn-Hellersdorf	DE
+61890	مارباخ	DE	Marbach am Neckar
+509818	مارابا	BR	Marabá
+983698	مانسفيلد	US	Mansfield	أوهايو
+23008	موسباخ	DE	Mosbach
+497130	ماسلاوس	NL	Maassluis
+320939	منيلنيك	CZ	Mělník
+609084	مورغان هيل	US	Morgan Hill
+320798	موهاج	HU	Mohács
+948953	مكسيكو، غواتيمالا	GT	Mixco
+1444028	ماسون سيتي	US	Mason City
+994105	مينا	NG	Minna
+989282	ميشيغان سيتي	US	Michigan City
+239877	ميشن	US	Mission
+2180	مالولوس	PH	Malolos
+643172	مسجد سليمان	IR	Masjed Soleyman
+924252	ميلاس	TR	Milas
+986109	مانتيكا	US	Manteca
+970001	ماريسفيل	US	Marysville	واشنطن
+579736	مولين	US	Moline
+69401	مورس	CH	Morges
+5632	ميشيده	DE	Meschede
+208000	Mamallapuram	IN
+1914736	مزكيرت باتيا		Mazkeret Batya
+1525057	مالدا	IN	Malda
+2777868	مجد الكروم		Majd al-Krum
+14878	متمان	DE	Mettmann
+156990	منمث	GB	Monmouth
+1070920	ماموجو	ID	Mamuju
+12447537	مدينبور	IN	Medinipur
+126661	ميتايري	US	Metairie
+917458	مور	US	Moore
+335478	مأرب	YE	Marib
+3476276	مينيفي	US	Menifee
+694154	موريغوتشي	JP	Moriguchi
+841218	ماغى	BR	Magé
+605244	معشور	IR	Mahshahr
+653636	مورغانتاون	US	Morgantown
+170725	موليبولول	BW	Molepolole
+890671	Manzhouli	CN
+545707	معسكر	DZ	Mascara
+473250	ماكاي	BR	Macaé
+738250	ميلو	UY	Melo
+207406	موشونمادياروفار	HU	Mosonmagyaróvár
+728226	معرة النعمان	SY	Ma'arrat Nu'man
+200783	مونشاو	DE	Monschau
+605209	ملاير	IR	Malayer
+641992	موتسو	JP	Mutsu	محافظة آوموري
+913495	مارشالتاون	US	Marshalltown
+54179	ميثيون	US	Methuen
+68230	ميرين	CH	Meyrin
+926988	مونروفيا	US	Monrovia
+523469	ماريانسكي لازني	CZ	Mariánské Lázně
+618045	مارجيت	GB	Margate
+762743	مارانا	US	Marana
+1982137	المدية	DZ	Médéa
+774952	ماتسوبارا	JP	Matsubara
+1011497	المطلة		Metula
+983741	مابل غروف	US	Maple Grove
+159112	ميخايلوفسك، ستافروبول كراي	RU	Mikhaylovsk
+844914	مرسيدس، أوروغواي	UY	Mercedes
+685857	مجيدية	RO	Medgidia
+947115	مونرو	US	Monroe	لويزيانا
+1360304	مونيوا	MM	Monywa
+604990	مرودشت	IR	Marvdasht
+1191011	مان	CI	Man
+820760	میهارا، هیروشیما	JP	Mihara
+1246119	ميتار		Meitar
+6954	مله ألمانيا	DE	Melle
+962499	موريستاون	US	Morristown	نيوجيرسي
+238803	مايدنهيد	GB	Maidenhead
+502486	موبارا	JP	Mobara
+646684	متوارا	TZ	Mtwara
+847315	موسوما	TZ	Musoma
+2768192	محبوب نجر	IN	Mahabubnagar
+990691	ميشاواكا	US	Mishawaka
+2152404	منمن	TR	Menemen
+1922283	مهسانا	IN	Mehsana
+991006	ميناتيتلان	MX	Minatitlán
+2917278	طلعة عارة		Ma'ale Iron
+636209	Mufulira	ZM
+489806	بلدة ميلك	AT	Melk
+1065526	موسيس ليك	US	Moses Lake
+393498	ملوي	EG	Mallawi
+1017723	Madanapalle	IN
+852693	ميكمينفيل	US	McMinnville	أوريغن
+1015727	مبالي	UG	Mbale City
+543780	منتور	US	Mentor
+990007	مونكلوفا	MX	Monclova
+1020490	ميربور خاص	PK	Mirpur Khas
+1637446	مورياي	BR	Muriaé
+82881	متزنجن	DE	Metzingen
+610813	مارهانيتس	UA	Marhanets
+158405	ميجون	RU	Megion
+853691	مونتكلير	US	Montclair	كاليفورنيا
+7062	مونهايم أم راين	DE	Monheim am Rhein
+524233	موسكوغي	US	Muskogee
+390806	موساشيموراياما	JP	Musashimurayama
+482822	موراي	US	Murray	يوتا
+1018163	ماييك، ميانمار	MM	Myeik
+511876	ماناساس	US	Manassas
+983829	مووربارك	US	Moorpark
+45872	ميرناغرد		Myrnohrad
+1020914	مثاتا	ZA	Mthatha
+1832744	موار	MY	Muar
+985298	ميدويست سيتي	US	Midwest City
+866311	مونت فيرنون	US	Mount Vernon
+1006277	Mandya	IN
+2001643	ماسيس، أرارات	AM	Masis
+659905	Mikołów	PL
+498060	موكا، توتشيغي	JP	Mooka
+28419	ماندان	US	Mandan
+1019431	امبور	SN	M'Bour
+541405	ميستري	IT	Mestre
+923384	مينيتونكا	US	Minnetonka
+737547	ماذرويل	GB	Motherwell
+1011108	ميلبراي	US	Millbrae
+1922275	مندسور	IN	Mandsaur
+992289	ماسيلون	US	Massillon
+1166791	مطرح	OM	Muttrah
+974040	مانسفيلد	US	Mansfield	تكساس
+502615	مولدورف	DE	Mühldorf am Inn
+277480	ماهي	IN	Mahé
+159149	موججا	RU	Mozhga
+59169	مو إي رانا	NO	Mo i Rana
+1005953	ميدلاند	US	Midland	ميشيغان
+240504	Makó	HU
+39520	الموسطة	MT	Mosta
+158005	مالوياروسلفتس	RU	Maloyaroslavets
+162698	متسنسك	RU	Mtsensk
+721024	مرند	IR	Marand
+774998	مايووود	US	Maywood
+390588	ميتكوفيتش	HR	Metković
+770336	مارنولي	GE	Marneuli
+115403	مانزانيلو	CU	Manzanillo
+648071	Mińsk Mazowiecki	PL
+632991	مونتاباور	DE	Montabaur
+49771	ماريانسك	RU	Mariinsk
+994436	مونتروز	US	Montrose	كولورادو
+14897	ماينتال	DE	Maintal
+2538472	ملارد	IR	Malard
+31872	موسبورغ	DE	Moosburg an der Isar
+1794732	ماراكاناو	BR	Maracanaú
+496401	ميساوا	JP	Misawa
+868205	ميناس، أوروغواي	UY	Minas
+846413	مل فالي	US	Mill Valley
+105465	ميرني، أرخانجيلسك أوبلاست	RU	Mirny
+1856	مالايبالاي	PH	Malaybalay
+5645	مرسبورغ	DE	Marsberg
+259030	Moga	IN
+71170	ميتفايدا	DE	Mittweida
+631517	مريوان	IR	Marivan
+983868	ملافا	PL	Mława
+158830	منزيلينسك	RU	Menzelinsk
+79877	ماريكوبا	US	Maricopa	أريزونا
+955933	ماريون	US	Marion	آيوا
+110989	مسيك	BE	Maaseik
+705829	ميلدورا	AU	Mildura
+950966	ماريسفيل	US	Marysville	كاليفورنيا
+526822	مرزق	LY	Murzuk
+2055274	ماماق	TR	Mamak district
+846178	ماكومب	US	McComb
+508231	ماركتردفيتس	DE	Marktredwitz
+955896	موسكاتاين	US	Muscatine
+980055	ميسوري سيتي	US	Missouri City
+516611	ماين	DE	Mayen
+1807947	Maheshtala	IN
+386110	ميناماتا	JP	Minamata
+691052	ميناب	IR	Minab
+20083	ميرانه	DE	Meerane
+985077	مارينا	US	Marina
+502981	مايكو، إيواته	JP	Miyako
+956172	موجي غواكو	BR	Mogi Guaçu
+753909	مانشستر	US	Manchester	كونيتيكت
+495387	Masan	KR
+68283	مورتين	CH	Murten
+1519589	ماونتين هوم	US	Mountain Home
+55737	مابالاكات	PH	Mabalacat
+824000	مينامي-أربوسو، ياماناشي	JP	Minami-Alps
+985636	ماريون	US	Marion	أوهايو
+492868	Mürzzuschlag	AT
+10782	مارك كليبرغ	DE	Markkleeberg
+54143	ميلروز	US	Melrose
+841979	منسفيلد	GB	Mansfield
+692745	مونبيتسو	JP	Monbetsu
+518579	ميندلهايم	DE	Mindelheim
+847037	Maricá	BR
+678437	مونتكلير	US	Montclair	نيوجيرسي
+12464	مكنهايم	DE	Meckenheim
+868637	مككلسفيلد	GB	Macclesfield
+64051	مونثي	CH	Monthey
+644799	مونغو	ZM	Mongu
+1010216	مونت بليستانت	US	Mount Pleasant	كارولاينا الجنوبية
+269908	مارش إن فامين	BE	Marche-en-Famenne
+606900	محافظة ميتلاند	AU	Maitland
+682544	ميكولوف	CZ	Mikulov
+505468	Müllheim im Markgräflerland	DE
+1885071	ميلدغفيل	US	Milledgeville
+2337446	مالانفيل	BJ	Malanville
+573239	ماركدورف	DE	Markdorf
+127553	ميتنفالد	DE	Mittenwald
+159230	مورشانسك	RU	Morshansk
+2915771	المشهد		Mashhad
+756141	ميلدتاون	US	Middletown
+642094	ميناميسوما	JP	Minamisōma-shi
+498036	مولن	DE	Mölln
+49661	بلدية مورين	LI	Mauren
+301627	مظفرغرة	PK	Muzaffargarh
+498212	ميرزبورغ	DE	Meersburg
+857225	مورياما	JP	Moriyama
+660428	ميستلباخ	AT	Mistelbach
+819603	موناكاتا، فوكوكا	JP	Munakata
+1015100	مواندا	GA	Moanda
+605033	مياندوآب	IR	Miandoab
+285672	مويوبامبا	PE	Moyobamba
+752762	Merthyr Tydfil	GB
+989468	مارغيت	US	Margate	فلوريدا
+990856	مابلوود	US	Maplewood	منيسوتا
+668395	Mussoorie	IN
+691016	موتسامودو	KM	Mutsamudu
+651742	مينامي أشيغارا، كاناغاوا	JP	Minamiashigara
+148997	مالين	UA	Malyn
+11447	Mojokerto	ID
+986779	مايسن	US	Mason
+606335	جبل إيسا	AU	Mount Isa
+991010	ميريت آيلاند	US	Merritt Island
+69041	Mendrisio	CH
+642810	ميسولونغي	GR	Missolonghi
+850640	موكو	JP	Mukō-shi
+158872	ميليروفو	RU	Millerovo
+1017594	ميرلو، بوينس آيرس	AR	Merlo
+42678	ماكيني	SL	Makeni
+739428	ميلتون	US	Milton	ماساتشوستس
+339258	المخاء	YE	Mocha
+1055861	مونرو	US	Monroe	واشنطن
+79673	ميلبروك	US	Millbrook
+27437	Mölndal	SE
+212150	ماراثوناس	GR	Marathon
+79814	ماونتن بروك	US	Mountain Brook
+158816	منديلييفسك	RU	Mendeleyevsk
+837464	مالاتسكي	SK	Malacky
+840591	میوشي، هیروشیما	JP	Miyoshi
+269157	ميزباخ	DE	Miesbach
+304801	ميدلتاون	US	Middletown	نيويورك
+502955	ماركت أوبردورف	DE	Marktoberdorf
+998748	ماونت بليزانت	US	Mount Pleasant	ميشيغان
+823886	ميورا، كاناغاوا	JP	Miura
+31616	معان	JO	Ma'an
+556095	منفلوط	EG	Manfalut
+1994656	ماكالستر	US	McAlester
+516517	ميشلشتات	DE	Michelstadt
+849874	مورا	SE	Mora
+164458	مشرنيش	DE	Mechernich
+55308	Mullingar	IE
+990706	مونتيرو، بوليفيا	BO	Montero
+213224	مينين	BE	Menen
+158357	ماركس، روسيا	RU	Marks
+1019496	موسجاو	CA	Moose Jaw
+974323	مورانغة	KE	Murang'a
+286068	ماريون	US	Marion	إنديانا
+130134	مواب	US	Moab
+31238	ميكي، هيوغو	JP	Miki
+594122	موراغا	US	Moraga
+575399	ماريون	US	Marion	إلينوي
+1088806	ميلفيل	US	Millville	نيوجيرسي
+254356	مورناو أم شتافلزي	DE	Murnau am Staffelsee
+697557	Meidling	AT
+971498	مايهيكو	CN	Meihekou
+753731	ماسودا، شيمانه	JP	Masuda
+719537	مدينة مصطفى كمال باشا	TR	Mustafakemalpaşa district
+80670	مولآكر	DE	Mühlacker
+984780	ميسكيتا	BR	Mesquita
+158101	مامونوفو	RU	Mamonovo
+158864	ميكون	RU	Mikun
+750989	ميناق	UZ	Moynaq
+954095	ميرسير آيلاند	US	Mercer Island
+840608	موريا	JP	Moriya
+990973	ميريزفيل	US	Marysville
+525575	موسينغن	DE	Mössingen
+576556	ميدوري، غونما	JP	Midori
+79562	ماغنوليا	US	Magnolia	أركنساس
+1814480	Mormugao	IN
+503661	ماينبورغ	DE	Mainburg
+956659	ماساكا	UG	Masaka
+536759	مانيتووك	US	Manitowoc
+502681	ميلتنبرغ	DE	Miltenberg
+968392	ميلواوكي	US	Milwaukie
+1019160	مونرو	US	Monroe	كارولاينا الشمالية
+159501	ميورافلنكو	RU	Muravlenko
+639902	مولهايم آم ماين	DE	Mühlheim am Main
+1136307	متسامور	AM	Metsamor
+605491	مورو باي	US	Morro Bay
+314686	ماتي	PH	Mati
+932008	مارسن	NL	Maarssen
+991218	ميسكيت	US	Mesquite
+995533	مونرو	US	Monroe	ميشيغان
+850524	ميناميونوما	JP	Minamiuonuma
+984364	موراي	US	Murray	كنتاكي
+159081	ميخايلوفكا، فولغوغراد أوبلاست	RU	Mikhaylovka
+990883	ماديسون	US	Madison	إنديانا
+250832	Mattersburg	AT
+191651	مدينة ماسبات	PH	Masbate City
+979251	ماديسون	US	Madison	مسيسيبي
+873578	ميتويو، كاغاوا	JP	Mitoyo
+1094500	مرفيل	US	Maryville
+992348	ماروسي	GR	Marousi
+158411	مدفيجيغورسك	RU	Medvezhyegorsk
+16007	Mörfelden-Walldorf	DE
+8158	مدينة مترو	ID	Metro
+960167	مايلز سيتي	US	Miles City
+963138	ماكلين	US	McLean
+527887	مدينا	US	Medina	أوهايو
+1010194	مرتينسبورغ	US	Martinsburg
+693093	مشاكوس	KE	Machakos
+482518	ميدفال	US	Midvale
+158010	ماماديش	RU	Mamadış
+731079	Myszków	PL
+104299	بابوشكين	RU	Mysovsk
+525118	ماكسيكسي	MZ	Maxixe
+856171	مدانية	TR	Mudanya
+1507087	مونتليك تيراس	US	Mountlake Terrace
+2350102	ميامي	US	Miami	أوكلاهوما
+995793	مونت بروسبكت	US	Mount Prospect
+284503	موراكامي	JP	Murakami
+732851	ميوفني	RO	Mioveni
+10830	مونتيكاستريلي	IT	Montecastrilli
+2075251	ماكدونو	US	McDonough
+596044	مودرا	SK	Modra
+52437	مورانو	IT	Murano
+720318	ماكو	IR	Maku
+1795232	مارانغوابي	BR	Maranguape
+80560	ماولبرون	DE	Maulbronn
+969880	مويني-ديتو	CD	Mwene-Ditu
+13211910	العودة		Madinat al-Awda
+609487	مسعد	DZ	Messaâd
+2655013	مسعدة		Mas'ade
+977395	مكفارلاند	US	McFarland
+824020	مايبارا	JP	Maibara
+2187	ميكويان	PH	Meycauayan
+42096	ميريانغ	KR	Miryang
+79245	مسل شولس	US	Muscle Shoals
+967746	مورون، بوينس آيرس	AR	Morón
+160986	مونشبرغ	DE	Münchberg
+54595	Marilao	PH
+1986475	مارشال	US	Marshall	منيسوتا
+850527	ماكينوهارا	JP	Makinohara
+995615	خليج موسيل	ZA	Mossel Bay
+506528	ماركت هايدنفلد	DE	Marktheidenfeld
+1988986	ميتشل	US	Mitchell
+327348	مونت غامبير	AU	Mount Gambier
+873521	مينامبيوسو	JP	Minamiboso
+1507307	موكيلتو	US	Mukilteo
+745085	Mrągowo	PL
+1159185	Mangaung Metropolitan Municipality	ZA
+2890424	المزرعة		Mazra'a
+79376	ماونتن هوم	US	Mountain Home
+965679	مولدين	US	Mauldin
+1508016	ميل كريك	US	Mill Creek
+782103	ميزوهو	JP	Mizuho	غيفو
+575389	ماكوم	US	Macomb
+259283	Megève	FR
+577971	ماونت فيرنون	US	Mount Vernon	إلينوي
+649650	ميتسوكا	JP	Mitsuke
+3136423	مسلية		Misilyah
+5573	ماينرتسهاغن	DE	Meinerzhagen
+998575	ماونت فرنون	US	Mount Vernon
+1023781	ميوشي	JP	Miyoshi	أيجي
+948117	مارياستاد	SE	Mariestad
+1252806	ماندي بهاودين	PK	Mandi Bahauddin
+2189250	ماكفرسون	US	McPherson
+615821	مياوادي	MM	Myawaddy
+1077102	مارتينسفيل	US	Martinsville	إنديانا
+989909	ماديسونفيل	US	Madisonville	كنتاكي
+575578	ماكهنري	US	McHenry
+869004	مينامياواجي، هيوغو	JP	Minami-Awaji
+2978509	موريدكي	PK	Muridke
+2708817	ميفو هورون		Mevo Horon
+125934	ماونت بليزانت	US	Mount Pleasant	تكساس
+1805166	ماريتوبا	BR	Marituba
+57951	مارينبرغ	DE	Marienberg
+1000346	موكيغوا	PE	Moquegua
+2027955	موريسفيل	US	Mooresville	كارولاينا الشمالية
+985482	مارييتا	US	Marietta
+861230	مانيوا	JP	Maniwa
+1019408	ماريفا	UA	Merefa
+54460	Mariveles	PH
+755600	ميلفورد	US	Milford	ديلاوير
+130242	ميتو	CO	Mitú
+1010225	ميدفيل	US	Meadville
+857305	مينوكامو غيفو	JP	Minokamo
+162761	مايشكين	RU	Myshkin
+1150751	مونرو	US	Monroe	جورجيا
+1024669	مواندا، جمهورية الكونغو الديمقراطية	CD	Moanda
+159222	موروزوفسك	RU	Morozovsk
+957284	ماريفيل	US	Maryville	ميزوري
+1523476	ماونت جولييت	US	Mt. Juliet
+3100551	مولتري	US	Moultrie
+571922	مونرشتات	DE	Münnerstadt
+105503	ميسكي	RU	Myski
+931560	Mairiporã	BR
+82724	مسكيرش	DE	Meßkirch
+993897	مياميسبيرغ	US	Miamisburg
+2152022	ميتلاند	US	Maitland
+13896	ماركغرونينغن	DE	Markgröningen
+615877	موتشودي	BW	Mochudi
+68261	مايلن	CH	Meilen
+552495	ملزونغن	DE	Melsungen
+157945	ماليا فيشرا	RU	Malaya Vishera
+654812	Mariahilf	AT
+698064	مانبو	KP	Manpo
+39783	Mel	IT
+54748	Märsta	SE
+746670	مويلا	GA	Mouila
+2330995	موريستاون	US	Morristown	تينيسي
+1615800	Marki	PL
+158731	Mezhgorye	RU
+279642	ميوكو	JP	Myōkō
+1650626	مونموث	US	Monmouth
+750795	ميدلوذيان	US	Midlothian
+2656942	Mableton	US
+936464	Medininagar	IN
+3055997	مرام	TR	Meram district
+949739	ماكيسبورت	US	McKeesport
+51032	مليبيللا	CL	Melipilla
+1021031	مورغانتون	US	Morganton
+557809	مونزينغن	DE	Münsingen
+606594	ماريلند هايهتس	US	Maryland Heights
+252731	Margareten	AT
+19701	مينامايكيوشو	JP	Minamikyushu
+857828	ميما	JP	Mima
+988204	مابل فالي	US	Maple Valley
+1007064	ميبل هايتس	US	Maple Heights
+170717	Mogoditshane	BW
+963309	مارشفيلد	US	Marshfield	ميزوري
+575271	ماتون	US	Mattoon
+1003724	مينوموني	US	Menomonie
+264201	Mariazell	AT
+2430900	محمد شهر	IR	Mohammadshahr
+158424	مدنوغورسك	RU	Mednogorsk
+314907	Malita	PH
+42095	مونغيونغ	KR	Mungyeong
+825818	مصياف	SY	Masyaf
+79261	ماريون	US	Marion	أركنساس
+10770	ماركرانشتيت	DE	Markranstädt
+549140	ميريلفيل	US	Merrillville
+25952	ماياسكي	RU	Maysky
+688781	مورتسيل	BE	Mortsel
+178652	مكسيكو	US	Mexico	ميزوري
+55712	Mexico	PH
+985306	ماركو آيلاند	US	Marco Island
+1000878	مرادية	TR	Muradiye district
+425057	ميلتون	CA	Milton
+83443	منالي	IN	Manali
+506072	Mömbris	DE
+316146	Minglanilla	PH
+13360574	ماتارا	LK	Matara
+3260721	ميلتون	US	Milton	جورجيا
+158114	مانتيروفو	RU	Manturovo
+3307925	ميانوالي	PK	Mianwali
+2777426	دبادب		Muqeible
+39603	مارتوني	AM	Martuni
+506599	مونستر نيدرزاكسن	DE	Munster, Lower Saxony
+79694	مالفيرن	US	Malvern
+1021527	ميتوتشين	US	Metuchen
+2670975	ملك غازي	TR	Melikgazi district
+984601	ميندوتا	US	Mendota	كاليفورنيا
+1016981	مينيرال ويلز	US	Mineral Wells
+1019356	مندفرا	ER	Mendefera
+27416	ماربلهيد	US	Marblehead
+391599	مباندا	TZ	Mpanda
+1882183	مَعَچَن مِيخَائِيل		Ma'agan Michael
+2372404	مايفيلد هايتس	US	Mayfield Heights
+1496283	مورينو، بوينس آيرس	AR	Moreno
+478393	مايسفيل	US	Maysville
+81768	مورهارت	DE	Murrhardt
+39549	Meghri	AM
+1913775	مونتايسلو	US	Monticello	منيسوتا
+334041	مادراس	US	Madras
+2525875	موستانغ	US	Mustang
+755979	الملاحة	MT	Mellieħa
+749885	ماينا	JP	Mine
+576304	موريس	US	Morris	إلينوي
+714636	مياكوجيما، أوكيناوا	JP	Miyakojima
+2915596	المالحة		Malha
+1012364	مايفيلد	US	Mayfield	كنتاكي
+574811	ميتنفالدة	DE	Mittenwalde
+990431	مياواكا، فوكوكا	JP	Miyawaka
+954882	مارشال	US	Marshall	ميزوري
+961380	موبرلي	US	Moberly
+720392	ميانه	IR	Mianeh
+853821	ميزونامي غيفو	JP	Mizunami
+325436	مارشترينك	AT	Marchtrenk
+377975	ماريبورو	AU	Maryborough
+934149	ميرو	KE	Meru
+55709	Magalang	PH
+995006	ميامي ليكس	US	Miami Lakes
+3857885	ميلفورد	US	Milford	ماساتشوستس
+69765	موري باي برن	CH	Muri bei Bern
+1431633	ماونت كليمنس	US	Mount Clemens
+2776900	متسبيه يريحو		Mitzpe Yeriho
+1958703	موند فيو	US	Mounds View
+664115	ميبد	IR	Meybod
+1683958	مادبا	JO	Madaba
+2667318	ماونت واشنطن	US	Mount Washington
+720842	Mancherial	IN
+2028173	ماثيوز	US	Matthews
+10919	ميدهباخ	DE	Medebach
+613167	ماونت بليسانت	US	Mount Pleasant
+1020714	ملروز بارك	US	Melrose Park
+598553	ماديسون	US	Madison	كونيتيكت
+1938721	مشمار هعيمق		Mishmar HaEmek
+2349502	مينيولا	US	Mineola	نيويورك
+69030	مينشينستاين	CH	Münchenstein
+16740	مابل ريدج، كولومبيا البريطانية	CA	Maple Ridge
+586048	Madona	LV
+1013267	ماديسون هايتس	US	Madison Heights
+270112	Moskovsky District, Saint Petersburg	RU
+502269	بارك ماناساس	US	Manassas Park
+252494	Meitingen	DE
+986302	مونتيفيديو	US	Montevideo
+41985	Malasiqui	PH
+1829357	ميلكريك	US	Millcreek
+997069	مانسا	ZM	Mansa
+844047	موتسو	JP	Motosu	غيفو
+990371	ميوشي	JP	Miyoshi	توكوشيما
+837460	مييافا	SK	Myjava
+867104	موس بوينت	US	Moss Point
+720048	مشكين شهر	IR	Meshginshahr
+2916182	المجدل		Migdal
+4119589	مسحة، سلفيت		Mas-ha
+538915	Mjölby	SE
+2776759	Midreshet Ben-Gurion
+846351	ميازو	JP	Miyazu
+1019991	مارونديرا	ZW	Marondera
+167858	Mladenovac City Municipality	RS
+504447	موكمول	DE	Möckmühl
+4293913	Mymensingh Sadar Upazila	BD
+990910	مونت دورا	US	Mount Dora
+552464	سوق شفابن	DE	Markt Schwaben
+195931	Mandi	IN
+1786045	ماو	TD	Mao
+431889	موروتو، كوتشي	JP	Muroto
+538688	ميدلبيرغ هايتس	US	Middleburg Heights
+773238	ميلاغرو	EC	Milagro
+10862	مونتيليوني دورفييتو	IT	Monteleone d'Orvieto
+502240	مارتينسفيل	US	Martinsville	فرجينيا
+2918645	Matan
+159071	ميخايلوف، ريازان أوبلاست	RU	Mikhaylov
+41996	مانغالدان	PH	Mangaldan
+867106	موتومايا	JP	Motomiya
+990376	ميناميشيمبارا	JP	Minamishimabara
+955441	مانشستر	US	Manchester	ميزوري
+310895	الميادين	SY	Mayadin
+1013700	مارينيت	US	Marinette
+1517595	ميديلتاون	US	Middleton
+6873626	مركة		Mirka
+2451005	Modinagar	IN
+1013379	مافتينج	LS	Mafeteng
+6849813	مخماس		Mikhmas
+850465	ماتسورا	JP	Matsuura
+980109	موناهانز	US	Monahans
+973908	مورفي	US	Murphy
+1641083	جسر موراي	AU	Murray Bridge
+79567	مينا	US	Mena
+141921	ميرابيل	CA	Mirabel
+552523	ملريش اشتات	DE	Mellrichstadt
+577638	مونماوث	US	Monmouth
+494606	مونتشون	KP	Munchon
+158775	ميزين	RU	Mezen'
+961951	ماكوك	US	McCook
+103927888	Moro	PG
+975216	ماسيدونيا	US	Macedonia
+740804	معلولا	SY	Maaloula
+94637	موط	TR	Mut
+15754	ميناميساتسوما	JP	Minamisatsuma
+10842	مونتيكيو	IT	Montecchio
+962936	ميلتون	US	Milton	فلوريدا
+1020419	ماديسون	US	Madison	داكوتا الجنوبية
+522651	ماركت برايت	DE	Marktbreit
+518356	مويزلفيتس	DE	Meuselwitz
+1367930	المزيدية	TR	Mezitli
+775769	ميامي سبرنغز	US	Miami Springs
+79548	ماوميل	US	Maumelle
+2106597	Meadow Woods	US
+79419	مونتايسلو	US	Monticello	أركنساس
+498545	ملدورف	DE	Meldorf
+1890257	مانغوتشي	MW	Mangochi
+2030900	مينت هيل	US	Mint Hill
+575379	مورفيسبورو	US	Murphysboro
+1657590	مانشستر	US	Manchester	آيوا
+304036	متروبوليس	US	Metropolis
+79496	مونروفيل	US	Monroeville
+605054	موراو	AT	Murau
+578373	مونتيسلو	US	Monticello	إلينوي
+911020	Mońki	PL
+337123	ميت غمر	EG	Mit Ghamr
+158788	ملينكي	RU	Melenki
+990465	مياما، فوكوكا	JP	Miyama
+861279	ميماساكا	JP	Mimasaka
+66191	Muttenz	CH
+67033	مودي	US	Moody
+1641893	مورتون غروف	US	Morton Grove
+1018314	مونرو	US	Monroe	أوهايو
+502926	مانسفيلد	DE	Mansfeld
+985279	موركامب	GB	Morecambe
+252036	Manching	DE
+933638	ميزوكوفشد	HU	Mezőkövesd
+2302205	ميلفيندال	US	Melvindale
+69783	Münsingen	CH
+10852	مونتيفرانكو	IT	Montefranco
+639241	Międzyrzecz	PL
+1772621	مانسيو ليما	BR	Mâncio Lima
+515661	مسشتيتن	DE	Meßstetten
+515163	موندركينغن	DE	Munderkingen
+15528101	Miryalaguda	IN
+6758606	مردة		Marda
+753289	Malá Strana	CZ
+513161	Markt Indersdorf	DE
+534442	ميميلسدورف	DE	Memmelsdorf
+548493	ماكورازاكي	JP	Makurazaki
+250866	مكسهوته-هايدهوف	DE	Maxhütte-Haidhof
+937499	معلقرة	TR	Malkara
+701651	Miaoli City	TW
+2752205	مندن	US	Minden
+1025387	ماسين	PH	Maasin
+1026818	مشمار هنيغف		Mishmar HaNegev
+357272	Manolo Fortich	PH
+1004755	ماومي	US	Maumee
+983604	ماموث لاكيس	US	Mammoth Lakes
+1812582	موندلين	US	Mundelein
+853835	مينو غيفو	JP	Mino
+1992845	ميندوتا هايتس	US	Mendota Heights
+1208413	ميكمينفيل	US	McMinnville	تينيسي
+1978797	Murino	RU
+613306	محلات	IR	Mahallat
+315283	Midsayap	PH
+2573916	مانسا	IN	Mansa
+858008	موراياما، ياماغاتا	JP	Murayama
+593435	امبايكي	CF	Mbaïki
+79222	موريلتون	US	Morrilton
+988947	ماراثون	US	Marathon
+520064	مورينغن	DE	Moringen
+988140	مارينا دل راي	US	Marina del Rey
+482504	مابلتون	US	Mapleton
+158393	مغلين	RU	Mglin
+1503514	مراد باشا	TR	Muratpaşa
+956893	مالابورام	IN	Malappuram
+1570626	ميناشا	US	Menasha
+987133	مونتيسانو	US	Montesano
+202498	مونشنبرغ	DE	Müncheberg
+2597644	ميريام	US	Merriam
+2206740	ميدلسبورو	US	Middlesboro
+935810	ميدان شهر	AF	Maidan Shar
+1019382	ميكيون	US	Mequon
+2028159	Morrisville	US
+357299	Maramag	PH
+10858	مونتيجابيوني	IT	Montegabbione
+578686	ميدزيلابورتسى	SK	Medzilaborce
+15243925	مجدل يابا		Majdal Yaba
+158336	ماريانسكي بوساد	RU	Mariinsky Posad
+174468	Malungon	PH
+253371	ميترتايش	DE	Mitterteich
+1002583	ماكوكو	GA	Makokou
+195459	Murcia	PH
+842976	Mátészalka	HU
+50872	موكرن	DE	Möckern
+2579925	ميربور	PK	Mirpur
+973519	مانستر	US	Munster
+304916	Mainleus	DE
+1772613	ماريشال تايوماتورغو	BR	Marechal Thaumaturgo
+6881592	Mithapukur Upazila	BD
+1003709	مونومنت	US	Monument
+830638	Morphou	CY
+1012255	مانشستر	US	Manchester	تينيسي
+736785	Morpeth	GB
+1787576	مينوموني فولز	US	Menomonee Falls
+201173	Marjina Horka	BY
+1018313	مارتينز فيري	US	Martins Ferry
+2729559	مانيستي	US	Manistee
+4280268	Manda Upazila	BD
+2230683	Madhyamgram	IN
+168965	موا	CU	Moa
+1013494	ماتشسني بارك	US	Machesney Park
+55597	مونيوز	PH	Muñoz
+2635319	مينوميني	US	Menominee
+2086666	مينيولا	US	Minneola	فلوريدا
+1924160	موريس	US	Morris	منيسوتا
+744167	Mscislaŭ	BY
+159261	موسكوفسكي	RU	Moskovsky
+534571	وادي العين	MT	Marsaskala
+500080	مويكوفاتش	ME	Mojkovac
+157961	مالميج	RU	Malmyzh
+842318	ميكاسا	JP	Mikasa
+2662991	مانسيرا	PK	Mansehra
+684290	Mont-Saint-Martin	FR
+1798671	Metepec	MX
+3347783	Muradnagar Upazila	BD
+2507175	ماندفيل	US	Mandeville
+595542	ماندوراه	AU	Mandurah
+9948	ماودن	NL	Muiden
+158437	مدين	RU	Medyn
+1337703	Matlock	GB
+1011062	Maldon	GB
+325924	معاليه مخماس		Ma'ale Mikhmas
+595769	موسكيغو	US	Muskego
+829051	مولدوفا نوا	RO	Moldova Nouă
+931859	ميباني	US	Mebane
+33204	Móng Cái	VN
+1014001	مونتغومري	US	Montgomery	أوهايو
+130158	مانتي	US	Manti
+157938	ماكوشينو	RU	Makushino
+2030238	مونت هولي	US	Mount Holly
+3348412	ميرسراي	BD	Mirsharai Upazila
+539528	مرلبرو	GB	Marlborough
+631590	ماونت إيري	US	Mount Airy	كارولاينا الشمالية
+1006179	مونرو	US	Monroe	ويسكونسن
+991055	ميلفورد هافن	GB	Milford Haven
+570085	منديغ	DE	Mendig
+512116	ماساللي	AZ	Masally
+12047	موغلن	DE	Mügeln
+141748	ماسكوش	CA	Mascouche
+3182166	ماونت ستيرلينغ	US	Mount Sterling
+2003096	ميليلاني	US	Mililani
+668214	مايرهوفن	AT	Mayrhofen
+2916830	ميسرة		Meiser
+315244	Makilala	PH
+60575479	مزارع النوباني		Mazari an-Nubani
+701428	ماغونغ	TW	Magong City
+257244	ميترسيل	AT	Mittersill
+2017682	Moncloa-Aravaca	ES
+506289	ماركتلويتن	DE	Marktleuthen
+6754648	مراح رباح		Marah Rabah
+41043	Malgesso	IT
+1020314	Mayarí	CU
+975797	ميزوهو	JP	Mizuho	طوكيو
+585187	المصيدة	MT	Msida
+82279	منغن	DE	Mengen
+195004	Mabinay	PH
+654729	ماكوكيتا	US	Maquoketa
+1904491	مورهيد	US	Morehead
+979362	مرسيدس	US	Mercedes
+579017	ماركهام	US	Markham
+1998830	ماتيسون	US	Matteson
+2410306	Marneuli Municipality	GE
+2776772	Merkaz Shapira
+55707	ماكابيبي	PH	Macabebe
+575526	ماونت كرمل	US	Mount Carmel
+1021427	مورغان سيتي	US	Morgan City
+95122	ميليارينو	IT	Migliarino
+823721	ميغالوبولي، أركاديا	GR	Megalopoli
+1066424	ميدوم	EG	Meidum
+315543	Monkayo	PH
+2414159	مارشفيلد	US	Marshfield	ماساتشوستس
+159097	ميخايلوفكا، سفيردلوفسك أوبلاست	RU	Mikhaylovsk
+2006076	موينغا	BI	Muyinga
+159134	موغوتشا	RU	Mogocha
+2195634	مارشال	US	Marshall	ميشيغان
+558577	مولهايم-كيرليش	DE	Mülheim-Kärlich
+1569608	ميريل	US	Merrill
+951268	منوف	EG	Menouf
+149596	Mena	UA
+570892	مونتسنبرغ	DE	Münzenberg
+1016922	Mänttä-Vilppula	FI
+255187	ماجنا	US	Magna
+2780056	مارتن	US	Martin
+37718	ماسلبره	GB	Musselburgh
+2003833	Marechal Cândido Rondon	BR
+2237531	ماهاسموند	IN	Mahasamund
+58475	Mykolaiv	UA
+1020108	Mostyska	UA
+2272678	مونتيسلو	US	Monticello	إنديانا
+982441	مارلين	US	Marlin
+575288	مارينغو	US	Marengo	إلينوي
+1193955	مانسفيلد	US	Mansfield	ماساتشوستس
+397720	مالي لوسيني	HR	Mali Lošinj
+59731	Malvar	PH
+315497	Maco	PH
+170301	مولبرغ	DE	Mühlberg/Elbe
+1000971	Mrkonjić Grad	BA
+2889247	Mishmarot
+1924806	ماريانا	US	Marianna	فلوريدا
+588919	مولالا	US	Molalla
+1772688	مانوئيل أربانو	BR	Manoel Urbano
+985363	ماكليني	US	Macclenny
+107488	Mamburao	PH
+156090	Maimbung	PH
+422283	Milanówek	PL
+975754	ماديسونفيل	US	Madisonville	تكساس
+2562082	المطرية	EG	Matarieh
+749320	Monor	HU
+1020110	Mumias	KE
+2751231	ميسن	US	Mission
+377741	ماكال	US	McCall
+159041	مينيار	RU	Minyar
+575606	ميندوتا	US	Mendota	إلينوي
+2917270	Matzliah
+3345733	Mohadevpur Upazila	BD
+174457	Malapatan	PH
+2431762	سعوة		Mulada
+2920089	ماغل		Magal
+846239	ماريباسولا	FR	Maripasoula
+985638	Marmaraereğlisi	TR
+623323	مالفرن	GB	Malvern
+949915	مانطيرا	KE	Mandera
+315267	ماتالام	PH	Matalam
+1924308	ماهتوميدي	US	Mahtomedi
+1004646	مازيداغي	TR	Mazıdağı
+1570640	ميدلتون	US	Middleton	ويسكونسن
+876166	Mariental	NA
+1316141	Madina	GH
+493178	Malinao	PH		Bicol Region
+614483	مورهيد سيتي	US	Morehead City
+658855	ماوتهاوزن	AT	Mauthausen
+356518	Mambajao	PH
+2228269	ميدينا	US	Medina	منيسوتا
+1937317	ماديرا	US	Madeira	أوهايو
+74753	Miagao	PH
+2001583	مونتايسلو	US	Monticello	كنتاكي
+157990	مالوارخانغلسك	RU	Maloarkhangelsk
+1017362	Mount Hagen	PG
+275579	ميرينغ	DE	Mering
+2920170	المَرْحَبِيَّة		Merhavia
+985343	مونت سيرينو	US	Monte Sereno
+157930	ماكاروف	RU	Makarov
+1017554	مونتي غراندي	AR	Monte Grande
+1155209	ميدوري-كو	JP	Midori-ku
+1951627	موبي	NG	Mubi
+522056	Malente	DE
+593157	Murfatlar	RO
+747140	Maihar	IN
+684535	ماينارد	US	Maynard
+254974	إرلباخ	DE	Markt Erlbach
+2890000	Ma'agalim
+3117688	مايبو	AR	Maipú
+640453	Myślibórz	PL
+1026402	ميولابوه	ID	Meulaboh
+2218105	ميلينجتون	US	Millington
+157936	ماكارايف	RU	Makaryev
+3347128	مكتاغاسا	BD	Muktagachha Upazila
+998655	مورين	US	Moraine
+1641904	مورتون	US	Morton
+1613499	ماراليك	AM	Maralik
+670009	ماريا إنتسرسدورف	AT	Maria Enzersdorf
+2890190	مفلسيم		Mefalsim
+3349096	Manirampur Upazila	BD
+2917281	مناحميا		Menahemia
+575435	ماسكوتاه	US	Mascoutah
+2625558	Mitino District	RU
+94970	مونتيفيليو	IT	Monteveglio
+846440	مولدوفا ناد بودفوا	SK	Moldava nad Bodvou
+766465	Milovice	CZ
+1958176	Maryino District	RU
+1008912	مونتيسيتو	US	Montecito
+1154649	Minami-ku	JP		كيوتو
+20291	مالتشو	DE	Malchow
+1153982	Minami-ku	JP		محافظة كاناغاوا
+1023619	Magdanly	TM
+1018321	مونت بليستانت	US	Mount Pleasant	نيويورك
+1516548	مالاد سيتي	US	Malad City
+79243	مدفيلد	US	Midfield
+1936178	منطقة مين بوري	TH	Min Buri
+1781692	مامارونيك	US	Mamaroneck
+280012	ماريسفيل	US	Marysville	ميشيغان
+158848	ميشتشوفسك	RU	Meshchovsk
+982501	مولشو	US	Muleshoe
+2401051	ميلتون فريوتر	US	Milton-Freewater
+1132419	Minami-ku	JP		فوكوكا
+315213	M'lang	PH
+2349902	Malout	IN
+20320	ميرو	DE	Mirow
+2357116	ميامي شورز	US	Miami Shores
+1666876	حي مزيمبا	MW	Mzimba
+991268	Mamurras	AL
+2235493	Myronivka	UA
+95124	ميليارو	IT	Migliaro
+959528	مورون	CU	Morón
+2115061	ميدلتاون	US	Middletown	كنتاكي
+3347485	Magura Sadar Upazila	BD
+505803	ميتين	DE	Metten
+16915	ماتشالي	CL	Machalí
+781921	مرسى شلوق	MT	Marsaxlokk
+46875	ماركنويكيرشن	DE	Markneukirchen
+963370	مالطا	US	Malta
+520687	Mocuba	MZ
+79582	ماريانا	US	Marianna	أركنساس
+2614185	Mazor
+2238330	مونكس كورنر	US	Moncks Corner
+2918393	Megadim
+95114	ماسا فسكاليا	IT	Massa Fiscaglia
+1000078	مورافسكا تريبوفا	CZ	Moravská Třebová
+255385	Miastko	PL
+130063	مونتايسلو	US	Monticello	يوتا
+505054	ماركترودآخ	DE	Marktrodach
+315512	Maragusan	PH
+42001	Mangatarem	PH
+954079	ماسابيكوا	US	Massapequa
+69126	Möhlin	CH
+3297273	ماسينا	CD	Masina
+12238167	مادما		Madama, Nablus
+325550	Myślenice	PL
+493132	Malilipot	PH
+162640	ميوراشي	RU	Murashi
+56453	Moncada	PH
+2412514	ماونت كيسكو	US	Mount Kisco
+802142	Maluso	PH
+261440	مالرسدورف-بفافنبرغ	DE	Mallersdorf-Pfaffenberg
+56572	Masinloc	PH
+129992	مورغان	US	Morgan
+2130062	Martinez	US
+50957	مالشين	DE	Malchin
+2920119	Magshimim
+6792479	Maulvibazar Sadar Upazila	BD
+241655	مارينمونستر	DE	Marienmünster
+2920036	Mikhmoret
+507051	بلدية كرانجسكا غورا	SI	Municipality of Kranjska Gora
+520103	مايزنهايم	DE	Meisenheim
+2233852	ميلفورد	US	Milford	أوهايو
+4274372	Madhupur Upazila	BD
+1004510	مبيكا	ZM	Mpika
+3347222	Madaripur Sadar Upazila	BD
+2074305	ماونت فيرنون	US	Mount Vernon	إنديانا
+1375703	ميكانيكسفيل	US	Mechanicsville
+116170766	مجريط	ES	Madrid city
+967361	ميكون	US	Macon
+2127297	مونتغومري	US	Montgomery	إلينوي
+2415358	Mospyne
+1027041	مرسيدس، مقاطعة بوينس آيرس	AR	Mercedes
+3349629	مهيش خالي	BD	Maheshkhali Upazila
+2500754	ميدلوثيان	US	Midlothian
+2359062	موكينا	US	Mokena
+314923	Matanao	PH
+987106	موونت شاستا	US	Mount Shasta
+316125	Medellin	PH
+1191195	مولد	GB	Mold
+580412	ماديسون	US	Madison	جورجيا
+10960049	Madhabpur Upazila	BD
+477955	مشتشونوف	PL	Mszczonów
+79549	مونتيفالو	US	Montevallo
+1962172	Matamoros	MX
+1155280	ميتو-كو	JP	Meitō-ku
+973781	ميليسا	US	Melissa
+2777766	منشية الزبدة		Manshiya Zabda
+1032064	ماسنتا	GN	Macenta
+64627	مانيدورف	CH	Männedorf
+1207982	Minato-ku	JP
+2266624	ميريماك	US	Merrimack	نيوهامبشير
+938562	ماجقة	TR	Maçka
+4307576	Munshiganj Sadar Upazila	BD
+2745116	مسكيغون هايتس	US	Muskegon Heights
+2247902	منتور أون ذا ليك	US	Mentor-on-the-Lake
+977838	ميشين بيند	US	Mission Bend
+1910256	ميليكين	US	Milliken
+2888757	ماتزوفا		Matzuva
+180112	ميندن	US	Minden
+984372	مونتبيلير	US	Montpelier
+754601	ماونت رينيير	US	Mount Rainier
+1569760	مارشفيلد	US	Marshfield	ويسكونسن
+570153	Malmesbury	GB
+3348470	Mirpur Upazila	BD
+504861	ماينبرنهايم	DE	Mainbernheim
+325627	Mogilno	PL
+159240	موسالسك	RU	Mosalsk
+174246	Matnog	PH
+937718	مانسفيلد	US	Mansfield	كونيتيكت
+576804	Mărășești	RO
+139725	موراغ	PL	Morąg
+753693	ميلسبورو	US	Millsboro
+314864	Magsaysay	PH		Davao Region
+530212	موشلن	DE	Mücheln
+1203373	Midori-ku	JP		محافظة كاناغاوا
+174429	Maasim	PH
+191522	Milagros	PH
+680963	Mór	HU
+717933	ميليتش	PL	Milicz
+737830	Mizil	RO
+503515	Marktleugast	DE
+982507	مارفا	US	Marfa
+155241	Mapun	PH
+983871	Maków Mazowiecki	PL
+3347758	Mirzapur Upazila	BD
+1155291	مورياما-كو	JP	Moriyama-ku
+490581	مياكوجيما-كو	JP	Miyakojima Ward
+79240	مولتن	US	Moulton
+142004	ماغوغ	CA	Magog
+542799	مارنة	DE	Marne
+79498	ماونتن فيو	US	Mountain View	أركنساس
+2889588	Moreshet
+1904351	مارينغو	US	Marengo	آيوا
+661502	Mattighofen	AT
+999498	محافظة مانغا	BF	Manga
+1020685	Manaoag	PH
+408162	ميريفيلد	US	Merrifield
+979971	ممفيس	US	Memphis	تكساس
+195018	Manjuyod	PH
+1354910	ميبو	JP	Mibu
+754852	ميدل ريفر	US	Middle River
+1017743	Mukdahan	TH
+2778355	Mesilat Zion
+2920567	موتسا عيليت		Motza Illit
+1076753	Miyamae-ku	JP
+339986	مايلادوثوراي	IN	Mayiladuthurai
+1154570	مينوما-كو	JP	Minuma-ku
+79706	ماريون	US	Marion	ألاباما
+2369466	موسورو	TD	Moussoro
+179290	مارتويلي	GE	Martvili
+1859663	Mazabuka	ZM
+2877380	Miramar	MX
+142082	مون ترمبلان	CA	Mont-Tremblant
+509522	مركندورف	DE	Merkendorf
+485211	ميدوي	US	Midway
+973072	مانور	US	Manor
+1540498	ماتال	LK	Matale
+1987548	ميسون	US	Mason
+3345771	Manikgonj Sadar Upazila	BD
+953462	مابلوود	US	Maplewood	ميزوري
+1822985	مالاتيا سيباستيا	AM	Malatia-Sebastia District
+3345221	مقصودفور	BD	Muksudpur Upazila
+2372590	ماونت هيلثي	US	Mount Healthy
+4305039	Mohanpur Upazila	BD
+55717	Minalin	PH
+1187804	ميديا	US	Media
+3423897	Morrelganj Upazila	BD
+156592	Morshyn	UA
+968021	مونيت	US	Monett
+32525	Maplewood	US		نيوجيرسي
+273970	Malabang	PH
+1186680	مونيسين	US	Monessen
+2229027	ميلاكا	US	Milaca
+2361821	مووندسفيل	US	Moundsville
+3347614	Mehendiganj Upazila	BD
+3345307	ميلاندة، جمالفور	BD	Melandaha Upazila
+1815489	ميلبانك	US	Milbank
+2087713	موربي	IN	Morbi
+1011051	Mestia	GE
+2025450	موند	US	Mound
+1280127	منار، سريلانكا	LK	Mannar
+2241562	Macharla	IN
+985630	ميتسوفو	GR	Metsovo
+754801	مونتجومري	US	Montgomery Village
+2776974	Moledet
+1375384	Mount Vernon	US
+2076109	Moratalaz	ES
+2415851	ميدفيلد	US	Medfield
+855052	Mezőtúr	HU
+2153730	ماسكوت	US	Mascotte
+753062	Montendre	FR
+1207957	ميزوهو-كو	JP	Mizuho-ku
+1883198	ماداوا	NE	Madaoua
+1186932	Mt. Lebanon	US
+1075859	ميهاما-كو	JP	Mihama-ku
+3261046	مورو	US	Morrow
+267975	Magpet	PH
+1017769	Mnichovo Hradiště	CZ
+3344942	مدار غنج	BD	Madarganj Upazila
+315557	Montevista	PH
+2920449	Mishmeret
+3351227	Mirpur Thana	BD
+219820	موناستيريشتشي	UA	Monastyryshche
+974965	ماينغيان	MM	Myingyan
+2888811	Mabu'im
+2920057	مشمار هشفعاه		Mishmar HaShiv'a
+53090	Maria Aurora	PH
+50968	Mosina	PL
+3236167	ماتيكيس	VE	Machiques
+2777088	Maor
+30356	Mankayan	PH
+63442	مينامي-كو	JP	Minami-ku	محافظة هيروشيما
+843009	Marcali	HU
+3323858	Morden	GB
+3349102	Meherpur Sadar Upazila	BD
+2139469	مولفان	US	Mulvane
+185238	ميوشي	JP	Miyoshi	محافظة سايتاما
+643380	Mitzpe Netofa
+935711	مارغيت	US	Margate City	نيوجيرسي
+1816684	ماريارا	VE	Mariara
+1210731	Maha Sarakham	TH
+69071	Münchenbuchsee	CH
+316171	Moalboal	PH
+2558283	Mandi Dabwali	IN
+1043355	مياغينو-كو	JP	Miyagino-ku
+506228	ميتفيتز	DE	Mitwitz
+958685	Masty	BY
+532167	مالبرغ	DE	Mahlberg
+2483821	Mandamarri	IN
+140629139	Maccabim
+202393	مانا، غويانا الفرنسية	FR	Mana
+526539	مونغومو	GQ	Mongomo
+575397	ماديسون	US	Madison	إلينوي
+446394	Malakwal	PK
+575426	ماكلينسبورو	US	McLeansboro
+3347845	Maheshpur Upazila	BD
+1029251	Minami-ku	JP		محافظة سايتاما
+1915277	ماكينليفيل	US	McKinleyville
+575631	مومنسي	US	Momence
+2417412	ميلفورد	US	Milford	نيوهامبشير
+195834	Medina	PH
+1014554	ماكاس	EC	Macas
+3346745	Mathbaria Upazila	BD
+62784	Mendez	PH
+356153	Ma-ayon	PH
+842021	Mustvee	EE
+680497	ماركسفيل	US	Marksville
+1134027	مينامي-كو	JP	Minami-ku	هوكايدو
+267431	المرسى	MT	Marsa
+316080	Madridejos	PH		بيسايا الوسطى
+2232122	مينيتريستا	US	Minnetrista
+148615	Międzyzdroje	PL
+1025661	موسينا	ZA	Musina
+753988	ميلفورد ميل	US	Milford Mill
+753395	ماونت إيري	US	Mount Airy	ماريلند
+81440	مباركة	IR	Mobarakeh
+3043375	Mogaung	MM
+53072	Maddela	PH
+212662	Matanog	PH
+324927	Miechów	PL
+356174	Mambusao	PH
+957530	مولتاي	LT	Molėtai
+1365114	ميناتو-كو	JP	Minato-ku
+4301880	Monohardi Upazila	BD
+191533	Mobo	PH
+55710	Masantol	PH
+926492	Midori-ku	JP		محافظة تشيبا
+315524	Mawab	PH
+735215	بلدة ميدلتاون	US	Middletown
+2742114	مينوكا	US	Minooka
+314885	Malalag	PH
+748485	Morningside Heights	US
+956121	ميلفيل	US	Mehlville	ميزوري
+195418	Manapla	PH
+1012392	ميدلبوري	US	Middlebury	فيرمونت
+56444	Mayantoc	PH
+842961	Mezőberény	HU
+2776350	Mitzpe Aviv
+2777680	Mash'en
+3347547	Mohammadpur Upazila	BD
+2536810	ميدلبورو	US	Middleborough
+16895027	Merkezefendi	TR
+720410	مهران	IR	Mehran
+1022503	Monastyryska	UA
+1424514	ماريون	US	Marion	كارولاينا الجنوبية
+314671	Manay	PH
+2266679	Mtskheta Municipality	GE
+273982	Marantao	PH
+1898719	Myrtle Grove	US
+174442	Maitum	PH
+2229019	موس ليك	US	Moose Lake
+212623	Mamasapano	PH
+356734	Mercedes	PH		Bicol Region
+1018423	ميلتون موبراي	GB	Melton Mowbray
+213227	Matalom	PH
+2430889	ماهدشت	IR	Mahdasht
+969257	ماكغريغور	US	McGregor
+1516205	ميلتون	US	Milton	واشنطن
+1902531	Marrero	US
+174236	Magallanes	PH		Bicol Region
+3345778	Madhukhali Upazila	BD
+1042680	Minami-ku	JP		أوكاياما
+1569998	مونونا	US	Monona
+1020217	مينهد	GB	Minehead
+132271	Molave	PH
+862511	محمود أباد	IR	Mahmudabad
+191512	Mandaon	PH
+956464	Mikashevichy	BY
+187225	Mabini	PH
+1006629	Molochansk	UA
+1378444	ميشنيسفيل	US	Mechanicville
+591872	Mala Vyska	UA
+1934225	ميلان	US	Milan	ميشيغان
+65784	مارغاريت	US	Margaret
+175082	Mondragon	PH
+587388	Mohelnice	CZ
+2446258	مونروي	US	Monroe
+2233860	مونروي فولس	US	Munroe Falls
+1155286	Minami-ku	JP		أيجي
+1971302	Madingou	CG
+2097028	مكة	US	Mecca
+1856043	ميلان	US	Milan	تينيسي
+1021179	Morley	GB
+1760981	ميكو	US	Micco
+720942	منجيل	IR	Manjil
+1898531	مونتفيل	US	Montville
+2709339	Mbouda	CM
+51034	Monte Patria	CL
+1635175	Mahwah	US
+1346925	ماشيكو	JP	Mashiko
+201218	Miadziel	BY
+3091429	Makala	CD
+1623729	موريسفيل	US	Mooresville	إنديانا
+132230	Mahayag	PH
+2501764	المضيق	MA	M'diq
+1235894	مالكشم	GB	Melksham
+16894758	مطلب الشمالية	BD	Matlab Uttar Upazila
+1807660	ماندفيل	JM	Mandeville
+502965	ماركتشتفت	DE	Marktsteft
+2271504	Middleburg	US
+1913353	ماديسون	US	Madison	منيسوتا
+731325	Mszana Dolna	PL
+131367267	معرية		Ma'ariya
+2672774	بلدة ماكومب	US	Macomb Township
+155317	مياشيرو	JP	Miyashiro
+656579	Malaryta	BY
+981185	مونت بلفيو	US	Mont Belvieu
+1014108	مبالا	ZM	Mbala
+2002953	ميكر	US	Meeker
+1013038	ميدلتاون	US	Middletown	رود آيلاند
+1911096	مونتيزوما	US	Montezuma
+1677956	Maiquetía	VE
+142029	ماتان	CA	Matane
+1022789	مونيسينغ	US	Munising
+19894113	منوهر غنج	BD	Monohorgonj Upazila
+984159	ماريكوبا	US	Maricopa	كاليفورنيا
+42006	Mapandan	PH
+213261	ماردة	PH	Merida
+1783539	مرسيدس	AR	Mercedes
+2425873	Makawao	US
+12845	Magsingal	PH
+2569076	March	GB
+2917470	Monsey	US
+955473	ماديسون	US	Madison	نبراسكا
+139406	مون سان هيلير	CA	Mont-Saint-Hilaire
+649514	موغيرود	HU	Mogyoród
+981784	مانفيل	US	Manvel
+1015445	Mae Sot	TH
+983065	مطلب الجنوبية	BD	Matlab Dakshin Upazila
+503067	Marktzeuln	DE
+425586	ميلبوري	US	Millbury
+195799	Magsaysay	PH		مينداناو الشمالية
+753934	ماريلند	US	Maryland City
+1911294	ماونت أير	US	Mount Ayr
+1966875	ماديسونفيل	US	Madisonville	تينيسي
+493204	Manito	PH
+2152301	Maskowski District	BY
+4024698	Municipio 9	IT
+1374832	مونتكلاير	US	Montclair
+1362117	موكيمبوا دا برايا	MZ	Mocímboa da Praia
+274287	Munai	PH
+167183	ماربل فولز	US	Marble Falls
+2582611	Mongar	BT
+2195934	ماغنوليا	US	Magnolia	مسيسيبي
+626873	Makato	PH
+2892204	ميريك	US	Merrick
+593000	مندنهال	US	Mendenhall
+326952	Mursko Središće	HR
+2498357	ماساكوري	TD	Massakory
+973900	ماهيا	US	Mexia
+132561	Manukan	PH
+406500	ميزدرا	BG	Mezdra
+75875	Mabitac	PH
+540513	Millburn	US
+967446	مدرنة	TR	Mudurnu
+2718241	مينودشت	IR	Minudasht
+79459	ملبورن	US	Melbourne	أركنساس
+1520560	Mechinagar Municipality	NP
+103947	Macalelon	PH
+770579	مايز	US	Maize
+1348913	ميراميتشي	CA	Miramichi
+2622887	Maryina Roshcha District	RU
+107482	Magsaysay	PH		مندورو الغربية
+2396842	Mariposa	US
+761439	مورافسكي كروملوف	CZ	Moravský Krumlov
+775888	ميناميسانريكو، مياغي	JP	Minamisanriku
+783570	Market Harborough	GB
+155808	Mainit	PH
+612652	ماشبي	US	Mashpee
+24226	مونكو	SR	Moengo
+888964	مهريز	IR	Mehriz
+3295955	ماديرا أكرس	US	Madera Acres
+1992999	Mango	US
+2028875	ماريون	US	Marion	كارولاينا الشمالية
+357252	Malitbog	PH		بوكيدنون
+2961629	ماكينزي	US	McKenzie
+3347563	Muladi Upazila	BD
+266841	Miory	BY
+208845	Magarao	PH
+131906	Malangas	PH
+1709128	مارسابيت	KE	Marsabit
+575594	ماونت أوليف	US	Mount Olive
+2243637	Maesteg	GB
+283023	Maglód	HU
+275015	Maasin	PH
+116883	ماركتشلنبيرغ	DE	Marktschellenberg
+687798	ميتشام	GB	Mitcham
+2198771	Măgurele	RO
+556484	Międzychód	PL
+49435	Mallig	PH
+1085095	Manchester Township	US		نيوجيرسي
+420303	مونتروز	GB	Montrose
+4305037	Mohanganj Upazila	BD
+2626320	Meshchansky District	RU
+1816961	ماهان	IR	Mahan
+3319094	مونتي شينغولو	AR	Monte Chingolo
+1018209	Murghob	TJ
+507144	مولايتيفو	LK	Mullaitivu
+273960	Maguing	PH
+1005268	Mpumalanga	ZA
+11103996	Markapur	IN
+1014493	Montecristi	EC	Monte Cristi
+273998	Masiu	PH
+651788	Miasteczko Śląskie	PL
+644327	موتيجي	JP	Motegi
+195815	Manticao	PH
+1457909	Madhyapur Thimi	NP
+2236929	Māili	US
+975522	مينارد	US	Menard
+533164	ميلينجن آن ده راين	NL	Millingen aan de Rijn
+1261675	ميريديانفيل	US	Meridianville
+3351177	Mongla Upazila	BD
+132244	Margosatubig	PH
+1958011	موكسفيل	US	Mocksville
+1020338	مليانا	TL	Maliana
+1928372	ميرا لوما	US	Mira Loma
+191544	Monreal	PH
+1625556	مولخو	SE	Mullsjö
+661415	Micheldorf in Oberösterreich	AT
+5154028	Muyinga Commune	BI
+132262	Midsalip	PH
+3295946	مينتون	US	Mentone
+2290700	ميتامورفوسي	GR	Metamorfosi
+1354799	موروياما	JP	Moroyama
+4540228	Masazır	AZ
+782591	Marlboro	US
+2536948	ميدواي	US	Medway
+1015011	Milevsko	CZ
+1569325	ميلتون	US	Milton	ويسكونسن
+1346975	مينوا	JP	Minowa
+946769	Mórahalom	HU
+2249065	Mandapeta	IN
+1088603	ميس لاندينغ	US	Mays Landing
+1020224	مري	PK	Murree
+4274256	Madan Upazila	BD
+963829	Mihăilești	RO
+2708658	Mokolo	CM
+1901255	موسكوي	US	Muscoy
+1773458	محمديه	IR	Mohammadiyeh
+1350953	ماساكي	JP	Masaki
+575470	ماونت كارول	US	Mount Carroll
+212644	Mangudadatu	PH
+273988	Marogong	PH
+1963027	Mozhaysky District	RU
+1346963	ماتسوبوشي	JP	Matsubushi
+706032	Melton	AU
+213190	Mahaplag	PH
+1087192	مارلتون	US	Marlton	نيوجيرسي
+1348269	ميهارو	JP	Miharu
+316101	مالابويوك	PH	Malabuyoc
+2267729	ميتيانا	UG	Mityana
+1345518	ميناكامي	JP	Minakami
+1827283	مغاغة	EG	Maghagha
+3347551	ملاهات، باغرهات	BD	Mollahat Upazila
+753757	ميس تشابل	US	Mays Chapel
+2463847	مونفورد	US	Munford
+1206076	ماشيكي	JP	Mashiki
+195438	Moises Padilla	PH
+1371625	Mims	US
+173688	Macrohon	PH
+2430932	مشكين دشت	IR	Meshkin Dasht
+2483781	Manuguru	IN
+1027573	موتكي	TR	Mutki
+851998	Mosjøen	NO
+851001	Măcin	RO
+502806	Marktgraitz	DE
+3298470	Matete	CD
+3101080	ميلفيل	US	Melville	نيويورك
+855032	Mezőkovácsháza	HU
+1025621	موباي	CF	Mobaye
+2588359	Mākaha	US
+1645063	ميلان	US	Milan	أوهايو
+1019956	Moravské Budějovice	CZ
+1888230	Mamfe	CM
+405303	Maribojoc	PH
+2560244	Middleton	GB		المملكة المتحدة
+264512	ميدلتون	US	Middleton	ماساتشوستس
+213245	Mayorga	PH
+1268795	ميدوبروك	US	Meadowbrook
+504662	Marktschorgast	DE
+286148	مانهاست	US	Manhasset
+994894	ميدلتاون	US	Middletown	بنسيلفانيا
+173701	Malitbog	PH		Eastern Visayas
+588153	مارثا لاك	US	Martha Lake
+273939	Madalum	PH
+540895	مونقو	TD	Mongo
+957326	ماغاواي	MM	Magway
+1982155	مهترلام	AF	Mihtarlam
+1351707	مياكي	JP	Miyaki	ساغا
+991525	ميامي	US	Miami	أريزونا
+2064357	مانهاتن	US	Manhattan	إلينوي
+224781	بلدة مونرو	US	Monroe Township
+2977109	Moro	PK
+2511190	Martvili Municipality	GE
+626935	Malinao	PH		ولاية أكلان
+3085737	Maluku	CD
+2715420	ماسال	IR	Masal
+1164922	Mouchin	FR
+1377155	ماديسون هايهتس	US	Madison Heights
+2287009	Medulla	US
+1883728	مغاليا	US	Magalia
+3473861	Mountain House	US
+16123873	مراح معلا		Marah Ma'alla
+405784	Momchilgrad	BG
+2977263	Mweka	CD
+1360369	Monze	ZM
+5802931	مانليوس	US	Manlius
+2573670	ميدفورد	US	Medford	نيويورك
+2462801	موس بلوف	US	Moss Bluff
+275071	Mina	PH
+970641	ماونت كارميل	US	Mount Carmel
+1584311	Malinalco	MX
+1944901	Monkey Bay	MW
+755118	مانشستر	US	Manchester	ماريلند
+6735083	Mai'Adua	NG
+657748	مانشستر باي ذا سي	US	Manchester-by-the-Sea
+1845607	ماركس	US	Marks
+72337	Morwell	AU
+3346272	Mirzaganj Upazila	BD
+267212	ميلرزفيل	US	Millersville
+274260	Maigo	PH
+51036	Mulchén	CL
+6008143	Mead Valley	US
+14944533	Manéah	GN
+1295841	ملكان	IR	Malekan
+550592	البلدية الأولى	IT	Municipio I
+3347514	Mohammadpur Thana	BD
+933424	Mindszent	HU
+2024937	مورايسفيل	US	Murraysville
+980895	مبيني	GQ	Mbini
+1950648	ماونت بيرل	CA	Mount Pearl
+155819	Malimono	PH
+973084	ميريديان	US	Meridian	تكساس
+2473795	مانياس	TR	Manyas district
+627572	Magallanes	PH		كاراجا
+432255	مونتيسيلو	US	Monticello	نيويورك
+1907120	ماسيندى	UG	Masindi
+1041996	Minami-ku	JP		محافظة أوساكا
+2341879	مارالال	KE	Maralal
+1203258	ميوا	JP	Meiwa
+213174	MacArthur	PH
+3321611	Mont Ngafula	CD
+1051730	مجور	TR	Mucur
+1026053	هشتغرد الجديد	IR	Mehestan
+1349377	Misato	JP		أكيتا
+3497234	Motovilikhinsky City District	RU
+4321798	Maijdee	BD
+927936	Maasbree	NL
+170724	ماهالابي	BW	Mahalapye
+30425	Mayoyao	PH
+1349082	ماتسوشيما	JP	Matsushima
+876960	Minami-ku	JP		كوماموتو
+2127663	ماهومت	US	Mahomet
+1187311	McCandless	US
+1375939	مونتروز	US	Montrose	فرجينيا
+1818943	موهالي هوك	LS	Mohale's Hoek
+596662	Mengerskirchen	DE
+273948	Madamba	PH
+2276259	ميرديث	US	Meredith
+545384	ميدو ليكس	US	Meadow Lakes
+888688	مهدي شهر	IR	Mahdishahr
+3348351	Matiranga Upazila	BD
+2647784	Municipio 7	IT
+2447764	Matías Romero	MX
+539787	بيرولزهايم	DE	Markt Berolzheim
+576690	Market Drayton	GB
+304803	Mezőcsát	HU
+131892	Mabuhay	PH		شبه جزيرة زامبوانجا
+3132444	ماريدي	SS	Maridi
+2081132	Memphis	US
+508998	مارلو	GB	Marlow
+3345291	Mithamain Upazila	BD
+2560573	Mundka	IN
+765472	مونتيموريلوس	MX	Montemorelos
+3451927	ماسيبيكا	US	Massapequa Park
+2537220	Metapán	SV
+1518312	مارسينغ	US	Marsing
+987175	Mārupe	LV
+175682	مونتاغوي	US	Montague
+3345885	ماونت بليستانت	US	Mount Pleasant
+599533	مبارك	UZ	Muborak
+668187	Momignies	BE
+1084401	مورستاون لينولا	US	Moorestown-Lenola
+624678	مونتغمري	US	Montgomery
+155611	Marihatag	PH
+177004	Mulondo	PH
+1072657	Mount Laurel	US
+16928	ميجيلونيس	CL	Mejillones
+3196710	Matana Commune	BI
+33180	مونتاغو	US	Montague
+1503381	مينيهاها	US	Minnehaha
+2281290	مك كوردسفيل	US	McCordsville
+1205980	ميكي	JP	Miki
+1932505	Migori	KE
+936639	ماونت هولي	US	Mount Holly
+4024693	Municipio 4	IT		ميلانو
+1508513	ميدلاند	US	Midland	واشنطن
+4026905	مشتى آقا	AZ	Mashtagha
+2289881	Mundo Novo	BR
+2530947	ميدينا	US	Medina	تينيسي
+626820	Madalag	PH
+1203828	Mihama	JP		أيجي
+2003711	Mariluz	BR
+1639483	ماركاريد	SE	Markaryd
+2493917	Municipio 2	IT		لومبارديا
+1184321	ماونتين توب	US	Mountain Top
+2025936	ميرتل غروف	US	Myrtle Grove
+2669251	ماريفيل	US	Maryville	إلينوي
+16481966	Municipio VII	IT
+213209	Matag-ob	PH
+6817536	منتشة	TR	Menteşe district
+1000373	ماندالغوفي	MN	Mandalgovi
+1814470	Mahoba	IN
+2287173	مينبوري	IN	Mainpuri
+2415962	ميكوليفكا		Mykolaivka
+1027210	موسخاتو	GR	Moschato
+1204123	ميوتا	JP	Miyota
+2429075	Miramar Beach	US
+2229417	مانتورفيل	US	Mantorville
+522347	McGregor	US
+1045113	موجي-كو	JP	Moji-ku
+1019303	Moordrecht	NL
+1261661	مورس هيل	US	Moores Mill
+1392195	Mango	TG
+170830	Masunga	BW
+174343	Maria	PH
+2536706	مانتينو	US	Manteno
+176033	Mahinog	PH
+640925	ميتاكه	JP	Mitake
+1986207	موبا، جمهورية الكونغو الديمقراطية	CD	Moba
+274243	Magsaysay	PH		مينداناو الشمالية
+251311	Milbertshofen-Am Hart	DE
+757298	Moscopole	AL
+1350204	مانو	JP	Mannō-chō
+2351948	موليندو	PE	Mollendo
+723619	ماسينا	US	Massena
+2234250	Mundra	IN
+2734841	Maltby	GB
+1963190	Moskvorechye-Saburovo District	RU
+1085950	مونموث جونكشن	US	Monmouth Junction
+1886651	Malakhovka	RU
+166829	Miercurea Nirajului	RO
+1204435	مينوبو	JP	Minobu
+773041	مايفلور	US	Mayflower Village
+1375964	مانتوفا	US	Mantua
+2736117	Middlewich	GB
+1350098	ميزوماكي	JP	Mizumaki
+155605	Madrid	PH
+2323152	موابا فالي	US	Moapa Valley
+4024691	Municipio 3	IT		ميلانو
+1203589	ميناميشيتا	JP	Minamichita
+1301336	ميرفيلد	GB	Mirfield
+16481977	Municipio X	IT
+1026043	Mardakan	AZ
+6736536	Maine Township	US
+3544447	منغيت	UZ	Mang‘it
+2367627	Marfino District	RU
+1515157	ماونت فيستا	US	Mount Vista
+1570088	مايفيل	US	Mayville
+274272	Matungao	PH
+1131512	Minami-ku	JP		شيزوكا
+984304	Madarounfa	NE
+610589	ميليس	US	Millis
+4024696	Municipio 8	IT
+1210509	ماكوبيتسو	JP	Makubetsu
+2641614	Makariv	UA
+605127	موروليون	MX	Moroleón
+753653	مارلتون	US	Marlton	ماريلند
+2744201	Mesudiye	TR
+1951431	Maghull	GB
+25659	مرجعيون	LB	Marjayoun
+713803	Minsyong Township	TW
+599455	Melchor de Mencos	GT
+3113320	Malmesbury	ZA
+1572516	Magdalena de Kino	MX
+1291379	Mahébourg	MU
+16481961	Municipio VI	IT
+139088	مونت رويال	CA	Mount Royal
+261418	Mizhhirya	UA
+1508441	مالطبي	US	Maltby
+640981	Maryport	GB
+111521	Magsaysay	PH		بالاوان
+769821	ميماتا	JP	Mimata
+1784846	Morena	IN
+6723837	Machong Town	CN
+753993	ميتشلفيل	US	Mitchellville
+314117	Maydolong	PH
+915051	مودريتسه	CZ	Modřice
+816240	Marabut	PH
+1223916	ماسترتون	NZ	Masterton
+1286083	ماكامبا	BI	Makamba
+39523	Marcos	PH
+3332108	Méagui	CI
+141946	مونتماغني	CA	Montmagny
+4243044	Mililani Mauka	US
+1633172	مينيميني	GR	Menemeni
+2685752	ميريدال	US	Merrydale
+1951400	Mpulungu	ZM
+12241857	مدينة زايد	AE	Madinat Zayed
+2543761	مركسيم	BE	Merksem
+1865092	Mulanje	MW
+6784538	المعصرة	EG	Massarah
+75434	محردة	SY	Mharda
+16481953	Municipio V	IT
+175054	Mapanas	PH
+743005	ماي هونغ سون	TH	Mae Hong Son
+3346265	Manpura Upazila	BD
+16939878	Mujibnagar Upazila	BD
+4287636	Medeu district
+20598113	Mahasi	IN
+3505459	مالون	US	Malone
+557529	مورامفيا	BI	Muramvya
+1358900	ميساكي	JP	Misaki	محافظة أوساكا
+2346154	Misantla	MX
+116450968	Málaga City	ES
+1355846	Mailuu-Suu	KG
+149229	Mimoň	CZ
+1205284	Misato	JP		مياغي
+754311	مايو	US	Mayo
+3325520	مولاي عبد الله	MA	Moulay Abdallah	جهة الدار البيضاء سطات
+685775	ماروموري	JP	Marumori
+1013428	موكوتلونج	LS	Mokhotlong
+51003	Murowana Goślina	PL
+1019392	Makinsk	KZ
+1015330	مريج	TR	Meriç
+13059394	Meghna Upazila	BD
+579689	Morden	CA
+1024687	Medvedevo	RU
+957486	قضاء مرمرة	TR	Marmara district
+3468969	ماونت سيناء	US	Mount Sinai
+4311575	ميان تشنو	PK	Mian Channu
+451850	موسومبا	CD	Musumba
+933641	Martonvásár	HU
+2415925	مونسون	US	Monson
+888206	مأمونيه	IR	Mamuniyeh
+1084199	ماديسون بارك	US	Madison Park
+1470987	Malerkotla	IN
+557643	ميشن	CA	Mission
+1373794	ماريون	US	Marion	فرجينيا
+3290197	ماركوري	CI	Marcory
+29082	Manabo	PH
+3462195	ماستيك	US	Mastic
+3333478	مضايا	SY	Madaya
+1186428	Montgomeryville	US
+3016629	Manalapan Township	US
+4024695	Municipio 6	IT
+174620	Magdiwang	PH
+2484729	Mira Monte	US
+924129	Misato	JP		محافظة سايتاما
+2648246	Municipio 5	IT		لومبارديا
+1205383	ميتانه	JP	Mitane
+1789757	ميلتون	US	Milton	فيرمونت
+266188	Manikchhari Upazila	BD
+1854188	مهرفلت	GB	Magherafelt
+16003470	Municipio III	IT
+239017	ماغالوف	ES	Magaluf
+1345571	موري	JP	Mori
+16923	ماريا إيلينا	CL	María Elena
+785258	Mali Iđoš	RS
+2427117	Mníšek pod Brdy	CZ
+2572235	ميدلبوري	US	Middlebury	كونيتيكت
+1018542	Musabeyli	TR
+142058	مونت لوريل	CA	Mont-Laurier
+3313488	Midway City	US
+1667693	ماكوا	CG	Makoua
+2338797	ميليسيا	GR	Melissia
+132566	Mutia	PH
+3260005	ماكات	KZ	Makat
+2539175	ميندون	US	Mendon	ماساتشوستس
+5789553	Milton Township	US
+1892158	Maputsoe	LS
+2543304	Marehra	IN
+1920969	بلدة ميريديان تشارتر	US	Meridian Charter Township
+691739	مطماطة	NZ	Matamata
+509716	Manly	AU
+1962453	Macuspana	MX
+1896917	Mizque	BO
+16482002	Municipio XIV	IT
+452706	Morón	VE
+4145545	Mytishchi urban settlement	RU
+1022976	ميلان	US	Milan	إلينوي
+1087077	ميستيك آيلاند	US	Mystic Island
+3313618	Murrells Inlet	US
+2552430	Madeley	GB
+944292	موتول، يوكاتان	MX	Motul
+816296	Motiong	PH
+270290	Madruga	CU
+2423640	محمود أباد نمونه	IR	Mahmudabad Nemuneh
+3499878	منغز	SI	Mengeš
+1347404	ميناميمينوا	JP	Minamiminowa
+992747	Mampong	GH
+276004	Murgeni	RO
+16481947	Municipio IX	IT
+1210480	ميمورو	JP	Memuro
+1010639	Mount Barker	AU
+1949329	Moskovsky Administrative District	RU
+2315279	Mountain Park	US
+1205928	موتوبو	JP	Motobu
+2916618	Monroe	US
+1374364	Matsumae	JP
+1502741	مانشستر	US	Manchester	واشنطن
+1923693	مالانغاوا	NP	Malangawa
+2302316	ميريماك	US	Merrimac	ماساتشوستس
+1335832	Mayma	RU
+6008158	Meadowbrook	US
+4304267	Moskovsky City District, Nizhny Novgorod	RU
+2226176	ماونت هورب	US	Mount Horeb
+1073965	Mount Olive Township	US
+1187152	موكاوا	JP	Mukawa
+2400322	ميلفورد	US	Milford	ميشيغان
+3498842	مطاي	EG	Matai
+16003516	Municipio IV	IT
+658207	Mella	CU
+2528138	مينيسيفان	AZ	Mincivan
+1206010	ماتسوشيجه	JP	Matsushige
+888790	ملاثاني	IR	Mollasani
+262661	Martfű	HU
+222825	ماتسوكاوا	JP	Matsukawa	ناغانو
+1938572	المحمودية	EG	Mahmoudiyah
+4304269	Moskovskiy Rayon, Cheboksary	RU
+3429329	Manthraalayam	IN
+3306408	Mirpur Mathelo	PK
+3123478	منكن	TR	Mengen
+2414172	ماريون	US	Marion	ماساتشوستس
+25247574	Mankono	CI
+3460208	مانورفيل	US	Manorville
+3435496	Municipality of Kanal ob Soči	SI
+16494134	Municipio II	IT
+1205058	مينامي ايزو	JP	Minamiaizu
+122744	Maida Vale	GB
+1088116	مورغانفيل	US	Morganville
+976870	ميلا دوسي	US	Mila Doce
+3449083	مالفرين	US	Malverne
+6748076	Mandimba	MZ
+2719327	ميسن	NO	Mysen
+765820	Monte Caseros	AR
+3460277	ميلر بلايس	US	Miller Place
+406393	Maripipi	PH
+1023313	مازغيرت	TR	Mazgirt
+961017	ميرفي	US	Murphy
+3470455	مدينا	US	Medina	نيويورك
+2481200	Mangalsen	NP
+599114	مونستروس	SE	Mönsterås
+1007185	Meijel	NL
+2483031	Montville	US
+1615373	Maasbracht	NL
+1345966	مينابه	JP	Minabe
+256060	Munshiganj	BD
+1347526	ميناميتشيزن	JP	Minami-Echizen
+16482005	Municipio XV	IT
+706732	Madou District	TW
+31508472	Malidegao	PH
+3695872	Mailsi waheed arain wahin	PK
+957375	Mercedes	BR
+734743	Moreton-in-Marsh	GB
+1206868	مياكو	JP	Miyako
+1926518	مغا	RU	Mga
+6007992	McNair	US
+1151582	ماتام	SN	Matam
+1951490	Mrauk U	MM
+16481986	Municipio XI	IT
+2193944	ميروكس	US	Meraux
+1953784	Murmashi	RU
+81276	Monnickendam	NL
+429741	Morant Bay	JM
+1949551	Mostovskoy, Krasnodar Krai	RU
+768083	موتسوزاوا	JP	Mutsuzawa
+1420012	مو	AU	Moe
+1345365	مينانو	JP	Minano
+1156100	ميساكي	JP	Misaki	أوكاياما
+1111031	ميناميسه	JP	Minamiise
+1800611	Montagu	ZA
+1280822	Maków Podhalański	PL
+973477	Murillo	US
+3015360	Medford	US
+1882406	Mablethorpe	GB
+3175104	ماتو	ET	Metu
+4282080	Markova	RU
+1354319	Mori	JP
+282802	ماتابويسيت	US	Mattapoisett
+1011873	ماناتوتو	TL	Manatuto
+2370269	مك فارلاند	US	McFarland
+3461593	مايرز كورنر	US	Myers Corner
+3657448	Mitrovica Municipality
+3461670	ميدل آيلاند	US	Middle Island
+3316218	مونتيسيلو	US	Monticello	لويزيانا
+1177020	Mikepércs	HU
+16925	María Pinto	CL
+1203179	ميهو	JP	Miho
+55624072	Mukaza	BI
+16481992	Municipio XII	IT
+2613953	ميمند	IR	Meymand
+754902	مارلو هايهتس	US	Marlow Heights
+206345	Massandra
+6721179	معرة مصرين	SY	Maarrat Misrin
+1944828	Monino	RU
+141420	ماريفيل	CA	Marieville
+6777958	Marumsco	US
+2490962	Mestia Municipality	GE
+572000	Mkushi	ZM
+2360749	ميدل فالي	US	Middle Valley
+711693	Minami-ku	JP		نييغاتا
+2113964	موني	US	Monee
+104880774	ملولونغو	KE	Mlolongo
+6732721	Mahabubabad	IN
+706754	Meinong District	TW
+2914843	ماروبرة	AU	Maroubra
+16481997	Municipio XIII	IT
+1956313	موينيلونغا	ZM	Mwinilunga
+1440437	Mecitözü	TR
+385569	منوجان	IR	Manujan
+2450807	مروست	IR	Marvast
+912758	ريف ماغداغاتشي	RU	Magdagachi
+3847075	مرحمت	UZ	Marhamat
+613441	ميدلفارت	DK	Middelfart
+2283203	Mhow	IN
+3349069	محالصري	BD	Mahalchhari Upazila
+2563988	Mahiari	IN
+1203799	ميهاما	JP	Mihama	ميه
+142192	مرسييه	CA	Mercier
+16495467	Municipio VIII	IT
+1438673	ميلنغافي	GB	Milngavie
+284348	Mexborough	GB
+1029774	مرغول	TR	Murgul
+1348209	موغامي	JP	Mogami
+14624862	المجلد	SD	Mujlad
+3286489	مانونو، جمهورية الكونغو الديمقراطية	CD	Manono
+1014310	Manevychi	UA
+786400	موكوناغو	US	Mukwonago
+6747827	Mandaqui District	BR
+629384	Mihama	JP		فوكوي
+1203274	Meiwa	JP		غونما
+1016881	Marcos Juárez	AR
+374245	مورومبي	BR	Morumbi
+888074	مصيري	IR	Masiri
+6723341	Machachi	EC
+1005701	Marudi	MY
+1535327	Mosman	AU
+141717	مونت جولي	CA	Mont-Joli
+1347432	موراتا	JP	Murata
+1894260	Middletown Township	US		بنسيلفانيا
+3708930	مالتا	US	Malta
+2378331	مارفين	US	Marvin
+367289	Montgomery Township	US		نيوجيرسي
+3246442	Mithi	PK
+280506	Malton	GB
+1907375	مساقط	TD	Massaguet
+1042511	ميهارا-كو	JP	Mihara-ku
+252748	Mithankot	PK
+4277416	Mala Tokmachka	UA
+314129	Mercedes	PH		سامار الشرقية
+1925129	Manikganj	BD
+14823659	Muhuta	BI
+1089240	Mercerville-Hamilton Square	US
+10323671	Manhiça	MZ
+9300178	Moema District	BR
+12716720	Mandal	NO
+648215	Montecarlo	AR
+4304266	Moscow city district	RU
+11128896	Minzhong Subdistrict	CN
+2469852	ماونتن آش	GB	Mountain Ash
+991680	مار دي آجو	AR	Mar de Ajó
+2916103	مسكوت	AU	Mascot
+987748	Malahide	IE
+709989	Mailiao Township	TW
+1072712	مورستاون	US	Moorestown
+3299782	بلدية مويكوفاتش	ME	Mojkovac Municipality
+1202786	مانازورو	JP	Manazuru
+708728	Mingjian Township	TW
+3303551	Mboro	SN
+2450903	Muni Ki Reti	IN
+6723044	ماكيدون	US	Macedon
+4304232	Moskovsky District	RU
+3844842	أنجانجويو	MX	Mineral de Angangueo
+4291595	Metallurgicheskii District	RU
+2152435	Miramar	AR
+123539728	Mugda Thana	BD
+6783303	Masisi	CD
+270310	Melena del Sur	CU
+1202796	ماتسودا	JP	Matsuda
+3460219	ماونت أيفي	US	Mount Ivy
+20270603	Martínez de la Torre	MX
+3334073	M’batto	CI
+1952600	Mumbwa	ZM
+3460520	ماهوبات	US	Mahopac
+1761180	Mooca District	BR
+74033	Margaret River	AU
+2094435	Medvode	SI
+6729535	Maférinya	GN
+587738	مهرستان	IR	Mehrestan
+1700135	Midhurst	GB
+4304268	Moskovsky City District, Tver	RU
+1368576	مانسوا	GW	Mansôa
+1616963	Monteros	AR
+959501	ميادا	JP	Miyada
+1073940	Morris Township	US		نيوجيرسي
+1374564	Marine Corps Base Quantico	US
+6797156	مايفيلد	US	Mayfield	نيويورك
+1208526	ميفوني	JP	Mifune
+975788	Morki	RU
+6749340	Manheim Township	US
+1886040	Majagua	CU
+3951505	Mammad Amin Rasulzade	AZ
+3809214	Map Ta Phut	TH
+1579325	Machagai	AR
+3710243	مارسلوس	US	Marcellus
+4032083	Municipal Okrug #65	RU
+3831503	Matushkino District	RU
+1019407	Mykhailivka	UA
+939769	Maslyanino	RU
+1904228	ملفورت	CA	Melfort
+3449072	مانورهيفن	US	Manorhaven
+3867163	Municipality 6 of Naples	IT
+6724168	Mack	US
+1716776	ميرجاوه	IR	Mirjaveh
+751418	Manuel Tames	CU
+6016471	Mill Creek East	US
+2540915	Marandahalli	IN
+2024412	Mukim Berakas 'B'	BN
+2415228	مريانج	IR	Maryanaj
+938271	Methil	GB
+3303518	M’bengué	CI
+2240567	Moss Side	GB
+1003791	ماماكاتينغ	US	Mamakating
+2361002	Molzhaninovsky District	RU
+1203741	ميناميزو	JP	Minamiizu
+816267	Matuguinao	PH
+1203513	مياكي	JP	Miyake	نارا
+2737155	Meltham	GB
+20250866	Maravatío de Ocampo	MX
+4198351	Muara Enim	ID
+1018882	Meerzorg	SR
+314096	Maslog	PH
+1347453	ميكاوا	JP	Mikawa
+6858683	Millcreek Township	US
+1008383	ميوسولبروك	AU	Muswellbrook
+1631680	Market Weighton	GB
+3017730	Maple Shade	US
+3123263	ماركي	US	Marcy
+3867166	Municipality 9 of Naples	IT
+2840891	Monfort Heights	US
+3461049	ماستيك بيتش	US	Mastic Beach
+1924337	Mesyagutovo	RU
+20146883	Melchor Ocampo	MX
+6827447	Miami Township	US		أوهايو
+4306811	Muktagachha	BD
+2447484	مارلبورو	US	Marlborough	كونيتيكت
+1014625	امحاميد الغزلان	MA	M'Hamid El Ghizlane
+6902293	Monroe Township	US		نيوجيرسي
+1300325	المحبس		Mahbes
+4382582	ماريكفيل	AU	Marrickville
+1346934	Magnitka	RU
+613847	Mossley	GB
+2116833	Mocorito	MX
+14331791	مابا	CN	Maba Town
+1204524	ماتسوكاوا	JP	Matsukawa	ناغانو
+2438584	مهردشت	IR	Mehrdasht
+30534	Mamlyut
+3867156	Municipality 10 of Naples	IT
+3460049	ميكانيكستاون	US	Mechanicstown
+166365	Mmadinare	BW
+1887264	Marine Corps Base Hawaii	US
+2658207	Mlyniv	UA
+4139824	مخدوم قلي فراغي	TM	Magtymguly
+3284970	Mamedkala	RU
+3867161	Municipality 4 of Naples	IT
+1003332	Moorreesburg	ZA
+287716	المدامود	EG	Medamud
+3862389	Monte Sacro	IT
+1892048	Mapimí	MX
+1948991	Moshkovo	RU
+12242935	مسطرد	EG	Musturud
+3867165	Municipality 8 of Naples	IT
+1073787	Middle Township	US		نيوجيرسي
+3280854	Makiso	CD
+1382440	مندلي	IQ	Mandali
+24019772	Murcia City	ES
+3866443	Motozintla de Mendoza	MX
+1234789	Midsomer Norton	GB
+1350969	ميناميتانه	JP	Minamitane
+3325538	مولاي بو سلهام	MA	Moulay Bousselham
+1208563	ميناميسومي	JP	Minamiōsumi-chō
+3472285	Martinsville	US
+3708333	مارلبورو	US	Marlborough	نيويورك
+2247212	Manikpur	IN
+2874302	Montrose-Ghent	US
+6843231	Midway	US
+862350	ميانرود	IR	Mianrud
+2407837	ممقان	IR	Mamqan
+3109029	ميتساميهولي	KM	Mitsamiouli
+377962	ميخاليجك	TR	Mihalıççık district
+2022737	Masonboro	US
+925238	Miami Township	US		أوهايو
+794063	Malishevë Municipality	XK
+10587563	Molde	NO
+2490410	Mukim Sengkurong	BN
+283124	Municipality 7 of Naples	IT
+766021	مورياو	US	Moreau
+6917700	Motijheel Thana	BD
+11114612	Meitang Town, Puning	CN
+2563863	Madanpur	IN
+828526	مورويلومباه	AU	Murwillumbah
+59819	مودجي	AU	Mudgee
+1349021	ماموروغاوا	JP	Mamurogawa
+1156186	ميساسا	JP	Misasa
+1921811	Merki	KZ
+66269909	Mount Roskill	NZ
+6818334	Mercerville	US
+1904137	Martensville	CA
+6745198	Maléa	GN
+2628817	Molochny	RU
+107653482	Modhyanagar Upazila	BD
+3325542	مولاي إبراهيم	MA	Moulay Brahim
+6711902	M'bahiakro	CI
+1020745	Mazamitla	MX
+4292682	Miasskoye	RU
+1926446	ملبورن	GB	Melbourn
+6711869	المهاية	MA	M'Haya
+597458	ماباروما		Mabaruma
+1677434	ماي بن	JM	May Pen
+1009179	مويالي		Moyale
+2353893	المقدادية	IQ	Muqdadiyah
+24009568	Mataró	ES
+3331944	مزوضة	MA	Mzouda
+2447269	Madera	MX
+6747240	مانشستر	US	Manchester	نيويورك
+1022734	Melenci	RS
+1943221	Mokshan	RU
+187859	موري	AU	Moree
+3277577	Mahapleu	CI
+368740	Millom	GB
+2617085	مهر	IR	Mohr
+11175830	Mazhang Town	CN
+406809	Malysheva	RU
+135926217	Mwaro	BI
+15273763	Mae Sai	TH
+10945102	Mengding Town	CN
+674749	ميساتو	JP	Misato	كوماموتو
+5814378	Marple Township	US
+609390	Minster	GB
+2064670	Malaya Purga	RU
+2000119	Maxcanú	MX
+1948575	موريستاون	US	Morristown	فيرمونت
+1746026	Morinville	CA
+2391321	مانكيفكا	UA	Mankivka
+20234896	Mitras Poniente	MX
+3460242	ماتيدال	US	Mattydale
+6844016	Mifflin Township	US		أوهايو
+1337651	مارش هاربر	BS	Marsh Harbour
+2290035	Manlio Fabio Altamirano	MX
+2981190	Meckhe	SN
+1351153	مينامي	JP	Minami
+4275082	Maysky	RU
+2494484	Melbourne	GB
+1771026	Moon Township	US
+478556	مكسيكو	US	Mexico	نيويورك
+1952924	Mukim Berakas 'A'	BN
+11115414	Meilong Town	CN
+14281188	ماباي	CN	Mabai Town
+11116217	Mianhu Town	CN
+969825	Mongoumba	CF
+7997963	Marion Township	US		أوهايو
+10901214	Menglang Town	CN
+1076917	Mishkino	RU		بشكيرستان
+1850360	Market Deeping	GB
+3475128	Mills River	US
+1616311	Maarn	NL
+13418001	Moss	NO
+4288843	Mezhozyorny	RU
+2673443	Meghraj	IN
+16580476	Municipio 1	IT
+4280256	Manhush	UA
+2365615	Mukim Mentiri	BN
+39137	Metsimotlhaba	BW
+3276135	Madzhalis	RU
+1203565	ميهاما	JP	Mihama	محافظة واكاياما
+666498	Mijdrecht	NL
+1008963	Mamporal	VE
+971242	Middleborough Center	US
+290569	Milove	UA
+2620898	ميلاجرد	IR	Milajerd
+3708911	ماربلتاون	US	Marbletown
+4274933	Mayna	RU
+3412924	Maidukuru	IN
+11690508	Mansfield Center	US
+638946	Mangistau	KZ
+599374	Mačuliščy	BY
+707772	Mituo District	TW
+27768603	Miahuatlán de Porfirio Díaz	MX
+258845	Mikhaylovskoye, Altai Krai	RU
+2560293	Mhlume	SZ
+6917688	Motihar Thana	BD
+2364102	Mukim Gadong 'A'	BN
+953723	Morteros	AR
+3866969	Mukim Gadong 'B'	BN
+4307927	Murgap	TM
+20252359	Miguel Alemán	MX
+915662	Markivka	UA
+1221589	Minchinhampton	GB
+4305009	مهاجران	IR	Mohajeran
+6801584	McHenry Township	US
+718400	Meishan Township	TW
+6005505	Massanetta Springs	US
+2223358	Ması	KG
+282908	Moka	MU
+5991337	Maneadero	MX
+6926223	Moussaya	GN
+4307096	مونديباش	RU	Mundybash
+1067769	Mrakovo	RU
+2621588	مانغ	CN	Mangshi Town
+9042427	Missouri Township	US
+138997	مونتريال وست	CA	Montreal West
+2546007	Mokhsogollokh	RU
+13821756	Mancheng Town	CN
+1027060	Mari-Turek	RU
+12736006	Mulongo	CD
+4308064	Murinsky urban settlement	RU
+6748616	محافظة مانجي	CD	Mangai
+111607005	Mehregan, Qazvin	IR
+3305200	ملوسة	MA	Melloussa
+4122081	مهر آباد	TJ	Mehrobod
+12245024	مليط	SD	Mellit
+1894369	Muhlenberg Township	US
+1999815	Murovani Kurylivtsi	UA
+2706037	Mama	RU
+3179174	Monifieth	GB
+149688	Mill Hill	GB
+3430279	Medchal	IN
+2604898	Mengomeyén	GQ
+2564114	Muragachha	IN		بنغال الغربية
+11116213	Mianyang, Wuhua County	CN
+378711	Maloshuyka	RU
+2407891	مهربان	IR	Mehraban
+3416802	Madakasira	IN
+12245176	مناصرة	MA	Mnasra
+4032306	Municipal Okrug #72	RU
+849090	Mezhdurechensky	RU
+3842266	مادوان العلیا	IR	Madavan-e Olya
+3849407	مرجغل	IR	Marjaghal
+1921150	Mercato	IT
+2633401	مرزنأباد	IR	Marzanabad
+4165205	مطوبس	EG	Metoubes
+3014914	Mantua	US
+3100282	ماسة	MA	Massa
+3177467	Majur	RS
+1182528	Maple Glen	US
+4123759	نيكولسكي	UA	Mykilske
+1027065	Mendeleyevo	RU
+14214072	Mitte	DE		سكسونيا
+2563874	Maslandapur	IN
+61500535	Municipio 2	IT		بولية
+3324290	Morokro	CI
+3709248	ميندون	US	Mendon	نيويورك
+3315058	Minignan	CI
+3490542	Modřany	CZ
+4276056	Maksatikha	RU
+6722685	ماكارا	EC	Macará
+3276485	Maféré	CI
+4277906	Malynivka	UA
+2601120	Miabi	CD
+20145219	Marfil	MX
+13123829	Mafinga	TZ
+1134852	ماركوبولون، أتيكي	GR	Markopoulo Mesogaias
+3276081	Madinani	CI
+20149465	Mixquiahuala	MX
+1622488	مارستون غرين	GB	Marston Green
+1904178	ميدو لايك	CA	Meadow Lake
+6747222	Manchester	US
+2563969	Makardaha	IN
+6820498	Merrylands	AU
+1453938	Milkovo, Kamchatka Krai	RU
+5800744	Marion Township	US		آيوا
+4297601	Mikhaylovka	RU		بريمورسكي كراي
+3322571	Monte Sacro Alto	IT
+1899775	Maryanovka	RU
+3867455	Murygino	RU
+3845187	Mapastepec	MX
+3708887	مين	US	Maine
+6841985	Middleton	GB		المملكة المتحدة
+3254670	Minatitlán	MX
+3348229	Macusani	PE
+16343722	Metpalle	IN
+4280028	Mamontovo	RU
+11087928	Mingxing	CN
+2369007	مقران	MA	Mograne
+4122080	Mu'minobod	TJ
+6899470	مونغبوالو	CD	Mongbwalu
+913292	مويامبا	SL	Moyamba
+3287440	Marandallah	CI
+1204017	ماتسوزاكي	JP	Matsuzaki	شيزوكا
+6787452	Matihani	NP
+6728156	Madison Township	US		أوهايو
+2359181	موا	TO	Muʻa
+708020	Manjhou township	TW
+6905812	Montgomery Township	US		بنسيلفانيا
+1014561	ماريبوروه	AU	Maryborough
+24012588	Marbella	ES
+10901237	Menghai Town	CN
+4276832	Mala Danylivka	UA
+1022156	Mporokoso	ZM
+3312697	ميدلوثيان فرجينيا	US	Midlothian
+3711197	مبوابوا	TZ	Mpwapwa
+4304958	Motygino, Krasnoyarsk Krai	RU
+1921089	Meramec Township	US		ميزوري
+2040011	Molodizhne
+15779389	Mankent	KZ
+3292729	McCalla	US
+10901281	Menglong Town	CN
+1953067	Mukim Seria	BN
+4371143	محمديار	IR	Mohammadyar
+1615982	Milnrow	GB
+10917776	Mingzhou Town, Suide	CN
+3305771	Mendi	ET
+4030154	Municipal Okrug #21	RU
+10901270	Mengla Town	CN		يونان
+5695746	Moraine Township	US
+6944401	المزيريب	SY	Muzayrib
+2379465	Manma	NP
+3708719	مونت هوب	US	Mount Hope
+14382543	Mata	CN
+2621304	معمولان	IR	Mamulan
+514089	Mattenhof-Weissenbühl	CH
+2817215	Medvyodovskaya	RU
+2629429	ماه نشان	IR	Mah Neshan
+1938002	Miranda	VE
+6008135	ميد	US	Mead
+883803	Mitte	DE		سكسونيا السفلى
+3418988	Mummidivaram	IN
+3277572	Mahandiana Soukourani	CI
+14183750	Majie Town	CN		يونان
+3401092	Morriston	GB
+529807	Máncora	PE
+1884191	Magistralny	RU
+111669	Mezhova	UA
+1612169	Mountsorrel	GB
+2560629	Murgathaul	IN
+1184681	مينامياسو	JP	Minamiaso
+11175690	Magang Town	CN		غوانغدونغ
+14215956	موط	EG	Mut
+1906440	Maryland Heights Township	US
+2310605	ميرينا	GR	Myrina
+11067832	Micheng Town	CN
+1014433	Mapiri	BO
+4284566	Matveev Kurgan	RU
+4120441	زافودا موسرينتجن	RU	Mosrentgen
+24012728	Majadahonda	ES
+1894520	Mareeba	AU
+6012637	Miami Heights	US
+378048	Meihua	CN
+4026654	Moyock	US
+2637935	مانجيلاو	US	Mangilao
+1939189	Missouri River Township	US
+1586921	Moonee Ponds	AU
+3306624	مرس الخير	MA	Mers El Kheir
+2365651	Mukim Kilanas	BN
+15250252	Masi-Manimba	CD
+1070741	Mariinsky	RU
+13894423	Mapaoquan Town	CN
+3709070	مينوكوا	US	Minocqua
+219358	Mierzyn	PL
+4306916	Mullovka	RU
+3306491	ميريمبولا	AU	Merimbula
+5423099	مدينة الأمل	EG	Madinat El-Amal
+6751401	Manor Township	US
+4309425	Myrzakent	KZ
+3701926	Mokrous	RU
+6728174	Madison Township	US		أوهايو
+12939237	Mylavaram	IN
+2720623	Micomiseng	GQ
+14378890	Maichen Town	CN
+3708496	ميلو	US	Milo
+3133261	Meopham	GB
+4302346	مورانبا	AU	Moranbah
+6858372	Mill Park	AU
+1016694	مويري	GR	Moires
+13691499	Maying	CN		شنشي
+2244101	Madhusudanpur	IN		بنغال الغربية
+3282073	Malika	SN
+3420577	Madugula	IN		أندرا برديش
+80810	ميمه	IR	Meymeh
+3297519	Massala	CI
+707766	Majia Township	TW
+1945561	Montalbán	VE
+2919349	Marlboro Village	US
+11059198	Maralbexi Town	CN
+1931973	Midland Township	US
+27768580	Mazatán	MX
+996118	Mpongwe	ZM
+1949291	Moskalenki	RU
+14391367	Ma'an Town	CN
+3428812	موكلتورو	IN	Mogalthur
+1997424	Muna	MX
+993913	Małkinia Górna	PL
+6753695	Maotai	CN
+28149795	Municipio I Centro Est	IT
+1058685	Miano	IT
+1749078	Monterrico	AR
+11087951	Mingyuedian Town	CN
+4297635	Mikhaylovka	RU		بشكيرستان
+1011449	Mahdalynivka	UA
+3565011	Moravská Ostrava a Přívoz	CZ
+6933974	Mulgrave	AU
+1953083	Mukim Liang	BN
+3523096	Moreh	IN
+22030523	McRae-Helena	US
+4032362	Municipal Okrug #75	RU
+4275183	Mayya	RU
+4308911	Muxax	AZ
+14184546	Majie Town	CN		يونان
+1945985	Montecalvario	IT
+852674	Markelo	NL
+3350078	Municipal Okrug 15	RU
+1049396	Monorierdő	HU
+3303708	مك ماسترفيل	CA	McMasterville
+11063249	Miaojie Town	CN
+11114814	Meichuan	CN
+1811070	Moudania	GR
+6024554	ميت سلسيل	EG	Mit Salsil
+624065	Molesey	GB
+2490398	Mukim Serasa	BN
+1280266	Mikhnevo	RU
+3299405	مير اللفت	MA	Mirleft
+4810120	ميرآباد	IR	Mirabad
+13664111	Masanchi	KZ
+2072354	Maiaky	UA
+12238743	متوح	MA	Mettouh
+2423572	مجن	IR	Mojen
+11147526	Mingzhou Town	CN
+1953795	Muromtsevo	RU
+515240	Macuto	VE
+6913013	مورننغتون	AU	Mornington
+4294102	Mindyak	RU
+1799536	Melnikovo	RU
+1780393	Mongmong-Toto-Maite	US
+6924525	Mount Waverley	AU
+6748057	مانديانا	GN	Mandiana
+13124134	Mkonze	TZ
+4031795	Municipal Okrug #54	RU
+1952168	Mulino	RU
+6772452	Marple	GB
+14283094	Mohan Town	CN
+3324945	Moss Vale	AU
+2365632	Mukim Kota Batu	BN
+6723416	Machang, Qing County	CN
+135108615	Makanjila	MW
+6872779	Miranda	AU
+6711890	مزم صنهاجة	MA	M'Zem Sanhaja
+6933362	Mujum	TJ
+9041962	Mansfield Township	US		أوهايو
+4278606	Malye Derbety	RU
+106869503	Manresa	ES
+24014354	Mairena del Aljarafe	ES
+1957900	Möhringen	DE
+3862955	Moreton	GB
+49286912	Montijo	PT
+3524703	Moravská Ostrava	CZ
+3121010	إمبيني	KM	Mbéni
+122874269	Mudaka	CD
+11407548	Minami-Senju	JP
+6726176	مداغ	MA	Madagh
+589637	بلدة ميلفورد	US	Milford Township
+2365680	Mukim Pengkalan Batu	BN
+2477347	Martadi	NP
+1077964	Millstone Township	US
+1938203	بلدة ماونت موريس	US	Mount Morris Township
+6920500	Mount Druitt	AU
+1505203	Mill Plain	US
+6922032	Mount Martha	AU
+6837776	Michigan Township	US
+522012	Monasterevin	IE
+6727699	Madibira	TZ
+4299929	Moiynkum	KZ
+55664364	ميرزا تورسونزاده	TJ	Mirzo Tursunzoda
+61989329	Matla	IN
+5487677	Moline Township	US
+6725827	Macultepec	MX
+4295789	Myrne	UA
+3710283	ماريلا	US	Marilla
+7999115	Middletown Township	US		بنسيلفانيا
+3865976	Morvant	TT
+80822	منظريه	IR	Manzariyeh
+489458	Motueka	NZ
+2975767	Matraville	AU
+1954622	Mukim Kuala Belait	BN
+503652	Malvinas Argentinas	AR
+2368770	مساعدة	MA	M'Saada
+2563926	Mansinhapur	IN
+2564651	Mologa
+61501977	Municipio 3	IT		مدينة باري الحضرية
+20423107	مول البركي	MA	Moul El Bergui
+9031818	ميرتون	US	Merton
+733332	Mühlhausen	DE
+18352724	Marikina Heights	PH
+3646259	Makhinjauri	GE
+6920590	Mount Eliza	AU
+14371663	Muzhou Town	CN
+4280155	Manas	RU
+6773288	Marsfield	AU
+31918813	Mérida	ES
+1999520	Marquelia	MX
+11087752	Mingcheng Town	CN
+10945176	Mengcun Town	CN
+48734564	Margram	IN
+3281852	Malemba-Nkul	CD
+9042115	May Township	US
+2623877	Michle	CZ
+8273407	Macquarie Park	AU
+21754863	Maheshkhali	BD
+11175772	Mali Town	CN		يونان
+6734014	مهين	SY	Mahin
+3856338	Mikhaylovka, Irkutsk Oblast	RU
+4275095	Maysky, Khabarovsk Krai	RU
+2005010	Manor Park	GB
+1907062	Mashava	ZW
+49286660	Meihua Town	CN		غوانغدونغ
+6752062	Manthani	IN
+20247052	Mascota	MX
+13957021	Migezhuang Town	CN
+24012542	Molina de Segura	ES
+4308913	Mukhen	RU
+13994180	Madian	CN
+4542816	Mammadli	AZ
+6860386	معبر	YE	Ma‘bar
+11093058	Mutang Town	CN
+13763981	Moziqiao Town	CN
+6737908	مجاط	MA	Majjate	فاس-مكناس
+12286651	Mykonos	GR
+4284469	Matay	KZ
+9042437	Monclova Township	US
+3134431	Michelena	VE
+3314787	ميندولي	CG	Mindouli
+6737912	مجاط	MA	Majjat	مراكش-آسفي
+6913373	Morphett Vale	AU
+6725836	Macun Township	CN
+20148488	Miguel Ahumada	MX
+1949244	موسجيل	NZ	Mosgiel
+3326154	مورنيس	GR	Mournies
+10901276	Mengzhe Town	CN
+4298469	Mishkino	RU		أوبلاست كورغان
+11051071	Minyang	CN
+3015231	Myskhako	RU
+14389276	Maning Town	CN
+120824855	Malanday	PH
+10931308	Mohong Town	CN
+975179	بلدة مونرو تشارتر	US	Monroe Charter Township
+6809683	محنة آباد	TJ	Mehnatobod
+1436787	Maamba	ZM
+11125876	Muxiang Town	CN
+50007275	Magdalena	MX
+4303908	Moskovskaya Zastava Municipal Okrug	RU
+6819892	Mernda	AU
+10901246	Menglie Town	CN
+14098341	ماناس	CN	Manas
+24017155	Mislata	ES
+14190162	Mosha Town	CN
+101690262	ماي كادرا	ET	May Cadera
+10901210	Mengpeng Town	CN		يونان
+6937304	Murambi	RW
+23994797	Mollet del Vallès	ES
+4288683	Mezhevoy	RU
+14155032	Maguan	CN		قويتشو
+6747541	Manchester Township	US		بنسيلفانيا
+2025245	Marchwood	GB
+4274825	Maykaiyn	KZ
+4275071	Mayskaya Gorka Territorial Okrug	RU
+15904499	Mai Bang Bua Thong	TH
+10901190	Mengmeng Town	CN
+4216473	Moortown	GB
+786648	مويا	KM	Moya
+441541	Marton	GB
+4276684	Monan	CN		شانشي
+1939928	Mittagong	AU
+383019	Margarita Belén	AR
+939788	مكازي	KM	Mkazi
+626200	Mwense	ZM
+131412537	Miraflores	PE
+3324268	Morningside	GB
+11114916	Meilin Town, Puning	CN
+10901208	Mengpeng Town	CN		يونان
+6902358	Monroe Township	US		أوهايو
+666079	Maltahöhe	NA
+131412535	Mariano Melgar	PE
+6841602	Middle Smithfield Township	US
+6745056	Malvern East	AU
+11074090	Muyi Town	CN		شنشي
+2420744	مس سرتششمه	IR	Mes-e Sarcheshmeh
+963052	Mednogorsky	RU
+11175576	Maozuo Town	CN
+122835	Mottingham	GB
+4032432	Municipal Okrug #7	RU
+28149801	Municipio VII Ponente	IT
+6750556	Mankountan	GN
+8802769	Mengdong Town	CN
+6799812	Mbulumbulu	TZ
+14258520	Mangbu Town	CN
+3859659	Mishelyovka	RU
+11115293	Meihua Town	CN		غوانغدونغ
+6798050	Mayu	CN
+12245031	مليلة	MA	Mellila
+10901205	Mengla Town	CN		يونان
+362257	Mullica Township	US
+6898872	Monee Township	US
+4308449	Muslyumovo	RU
+6400267	Mirzo Rizo	TJ
+6915606	Moseley	GB
+2563416	Moragudi	IN
+6906668	Montville Township	US
+125777739	Mayagüez	US
+4859513	Mono	CA
+11103593	Martur	IN
+1938597	Misburg-Anderten	DE
+1077654	ميهايل كوغالنيتشيانو	RO	Mihail Kogălniceanu
+3595935	Mayyil Grama Panchayat	IN
+113014996	Mbera	MR
+6935920	بلدة موندي	US	Mundy Township
+6728167	Madison Township	US		إنديانا
+97170819	Mathagadi Rural Municipality	NP
+925014	Mad River Township	US
+11175523	Makit Town	CN
+14246339	Mangbang Town	CN
+123697052	Muri Emirate	NG
+955941	Mona Vale	AU
+10816931	Místek	CZ
+6914970	Morton Township	US
+4541886	Mehdiabad	AZ
+13731408	Meiyuan Town	CN
+14416546	Mashui	CN
+11092925	Muyang Town	CN
+11087785	Mingjiang Town	CN
+2364560	Mukim Lumapas	BN
+6914424	Mortdale	AU
+6942772	بلدة مسكيغون	US	Muskegon Township
+908006	Mariënburg	SR
+6787757	Matoupu	CN
+12874064	Messini	GR
+11175677	Mawei	CN
+925396	Moorefield Township	US
+61261136	Mezcales	MX
+6723900	Maci	GN
+11000048	Mbale	KE
+3843701	Makunduchi	TZ
+1932237	Moulton	GB
+6791880	Mattoon Township	US
+6860933	ملتن	GB	Milton
+17009600	مصمودة	MA	Masmouda
+14192672	متاجانا	TD	Matadjana
+49286541	Marinha Grande	PT
+3655872	Mezhyrich	UA
+3844238	مناخة، صنعاء	YE	Manakhah
+11087726	Mingguang Town	CN
+61507929	Municipio 4	IT		بولية
+1102602	Mapai	MZ
+4275056	Mayrtup	RU
+4505846	Muhametjan Tuymebaev	KZ
+12246176	مورك	SY	Morek
+3736737	Myyrmäki	FI
+11175697	Mabugang Town	CN
+13695125	Miganqiao Town	CN
+10942917	Maojiayuan	CN
+14155185	Machang, Puding County	CN
+3272361	امسمرير	MA	M'Semrir
+4276590	Monan	CN		خبي
+665865	Marigüitar	VE
+6862661	Mina	MX
+737278	Malinovoye Ozero	RU
+1073820	Maurice River Township	US
+6914347	Mortad	IN
+3319646	Molonou	CI
+13683029	Mazhao Town	CN
+4296362	Misailovo	RU
+1771019	Marshall Township	US		بنسيلفانيا
+14332781	Matou Town	CN		غوانغدونغ
+4295847	Mirny	RU		مقاطعة أوبلاست
+59207767	Münster-Hiltrup	DE
+6869644	Minto	AU
+1801666	Morondo	CI
+2681548	ميدنبيمستر	NL	Middenbeemster
+12246952	مڭرس	MA	Mogress
+20861269	Montalvo	EC
+3324167	Morley	AU
+11114907	Meilin, Wuhua County	CN
+2083195	Millicent	AU
+14686190	Marion Oaks	US
+5802713	Mahomet Township	US
+3319649	Molonou-Blé	CI
+2041401	Mendham Township	US
+6908458	موروبنا	AU	Mooroopna
+6931599	Muddanur	IN
+11127005	Maozhuang Town, Laoting	CN
+14372665	Magang Town	CN		غوانغدونغ
+4282187	Markovskoye Municipal Formation	RU
+20423199	ميات	MA	Mayate
+16944546	Mukim Keriam	BN
+317819	Mombach	DE
+13959765	Matou Town	CN		خبي
+2365664	Mukim Kianggeh	BN
+3333239	Méo	CI
+1530307	Mooloolaba	AU
+11092827	Mujing Town	CN
+6918957	مولاي عيسى بن إدريس	MA	Moulay Aissa Ben Driss
+13900912	Mali Town	CN		قانسو
+3422465	Mella Cheruvu	IN
+6744584	Malpas	GB
+14159128	Maochang	CN
+14126490	Mangshin Town	CN
+996108	Mufumbwe	ZM
+10901183	Mengyou Town	CN
+5858951	Manteno Township	US
+2841284	بلدة ماريون	US	Marion Township
+21209740	Magdalena Chichicaspa	MX
+4279765	Mamaivtsi	UA
+6915074	Moruleng	ZA
+1055703	Maasland	NL
+1084311	Marginea	RO
+5791498	Morteza Gerd	IR
+9033309	Mineral del Monte	MX
+2439358	Martlesham	GB
+20287766	Montenegro	MX
+20422268	مجمع الطلبة	MA	Majmaa Tolba
+6728195	Madison Township	US		أوهايو
+2744413	مقريصات	MA	Moqrisset
+6925344	Mountain View County	CA
+6912471	Morjim	IN
+11175655	Majiawu Town	CN
+20424271	مرشوش	MA	Marchouch
+6726627	Maddikera	IN
+6918954	مولاي أحمد الشريف	MA	Moulay Ahmed Cherif
+14094718	Mianshan Town	CN
+6838865	Mickleover	GB
+12735837	Moisei	RO
+3850824	Maslova Pristan'	RU
+4307054	Mumra, Astrakhan Oblast	RU
+6909459	Morayfield	AU
+1951681	Mucuchíes	VE
+4295762	Myrne
+508715	Marconi	IT
+14054468	Minning	CN
+12243606	مطران	MA	Metrane
+20424492	مقام الطلبة	MA	M'Qam Tolba
+13867245	Matou Town	CN		خبي
+384807	Mission Hills	US
+7998108	Medina Township	US		أوهايو
+5484355	Mansfield Township	US		نيوجيرسي
+1894220	Maidencreek Township	US
+3417016	Maripeda	IN
+6933279	مويزن	EC	Muisne
+10794861	Mount Pleasant Township	US		ميزوري
+10901257	Menghan Town	CN
+24009571	Martorell	ES
+10901200	Mengku Town	CN
+14935483	Mango Hill	AU
+14278237	Miandian Town	CN
+3286541	Mansfield	AU
+6900495	بلدة مونيتور	US	Monitor Township
+120173621	Manacor	ES
+6924419	Mount Vernon Township	US		إلينوي
+2499972	Murton	GB
+833634	Mount Maunganui	NZ
+6918958	مولاي بوشتى	MA	Moulay Bouchta
+27538796	My Abdallah	MA
+3285006	Mamini	CI
+14003195	Matou Town	CN		خبي
+10945146	Mengdian Town	CN
+3853611	Medaglie d'Oro	IT
+103349557	Mangalam, Tirur	IN
+14641123	Margasuka	ID
+11127679	Maoyanbu Town	CN
+2742235	Mukim Pekan Tutong	BN
+3862887	Mordovo	RU
+20424997	ملعب	MA	Melaab
+2915709	Malabar	AU
+3474738	Middletown	US
+17011331	موحى أوحمو الزياني	MA	Moha Ou Hammou Zayani
+3305032	ملفي	TD	Melfi
+12735842	Mokambo	CD
+6723851	مشرع العين	MA	Machraa El Ain
+389858	Mazargues	FR
+11063123	Miaoba Town	CN
+3853449	Measham	GB
+2865695	Marklowice	PL
+2613865	مشكات	IR	Meshkat
+12195135	امطل	MA	M'Tal
+53960735	Marilog	PH
+6896102	Molescroft	GB
+6881034	Mitcham	AU
+14127466	Misha Town	CN
+1894698	Milford Township	US
+11092889	Muji, Xinjiang	CN
+3266300	Maloe Kozino	RU
+3514250	Mayor Buratovich	AR
+1951532	Msambweni	KE
+4308998	Mukhrani	GE
+10931268	Mochong	CN
+6908450	Mooroolbark	AU
+2742244	Mukim Telisai	BN
+647302	Madison Township	US		أوهايو
+6806941	Medina Township	US		إلينوي
+13114210	Moorkkanad Grama Panchayat	IN
+6919413	Mount Annan	AU
+11093254	Muhuang Town	CN
+14045476	ماغيتانغ	CN	Magitang
+13006204	Mamidalapadu	IN
+6887609	Mochitlán	MX
+10942999	Magu Town	CN
+85785829	Mirsharai	BD
+25454404	امزامزة الجنوبية	MA	Mzamza Janoubia
+20251642	Mazatecochco	MX
+11092865	Muzhuo Town	CN
+25767774	Mala	PE
+826631	Morrinsville	NZ
+13985188	Matun Town	CN
+6797153	Mayfield	GB
+13704760	Malian Town	CN
+3868800	Muchkapsky	RU
+97316502	مهد الذهب	SA	Mahd adh Dhahab
+9027232	Malvinas Argentinas, Almirante Brown	AR
+16742873	مير	EG	Meir
+6030219	Medina City Township	US
+4293264	Mykulychyn	UA
+6933724	Mulakalacheruvu	IN
+13865220	Mijiawu Town	CN
+14248847	Mashu Town	CN
+1917191	Mayagüez barrio-pueblo	US
+24014349	Morón de la Frontera	ES
+2058822	Mack South	US
+1921402	Moergestel	NL
+61586569	Municipio 5	IT		مدينة باري الحضرية
+3490702	Malešice	CZ
+2321518	Mar del Tuyú	AR
+6931831	مودية	YE	Mudiyah
+20144331	Maltrata	MX
+10863774	Mantang Town	CN		غوانغدونغ
+12193415	المعلة	EG	Mo'alla
+1776329	Merton Park	GB
+23995118	Mieres del Camino	ES
+17011622	امسيلة	MA	Msila
+11141145	Moyang Town	CN
+4305354	Moshny	UA
+3430317	Mothkur	IN
+14384103	Magui Town	CN
+2787790	Maidstone	AU
+12246558	ميت نما	EG	Mit Nama
+10794737	Morelos	MX		كواويلا
+14935220	Mentone	AU
+10945206	Mengxi Town	CN
+4301176	Molchanovo	RU
+11174976	Mekar Wangi	ID
+14286164	Mangdong Town	CN
+6807276	Medowie	AU
+921852	Marion Township	US		أوهايو
+6401270	Miskinobod Jamoat	TJ
+20287842	Morelos	MX		ميتشواكان
+6918959	مولاي بوزرقطون	MA	Moulay Bouzarqtoune
+13869217	Muhuguan Town	CN
+11092868	Muchangkou Town	CN
+3854183	Melekhovo	RU
+6813803	Melton West	AU
+4291261	Mesker-Yurt	RU
+14266690	Maolan Town	CN
+6921536	Mount Joy Township	US
+23984458	Maó	ES
+11087728	Minghua Town	CN
+6803241	Meadow Heights	AU
+3332710	Médon	CI
+20422283	مجي	MA	Mejji
+13934018	Maying	CN		قانسو
+3325534	مولاي بوعزة	MA	Moulay Bouazza
+428571	Mionica	BA
+14032041	Machang Town	CN		شانشي
+5995075	Maplewood	US		واشنطن
+6726632	Maddington	AU
+14157637	Machang Town	CN		قويتشو
+1947451	Mordialloc	AU
+6916985	Moston	GB
+12061681	Menai	AU
+14280335	Matang Town	CN
+24017159	Manises	ES
+10966031	Machavaram	IN		أندرا برديش
+4275242	Maqanshy	KZ
+20236276	Miacatlán	MX
+28419235	Mathamangalam	IN
+4283667	Maryanskaya	RU
+11105342	Muthukur	IN		أندرا برديش
+5709771	محمد أباد	IR	Mohammadabad, Iranshahr
+11093026	Muguo	CN
+13962808	Mazhuang Town	CN
+2333473	Maasniel	NL
+11175490	Maijia Town	CN
+4320335	Mykolaivka	UA
+10901241	Menghun Town	CN
+13757677	Matou Town	CN		خبي
+24013248	Martos	ES
+10901203	Mengga Town	CN
+752831	Moșnița Veche	RO
+107918533	Mahabang Parang	PH
+55622535	Mayahauri	IN
+6740728	Malaba	KE
+14181641	Maoshan Town	CN
+3862925	Morena	IT
+5947181	Mount Pleasant Township	US		بنسيلفانيا
+10945079	Mengba Town	CN
+478710	Mainz-Kostheim	DE
+1195057	Moșnița Nouă	RO
+6806885	Medikonduru	IN
+4808783	Moradlu District	IR
+2236933	Moama	AU
+6930117	Msamalo	TZ
+3561868	ماكروكوريون، إماثيا	GR	Makrochori
+10901178	Menglun Town	CN
+13876075	Miliang Town	CN
+1894238	Maxatawny Township	US
+10945126	Mengfeng Town	CN
+15256495	Mossley Hill	GB
+1943146	Moyynty	KZ
+6794461	Mawson Lakes	AU
+6939635	Murrumbeena	AU
+10901196	Mengda Town	CN
+10901278	Meng'a Town	CN
+55621915	Mallikpur	IN
+6900965	Monkseaton	GB
+2441209	Middleton-on-Sea	GB
+4293645	Milovka	RU
+6936913	Munson Township	US
+6749323	Manhattan Township	US
+946916	Matca	RO
+7998039	Mill Township	US		أوهايو
+12061667	Melton South	AU
+27538118	المنابهة	MA	M'Nabha
+11175782	Mazha Town	CN
+11115354	Meixi Town	CN
+12038290	Mladá Boleslav II	CZ
+6758628	Marden	GB
+122392088	Malaban	PH
+4120922	Mughan	AZ
+11174384	Mingjiu Town	CN
+3843526	Maimará	AR
+1011148	Moodiesburn	GB
+14944561	Mombéyah	GN
+11114671	Meijiaping Town	CN
+11175916	Mabei Town	CN
+12498194	Merdeka	ID
+9042452	Monroe Township	US		آيوا
+6753706	Maozhou Town	CN
+21889732	Maylands	AU
+14152878	Maoba Town	CN		قويتشو
+4274925	Mayminskoye rural settlement	RU
+14061693	Mishan Town	CN
+48723802	Mayureswar	IN
+10901279	Mengma Town	CN
+988098	Murphysboro Township	US
+987566	Mascoutah Township	US
+20596778	Mairena del Alcor	ES
+12195145	امنيع	MA	Mniaa
+6861919	Mima	TZ
+24009572	Manlleu	ES
+1564106	Mörsenbroich	DE
+6723849	مشرع بن عبو	MA	Machraa Ben Abbou
+10901212	Mengsa Town	CN
+10791609	Marshall Township	US		ميزوري
+11092929	Mutoudeng Town	CN
+14016291	Malan Town	CN		شانشي
+14008321	Mucun Town	CN
+20143921	Magdalena Cuayucatepec	MX
+12244892	ملأليين	MA	Mallalienne
+7584128	Mudhole	IN
+4179774	Mount Colah	AU
+4274918	Maymaksansky Territorial Okrug	RU
+13728010	Matouying	CN
+55622059	Manirtala	IN
+6721325	معازيز	MA	Maaziz
+11093236	Mumendian Town	CN
+6741298	Malanyu Town	CN
+4294067	Mingrelskaya	RU
+10997065	Manakondur	IN
+6918850	موالين الواد	MA	Moualine el Oued
+3285554	Mandouri	TG
+20253624	Moralillo	MX
+3414483	Madhuwan	NP
+13867637	Maoping, Baihe County	CN
+6838860	Mickleham	AU
+11114575	Meikeng Town	CN
+61989338	Magrahat	IN
+11063104	Miaoqian Town	CN
+3499841	Mizerov	CZ
+13944092	Majie	CN
+14285515	Madeng Town	CN
+442075	مارتون	NZ	Marton
+11093006	Mugan Town	CN
+6751694	Mansfield Township	US		نيوجيرسي
+4300874	Molokovo	RU
+14389809	Maxu Town	CN
+12124039	Modelu	RO
+15061763	Mynydd-Bach	GB
+14150046	Maoya Town	CN
+13926344	Maling Town	CN
+15696286	Maysky urban settlement	RU
+60610712	Mahatpur	IN
+14283925	Midian Town	CN
+11089001	Mongolküre Town	CN
+6762533	Maribyrnong	AU
+10901222	Mengyong Town	CN
+2482970	Made en Drimmelen	NL
+4576043	Melhus	NO
+4708106	Martinlaakso	FI
+2071397	Malabrigo	AR
+14004161	Manhe Town	CN
+12205802	أمطالسة	MA	Metalsa
+4276716	Mala Bilozerka	UA
+14051738	Manghe Town	CN
+14151395	Mashan Town	CN
+6787693	مطماطة	MA	Matmata
+6922977	Mount Pleasant Township	US		إنديانا
+20234895	Misión San Pablo	MX
+6784102	Massa	TZ
+11091365	Manlai Town	CN
+14149221	Mati Town	CN
+12734679	Macquarie Fields	AU
+6732359	Magor	GB
+11054426	Meiyang Town	CN
+14006307	Matouli Town	CN
+985996	Mene de Mauroa	VE
+20145778	Marte R. Gómez	MX
+5557609	Monmouth Township	US
+11128892	Minle Town	CN
+12226990	عزلة مطولة	YE	Maţūlah
+6949494	امزورة	MA	Mzoura
+6744164	Mallial	IN
+602345	Makallé	AR
+48725638	Mahesail	IN
+23994793	Molins de Rei	ES
+6918601	Motspur Park	GB
+3294983	Marsassoum	SN
+6920694	Mount Evelyn	AU
+24011344	Maracena	ES
+6801728	McKee City	US
+6773956	Marsilac District	BR
+137684972	Morales	PE
+2742224	Mukim Kiudang	BN
+2689444	Maliaño	ES
+13902355	Maguan	CN		قانسو
+6908281	Moorebank	AU
+6754156	Mapperley	GB
+10791526	Marion Township	US		ميزوري
+6900669	Mae Hia	TH
+11128864	Minzhu Town, Langao	CN
+5810545	Ministro Rivadavia	AR
+6743670	Malikipuram	IN
+11128865	Minzhu Town, Panxian	CN
+6820621	Merstham	GB
+11605690	Murasakibaru	JP
+14150944	Maotian Town	CN
+12242551	مساسة	MA	Messassa
+6896355	Mollanepes	TM
+5681328	Middlesex Township	US		بنسيلفانيا
+12447819	Molagavalli	IN
+6586827	مخيم مخمور للاجئين	IQ	Mahmur Refugee Camp
+11175574	Mawan Town	CN
+3395945	Monte Porreiro	ES
+6797208	بلدة مايفيلد	US	Mayfield Township
+5814024	Melrose Township	US
+10901253	Mengnuo Town	CN
+6819482	Merion Station	US
+49286835	Mirandela	PT
+13874343	Manchuanguan Town	CN
+13888661	Mitan,  Gansu	CN
+13015151	Mai Khao	TH
+24012726	ميورادة دلكامبو	ES	Mejorada del Campo
+526149	Moore Township	US
+10945086	Mengjiang Town	CN
+10945082	Mengyuan Town	CN
+2012599	Monetnyj, Sverdlovsk Oblast	RU
+24011707	Montilla	ES
+5665038	Middleton Township	US
+968082	Monroe Township	US		ميزوري
+2919342	Mason Township	US
+7998245	Monroe Township	US		أوهايو
+20282085	Metrópolis II	MX
+20253219	Monte Kristal	MX
+1941188	Mladá	CZ
+168007	Marion Township	US		أوهايو
+20390342	أمرامر	MA	M'Ramer
+97843183	Misburg-Nord	DE
+14250004	Maolin Town	CN
+3425634	Madhelee	NP
+4292483	Mishkovo-Pohorilove	UA
+16766656	مغراوة	MA	Maghraoua
+11092873	Muchang Town	CN
+6750623	Manly West	AU
+10901221	Mengsuo Town	CN
+6920976	Mount Gravatt East	AU
+6728160	Madison Township	US		أوهايو
+6773240	Marsden Park	AU
+3853955	Meget	RU
+6841770	Middlebury Township	US
+925762	Mead Township	US
+6751506	Manpur, Janakpur	NP
+10794740	Morelos	MX		ولاية زاكاتيكاس
+14156026	Machang Town, Zhenning	CN
+925441	Monroe Township	US		أوهايو
+6726475	Madanpur	NP
+6751614	مانسفيلد	AU	Mansfield
+6923055	Mount Pritchard	AU
+6728317	Madnur	IN
+3857059	Midland	AU
+6518335	Michanavičy	BY
+517424	Morgan Township	US
+14146230	Miluo	CN
+24017026	Medina del Campo	ES
+3425878	Mamidikuduru	IN
+11102207	Mustabad	IN
+60437941	Mirzapur	IN		بنغال الغربية
+5489483	Madison Township	US		إنديانا
+6737760	Majhdia	IN
+13025410	Mae Cho	TH
+23995486	Malgrat de Mar	ES
+6746787	Manakamana	NP
+3307771	Mezzocammino	IT
+12246368	مولاي عبد الكريم	MA	Moulay Abdelkrim
+27825543	Mismaloya	MX
+12226961	عزلة مخلاف اسفل	YE	Mikhlāf Asfal
+13759951	Moujiaba Town	CN
+3303130	مزكيتام	MA	Mezguitem
+6905995	Monticello Township	US
+4505612	Malybay	KZ
+11106981	Munagapaka	IN
+6799799	Mbuguni	TZ
+6816742	Mendota Township	US
+6844021	Mifflin Township	US		أوهايو
+875624	Mariatrost	AT
+6912968	Morningside	AU
+6030075	بلدة ماديسون تشارتر	US	Madison Township
+10901245	Mengman Town	CN		يونان
+7996163	Miller Township	US		إنديانا
+6913927	Morris Township	US		إلينوي
+6724673	Macleod	AU
+3564841	Mariánské Hory a Hulváky	CZ
+3427622	Madhesa	NP
+4300132	Mokrousovo, Kurgan Oblast	RU
+14039078	Maying	CN		تشينغهاي
+6929556	مغاصيين	MA	Mrhassiyine
+6752339	Manubolu	IN
+3047279	Miami Platja	ES
+6850435	Milagrosa	PH
+1948562	Morro Jable	ES
+2639798	ميروسلافا	RO	Miroslava
+3543656	مستورة	SA	Mastoorah
+60626031	Meraganj	IN
+6841957	Middlesex Township	US		بنسيلفانيا
+3428248	Makkuva	IN
+60624710	Mather Dighi	IN
+11063149	Miaotang Town	CN
+11128929	Minhe Town, Jiangkou	CN
+9041896	Madison Township	US		آيوا
+13746274	Maquanzi Town	CN
+11092893	Muzan Town	CN
+3317188	ميتسودجي	KM	Mitsoudjé
+6921089	Mount Hawthorn	AU
+118366458	Mô 2	TG
+23984024	Marchena	ES
+6921777	Mount Lawley	AU
+6912963	Morningside	ZA
+23995594	Marín	ES
+12061454	Mallavolu	IN
+125780620	Mansión del Mar	US
+13123977	Matamondo	TZ
+13114173	Mullassery Grama Panchayat	IN
+98959318	Moglabazar	BD
+13763787	Machang Town	CN		شنشي
+6726200	Madala	IN
+12227010	عزلة ميتم	YE	Maytam
+4297694	Mikhaylovskaya	RU
+6812236	ملقى الويدان	MA	Melg El Ouidane
+17009094	امهاجر	MA	M'Hajer
+23984287	Montcada	ES
+6860037	Millstadt Township	US
+2540328	غورنيي شتشيت	RU	Mountain Shield
+17011630	مريزيق	MA	Mrizigue
+14247184	Mangshui Town	CN
+10879808	Maijiaxiang Town	CN
+10901255	Mengtong Town	CN
+1021599	Maieru	RO
+13637076	Mohanganj	BD
+13893167	Mudan Town	CN
+12285546	Madžari	MK
+20208666	Mezcala	MX
+14276545	Maojie Town	CN
+7997285	Margaretta Township	US
+13707110	Mafang Town	CN		شنشي
+20139217	Misión de San Javier	MX
+3418992	Murtiya	NP
+794116	Mamusha Municipality	XK
+11937002	Mira-sol	ES
+3866124	Mosman Park	AU
+101145616	Mian Sahib	PK
+6939632	Murrumba Downs	AU
+6806994	Medipally	IN
+23984002	Manzanares	ES
+10901188	Mengyang Town	CN		يونان
+11084546	Mamaya Town	CN
+12226982	عزلة مسروح	YE	Masrūḩ
+20252580	Minas de Barroterán	MX
+6918953	مولاي عبد القادر	MA	Moulay Abdelkader
+60437846	Madhupur	IN
+12242449	مزراوة	MA	Mezraoua
+846797	Mariánské Hory	CZ
+10901250	Mengsheng Town	CN
+11093098	Mugua Town, Tongzi	CN
+6817183	Menno Colony	PY
+6772344	Maroochydore	AU
+59504934	Milki	IN
+10901187	Mengyang Town	CN		يونان
+3287338	Marabadiassa	CI
+6935780	Mundemu	TZ
+31918671	Monzón	ES
+1943710	Molochnoye	RU
+17009906	مكناسة الشرقية	MA	Meknassa Acharqia
+21127641	Mugina	RW
+11087693	Mingyi Town	CN
+4309025	Mutsalaul	RU
+6906086	Montmorency	AU
+24013481	Moguer	ES
+6711871	أمخاليف	MA	M'Khalif
+11092905	Mori Town	CN
+16868226	Manitoba Colony	MX
+6858435	Mill Township	US		إنديانا
+6739822	Makloor	IN
+6765422	Marion Township	US		إنديانا
+12195151	إمكارطو	MA	M'Garto
+12195133	أمزيزل	MA	M'Zizel
+10901184	Mengxian Town	CN
+12226985	عزلة مسور	YE	Maswar	محافظة صنعاء
+12227012	عزلة ميراب	YE	Mayrāb
+6032984	Muriedas	ES
+29027015	Mankar	IN
+11105407	Maheshwaram	IN
+14250207	Makou Town	CN
+7673012	Municipal District of Taber	CA
+6908064	Moorabbin	AU
+4297813	Mikhaylovskoye	RU
+15253424	Milton	GB
+20270673	Monte Blanco	MX
+6272943	Mwaya	TZ
+20389749	المواريد	MA	Mouarid
+24017157	Massamagrell	ES
+15245151	Mannaekhalli	IN
+11129249	Minlian Town	CN
+6949463	امزفرون	MA	Mzefroune
+14149089	Maoli Town	CN
+14166528	Minxiao Town	CN
+16017022	Mamony	RU
+4277995	Malka	RU
+6774749	Martic Township	US
+4300799	Molodezhny	KZ
+11093036	Mushu Town	CN
+12226983	عزلة مسور	YE	Masawar	محافظة ريمة
+946214	Mount Zion Township	US
+6758972	Marengo Township	US
+3130928	Mbita Point	KE
+13741780	Malanzhuang Town	CN
+11063217	Miaomengou Town	CN
+14177442	Maojing Town	CN		قويتشو
+11174376	Mingsha Town	CN
+1005961	Mandubí	UY
+11126862	Maoba Town	CN		شنشي
+10901244	Mengman Town	CN		يونان
+2198143	Mogoșoaia	RO
+11175528	Maiji Town	CN
+31213604	Mongalkote	IN
+12246499	ميت دمسيس	EG	Mit Damsis
+23994796	Mollerussa	ES
+137157126	Malamre Area	NG
+13005203	Mandasa	IN
+6841534	Middle Paxton Township	US
+12447300	Mulakaledu	IN
+6841515	Middle Park	GB
+14181063	Majie Town	CN		يونان
+16898106	Moinești	RO
+142411412	Minot AFB	US
+6732782	Mahadevsthan, Janakpur	NP
+3306637	مرسى فاطمة	ER	Mersa Fatma
+26794457	Mabolo	PH
+49286908	Montemor-o-Novo	PT
+28320007	Maligram	IN
+4283520	Marinskaya	RU
+16329065	Mandra	GR
+6906456	Montrose	AU
+15253555	Mirle	IN
+20870923	Mocache	EC
+14047503	Mangqu	CN
+28153688	Manbazar	IN
+4286517	Mginskoye urban settlement	RU
+61989331	Makhal Tala	IN
+11063241	Miaowan Town	CN
+14266547	Manwan Town	CN
+16898235	Moreni	RO
+6924030	Mount Tamborine	AU
+6819866	Mermaid Waters	AU
+11175822	Matian Town, Zuoquan	CN
+6905805	Montgomery Township	US		بنسيلفانيا
+11093232	Mubo Town	CN
+13831384	Matigou	CN
+14249224	Menggu Town	CN
+3420672	Movva	IN
+20270643	Mecatlán	MX
+26783815	Māndal	IN
+11126922	Maojiazao Town	CN
+60436449	Mahishasthali	IN
+13799221	Mantang Town	CN		شنشي
+10789348	Macomb City Township	US
+10901182	Mengban Town	CN
+6884033	Mixenden	GB
+13830678	Miaojiaping Town	CN
+3859800	Modbury	AU
+11129138	Minquan	CN
+11134685	Maojian Town	CN
+11063205	Miaogou Town	CN		يونان
+523938	بلدة موراي	US	Murray Township
+11093046	Muge	CN
+4574803	Malvik	NO
+13006986	Mypadu	IN
+96972620	Mingcheng Village	TW
+6919023	Moulsecoomb	GB
+11067829	Mixing Town	CN
+8311538	Máj	CZ
+31812261	Manoc-Manoc	PH
+1617943	Moorends	GB
+11114543	Meinan Town	CN
+20423125	مولاي إدريس أغبال	MA	Moulay Driss Aghbal
+14020141	Mixinguan Town	CN
+9042241	Meramec Township	US		ميزوري
+6896358	Mallarpur	IN
+3418849	Mudinepalle	IN
+14162482	Machang	CN
+13905116	Moguyu Township	CN
+3418900	Munagala	IN
+4292444	Mechetinskaya	RU
+14935860	Marangaroo	AU
+14176555	Maolan Town, Libo	CN
+11175679	Mashan Town, Wangmo	CN
+13006042	Machavaram	IN		أندرا برديش
+6931736	Mudgeeraba	AU
+20252198	Mexicanos	MX
+3414663	Madhyeharsahi	NP
+98751775	Mookkannur Grama Panchayat	IN
+3356931	Manly Vale	AU
+14183282	Maguohe Town	CN
+26792209	Masila	IN
+251617	Mabuhay	PH		كاويته
+6922865	Mount Pleasant	AU
+19989653	مبروكة	SY	Mabrouka
+6902353	Monroe Township	US		إنديانا
+14039235	Manping	CN
+60435812	Malancha	IN
+28832387	Mizhi Town	CN
+21924252	Mindarie	AU
+13931118	Miqiao	CN
+20875360	Mas Rampinyo	ES
+6935204	Mulug	IN
+3843749	Malafede	IT
+10901450	Muyi Town	CN		قويتشو
+14248940	Maozu Town	CN
+966489	Montolivet	FR
+6902302	Monroe Township	US		بنسيلفانيا
+14195512	Mafang Town	CN		شانشي
+20423689	معتركة	MA	Maatarka
+4275134	Mayskoe	RU
+12246857	ميكس	MA	Mikkes
+3420777	Munugode	IN
+16898114	Marghita	RO
+108395491	Madhuban	IN
+11092970	Mugang Town	CN
+12242966	مسكورة	MA	Meskoura
+11126359	Maojing Town	CN		قانسو
+8000282	Manlius Township	US
+6745046	Malvern	AU
+9042413	Mission Township	US
+14261984	Mohei Town	CN
+14274346	Mangka Town	CN
+6819071	Merewether	AU
+12226977	عزلة مرهبة	YE	Murhibah
+11126858	Maobahe Town	CN
+24867638	Miyamoto	JP
+11175649	Mazichuan Town	CN
+60437494	Mahalandi	IN
+32139417	مرات	SA	Marāt
+8022297	Municipal District of Willow Creek No. 26	CA
+1959557	Mšeno nad Nisou	CZ
+11106190	Mahadevpur	IN
+20252823	Mochicahui	MX
+27431368	Münchener Straße	DE
+20228215	Miguel Hidalgo	MX
+60441546	Mothabari	IN
+16894455	Madhavapatnam	IN
+3415152	Maldakal	IN
+20424708	مزكيطة	MA	Mezguita
+13945773	Maying	CN		قانسو
+1938261	بلدة مونتروز	US	Montrose Township
+30624882	Mahish Bathan	IN
+4305730	Mugreevsky	RU
+60795642	Mandalghat	IN
+60470231	Mahua	IN
+13876159	Maoping Hui Ethnic Town	CN
+14934892	مايفيلد	AU	Mayfield
+11175447	Maiping Town	CN
+11175662	Majiaji Town	CN
+4292684	Miatli	RU
+6786135	Matarnia	PL
+6773012	Marripudi	IN
+60610819	Mohisunra	IN
+13726477	Macheng Town	CN
+9042391	Mineral Township	US
+122929455	Miyanshahr	IR
+4304365	Moskovskoe	RU
+10945259	Mengmen Town	CN
+6937110	Muppalla	IN		أندرا برديش
+11175622	Maping Town	CN		شنشي
+23994801	Montcada i Reixac	ES
+12227006	عزلة موزع	YE	Mawza‘
+13936485	Mahe Town	CN
+24012543	Mazarrón	ES
+6893678	Mohanpur, Janakpur	NP
+6801991	McKinnon	AU
+67150375	مونتورنيس ديل فاليس	ES	Montornès Centre
+6782827	Masbrough	GB
+24011777	Miguelturra	ES
+49286944	Moura	PT
+6735416	Maidenbower	GB
+4282979	Marusino	RU
+6802855	Mdandu	TZ
+14264508	Mangxin Town	CN
+3437600	Minchinbury	AU
+20251707	Mecayapan	MX
+60421021	Mitrapur	IN
+9041909	Madison Township	US		كانساس
+23995766	Meco	ES
+11092992	Mis Township	CN
+11063226	Miaoqu	CN
+13942269	Mawu	CN
+6905450	Monteswar	IN
+4282483	Martan-Chu	RU
+60615755	Mamudpur	IN		بنغال الغربية
+16898277	Motru	RO
+12595579	Muan	KR
+6774286	Marteru	IN
+60436131	Maia	IN
+7996412	Marion Township	US		إنديانا
+24009566	Montgat	ES
+13833284	Macha	CN
+1952800	Mungwi	ZM
+60437926	Madda	IN
+11128922	Minhua Town	CN
+6908447	Moorooka	AU
+15215683	Millburn	GB
+12939249	Moguluru	IN
+3418905	Meliaputti	IN
+28942986	Manor Lakes	AU
+6803462	Meads	GB
+11092981	Muyin Town	CN
+12447618	Melavoi	IN
+23982576	Mula	ES
+15245676	Mantur	IN
+6773221	Marsden	AU
+23982547	Mutxamel	ES
+14214852	منديشة	EG	Mandisha
+6726636	Maddipadu	IN
+12444637	Manchala	IN
+9042653	Mount Vernon Township	US		ميزوري
+20423354	مصيسي	MA	M'Ssici
+6760248	Margate	AU
+12226978	عزلة مسار	YE	Masar
+3418789	Maddur	IN		تلنكانة
+11127846	Maoshi Town	CN
+11175860	Majie Town	CN		شنشي
+120798470	Mayao Crossing	PH
+1883669	Maffra	AU
+13976824	Maji Town	CN
+13981850	Majiapu	CN
+12226988	عزلة مشرعة	YE	Mashra‘ah
+984184	Marindia	UY
+3422547	Mopidevi	IN
+4275096	Mayskiy	RU
+3287233	Mapire	VE
+13025407	Mueang Pak	TH
+23983188	Montijo	ES
+6939699	Murston	GB
+6822065	مستكمر	MA	Mestegmer
+17075364	Madaw	TM
+6932074	Mugalkhod	IN
+6739898	Makorongo	TZ
+6819850	Mermaid Beach	AU
+60441500	Mahadipur	IN
+11092958	Mukong Town	CN
+10901191	Mengka Town	CN
+21896038	Mullaloo	AU
+14275469	Majie Town	CN		يونان
+13006488	Mukthinutala Padu	IN
+6900631	Monk Hesleden	GB
+3415129	Musunuru	IN		أندرا برديش
+50006406	Mazatlán	MX
+6842044	Middleton St George	GB
+6726629	Maddikera Agraharam	IN
+6806990	Medipalle	IN
+20263562	Mission	MX
+16976226	Mungpoo	IN
+20149760	Molino Abajo	MX
+3430076	Mudigonda	IN
+24016795	Mungia	ES
+15264887	Mueang Phon	TH
+61304494	Medellín y Madero 2.ª Sección	MX
+247697	Meadowbank	AU
+6728869	Maduya	PH
+1161208	Macgregor	AU		مقاطعة العاصمة الأسترالية
+3303484	مبامباو متسانجا	KM	Mbambao Mtsanga
+4280170	Manaskent	RU
+17219414	Motobuto	JP
+17214461	Minoshima	JP
+6843115	Midthur	IN
+6914679	Mortha	IN
+12061437	Magill	AU
+6907636	Moonah	AU
+12226976	عزلة مرعيت	YE	Mar‘īt
+60802544	Marichbari	IN
+60745554	Manushpur	IN
+13968075	Mayuan	CN
+24012721	Moralzarzal	ES
+6874498	Mirrabooka	AU
+6841635	Middle Township	US		إنديانا
+6792336	Maudsland	AU
+13025406	Mueang Kaen Phatthana	TH
+23686024	Maní	CO
+19893427	Madhavaram	IN		أندرا برديش
+6820382	Merrow	GB
+6899040	Monett Township	US
+14172331	Mahao	CN
+48723806	Murarai	IN
+11175526	Mêxü	CN
+11093126	Maru	CN
+6931828	Mudivarthi	IN
+24013250	Mancha Real	ES
+19736900	Maliara	IN
+6737868	Majida	IN
+6755122	Marayong	AU
+16342911	Mattampally	IN
+61989369	Mathurapur	IN		بنغال الغربية
+7995357	Monroe Township	US		إنديانا
+123174109	Manyinga	ZM
+112384473	Minamishō	JP
+12226981	عزلة مسفر	YE	Musfir
+58357046	Madanapalle (R)	IN
+13664411	Merky	KZ
+12237428	لمعادنة	MA	Maadna
+11128592	Maoyang Town	CN
+10789710	Madison Township	US		آيوا
+13006111	Madivada	IN
+3877320	Muxton	GB
+6782568	Masange	TZ
+2742124	Municipal Okrug 78	RU
+119933459	Melka Rafu	ET
+13709967	Malan Town	CN		شنشي
+3862780	Moor Park	GB
+3851096	Massimina	IT
+3290000	Marcigliana	IT
+127607805	Manuyo Uno	PH
+4274138	Mago	RU
+6859471	Millfield	GB
+9042361	Miller Township	US		ميزوري
+23984134	Meliana	ES
+4285717	Makhkety	RU
+6873636	Mirkhal	IN
+61260985	Mundo Nuevo	MX
+6890428	Mogallu	IN
+6936787	Munnangi	IN
+13932843	Maqu	CN
+16343551	Mulakalur	IN
+13123967	Matamba	TZ
+12038252	Miřetice u Klášterce nad Ohří	CZ
+60444597	Maheshpur	IN
+13925254	Mogao	CN
+3277574	Mahandougou	CI
+1959130	Münster	DE
+6827232	Miami	AU
+12447861	Moda	IN
+12445496	Maroor	IN
+14174666	Maogong Town	CN
+28779376	Muang Ngam	TH
+6785612	Mastrick	GB
+27194532	Mórrope	PE
+12444655	Mantada	IN
+6920266	Mount Cotton	AU
+6924909	Mountain Creek	AU
+9042544	Moreau Township	US
+61312259	Moctezuma	MX
+13902584	Malu Town	CN
+11175731	Maliu Town, Ziyang	CN
+24938682	Mukkamala	IN
+52564	Maloe Verevo	RU
+9041890	Madison Township	US		آيوا
+60437873	Mahala	IN
+6773312	Marsh Farm	GB
+60745467	Mirdhanga	IN
+4284032	Maslovka	RU
+11088089	Mingyong Town	CN
+50010870	Mezcala de la Asunción	MX
+13906807	Maojingba Town	CN
+32139122	Muxin Village	TW
+1616766	Meols	GB
+60436593	Malibari	IN
+12227000	عزلة مقنع الاعلى	YE	Maqna'a Al-Alla
+110380621	Moshie zongo	GH
+6820500	Merrylands West	AU
+6842008	Middleton Grange	AU
+122392142	Mamplasan	PH
+2381009	Maurage	BE
+5574458	Marshfield Township	US
+6723438	Machareddy	IN
+6782636	Masarkal	IN
+11175620	Maping Town	CN		شنشي
+32139064	Muzha Village	TW
+6744101	Mallepalle	IN
+65064113	Mihitikri	IN
+13006162	Manepalle	IN
+14164315	Matan Town	CN
+13025259	Makham Khu	TH
+21328578	Monte Castelo	BR
+5642021	Mountain Grove Township	US
+4303134	Morozovskoye urban settlement	RU
+10879809	Maijiaji Town	CN
+24946746	Masat	IN		بنغال الغربية
+6024431	Morropón	PE
+12038291	Mladá Boleslav III	CZ
+18790401	Mirny	RU
+13990383	مانغي	CN	Ma'ngê
+13006580	Mutyalapalle	IN
+4280844	Manychskoye	RU
+61930141	Mangarjung Tea Garden	IN
+6881501	Mitchelton	AU
+6921896	Mount Louisa	AU
+4276839	Malaya Dzhalga	RU
+60497474	Mayapur	IN
+11114650	Meizi Town	CN
+11037538	Mutluru	IN
+12447813	Morubagal	IN
+11126925	Maojiawan Town	CN
+6903022	Mont Albert North	AU
+60444515	Mathurapur	IN		بنغال الغربية
+6803286	Meadow Springs	AU
+13918955	Majia Town	CN
+6902369	Monroe Township	US		إنديانا
+9037857	Montgomery Township	US		أوهايو
+29027092	Mirzapur	IN		بنغال الغربية
+55623562	Mohanpur	IN		بنغال الغربية
+10331869	Monjarás	HN
+20969453	Mamer	LU
+10791550	Muppalla	IN		أندرا برديش
+120798478	Market View	PH
+6771763	Marlene Village	US
+6801003	McDowall	AU
+10945159	Mengyan Town	CN
+60616442	Mohanpur	IN		بنغال الغربية
+26782349	Muragachha	IN		بنغال الغربية
+23979294	Musoles	ES
+60741978	Majiara	IN
+15251432	Matmari	IN
+16343156	Maruproluvaripalem	IN
+16021916	Maselgskaya	RU
+16895576	Mupandawana	ZW
+3110306	Mboussobé	SN
+142092101	مانويل فرنانديز	NI	Manuel Fernández
+14144896	Maralsu Town	CN
+13007143	Modukuru	IN
+5549388	Marrs Township	US
+24943059	Madna	IN
+25247967	Manirampur	IN
+24010155	Miajadas	ES
+14151486	Maoping, Meitan County	CN
+1178840	Moncrieff	AU
+21194826	Madzhalissky selsoviet	RU
+60624973	Multi	IN
+610987	Monroe Township	US		إنديانا
+60436783	Mamenpur	IN
+60817993	Mandalgram	IN
+24017501	Madridejos	ES
+11091359	Maima	CN
+6745081	Malvern Link	GB
+24011938	Medina Sidonia	ES
+24008501	Monóvar	ES
+6908439	Mooroobool	AU
+14956925	Merrimac	AU
+12444692	Mandalapalle	IN
+6943527	Mustur	IN
+13006736	Mulaguntapadu	IN
+24013247	Mengíbar	ES
+27916673	Mohanpur	IN		بنغال الغربية
+12226954	عزلة مبين	YE	Mabayn
+61247682	Mayorazgo de León	MX
+19672787	Mahendrawada	IN
+129654	Manhao Town	CN
+3417010	Manopadu	IN
+6850829	Milber	GB
+60444347	Mabarakpur	IN
+12938838	Munnelli	IN
+23995693	Matadepera	ES
+28173339	Marishda	IN
+61304570	Medellín y Pigua 3.ª Sección	MX
+63940582	Murulia	IN
+12447076	Muchumarri	IN
+77826110	Mittelfeld	DE
+23983195	Mora	ES
+18461840	Marina di Andora	IT
+118484960	Mabatang	PH
+60437931	Maniknagar	IN		بنغال الغربية
+12036220	Mařatice	CZ
+11093083	Muwang Town	CN
+30027286	Marsciano	IT
+60794438	Malangi Tea Garden	IN
+11179888	Muri Town	CN
+134888226	Midoricho	JP
+12226991	عزلة مطاية	YE	Matayah
+12445557	Malayanur	IN
+60653545	Mahammadpur	IN		بنغال الغربية
+13781995	Mahe	CN
+16317604	Mutukuru	IN
+6783048	Masha	ET
+12243005	مسلية	SA	Mislīyah
+13744793	Majiabian Town	CN
+17218336	Meiwa	JP		كاغوشيما
+57629530	Moussa Dey Béri	NE
+125778069	Manatí	US
+60444617	Masimpur	IN
+24906833	Murarisha	IN
+6898218	Monash	AU
+12227013	عزلة ميفع	YE	Mayfa‘
+12447510	Medapuram	IN
+29861745	Mirsaid Mirshakar Jamoat	TJ
+2228410	Middleton	GB		إنجلترا
+60626072	Maipit	IN
+60794712	Mathura Tea Garden	IN
+16343497	Mundla Padu	IN
+11175943	Mahuangliang Town	CN
+60790012	Madhya Bansgaon	IN
+10945220	Mengshiling Town	CN
+13005398	Madiki	IN
+16343507	Muggaulla	IN
+19842525	Marangas	PH
+6785674	Masukulu	TZ
+4284589	Matviyivka	UA
+60615501	Mahisha Machhlandapur	IN
+131334237	ماتياري	NI	Mateare
+11063214	Miaogou Town	CN		شنشي
+60443355	Maharajpur	IN
+13899583	Mangshikou Town	CN
+6896078	Molendinar	AU
+13006416	Munganda	IN
+12445300	Manikonda	IN
+6841545	Middle Ridge	AU
+12447305	Mulugundam	IN
+60442988	Malior	IN
+12445132	Maddalacheruvu	IN
+6727209	Madgul	IN
+12938888	Murvakonda	IN
+13643789	Medvezhyi Ozyora	RU
+13005167	Manchili	IN
+13006591	Mudaramdoddi	IN
+25693528	Magaramkentsky selsoviet	RU
+18862682	Mangsee	PH
+13006696	Murukondapadu	IN
+60789074	Mansong Cinchona Plantation	IN
+60442926	Mali Pakar	IN
+24012727	Manzanares el Real	ES
+60804248	Maradanga	IN
+11092933	Mutouyu Town	CN
+14036530	Miaozhuang Town	CN
+6788250	Machipuri	IN
+12226980	عزلة مساهر مور	YE	Masāhir Mawr
+30749753	Mount Sheridan	AU
+14055414	Majiatan Town	CN
+6773885	Marshalswick	GB
+11140511	Meijiuhe Town	CN
+32135765	Minyou Village	TW
+6813846	Melville	AU
+60379882	Maynapur	IN
+60749391	Mansukha	IN
+3327422	Mudula	ET
+16343566	Mulapeta	IN
+12447421	Muradi	IN
+16969222	Marthadu	IN
+16318264	Murapaka	IN
+11175799	Mayanhe	CN
+24011780	Malagón	ES
+27194530	Mochumí	PE
+60497459	Malaypur	IN
+13006584	Mutyalapadu	IN
+16343540	Murari	IN
+16342780	Mandapaka	IN
+97023982	Maifeng Village	TW
+131274276	Mayurjhalia	IN
+60471537	Malgaon	IN
+23994699	Montblanc	ES
+6723293	Macgregor	AU		كوينزلاند
+24011706	Montoro	ES
+11063187	Miaoergou Town	CN
+60436820	Moktarpur	IN		بنغال الغربية
+12445606	Maluguru	IN
+6888060	Modbury Heights	AU
+32137490	Mingshan Village	TW
+12061932	Moggill	AU
+60615928	Matiagachha	IN
+19836294	Mglinskoe urban settlement	RU
+16342924	Madithadu	IN
+12428954	Muguthi	IN
+32136067	Minzhao Village	TW
+60444656	Majumpur	IN
+60616562	Manipur	IN
+13006078	Madugula	IN		أندرا برديش
+60437978	Manikahar	IN
+61989354	Masat	IN		بنغال الغربية
+11580864	Momochi	JP
+60611281	Matikumra	IN
+13006743	Mulukuduru	IN
+55622434	Mathurapur	IN		بنغال الغربية
+3867018	Mulinu Becciu	IT
+60624706	Maukhali Kumarkhali	IN
+60795362	Madhya Boragari	IN
+60626257	Manmathapur	IN
+60626175	Manmathanagar	IN
+60444416	Madapur	IN
+28523025	Moskovskiy	RU
+11175859	Mahu Town	CN
+6744067	Mallapur	IN
+24008499	Muro de Alcoy	ES
+12226956	عزلة مجز	YE	Majz
+60626270	Mrinalnagar	IN
+24017152	Museros	ES
+12447298	Mulakanur	IN
+16343248	Malemarpuram	IN
+60470205	Majlishpur	IN
+60380101	Marar	IN
+60624551	Majerhat	IN
+4145543	Molochny urban settlement	RU
+16342961	Madanur	IN
+13891350	Manjing Town	CN
+6820375	Merriwa	AU
+16309672	Mori	IN
+6781253	Maryland	AU
+11175802	Madongchuan	CN
+23994282	Moraleja	ES
+13157530	Maddingley	AU
+60497872	Mandara	IN
+11083740	Milan Town	CN
+32139323	Mingxing Village	TW
+60616655	Mamudpur	IN		بنغال الغربية
+6936804	Munno Para West	AU
+75135712	Mühlenberg	DE
+137659952	ماتيغواس	NI	Matiguás
+18590376	Michurinskoe Rural Settlement	RU
+22696401	مالبايسييو	NI	Malpaisillo
+23982592	Muro	ES
+12444661	Mandalahalli	IN
+60443228	Maniknagar	IN		بنغال الغربية
+126519765	Montmeló	ES
+24012720	Morata de Tajuña	ES
+19894276	Muramalla	IN
+12447301	Mulaparru	IN
+1833911	Magliana	IT
+116204801	Momochi-hama	JP
+14935857	Madeley	AU
+12226979	عزلة مرية	YE	Murīyah
+6030436	Mulberry Township	US
+12226970	عزلة مذيخرة	YE	Mudhaykhirah
+24019912	María de Huerva	ES
+3322932	Montredon	FR
+12445119	Madire	IN
+12447019	Mukkella	IN
+119853747	ماتسوزاكي	JP	Matsuzaki	فوكوكا
+6920515	Mount Duneed	AU
+12938621	Mirijapuram	IN
+19875371	Manoora	AU
+12444676	Mandlem	IN
+6860752	Milson	NZ
+19649288	Mescherino	RU
+16343542	Murikipudi	IN
+60616403	Mahishgot	IN
+24011534	Motilla del Palancar	ES
+31812219	Managok	PH
+123758971	Montaña Roja	ES
+13006610	Muddada	IN
+24011535	Mota del Cuervo	ES
+60804367	Mahishkuchi	IN
+19837252	Malka rural settlement	RU
+122980137	Matsushima	JP
+24031740	Malca Cerretti	ET
+12034978	ميلانوفيتس	CZ	Malenovice
+28109957	Maghaway	PH
+60478615	Mankur	IN
+13006122	Madhavaram	IN		أندرا برديش
+12226951	عزلة مالك	YE	Malik
+15256743	Mount Cook	NZ
+12447152	Mudigal	IN
+13779971	Madao Town	CN
+12445657	Mallavilli	IN
+60437937	Mahyampur	IN
+120173319	Marchamalo	ES
+64399237	Mas Camarena	ES
+6751590	Manselton	GB
+60783487	Mohar	IN
+60610217	Mobarakpur	IN
+13764893	Maoping, Yang County	CN
+13006246	Maredubaka	IN
+12226955	عزلة متوح	YE	Mutwah
+60815727	Maugram	IN
+31812135	Malagos	PH
+60626057	Madhusudanpur	IN		بنغال الغربية
+141958678	مونيمبو دي أريبا	NI	Monimbó de Arriba
+24014350	Montellano	ES
+57560964	Massalata	NE
+16315587	Matli	IN
+14935516	Mount Warren Park	AU
+16318268	Muramanda	IN
+13006690	Murakambattu	IN
+16343296	Mallavaram	IN		أندرا برديش
+6881331	Mitchell Park	AU
+60616509	Matbari Abad	IN
+32116868	Mainaschaff	DE
+60478677	Mellak	IN
+12226968	عزلة مدوم	YE	Midwam
+6888066	Modbury North	AU
+13005862	Malleswaram	IN
+32135555	Minquan Village	TW
+26783818	Mandāwar	IN
+16343235	Malakapalle	IN
+120726452	Mabini–J. Rizal	PH
+60293448	Manguralalpur	IN
+3416729	Mulakalapalli	IN
+11175704	Martang	CN
+6816997	Mengjiazhuang Town	CN
+13005543	Mannarupoluru	IN
+60790015	Mandila Jhar	IN
+30026842	Magione	IT
+96974357	Minsheng Village	TW
+13006913	Medapi	IN
+13006125	Madhavaram	IN		أندرا برديش
+13005457	Madduru	IN
+57270155	Magaria Makéra Bakalé	NE
+17078091	Mantalongon	PH
+138308666	Miputak	PH
+15051629	Mango-Seffner	US
+60610525	Mota	IN
+60615931	Mahishgadi	IN
+4278129	Maloderbetovskoye rural municipal division	RU
+24013249	Marmolejo	ES
+13006045	Machavaram	IN		أندرا برديش
+32136077	Minhui Village	TW
+24012725	Miraflores de la Sierra	ES
+60794163	Matiali Tea Garden	IN
+60420965	Makhlispur	IN
+13007122	Modekurru	IN
+13006785	Musunuru	IN		أندرا برديش
+16317874	Mudivedu	IN
+31049999	Manunda	AU
+60421095	Math Basori	IN
+24009319	Macael	ES
+11093217	Muri	CN
+23995678	Masquefa	ES
+60794672	Munshipara	IN
+12227009	عزلة موشك	YE	Mawshik
+57270505	Madetta	NE
+16343342	Mallisala	IN
+6947805	Mynampadu	IN
+60626313	Manasadwip 2Nd Portion	IN
+16317843	Mudigolam	IN
+60815531	Morgram	IN
+60611003	Matiari	IN
+60437866	Mahammadpur	IN		بنغال الغربية
+60436619	Majhardiar	IN
+60795108	Mairadanga	IN
+13005685	Malicherla	IN
+60626301	Mandirtala	IN
+60794490	Mechpara Tea Garden	IN
+13006115	Madepalle	IN
+60442986	Mihaghat	IN
+60804417	Mansai	IN
+53845176	Malgorou	NE
+13005918	Mahadevapatnam	IN
+15904923	Meigui Village	TW
+60789771	Mahishmari	IN
+60499086	Mollarber	IN
+13007083	Molakalapundla	IN
+35722686	Mahanje	TZ
+60421221	Madhura	IN
+18119501	Maliao Village	TW
+16316544	Mala Singaram	IN
+23903049	Mersch	LU
+11063203	Miaogou Town	CN		شنشي
+60499253	Mandalika	IN
+24017328	Mocejón	ES
+60478660	Murgaberia	IN
+60815551	Murgram	IN
+24011775	Moral de Calatrava	ES
+60611595	Mollabalia	IN
+60623448	Mali Pukuria	IN
+32135754	Minfu Village	TW		تايبيه
+32141037	مزهرة	SA	Mizhirah
+60443349	Magurakhod	IN
+60499003	Mirzapur-Bakipur	IN
+127690495	Mission - Tove	TG
+13005957	Mahimalur	IN
+13005884	Mastur	IN
+13005535	Mannanur	IN
+13005554	Mannepalle	IN
+24011779	Membrilla	ES
+126493344	Moià	ES
+60795214	Mogalkata Tea Garden	IN
+13005462	Maddurupadu	IN
+60421185	Mehagram	IN
+16343297	Mallavaram	IN		أندرا برديش
+60499467	Mostafapur	IN
+96973350	Mengli Village	TW
+60499287	Mainan	IN
+60795338	Mainatali	IN
+60626457	Madhab Nagar	IN
+32138498	Minghu Village	TW		تايبيه
+60424064	Madhugram	IN
+60615247	Mondalpara	IN
+24010149	Montehermoso	ES
+141958677	مونيمبو دي أباخو	NI	Monimbó de Abajo
+136207098	Misión San Agustín	MX
+60616324	Mazampur	IN
+60624646	Modhu Khali	IN
+60611084	Mamjoani	IN
+60499397	Marakhana	IN
+60805157	Mahishmuri	IN
+60816930	Muratipur	IN		بنغال الغربية
+30890908	Mount Low	AU
+60615393	Malanga Para	IN
+96974539	Mingde Village	TW		تايبيه الجديدة
+60748614	Mangrul	IN
+60816853	Mahata	IN		بنغال الغربية
+57274493	Mouléla	NE
+60444242	Mahish Bathani	IN
+11174383	Mingyin Town	CN
+60794357	Madhya Rangali Bazar	IN
+60816028	Multi Krishnanagar	IN
+6735368	Maiden Gully	AU
+60497686	Moktarpur	IN		بنغال الغربية
+16343673	Mulpur	IN
+60793820	Mantadari	IN
+60610052	Madhugari	IN
+96782138	Mattarello	IT
+60420812	Mahurapur	IN
+16317086	Millampalle	IN
+60795298	Mallik Sobha	IN
+24010463	Medina de Pomar	ES
+60376367	Mejhia	IN
+60615063	Manigram	IN
+122392120	Malamig	PH
+60626242	Madhusudanpur	IN		بنغال الغربية
+23983215	Moratalla	ES
+60795259	Madhya Khuttimari	IN
+97027453	Minghu Village	TW		سين شو
+13006544	Mutukula	IN
+60444348	Muchia	IN
+96974154	Min'An Village	TW
+60611534	Muratipur	IN		بنغال الغربية
+60625452	Manoharpur	IN
+60478598	Mahisali	IN
+60382050	Matgoda	IN
+13007153	Momidi	IN
+16342987	Maddinayanipalle	IN
+1958323	Mühlau	AT
+60615833	Mandalganti	IN
+60614947	Mamabhagina	IN
+60814655	Madhaipur	IN
+60750813	Maguria	IN
+60443436	Mishipur	IN
+96975030	Mingde Village	TW		تاي شانغ
+13006566	Muthukur	IN		أندرا برديش
+12991996	M.Nagulapalle	IN
+60443004	Mohanpur	IN		بنغال الغربية
+65434359	Murche	TM
+60655465	Mukundapur	IN
+60615494	Marakpur	IN
+24012722	Moraleja de Enmedio	ES
+65073379	Martires del 96	PH
+60626085	Manasakhali	IN
+60795192	Maraghat Tea Garden	IN
+60784100	Mahi Samura	IN
+13005458	Maddur	IN		أندرا برديش
+97027486	Minfu Village	TW		سين شو
+16579177	Móra d'Ebre	ES
+138756255	ميموريال ساندينو	NI	Memorial Sandino
+96973058	Mingzheng Village	TW
+116037171	مولوكوكو	NI	Mulukukú
+97023979	Maijin Village	TW
+31812241	Mandili	PH
+131176125	Mariscal Cáceres	PE
+31812282	Mapaniqui	PH
+96974268	Meitan Village	TW
+96976066	Minrong Village	TW
+96978191	Meixi Village	TW
+122687472	Meguro Honmachi 5-chome	JP
+106676239	Menar	IN
+120599851	Macario Dacon	PH
+140238865	Manabri	CI
+28795076	Madridejos	PH		بيسايا الوسطى
+141779842	Mehinli	TM
+96973823	MinZu Village	TW
+107993870	Markina-Xemein	ES
+60437969	Mahata	IN		بنغال الغربية
+2494365	مارينكا		Marinka

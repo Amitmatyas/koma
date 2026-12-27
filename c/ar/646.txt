@@ -1,0 +1,1038 @@
+60	نيويورك	US	New York City
+60	نيويورك	US	New York City		نيو يورك
+60	نيويورك	US	New York City		نيورك
+3870	نيروبي	KE	Nairobi
+1520	أستانة	KZ	Astana		نور سلطان
+987	نيو دلهي	IN	New Delhi
+987	نيو دلهي	IN	New Delhi		نيودلهي
+2634	نابولي	IT	Naples
+3856	نيقوسيا	CY	Nicosia
+33959	نيس	FR	Nice
+34404	نيو أورلينز	US	New Orleans
+34404	نيو أورلينز	US	New Orleans		نيواورليانز
+34404	نيو أورلينز	US	New Orleans		نيواورلينز لويزيانا
+34404	نيو أورلينز	US	New Orleans		نيو اورليانز
+3674	نيامي	NE	Niamey
+11751	ناغويا	JP	Nagoya
+11751	ناغويا	JP	Nagoya		ناجويا
+11751	ناغويا	JP	Nagoya		ناغويا ايتشي
+11751	ناغويا	JP	Nagoya		ناگويا اليابان
+11751	ناغويا	JP	Nagoya		ناگويا
+3659	انجمينا	TD	N'Djamena		نجامينا
+883	نوفوسيبيرسك	RU	Novosibirsk
+3688	نواكشوط	MR	Nouakchott
+3688	نواكشوط	MR	Nouakchott		نواقشط
+3688	نواكشوط	MR	Nouakchott		نواكشط
+3688	نواكشوط	MR	Nouakchott		نوق الشط
+3688	نواكشوط	MR	Nouakchott		نواقشوط
+430776	الناصرة		Nazareth
+430776	الناصرة		Nazareth		ناصره في المسيحيه
+430776	الناصرة		Nazareth		نتسرات
+430776	الناصرة		Nazareth		ناصيرات
+37400	نايبيداو	MM	Naypyidaw
+37400	نايبيداو	MM	Naypyidaw		نايبيدو
+37400	نايبيداو	MM	Naypyidaw		نيابايداو
+37400	نايبيداو	MM	Naypyidaw		نايابيداو
+37400	نايبيداو	MM	Naypyidaw		نايبييدو
+16666	نانجينغ	CN	Nanjing
+19491	نها ترانج	VN	Nha Trang
+2090	نورنبرغ	DE	Nuremberg
+2090	نورنبرغ	DE	Nuremberg		نورنبيرغ
+23197	ناشفيل	US	Nashville	تينيسي
+23197	ناشفيل	US	Nashville	تينيسي	ناشفل
+23197	ناشفيل	US	Nashville	تينيسي	ناشڤيل تنسي
+23197	ناشفيل	US	Nashville	تينيسي	ناشفيل تنسي
+891	نيجني نوفغورود	RU	Nizhny Novgorod
+38234	ناغاساكي، ناغاساكي	JP	Nagasaki
+38234	ناغاساكي، ناغاساكي	JP	Nagasaki		نجاساكي
+38234	ناغاساكي، ناغاساكي	JP	Nagasaki		ناجاساكي
+38234	ناغاساكي، ناغاساكي	JP	Nagasaki		نجازاكي
+38234	ناغاساكي، ناغاساكي	JP	Nagasaki		ناجازاكي
+38234	ناغاساكي، ناغاساكي	JP	Nagasaki		ناكازاكي
+38234	ناغاساكي، ناغاساكي	JP	Nagasaki		ناكاساكي
+38234	ناغاساكي، ناغاساكي	JP	Nagasaki		ناغازاكي
+2467	ناساو	BS	Nassau
+2467	ناساو	BS	Nassau		ناسو جزيره
+2467	ناساو	BS	Nassau		ناسو
+226	نوك	GL	Nuuk
+41262	نوتنغهام	GB	Nottingham
+41262	نوتنغهام	GB	Nottingham		نوتينجهام
+41262	نوتنغهام	GB	Nottingham		نوتنجهام
+41262	نوتنغهام	GB	Nottingham		نوتينكهام
+1425428	نيوكاسل أبون تاين	GB	Newcastle upon Tyne
+1513	ناغبور	IN	Nagpur
+25395	نيوآرك	US	Newark	نيوجيرسي
+25395	نيوآرك	US	Newark	نيوجيرسي	نيورك
+42807	نيم	FR	Nîmes
+40898	نانسي	FR	Nancy
+40898	نانسي	FR	Nancy		نانسي مدينه
+171943	نانتشانغ	CN	Nanchang
+214178	نابلس		Nablus
+179608	ناننينغ	CN	Nanning
+192225	نتانيا		Netanya
+25331	أودنسه	DK	Odense		نيكولاس بيندتنر
+55630	نوفي ساد	RS	Novi Sad
+38834	نوكو ألوفا	TO	Nukuʻalofa
+38834	نوكو ألوفا	TO	Nukuʻalofa		نوكو الفاو
+131620	ناتال	BR	Natal
+49145	نيو هيفن	US	New Haven	كونيتيكت
+49145	نيو هيفن	US	New Haven	كونيتيكت	نيو هافن
+49145	نيو هيفن	US	New Haven	كونيتيكت	نيو هيفن كونيكتيكوت
+42780	نينغبو	CN	Ningbo
+6046	نُفارة	IT	Novara
+6046	نُفارة	IT	Novara		نفارا
+6046	نُفارة	IT	Novara		نوفارا
+102158	نارفا	EE	Narva
+130191	نورتش	GB	Norwich
+130191	نورتش	GB	Norwich		نورويش
+130191	نورتش	GB	Norwich		نوريش
+128849	ناغانو	JP	Nagano
+134121	نامور	BE	Namur
+169134	نارا	JP	Nara
+179691	نيغاتا	JP	Niigata
+179691	نيغاتا	JP	Niigata		نييغاتا
+200235	ناشيك	IN	Nashik
+129259	نيش	RS	Niš
+57278	نيوكاسل	AU	Newcastle
+168193	النجف	IQ	Najaf
+168193	النجف	IQ	Najaf		نجف الاشرف
+15760	نوفوروسياسك	RU	Novorossiysk
+9733	نوميا	FR	Nouméa
+5265	نالتشيك	RU	Nalchik
+49231	نورفولك	US	Norfolk	فرجينيا
+2948	نويس	DE	Neuss
+181966	ناها، أوكيناوا	JP	Naha
+489898	نكوص	UZ	Nukus
+25724	نورشوبينغ	SE	Norrköping
+185582	نوكسفيل	US	Knoxville
+131350	نيسابور	IR	Nishapur
+131350	نيسابور	IR	Nishapur		نيشابور
+131350	نيسابور	IR	Nishapur		نيشاپور
+167749	نهاريا		Nahariya
+101254	نيوبورت	GB	Newport	ويلز
+93910	نوفوكوزنتسك	RU	Novokuznetsk
+171223	نيرغهازا	HU	Nyíregyháza
+61445	نافي مومباي	IN	Navi Mumbai
+95041	نابريجنيي تشلني	RU	Naberezhnye Chelny
+492552	نمنكان	UZ	Namangan
+170507	نانتير	FR	Nanterre
+98967	نيجني تاجيل	RU	Nizhny Tagil
+69345	نوشاتيل	CH	Neuchâtel
+69345	نوشاتيل	CH	Neuchâtel		نيوشاتيل
+230104	نخجوان	AZ	Nakhchivan
+230104	نخجوان	AZ	Nakhchivan		نقجوان
+57947	نانتونغ	CN	Nantong
+26397	نيترا	SK	Nitra
+404763	نانيانغ	CN	Nanyang
+167659	نوف هجليل		Nof HaGalil
+335017	نيوبورت نيوز	US	Newport News
+192240	نورثامبتون	GB	Northampton
+156658	ناخودكا	RU	Nakhodka
+178725	نيتيروي	BR	Niterói
+175517	نوريلسك	RU	Norilsk
+163935	نازران	RU	Nazran
+278204	نويدا	IN	Noida
+170313	نيلسبرويت	ZA	Mbombela
+206879	نوشهر	TR	Nevşehir
+3958	نويبراندنبورغ	DE	Neubrandenburg
+40347	نورمان	US	Norman
+2174	ناريان-مار	RU	Naryan-Mar
+38811	الناصرية	IQ	Nasiriyah
+109386	نامبو	KP	Nampo
+175452	نوفوتشركاسك	RU	Novocherkassk
+3879	نويمونستر	DE	Neumünster
+188897	نوفا إيغواسو	BR	Nova Iguaçu
+172637	نيجنفارتوفسك	RU	Nizhnevartovsk
+243007	نابرفيل	US	Naperville
+167649	نتيفوت		Netivot
+194146	نيدا	TR	Niğde
+68534	نانبينغ	CN	Nanping
+168162	نيس زيونا		Ness Ziona
+200733	نيكشيتش	ME	Nikšić
+44239	نيوكوين	AR	Neuquén
+243853	نيشينومايا، هيوغو	JP	Nishinomiya
+426996	نانتشونغ	CN	Nanchong
+61434	نيلور	IN	Nellore
+802	نوفي ساكز	PL	Nowy Sącz
+172657	نيجنكامسك	RU	Nizhnekamsk
+135432	نيشير		Nesher
+7033	نوردهاوزن	DE	Nordhausen
+48274	ناشوا	US	Nashua
+184184	نواذيبو	MR	Nouadhibou
+323801	نامبولا	MZ	Nampula
+219671	ندولا	ZM	Ndola
+239421	ناكورو	KE	Nakuru
+54356	نيشوبينغ	SE	Nyköping
+59101	نارفيك	NO	Narvik
+172601	نفتكامسك	RU	Neftekamsk
+515229	نغيرولمود	PW	Ngerulmud
+64027	نيون	CH	Nyon
+68919	نينغد	CN	Ningde
+633036	ناخون راتشاسيما	TH	Nakhon Ratchasima
+221914	ناميبي	AO	Moçâmedes
+175480	نوجينسك	RU	Noginsk
+426756	نيجيانج	CN	Neijiang
+156760	نيكوبول	UA	Nikopol
+4120	نوي-أولم	DE	Neu-Ulm
+206687	نيلسون	NZ	Nelson
+49147	نيو بدفورد	US	New Bedford
+1990163	نرائن كنج	BD	Narayanganj
+235753	نيكو	JP	Nikkō-shi
+175433	نوفوتشبوكسارسك	RU	Novocheboksarsk
+638260	نيفا	CO	Neiva
+175161	نوفوموسكوفسك	RU	Novomoskovsk
+3967	نويفيد	DE	Neuwied
+202453	نوفي بازار	RS	Novi Pazar
+54217	نوروولك	US	Norwalk
+203380	نيبيار	NZ	Napier
+540312	ناغاوكا	JP	Nagaoka
+851576	نيالا	SD	Nyala
+128133	نياجارا فولز	US	Niagara Falls
+60537	نابا	US	Napa
+242882	نيشي طوكيو	JP	Nishitōkyō-shi
+175470	نوفي يورنغوي	RU	Novy Urengoy
+1553052	نصيبين	TR	Nusaybin
+172470	نريونغري	RU	Neryungri
+14424	ناجيكانيزسا	HU	Nagykanizsa
+27174	نجران	SA	Najran
+202337	نافبليو	GR	Nafplio
+494715	نوروالك	US	Norwalk
+4149	نويشتات أن در فاينشتراسه	DE	Neustadt an der Weinstraße
+15986	ناومبورغ	DE	Naumburg	سكسونيا أنهالت
+175124	نوفوكويبيشفسك	RU	Novokuybyshevsk
+328846	نويفو لاريدو	MX	Nuevo Laredo
+273798	ناريتا	JP	Narita
+54264	نيوبورت	US	Newport	رود آيلاند
+138338	نيو برونزويك	US	New Brunswick
+274120	نيغارا فولز	CA	Niagara Falls
+321331	نوفو هامبورغو	BR	Novo Hamburgo
+622633	نامبا	US	Nampa
+488708	نيكارسولم	DE	Neckarsulm
+3928	نوردرشتيت	DE	Norderstedt
+744948	نيو روتشيل	US	New Rochelle
+269980	نيوري	GB	Newry
+175524	نويابرسك	RU	Noyabrsk
+241037	نامازو	JP	Numazu
+824594	الناظور	MA	Nador
+192870	نوكيا	FI	Nokia
+1018	نوفا جوريتسا	SI	Nova Gorica
+952457	نيجين	UA	Nizhyn
+574612	نيو براونفيلز	US	New Braunfels
+317844	نيشيو، آيتشي	JP	Nishio
+165806	نافينوميسك	RU	Nevinnomyssk
+10866	نرني	IT	Narni
+231593	نوفي تارج	PL	Nowy Targ
+49196	نيوتن	US	Newton	ماساتشوستس
+49172	نيو بريتن	US	New Britain
+155809	نوفوشاختينسك	RU	Novoshakhtinsk
+763015	نواوي	UZ	Navoiy
+768864	نونثابوري	TH	Nonthaburi
+311946	نارين	KG	Naryn
+489902	نوردلينغن	DE	Nördlingen
+175576	نياغان	RU	Nyagan
+16085	نويروبين	DE	Neuruppin
+79996	نوم	US	Nome
+41473	نظام أباد	IN	Nizamabad
+745906	نغاونديري	CM	Ngaoundéré
+276362	نوفي زامكي	SK	Nové Zámky
+4133	نوردهورن	DE	Nordhorn
+172616	نفتيوغانسك	RU	Nefteyugansk
+42084	ناميانغجو	KR	Namyangju
+389633	نياغاوا	JP	Neyagawa
+1002799	نزيريكوري	GN	Nzérékoré
+637120	نازلة	TR	Nazilli
+193241	نيسيبار	BG	Nesebar
+318047	ناراشينو	JP	Narashino
+164001	نارو-فومينسك	RU	Naro-Fominsk
+468563	نوفا فريبورغو	BR	Nova Friburgo
+20352	نويشتريليتز	DE	Neustrelitz
+328625	ناغاره ياما	JP	Nagareyama
+16079	نينبورغ	DE	Nienburg/Weser	سكسونيا السفلى
+49146	نيو لندن	US	New London	كونيتيكت
+506586	نيوارك	US	Newark	ديلاوير
+386628	نيهاما	JP	Niihama
+847538	نورث تشارلستون	US	North Charleston
+33682	نام دنه	VN	Nam Định
+631402	نورويتش	US	Norwich	كونيتيكت
+79902	نورث ليتل روك	US	North Little Rock
+175360	نوفوترويتسك	RU	Novotroitsk
+851004	نوفاتو	US	Novato
+668616	نغومبو	LK	Negombo
+455464	نوردفايك	NL	Noordwijk
+257830	نيبلز	US	Naples
+212984	نيو بلايموث	NZ	New Plymouth
+987491	نوفا كاخوفكا	UA	Nova Kakhovka
+79783	نوغاليس	US	Nogales
+386691	نيزا	JP	Niiza
+16461	نانيامو	CA	Nanaimo
+815721	نيسا	PL	Nysa
+750424	نوفوبولوتسك	BY	Navapolack
+328619	نودا	JP	Noda
+173037	نيكولايفسك-نا-أمور	RU	Nikolayevsk-on-Amur
+10050	نيواخاين	NL	Nieuwegein
+219039	نادياد	IN	Nadiad
+14887	نويماركت إن در أوبرفالتس	DE	Neumarkt in der Oberpfalz
+6880	نوينكيرشن	DE	Neunkirchen
+1012465	نينغتشى	CN	Nyingchi
+721198	نجف آباد	IR	Najafabad
+498027	ناسوشيوبارا، توتشيغي	JP	Nasushiobara
+844130	ناغاهاما	JP	Nagahama
+850812	نيوارك	US	Newark	كاليفورنيا
+1044808	نيوبورغ	US	Newburgh
+23968	نوردرناي	DE	Norderney
+125652	نويبورغ آن در دوناو	DE	Neuburg an der Donau
+460812	ناروتو	JP	Naruto
+26134	النبطية	LB	Nabatieh
+988123	نيونان	US	Newnan
+1645069	نوبلسفيل	US	Noblesville
+14853	نورتينغن	DE	Nürtingen
+430316	ناشيونال سيتي	US	National City
+175393	نوفويورالسك	RU	Novouralsk
+524250	نلينغ	CN	Wenling
+575407	نورمال	US	Normal
+1762878	نيو ألباني	US	New Albany	إنديانا
+5099	ناديم	RU	Nadym
+653389	نوبيوكا، ميازاكي	JP	Nobeoka
+17179	نافوتاس	PH	Navotas
+9949	ناردن	NL	Naarden
+175533	نورلات	RU	Norlat
+117604	ناغو، أوكيناوا	JP	Nago
+174124	نوفودفينسك	RU	Novodvinsk
+545119	نيو أولم	US	New Ulm
+380130	نيري	KE	Nyeri
+985803	ندالاتاندو	AO	N'dalatando
+172671	نيجنيوديسك	RU	Nizhneudinsk
+146043	نيرتشينسك	RU	Nerchinsk
+720045	نهاوند	IR	Nahavand
+173903	نوفوالتيسك	RU	Novoaltaysk
+7014	نويشتات أم روبنبرغه	DE	Neustadt am Rübenberge
+970482	ناكوغدوشس	US	Nacogdoches
+174138	نوفوزايبكوف	RU	Novozybkov
+498575	نورتهايم	DE	Northeim
+3584	نوفي يتشين	CZ	Nový Jičín
+1017637	نواب شاه	PK	Nawabshah
+986689	نيوارك	US	Newark	أوهايو
+1012831	نزب	TR	Nizip
+175632	نانيتون	GB	Nuneaton
+980428	نورث ميامي	US	North Miami
+2390257	نحف		Nahef
+934904	نين		Nein
+782278	نافباكتوس	GR	Nafpaktos
+173943	نوفوفورونيج	RU	Novovoronezh
+932637	نيوبيرغ	US	Newberg
+876122	نيو ويستمينيستر، كولومبيا البريطانية	CA	New Westminster
+993575	نوفي	US	Novi
+20491	نوتشيرا أومبرا	IT	Nocera Umbra
+2155370	نورث بورت	US	North Port	فلوريدا
+1772751	نانديال	IN	Nandyal
+14920	نوي-إيزنبورغ	DE	Neu-Isenburg
+390812	ناغوتو	JP	Nagato
+997371	نيتشين	UA	Netishyn
+503711	نوردنهام	DE	Nordenham
+959951	نورفولك	US	Norfolk	نبراسكا
+696777	نيشين، آيتشي	JP	Nisshin
+428989	نوبوريبيتسو	JP	Noboribetsu
+166183	ناباري	JP	Nabari
+944044	ناتشيز	US	Natchez
+983480	نوفوفالبارايسو دي غوياس	BR	Valparaíso de Goiás
+989960	نورث بلات	US	North Platte
+165773	نيفل	RU	Nevel
+2898800	نحالين		Nahalin
+983606	نوركو	US	Norco
+430864	نيمبورك	CZ	Nymburk
+861246	ناغاوكاكيو	JP	Nagaokakyō-shi
+1949850	نالجوندا	IN	Nalgonda
+983459	نيلوبوليس	BR	Nilópolis
+844052	ناكاتسوغاوا غيفو	JP	Nakatsugawa
+591823	ناخود	CZ	Náchod
+824111	نيوبورت	US	Newport	أوريغن
+270754	نجع حمادي	EG	Nag Hammadi
+820725	نايورو	JP	Nayoro
+1002490	نيوبيرن	US	New Bern
+619443	نادي	FJ	Nadi
+79870	نورث بورت	US	Northport	ألاباما
+1144835	نيو كاسل	US	New Castle	بنسيلفانيا
+1657507	نيوتن	US	Newton	آيوا
+1010236	نوريستاون	US	Norristown
+31503	نويشتات أن در آيش	DE	Neustadt an der Aisch
+14810	نتيتال	DE	Nettetal
+54134	نيوبوريبورت	US	Newburyport
+642018	ناتوري، مياغي	JP	Natori
+3588743	نورتليه	SE	Norrtälje
+502205	نيمورو	JP	Nemuro
+990080	نكالا	MZ	Nacala
+991355	نيو أيبيريا	US	New Iberia
+1012424	ناخون سي ثامارات	TH	Nakhon Si Thammarat
+513980	نيكسار	TR	Niksar
+388091	نورواك	US	Norwalk
+2629444	نسيم شهر	IR	Nasimshahr
+12472	نيدركاسل	DE	Niederkassel
+1762809	نيوبورت	US	Newport	كنتاكي
+738356	نيوتاون	US	Newtown
+503208	نويزيس	DE	Neusäß
+175552	نيوربا	RU	Nyurba
+1711521	نازكا	PE	Nazca
+42088	نونسان	KR	Nonsan
+861221	ناكاتسو، أويتا	JP	Nakatsu
+999070	نكونغسامبا	CM	Nkongsamba
+26489	نورث ريتشلاند هيلز	US	North Richland Hills
+165844	نفيانسك	RU	Nevyansk
+695892	ناناو، إيشيكاوا	JP	Nanao
+654299	نيخو	SE	Nässjö
+819587	نوشيرو، أكيتا	JP	Noshiro
+68593	نياتي	IN	Naihati
+2341892	نارنول	IN	Narnaul
+216038	ناس	IE	Naas
+655874	نيوبري	GB	Newbury
+996544	نورثفيلد	US	Northfield	منيسوتا
+861621	نانكوكو، كوتشي	JP	Nankoku
+32074	نويشتات باي كوبورغ	DE	Neustadt bei Coburg
+165160	نيزكي	DE	Niesky
+2918718	نعلين		Ni'lin
+666317	نوماتا، غونما	JP	Numata
+1340579	نوارا إليا	LK	Nuwara Eliya
+162771	نويكيرشن-فلوين	DE	Neukirchen-Vluyn
+606186	نورث لاودرديل	US	North Lauderdale
+1025462	نيبالغونج	NP	Nepalgunj
+1800687	نوسا سنيورا دو سوكورو	BR	Nossa Senhora do Socorro
+1378018	نورث توناواندا	US	North Tonawanda
+1000241	نيو فيلادلفيا	US	New Philadelphia
+646805	نانتو، توياما	JP	Nanto
+861296	نوغاتا، فوكوكا	JP	Nōgata-shi
+985283	نيو كاسل	US	New Castle	إنديانا
+165682	نارت كالا	RU	Nartkala
+26344	ناغولد	DE	Nagold
+569625	نيدا	DE	Nidda
+930396	ناغاكوتي	JP	Nagakute
+994468	نورثغلين	US	Northglenn
+1012434	ناخون صوان	TH	Nakhon Sawan
+738338	نينس هامن	SE	Nynäshamn
+163907	نازاروفو	RU	Nazarovo
+988752	نيشلسفيل	US	Nicholasville
+860669	نيتشينان، ميازاكي	JP	Nichinan
+623310	نيوبورت	BE	Nieuwpoort
+985462	نيكايا	GR	Nikaia
+838652	ناكانو	JP	Nakano
+1018262	نورث ريدجفيل	US	North Ridgeville
+175601	نايندوما	RU	Nyandoma
+49185	نورث آدمز	US	North Adams
+7067821	نوبا		Nuba, Hebron
+509783	نوينبورغ آم راين	DE	Neuenburg am Rhein
+290326	نيراساكي، ياماناشي	JP	Nirasaki
+755393	نيو كاسل	US	New Castle	ديلاوير
+685491	نيهونماتسو	JP	Nihonmatsu
+633647	ناكا	JP	Naka	إيباراكي
+320623	نيوم	BA	Neum
+2570924	نظر أباد	IR	Nazarabad
+10950	نتفن	DE	Netphen
+667268	نيفادا سيتي	US	Nevada City
+912253	نورث بي	CA	North Bay
+367070	ناتيك	US	Natick
+2003342	نيث	GB	Neath
+375375	نيو سميرنا بيتش	US	New Smyrna Beach
+754951	نيو كانان	US	New Canaan
+965529	نافالمورال دي لا ماتا	ES	Navalmoral de la Mata
+172448	نرختا	RU	Nerekhta
+823513	ناميريكاوا، توياما	JP	Namerikawa
+52999	نيوماركت	CA	Newmarket
+156820	نادفيرنا	UA	Nadvirna
+338720	نورث شيكاغو	US	North Chicago
+172366	نليدوفو	RU	Nelidovo
+1003636	نيوتن	US	Newton	كانساس
+965956	نانسانا	UG	Nansana
+846591	نيدلز	US	Needles
+695907	نينوهي، إيواته	JP	Ninohe
+5671	نمان	RU	Neman
+683938	نويفا لوخا، بريم	EC	Nueva Loja
+1661181	نوكديم		Nokdim
+174155	نوفوكيوبانسك	RU	Novokubansk
+833946	نويفا جيرونا	CU	Nueva Gerona
+488625	نويتراوبلينغ	DE	Neutraubling
+998615	نورث أولمستيد	US	North Olmsted
+124669	نطنز	IR	Natanz
+1664345	نيدهام	US	Needham
+376987	نوفى ميستو ناد فاهوم	SK	Nové Mesto nad Váhom
+1004057	نورث رويالتون	US	North Royalton
+499861	نويشتات إن هولشتاين	DE	Neustadt in Holstein
+987154	نيو هوب	US	New Hope
+1354896	نونويتشي	JP	Nonoichi
+2278195	ناكيتوش	US	Natchitoches
+150039	نيوف-بريساش	FR	Neuf-Brisach
+42083	ناجو	KR	Naju
+1005623	نيو برلين	US	New Berlin
+173015	نيجنيايا تورا	RU	Nizhnyaya Tura
+1913915	نورث ليبرتي	US	North Liberty
+8751	نوسن	DE	Nossen
+873596	نيمي	JP	Niimi
+172608	نفتكومسك	RU	Neftekumsk
+847550	نيكاهو، أكيتا	JP	Nikaho
+175541	نيتفا	RU	Nytva
+2183942	نيلوفر	TR	Nilüfer
+286025	نبراسكا سيتي	US	Nebraska City
+753957	ناوغاتوك	US	Naugatuck
+58342	نوفا غراديسكا	HR	Nova Gradiška
+170421	نانتان	JP	Nantan
+249046	نوة دكليم		Neve Dekalim
+2100064	نايسفيل	US	Niceville
+1820789	نقدة	IR	Naqadeh
+850496	نانيو، ياماغاتا	JP	Nanyo
+42087	نامون	KR	Namwon
+658912	نومي، إيشيكاوا	JP	Nomi
+752257	النعمة	MR	Néma
+520338	ناخون باتوم	TH	Nakhon Pathom
+847601	ناكاما، فوكوكا	JP	Nakama
+2723817	نورث هيمبستيد	US	North Hempstead
+503450	نايلا	DE	Naila
+869020	نيشيواكا، هيوغو	JP	Nishiwaki
+1986542	نيو برايتون	US	New Brighton
+503145	نوينشتات آم كوخر	DE	Neuenstadt am Kocher
+21014	نيبول	DE	Niebüll
+8210	نويشتات إن زاكسن	DE	Neustadt in Sachsen
+959584	نيفادا	US	Nevada	ميزوري
+530191	نيا إيونيا	GR	Nea Ionia	أتيكا
+871293	نيفادا	US	Nevada	آيوا
+82927	نيكارغيموند	DE	Neckargemünd
+748020	نيو هافن	US	New Haven
+570986	نورث بروك	US	Northbrook
+15281	نيكولسكوي	RU	Nikolskoye
+2353526	نوفوازوفسك		Novoazovsk
+586285	نورث كانتون	US	North Canton
+1065562	نورووك	US	Norwalk
+847562	ناسوكاراسوياما، توتشيغي	JP	Nasukarasuyama
+1000065	نيوشو	US	Neosho
+175371	نوفويوزنسك	RU	Novouzensk
+1779875	نيو ألباني	US	New Albany	مسيسيبي
+269473	نوياوتينغ	DE	Neuötting
+165790	نفلسك	RU	Nevelsk
+540743	نيدراو	DE	Nidderau
+2353077	ننكانة صاحب	PK	Nankana Sahib
+924239	نيكسا	US	Nixa
+986178	نيو بورت ريتشي	US	New Port Richey
+546634	نيا سميرني	GR	Nea Smyrni
+740980	نوروود	US	Norwood	أوهايو
+601166	نايلز	US	Niles	إلينوي
+262594	نويشتات أن در فالدناب	DE	Neustadt an der Waldnaab
+49940	نيورك أونترنت	GB	Newark-on-Trent
+175380	نوفويوليانوفسك	RU	Novoulyanovsk
+548790	نايلز	US	Niles	أوهايو
+60005	نوفي اوسكول	RU	Novy Oskol
+259289	نوينكيرشن أم براند	DE	Neunkirchen am Brand
+572431	نيرسهايم	DE	Neresheim
+1816275	نورتون شورز	US	Norton Shores
+572280	نوينهاوس	DE	Neuenhaus
+200105	نيديغن	DE	Nideggen
+929689	نغوزي	BI	Ngozi
+164954	نيغوتينو	MK	Negotino
+163845	نافاشينو	RU	Navashino
+130153	نيفي	US	Nephi
+1007647	نايفاشا	KE	Naivasha
+622562	نوي-أنشباخ	DE	Neu-Anspach
+175141	نوفوميتشورينسك	RU	Novomichurinsk
+1570604	نيناه	US	Neenah
+2920311	نورديه		Nordia
+874691	نانجو، أوكيناوا	JP	Nanjō-shi
+877184	نامه-غاتا	JP	Namegata
+2009813	نورثويتش	GB	Northwich
+2415892	نوروود	US	Norwood	ماساتشوستس
+132409	نالوت	LY	Nalut
+15287	نوفايا لادوغا	RU	Novaya Ladoga
+1380484	نورويتش	US	Norwich	نيويورك
+2690579	نورث ميرتل بيتش	US	North Myrtle Beach
+482763	نورث سولت ليك	US	North Salt Lake
+522691	نوينبورغ فورم فالد	DE	Neunburg vorm Wald
+173883	نوفوالكسندروفسك	RU	Novoalexandrovsk
+2776849	نعاليه		Na'ale
+79414	نيوبورت	US	Newport	أركنساس
+163986	ناريمانوف	RU	Narimanov
+2614192	نحاليم		Nehalim
+483349	نورث أوغدن	US	North Ogden
+2698647	نورث أوغوستا	US	North Augusta
+2610042	نيوبيري	US	Newberry	كارولاينا الجنوبية
+754769	نورث هيفن	US	North Haven
+985594	نيوبورت	GB	Newport	وايت
+2836799	نيومان	US	Newman
+567755	ناوسا	GR	Naoussa
+1992792	نورث مانكيتو	US	North Mankato
+1001522	نافويوا	MX	Navojoa
+2668887	نيو لنوكس	US	New Lenox
+848988	نوردفايكرهاوت	NL	Noordwijkerhout
+249935	نوفا دوبنيتسا	SK	Nová Dubnica
+12248331	نزلة عيسى		Nazlat 'Isa
+2003745	ناوشيرا، خيبر باختونخوا	PK	Nowshera
+5535	نوينراده	DE	Neuenrade
+753915	نيوينغون	US	Newington
+847557	ناغاي، ياماغاتا	JP	Nagai
+4749688	النويعمة		An-Nuway'imah
+522912	نولا	CF	Nola
+172625	نييا	RU	Neya
+1913823	نورث برانش	US	North Branch
+175191	نوفوبافلوفسك	RU	Novopavlovsk
+2916872	الناعورة		Na'ura
+977989	نيو ميلفورد	US	New Milford
+986312	نابوليون	US	Napoleon
+2087729	نرمل	IN	Nirmal
+301889	نورث بيند	US	North Bend	واشنطن
+1186623	نيو كنسينغتون	US	New Kensington
+34372	نويمبريان	AM	Noyemberyan
+82520	نويفن	DE	Neuffen
+830394	ناديكوروش	HU	Nagykőrös
+2375105	نيو فرانكلين	US	New Franklin
+591863	نوفو أوكراينكا	UA	Novoukrainka
+59246	نايزبتروفسك	RU	Nyazepetrovsk
+754415	نيو كارولتون	US	New Carrollton
+173008	نيجنيايا سالدا	RU	Nizhnyaya Salda
+2890467	نوفيت		Nofit
+847606	ناغركويل	IN	Nagercoil
+2777446	نيلي		Nili
+578778	نورثليك	US	Northlake	إلينوي
+172575	نفتغورسك، سمارا أوبلاست	RU	Neftegorsk
+3053698	نيو سيتي	US	New City
+1154588	نيشيكيو-كو	JP	Nishikyō Ward
+1188068	نانتيكوك	US	Nanticoke
+175258	نوفوسيل	RU	Novosil
+1382713	نيوماركت	GB	Newmarket
+172685	نيجني سرجي	RU	Nizhniye Sergi
+1932960	نورث سانت بول	US	North St. Paul
+173064	نيكولسك	RU	Nikolsk
+534634	نابورغ	DE	Nabburg
+2442951	نيلز	US	Niles
+741239	نوفي ماروف	HR	Novi Marof
+2372414	نورتون	US	Norton	أوهايو
+930238	نيبرو	SE	Nybro
+615136	نيدرلاند	US	Nederland
+622391	نيداتال	DE	Niddatal
+175505	نولينسك	RU	Nolinsk
+2375199	نورث كوليج هيل	US	North College Hill
+1155226	ناكاغاوا-كو	JP	Nakagawa-ku
+888715	نيريز	IR	Neyriz
+720381	نوشهر	IR	Nowshahr
+2027967	نيوتن	US	Newton	كارولاينا الشمالية
+80759	نوينبورغ	DE	Neuenbürg
+9787	نوت	NL	Nuth
+173925	نوفوانينسكي	RU	Novoanninsky
+1502408	نيوكاسل	US	Newcastle	واشنطن
+482954	نورث لوغان	US	North Logan
+3204894	نيوكاسل	US	Newcastle	أوكلاهوما
+1647456	نور هاتشن	AM	Nor Hachn
+1758024	نوى	SY	Nawa
+1625652	نورث بروفيدانس	US	North Providence
+847602	نيشينوموتي	JP	Nishinoomote
+172484	نستروف	RU	Nesterov
+1013462	ناحية ألمالي	TR	Elmalı
+2581974	نوركروس	US	Norcross
+161129	نويماركت-زانكت فايت	DE	Neumarkt-Sankt Veit
+173858	نوفايا لايالايا	RU	Novaya Lyalya
+669104	نورث بيند	US	North Bend	أوريغن
+163954	نازيفايفسك	RU	Nazyvayevsk
+720388	نائين	IR	Nain
+6983510	النزلة		Nazla
+989461	نبتون بيتش	US	Neptune Beach
+241761	نيهايم	DE	Nieheim
+1205359	ناكاهارا-كو	JP	Nakahara-ku
+552643	نيدر-أولم	DE	Nieder-Olm
+602896	نورث بيثيسدا	US	North Bethesda
+1015625	ناباني	US	Nappanee
+163864	نافولوكي	RU	Navoloki
+175353	نوفوسوكولنيكي	RU	Novosokolniki
+641014	ناومبورغ	DE	Naumburg	هسن
+44397	النشار	MT	Naxxar
+1075455	ناكاغيو-كو	JP	Nakagyō Ward
+2372892	نيو ألباني	US	New Albany	أوهايو
+1947523	نعلية خان	TR	Nallıhan
+505196	نويشتات أن در أورلا	DE	Neustadt an der Orla
+194948	نوفي غراد	BA	Novi Grad
+123160	نانيوكي	KE	Nanyuki
+1018201	نارك	TJ	Norak
+660960	نورث أتلبورو	US	North Attleborough
+173026	نيكولايفسك	RU	Nikolayevsk
+1901204	نيو براغ	US	New Prague
+920381	نورثالرتون	GB	Northallerton
+855122	نانديد	IN	Nanded
+2378447	نورث بالم بيتش	US	North Palm Beach
+2920295	نيتساني عوز		Nitzanei Oz
+397639	نوفسكا	HR	Novska
+2316538	نيبومو	US	Nipomo
+1868791	نيو هامبتون	US	New Hampton
+1823206	نور نورك	AM	Nor Nork District
+1141068	ناكا-كو	JP	Naka-ku	محافظة كاناغاوا
+503291	نويدناو	DE	Neudenau
+3351205	نبي نغر	BD	Nabinagar Upazila
+175407	نوفوخوبايورسك	RU	Novokhopyorsk
+998468	نيلسونفيل	US	Nelsonville
+1203393	نيشي-كو	JP	Nishi-ku	محافظة كاناغاوا
+10771	ناونهوف	DE	Naunhof
+175209	نوفورجف	RU	Novorzhev
+377650	ناميستوفو	SK	Námestovo
+2317068	النبك	SY	Al-Nabek
+7023989	نعمتفور، نوجام	BD	Niamatpur Upazila
+1088247	نورثفيلد	US	Northfield	نيوجيرسي
+1089234	نيوتن	US	Newton	نيوجيرسي
+780521	ناكامورا-كو	JP	Nakamura-ku
+165153	نويزالتسا-شبرمبرغ	DE	Neusalza-Spremberg
+584682	نيدرشتوتسنغن	DE	Niederstotzingen
+959859	نقادة	EG	Naqada
+268463	نوفا بانا	SK	Nová Baňa
+2977081	نارووال	PK	Narowal
+2602969	نورث فيرنون	US	North Vernon
+2916635	نفيه يامين		Neve Yamin
+651751	نِربِلت	BE	Neerpelt
+664599	نوكارلبي	FI	Nykarleby
+546887	نيو بالتيمور	US	New Baltimore
+483245	نيبلي	US	Nibley
+389942	نيموشوفا	SK	Nemšová
+531943	نكا	IR	Neka
+371158	نويهاوس آم رنفيغ	DE	Neuhaus am Rennweg
+2302167	نورث أندوفر	US	North Andover
+409102	نيقوبوليس	BG	Nikopol
+2153328	نورث باي فيليج	US	North Bay Village
+3878560	نورثبورو	US	Northborough
+1088133	نوتلي	US	Nutley
+525718	نورث لوريل	US	North Laurel
+13230591	نعليا		Ni'ilya
+2666488	نوريدج	US	Norridge
+3348400	ناصر نغر	BD	Nasirnagar Upazila
+502991	نويشتات	DE	Neustadt
+609414	نوراتا	UZ	Nurata
+503330	نآندلشتادت	DE	Nandlstadt
+2778107	نير تسفي		Nir Tzvi
+550817	نوينشتاين	DE	Neuenstein
+3347789	ننديجام	BD	Nandigram Upazila
+3708373	نيو ويندسور	US	New Windsor
+2000741	نورث كينغستاون	US	North Kingstown
+1973855	نيكارشتايناخ	DE	Neckarsteinach
+1816652	ناياك	US	Nyack
+1569479	نيو ريتشموند	US	New Richmond
+573031	نورتورف	DE	Nortorf
+2282049	نورتون	US	Norton	ماساتشوستس
+1206001	ناكاغاوا	JP	Nakagawa	فوكوكا
+2909935	نيسانيت		Nisanit
+504051	نيبرا	DE	Nebra
+83679	نورا، السويد.	SE	Nora
+985695	نيشيناري-كو	JP	Nishinari-ku
+6666185	نفي		Naveh
+1757496	نيو ريفر	US	New River
+1632435	نافاكونسيخو	ES	Navaconcejo
+518064	نورث بوتوماك	US	North Potomac
+376295	نقمتي	ET	Nekemte
+963427	نيو مدريد	US	New Madrid
+1154552	نيشي-كو	JP	Nishi-ku	هيوغو
+2087800	نفطجاله	AZ	Neftçala
+1003844	نيوبيري	US	Newberry	فلوريدا
+740589	نورثفيل	US	Northville
+3878561	نورثبريدج	US	Northbridge
+73729	نيشي-كو	JP	Nishi-ku	محافظة هيروشيما
+79494	نورث بول	US	North Pole
+932690	نيدومنغاد	IN	Nedumangad
+575507	ناشفيل	US	Nashville	إلينوي
+1154555	نادا-كو	JP	Nada-ku
+3240344	نوبل	US	Noble
+985765	نيشيودوغاوا-كو	JP	Nishiyodogawa-ku
+1905340	نيوبورت	US	Newport	تينيسي
+2668907	نورث آرورا	US	North Aurora
+541843	نويبولاخ	DE	Neubulach
+540120	نويشتات-غليفه	DE	Neustadt-Glewe
+6997147	نثار آباد	BD	Nesarabad Upazila
+551940	نينبورغ	DE	Nienburg	سكسونيا أنهالت
+1913199	نورثوود	US	Northwood	آيوا
+3346045	ناحية كاهارول	BD	Kaharole Upazila
+978251	نافاسوتا	US	Navasota
+636416	ناسو	JP	Nasu
+287343	النهود	SD	En Nahud
+4312648	نالتاباري	BD	Nalitabari Upazila
+21010	نوردستراند	DE	Nordstrand
+396372	نين	HR	Nin
+643505	نارلدرة	TR	Narlıdere district
+999654	نورث باتلفورد	CA	North Battleford
+2518793	نولينسفيل	US	Nolensville
+1459504	نورث أوبرن	US	North Auburn
+2427371	نورث ريدينغ	US	North Reading
+1821574	نورث فالي	US	North Valley
+624847	نويكيرشن	DE	Neukirchen
+1203180	نوغي	JP	Nogi
+612713	نديلي	CF	N'Délé
+4312538	نخلة، شيرفور	BD	Nakla Upazila
+646969	نينزينج	AT	Nenzing
+861618	نانيوا-كو	JP	Naniwa-ku
+1354276	نانايه	JP	Nanae
+2630701	نوناكولي	US	Nānākuli
+1354853	نينوميا	JP	Ninomiya
+1569868	نيو لندن	US	New London	ويسكونسن
+2229230	نورث أوكس	US	North Oaks
+1858936	نويفو كاساس غرانديس	MX	Nuevo Casas Grandes
+2233842	نورثوود	US	Northwood	أوهايو
+2419598	نورويل	US	Norwell
+9049730	نيو هارتفورد	US	New Hartford	نيويورك
+754427	نورث ستار	US	North Star
+1502377	نورمندي بارك	US	Normandy Park
+1021592	نيا فيلادلفيا	GR	Nea Filadelfeia
+914990	نيو كينغمان باتلر	US	New Kingman-Butler
+570414	نيدنشتاين	DE	Niedenstein
+295367	ناجاتاد	HU	Nagyatád
+1932484	ناراغانسيت	US	Narragansett
+427804	ناسو باي	US	Nassau Bay
+2666482	نورث ريفرسايد	US	North Riverside
+7042725	نيوي الجنوبية	NG	Nnewi South
+63436	ناكا-كو	JP	Naka-ku	محافظة هيروشيما
+3102134	ناينيكا	US	Niskayuna
+2228375	نيسوا	US	Nisswa
+980084	نارين	GB	Nairn
+979741	نيوتن	US	Newton	تكساس
+2302443	نورفولك	US	Norfolk	ماساتشوستس
+955736	ناروفليا	BY	Naroŭlia
+182623	نيو روكفورد	US	New Rockford
+977955	نولانفيل	US	Nolanville
+432397	نارساق	GL	Narsaq
+1376965	نوينغتون	US	Newington
+1014178	نورثفيلد	US	Northfield	إلينوي
+1078801	ناغاتا-كو	JP	Nagata-ku
+4262671	ناحية أدلرسكي	RU	Adlersky City District
+967920	ناكانوجو	JP	Nakanojō
+4623904	نجومبي	TZ	Njombe
+750000	نيوتون لي ويلووز	GB	Newton-le-Willows
+1517585	نيو بلايموث	US	New Plymouth
+505015	نوردهالبن	DE	Nordhalben
+63233	ناصر	EG	Nasser
+1203765	نيوزن	JP	Nyūzen-machi
+286753	نيوبورت	US	Newport	نيوهامبشير
+514324	ناكاشيبيتسو	JP	Nakashibetsu
+1003112	نيمودلين	PL	Niemodlin
+31598	نويشتات آم كولم	DE	Neustadt am Kulm
+3268640	نانويت	US	Nanuet
+11058181	نيوي الشمالية	NG	Nnewi North
+970741	نويفو	US	Nuevo
+26328	نايتسبريدج	GB	Knightsbridge
+599186	ناشفيل	US	Nashville	كارولاينا الشمالية
+1027131	نورمانتون	GB	Normanton
+3510590	نومان	NG	Numan
+1983435	نيوارك	US	Newark	نيويورك
+3348575	نائكيمصري	BD	Naikhongchhari Upazila
+2292363	نيا مكري	GR	Nea Makri
+1633145	نيابولي	GR	Neapoli
+1553458	نور	IR	Nur
+994406	نرطن	ZW	Norton
+1204459	ناغيزومي	JP	Nagaizumi
+579199	نويفا دي خوليو	AR	9 de Julio
+1898680	نورث برانفورد	US	North Branford
+1206796	نيشيهارا	JP	Nishihara	محافظة أوكيناوا
+3460922	نورث بابل	US	North Babylon
+2089107	نيسبوريني	MD	Nisporeni
+1355522	ناغانوما	JP	Naganuma
+2023141	نورث مانشستر	US	North Manchester
+530644	ناكسوس	GR	Naxos
+2448225	نيو مارتينسفيل	US	New Martinsville
+1689422	نيا مودانيا	GR	Nea Moudania
+1346730	ناتشيكاتسورا	JP	Nachikatsuura
+2549731	نمين	IR	Namin
+3476993	نورث نيو هايد بارك	US	North New Hyde Park
+923811	نيو أمستردام	GY	New Amsterdam
+3131938	نيو كاستل	US	New Castle
+2304578	نيوماركت	US	Newmarket
+683858	ناغايو	JP	Nagayo
+3452229	نورث ماسابيكوا	US	North Massapequa
+44603	ناكاغاوا	JP	Nakagawa	توتشيغي
+1362344	نوهيجي	JP	Noheji
+1346985	ناميغاوا	JP	Namegawa
+3451856	نيو هايد بارك	US	New Hyde Park
+3452385	نيو كاسل	US	New Cassel	نيويورك
+999572	نويفا هلفيسيا	UY	Nueva Helvecia
+2446204	نيو فيرفيلد	US	New Fairfield
+587191	نورث كينسينغتون	US	North Kensington
+3452362	نورث فالي ستريم	US	North Valley Stream
+1012054	نورث بيرك	GB	North Berwick
+67898	نورنسدورف	CH	Nürensdorf
+1816636	نورث سميثفيلد	US	North Smithfield
+1355583	نيكابو	JP	Niikappu
+3709293	نيو بالتز	US	New Paltz
+1355427	نانبورو	JP	Nanporo
+2638696	نهر جاغواراو	PY	Yaguarón
+1349436	ناكانوتو	JP	Nakanoto
+2418603	نيا إيونيا	GR	Nea Ionia
+1025415	نارمان	TR	Narman
+3173182	نوتسي	TG	Notsé
+2656278	نورثبروك	US	Northbrook
+2211711	نيترو	US	Nitro
+766027	نيشيغو	JP	Nishigō-mura
+2889867	نورث كاستل	US	North Castle
+711756	نيشيكان-كو	JP	Nishikan-ku
+2641218	نبتون	US	Neptune Township
+3477060	نورث ميريك	US	North Merrick
+617683	نورث سبرينغفيلد	US	North Springfield
+978358	نورثليك	US	Northlake	تكساس
+2917479	نيو سكوير	US	New Square
+3461350	نورث أميتيفيل	US	North Amityville
+1349388	نوتو	JP	Noto
+2429202	نهبندان	IR	Nehbandan
+2087380	نورثفيت	GB	Northfleet
+3492093	نيو تيكومسيث	CA	New Tecumseth
+2422655	نيك شهر	IR	Nik Shahr
+2648248	نيو وايتلاند	US	New Whiteland
+1203349	نوسه	JP	Nose
+3461804	نورث ليندنهورست	US	North Lindenhurst
+3460347	نورث باي شور	US	North Bay Shore
+3313165	نورثغيت	US	Northgate
+3461142	نورث بيلبورت	US	North Bellport
+746071	نوتر دام دو لاك	US	Notre Dame
+2632780	نخل تقي	IR	Nakhl Taqi
+1347669	ناكادوماري	JP	Nakadomari
+1876685	النواصر	MA	Nouaceur
+2090609	نورثوود	GB	Northwood
+2408257	نورث ماديسون	US	North Madison
+956620	نيا إريثرايا	GR	Nea Erythraia
+2670226	نوفي إسكار	BG	Novi Iskar
+969144	نقفة	ER	Nakfa
+2172349	نورثفيو	US	Northview
+3448143	نيو غلويسستر	US	New Gloucester
+1346846	ناغاوا	JP	Nagawa
+3452681	نورثبورت	US	Northport
+3477087	نورث وانتاغ	US	North Wantagh
+1355445	نايه	JP	Naie
+32728	ناحية وولاي	TW	Wulai District
+1764166	نوش أباد	IR	Nushabad
+1025393	نيافو	TO	Neiafu
+1406285	نورثفيلد	US	Northfield	فيرمونت
+1350888	ناغاشيما	JP	Nagashima
+1205406	ناكاغوسوكو	JP	Nakagusuku
+3461978	نيسكونست	US	Nesconset
+1344396	ناكاي	JP	Nakai
+1203545	ناغارا	JP	Nagara
+579696	نيو هارتفورد	US	New Hartford	كونيتيكت
+1347364	ناكاياما	JP	Nakayama
+1665019	نيو بسيخيكو	GR	Neo Psychiko
+141595	نيكوليت	CA	Nicolet
+2304472	نوتينغهام	US	Nottingham
+1822958	نورك ماراش	AM	Nork-Marash District
+2835695	نيو هيفن	US	New Haven	ميشيغان
+1965843	الناصر	SS	Nasir
+1345299	ناغاتورو	JP	Nagatoro
+2450248	نصير شهر	IR	Nasirshahr
+3825900	نورث بيلموري	US	North Bellmore
+3335495	نامتو	MM	Namtu
+3448834	نورث هليز	US	North Hills
+1156169	نانبو	JP	Nanbu
+1969147	نفاسيت	ER	Nefasit
+3309417	ناوتا	PE	Nauta
+1022773	نورث سالم	US	North Salem
+2572339	نورث ستونينغتون	US	North Stonington
+3461203	نورث باتشوغو	US	North Patchogue
+3452997	نورث سيراكيوز	US	North Syracuse
+1156411	ناغاسو	JP	Nagasu
+3708395	نيوفان	US	Newfane
+784402	نيشيايزو	JP	Nishiaizu
+3708490	نيو سكوتلاند	US	New Scotland
+80983	نقاب	IR	Neqab
+1156096	ناغي	JP	Nagi
+4246992	نيوبورت إيست	US	Newport East
+3322263	نورث ردج	US	Northridge
+2417215	نيو إيبسويتش	US	New Ipswich
+141389	نوتردام دي ليل بيرت	CA	Notre-Dame-de-l'Île-Perrot
+1822974	نوباراشين	AM	Nubarashen District
+1350193	ناكاتوسا	JP	Nakatosa
+2473316	ألناشي	RU	Alnashi
+385229	نورفولك كاونتي	CA	Norfolk County
+1184661	ناكيجين	JP	Nakijin
+702125	نانغان	TW	Nangan Township
+3452737	نيو هيمبستيد	US	New Hempstead
+1205885	ناكاتانه	JP	Nakatane
+4122089	ناو	TJ	Navkat
+1156398	نانكان	JP	Nankan
+2637200	نور خاربيرد	AM	Nor Kharberd
+2272672	نيغريتا	GR	Nigrita
+1203949	نيشيزو	JP	Nishiizu
+142475	نورت دام ديس برايريس	CA	Notre-Dame-des-Prairies
+5602740	نخل	EG	Nekhel
+478147	نورثام	AU	Northam
+984312	ألنيف	MA	Alnif
+20423540	ناحية يثرب	IQ	Yathrib Subdistrict
+3460263	نورث سي	US	North Sea
+6021485	نبروه	EG	Nabaruh
+2420896	نجف شهر	IR	Najaf Shahr
+2621665	نيمور	IR	Nimvar
+3709894	نورث إلبا	US	North Elba
+2714946	نيا خالكيدونا	GR	Nea Chalkidona
+2448931	نورث فوند دو لاك	US	North Fond du Lac
+145470	نهر زامبيزي	ZM	Zambezi
+934995	نور جيغي	AM	Nor Geghi
+2644015	نورث ويندهام	US	North Windham
+1184741	نيشيكي	JP	Nishiki
+1205685	ناكا	JP	Naka-chō	توكوشيما
+3870377	نقنه	IR	Naqneh
+1531107	نوشين شهر	IR	Nushin
+1203366	ناغانوهارا	JP	Naganohara
+3346723	نايونزو	CD	Nyunzu
+1743985	نهر السلام	CA	Peace River
+9050690	نورث أمهيرست	US	North Amherst
+1021602	نيا هاليكارناسوس	GR	Nea Alikarnassos
+1156415	ناغومي	JP	Nagomi
+181766	نارابري	AU	Narrabri
+751569	نيديركورن	LU	Niederkorn
+7018086	نيوهال	US	Newhall
+1205938	نيشيواغا	JP	Nishiwaga
+3709311	نورث غرينبوش	US	North Greenbush
+3411663	ناجالابورام	IN	Nagalapuram
+3708306	نايجيريا	US	Niagara
+4123759	نيكولسكي	UA	Mykilske
+1771073	نشتيفان	IR	Nashtifan
+4323223	نوفوبيلوكاتاي	RU	Novobelokatay
+583647	نيا أنخيالوس	GR	Nea Anchialos
+3335220	النعيرية	SA	Al Nairyah
+719107	نوكنده	IR	Now Kandeh
+10334921	النقوب	MA	Nkob
+2633372	نشتارود	IR	Nashtarud
+2891714	نيوستيد	US	Newstead
+2420932	نرماشير	IR	Narmashir
+747777	نيلستن	GB	Neilston
+3708342	نيوفيلد	US	Newfield
+719569	نغين شهر	IR	Neginshahr
+2421310	نغور	IR	Negur
+2620754	نغار	IR	Negar
+3708267	نورث دانسفيل	US	North Dansville
+3566413	نيا كاليكراتيا	GR	Nea Kallikratia
+3307235	نويفا أوكوتبيك	HN	Nueva Ocotepeque
+658899	نيا بيراموس	GR	Nea Peramos
+10908489	نانيجيان	CN	Nanjian Town
+384538	نرجه	IR	Narjeh
+10906965	نانسان	CN	Nansan Town
+961555	نيشيهارا	JP	Nishihara	كوماموتو
+1072784	نيو هانوفر	US	New Hanover Township
+1770104	نيل شهر	IR	Nilshahr
+25450472	ناحية التل	IQ	Al-Tal Subdistrict
+2879177	نورثامبرلاند	US	Northumberland
+2624956	نصرت أباد	IR	Nosratabad
+2607273	ناغان	IR	Naghan
+1021634	نيا بينتيلي	GR	Nea Penteli
+26293409	نكا	MA	Nagga
+3195166	نوفوبافلوفكا	KG	Novopavlovka
+2614683	نصر أباد	IR	Nasrabad
+16121175	ناحية الملتقى	IQ	Yaychi Subdistrict
+3561413	نيا ميخانيونا	GR	Nea Michaniona
+2295035	نايفارو	MV	Naifaru
+3046928	نورواي	US	Norway
+3555707	نيوي إبيفاتي، ثيسالونيكي	GR	Neoi Epivates
+224764	نوفوجورجيفسك	UA	Novoheorhiivsk
+12194327	النزلة، الفيوم	EG	el-Nazla
+498111	نودج	IR	Nowdezh
+7063940	نوش	GN	Noussy
+11040776	نيلكا	CN	Nilka
+3334115	نزالة بني عمار	MA	N'Zalat Bni Amar
+1531061	نوسافيل	AU	Noosaville
+7024055	نيانزقوان	CN	Niangziguan
+16679252	نافوآباد، حي رودكي	TJ	Navobod, Rudaki District
+12249495	نيروكوروس	GR	Nerokouros
+6989822	نكور	MA	Nekkour
+7021714	نفيفة	MA	Nfifa
+97291289	النماص	SA	Al-Namas
+14226542	نلسون باي	AU	Nelson Bay
+3874193	ندلاندز	AU	Nedlands
+4326835	نوفي خوشيت	RU	Novy Khushet
+31891668	ناندايمي	NI	Nandaime
+31891675	ناغاروتِه	NI	Nagarote
+3339276	نجاندزال	KM	Ngandzalé
+11129620	نصاب، شبوة	YE	Nisab
+12248521	نصيب	SY	Nasib
+31812672	نويفا غينيا	NI	Nueva Guinea
+6964757	ناوور	MA	Naour
+2604519	ألنتون	GB	Allenton
+4704943	ناحية الوليد	IQ	Al-Walid Subdistrict
+4321043	نيقولسكوي	RU	Nikolskoye
+31891663	نيكينوهومو	NI	Niquinohomo
+142338622	نويفا فيدا	NI	Nueva Vida

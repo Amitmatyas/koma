@@ -1,0 +1,147 @@
+71	Женева	CH	Geneva
+37133	Мариуполь	UA	Mariupol		жданов
+156713	Житомир	UA	Zhytomyr
+156713	Житомир	UA	Zhytomyr		житомель
+13678	Агридженто	IT	Agrigento		жирженти
+598	Жешув	PL	Rzeszów
+167436	Жуан-Песоа	BR	João Pessoa
+25797	Жилина	SK	Žilina
+156819	Жоинвили	BR	Joinville
+193019	Жуис-ди-Фора	BR	Juiz de Fora
+373101	Жичжао	CN	Rizhao
+271393	Жабоатан-дус-Гуарарапис	BR	Jaboatão dos Guararapes
+136435	Жуковский	RU	Zhukovsky
+275109	Жундиаи	BR	Jundiaí
+740832	Жезказган	KZ	Jezkazgan
+158459	Жагань	PL	Żagań
+1000852	Жанаозен	KZ	Zhanaozen
+753044	Жуазейру	BR	Juazeiro
+72536	Железногорск	RU	Zheleznogorsk	Курская область
+135869	Железногорск	RU	Zheleznogorsk	Красноярский край
+956117	Жмеринка	UA	Zhmerynka
+393171	Жоры	PL	Żory
+136310	Жигулёвск	RU	Zhigulyovsk
+817227	Жуазейру-ду-Норти	BR	Juazeiro do Norte
+200905	Жодино	BY	Zhodzina
+373059	Живец	PL	Żywiec
+630203	Жекие	BR	Jequié
+655363	Жакареи	BR	Jacareí
+148849	Жары	PL	Żary
+713357	Жуйань	CN	Rui'an
+393251	Жирардув	PL	Żyrardów
+1207131	Жучжоу	CN	Ruzhou
+639054	Жёлтые Воды	UA	Zhovti Vody
+849584	Жарагуа-ду-Сул	BR	Jaraguá do Sul
+837765	Жлобин	BY	Zhlobin
+223927	Жамблу	BE	Gembloux
+1646970	Жандира	BR	Jandira
+1759235	Жау	BR	Jaú
+983815	Жи-Парана	BR	Ji-Paraná
+393426	Жатец	CZ	Žatec
+394453	Ждяр-над-Сазавоу	CZ	Žďár nad Sázavou
+864836	Жолква	UA	Zhovkva
+393925	Жьяр-над-Гроном	SK	Žiar nad Hronom
+1355911	Жуйли	CN	Ruili
+1787673	Жапери	BR	Japeri
+135829	Железноводск	RU	Zheleznovodsk
+136411	Жуковка	RU	Zhukovka
+135968	Железногорск-Илимский	RU	Zheleznogorsk-Ilimsky
+136223	Жердевка	RU	Zherdevka
+600164	Жемон	FR	Jeumont
+393309	Жабляк	ME	Žabljak
+136383	Жуков	RU	Zhukov
+136361	Жирновск	RU	Zhirnovsk
+942201	Жагуаран	BR	Jaguarão
+324941	Жнин	PL	Żnin
+394310	Жупанья	HR	Županja
+2354450	Ждановка		Zhdanivka
+2231416	Жаркент	KZ	Zharkent
+517899	Женап	BE	Genappe
+219770	Жашков	UA	Zhashkiv
+136340	Жиздра	RU	Zhizdra
+670500	Жодонь	BE	Jodoigne
+393860	Жепче	BA	Žepče
+660417	Жибоу	RO	Jibou
+997359	Жидачов	UA	Zhydachiv
+394166	Живинице	BA	Živinice
+141760	Жольет	CA	Joliette
+520162	Жабинка	BY	Zhabinka
+631387	Жалец	SI	Žalec
+2665223	Жоб	PK	Zhob
+158272	Жамберк	CZ	Žamberk
+1800793	Жордан	BR	Jordão
+226000	Жимболия	RO	Jimbolia
+1340331	Жоаль-Фадиут	SN	Joal-Fadiouth
+176217	Жабаль	RS	Žabalj
+955564	Житковичи	BY	Zhytkavichy
+161893	Жуково	PL	Żukowo
+2378055	Жетысай	KZ	Zhetisay
+1046268	Жанатас	KZ	Zhanatas
+393228	Жихлин	PL	Żychlin
+1757955	Жапура	BR	Japurá
+1018868	Житикара	KZ	Zhitikara
+393138	Жмигруд	PL	Żmigród
+990823	Жепин	PL	Rzepin
+570254	Жуйфан	TW	Ruifang District
+708437	Жэньдэ	TW	Rende District
+477033	Жешарт	RU	Zheshart
+393220	Журомин	PL	Żuromin
+708657	Жэньу	TW	Renwu District
+393592	Железни-Брод	CZ	Železný Brod
+1027021	Жатай	RU	Zhatay
+1088790	Жамбек	HU	Zsámbék
+1805419	Жапоран	BR	Japorã
+393043	Жарув	PL	Żarów
+16651870	Жетысуский район		Zhetisu district
+2536685	Железнодорожный район	RU	Zheleznodorozhniy District	Свердловская область
+708418	Жэньай	TW	Ren-ai Township
+4178962	Железнодорожный район	RU	Zhelenodorozhny District	Ростовская область
+753744	Жанаарка	KZ	Janaarqa
+4741801	Жанакорган	KZ	Zhanakorgan
+712950	Жуйсуй	TW	Ruisui Township
+3884178	Жосалы	KZ	Zhosaly
+4178970	Железнодорожный район	RU	Zheleznodorozhny District	Хабаровский край
+4178956	Железнодорожный район	RU	Zheleznodorozhny District	Воронежская область
+4178967	Железнодорожный район	RU	Zheleznodorozhny District	Бурятия
+4178963	Железнодорожный район	RU	Zheleznodorozhny City District	Самарская область
+4178943	Железнодорожный округ Рязани	RU	Zheleznodorozhny District
+4178955	Железнодорожный район	RU	Zheleznodorozhny City District	Алтайский край
+1897000	Железнодорожный	RU	Zheleznodorozhny	Калининградская область
+4177934	Жалагаш	KZ	Zhalagash
+4178964	Железнодорожный район	RU	Zheleznodorozhny City District	Новосибирская область
+4178969	Железнодорожный район	RU	Zheleznodorozhnyy District, Ulyanovsk	Ульяновская область
+1976359	Жансугуров	KZ	Zhansugirov
+16651573	Железнодорожный район	RU	Zhelznodorozhny District	Пензенская область
+10879828	Жучэн	CN	Rucheng
+4178957	Железнодорожный район	RU	Zheleznodorozhny District	Красноярский край
+4179772	Жетыбай	KZ	Zhetibay
+24001084	Жирона	ES	Girona
+1977266	Жигалово	RU	Zhigalovo
+2363612	Жолыня	PL	Żołynia
+141468	Жанибек	KZ	Zhanybek
+8070123	Жанакала	KZ	Zhanakala
+4025763	Железнодорожный	RU	Zheleznodorozhny, Ust-Ilimsky District, Irkutsk Oblast	Иркутская область
+4181078	Жондор	UZ	Jondor
+4504968	Жапек батыра	KZ	Zhapek Batyr
+2584556	Ждановичи	BY	Ždanovičy
+4178708	Железинка	KZ	Zhelezinka
+12544286	Жезкент	KZ	Zhezkent
+9179451	Жиденице	CZ	Brno-Židenice
+13646491	Жибек Жолы	KZ	Jibek Joly	Алматинская область
+12544143	Жанабазар	KZ	Zhanabazar
+12545535	Жибек Жолы	KZ	Zhibek Zholy	Туркестанская область
+4737934	Жымпиты	KZ	Zhympity
+13663158	Жалпак-Тобе	KZ	Zhalpaqtobe
+4178080	Жангизтобе	KZ	Janghyztobe
+1019174	Жилава	RO	Jilava
+4177764	Жаворонки	RU	Zhavoronki
+4181636	Жумыскер	KZ	Jumisker
+4178532	Ждановский	RU	Zhdanovsky, Nizhny Novgorod Oblast
+1966278	Жирнов	RU	Zhirnov
+13664318	Жамбыл	KZ	Zhambyl
+2739105	Жана Каратон	KZ	Jana Qaraton
+13646485	Жандосово	KZ	Jandosov
+13643763	Жанаконыс	KZ	Janaqonis
+12544178	Жанаталап	KZ	Zhangatalap
+4181844	Журавское	RU	Zhuravskoye
+4178928	Железнодорожный	RU	Zheleznodorozhnyy	Челябинская область

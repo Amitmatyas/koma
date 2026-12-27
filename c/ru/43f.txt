@@ -1,0 +1,1786 @@
+90	Париж	FR	Paris
+90	Париж	FR	Paris		париж франция
+90	Париж	FR	Paris		париж столица
+649	Москва	RU	Moscow		первопрестольная
+649	Москва	RU	Moscow		порт пяти мореи
+956	Пекин	CN	Beijing
+656	Санкт-Петербург	RU	Saint Petersburg		петербург
+656	Санкт-Петербург	RU	Saint Petersburg		питер
+656	Санкт-Петербург	RU	Saint Petersburg		петрополь
+1085	Прага	CZ	Prague
+1780	Братислава	SK	Bratislava		прешпорок
+1780	Братислава	SK	Bratislava		прешпорек
+1780	Братислава	SK	Bratislava		пресбург
+1780	Братислава	SK	Bratislava		пожонь
+1780	Братислава	SK	Bratislava		прессбург
+18808	Пхеньян	KP	Pyongyang
+3926	Претория	ZA	Pretoria
+23438	Ашхабад	TM	Ashgabat		полторацк
+1850	Пномпень	KH	Phnom Penh
+3183	Перт	AU	Perth
+3183	Перт	AU	Perth		перт австралия
+23564	Подгорица	ME	Podgorica	Подгорица
+42308	Харьков	UA	Kharkiv		первая столица украины
+2656	Палермо	IT	Palermo
+3306	Панама	PA	Panama City
+3306	Панама	PA	Panama City		панама сити
+959	Владивосток	RU	Vladivostok		порт мэи
+34261	Порт-о-Пренс	HT	Port-au-Prince
+16520	Пусан	KR	Busan
+3001	Парамарибо	SR	Paramaribo
+3799	Порто-Ново	BJ	Porto-Novo
+25270	Приштина	XK	Pristina
+25270	Приштина	XK	Pristina		приштина город
+36526	Порт-Морсби	PG	Port Moresby
+3751	Прая	CV	Praia
+3751	Прая	CV	Praia		праиа
+40738	Бурса	TR	Bursa		прусса
+40738	Бурса	TR	Bursa		пруса
+3929	Порт-Луи	MU	Port Louis
+1342	Питтсбург	US	Pittsburgh
+13375	Пиза	IT	Pisa
+1538	Пуна	IN	Pune
+1711	Потсдам	DE	Potsdam
+1711	Потсдам	DE	Potsdam		постдам город
+268	Познань	PL	Poznań
+6106	Портленд	US	Portland	Орегон
+915	Пермь	RU	Perm
+36433	Порту	PT	Porto
+5468	Дурбан	ZA	Durban		порт натал
+19520	Подольск	RU	Podolsk
+40269	Порту-Алегри	BR	Porto Alegre
+40269	Порту-Алегри	BR	Porto Alegre		порто алегре
+162442	Праяградж	IN	Prayagraj
+162442	Праяградж	IN	Prayagraj		праяга
+126084	Акко		Acre		птолемаида
+37133	Мариуполь	UA	Mariupol		павловск
+617	Падуя	IT	Padua
+18383	Провиденс	US	Providence
+80484	Патна	IN	Patna
+80484	Патна	IN	Patna		паталипутра
+39178	Порт-оф-Спейн	TT	Port of Spain
+37806	Порт-Вила	VU	Port Vila
+37806	Порт-Вила	VU	Port Vila		порта вила
+5168	Махачкала	RU	Makhachkala		петровское
+5168	Махачкала	RU	Makhachkala		петровск порт
+2683	Парма	IT	Parma
+1113311	Пешавар	PK	Peshawar
+8826	Пальма	ES	Palma de Mallorca
+8826	Пальма	ES	Palma de Mallorca		пальма де маиорка
+459	Пловдив	BG	Plovdiv
+459	Пловдив	BG	Plovdiv		пулпудева
+12411	Понтеведра	ES	Pontevedra	Понтеведра
+12411	Понтеведра	ES	Pontevedra	Понтеведра	понтеведра город
+43453	Пльзень	CZ	Plzeň
+43453	Пльзень	CZ	Plzeň		пилсен
+43453	Пльзень	CZ	Plzeň		плзень
+125293	Пуэбла-де-Сарагоса	MX	Puebla
+125293	Пуэбла-де-Сарагоса	MX	Puebla		пуэбла де лос анхелес
+190828	Петах-Тиква		Petah Tikva
+6730	Перпиньян	FR	Perpignan
+40747	Пирр	US	Pierre
+8131	Палембанг	ID	Palembang
+72259	Портсмут	GB	Portsmouth
+2746	Рязань	RU	Ryazan		переяславль рязанскии
+43382	Плимут	GB	Plymouth
+2214	Псков	RU	Pskov
+2214	Псков	RU	Pskov		плесков
+6616	Пуатье	FR	Poitiers
+6616	Пуатье	FR	Poitiers		пиктава
+13377	Прато	IT	Prato
+156747	Полтава	UA	Poltava
+13329	Пьяченца	IT	Piacenza
+45779	Печ	HU	Pécs
+170244	Берат	AL	Berat		пульхериополис
+1895	Петрозаводск	RU	Petrozavodsk
+1895	Петрозаводск	RU	Petrozavodsk		петровская слобода
+1895	Петрозаводск	RU	Petrozavodsk		птз
+1895	Петрозаводск	RU	Petrozavodsk		петрик
+5540	Пенза	RU	Penza
+2704	Пескара	IT	Pescara
+125434	Гцгебеха	ZA	Gqeberha		порт элизабет
+3543	Потенца	IT	Potenza
+2971	Падерборн	DE	Paderborn
+134509	Порт-Саид	EG	Port Said
+134509	Порт-Саид	EG	Port Said		порт саиде
+133123	Патры	GR	Patras
+133123	Патры	GR	Patras		патрас
+51599	Пунта-Аренас	CL	Punta Arenas
+36214	Пуэрто-Монт	CL	Puerto Montt
+36214	Пуэрто-Монт	CL	Puerto Montt		пуэрто монтт
+42751	Паликир	FM	Palikir
+58976	Пирей	GR	Piraeus
+485176	Пасадина	US	Pasadena	Калифорния
+485176	Пасадина	US	Pasadena	Калифорния	пасадена калифорния
+485176	Пасадина	US	Pasadena	Калифорния	пасадена
+182378	Путраджая	MY	Putrajaya
+182378	Путраджая	MY	Putrajaya		путраджаия
+3046	Пфорцхайм	DE	Pforzheim
+102365	Пярну	EE	Pärnu
+102365	Пярну	EE	Pärnu		пернау
+102365	Пярну	EE	Pärnu		пернов
+170919	Паттайя	TH	Pattaya
+170919	Паттайя	TH	Pattaya		патаия
+170919	Паттайя	TH	Pattaya		пхатхая
+170919	Паттайя	TH	Pattaya		пхаттхая
+170919	Паттайя	TH	Pattaya		паттаиа
+170919	Паттайя	TH	Pattaya		паттая
+7951	Петропавловск-Камчатский	RU	Petropavlovsk-Kamchatsky
+7951	Петропавловск-Камчатский	RU	Petropavlovsk-Kamchatsky		петропавловск на камчатке
+7253	Паданг	ID	Padang
+156717	Хмельницкий	UA	Khmelnytskyi		проскуров
+156717	Хмельницкий	UA	Khmelnytskyi		плоскиров
+49201	Портленд	US	Portland	Мэн
+132671	По	FR	Pau
+4656	Пула	HR	Pula
+130800	Папеэте	FR	Papeete
+217432	Порт-Харкорт	NG	Port Harcourt
+51689	Плейно	US	Plano	Техас
+47265	Пало-Алто	US	Palo Alto
+47265	Пало-Алто	US	Palo Alto		пало альто
+4190	Пассау	DE	Passau
+180233	Пори	FI	Pori
+157065	Керчь		Kerch		пантикапеи
+25304	Пичилему	CL	Pichilemu
+1719466	Паневежис	LT	Panevėžys
+1719466	Паневежис	LT	Panevėžys		поневеж
+1719466	Паневежис	LT	Panevėžys		панявежис
+35045	Потоси	BO	Potosí
+7786	Пеканбару	ID	Pekanbaru
+160750	Пачука-де-Сото	MX	Pachuca
+179585	Плоешти	RO	Ploiești
+179585	Плоешти	RO	Ploiești		плоешть
+179585	Плоешти	RO	Ploiești		плоешты
+172438	Питерборо	GB	Peterborough
+26119	Прешов	SK	Prešov
+26119	Прешов	SK	Prešov		пряшев
+6640	Покхара	NP	Pokhara
+486282	Павлодар	KZ	Pavlodar
+223920	Пуэнт-Нуар	CG	Pointe-Noire
+172512	Порту-Велью	BR	Porto Velho
+178188	Переславль-Залесский	RU	Pereslavl-Zalessky
+178188	Переславль-Залесский	RU	Pereslavl-Zalessky		переяславль
+41970	Пятигорск	RU	Pyatigorsk
+203476	Порт-Блэр	IN	Srivijayapuram
+203476	Порт-Блэр	IN	Srivijayapuram		порт блэир
+180918	Пафос	CY	Paphos
+5326	Черкесск	RU	Cherkessk		пашинка
+165420	Плевен	BG	Pleven
+165420	Плевен	BG	Pleven		плевна
+125378	Пудун	CN	Pudong New Area
+44213	Парана	AR	Paraná
+193367	Порвоо	FI	Porvoo
+214681	Панаджи	IN	Panaji
+214681	Панаджи	IN	Panaji		панджим
+187938	Питешти	RO	Pitești
+138391	Патерсон	US	Paterson
+23443	Прово	US	Provo
+51111	Перейра	CO	Pereira
+36989	Пардубице	CZ	Pardubice
+36989	Пардубице	CZ	Pardubice		пардубицы
+119219	Пимпри-Чинчвад	IN	Pimpri-Chinchwad
+178993	Палмас	BR	Palmas
+14168	Понтианак	ID	Pontianak
+207799	Пури	IN	Puri
+488004	Палм-Спрингс	US	Palm Springs
+488004	Палм-Спрингс	US	Palm Springs		палм спрингс калифорния
+488004	Палм-Спрингс	US	Palm Springs		пальм спрингс
+488004	Палм-Спрингс	US	Palm Springs		палм спрингз
+200061	Призрен	XK	Prizren
+189043	Петрополис	BR	Petrópolis
+51678	Паго-Паго	US	Pago Pago
+208718	Порт-Судан	SD	Port Sudan
+184090	Престон	GB	Preston
+104725	Плоцк	PL	Płock
+233129	Пеория	US	Peoria	Иллинойс
+208473	Пшемысль	PL	Przemyśl
+15826	Палу	ID	Palu
+223966	Пьюра	PE	Piura
+223154	Пешкопия	AL	Peshkopi
+223154	Пешкопия	AL	Peshkopi		пешкопея
+68579	Путянь	CN	Putian
+29317	Паган	MM	Bagan
+675576	Пуэбло	US	Pueblo
+26393	Попрад	SK	Poprad
+208162	Патиала	IN	Patiala
+3952	Плауэн	DE	Plauen
+486306	Пенсакола	US	Pensacola
+404116	Пиндиншань	CN	Pingdingshan
+185345	Поти	GE	Poti
+203349	Пул	GB	Poole
+44238	Посадас	AR	Posadas
+488379	Петропавловск	KZ	Petropavl
+320015	Пасто	CO	Pasto
+335135	Попаян	CO	Popayán
+12245	Порт-Стэнли	FK	Stanley
+486868	Помона	US	Pomona	Калифорния
+204150	Пинск	BY	Pinsk
+157032	Прилеп	MK	Prilep
+488940	Палмдейл	US	Palmdale
+51686	Пеория	US	Peoria	Аризона
+200797	Полоцк	BY	Polatsak
+109188	Пелотас	BR	Pelotas
+501715	Порт-Жантиль	GA	Port-Gentil
+203000	Перт	GB	Perth
+3015863	Пираншехр	IR	Piranshahr
+667749	Порт-Сент-Луси	US	Port St. Lucie
+404484	Пуян	CN	Puyang
+323986	Приедор	BA	Prijedor
+244139	Пинар-дель-Рио	CU	Pinar del Río
+8179	Панкалпинанг	ID	Pangkal Pinang
+362865	Пинсян	CN	Pingxiang	Цзянси
+232842	Пуно	PE	Puno
+42099	Пучхон	KR	Bucheon
+864965	Петалинг-Джая	MY	Petaling Jaya
+79931	Прескотт	US	Prescott	Аризона
+205432	Панчево	RS	Pančevo
+75230	Паньцзинь	CN	Panjin
+158004	Пётркув-Трыбунальский	PL	Piotrków Trybunalski
+671458	Помпано-Бич	US	Pompano Beach
+14409	Паланкарая	ID	Palangka Raya
+241767	Пласенсия	ES	Plasencia
+533985	Пинлян	CN	Pingliang
+370972	Пемброк-Пайнс	US	Pembroke Pines
+217071	Пукальпа	PE	Pucallpa
+383622	Паксе	LA	Pāksē
+326295	Плимут	US	Plymouth	Массачусетс
+111739	Пуэрто-Принсеса	PH	Puerto Princesa
+9954	Пюрмеренд	NL	Purmerend
+496765	Пуэр	CN	Pu'er City
+42157	Пхохан	KR	Pohang
+330175	Пирасикаба	BR	Piracicaba
+17189	Пасай	PH	Pasay
+986984	Прудник	PL	Prudnik
+242906	Понта-Гроса	BR	Ponta Grossa
+1624	Пасиг	PH	Pasig
+187945	Пьятра-Нямц	RO	Piatra Neamț
+15906	Птуй	SI	Ptuj
+844430	Пхукет	TH	Phuket
+425415	Паньчжихуа	CN	Panzhihua
+853258	Пуэрто-Вальярта	MX	Puerto Vallarta
+17182	Параньяке	PH	Parañaque
+2047414	Паланга	LT	Palanga
+185289	Перник	BG	Pernik
+237206	Павлоград	UA	Pavlohrad
+477148	Пули-Хумри	AF	Pul-e Khomri
+6477	Пирна	DE	Pirna
+800122	Пегу	MM	Bago
+14849	Пирмазенс	DE	Pirmasens
+184147	Прокопьевск	RU	Prokopyevsk
+186576	Пазарджик	BG	Pazardzhik
+320007	Пулавы	PL	Puławy
+42153	Пхаджу	KR	Paju
+244652	Пхрэ	TH	Phrae
+1647167	Патханкот	IN	Pathankot
+51695	Пасадина	US	Pasadena	Техас
+320729	Покателло	US	Pocatello
+5323	Пореч	HR	Poreč
+639839	Переяслав	UA	Pereiaslav
+212289	Палмерстон-Норт	NZ	Palmerston North
+184322	Пушкино	RU	Pushkino
+842143	Петролина	BR	Petrolina
+747444	Плезантон	US	Pleasanton
+816809	Палм-Бей	US	Palm Bay
+178093	Покипси	US	Poughkeepsie
+399976	Палм-Дезерт	US	Palm Desert
+163012	Панков	DE	Pankow
+112657	Печ		Peja	Печский округ
+2475182	Пардес-Хана-Каркур		Pardes Hanna-Karkur
+639421	Пондичерри	IN	Pondicherry
+499922	Порту-Сегуру	BR	Porto Seguro
+49184	Питсфилд	US	Pittsfield	Массачусетс
+984542	Парадайз	US	Paradise
+208750	Прьевидза	SK	Prievidza
+844016	Паско	US	Pasco
+1000446	Покровск	UA	Pokrovsk
+1346536	Пунин	CN	Puning
+1382	Пиран	SI	Piran
+556200	Пила	PL	Piła
+42154	Пхёнтхэк	KR	Pyeongtaek
+34111	Поццалло	IT	Pozzallo
+342803	Портсмут	US	Portsmouth	Виргиния
+7977	Приозерск	RU	Priozersk
+19157	Первоуральск	RU	Pervouralsk
+80012	Пайн-Блафф	US	Pine Bluff
+4113	Пульхайм	DE	Pulheim
+211870	Пейсли	GB	Paisley
+990716	Портовьехо	EC	Portoviejo
+49200	Потакет	US	Pawtucket
+158589	Пабьянице	PL	Pabianice
+7074	Пиннеберг	DE	Pinneberg
+525618	Президенти-Пруденти	BR	Presidente Prudente
+867579	Пхитсанулок	TH	Phitsanulok
+720087	Петалума	US	Petaluma
+11026	Пекалонган	ID	Pekalongan
+51594	Пуэнте-Альто	CL	Puente Alto
+45400	Порт-Артур	US	Port Arthur
+984677	Плантейшен	US	Plantation	Флорида
+73639	Поградец	AL	Pogradec
+830149	Парис	US	Paris	Техас
+982550	Перленд	US	Pearland
+335322	Пуэнт-а-Питр	FR	Pointe-à-Pitre
+847596	Понтиак	US	Pontiac	Мичиган
+630805	Пенджикент	TJ	Panjakent
+6850	Пайне	DE	Peine
+1771762	Пурния	IN	Purnia
+170433	Пассейик	US	Passaic
+989988	Плая-дель-Кармен	MX	Playa del Carmen
+503852	Паранагуа	BR	Paranaguá
+470380	Пршеров	CZ	Přerov
+985592	Перт-Амбой	US	Perth Amboy
+927173	Портервилл	US	Porterville
+158488	Пекары-Слёнске	PL	Piekary Śląskie
+1679567	Пиетарсаари	FI	Jakobstad
+11450	Проболинго	ID	Probolinggo
+273114	Пожега	HR	Požega
+321074	Пьештяни	SK	Piešťany
+379509	Пуэрто-ла-Крус	VE	Puerto La Cruz
+45114	Пайде	EE	Paide
+525647	Пасу-Фунду	BR	Passo Fundo
+851292	Прая-Гранди	BR	Praia Grande
+208209	Пензанс	GB	Penzance
+983609	Перрис	US	Perris
+281248	Питсберг	US	Pittsburg	Калифорния
+470445	Простеёв	CZ	Prostějov
+623549	Пуэрто-де-ла-Крус	ES	Puerto de la Cruz
+537214	Пренцлау	DE	Prenzlau
+862711	Парма	US	Parma
+329485	Паркерсберг	US	Parkersburg
+949833	Паулиста	BR	Paulista
+179387	Печора	RU	Pechora
+54136	Пибоди	US	Peabody
+5979	Пематангсиантар	ID	Pematangsiantar
+548441	Португалете	ES	Portugalete
+158245	Писек	CZ	Písek
+49191	Портсмут	US	Portsmouth	Нью-Гэмпшир
+652895	Перистерион	GR	Peristeri
+1209404	Пхаан	MM	Hpa-An
+849292	Педро-Хуан-Кабальеро	PY	Pedro Juan Caballero
+721937	Прушкув	PL	Pruszków
+514136	Пхёнсон	KP	Pyongsong
+21169	Питео	SE	Piteå
+925925	Пасифика	US	Pacifica
+1568095	Пунта-Кана	DO	Punta Cana
+14957	Папенбург	DE	Papenburg
+18207676	Прэахсэйханук	KH	Sihanoukville
+749170	Пушкар	IN	Pushkar
+540727	Поуэй	US	Poway
+610463	Палм-Кост	US	Palm Coast
+30599	Плейку	VN	Pleiku
+841296	Пршибрам	CZ	Příbram
+1028231	Писгат-Зеев		Pisgat Ze'ev
+828706	Пико-Ривера	US	Pico Rivera
+79509	Пратвилл	US	Prattville
+864130	Пласеншия	US	Placentia
+179407	Печоры	RU	Pechory
+936753	Плимут	US	Plymouth	Миннесота
+204091	Палдиски	EE	Paldiski
+177908	Павловский Посад	RU	Pavlovsky Posad
+945388	Полатлы	TR	Polatlı
+544890	Плейнфилд	US	Plainfield	Нью-Джерси
+927134	Парамаунт	US	Paramount
+1000404	Прилуки	UA	Pryluky
+1643864	Парнаиба	BR	Parnaíba
+184200	Прохладный	RU	Prokhladny
+179336	Пьюаллуп	US	Puyallup
+208022	Полице	PL	Police
+11449	Пасуруан	ID	Pasuruan
+15901	Постойна	SI	Postojna
+30687	Пунтаренас	CR	Puntarenas
+56069	Пунта-дель-Эсте	UY	Punta del Este
+590205	Принс-Джордж	CA	Prince George
+983540	Пулмен	US	Pullman
+748028	Пуэрто-Мадрин	AR	Puerto Madryn
+541435	Пуэрто-Мальдонадо	PE	Puerto Maldonado
+5974	Падангсидемпуан	ID	Padangsidimpuan
+319787	Поважска-Бистрица	SK	Považská Bystrica
+14954	Порта-Вестфалика	DE	Porta Westfalica
+211968	Пазин	HR	Pazin
+876191	Пикскилл	US	Peekskill
+973513	Пальоса	BR	Palhoça
+889588	Подольск	UA	Podilsk
+177839	Павлово	RU	Pavlovo
+45100	Пылва	EE	Põlva
+1025181	Первомайск	UA	Pervomaisk	Николаевская область
+211343	Плевля	ME	Pljevlja	Плевля
+974642	Пиндамоньянгаба	BR	Pindamonhangaba
+926713	Паринтинс	BR	Parintins
+385825	Паркер	US	Parker	Колорадо
+1779418	Пандхарпур	IN	Pandharpur
+776930	Питерборо	CA	Peterborough
+1006240	Палаккад	IN	Palakkad
+991400	Пуэрто-Барриос	GT	Puerto Barrios
+695411	Палм-Бич	US	Palm Beach
+995695	Пуэрто-Кабельо	VE	Puerto Cabello
+1000222	Порт-Гурон	US	Port Huron
+659424	Пезинок	SK	Pezinok
+579702	Патан	IN	Patan
+576273	Парк-Ридж	US	Park Ridge
+509324	Патнос	TR	Patnos
+852591	Панама-Сити	US	Panama City
+214945	Папа	HU	Pápa
+213898	Превеза	GR	Preveza
+817216	Посус-ди-Калдас	BR	Poços de Caldas
+994159	Палм-Бич-Гарденс	US	Palm Beach Gardens
+913225	Паскагула	US	Pascagoula
+986261	Парнамирин	BR	Parnamirim
+559010	Пархим	DE	Parchim
+605167	Потчефструм	ZA	Potchefstroom
+874270	Пагадиан	PH	Pagadian
+977255	Плунге	LT	Plungė
+944507	Пендлтон	US	Pendleton
+754768	Партизанске	SK	Partizánske
+182871	Полевской	RU	Polevskoy
+498048	Пемба	MZ	Pemba
+1801463	Панихати	IN	Panihati
+984377	Падьюка	US	Paducah
+6634626	Пали	IN	Pali
+949798	Позу-Алегри	BR	Pouso Alegre
+586710	Пивденное	UA	Pivdenne	Одесская область
+178090	Партизанск	RU	Partizansk
+985301	Порт-Ориндж	US	Port Orange
+934511	Папендрехт	NL	Papendrecht
+586528	Пасо-Роблес	US	Paso Robles
+7263152	Пилос	GR	Pylos
+82917	Пфуллендорф	DE	Pfullendorf
+1806100	Парауапебас	BR	Parauapebas
+191099	Петрич	BG	Petrich
+1018144	Паарл	ZA	Paarl
+516500	Пфунгштадт	DE	Pfungstadt
+950926	Плезант-Хилл	US	Pleasant Hill
+254778	Пухгайм	DE	Puchheim
+7261	Паякумбух	ID	Payakumbuh
+720714	Пакдашт	IR	Pakdasht
+852584	Порт-Анджелес	US	Port Angeles
+79940	Пейдж	US	Page
+13765	Пучсерда	ES	Puigcerdà
+42155	Пхочхон	KR	Pocheon
+2915001	Пкиин		Peki'in
+984571	Патус-ди-Минас	BR	Patos de Minas
+184346	Пущино	RU	Pushchino
+588338	Паркленд	US	Parkland
+178105	Певек	RU	Pevek
+51093	Пенко	CL	Penco
+184220	Пугачёв	RU	Pugachyov
+960468	Папиллион	US	Papillion
+55378	Пуэрто-Игуасу	AR	Puerto Iguazú
+1844446	Первомайск	UA	Sokolohirsk	Луганская область
+998669	Платсберг	US	Plattsburgh
+490319	Пфаффенхофен-на-Ильме	DE	Pfaffenhofen an der Ilm
+184193	Протвино	RU	Protvino
+498540	Перлеберг	DE	Perleberg
+1001440	Петьонвиль	HT	Pétion-Ville
+982477	Порт-Лавака	US	Port Lavaca
+8133	Прабумулих	ID	Prabumulih
+1018875	Пардесия		Pardesiya
+617602	Палестин	US	Palestine
+956008	Паулу-Афонсу	BR	Paulo Afonso
+644663	Портмор	JM	Portmore
+14636	Паре-Паре	ID	Parepare
+967367	Панабо	PH	Panabo
+386626	Пикеринг	CA	Pickering
+927485	Пласервилл	US	Placerville
+374697	Прескотт-Валли	US	Prescott Valley
+511964	Питерсберг	US	Petersburg	Виргиния
+982448	Плейнвью	US	Plainview	Техас
+497060	Плён	DE	Plön
+737345	Пост-Фолс	US	Post Falls
+976478	Пампа	US	Pampa
+650908	Пурвокерто	ID	Purwokerto
+953449	Порламар	VE	Porlamar
+2151669	Пинеллас-Парк	US	Pinellas Park
+42098	Порён	KR	Boryeong
+671431	Принс-Альберт	CA	Prince Albert
+211195	Плав	ME	Plav	Плав
+26461	Пегниц	DE	Pegnitz
+51596	Пуэрто-Варас	CL	Puerto Varas
+685335	Портсмут	US	Portsmouth	Огайо
+182857	Петерсхаген	DE	Petershagen
+211318	Пицунда	GE	Bichvinta
+683165	Подебрады	CZ	Poděbrady
+1788891	Пиньяйс	BR	Pinhais
+1020279	Пунто-Фихо	VE	Punto Fijo
+1856408	Пьедрас-Неграс	MX	Piedras Negras
+254271	Пенцберг	DE	Penzberg
+938238	Паттерсон	US	Patterson
+572052	Перл-Сити	US	Pearl City
+951602	Пор-де-Пе	HT	Port-de-Paix
+2467256	Пичтри-Сити	US	Peachtree City
+666957	Портидж	US	Portage	Индиана
+258481	Пухов	SK	Púchov
+578328	Пикин	US	Pekin
+746041	Петрошани	RO	Petroșani
+79849	Палмер	US	Palmer	Аляска
+1027800	Потсвилл	US	Pottsville
+493924	Пазевальк	DE	Pasewalk
+270656	Плоньск	PL	Płońsk
+139706	Панипат	IN	Panipat
+1022946	Портидж	US	Portage	Мичиган
+998726	Палатин	US	Palatine
+177867	Павловск	RU	Pavlovsk	Воронежская область
+79386	Парагулд	US	Paragould
+179439	Пионерский	RU	Pionersky
+628962	Пуцк	PL	Puck
+183145	Почеп	RU	Pochep
+184391	Пыть-Ях	RU	Pyt-Yakh
+1004048	Пабна	BD	Pabna
+1778752	Понка-Сити	US	Ponca City
+79479	Пелем	US	Pelham	Алабама
+5542	Плеттенберг	DE	Plettenberg
+628172	Пасу-ду-Лумиар	BR	Paço do Lumiar
+613701	Пиексямяки	FI	Pieksämäki
+181548	Покровск	RU	Pokrovsk
+741876	Пясечно	PL	Piaseczno
+79609	Причард	US	Prichard
+713377	Пиндун	TW	Pingtung City
+1018592	Порто-Амбоим	AO	Porto Amboim
+1010503	Поса-Рика-де-Идальго	MX	Poza Rica de Hidalgo
+1015773	Порируа	NZ	Porirua
+377601	Пуа	BR	Poá
+983853	Порт-Уайниме	US	Port Hueneme
+948149	Палос-Вердес-Эстейтс	US	Palos Verdes Estates
+179372	Петушки	RU	Petushki
+509566	Платлинг	DE	Plattling
+570301	Пьемонт	US	Piedmont
+184095	Приморско-Ахтарск	RU	Primorsko-Akhtarsk
+5988644	Пендро	IQ	Pendro
+6419912	Порбандар	IN	Porbandar
+14635	Палопо	ID	Palopo
+216307	Пиргос	GR	Pyrgos
+978232	Пекос	US	Pecos
+117514	Пасифик-Гров	US	Pacific Grove
+269523	Пирятин	UA	Pyriatyn
+740800	Пакш	HU	Paks
+396512	Петриня	HR	Petrinja
+182935	Полярный	RU	Polyarny
+993458	Прайор-Лейк	US	Prior Lake
+1998349	Перл	US	Pearl
+953543	Пунта-Горда	US	Punta Gorda
+178857	Петровск	RU	Petrovsk
+833073	Пьинмана	MM	Pyinmana
+1945121	Палаколлу	IN	Palakollu
+544908	Пютлинген	DE	Püttlingen
+290504	Писко	PE	Pisco
+79584	Пелл-Сити	US	Pell City
+928094	Понта-Поран	BR	Ponta Porã
+2249870	Питхорагарх	IN	Pithoragarh
+330678	Прайнвилл	US	Prineville
+1273644	Пикине	SN	Pikine
+135970	Пилар	PY	Pilar
+1966384	Патус	BR	Patos
+606153	Порт-Маккуори	AU	Port Macquarie
+742835	Пальма-Сорьяно	CU	Palma Soriano
+988590	Прущ-Гданьский	PL	Pruszcz Gdański
+985250	Пейсон	US	Payson	Аризона
+279629	Поккинг	DE	Pocking
+482993	Парк-Сити	US	Park City
+8130	Пагар-Алам	ID	Pagar Alam
+183093	Поронайск	RU	Poronaysk
+691747	Пьи	MM	Pyay
+482891	Прайс	US	Price
+246685	Польковице	PL	Polkowice
+948304	Пщина	PL	Pszczyna
+935482	Порт-Орчард	US	Port Orchard
+985579	Пасус	BR	Passos
+15301	Подпорожье	RU	Podporozhye
+1001339	Пуэрто-Наталес	CL	Puerto Natales
+386657	Перу	US	Peru	Индиана
+1027734	Пинсян	CN	Pingxiang	Гуанси-Чжуанский автономный район
+642856	Пермети	AL	Përmet
+671367	Перхтольдсдорф	AT	Perchtoldsdorf
+1075057	Путивль	UA	Putyvl
+1979443	Плант-Сити	US	Plant City
+998596	Пикуа	US	Piqua
+998689	Пейнсвилл	US	Painesville
+997351	Полонное	UA	Polonne
+82274	Плохинген	DE	Plochingen
+912952	Пудасъярви	FI	Pudasjärvi
+82053	Пфуллинген	DE	Pfullingen
+183106	Порхов	RU	Porkhov
+81743	Пульсниц	DE	Pulsnitz
+639476	Покров	UA	Pokrov
+797036	Приеполе	RS	Prijepolje
+184185	Пролетарск	RU	Proletarsk
+654019	Пршибор	CZ	Příbor
+1249801	Пакпаттан	PK	Pakpattan
+1004653	Пазарджык	TR	Pazarcık
+570287	Пиcмо-Бич	US	Pismo Beach
+574912	Понтиак	US	Pontiac	Иллинойс
+368856	Пологи	UA	Polohy
+1075852	Панама-Сити-Бич	US	Panama City Beach
+720064	Парсабад	IR	Parsabad
+998647	Перрисберг	US	Perrysburg
+1021051	Пацкуаро	MX	Pátzcuaro
+18863	Прин-ам-Кимзее	DE	Prien am Chiemsee
+482941	Пейсон	US	Payson	Юта
+545359	Пфаркирхен	DE	Pfarrkirchen
+325708	Псагот		Psagot
+606288	Порт-Огаста	AU	Port Augusta
+1913953	Питсберг	US	Pittsburg	Канзас
+668422	Перри	US	Perry	Джорджия
+627144	Просперидад	PH	Prosperidad
+501636	Паттензен	DE	Pattensen
+776662	Пейнтон	GB	Paignton
+15235	Пикалёво	RU	Pikalyovo
+606268	Порт-Линкольн	AU	Port Lincoln
+862041	Паро	BT	Paro
+179464	Плавск	RU	Plavsk
+988821	Порталес	US	Portales
+988952	Плимут	US	Plymouth	Индиана
+162079	Похвистнево	RU	Pokhvistnevo
+1925098	Пикерингтон	US	Pickerington
+182918	Полярные Зори	RU	Polyarnye Zori
+892694	Пикаюн	US	Picayune
+2004395	Пиракуара	BR	Piraquara
+500171	Прец	DE	Preetz
+509952	Прицвальк	DE	Pritzwalk
+975601	Перритон	US	Perryton
+1072019	Порт-Толбот	GB	Port Talbot
+573182	Птолемаис	GR	Ptolemaida
+1022776	Порт-Шарлотт	US	Port Charlotte
+955462	Поплар-Блафф	US	Poplar Bluff
+179495	Поворино	RU	Povorino
+1000073	Пельгржимов	CZ	Pelhřimov
+1962777	Папантла	MX	Papantla de Olarte
+690335	Пенцинг	AT	Penzing
+576584	Парис	US	Paris	Иллинойс
+115117	Плоче	HR	Ploče
+1013328	Петржалка	SK	Petržalka
+2320761	Пресненский район	RU	Presnensky District
+755844	Потомак	US	Potomac
+642660	Пылтсамаа	EE	Põltsamaa
+955907	Палатка	US	Palatka
+15307	Приморск	RU	Primorsk
+986013	Преск-Айл	US	Presque Isle
+130304	Пуэрто-Карреньо	CO	Puerto Carreño
+52180	Презичче	IT	Presicce
+7256	Паданг-Панджанг	ID	Padang Panjang
+69738	Пулли	CH	Pully
+178238	Пестово	RU	Pestovo
+643326	Порт-Коквитлам	CA	Port Coquitlam
+505185	Пёснек	DE	Pößneck
+1964822	Палм-Харбор	US	Palm Harbor
+2349966	Проддатур	IN	Proddatur
+62937	Пултуск	PL	Pułtusk
+543792	Проссер	US	Prosser
+179525	Покачи	RU	Pokachi
+671371	Пайетт	US	Payette
+372920	Пуэрто-Аякучо	VE	Puerto Ayacucho
+179476	Пласт	RU	Plast
+327764	Прахатице	CZ	Prachatice
+181531	Покров	RU	Pokrov
+182938	Пройсиш-Ольдендорф	DE	Preußisch Oldendorf
+499318	Пренай	LT	Prienai
+821023	Пекини	AL	Peqin
+926163	Попешти-Леордени	RO	Popești-Leordeni
+183208	Приволжск	RU	Privolzhsk
+3305250	Подгорица	ME	Podgorica Capital City
+672964	Пшасныш	PL	Przasnysz
+3181341	Парис	US	Paris	Кентукки
+7258	Париаман	ID	Pariaman
+178870	Петровск-Забайкальский	RU	Petrovsk-Zabaykalsky
+1026627	Парачинар	PK	Parachinar
+1268519	Приморский район	RU	Primorsky District	Санкт-Петербург
+921239	Пергамино	AR	Pergamino
+182892	Полесск	RU	Polessk
+18709	Патоси	AL	Patos
+1017325	Патерос	PH	Pateros
+986631	Плейнфилд	US	Plainfield	Индиана
+1019207	Патаскала	US	Pataskala
+183183	Пошехонье	RU	Poshekhonye
+2890011	Пдуэль		Peduel
+387183	Парадайс	US	Paradise
+3294011	Пайн-Хиллс	US	Pine Hills
+1774419	Пала	TD	Pala
+1004432	Позанты	TR	Pozantı district
+983875	Пшеворск	PL	Przeworsk
+569668	Польхайм	DE	Pohlheim
+1014231	Палеон-Фалирон	GR	Palaio Faliro
+503763	Паппенхайм	DE	Pappenheim
+407372	Поморие	BG	Pomorie
+253696	Прюм	DE	Prüm
+208899	Пили	PH	Pili
+184361	Пыталово	RU	Pytalovo
+1001828	Порт-Таунсенд	US	Port Townsend
+4341198	Пабна-Садар	BD	Pabna Sadar Upazila
+338696	Пхагвара	IN	Phagwara
+2415663	Петоски	US	Petoskey
+2648622	Пулер	US	Pooler
+179454	Питкяранта	RU	Pitkyaranta
+985005	Пиш	PL	Pisz
+10888	Порано	IT	Porano
+640661	Пятихатки	UA	Piatykhatky	Днепропетровская область
+2354490	Перевальск	UA	Perevalsk
+983750	Парадайс-Валли	US	Paradise Valley
+6730925	Палитана	IN	Palitana
+183193	Правдинск	RU	Pravdinsk	Калининградская область
+676931	Пуйо	EC	Puyo
+1778791	Пелла	US	Pella
+1018504	Парис	US	Paris	Теннесси
+3261052	Паудер-Спрингс	US	Powder Springs
+499588	Поперинге	BE	Poperinge
+778313	Пястув	PL	Piastów
+694109	Пуэрто-Бакерисо-Морено	EC	Puerto Baquerizo Moreno
+275592	Пиньчув	PL	Pińczów
+2269797	Пайнсиана	US	Poinciana
+2094222	Парсонс	US	Parsons
+178132	Первомайск	RU	Pervomaysk
+826112	Пунакха	BT	Punakha
+521535	Пайссенберг	DE	Peißenberg
+179486	Плёс	RU	Plyos
+985208	Понтоток	US	Pontotoc
+509925	Парсберг	DE	Parsberg
+213065	Погребище	UA	Pohrebyshche
+51590	Пукон	CL	Pucón
+564988	Порторож	SI	Portorož
+56457	Паники	PH	Paniqui
+406222	Панагюриште	BG	Panagyurishte
+1647045	Пакарайма	BR	Pacaraima
+980152	Портленд	US	Portland	Техас
+1003910	Палу	TR	Palu
+2002488	Пото	US	Poteau
+80054	Покахонтас	US	Pocahontas	Арканзас
+252320	Плайнфельд	DE	Pleinfeld
+390156	Петрила	RO	Petrila
+1256993	Прибой	RS	Priboj
+964075	Пласиду-ди-Кастру	BR	Plácido de Castro
+1011711	Пхонсаван	LA	Phōnsavan
+575061	Плейно	US	Plano	Иллинойс
+183162	Починок	RU	Pochinok
+736085	Пер	BE	Peer
+504762	Поттенштайн	DE	Pottenstein
+1428659	Пискатауэй	US	Piscataway
+639442	Подгородное	UA	Pidhorodnie
+1024900	Понтиприт	GB	Pontypridd
+1997297	Петруполис	GR	Petroupoli
+398115	Пакрац	HR	Pakrac
+220316	Пушкинский район	RU	Pushkinsky District
+576257	Проспект-Гайтс	US	Prospect Heights
+251897	Пётмес	DE	Pöttmes
+2179848	Принстон	US	Princeton	Индиана
+956159	Пружаны	BY	Pružany
+1903195	Пайпстон	US	Pipestone
+1065467	Перри	US	Perry	Флорида
+1017129	Паймио	FI	Paimio
+2019260	Прайор	US	Pryor Creek
+539012	Поставы	BY	Pastavy
+71145	Пениг	DE	Penig
+979752	Пост	US	Post
+1010550	Парайнен	FI	Pargas
+607332	Престон	US	Preston	Айдахо
+966306	Платсмут	US	Plattsmouth
+146542	Перечин	UA	Perechyn
+178175	Пересвет	RU	Peresvet
+260619	Портидж	US	Portage	Висконсин
+349995	Покосон	US	Poquoson
+2076150	Палмер	US	Palmer	Массачусетс
+1967546	Принстон	US	Princeton	Флорида
+69757	Прийи	CH	Prilly
+668630	Перювельз	BE	Péruwelz
+1015639	Принс-Руперт	CA	Prince Rupert
+3287287	Пайнвилл	US	Pineville	Луизиана
+1753143	Пёнки	PL	Pionki
+578625	Палос-Хайтс	US	Palos Heights
+219093	Пыжице	PL	Pyrzyce
+979446	Пирсолл	US	Pearsall
+64679	Праттельн	CH	Pratteln
+22383	Птит-Россель	FR	Petite-Rosselle
+1006289	Пули-Алам	AF	Pol-e Alam
+1920516	Пазар	TR	Pazar
+69525	Пайерн	CH	Payerne
+963395	Полсон	US	Polson
+576648	Перу	US	Peru
+982452	Питсберг	US	Pittsburg	Техас
+1786597	Пилар	AR	Pilar	провинция Буэнос-Айрес
+184258	Пучеж	RU	Puchezh
+2351777	Пулвама	IN	Pulwama
+949596	Парк-Форест	US	Park Forest
+3286127	Пайнкрест	US	Pinecrest
+856162	Пхунчхолинг	BT	Phuntsholing
+260186	Перг	AT	Perg
+1640912	Плимут	US	Plymouth	Мичиган
+16799	Постбауэр-Хенг	DE	Postbauer-Heng
+550465	Порт-Хедленд	AU	Port Hedland
+574878	Принстон	US	Princeton	Иллинойс
+2075665	Пуэрто-Лемпира	HN	Puerto Lempira
+755020	Пайксвилл	US	Pikesville
+2855088	Пайквилл	US	Pikeville
+177920	Палласовка	RU	Pallasovka
+1525441	Пхра Накхон	TH	Phra Nakhon District
+661260	Пойсдорф	AT	Poysdorf
+776261	Порт-Муди	CA	Port Moody
+1016131	Порт-Вашингтон	US	Port Washington	Висконсин
+976675	Порт-Джервис	US	Port Jervis
+68269	Пфеффикон	CH	Pfäffikon
+953070	Паркано	FI	Parkano
+2037513	Порт-Честер	US	Port Chester
+184225	Пудож	RU	Pudozh
+1016944	Питерхед	GB	Peterhead
+685357	Порт-Ройал	JM	Port Royal
+846589	Паола	MT	Paola
+4341186	Паба	BD	Paba Upazila
+935519	Пентиктон	CA	Penticton
+1925091	Порт-Клинтон	US	Port Clinton
+639340	Пандо	UY	Pando
+1066424	Пирамида в Медуме	EG	Meidum
+2443698	Палм-Сити	US	Palm City
+503362	Пирбаум	DE	Pyrbaum
+1991268	Порт-Фуад	EG	Port Fuad
+179361	Петухово	RU	Petukhovo (town), Kurgan Oblast
+522639	Пфраймд	DE	Pfreimd
+657637	Прогресо	MX	Progreso de Castro
+2249295	Паури	IN	Pauri
+502947	Прессат	DE	Pressath
+182906	Полысаево	RU	Polysayevo
+4493	Пьядена	IT	Piadena
+55598	Палаян	PH	Palayan
+2308188	Перселл	US	Purcell
+80027	Питерсберг	US	Petersburg	Аляска
+10773	Пегау	DE	Pegau
+2465220	Патни	GB	Putney
+149060	Почаев	UA	Pochaiv
+51098	Пеньяфлор	CL	Peñaflor
+178152	Перевоз	RU	Perevoz
+51083	Парраль	CL	Parral
+1029174	Пауэлл	US	Powell
+934619	Прейвэнг	KH	Prey Veng
+169135	Пантелимон	RO	Pantelimon
+798906	Пенрит	GB	Penrith
+1807259	Портленд	US	Portland	Индиана
+555876	Плешев	PL	Pleszew
+1011116	Портола-Валли	US	Portola Valley
+955539	Перривилл	US	Perryville
+1025966	Паттани	TH	Pattani
+1251087	Пуэрто-Уильямс	CL	Puerto Williams
+713336	Пинчжэнь	TW	Pingzhen District
+299987	Поцца-ди-Фасса	IT	Pozza di Fassa
+1410885	Пьюласки	US	Pulaski	Теннесси
+298706	Палани	IN	Palani
+695360	Палана	RU	Palana
+170711	Палапье	BW	Palapye
+3344950	подокруг Барлеха	BD	Barlekha Upazila
+2502256	Пагман	AF	Paghman
+502636	Приксенштадт	DE	Prichsenstadt
+997462	Перемышляны	UA	Peremyshliany
+585620	Премниц	DE	Premnitz
+858476	Прейли	LV	Preiļi
+79213	Пидмонт	US	Piedmont	Алабама
+532344	Парсиппани-Трой-Хилс	US	Parsippany-Troy Hills
+990573	Пюхяярви	FI	Pyhäjärvi
+916314	Паркер	US	Parker	Аризона
+1022127	Порт-Альберни	CA	Port Alberni
+1772588	Порту-Валтер	BR	Porto Walter
+1001326	Пысковице	PL	Pyskowice
+222964	Пецель	HU	Pécel
+2566460	Пунганур	IN	Punganur
+407570	Пештера	BG	Peshtera
+2923146	Принстон	US	Princeton	Кентукки
+572006	Путбус	DE	Putbus
+2191790	Перри	US	Perry	Оклахома
+746968	Пуэрто-Пеньяско	MX	Puerto Peñasco
+79917	Парис	US	Paris	Арканзас
+1014564	Пуэрто-Франсиско-де-Орельяна	EC	Coca
+574791	Пайц	DE	Peitz
+270196	Петроградский район	RU	Petrogradsky District
+2797403	Полс-Валли	US	Pauls Valley
+53887	Плау-ам-Зе	DE	Plau am See
+590620	Пуркерсдорф	AT	Purkersdorf
+46521	Падерно-дель-Граппа	IT	Paderno del Grappa
+1026270	Пайта	PE	Paita
+1017624	Портидж-ла-Прери	CA	Portage la Prairie
+760230	Приморск	UA	Prymorsk
+1752991	Пуэрто-Эскондидо	MX	Puerto Escondido
+3344922	Патнитала	BD	Patnitala Upazila
+2228008	Принстон	US	Princeton	Миннесота
+842934	Пюшпёкладань	HU	Püspökladány
+3193	Пёль	DE	Poel
+184242	Пустошка	RU	Pustoshka
+682639	Пончатула	US	Ponchatoula
+1021164	Понтипул	GB	Pontypool
+1991722	Пробиштип	MK	Probištip
+606988	Пратт	US	Pratt
+1013526	Пуэрто-Айора	EC	Puerto Ayora
+65273	План-лез-Уат	CH	Plan-les-Ouates
+2415307	Петрово-Красноселье	UA	Petrovo-Krasnosillia
+2152074	Пахоки	US	Pahokee
+14201950	Полийирос	GR	Polygyros
+178322	Петров Вал	RU	Petrov Val
+666577	Пресбаум	AT	Pressbaum
+504103	Прессиг	DE	Pressig
+403100	Поляница-Здруй	PL	Polanica-Zdrój
+2201876	Пресиденте-Франко	PY	Presidente Franco District
+155259	Панглима Сугала	PH	Panglima Sugala
+576156	Пакстон	US	Paxton
+1075086	Пемброк	CA	Pembroke
+511363	Пильстинг	DE	Pilsting
+4384409	Путхия	BD	Puthia Upazila
+256119	Палм-Ривер-Клэр-Мел	US	Palm River-Clair Mel
+80077	Пигготт	US	Piggott
+270114	Петродворцовый район	RU	Petrodvortsovy District
+4846515	Пичтри-Корнерс	US	Peachtree Corners
+994977	Пагоса-Спрингс	US	Pagosa Springs
+574886	Питсфилд	US	Pittsfield	Иллинойс
+1001243	Пшув	PL	Pszów
+660468	Патернион	AT	Paternion
+390605	Плужине	ME	Plužine
+2117001	Пейола	US	Paola
+285293	Пеппер-Пайк	US	Pepper Pike
+1150740	Похаска	US	Pawhuska
+842923	Помаз	HU	Pomáz
+1924427	Парк-Рапидс	US	Park Rapids
+2674278	Паяс	TR	Payas
+662505	Перль	DE	Perl
+589880	Пучоаса	RO	Pucioasa
+1947514	Памукова	TR	Pamukova district
+482813	Плейн Сити	US	Plain City
+2042845	Пейс	US	Pace
+111883	Поджо-Берни	IT	Poggio Berni
+54464	Пилар	PH	Pilar
+51063	Падре-Лас-Касас	CL	Padre Las Casas
+768714	Портадаун	GB	Portadown
+2483828	Парватипурам	IN	Parvathipuram
+506444	Прецфельд	DE	Pretzfeld
+945047	Порт-Сент-Джон	US	Port St. John
+995014	Пемброк-Парк	US	Pembroke Park
+1399190	Порт-Вашингтон	US	Port Washington	Нью-Йорк
+503149	Плейштайн	DE	Pleystein
+1025266	Патанамтитта	IN	Pathanamthitta
+628969	Пфаффенхофен-ан-дер-Рот	DE	Pfaffenhofen an der Roth
+755039	Парквилл	US	Parkville
+1179844	Пынарбаши	TR	Pınarbaşı
+2099152	Площадь Революции	CU	Plaza de la Revolución
+771447	Паркент	UZ	Parkent
+861701	Пласетас	CU	Placetas
+259694	Полтар	SK	Poltár
+79501	Прэйри-Гров	US	Prairie Grove
+575496	Пикнивилл	US	Pinckneyville
+1009235	Понтефракт	GB	Pontefract
+3349924	Пхулбари	BD	Phulbari Upazila	Куриграм
+2258177	Палм-Валли	US	Palm Valley
+654169	Пенономе	PA	Penonomé
+142271	Пуант-Клер	CA	Pointe-Claire
+50978	Пущиково	PL	Puszczykowo
+51120	Порвенир	CL	Porvenir
+4385002	Пхулпур	BD	Phulpur Upazila
+1019852	Пустомыты	UA	Pustomyty
+4342499	Палаш	BD	Palash Upazila
+675854	Пюилубье	FR	Puyloubier
+119542	Пайнхерст	US	Pinehurst
+2563530	Питхапурам	IN	Pithapuram
+706544	Пули	TW	Puli Township
+3345907	Панчбиби	BD	Panchbibi Upazila
+4383841	Пурбадхала	BD	Purbadhala Upazila
+530634	Пилишвёрёшвар	HU	Pilisvörösvár
+3315681	Палма	MZ	Palma
+1953119	Пасо-де-лос-Либрес	AR	Paso de los Libres
+2667290	Прага 6	CZ	Prague 6
+2078145	Пиджен-Фордж	US	Pigeon Forge
+4343904	Пангша	BD	Pangsha Upazila
+276132	Печика	RO	Pecica
+1491106	Пор-Бует	CI	Port-Bouët
+3347210	Пхулбари	BD	Fulbari Upazila	Рангпур
+1023529	Платвилл	US	Platteville
+576162	Пейна	US	Pana
+427792	Пенарт	GB	Penarth
+2686587	Прага 4	CZ	Prague 4
+80078	Прескотт	US	Prescott	Арканзас
+1018157	Портисхед	GB	Portishead
+839783	Прелог	HR	Prelog
+257428	Пинкафельд	AT	Pinkafeld
+324903	Поддембице	PL	Poddębice
+129989	Парован	US	Parowan
+1183864	Пенн-Хиллс	US	Penn Hills
+1861513	Паррас-де-ла-Фуэнте	MX	Parras de la Fuente
+2718721	Пхалоди	IN	Phalodi
+1787188	Портсмут	US	Portsmouth	Род-Айленд
+397633	Плетерница	HR	Pleternica
+374423	Паркштайн	DE	Parkstein
+3347725	подокруг Калия	BD	Kalia Upazila
+1014155	Прери-ду-Шин	US	Prairie du Chien
+195477	Понтеведра	PH	Pontevedra
+3345211	Порша	BD	Porsha Upazila
+1185835	Питстон	US	Pittston
+129976	Пангич	US	Panguitch
+2368129	Пайнвуд	US	Pinewood
+1570359	Плимут	US	Plymouth	Висконсин
+2343396	Парчев	PL	Parczew
+513303	Пфеффенхаузен	DE	Pfeffenhausen
+1663450	Портленд	AU	Portland
+473316	Пхракханонг	TH	Phra Khanong
+1376803	Пархар	TJ	Farkhar
+1945739	Путтур	IN	Puttur
+926275	Порт-Ройал	US	Port Royal
+1018341	Пршелоуч	CZ	Přelouč
+1010115	Палех	RU	Palekh
+1148057	Померой	US	Pomeroy
+3625575	Приштина		Prishtina Municipality
+1960123	Перама	GR	Perama
+1089732	Пеннсокен	US	Pennsauken
+1779576	Покхран	IN	Pokhran
+3146	Пельворм	DE	Pellworm
+637647	Пасто	HU	Pásztó
+258359	Прохоровка	RU	Prokhorovka, Belgorod Oblast
+988169	Прабуты	PL	Prabuty
+988074	Пеховице	PL	Piechowice
+2443501	Палметто-Истейтс	US	Palmetto Estates
+1911242	Покахонтас	US	Pocahontas	Айова
+573621	Перещепино	UA	Pereshchepyne
+747388	Принстон	US	Princeton	Западная Виргиния
+373582	Плех	DE	Plech
+958219	Пемброк	US	Pembroke
+842239	Преображенское	RU	Preobrazhenskoye District
+1247815	Питерсфилд	GB	Petersfield
+755199	Плейнфилд	US	Plainfield	Коннектикут
+785296	Пивденное	UA	Pivdenne	Харьковская область
+988651	Пасленк	PL	Pasłęk
+1635196	Порт-Локо	SL	Port Loko
+641383	Пхетбури	TH	Phetchaburi
+964732	Плентивуд	US	Plentywood
+955717	Петриков	BY	Pietrykaŭ
+2304224	Питерсберг	US	Petersburg	Индиана
+1025788	Пенрин	GB	Penryn
+579332	Поселок Юинг	US	Ewing Township
+984865	Перальта	ES	Peralta – Azkoien
+2432951	Пепперелл	US	Pepperell
+2004387	Поль-э-Дохтар	IR	Pol-e Dokhtar
+149009	Поремба	PL	Poręba
+996786	Порт-Орфорд	US	Port Orford
+288160	Приволье	UA	Pryvillia
+206197	Пешице	PL	Pieszyce
+1014296	Провидения	RU	Provideniya
+735815	Прнявор	BA	Prnjavor
+603592	Пунта-Альта	AR	Punta Alta
+42801	Перего	IT	Perego
+1762242	Пембрук	GB	Pembroke
+751352	Плопени	RO	Plopeni
+754376	Пайк-Крик	US	Pike Creek
+1792999	Порту-Муртинью	BR	Porto Murtinho
+1068595	Путтапарти	IN	Puttaparthi
+2005276	Порт-Гибсон	US	Port Gibson
+2367394	Печатники	RU	Pechatniki District
+1013914	Поличка	CZ	Polička
+868553	Палини	GR	Pallini
+2029607	Пайнвилл	US	Pineville	Северная Каролина
+278678	Помошная	UA	Pomichna
+3345133	Пакундия	BD	Pakundia Upazila
+945484	Пасвалис	LT	Pasvalys
+2071681	Прага 8	CZ	Prague 8
+2355741	Порт-Салерно	US	Port Salerno
+1027142	Пельплин	PL	Pelplin
+29689	Пидмонт	US	Piedmont	Оклахома
+1921059	Педро-Меоки	MX	Pedro Meoqui
+2629400	Пардис	IR	Pardis
+3476984	Плейнвью	US	Plainview	Нью-Йорк
+911558	Путнок	HU	Putnok
+986912	Понятова	PL	Poniatowa
+986091	Пилава-Гурна	PL	Piława Górna
+24456	Пас-де-ла-Каза	AD	El Pas de la Casa
+2287007	Понда	IN	Ponda
+990298	Пертек	TR	Pertek
+1637671	Пилея	GR	Pylaia
+39480	Порткоул	GB	Porthcawl
+661912	Поттендорф	AT	Pottendorf
+508485	Палметто	US	Palmetto
+7135454	Паранд	IR	Parand
+988574	Пачкув	PL	Paczków
+405801	Провадия	BG	Provadia
+720608	Паве	IR	Paveh
+19258	Преняси	AL	Prrenjas
+1916489	Престон	US	Preston	Миннесота
+1015146	Пойпет	KH	Poipet
+1845421	Пайн-Касл	US	Pine Castle
+753876	Портленд	US	Portland	Коннектикут
+522494	Параньюс	BR	Paranhos
+629314	Польх	DE	Polch
+2010576	Пенистоун	GB	Penistone
+988658	Поланец	PL	Połaniec
+2419449	Польгар	HU	Polgár
+2428263	Пава	CF	Paoua
+7238075	Преривилл	US	Prairieville
+577602	Прага 5	CZ	Prague 5
+883362	Пунта-Горда	BZ	Punta Gorda
+406068	Попово	BG	Popovo
+390177	Петршвальд	CZ	Petřvald
+668674	Прегартен	AT	Pregarten
+921953	Первари	TR	Pervari
+845575	Пилиш	HU	Pilis
+1573453	Паленке	MX	Palenque
+934294	Парис	US	Paris	Мэн
+430313	Порту-Шавьер	BR	Porto Xavier
+673333	Пёллау	AT	Pöllau
+19775	Поттерс-Бар	GB	Potters Bar
+1962279	Пенхамо	MX	Pénjamo
+950398	Писак	PE	Písac
+1962617	Пукалани	US	Pukalani
+741594	Пенн-Ян	US	Penn Yan
+52896	Пневы	PL	Pniewy
+899454	Панчу	RO	Panciu
+2034478	Прогресс-Вилидж	US	Progress Village
+994245	Подуево		Podujeva
+1896233	Пхалаборва	ZA	Phalaborwa
+958159	Пелем	US	Pelham	Нью-Йорк
+51076	Пангипульи	CL	Panguipulli
+405663	Павликени	BG	Pavlikeni
+2076221	Плимут	US	Plymouth	Нью-Гэмпшир
+51585	Посо-Альмонте	CL	Pozo Almonte
+685452	Приютово	RU	Priyutovo
+405991	Первомай	BG	Parvomay
+966990	Пхонгсали	LA	Phongsālī
+1014278	Панорама	GR	Panorama
+2071648	Пероте	MX	Perote
+769846	Пскент	UZ	Piskent
+325631	Паенчно	PL	Pajęczno
+932806	Полгарди	HU	Polgárdi
+3411169	Пхьяпоун	MM	Pyapon
+1909281	Пуэрто-Айсен	CL	Puerto Aysén
+2507200	Призрен		Prizren Municipality
+1756940	Плана	CZ	Planá
+275981	Поду-Илоаей	RO	Podu Iloaiei
+939049	Прествик	GB	Prestwick
+3299950	Плевля	ME	Pljevlja Municipality
+610341	Погоанеле	RO	Pogoanele
+637175	Плесецк	RU	Plesetsk
+665366	Пургсталль-ан-дер-Эрлауф	AT	Purgstall an der Erlauf
+51097	Пеумо	CL	Peumo
+51104	Пичидегуа	CL	Pichidegua
+158263	Польна	CZ	Polná
+667020	Петтенбах	AT	Pettenbach
+569938	Прашка	PL	Praszka
+51074	Палмилья	CL	Palmilla
+753869	Плимут	US	Plymouth	Коннектикут
+922329	Писа	GR	Pisa
+1484880	Патнам	US	Putnam
+2743565	Прага 13	CZ	Prague 13
+1365823	Пхичит	TH	Phichit
+2671434	Пловер	US	Plover
+1211346	Пхетчабун	TH	Phetchabun
+844312	Преграда	HR	Pregrada
+175909	Питсфорд	US	Pittsford
+4378499	Прикубанский округ	RU	Prikubansky Okrug
+255702	Пазинг-Оберменцинг	DE	Pasing-Obermenzing
+723164	Пап	UZ	Pap
+2463923	Пеббл-Крик	US	Pebble Creek
+373340	Прачуапкхирикхан	TH	Prachuap Khiri Khan
+1197824	Пилибхит	IN	Pilibhit
+1020874	Пршештице	CZ	Přeštice
+851021	Пынкота	RO	Pâncota
+20297997	Пуруандиро	MX	Puruándiro
+51102	Пика	CL	Pica
+2056505	Понте-Ведра-Бич	US	Ponte Vedra Beach
+3709653	Перинтон	US	Perinton
+2116642	Плимут	US	Plymouth	Калифорния
+985528	Пшисуха	PL	Przysucha
+2628384	Педерналес	DO	Pedernales
+1376301	Пьюласки	US	Pulaski	Виргиния
+2248783	Пиразиз	TR	Piraziz
+1376808	Перселвилл	US	Purcellville
+2045165	Первомайский район	BY	Pyershamayski District
+2430755	Плезантвилл	US	Pleasantville
+3429934	Паламанер	IN	Palamaner
+2718080	Пукхрайян	IN	Pukhrayan
+1084744	Помона	US	Pomona	Нью-Джерси
+1076130	Пилишчаба	HU	Piliscsaba
+1518011	Пол	US	Paul
+405654	Пирдоп	BG	Pirdop
+1641736	Погоржелице	CZ	Pohořelice
+2117481	Пуэрто-Морелос	MX	Puerto Morelos
+767738	Пуэрто-Нариньо	CO	Puerto Nariño
+2592708	Паттоки	PK	Pattoki
+2367649	Покровское-Стрешнево	RU	Pokrovskoye-Streshnevo District
+1009290	Пудси	GB	Pudsey
+1004613	Пософ	TR	Posof
+179539	Пхаттхалунг	TH	Phatthalung
+2104746	Порт-Джефферсон	US	Port Jefferson
+2491858	Пайн-Ридж	US	Pine Ridge
+2054961	Партилле	SE	Partille
+2393650	Пеликэн-Бей	US	Pelican Bay
+1236193	Пеания	GR	Paiania
+161914	Пеньск	PL	Pieńsk, Lower Silesia
+2995564	Панджгур	PK	Panjgur
+123163	Пандан	PH	Pandan
+706520	Пуцзы	TW	Puzi City
+1022943	Потсдам	US	Potsdam
+2074180	Пинотепа-Насиональ	MX	Santiago Pinotepa Nacional
+1207122	Пхаяу	TH	Phayao
+162782	Порт-Антонио	JM	Port Antonio
+1280603	Пивнична-Здруй	PL	Piwniczna-Zdrój
+2453742	Пиннер	GB	Pinner
+772458	Полчин-Здруй	PL	Połczyn-Zdrój
+960540	Пингри-Гроув	US	Pingree Grove
+263005	Панте-Макассар	TL	Pante Macassar
+1006155	Пирьяполис	UY	Piriápolis
+608674	Планалту	BR	Planalto
+276168	Пэтырладжеле	RO	Pătârlagele
+1014456	Пуэрто-Суарес	BO	Puerto Suárez
+923541	Пуэрто-Десеадо	AR	Puerto Deseado
+2056085	Поповача	HR	Popovača
+2012385	Порту-Эсперидиан	BR	Porto Esperidião
+4377895	Приволжский район	RU	Privolzhsky District
+1026219	Пуната	BO	Punata
+1365723	Патхумтхани	TH	Pathum Thani
+50992	Победзиска	PL	Pobiedziska
+949907	Паланпур	IN	Palanpur
+297511	Панвел	IN	Panvel
+1802900	Праншита	BR	Pranchita
+1803627	Пату-Брагаду	BR	Pato Bragado
+935250	Пустасаболч	HU	Pusztaszabolcs
+7252767	Провайзо	US	Proviso Township
+1401243	Партенит		Partenit
+51601	Пурранке	CL	Purranque
+2228545	Пуливендула	IN	Pulivendula
+3490864	Прага 11	CZ	Prague 11
+2104752	Порт-Ла-Белл	US	Port LaBelle
+860399	Подуево		Podujeva Municipality	Косово и Метохия
+955668	Пуэрто-Сан-Хулиан	AR	Puerto San Julián
+1017247	Подборжани	CZ	Podbořany
+1803472	Перола-д’Уэсти	BR	Pérola d'Oeste
+2605372	Пабельон-де-Артеага	MX	Pabellón de Arteaga
+1490045	Прага 7	CZ	Prague 7
+1017590	Плоттьер	AR	Plottier
+2447258	Парачо-де-Вердуско	MX	Paracho de Verduzco
+769908	Пайтуг	UZ	Paytug
+4380737	Промышленный район	RU	Promyshlenny City District	Самарская область
+1003559	Прествич	GB	Prestwich
+2000138	Прогресо	UY	Progreso
+867159	Пахтаабад	UZ	Paxtaobod, Andijan Region
+591285	Пятра-Олт	RO	Piatra-Olt
+784824	Пемброк-док	GB	Pembroke Dock
+2556849	Польдешт	IR	Poldasht
+458242	Порц	DE	Porz
+3554474	Перея	GR	Peraia
+17895	Палмерстон	AU	Palmerston
+2991100	Пануко	MX	Pánuco
+2338831	Пефки	GR	Pefki
+51598	Пунитаки	CL	Punitaqui
+1962831	Проспект Вернадского	RU	Prospekt Vernadskogo District
+51602	Пурен	CL	Purén
+1019922	Пютюрге	TR	Pütürge district
+51595	Пуэрто-Октай	CL	Puerto Octay
+1932982	Плейнсборо	US	Plainsboro
+2045200	Партизанский район	BY	Partyzanski District
+664156	Пасо-де-лос-Торос	UY	Paso de los Toros
+2049147	Панаути	NP	Panauti
+4859821	Плав	ME	Plav Municipality
+2001413	Поклингтон	GB	Pocklington
+2690524	Пекам	GB	Peckham
+276083	Поткоава	RO	Potcoava
+1019429	Подор	SN	Podor
+4349424	Первомайский район	RU	Pervomayskiy Raion	Ростовская область
+2393514	Палм-Спрингс-Норт	US	Palm Springs North
+1021638	Порт-Матюрен	MU	Port Mathurin
+1005428	Пшемкув	PL	Przemków
+2571410	Пихихьяпан	MX	Pijijiapan
+1935259	Писхэйвен	GB	Peacehaven
+147524	Пил	IM	Peel
+2586312	Порт-Сент-Луси-Ривер-Парк	US	River Park
+2991369	Пуэнте-де-Истла	MX	Puente de Ixtla
+2055651	Пасо-Карраско	UY	Paso Carrasco
+1786145	Порт-Глазго	GB	Port Glasgow
+17154744	Промышленный район	RU	Promyshlenny District	Ставропольский край
+769384	Пахтакор	UZ	Paxtakor
+999632	Пакость	PL	Pakość
+2092325	Пикеринг	GB	Pickering
+767858	Першор	GB	Pershore
+3367230	Пасахе	EC	Pasaje
+1438931	Парксвилл	CA	Parksville
+2112814	Пишин	IR	Pishin
+324880	Прошовице	PL	Proszowice
+2428683	Перт	CA	Perth
+605513	Паркс	AU	Parkes
+2079502	Питерли	GB	Peterlee
+490579	Педра-Бадежу	CV	Pedra Badejo
+1763105	Парсиан	IR	Parsian
+3490843	Прага 12	CZ	Prague 12
+1976655	Прескот	GB	Prescot
+2007807	Пойковский	RU	Poykovsky
+2157550	Прага 14	CZ	Prague 14
+1011507	Пиблс	GB	Peebles
+580140	Патчог	US	Patchogue
+4359843	Песочин	UA	Pisochyn
+2111215	Приволжский	RU	Privolzhsky, Saratov Oblast
+4360151	Петатлан	MX	Petatlán
+589347	Позиллипо	IT	Posillipo
+2058200	Пайк-Крик-Валли	US	Pike Creek Valley
+918470	Павловская	RU	Pavlovskaya, Krasnodar Krai
+2090114	Прадхоу	GB	Prudhoe
+1021562	Пейоли	US	Paoli
+2628088	Погар	RU	Pogar
+1011428	Пеникуик	GB	Penicuik
+1572109	Поленд	US	Poland
+30891258	Правобережный район	RU	Pravoberezhny District
+888210	Парандак	IR	Parandak
+2072540	Параисо	MX	Paraíso
+2341393	Падарауна	IN	Padrauna
+988522	Привольное	RU	Privolnoye
+2321329	Полтон-ле-Файлд	GB	Poulton-le-Fylde
+2117685	Пухили	EC	Pujilí
+7207994	Пойнт Кук	AU	Point Cook
+1020104	Примеро-де-Энеро	CU	Primero de Enero
+1365804	Прачинбури	TH	Prachin Buri
+51106	Пинто	CL	Pinto
+1186235	Пать	HU	Páty
+2368313	Первомайское	UA	Pervomaiske
+204587	Пхангнга	TH	Phang Nga
+2297538	Паллиса	UG	Pallisa
+4380523	Пролетарский район	RU	Proletarsky District	Ростовская область
+946533	Пламстед	GB	Plumstead
+4349421	Первомайский район	RU	Pervomaysky District	Удмуртия
+2568545	Принцес-Рисборо	GB	Princes Risborough
+51086	Пельюуэ	CL	Pelluhue
+733057	Пукекохе	NZ	Pukekohe
+1270755	Паунт-Ридж	US	Pound Ridge
+1015063	Пвето	CD	Pweto
+1019405	Приозёрск		Priozersk
+1115332	Парапарауму	NZ	Paraparaumu
+593695	Панна	IN	Panna
+746407	Палич	RS	Palić
+599678	Пауэлл Ривер	CA	Powell River
+7205889	Плимптон	GB	Plympton
+3490834	Прага 15	CZ	Prague 15
+170254	Перу	US	Peru	Нью-Йорк
+81562	Пико-Трункадо	AR	Pico Truncado
+7162811	Пенья	BR	Penha District
+800072	Приморский		Prymorskyi
+4378969	Приокский район	RU	Prioksky City District
+1021749	Полтавская	RU	Poltavskaya
+6067717	Пайшанба	UZ	Payshanba
+508016	Пенвортхам	GB	Penwortham
+1013799	Панковка	RU	Pankovka
+2572975	Пенуконда	IN	Penukonda
+2567960	Пяндж	TJ	Panj
+256494	Пако	PH	Paco
+1020830	Поле-Сефид	IR	Pol-e Sefid
+2614187	Пирбекран	IR	Pir Bakran
+7124773	Пайлин	KH	Pailin Municipality
+1949370	Пето	MX	Peto
+2092533	Подволочиск	UA	Pidvolochysk
+2239914	Портстьюарт	GB	Portstewart
+2567716	Пенкойд	GB	Pencoed
+1279608	Пакасмайо	PE	Pacasmayo
+4349422	Первомайский район	RU	Pervomaisky City District	Новосибирская область
+713813	Пусинь	TW	Pusin Township
+2720731	Паваи	IN	Pawai
+718388	Питоу	TW	Pitou Township
+546318	Посёлок имени Морозова	RU	Imeni Morozova
+18632	Пойтон	GB	Poynton
+2531632	Папагос	GR	Papagou
+1432735	Посёлок Искателей	RU	Iskateley
+2668994	Пайни	US	Piney
+490991	Патакамайя	BO	Patacamaya
+773103	Промышленная	RU	Promyshlennaya
+15474520	Покау-Ленгефельд	DE	Pockau-Lengefeld
+2629812	Парфино	RU	Parfino
+2247524	Патчвэй	GB	Patchway
+4363407	Пироджпур	BD	Pirojpur
+2003829	Прогресс	RU	Progress
+1747381	Поликастрон	GR	Polykastro
+1736327	Персторп	SE	Perstorp
+1046627	Пираллахы	AZ	Pirallahı
+4378726	Приморский район	RU	Primorsky District	Краснодарский край
+17082747	Первомайский округ	RU	Pervomaysky District
+2004382	Психикон	GR	Palaio Psychiko
+718356	Пуянь	TW	Puyan Township
+2000517	Плайя-Бланка	ES	Playa Blanca
+424704	Порт-Колборн	CA	Port Colborne
+1020309	Паксан	LA	Pakxan
+1101657	Пьянура	IT	Pianura
+1663366	Пангоды	RU	Pangody
+4349419	Первомайский район	RU	Pervomaisky district	Приморский край
+4359719	Песковка	UA	Piskivka
+1238552	Портчестер	GB	Portchester
+2061265	Перито-Морено	AR	Perito Moreno
+1315847	Посо-Колорадо	PY	Pozo Colorado
+84492802	Прага-9	CZ	Prague 9
+2222099	Паракар	AM	Parakar
+1051145	Посёлок имени Свердлова	RU	Imeni Sverdlova
+1183878	Плимут-Митинг	US	Plymouth Meeting
+2006534	Пикетберх	ZA	Piketberg
+16685617	Первореченский район	RU	Pervorechenskiĭ raĭon
+186823	Псебай	RU	Psebay
+2407244	Пластоу	GB	Plaistow
+1027679	Портраш	GB	Portrush
+2030641	Понтардоуи	GB	Pontardawe
+84492806	Прага-10	CZ	Prague 10
+2449192	Пуэнте-Насьональ	MX	Puente Nacional
+2120065	Пышма	RU	Pyshma
+1011753	Полазна	RU	Polazna
+4380525	Пролетарский район	RU	Proletarskiy District, Tver	Тверская область
+2045449	Параньга	RU	Paranga
+1017376	Попондетта	PG	Popondetta
+1018693	Пасир-Гуданг	MY	Pasir Gudang
+16688234	Пригородный район	RU	Prigorodny District, Sverdlovsk Oblast
+4349423	Первомайский район	RU	Pervomaysky District	Пензенская область
+1963910	Поулгейт	GB	Polegate
+27768377	Пичукалько	MX	Pichucalco
+4373150	Пороховые	RU	Porokhovye Municipal Okrug
+2396169	Пиндуши	RU	Pindushi
+1152701	Пита	GN	Pita
+2602993	Перегинское	UA	Perehinske
+3415029	Палаконда	IN	Palakonda
+3056115	Пазарьери	TR	Pazaryeri
+7242055	Престонпанс	GB	Prestonpans
+1018509	Полатели	TR	Polateli
+2530831	Пуэрто-Рико	AR	Puerto Rico
+16688878	Промышленный район	RU	Promyshlenny District	Оренбургская область
+51588	Пучункави	CL	Puchuncaví
+1918003	Пембури	GB	Pembury
+3708790	Путнэм-Вэлли	US	Putnam Valley
+2222307	Прошян	AM	Proshyan
+1026907	Петрово	UA	Petrove
+718103	Подслеме	HR	Podsljeme
+2262154	Понтиленд	GB	Ponteland
+3708701	Помпи	US	Pompey
+2105756	Поспелиха	RU	Pospelikha
+647678	Пограничный	RU	Pogranichny
+3051939	Параизополис	BR	Paraisópolis
+2152461	Паддок-Вуд	GB	Paddock Wood
+1635940	Пассидж-Уэст	IE	Passage West
+1743985	Пис-Ривер	CA	Peace River
+600486	Павловск	RU	Pavlovsk, Altai Krai	Алтайский край
+4369132	Покотиловка	UA	Pokotylivka
+1025278	Пайнаву	IN	Painavu
+21746051	Панчагарх	BD	Panchagarh
+2194250	Пенкридж	GB	Penkridge
+1194851	Падина	RS	Padina
+1532147	Пан-де-Асукар	UY	Pan de Azúcar
+2364410	Перранзабуло	GB	Perranzabuloe
+2035820	Падихэм	GB	Padiham
+932809	Пуэрто-Санта-Крус	AR	Puerto Santa Cruz
+2067240	Пеэтри	EE	Peetri
+4347629	Пашковский	RU	Paschkovskiy
+961647	Пуэрто-Авентурас	MX	Puerto Aventuras
+49998444	Пурисима-де-Бустос	MX	Purísima de Bustos
+3132040	Пуэрто-Пириту	VE	Puerto Píritu
+4350907	Пересечное	UA	Peresichne
+2420257	Париз	IR	Pariz
+2072822	Первомайский	RU	Pervomaysky, Korkinsky District, Chelyabinsk Oblast	Челябинская область
+21021064	Порт-Ареа	PH	Port Area
+1958978	Пинкстон	GB	Pinxton
+1615943	Партингтон	GB	Partington
+62107142	Пуэбло-Нуэво-Солистауакан	MX	Pueblo Nuevo Solistahuacán
+1978638	Палау	MX	Palaú
+986215	Пролетарский	RU	Proletarsky
+2275292	Принсес-Таун	GH	Princes Town
+20296317	Понситлан	MX	Poncitlán
+570245	Пинлинь	TW	Pinglin District
+13033789	Петропавловка	RU	Petropavlovka
+1973731	Понинка	UA	Poninka
+47497	Порт Сагунто	ES	Puerto de Sagunto
+4377638	Приаргунск	RU	Priargunsk
+1003105	Покровское	UA	Pokrovske	Днепропетровская область
+106070997	Прага 17	CZ	Prague 17
+3365067	Парьягуан	VE	Pariaguán
+2688796	Плантейшен	US	Plantation	Флорида
+1005332	Подюга	RU	Podyuga
+3372826	Пролетарий	RU	Proletariy
+2659496	Плещеницы	BY	Plieščanicy
+946109	Пертон	GB	Perton
+83294	Перивейл	GB	Perivale
+3514779	Поназырево	RU	Ponazyrevo
+282116	Первомайский	RU	Pervomaysky, Kirov Oblast	Кировская область
+1027156	Пасинлер	TR	Pasinler
+125766368	Понсе	US	Ponce
+4377880	Привокзальный территориальный округ	RU	Privokzalny City District
+1006973	Павловице	PL	Pawłowice
+2070411	Переяславка	RU	Pereyaslavka
+3365096	Париоли	IT	Parioli
+2473540	Песчанка	UA	Pishchanka	Винницкая область
+972353	Полмонт	GB	Polmont
+4361259	Пенкет	GB	Penketh
+2106536	Починки	RU	Pochinki
+7228311	Понтианфрейт	GB	Pontllanfraith
+4120441	Посёлок завода Мосрентген	RU	Mosrentgen
+4369422	Покровское	RU	Pokrovskoye	Ростовская область
+3490557	Прага 22	CZ	Prague 22
+20264596	Помока	MX	Pomoca
+3420642	Полаварам	IN	Polavaram
+3900733	Песковка	RU	Peskovka
+7264669	Перес	AR	Pérez
+986220	Пуксоозеро	RU	Puksoozero
+7206808	Подили	IN	Podili
+3404200	Порт	GB	Porth
+1002960	Петропавловка	UA	Petropavlivka
+12829865	Пайарык	UZ	Payariq
+2373384	Посёлок Свободы	RU	Svobody
+167271	Первомайский	RU	Pervomaysky, Zabaykalsky Krai	Забайкальский край
+4819	Приладожский	RU	Priladozhsky
+1749154	Папарапатти	IN	Papparapatti
+106070858	Прага-18	CZ	Prague 18
+989622	Посёлок имени Карла Либкнехта	RU	Imeni Karla Libknekhta
+1967388	Приазовское	UA	Pryazovske
+4367298	Подгоренский	RU	Podgorensky
+2072817	Первомайский	RU	Pervomaysky	Тамбовская область
+2371612	Порецкое	RU	Poretskoye
+7193761	Пилар	AR	Pilar	Кордова
+56250654	Паленсия	ES	Palencia
+3335264	Песчанокопское	RU	Peschanokopskoye
+4384486	Путёвка	RU	Putyovka
+3661389	Питнак	UZ	Pitnak
+4376542	Преградная	RU	Pregradnaya
+3924087	Проспект	AU	Prospect	Южная Австралия
+2817214	Платнировская	RU	Platnirovskaya
+4274514	Пало-Альто	MX	Palo Alto
+2078708	Просек	CZ	Prosek
+51884315	Пантело	MX	Pantelhó
+4361999	Печенеги	UA	Pechenihy
+750499	Порошково	UA	Poroshkovo
+15630696	Петница	ME	Petnjica Municipality
+3796613	Посёлок имени Воровского	RU	Imeni Vorovskogo
+947993	Поварово	RU	Povarovo
+2628532	Пересечино	MD	Peresecina
+4359969	Пестрецы	RU	Piträç
+4375705	Поярково	RU	Poyarkovo
+4347483	Пачелма	RU	Pachelma
+4344781	Парабель	RU	Parabel'
+4382750	Прямицыно	RU	Pryamitsyno
+3899034	Пендлбери	GB	Pendlebury
+19691775	Поселье	RU	Poselye
+3424123	Паттиконда	IN	Pattikonda
+2095110	Пильна	RU	Pilna
+2916104	Пирмонт	AU	Pyrmont
+2605439	Питстаун	US	Pittstown
+1769306	Пайн	US	Pine Township
+2641647	Пулины	UA	Pulyny
+642275	Перчейз	US	Purchase
+2081189	Печенежин	UA	Pechenizhyn
+4353575	Поросозеро	RU	Porosozero
+9060226	Пиньейро	AR	Piñeiro, Buenos Aires
+4373589	Посевная	RU	Posevnaya
+2494049	Пинчбек	GB	Pinchbeck
+4344025	Панино	RU	Panino
+3305306	Парис	CA	Paris
+4746020	Пимампиро	EC	Pimampiro
+1013077	Порто-Кристо	ES	Porto Cristo
+3905220	Пинюг	RU	Pinyug
+2918803	Поттс-Пойнт	AU	Potts Point
+2652368	Попельня	UA	Popilnya
+141378	Плессивиль	CA	Plessisville
+2005010	парк манор	GB	Manor Park
+4379197	Пристень	RU	Pristen, Pristensky District, Kursk Oblast
+3328129	Присол	GB	Preesall
+2582516	Писдаун-Сент-Джон	GB	Peasedown St John
+20266141	Путла-Вилья-де-Герреро	MX	Putla Villa de Guerrero
+1623026	Порт-Мельбурн	AU	Port Melbourne
+20208950	Петакильяс	MX	Petaquillas
+624999	Пхёнчхан	KR	Pyeongchang
+24013138	Понферрада	ES	Ponferrada
+12141857	Полотняный Завод	RU	Polotnyanyy Zavod
+1760467	Прима-Порта	IT	Prima Porta
+3025422	Полсворф	GB	Polesworth
+4370782	Полтавка	RU	Poltavka, Poltavsky District, Omsk Oblast
+4375848	Правдинск	RU	Pravdinsk	Нижегородская область
+2100935	Покровка	RU	Pokrovka	Приморский край
+577008	Первомайский	RU	Pervomaysky, Tula Oblast	Тульская область
+4384304	Путилково	RU	Putilkovo
+4362494	Пижма	RU	Pizhma
+1003379	Портервилл	ZA	Porterville
+137886682	Путинский район	RU	Putinskiy Rayon
+1985729	Пейзе	NL	Peize
+7161724	Пелсолл	GB	Pelsall
+4371792	Помуч	MX	Pomuch
+4507938	Панфилово	KZ	Panfilovo
+7241760	Престбери	GB	Prestbury
+4379447	Приютное	RU	Priyutnoye
+4341855	Павлоградка	RU	Pavlogradka
+1666625	Пятихатки	UA	Piatykhatky, Kharkiv Oblast	Харьковская область
+4360376	Петра Дубрава	RU	Petra-Dubrava
+939867	Пулборо	GB	Pulborough
+20295153	Пиуамо	MX	Pihuamo
+323084	Порт-де-Польенса	ES	Port de Pollença
+5470559	Поселение Рязановское	RU	Ryazanovskoye Settlement
+4364540	Пластуновская	RU	Plastunovskaya
+106070250	Прага 21	CZ	Prague 21
+4350075	Переволоцкий	RU	Perevolotsky
+6079339	Плаяс-дель-Росарио	MX	Playas del Rosario
+4361533	Петропавловская Борщаговка	UA	Petropavlivska Borshchahivka
+106071082	Прага 16	CZ	Prague 16
+404392	Правдинский	RU	Pravdinsky
+2396806	Принстон	US	Princeton Township	Нью-Джерси
+3427921	Парквилль	AU	Parkville
+1008934	Пальманова	ES	Palma Nova
+4368395	Подтёсово	RU	Podtyosovo
+847528	Панки	PL	Panki
+2638290	Подоли	CZ	Podolí
+4361158	Петровская	RU	Petrovskaya
+2505105	Поарп	SE	Påarp
+7228313	Понтневуд	GB	Pontnewydd
+3404556	Понтиклин	GB	Pontyclun
+4376448	Прасковея	RU	Praskoveya
+7194170	Пилгвенли	GB	Pillgwenlly
+4368376	Подстёпки	RU	Podstepki
+1291708	Печерск	RU	Pechersk
+4383059	Псыж	RU	Psyzh
+2887044	Палмерс Грин	GB	Palmers Green
+967925	Попенджин	SN	Popenguine-Ndayane
+2920359	Пэгхэм	GB	Pagham
+4344148	Панкрушиха	RU	Pankrushikha, Pankrushikhinsky Selsoviet, Pankrushikhinsky District, Altai Krai
+4365077	Плиево	RU	Pliyevo
+4377252	Преображение	RU	Preobrazheniye, Primorsky Krai
+4370458	Половинное	RU	Polovinnoye, Polovinsky District, Kurgan Oblast
+18795851	Песочный	RU	Pesochny, Kursk Oblast
+20296205	Поситос	MX	Pocitos
+4349519	Первомайское	RU	Pervomayskoye	Томская область
+4372732	Поповка	UA	Popivka
+123296	Петс-Вуд	GB	Petts Wood
+5620951	Платанос	AR	Plátanos
+991558	Пурпе	RU	Purpe
+4367392	Подгорный	RU	Podgorny
+45471294	Печера	UA	Pechera concentration camp
+7138183	Паркал	IN	Parkal
+7206542	Поконо	US	Pocono Township
+952675	Писте	MX	Pisté de Chichén Itzá
+4347549	Пашино	RU	Pashino
+15629547	Патонг	TH	Patong
+7165282	Пентре	GB	Pentre
+19815240	Придорожный	RU	Pridorozhny
+4351277	Переясловская	RU	Pereyаslovskaya
+4384919	Пуэрто-Паломас	MX	Puerto Palomas
+1438297	Порт-Кембла	AU	Port Kembla
+4363172	Пионерское		Pionerske
+7163101	Пенмаэн	GB	Penmaen
+4382864	Пседах	RU	Psedakh
+4363507	Пиршаги	AZ	Pirshaghi
+429	Пцим	PL	Pcim
+21195726	Пластовское городское поселение	RU	Plastovskoe urban settlement
+7231520	Портарлингтон	AU	Portarlington
+7131674	Пантег	GB	Pant-teg
+4343816	Панаба	MX	Panabá
+20228301	Паррилья	MX	Parrilla
+2991688	Питикито	MX	Pitiquito
+4377904	Приволжье	RU	Privolzhye
+7228398	Понтимойл	GB	Pontymoile
+4345904	Партизанское	RU	Partizanskoye
+4371564	Полянское сельское поселение	RU	Polyanskoye rural settlement
+18465837	Пириту	VE	Píritu
+4382307	Прочноокопская	RU	Prochnookopskaya
+4369410	Покровское	UA	Pokrovske	Днепропетровская область
+41216	Пресновка	KZ	Presnovka
+4361011	Петровка		Petrivka
+19835670	Приютовский поссовет	RU	Priyutovsky possoviet
+2070114	Перамихо	TZ	Peramiho
+7138722	Паркстон	GB	Parkstone
+4368209	Подпорожское городское поселение	RU	Podporozhskoye urban settlement
+4349467	Первомайское	RU	Pevomayskoye	Алтайский край
+7161759	Пелтон	GB	Pelton
+15176892	Пра Прадаенг	TH	Phra Pradaeng
+7205460	Пламптон	AU	Plumpton
+4359961	Пестравка	RU	Pestravka
+2994644	Первомайское	RU	Pervomayskoye	Ленинградская область
+3796612	Посёлок имени Цюрупы	RU	Imeni Tsyurupy
+3182198	Повель	CZ	Povel
+4349383	Первомайский	RU	Pervomaysky	Оренбургская область
+6069369	Педро-Луро	AR	Pedro Luro
+484865	Порт-Перри	CA	Port Perry
+4809256	Посёлок имени 26 Бакинских Комиссаров	AZ	İyirmi Altı Bakı Komissarı
+4374416	Посёлок Володарского	RU	Volodarskogo
+2273404	Паннал	GB	Pannal
+17506611	Покровское сельское поселение	RU	Pokrovsky rural settlement
+4360015	Песчанка	UA	Pishchanka	Харьковская область
+3393115	Поблес-де-л’Оэст	ES	Poblados del Oeste
+3406657	Пенидаррен	GB	Penydarren
+21778986	Повалиха	RU	Povalikha
+4361366	Петровское	RU	Petrovskoye
+3920943	Попутная	RU	Poputnaya
+19827003	Пены	RU	Peny
+4377710	Прибрежный	RU	Pribrezhnyy	Самарская область
+14619268	Первомайское сельское поселение	RU	Pervomayskoye rural settlement	Ленинградская область
+7161872	Пембертон	GB	Pemberton
+14485452	Приозерское городское поселение	RU	Priozerskoye urban settlement
+3900732	Пески	RU	Peski, Kolomensky District, Moscow Oblast	Московская область
+4378753	Приморское городское поселение	RU	Primorskoye urban settlement
+4376541	Преградное	RU	Pregradnoe
+4346221	Парфёново	RU	Parfyonovo
+7163460	Пеннингтон	GB	Pennington
+4376049	Правобережная Соколка	UA	Pravoberezhna Sokilka
+1009696	Пинарес — Лас-Делисиас	UY	Pinares – Las Delicias
+4345016	Параул	RU	Paraul
+4349490	Первомайское	RU	Pervomayskoye	Дагестан
+4341891	Павлодольская	RU	Pavlodolskaya
+3420742	Пусапатирега	IN	Pusapatirega
+18797963	Пригородный	RU	Prigorodnyy
+4359652	Пески	RU	Peski, Povorinsky District, Voronezh Oblast	Воронежская область
+4361527	Петропавловская	RU	Petropavlovskaya	Краснодарский край
+19836292	Почепское городское поселение	RU	Pochepskoye Urban Settlement
+20292273	Паломар	MX	Palomar
+7195881	Пинхо	GB	Pinhoe
+4351759	Персиановский	RU	Persianovsky
+3360475	Пагуда	TG	Pagouda
+4341747	Павловская Слобода	RU	Pavlovskaya Sloboda
+3489907	Прага-Чаковице	CZ	Praha-Čakovice
+13028181	Прилуки	BY	Pryluki
+168279	Прага-Збраслав	CZ	Praha-Zbraslav
+12043812	Пардубице V	CZ	Pardubice V
+4374486	Посёлок Совхоза имени Ленина	RU	Posyolok sovkhoza imeni Lenina
+957788	Перету	RO	Peretu
+543962	Пшехская	RU	Pshekhskaya
+16689335	Псыгансу	RU	Psygansu
+3490530	Петровице	CZ	Petrovice
+7138051	Парк-Стрит	GB	Park Street
+15640507	Прималкинское	RU	Primalkinskoe
+4350277	Передовая	RU	Peredovaya
+4369813	Полетаево	RU	Poletayevo
+4376097	Правокумское	RU	Pravokumskoe
+4377937	Привольная	RU	Privolnaya
+4369076	Покойное	RU	Pokoynoe
+13653594	Подстепное	KZ	Podstepnoye
+18796754	Подгородняя Покровка	RU	Podgorodnyaya Pokrovka
+4372006	Пономарёвка	RU	Ponomaryovka
+6395166	Поршинев	TJ	Porshinev
+4341882	Павлодарское	KZ	Pavlodarskoe
+20247523	Пасео-дель-Прадо	MX	Paseo del Prado
+3489926	Прага-Либуш	CZ	Praha-Libuš
+4363119	Пионер	RU	Pioner
+2189635	Прага-Зличин	CZ	Praha-Zličín
+4349287	Первомайская	RU	Pervomayskaya
+24728333	Паутово	RU	Pautovo
+4347127	Патхаргхата	BD	Patharghata
+24208613	Побединское сельское поселение	RU	Pobedinskoye rural settlement
+50996	Пудостьское сельское поселение	RU	Pudostskoye rural settlement
+4378070	Пригородное	RU	Prigorodnoye
+7128446	Палмвудс	AU	Palmwoods
+4363716	Писцово	RU	Pistsovo
+4365393	Плотниково	RU	Plotnikovo
+3437255	Проспект	AU	Prospect	Новый Южный Уэльс
+4369398	Покровское	RU	Pokrovskoye	Дагестан
+4342959	Памяти 13 Борцов	RU	Pamyati 13 Bortsov
+7164727	Пенсби	GB	Pensby
+4361524	Петропавловская	RU	Petropavlovskaya	Чечня
+2383655	Прага-Сухдол	CZ	Praha-Suchdol
+6078529	Плая-Уньон	AR	Playa Unión
+4361415	Петровское сельское поселение	RU	Petrovskoye rural settlement
+61268825	Пеньюэла	MX	Peñuela
+4369026	Поканаевка	RU	Pokanaevka
+4371572	Поляны	RU	Polyany
+4374588	Потанино	RU	Potanino
+4344105	Панковское городское поселение	RU	Pankovskoye Urban Settlement
+2109451	Прибрежный	RU	Pribrezhniy	Калининградская область
+49959472	Пасеос-де-Агуаскальентес	MX	Paseos de Aguascalientes
+2067699	Прага-Ржепорие	CZ	Praha-Řeporyje
+4348168	Пелагиада	RU	Pelagiada
+12869881	Парцханаканеви	GE	Partskhanakanevi
+4385794	Пятигорский	RU	Pyatigorskiy
+4367317	Подгорная	RU	Podgornaya
+4349487	Первомайское	RU	Pervomayskoye	Ставропольский край
+4383055	Псыжское сельское поселение	RU	Psyzhskoye rural settlement
+12045917	Подмоклы	CZ	Podmokly
+18408168	Покровка	RU	Pokrovka	Оренбургская область
+4362206	Пешково	RU	Peshkovo
+4383132	Птичье	RU	Ptichye
+50995	Пудомягское сельское поселение	RU	Pudomyagskoye rural settlement
+7138504	Паркхерст	GB	Parkhurst
+4361283	Петровский сельсовет	RU	Petrovsky selsoviet	Башкортостан
+4376540	Преградненское сельское поселение	RU	Pregradnenskoye rural settlement
+23898145	Петровский сельсовет	RU	Petrovskiy rural settlement	Тамбовская область
+4349543	Первомайское сельское поселение	RU	Pervomayskoye rural settlement	Ставропольский край
+16332345	Паралия	GR	Paralia
+14489257	Пашское сельское поселение	RU	Pashskoye rural settlement
+4378759	Приморское сельское поселение	RU	Primorskoye rural settlement
+23895258	Пригородный сельсовет	RU	Prigorodny Selsovet
+4379440	Приютненское сельское муниципальное образование	RU	Priyutnenskoye rural municipal division
+4380556	Пролетарское городское поселение	RU	Proletarskoye urban settlement
+4378511	Приладожское городское поселение	RU	Priladozhskoye urban settlement
+4384762	Пушкиногорье	RU	Pushkinogorye
+12146238	Пионер	UA	Pioner
+19835887	Приамурское городское поселение	RU	Priamurskoe urban settlement
+4363717	Писцовское сельское поселение	RU	Pistsovkoye rural settlement
+19836208	Побединское городское поселение	RU	Pobedinskoe urban settlement

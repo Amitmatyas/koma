@@ -1,0 +1,1854 @@
+220	Рим	IT	Rome
+8678	Рио-де-Жанейро	BR	Rio de Janeiro
+1773	Рига	LV	Riga
+3692	Эр-Рияд	SA	Riyadh
+1764	Рейкьявик	IS	Reykjavík
+3551	Рабат	MA	Rabat
+34001	Рубе	FR	Roubaix
+34370	Роттердам	NL	Rotterdam
+158119	Рамалла		Ramallah
+908	Ростов-на-Дону	RU	Rostov-on-Don
+30974	Руан	FR	Rouen
+48344	Ресифи	BR	Recife
+41087	Роли	US	Raleigh
+43421	Ричмонд	US	Richmond	Виргиния
+52535	Росарио	AR	Rosario
+13364	Равенна	IT	Ravenna
+41876	Реймс	FR	Reims
+2978	Регенсбург	DE	Regensburg
+2861	Росток	DE	Rostock
+8471	Реджо-ди-Калабрия	IT	Reggio Calabria
+8471	Реджо-ди-Калабрия	IT	Reggio Calabria		reggio di calabria
+201051	Ришон-ле-Цион		Rishon LeZion
+192807	Рамат-Ган		Ramat Gan
+13369	Римини	IT	Rimini
+93230	Равалпинди	PK	Rawalpindi
+43048	Родос	GR	Rhodes
+2746	Рязань	RU	Ryazan
+36281	Розо	DM	Roseau
+172343	Рафах		Rafah
+103717	Рованиеми	FI	Rovaniemi
+13360	Реджо-нель-Эмилия	IT	Reggio Emilia
+372773	Райпур	IN	Raipur
+174461	Ранчи	IN	Ranchi
+49218	Рочестер	US	Rochester	Нью-Йорк
+1647	Риека	HR	Rijeka
+598	Жешув	PL	Rzeszów
+49225	Рино	US	Reno
+221447	Рамла		Ramla
+156739	Ровно	UA	Rivne
+156739	Ровно	UA	Rivne		rovno
+178373	Решт	IR	Rasht
+3085	Ройтлинген	DE	Reutlingen
+49243	Риверсайд	US	Riverside	Калифорния
+2123	Реджайна	CA	Regina
+25302	Рацибуж	PL	Racibórz
+207350	Реховот		Rehovot
+161491	Рединг	GB	Reading
+11854	Раджкот	IN	Rajkot
+160173	Русе	BG	Ruse
+171612	Риу-Бранку	BR	Rio Branco
+309164	Раанана		Ra'anana
+3050	Реклингхаузен	DE	Recklinghausen
+283368	Эр-Ракка	SY	Raqqa
+3097	Ремшайд	DE	Remscheid
+4582	Ранкагуа	CL	Rancagua
+104740	Радом	PL	Radom
+26563	Роскилле	DK	Roskilde
+182521	Рустави	GE	Rustavi
+233892	Рокфорд	US	Rockford
+4007	Розенхайм	DE	Rosenheim
+201101	Ризе	TR	Rize
+193413	Рыбинск	RU	Rybinsk
+167617	Рахат		Rahat
+44206	Ресистенсия	AR	Resistencia
+168202	Рош-ха-Аин		Rosh HaAyin
+845866	Рамат-ха-Шарон		Ramat HaSharon
+192961	Эр-Рамади	IQ	Ramadi
+322155	Раджшахи	BD	Rajshahi
+193920	Рюэй-Мальмезон	FR	Rueil-Malmaison
+486479	Рочестер	US	Rochester	Миннесота
+188892	Рибейран-Прету	BR	Ribeirão Preto
+107094	Рыбник	PL	Rybnik
+193342	Ростов Великий	RU	Rostov Veliky
+108679	Руда-Слёнская	PL	Ruda Śląska
+33561	Розуэлл	US	Roswell	Нью-Мексико
+27168	Раннерс	DK	Randers
+495365	Ранчо-Кукамонга	US	Rancho Cucamonga
+180379	Резекне	LV	Rēzekne
+191889	Раквере	EE	Rakvere
+373101	Жичжао	CN	Rizhao
+491340	Розвилл	US	Roseville	Калифорния
+6832	Равенсбург	DE	Ravensburg
+221734	Насон	KP	Rason
+478675	Риобамба	EC	Riobamba
+223718	Редмонд	US	Redmond	штат Вашингтон
+501796	Роанок	US	Roanoke
+502141	Ришикеш	IN	Rishikesh
+40340	Расин	US	Racine
+213325	Рапид-Сити	US	Rapid City
+738303	Рейноса	MX	Reynosa
+237896	Рединг	US	Reading	Пенсильвания
+327022	Роквилл	US	Rockville
+192758	Рымнику-Вылча	RO	Râmnicu Vâlcea
+4031	Рюссельсхайм	DE	Rüsselsheim am Main
+193380	Рубцовск	RU	Rubtsovsk
+44242	Рио-Гальегос	AR	Río Gallegos
+208948	Роторуа	NZ	Rotorua
+636188	Рей	IR	Ray
+179431	Род-Таун	GB	Road Town
+6874	Раштатт	DE	Rastatt
+826566	Риоача	CO	Riohacha
+75634	Решица	RO	Reșița
+994514	Рангпур	BD	Rangpur
+3890	Райне	DE	Rheine
+243699	Рашид	EG	Rosetta
+3791	Ратинген	DE	Ratingen
+37013	Раума	FI	Rauma
+163643	Раменское	RU	Ramenskoye
+23025	Ред-Дир	CA	Red Deer
+505549	Редвуд-Сити	US	Redwood City
+495377	Ричмонд	US	Richmond	Калифорния
+153494	Ротенбург-об-дер-Таубер	DE	Rothenburg ob der Tauber
+9783	Рурмонд	NL	Roermond
+495361	Реддинг	US	Redding	Калифорния
+236837	Ричмонд	CA	Richmond
+193293	Реутов	RU	Reutov
+2037471	Rafah Camp
+1639492	Раджамандри	IN	Rajahmundry
+33555	Рио-Ранчо	US	Rio Rancho
+289661	Риалто	US	Rialto
+128375	Ричардсон	US	Richardson
+128334	Раунд-Рок	US	Round Rock
+1453180	Рохтак	IN	Rohtak
+217039	Ротерем	GB	Rotherham
+6903267	Розендал	NL	Roosendaal	Северный Брабант
+211037	Руселаре	BE	Roeselare
+652376	Ратлам	IN	Ratlam
+646498	Ривера	UY	Rivera
+5316	Ровинь	HR	Rovinj
+82960	Ротвайль	DE	Rottweil
+679952	Рентон	US	Renton
+191465	Ржев	RU	Rzhev
+200908	Ретимнон	GR	Rethymno
+44208	Росон	AR	Rawson
+840678	Редондо-Бич	US	Redondo Beach
+2126436	Рас-эль-Хайма	AE	Ras al-Khaimah
+951051	Рамсар	IR	Ramsar
+8775	Риза	DE	Riesa
+1012706	Руркла	IN	Rourkela
+507517	Рочестер	GB	Rochester
+326453	Резе	FR	Rezé
+53952	Россано	IT	Rossano
+490457	Рендсбург	DE	Rendsburg
+863683	Раджгир	IN	Rajgir
+193328	Рославль	RU	Roslavl
+27541	Ружомберок	SK	Ružomberok
+2361176	Ар-Русайфа	JO	Russeifa
+506745	Рейсвейк	NL	Rijswijk
+753830	Редлендс	US	Redlands
+158796	Радомско	PL	Radomsko
+693638	Ричленд	US	Richland	штат Вашингтон
+182049	Рюстенбург	ZA	Rustenburg
+585176	Розуэлл	US	Roswell	Джорджия
+8762	Радебойль	DE	Radebeul
+983451	Рио-Куарто	AR	Río Cuarto
+220668	Рокебрюн — Кап-Мартен	FR	Roquebrune-Cap-Martin
+79497	Роджерс	US	Rogers	Арканзас
+989297	Рахимъяр-Хан	PK	Rahim Yar Khan
+490025	Ратцебург	DE	Ratzeburg
+737689	Рибейран-дас-Невис	BR	Ribeirão das Neves
+378071	Рок-Спрингс	US	Rock Springs
+189650	Разград	BG	Razgrad
+54154	Ревир	US	Revere
+623765	Рагби	GB	Rugby
+818311	Рексберг	US	Rexburg
+193333	Россошь	RU	Rossosh
+1570801	Раваби		Rawabi
+474605	Рочдейл	GB	Rochdale
+486548	Ремаген	DE	Remagen
+222220	Риддеркерк	NL	Ridderkerk
+993444	Рочестер-Хилс	US	Rochester Hills
+1435144	Рамешварам	IN	Rameswaram
+6580	Ром	US	Rome	Джорджия
+984599	Роклин	US	Rocklin
+983714	Рондонополис	BR	Rondonópolis
+1771398	Риффа	BH	Riffa
+36093	Ратьзя	VN	Rạch Giá
+6896	Реда-Виденбрюк	DE	Rheda-Wiedenbrück
+606162	Рокгемптон	AU	Rockhampton
+577878	Рок-Айленд	US	Rock Island
+910851	Розмид	US	Rosemead
+2655682	Рейне		Reineh
+216363	Рыбница		Rîbnița
+517107	Рудольштадт	DE	Rudolstadt
+846170	Розберг	US	Roseburg
+161994	Ромны	UA	Romny
+525649	Рош-Пина		Rosh Pinna
+922375	Рубежное	UA	Rubizhne
+548664	Ричмонд	US	Richmond	Индиана
+146510	Рахов	UA	Rakhiv
+986928	Ранчо-Кордова	US	Rancho Cordova
+525425	Ратенов	DE	Rathenow
+506446	Ранчо-Мираж	US	Rancho Mirage
+7078	Роттенбург-на-Неккаре	DE	Rottenburg am Neckar
+960774	Рок-Хилл	US	Rock Hill
+661529	Рипон	GB	Ripon
+16113	Радольфцелль	DE	Radolfzell am Bodensee
+869571	Риу-Гранди	BR	Rio Grande
+16086	Райнберг	DE	Rheinberg
+158876	Райниккендорф	DE	Reinickendorf
+1336	Римуски	CA	Rimouski
+180226	Ранчо Палос Вердес	US	Rancho Palos Verdes
+529165	Ройал-Ок	US	Royal Oak
+135485	Рехасим		Rekhasim
+429864	Рийхимяки	FI	Riihimäki
+6586	Ром	US	Rome	Нью-Йорк
+662291	Рунду	NA	Rundu
+865716	Реддитч	GB	Redditch
+193277	Ревда	RU	Revda	Свердловская область
+736439	Рамсгит	GB	Ramsgate
+713357	Жуйань	CN	Rui'an
+383014	Рокуолл	US	Rockwall
+546468	Ред-Блафф	US	Red Bluff
+52998	Ричмонд-Хилл	CA	Richmond Hill
+215971	Рапла	EE	Rapla
+7053	Родгау	DE	Rodgau
+193371	Ртищево	RU	Rtishchevo
+942064	Риу-Верди	BR	Rio Verde
+1207131	Жучжоу	CN	Ruzhou
+504019	Рот	DE	Roth
+193403	Рузаевка	RU	Ruzayevka
+913390	Резенди	BR	Resende
+505967	Ридлинген	DE	Riedlingen
+757390	Ричмонд	US	Richmond	Кентукки
+985344	Ранчо-Санта-Маргарита	US	Rancho Santa Margarita
+2915661	Раме		Rameh
+1780338	Рамагундам	IN	Ramagundam
+955386	Ролла	US	Rolla	Миссури
+985354	Рочестер	US	Rochester	Нью-Гэмпшир
+12547	Райнбах	DE	Rheinbach
+5262	Риен	CH	Riehen
+575804	Рафсанджан	IR	Rafsanjan
+983979	Розвилл	US	Roseville	Миннесота
+2209	Рохас	PH	Roxas City
+73532	Рупольдинг	DE	Ruhpolding
+498571	Ринтельн	DE	Rinteln
+372075	Райсио	FI	Raisio
+246145	Рухенгери	RW	Ruhengeri
+1008853	Рудный	KZ	Rudny
+1012631	Ровеньки	UA	Rovenky
+1021026	Роки-Маунт	US	Rocky Mount
+622592	Раахе	FI	Raahe
+291277	Риу-Клару	BR	Rio Claro
+862704	Риджкрест	US	Ridgecrest
+986835	Ронерт-Парк	US	Rohnert Park
+261988	Раджпур-Сонарпур	IN	Rajpur Sonarpur
+25893	Ратленд	US	Rutland
+665489	Ройал-Танбридж-Уэлс	GB	Royal Tunbridge Wells
+318686	Радвилишкис	LT	Radviliškis
+79424	Расселвилл	US	Russellville	Арканзас
+569688	Рёдермарк	DE	Rödermark
+909612	Речица	BY	Rechytsa	Гомельская область
+516405	Райнбек	DE	Reinbek
+752348	Виктория	MT	Rabat
+933165	Реконкиста	AR	Reconquista
+1375280	Рестон	US	Reston
+498560	Ротенбург	DE	Rotenburg an der Wümme	Нижняя Саксония
+988916	Ричфилд	US	Richfield	Миннесота
+322361	Рибе	DK	Ribe
+81729	Радеберг	DE	Radeberg
+986100	Риддер	KZ	Ridder
+2615322	Рамат-Ишай		Ramat Yishai
+16077	Райнфельден	DE	Rheinfelden
+892431	Ridgeland	US
+193425	Рыльск	RU	Rylsk
+431347	Рэдэуци	RO	Rădăuți
+844138	Рюгасаки	JP	Ryūgasaki-shi
+1650600	Редмонд	US	Redmond	Орегон
+714628	Румои	JP	Rumoi
+129965	Ривертон	US	Riverton	Юта
+268219	Ронсе	BE	Ronse
+69729	Рапперсвиль-Йона	CH	Rapperswil-Jona
+193396	Руза	RU	Ruza
+927935	Рибейран-Пирис	BR	Ribeirão Pires
+984609	Reedley	US
+1007924	Рейнолдсберг	US	Reynoldsburg
+1019424	Рюфиск	SN	Rufisque
+890311	Рени	UA	Reni
+139427	Репантиньи	CA	Repentigny
+1979566	Рокледж	US	Rockledge
+628118	Рюдесхайм-на-Рейне	DE	Rüdesheim am Rhein
+1693963	Рокишкис	LT	Rokiškis
+1787668	Риу-даз-Острас	BR	Rio das Ostras
+2304045	Райгандж	IN	Raiganj
+225621	Ритберг	DE	Rietberg
+2333417	Рудрапур	IN	Rudrapur
+54191	Рандолф	US	Randolph
+245376	Рёсрат	DE	Rösrath
+193269	Рассказово	RU	Rasskazovo
+976950	Роулетт	US	Rowlett
+862727	Ред-Уинг	US	Red Wing
+861580	Росо	MR	Rosso
+184562	Радужный	RU	Raduzhny	Тюменская область
+945375	Рейханлы	TR	Reyhanlı
+985465	Раковник	CZ	Rakovník
+1986505	Розмаунт	US	Rosemount
+520595	Райнштеттен	DE	Rheinstetten
+1011120	Ривербанк	US	Riverbank
+829812	Римавска-Собота	SK	Rimavská Sobota
+1207486	Розвилл	US	Roseville	Мичиган
+823785	Роннебю	SE	Ronneby
+130167	Рой	US	Roy
+572701	Рёденталь	DE	Rödental
+11114	Рютен	DE	Rüthen
+174185	Ряжск	RU	Ryazhsk
+46849	Райхенбах-им-Фогтланд	DE	Reichenbach im Vogtland
+994772	Ривира-Бич	US	Riviera Beach
+1355911	Жуйли	CN	Ruili
+182979	Раден	DE	Rahden
+986098	Рипон	US	Ripon	Калифорния
+61668	Ремзек-на-Неккаре	DE	Remseck am Neckar
+550676	Реннинген	DE	Renningen
+193288	Реж	RU	Rezh
+494627	Рула	DE	Ruhla
+11039	Радеформвальд	DE	Radevormwald
+270463	Рикудзентаката	JP	Rikuzentakata
+49659	Руггелль	LI	Ruggell
+936933	Реда	PL	Reda, Poland
+2273536	Rifle	US
+871383	Ранквайль	AT	Rankweil
+1992875	Рамси	US	Ramsey
+267888	Рожнява	SK	Rožňava
+569656	Ридштадт	DE	Riedstadt
+2915530	Рош-ха-Никра		Rosh HaNikra
+1017387	Роча	UY	Rocha
+955468	Рогачёв	BY	Rahachow
+690062	Рённе	DK	Rønne
+218768	Рабаул	PG	Rabaul
+2271328	Растон	US	Ruston
+184617	Райчихинск	RU	Raychikhinsk
+857310	Ритто	JP	Rittō-shi
+959906	Рейтаун	US	Raytown
+243474	Рес	DE	Rees
+193363	Рошаль	RU	Roshal
+558631	Ротенбург-ан-дер-Фульда	DE	Rotenburg an der Fulda
+79929	Расселвилл	US	Russellville	Алабама
+69745	Ренан	CH	Renens
+603240	Ривертон	US	Riverton	Вайоминг
+193318	Родники	RU	Rodniki	Ивановская область
+22867	Рамштайн-Мизенбах	DE	Ramstein-Miesenbach
+637444	Розенберг	US	Rosenberg
+1015123	Районг	TH	Rayong
+273702	Рокруа	FR	Rocroi
+2341875	Рупар	IN	Rupnagar
+790338	Рышнов	RO	Râșnov
+483319	Ричфилд	US	Richfield	Юта
+1924299	Роджерс	US	Rogers	Миннесота
+506775	Рожае	ME	Rožaje	Рожае
+571959	Рибниц-Дамгартен	DE	Ribnitz-Damgarten
+737634	Раздельная	UA	Rozdilna
+161827	Ресен	MK	Resen
+555643	Ронненберг	DE	Ronnenberg
+2385234	Royal Palm Beach	US
+991318	Радовиш	MK	Radoviš
+2166182	Рудепурт	ZA	Roodepoort
+1003654	Radcliff	US
+961272	Ричмонд	US	Richmond	Техас
+958137	Роулинс	US	Rawlins
+325244	Рыпин	PL	Rypin
+617624	Рымнику-Сэрат	RO	Râmnicu Sărat
+1003082	Ровей	US	Rahway
+941357	Риберальта	BO	Riberalta
+428366	Риверсайд	US	Riverside	Огайо
+184537	Радужный	RU	Raduzhny	Владимирская область
+967688	Ребате-Керим	IR	Robat Karim
+200581	Реде	DE	Rhede
+1379757	Рай	US	Rye
+982338	Рокпорт	US	Rockport	Техас
+149059	Рава-Мазовецка	PL	Rawa Mazowiecka
+985257	Рио-Виста	US	Rio Vista
+122753	Райнхайм	DE	Reinheim
+990990	Ратон	US	Raton
+1677925	Риджвуд	US	Ridgewood
+1949395	Раджаури	IN	Rajauri
+273949	Родинг	DE	Roding
+981868	Рио-Гранде-Сити	US	Rio Grande City
+489059	Реген	DE	Regen
+1023330	Рас-эль-Айн	SY	Ras al-Ayn
+156821	Рогатин	UA	Rohatyn
+1828539	Ривервью	US	Riverview
+49814	Рехау	DE	Rehau
+582006	Rolling Meadows	US
+653289	Рудольфсхайм-Фюнфхаус	AT	Rudolfsheim-Fünfhaus
+2560260	Rumat al-Heib
+71180	Рохлиц	DE	Rochlitz
+888697	Рамхормоз	IR	Ramhormoz
+95138	Ро	IT	Ro
+633371	Расеборг	FI	Raseborg
+1009316	Ранкорн	GB	Runcorn
+491641	Регенштауф	DE	Regenstauf
+193388	Рудня	RU	Rudnya	Смоленская область
+586070	Радфорд	US	Radford
+658562	Расейняй	LT	Raseiniai
+953528	Роллинг-Хилс-Эстейтс	US	Rolling Hills Estates
+141804	Руэн-Норанда	CA	Rouyn-Noranda
+267220	Репаблик	US	Republic
+68227	Рихтерсвиль	CH	Richterswil
+989843	Равенна	US	Ravenna
+1004761	Роки-Ривер	US	Rocky River
+59758	Rosario	PH
+1544846	Ромьюлус	US	Romulus
+753930	Риджфилд	US	Ridgefield	Коннектикут
+193419	Рыбное	RU	Rybnoye
+503737	Райн	DE	Rain
+983866	Радзынь-Подляский	PL	Radzyń Podlaski
+521204	Рётенбах-ан-дер-Пегниц	DE	Röthenbach an der Pegnitz
+2916856	Рейхания		Rehaniya
+79710	Rainbow City	US
+65125	Романсхорн	CH	Romanshorn
+487513	Ройтте	AT	Reutte
+521661	Росталь	DE	Roßtal
+64205	Регенсдорф	CH	Regensdorf
+68250	Роршах	CH	Rorschach
+7282406	Rafat, Salfit
+2028322	Роанок-Рапидс	US	Roanoke Rapids
+948281	Рыдултовы	PL	Rydułtowy
+1012403	Ромеовилл	US	Romeoville
+497764	Рошфор	BE	Rochefort
+504255	Роттах-Эгерн	DE	Rottach-Egern
+148896	Рожище	UA	Rozhyshche
+2045704	Роббинсдейл	US	Robbinsdale
+52898	Равич	PL	Rawicz
+269015	Ридсвилл	US	Reidsville
+7292912	Rangpur Sadar Upazila	BD
+2076464	Рамос-Мехия	AR	Ramos Mejía
+2903530	Ras Karkar
+955130	Реймор	US	Raymore
+2002296	Ретиро	ES	Retiro
+985276	Руперт	US	Rupert
+1991004	Расселвилл	US	Russellville	Кентукки
+539386	Райнау	DE	Rheinau
+2078053	Рокленд	US	Rockland	Мэн
+1018266	Рочестер	US	Rochester	Мичиган
+745981	Ревивим		Revivim
+3260888	Ривердейл	US	Riverdale	Джорджия
+69747	Райнах	CH	Reinach
+1516471	Ратдрам	US	Rathdrum
+847213	Ревуца	SK	Revúca
+2349951	Раячоти	IN	Rayachoti
+537268	Райнсберг	DE	Rheinsberg
+1848450	Reading	US
+2233322	Riverview	US
+2916585	Rishpon
+991186	Рочестер	US	Rochester	Индиана
+979250	Реймондвилл	US	Raymondville
+2049990	Round Lake Beach	US
+581910	Ричмонд-Хилл	US	Richmond Hill
+541873	Ребург-Локкум	DE	Rehburg-Loccum
+149163	Радомышль	UA	Radomyshl
+2916818	Рамот-Менаше		Ramot Menashe
+1008696	Рожнов-под-Радгоштем	CZ	Rožnov pod Radhoštěm
+1928388	Рамона	US	Ramona
+635806	Рункель	DE	Runkel
+538643	Рутесхайм	DE	Rutesheim
+755701	Рацкеве	HU	Ráckeve
+1023393	Реталулеу	GT	Retalhuleu
+3349044	Rony	BD
+986189	Ред-Ок	US	Red Oak
+7215298	Раозан	BD	Raozan Upazila
+142024	Ривьер-дю-Лу	CA	Rivière-du-Loup
+732538	Ramot HaShavim
+8770	Радебург	DE	Radeburg
+521160	Римпар	DE	Rimpar
+386988	Ржичани	CZ	Říčany
+936767	Раковица	RS	Rakovica City Municipality
+986072	Рокицани	CZ	Rokycany
+69752	Рюти	CH	Rüti
+157462	Райхенбах	DE	Reichenbach
+2547954	Румана		Rumana
+2020203	Рил	GB	Rhyl
+2508487	Розелла	US	Roselle
+1924130	Редвуд-Фолс	US	Redwood Falls
+71148	Росвайн	DE	Roßwein
+1000091	Рихнов-над-Кнежноу	CZ	Rychnov nad Kněžnou
+904046	Радехов	UA	Radekhiv
+2534964	Редфорд	US	Redford
+2318684	Рединг	US	Reading	Массачусетс
+1647776	Раззаков	KG	Razzakov
+575294	Рошелл	US	Rochelle
+1254405	Ramat HaShofet
+79264	Робертсдейл	US	Robertsdale
+1251747	Роуленд Хайтс	US	Rowland Heights
+260950	Радштадт	AT	Radstadt
+1399102	Reshafim
+961954	Richmond Heights	US		Огайо
+63855	Роуднице-над-Лабем	CZ	Roudnice nad Labem
+2633533	Рамапо	US	Ramapo
+2296366	Рандбург	ZA	Randburg
+244864	Ростренен	FR	Rostrenen
+536247	Родальбен	DE	Rodalben
+1001416	Розо	US	Roseau
+970506	Раск	US	Rusk
+1020753	Росарито	MX	Rosarito
+932073	Рамат-ха-Ковеш		Ramat HaKovesh
+371281	Робинсон	US	Robinson
+584055	Радзёнкув	PL	Radzionków
+630478	Риксансар	BE	Rixensart
+4400172	Рупгандж	BD	Rupganj Upazila
+1002641	Райнлендер	US	Rhinelander
+1516448	Ригби	US	Rigby
+140180	Рец	AT	Retz
+652338	Ричмонд-Уэст	US	Richmond West
+1202986	Рифу	JP	Rifu
+4388915	Райгандж	BD	Raiganj Upazila
+700050	Рехобот	NA	Rehoboth
+623474	Раунхайм	DE	Raunheim
+1380769	Ренсселер	US	Rensselaer	Нью-Йорк
+10039	Ренсвауде	NL	Renswoude
+157095	Ротенбург	DE	Rothenburg	Саксония
+1816866	Раджпипла	IN	Rajpipla
+1005356	Рабка-Здруй	PL	Rabka-Zdrój
+924678	Радлин	PL	Radlin
+174649	Ромблон	PH	Romblon
+10776	Рёта	DE	Rötha
+22955	Роккенхаузен	DE	Rockenhausen
+79278	Roanoke	US		Алабама
+15911	Равне-на-Корошкем	SI	Ravne na Koroškem
+1020069	Радивилов	UA	Radyvyliv
+2674767	Рашвилл	US	Rushville
+2667322	Рамат-Йоханан		Ramat Yohanan
+47456	Ронаго	IT	Ronago
+2111226	Redan	US
+1931592	Расселл	US	Russell
+4389168	Райпура	BD	Raipura Upazila
+625828	Richland	US
+1569304	Ривер-Фолс	US	River Falls
+46900	Родевиш	DE	Rodewisch
+1007425	Рогожина	AL	Rrogozhinë
+2483900	Реаси	IN	Reasi
+405742	Радомир	BG	Radomir
+975173	Royse City	US
+111689	Roxas	PH		Палаван
+2117331	Рэйлей	GB	Rayleigh
+1010210	Редрат	GB	Redruth
+3240333	Ренсселер	US	Rensselaer	Индиана
+42024	Rosales	PH
+621237	Росбах-фор-дер-Хёэ	DE	Rosbach vor der Höhe
+3348367	Ramu Upazila	BD
+1800776	Родригес-Алвес	BR	Rodrigues Alves
+2375809	Раскин	US	Ruskin
+2471226	Рафаэль-Кастильо	AR	Rafael Castillo
+755604	Рандалстаун	US	Randallstown
+981477	Robinson	US
+1924440	Рипли	US	Ripley	Миссисипи
+7292932	Rangunia Upazila	BD
+506282	Рёц	DE	Rötz
+18737	Решени	AL	Rrëshen
+253472	Рамзау	DE	Ramsau bei Berchtesgaden
+765391	Rossford	US
+7215036	Раджбари-Садар	BD	Rajbari Sadar Upazila
+565492	Роденберг	DE	Rodenberg
+60556	Рауенберг	DE	Rauenberg
+535758	Рёмхильд	DE	Römhild
+997343	Рава-Русская	UA	Rava-Ruska
+1193749	Рэдкар	GB	Redcar
+303923	Русторф-ан-дер-Ротт	DE	Ruhstorf an der Rott
+955399	Ричмонд	US	Richmond	Миссури
+3285866	Ридспорт	US	Reedsport
+93022	Рома	US	Roma
+1018418	Рейгейт	GB	Reigate
+961808	Роквилл-Сентер	US	Rockville Centre
+111677	Rizal	PH		Палаван
+2267331	Роздейл	US	Rosedale	Калифорния
+1489677	Rancho San Diego	US
+58462	Рас-Лануф	LY	Ras Lanuf
+1000495	Рева	IN	Rewa
+2352184	Раягада	IN	Rayagada
+1017738	Ройет	TH	Roi Et
+129941	Riverdale	US
+246139	Рвамагана	RW	Rwamagana
+2005156	Rosamond	US
+539463	Райнфельд	DE	Reinfeld
+529488	Райсбах	DE	Reisbach
+2453443	Rishra	IN
+534613	Ренхен	DE	Renchen
+578614	Rock Falls	US
+1505990	Риджфилд	US	Ridgefield	штат Вашингтон
+7215363	Раджнагар	BD	Rajnagar Upazila
+2272529	Ред-Банк	US	Red Bank
+1005678	Rittman	US
+2049746	River Rouge	US
+572601	Руланд	DE	Ruhland
+2666736	Round Lake	US
+969223	Roanoke	US		Техас
+336375	Ропчице	PL	Ropczyce
+3110231	Румонге	BI	Rumonge
+1890612	Роксборо	US	Roxboro
+489285	Райхертсхофен	DE	Reichertshofen
+700132	Радентайн	AT	Radenthein
+1963086	Рио-Браво	MX	Río Bravo
+2500974	Ричмонд	GB	Richmond	Англия
+967881	Richmond Heights	US		Миссури
+1025333	Рипон	US	Ripon	Висконсин
+2029773	Рокингем	US	Rockingham
+66604	Риш	CH	Risch
+1929828	Рипли	US	Ripley	Теннесси
+149103	Румбурк	CZ	Rumburk
+505809	Редвиц-ан-дер-Родах	DE	Redwitz an der Rodach
+1570007	Райс-Лейк	US	Rice Lake
+113639	Рандерзаккер	DE	Randersacker
+3347458	Раджархат	BD	Rajarhat Upazila
+1025637	Rantoul	US
+973717	Rosemont	US
+979142	Red Oak	US
+71731	Ржищев	UA	Rzhyshchiv
+2614210	Ринатия		Rinatya
+653358	Рейн	US	Rayne
+3348378	Rowmari Upazila	BD
+55570	Rizal	PH		Нуэва-Эсиха
+3347821	Ранинагар	BD	Raninagar Upazila
+13279	Раб	HR	Rab
+2299339	Ривер-Форест	US	River Forest
+615693	Ренфру	GB	Renfrew
+959349	Ред-Лодж	US	Red Lodge
+627167	Rosario	PH		Карага
+1013930	Рамос-Ариспе	MX	Ramos Arizpe
+208924	Ragay	PH
+1770518	Риверхед	US	Riverhead
+107598	Roxas	PH		Восточный Миндоро
+2592299	Роленд-Парк	US	Roeland Park
+656442	Риджфилд-Парк	US	Ridgefield Park
+766923	Рекрео	AR	Recreo	Катамарка
+2359096	Раменки	RU	Ramenki District
+50152	Рамон	PH	Ramon
+929605	Разлог	BG	Razlog
+168420	Рагби	US	Rugby
+2890435	Регба		Regba
+2396741	Rincon	US
+18746	Росковеци	AL	Roskovec
+909333	Раец	SK	Rajec
+300511	Рево	IT	Revò
+2148211	Richton Park	US
+7293075	Ranisankail Upazila	BD
+104026	Real	PH
+2544177	Рио-Делл	US	Rio Dell
+2380585	Руидозо	US	Ruidoso
+959304	Ролстон	US	Ralston
+79346	Rainsville	US
+9611	Rickmansworth	GB
+764806	Ровинари	RO	Rovinari
+1573527	Robstown	US
+2463109	Раджбирадж	NP	Rajbiraj
+212759	Rajah Buayan	PH
+1404020	Рас-Гариб	EG	Ras Gharib
+7289493	Ramganj Upazila	BD
+2287588	Рутерглен	GB	Rutherglen
+2154437	Rio Linda	US
+493362	Rapu-Rapu	PH
+990888	Рок-Рапидс	US	Rock Rapids
+2079395	Рокпорт	US	Rockport	Массачусетс
+552481	Рансбах-Баумбах	DE	Ransbach-Baumbach
+40486	Rosario	PH		Ла-Унион
+628635	Райхельсхайм	DE	Reichelsheim
+1248027	Рангамати	BD	Rangamati
+507487	Ринек	DE	Rieneck
+1487593	Рампур	IN	Rampur
+1922257	Ратнагири	IN	Ratnagiri
+552513	Рафенштайн	DE	Ravenstein
+129946	Roosevelt	US
+2248599	Reşadiye	TR
+139639	Роско	US	Roscoe
+1019633	Rat Burana	TH
+50154	Roxas	PH		Исабела
+336217	Радымно	PL	Radymno
+783421	River Grove	US
+776556	Райд	GB	Ryde
+146373	Розенфельд	DE	Rosenfeld
+7289513	Ramgati Upazila	BD
+609246	Радзымин	PL	Radzymin
+506515	Рёттинген	DE	Röttingen
+2747056	Росс	US	Ross	Калифорния
+999170	Ratchathewi	TH
+969867	Richland Hills	US
+975650	Рефухио	US	Refugio
+280304	Регау	AT	Regau
+13059607	Raipur Upazila	BD
+112733	Рулвилл	US	Ruleville
+1925666	Рокуэлл-Сити	US	Rockwell City
+2483836	Репалле	IN	Repalle
+720932	Renigunta	IN
+754812	Redland	US		Мэриленд
+2720335	Ринкон-де-Ромос	MX	Rincón de Romos
+2120473	Рампурхат	IN	Rampurhat
+1483558	Ряпина	EE	Räpina
+668078	Рум	AT	Rum
+2355927	Раджмахал	IN	Rajmahal
+987193	Рогозьно	PL	Rogoźno
+1512748	Рицвилл	US	Ritzville
+3423888	Раджойр	BD	Rajoir Upazila
+3346602	Rupsa Upazila	BD
+955369	Раундап	US	Roundup
+177080	River Oaks	US
+958507	Роллинг-Хиллз	US	Rolling Hills
+1006165	Рио-Бранко	UY	Río Branco
+167953	Раковски	BG	Rakovski
+132578	Roxas	PH		Полуостров Замбоанга
+648142	Rosedale	US
+765726	Рудсер	IR	Rudsar
+131954	Roseller Lim	PH
+1779125	Рэймонд	US	Raymond
+1018116	Руйиги	BI	Ruyigi
+1009324	Ричмонд	GB	Richmond	Норт-Йоркшир
+1921486	Райзинг-Сан	US	Rising Sun
+1569965	Ричленд-Сентер	US	Richland Center
+325555	Рекаш	RO	Recaș
+2127223	Рафина	GR	Rafina
+754985	Rossville	US
+772856	Роллинг-Форк	US	Rolling Fork
+255291	Ramersdorf-Perlach	DE
+2094336	Rodeo	US
+2291654	Ремедиос-де-Эскалада	AR	Remedios de Escalada
+1025213	Росице	CZ	Rosice
+755824	Rockville	US
+107499	Rizal	PH		Западный Миндоро
+3347680	Rampal Upazila	BD
+1649551	Rossmoor	US		Калифорния
+979056	Rockwood	US
+250276	Риштан	UZ	Rishton
+3240362	Рокпорт	US	Rockport	Индиана
+754948	Ривердейл-Парк	US	Riverdale Park
+3296677	Рожае	ME	Rožaje Municipality
+1590880	Rockford	US
+1987237	Рашден	GB	Rushden
+1207138	Ратбури	TH	Ratchaburi
+1069835	Рабва	PK	Rabwah
+2065882	Роздейл	US	Rosedale	Миссисипи
+2166239	Rotterdam	US
+990994	Ред-Лейк-Фолс	US	Red Lake Falls
+1858363	Richmond	US		Мичиган
+246069	Рутана	BI	Rutana
+2379971	Райслип	GB	Ruislip
+2131826	Рас-Лаффан	QA	Ras Laffan Industrial City
+1922254	Райгарх	IN	Raigarh
+2281181	Резина	MD	Rezina
+22068	Рюссанж	FR	Russange
+1963165	Рязанский район	RU	Ryazansky District
+1013633	Ритин	GB	Ruthin
+862341	Рамшир	IR	Ramshir
+316289	Ronda	PH
+2462183	Riverside	US		Иллинойс
+2418408	Raynham	US
+2536847	Рокленд	US	Rockland	Массачусетс
+2177941	Ручуру	CD	Rutshuru
+1013850	Рымаров	CZ	Rýmařov
+1898688	Рио-дель-Мар	US	Rio del Mar
+1756968	Розтоки	CZ	Roztoky
+3347620	Rajapur Upazila	BD
+2668893	Ривердейл	US	Riverdale	Иллинойс
+1161240	Rumegies	FR
+132301	Ramon Magsaysay	PH
+372592	Розендал	NL	Rozendaal	Гелдерланд
+2018185	Реддинг	US	Redding	Коннектикут
+994351	Рио-Терсеро	AR	Río Tercero
+675678	Роттенманн	AT	Rottenmann
+755255	Reisterstown	US
+1570118	Reedsburg	US
+376329	Росайт	GB	Rosyth
+2457100	Рафах	EG	Rafah
+3459768	Ronkonkoma	US
+970214	Rendon	US
+888682	Дехбарез	IR	Rudan
+1918091	Ривьер-Пилот	FR	Rivière-Pilote
+1925390	Рио-Верде	MX	Rioverde
+1002638	Рубио	VE	Rubio
+1185989	Ranau	MY
+2057705	Росс-он-Уай	GB	Ross-on-Wye
+504659	Рентвайнсдорф	DE	Rentweinsdorf
+1922307	Рыки	PL	Ryki
+889039	Ревансер	IR	Ravansar
+936514	Рипли	GB	Ripley
+2998238	Раджанпур	PK	Rajanpur
+1184773	Росс	US	Ross Township	Пенсильвания
+2303125	Rehoboth	US
+1023298	Рефахие	TR	Refahiye
+7292613	Rangamati Sadar Upazila	BD
+627638	Remedios T. Romualdez	PH
+50153	Reina Mercedes	PH
+56465	Ramos	PH
+981773	Рокдейл	US	Rockdale
+258223	Рудки	UA	Rudky
+701011	Рагун-Йесниц	DE	Raguhn-Jeßnitz
+324875	Радзеюв	PL	Radziejów
+2366666	Ростокино	RU	Rostokino District
+2630688	Ресваншар	IR	Rezvanshahr
+604194	Радовлица	SI	Radovljica
+407383	Раднево	BG	Radnevo
+1926981	Рочфорд	GB	Rochford
+2271446	Red Hill	US
+1949364	Ревари	IN	Rewari
+973688	Roxborough Park	US
+1851095	Редхилл	GB	Redhill
+2195778	Рафаэль-Кальсада	AR	Rafael Calzada
+3451834	Рузвельт	US	Roosevelt
+14230710	Рангсит	TH	Rangsit
+749372	Рурренабаке	BO	Rurrenabaque
+766927	Рудбар	IR	Rudbar
+2339403	Роктон	US	Rockton
+33687	Рохри	PK	Rohri
+1028027	Рудник-над-Санем	PL	Rudnik nad Sanem
+2323417	Raymond	US
+1829813	Redlands	US
+957421	Rutland	US
+19804	Ройстон	GB	Royston
+1019215	Rio Rico	US
+990823	Жепин	PL	Rzepin
+2421971	Ричмонд-Хайтс	US	Richmond Heights
+11102384	Раджампет	IN	Rajampet
+643726	Ролла	US	Rolla	Северная Дакота
+97291034	Rafha	SA
+49333	Rizal	PH		Кагаян
+1022745	Ротонда-Уэст	US	Rotonda West
+16899141	Rangabali Upazila	BD
+1084964	River Vale	US
+2282491	Rockcreek	US
+753965	Rosaryville	US
+75928	Rizal	PH
+665001	Роял-Вуттон-Бассет	GB	Royal Wootton Bassett
+570254	Жуйфан	TW	Ruifang District
+275642	Рознов	RO	Roznov
+2025227	Rolesville	US
+1375023	Rose Hill	US
+1816620	Руджли	GB	Rugeley
+1018854	Рихвальд	CZ	Rychvald
+2572498	Rocky Hill	US
+2490142	Rancho Calaveras	US
+708437	Жэньдэ	TW	Rende District
+1615333	Рейнсбург	NL	Rijnsburg
+1234718	Ромси	GB	Romsey
+35884	Rizal	PH		Кордильерский административный регион
+1208462	Ричмонд	NZ	Richmond
+1975525	Реттвик	SE	Rättvik
+1009081	Райка	HU	Rajka
+56126	Рио-Буэно	CL	Río Bueno
+1022131	Рышканы		Rîșcani
+150106	Рамси	IM	Ramsey
+708657	Жэньу	TW	Renwu District
+721277	Рамачандрапурам	IN	Ramachandrapuram
+2001490	Росмален	NL	Rosmalen
+1012440	Ранонг	TH	Ranong
+2132130	River Ridge	US		Луизиана
+2154341	Raceland	US
+1818241	Роусинов	CZ	Rousínov
+1893229	Ревелсток	CA	Revelstoke
+2571152	Rowley Regis	GB
+2313069	Rancho Murieta	US
+2731777	Рамбан-Техсил	IN	Ramban
+733155	Ораховац		Rahovec
+132583	Rizal	PH		Полуостров Замбоанга
+1358642	Рандзан	JP	Ranzan
+980999	Round Lake Park	US
+1019529	Розенбург	NL	Rozenburg
+1206630	Рокунохе	JP	Rokunohe
+3344069	Rioja	PE
+584001	Редклифф	ZW	Redcliff
+1373601	Ричлендс	US	Richlands
+2579166	Raleigh Hills	US
+2302509	Роули	US	Rowley
+1087560	Рюо	JP	Ryūō-chō
+3321405	Ренала-Кхерд	PK	Renala Khurd
+1022757	Red Hook	US
+1505161	Rochester	US		штат Вашингтон
+141954	Роберваль	CA	Roberval
+1073908	Randolph	US
+3316248	Red Chute	US
+3459765	Rocky Point	US
+3117988	Ривадавия	AR	Rivadavia
+1972938	Рува	ZW	Ruwa
+3461788	Ridge	US
+283658	Рингстед	DK	Ringsted
+968937	Radcliffe	GB
+2151254	Richmond	US		Род-Айленд
+2428731	Ремуна	IN	Remuna
+985566	Роки-Гонзалис	BR	Roque Gonzales, Rio Grande do Sul
+405554	Ракитово	BG	Rakitovo
+1632354	Рудна	CZ	Rudná
+1248943	Рингвуд	GB	Ringwood
+1181846	Radnor Township	US		Пенсильвания
+7355272	Rockford Township	US		Иллинойс
+1385480	Ратно	UA	Ratne
+1025350	Ревда	RU	Revda, Murmansk Oblast	Мурманская область
+1754005	Ростамабад	IR	Rostamabad
+959134	Роза	RU	Roza
+1020718	Рурки	IN	Roorkee
+56124	Ромераль	CL	Romeral
+2576971	Rainham	GB
+2586312	Порт-Сент-Луси-Ривер-Парк	US	River Park
+1771945	Рудехен	IR	Rudehen
+2462685	Ретфорд	GB	Retford
+7215487	Ramna Thana	BD
+275990	Рэкари	RO	Răcari
+142196	Rosemère	CA
+1942363	Ранчетс	US	Ranchettes
+13008117	Rayadurg	IN
+2201943	Ротенстолл	GB	Rawtenstall
+1362335	Роккасё	JP	Rokkasho
+3155671	Резерв	US	Reserve
+3453021	Rye Brook	US
+2628801	Равер	IR	Ravar
+175136	Rosario	PH		Северный Самар
+2886632	Ротерхит	GB	Rotherhithe
+494359	Рейссен	NL	Rijssen
+1940377	Ридж-Вуд-Хайтс	US	Ridge Wood Heights
+836147	Rawajaya	ID
+3246396	Ратодеро	PK	Ratodero
+2506771	Раздольненское сельское поселение		Rozdolne
+2096823	Робертсон	ZA	Robertson
+170714	Рамоцва	BW	Ramotswa
+1187345	Rutherford	US
+3088462	Рослин-Хайтс	US	Roslyn Heights
+991725	Русапе	ZW	Rusape
+2048572	Red Bank	US
+1020063	Решетиловка	UA	Reshetylivka
+2229781	Ramanayyapeta	IN
+2162284	Ротвелл	GB	Rothwell	Великобритания
+12244518	Roches Noires	MA
+2072096	Reminderville	US
+2736093	Ramsbottom	GB
+3346682	Ruma Upazila	BD
+756493	Robinwood	US
+615773	Резен	IR	Razan
+1966095	Раннинг-Спрингс	US	Running Springs
+2121050	Рощино	RU	Roshchino	Ленинградская область
+614798	Riverside	US		Мэриленд
+797824	Ромитан	UZ	Romitan
+1118954	Рочестер	US	Rochester	Массачусетс
+303111	Ринге	DK	Ringe
+705385	Rockingham	AU
+708418	Жэньай	TW	Ren-ai Township
+1087147	Ramblewood	US
+10883472	Renhe Town	CN		Гуандун
+984442	Разумное	RU	Razumnoye
+2419426	Риндж	US	Rindge
+7323461	Rich Township	US
+2630596	Ramian	IR
+2726240	Rangpo	IN
+2192879	Раундс	GB	Raunds
+2166903	Roseland	US
+24236442	Rhamu	KE
+3349124	Rowangchhari Upazila	BD
+56123	Ринконада	CL	Rinconada
+2429969	Рейнхилл	GB	Rainhill
+1016286	Ратот	IE	Ratoath
+2034575	Рангиора	NZ	Rangiora
+58658337	Рампачодаварам	IN	Rampachodavaram
+3349654	Ramgarh Upazila	BD
+1708886	Rupnarayanpur	IN
+3057456	Рогемптон	GB	Roehampton
+106122	Rosario de la Frontera	AR
+1580587	Recreio dos Bandeirantes	BR
+2405988	Роден	NL	Roden
+1018495	Раевский	RU	Rayevsky
+2740297	Рамфорд	US	Rumford
+3460954	Rapid Valley	US
+2416555	Rabor	IR
+1089545	Rochelle Park	US
+794039	Ораховац		Rahovec Municipality	Призренский округ
+542678	Эр-Рустак	OM	Rustaq
+909858	Рэндвик	AU	Randwick
+65330	Robbinsville Township	US
+616452	Рослланнерхригог	GB	Rhosllanerchrugog
+2338847	Ройтон	GB	Royton
+707803	Ren-ai District	TW
+2427575	Рахимабад	IR	Rahimabad
+712950	Жуйсуй	TW	Ruisui Township
+1087257	Ramtown	US
+1023540	Росарио	UY	Rosario
+547659	Рамси	GB	Ramsey
+2354244	Рава	IQ	Rawa
+947197	Ротвелл	GB	Rothwell	Нортгемптоншир
+7335301	Rio Pequeno District	BR
+7294289	Raposo Tavares District	BR
+960119	Руфино	AR	Rufino
+2137857	Рустак	AF	Rostaq
+2154590	Репки	UA	Ripky
+2565349	Рогун	TJ	Roghun
+1740709	Рисалпур	PK	Risalpur
+47460043	Rampura	BD
+60108954	Rampur Mathura	IN
+2379655	Редкино	RU	Redkino
+58871178	Раджам	IN	Rajam
+1182034	Robinson Township	US		Пенсильвания
+3015885	Рокуэй	US	Rockaway Township
+2632394	Рауфосс	NO	Raufoss
+7314775	República District	BR
+617472	Рефтинский	RU	Reftinsky
+2651353	Ромита	MX	Romita
+7283492	Эр-Рахмания	EG	Rahmaniya
+653642	Ракитное	UA	Rokytne
+537826	Ротсчайлд	US	Rothschild
+469928	Рейнхаузен	DE	Rheinhausen
+2783970	Ranson	US
+9069512	Riverside	US		Коннектикут
+7285815	Rajasthali Upazila	BD
+1017556	Rosario de Lerma	AR
+498130	Райен	IR	Rayen
+2532991	Ривервью	CA	Riverview
+3017023	Roxbury Township	US
+3344103	Рекена	PE	Requena
+2633238	Ростемкела	IR	Rostamkola
+7285031	Rajpara Thana	BD
+2608901	Рио-Турбио	AR	Río Turbio
+1937588	Рио-Сегундо	AR	Río Segundo
+385986	Рамонь	RU	Ramon
+3453668	Rutongo	RW
+990210	Ровеньки	RU	Rovenki
+523619	Rye	US
+1012076	Ричмонд	AU	Richmond
+951672	Richboro	US
+3401116	Римни	GB	Rhymney
+593506	Raghudebbati	IN
+1570804	Rib Mountain	US
+39180059	Рудничный район	RU	Rudnichny District	Кемеровская область
+2360416	Асьентос	MX	Real de Asientos
+1888193	Richfield	US
+24894892	Rhino Camp Refugee Settlement	UG
+7333024	Ridley Township	US
+7315303	Reservoir	AU
+2143987	Ренфру	CA	Renfrew
+4121918	Ребат	IR	Rabat
+674976	Ракитное	RU	Rakitnoye, Belgorod Oblast
+765659	Руниз	IR	Roniz
+3400633	Рус	GB	Rhoose
+6115183	Río Grande	MX		Сакатекас
+1743575	Rocky Mountain House	CA
+7356039	Rocky View County	CA
+4399565	Рудничный район	RU	Rudnichny District	Новосибирская область
+12884189	Руханго	RW	Ruhango
+4145579	Городское поселение Раменское	RU	Ramenskoye settlement
+2125362	Рада	YE	Rada'a
+11104403	Ravulapalem	IN
+1410272	Рио-Колорадо	AR	Río Colorado
+130050575	Rwibaga	BI
+1266580	Рыбацкое	RU	Rybatskoye Municipal Okrug
+6110084	Robertsville	US
+1099966	Роллстон	NZ	Rolleston
+27768051	Río Blanco	MX
+542856	Ramachandrapuram	IN
+3446117	Роян	IR	Royan
+4846263	Рустов	AZ	Rustov
+10879828	Жучэн	CN	Rucheng
+2629338	Романов	UA	Romaniv
+581373	Роштхар	IR	Roshtkhar
+1973639	Рудно	UA	Rudno
+3017068	Raritan Township	US
+1646057	Роквуд	US	Rockwood
+1025893	Росляково	RU	Roslyakovo
+936543	Раск	IR	Rask
+7359368	Рождерстоун	GB	Rogerstone
+1263367	Redland	US		Алабама
+2356650	Rusholme	GB
+3425896	Razole	IN
+1948164	Råholt	NO
+23993138	Rubí	ES
+24896685	Рукбан	SY	Rukban
+1184688	Рейхоку	JP	Reihoku
+142306	Ришелье	CA	Richelieu
+1025683	Рюрло	NL	Ruurlo
+2063327	Рома	AU	Roma
+1026829	Редферн	AU	Redfern
+7338692	Riverton-Boulevard Park	US
+7369677	Ross Township	US		Индиана
+97291223	Эль-Букайрия	SA	Ral
+23992963	Reus	ES
+4391590	Ребриха	RU	Rebrikha, Rebrikhinsky Selsoviet, Rebrikhinsky District, Altai Krai
+1585899	Ridgeway	US
+20139314	Real Palmas	MX
+3709884	Riga	US
+2733659	Ruiya	IN
+398967	Ромоданово	RU	Romodanovo
+2733129	Ramchandrapur	IN		Западная Бенгалия
+846403	Растингтон	GB	Rustington
+3434314	Робе	ET	Robe
+2735485	Раундхэй	GB	Roundhay
+991643	Рома	LS	Roma
+913102	Рейес	BO	Reyes
+2724644	Раз	IR	Raz
+1072718	Riverside	US		Нью-Джерси
+2481858	Ранелаг	AR	Ranelagh, Buenos Aires
+5903247	Rincon Valley	US
+49977759	Реформа	MX	Reforma
+1925218	Raghunathpur	IN
+7372303	Rowville	AU
+994367	Райнбек	US	Rhinebeck
+7335303	Rio Pinar	US
+14393087	Renshan	CN
+2171641	Rubino	CI
+2280901	Rojas	AR
+1006309	Ryde	AU
+985467	Райда	YE	Raydah
+955961	Россингтон	GB	Rossington
+2993986	Радошковичи	BY	Radaškovičy
+7383509	Rutland Township	US
+3017759	Readington	US
+3415830	Raamsdonk	NL
+776191	Родино	RU	Rodino, Rodinsky District, Altai Krai
+19894543	Rwamwanja refugee settlement	UG
+25587399	Rohanpur	BD
+3623013	Рощинский	RU	Roshchinsky
+3930610	Ромарш	GB	Rawmarsh
+20235103	Real del Sol	MX
+7378832	Rujewa	TZ
+1770199	Ривеш	IR	Rivash
+65410580	Rapti Rural Municipality	NP
+3272598	Рюдебёк	SE	Rydebäck
+10883729	Renhou Town, Tangxian	CN
+3942254	Рудничный	RU	Rudnichnyy, Verkhnekamsky District
+599054	Руйдер	IR	Ruydar
+1617071	Royston	GB
+97291030	Rabigh	SA
+131882	Римбо	SE	Rimbo
+4401600	Рыбная Слобода	RU	Rybnaya Sloboda
+19853	Редборн	GB	Redbourn
+3073398	Рондебош	ZA	Rondebosch
+1417763	Ricklingen	DE
+1026184	Редклифф	AU	Redcliffe
+1004716	Ras Kebdana	MA
+515501	Royalton	US
+3441236	Rommani	MA
+4349550	Раямяки	FI	Rajamäki
+595259	Raymond Terrace	AU
+507875	Rochester	US		Нью-Йорк
+12214073	Rissana Janoubia	MA
+2182709	Rolde	NL
+989813	Рашин	PL	Raszyn
+1814569	Risca	GB
+3499402	Ржепы	CZ	Řepy
+2253752	Рейнфорд	GB	Rainford
+2912598	Раевская	RU	Rayevskaya
+1007156	Ruinen	NL
+2648766	Радклиф-он-Трент	GB	Radcliffe-on-Trent
+10951015	Rongcheng Town	CN
+304763	Рокетница	PL	Rokietnica
+16898442	Roman	RO
+3431913	Rigaud	CA
+1882468	Раскингтон	GB	Ruskington
+3131931	Ричленд	US	Richland	Нью-Йорк
+1013015	Редклифф	CA	Redcliff
+7294639	Рас-Баальбек	LB	Ras Baalbek
+14432041	Raoyang	CN
+23993047	Ripollet	ES
+20284713	Real del Valle	MX
+1444135	Роданж	LU	Rodange
+925883	Richland Township	US		Огайо
+20264063	Ruiz	MX
+14391233	Ruhu Town	CN
+7367539	Roscoe Township	US
+13992727	Raoyang Town	CN
+3503026	Ráj	CZ
+9044069	Rock Township	US
+7303993	Red Deer County	CA
+7294112	Rapho Township	US
+10811320	Raymore Township	US
+31851692	Renhe Town	CN		Юньнань
+19772	Радлетт	GB	Radlett
+195028	Рейханабад	IR	ReihanAbad
+4395666	Родаково	UA	Rodakove
+3916266	Рудня	RU	Rudnya, Volgograd Oblast	Волгоградская область
+10889454	Rudong	CN
+3019699	Ringwood	AU
+7338369	Riverside	GB
+19921114	Ras El Ain	MA
+12148972	Roșu	RO
+6109250	River Ridge	US		Флорида
+2733469	Raghunathchak	IN
+59773282	Рослебен-Виэ	DE	Roßleben-Wiehe
+7289121	Ramavarappadu	IN
+117485	Район	MX	Rayón
+687584	Рон	NL	Rhoon
+7320726	Rhiwbina	GB
+1013946	Руакана	NA	Ruacana
+3442852	Росо	SN	Rosso
+4397307	Романовка	RU	Romanovka	Саратовская область
+7372398	Roxburgh Park	AU
+10884655	Rencheng Town	CN
+3353895	Rotnes	NO
+3708460	Rosendale	US
+3072016	Рио-Карибе	VE	Río Caribe
+4395488	Роговатое	RU	Rogovatoye
+14187756	Reshui Town	CN
+7280145	Radford	GB		Ноттингем
+7288682	Ramabhadrapuram	IN
+2172326	Ротли	GB	Rothley
+7376766	Рудаки	TJ	Rudaki
+2361806	Раддингтон	GB	Ruddington
+1770186	Razaviyeh	IR
+1017544	Rivadavia	AR
+2104028	Rosebud	AU
+3418646	Raikawar Bichawa	NP
+3849514	Rayón	MX
+7294653	Рас-эль-Бар	EG	Ras El Bar
+7338634	Riverside Township	US		Иллинойс
+264350	Rhodes	AU
+7313523	Rentachintala	IN
+1234765	Радсток	GB	Radstock
+1894819	Richland Township	US		Пенсильвания
+4394068	Решетиха	RU	Reshetikha, Nizhny Novgorod Oblast
+4393982	Речки	UA	Richky
+7357612	Roessleville	US
+2918789	Rosebery	AU
+4397341	Романовская	RU	Romanovskaya
+2733610	Raigachhi	IN
+3942256	Рудногорск	RU	Rudnogorsk
+7352919	Robina	AU
+9324071	Rury	PL
+750125	Русское Поле	UA	Rus'ke Pole
+3400385	Rockdale	AU
+4400429	Русская Поляна	RU	Russkaya Polyana
+12214072	Rissana Chamalia	MA
+7318324	Revesby	AU
+2300574	Rishton	GB
+12226668	Raba' Hamdan	YE
+4401854	Рыздвяный	RU	Ryzdvyany
+7305453	Redbank Plains	AU
+4397329	Романово	RU	Romanovo, Romanovsky District, Altai Krai
+2991136	Руба	BY	Ruba
+651797	Риппонден	GB	Ripponden
+280560	Riverton	US
+6271112	Roselands	AU
+5470559	Поселение Рязановское	RU	Ryazanovskoye Settlement
+14453995	Rencun	CN
+7379326	Rumney	GB
+7330657	Richland Township	US		Пенсильвания
+7998893	Rockford Township	US		Канзас
+12212743	Ras El Ain Chaouia	MA
+1769319	Richland Township	US		Пенсильвания
+2224286	Ramechhap	NP
+7334910	Ринглэнд	GB	Ringland
+7285892	Rajbalhat	IN
+995167	Rose Bay	AU
+12226658	Rab‘ al Qaḩm	YE
+20403827	Ras Ain Rhamna	MA
+7355611	Rockton Township	US
+2498446	Рекрео	AR	Recreo	Санта-Фе
+7354535	Rock Island Township	US
+2576984	Рейнворф	GB	Rainworth
+14098175	Ronghe Town	CN
+1574040	Лунъу	CN	Rongwo
+7321489	Росдду	GB	Rhosddu
+3420293	Raviart	CI
+9044027	Rivers Township	US
+7294405	Рапур	IN	Rapur
+3939874	Rodeo del Medio	AR
+11007818	Rambilli	IN
+12187698	Ratba	MA
+1522154	Radišani	MK
+3420445	Равай	TH	Rawai
+11108793	Rouyuan Town	CN		Ганьсу
+2339390	Роклиф	GB	Rawcliffe
+4388265	Развилка	RU	Razvilka
+4395287	Ровное	UA	Rivne
+2132373	Rath	DE
+7283794	Raydighi Abad	IN
+7296470	Ravenna Township	US
+1184885	Richmond	AU
+754920	Rossmoor	US		Мэриленд
+3428906	Raptadu	IN
+4388417	Раздолинск	RU	Razdolinsk
+12067007	Reddish	GB
+925000	Ross Township	US		Огайо
+1897654	Rootstown Township	US
+7363309	Rompicherla	IN		Андхра-Прадеш
+667534	Рифирсондеренд	ZA	Riviersonderend
+7286324	Rajnagar	IN		Западная Бенгалия
+14261139	Rongjiang Town	CN
+9044022	River Forest Township	US
+1993738	Рёйсбрук	BE	Ruisbroek
+3942764	Чарклык	CN	Ruoqiang Town
+14588186	Ruixi Town	CN		Хайнань
+3458581	Рио-Чико	VE	Río Chico
+10894862	Ranzhuang Town	CN
+679136	Русская Лозовая	UA	Ruska Lozova
+2331979	Рузине	CZ	Ruzyně
+7371323	Rouse Hill	AU
+7294686	Ras el Oued	MA
+1027868	Rodna	RO
+7383787	Ryali	IN
+20129159	Rinconada	MX
+4390479	Рассошенцы	UA	Rozsoshentsi
+3422675	Rolla	IN
+3419779	Ras Tabouda	MA
+3432017	Rijsbergen	NL
+7995948	Richland Township	US		Индиана
+6271095	Riverwood	AU
+10811863	Rolla Township	US
+7330735	Richmond	GB
+3425872	Rowthulapudi	IN
+14050553	Runcheng Town	CN
+4396356	Рожнов	UA	Rozhniv
+3416919	Rajanagaram	IN
+7293561	Rantoul Township	US
+10883773	Renda Town	CN
+7379442	Rumuruti	KE
+9044024	River View Township	US
+4397788	Роскошное	UA	Roskischne
+7335345	Rio Tuba	PH
+1894443	Robeson Township	US
+3420100	Ramnagar Bhutaha	NP
+2471864	Речица	BY	Rečyca	Брестская область
+15045861	Рубенгера	RW	Rubengera
+13996598	Raoyangdian Town	CN
+10884643	Rengezhuang Town	CN
+2175875	Рашмер-Сент-Эндрю	GB	Rushmere St Andrew
+7304555	Red Lodge	GB
+7286797	Ракшава	PL	Rakszawa
+3500751	Retfala	HR
+3428951	Roddam	IN
+3943165	Ryton	GB
+7367325	Rosanna	AU
+11102023	Raikal	IN
+7286102	Rajeshwar	IN
+5804441	Richland Township	US		Миссури
+10883725	Renxing Town	CN		Юньнань
+12213975	Riyah	MA
+31851664	Renhe Town	CN		Юньнань
+11078220	Rougu Town	CN
+4397267	Романовка	RU	Romanovka	Ленинградская область
+4395543	Роговская	RU	Rogovskaya
+3414711	Ramarosan	NP
+4398862	Рощинское городское поселение	RU	Roshchinskoye urban settlement
+4397111	Романковцы	UA	Romankivtsi
+7280142	Radford	GB		Великобритания
+16862201	Rbaa El Fouki	MA
+4400431	Русская Поляна	UA	Ruska Poliana
+7380907	Rusiga	RW
+7370070	Rostraver Township	US
+7296532	Рейвенсхед	GB	Ravenshead
+4389825	Раму	BD	Ramu
+7384943	Rye	AU
+6115173	Río Grande	MX		Оахака
+7353855	Rochedale South	AU
+4388484	Раздольное	RU	Razdolnoe	Приморский край
+7353080	Robinson Township	US		Иллинойс
+20234178	Real de Zuazua	MX
+7299331	Rayners Lane	GB
+14150229	Ruixi Town	CN		Гуйчжоу
+23979825	Ronda	ES
+55631034	Radhaballabhpur	IN		Западная Бенгалия
+7289078	Ramasamudram	IN
+3423400	Reggada	MA
+7330442	Richfield Township	US		Мичиган
+21905016	Redlynch	AU
+24011932	Rota	ES
+4393184	Ремонтное	RU	Remontnoe
+6115141	Río Frío de Juárez	MX
+7380764	Rushall	GB
+3939909	Родники	RU	Rodniki	Московская область
+4393538	Репьёвка	RU	Repyovka, Voronezh Oblast
+14956932	Redland Bay	AU
+7363023	Rome Township	US
+11105215	Ramayampet	IN
+7356450	Родборо	GB	Rodborough
+20271799	Rafael Delgado	MX
+6270986	Rozelle	AU
+16862005	Ras Laksar	MA
+7330674	Richland Township	US		Мичиган
+3415103	Раманнапета	IN	Ramannapeta
+7338654	Riverstone	AU
+4395861	Родионово-Несветайская	RU	Rodionovo-Nesvetayskaya
+12226654	Rab‘ ash Shām	YE
+2805099	Романби	GB	Romanby
+1615748	Rowlands Gill	GB
+7366681	Rooty Hill	AU
+7363306	Rompicherla	IN		Андхра-Прадеш
+16898574	Roșiori de Vede	RO
+7296960	Роудон	GB	Rawdon
+1029387	Remetea	RO
+7285178	Raisinville Township	US
+17984057	Raahe central locality	FI
+11151936	Run Town	CN
+921611	Richland Township	US		Огайо
+4388165	Раевский сельсовет	RU	Rayevsky selsoviet
+1577010	Reudnitz-Thonberg	DE
+1751183	Reading Township	US
+7338642	Riverside Township	US		Канзас
+12226680	Ra'yn	YE
+11104446	Rangampeta	IN
+4390906	Раудалес-Мальпасо	MX	Raudales Malpaso
+7319944	Rfala	MA
+7363216	Romiley	GB
+7338698	Rivervale	AU
+49288767	Rio Maior	PT
+10883794	Renju	CN
+10949056	Rajavommangi	IN
+7335020	Ringwood East	AU
+24012577	Rincón de la Victoria	ES
+3934045	Решетниково	RU	Reshetnikovo
+16898417	Reghin	RO
+10817477	Rochlice	CZ
+97291686	Rumah	SA
+7238241	Ranichauri	NP
+7353081	Robinson Township	US		Мичиган
+20658540	Сельское поселение «Гурульбинское»	RU	Rural settlement Gurulbinskoye
+7291121	Rancho Mission Viejo	US
+7288835	Ramakuppam	IN
+9311387	Рок Ферри	GB	Rock Ferry
+4398846	Рощино	RU	Roshchino,_Chelyabinsk_Oblast	Челябинская область
+3929999	Ranchillos y San Miguel	AR
+7995591	Rochester Township	US		Индиана
+7286118	Rajghat, Janakpur	NP
+10894985	Rongdu Town	CN
+11108789	Rouyuan Town	CN		Нинся-Хуэйский автономный район
+48724849	Rejinagar	IN
+12226649	Rab‘ al Būnī	YE
+2534789	Rucăr	RO
+7305612	Reddigudem	IN
+2141905	Рошни-Чу	RU	Roshni-Chu
+7372433	Roxeth	GB
+3416316	Ramganj Belgachhi	NP
+60817485	Rayan	IN
+7999373	Redstone Township	US
+9044082	Rock Bridge Township	US
+7380817	Rushey Mead	GB
+3943275	Ржавки	RU	Rzhavki
+7334353	Rima	MA
+7295300	Растрик	GB	Rastrick
+7306706	Reed Township	US
+97291683	Ranyah	SA
+3441263	Romsey	AU
+16892612	Rutherford	AU
+7285136	Raisin Charter Township	US
+4395740	Родина	RU	Rodina
+7283388	Rahhala	MA
+10883756	Renhe Town	CN		Юньнань
+3418295	Ramganj Senuwari	NP
+11102655	Racherla	IN		Андхра-Прадеш
+12212727	Рас-эль-Хашуфа	SY	Ras al-Khashufah
+7310678	Relangi	IN
+4395946	Родниковская	RU	Rodnikovskaya
+7330450	Richfield Township	US		Огайо
+7385070	Ryhope	GB
+2917540	Russell Township	US
+7305499	Redbridge	GB
+14094508	Railway Station Town	CN
+7293090	Ranjal	IN
+1089930	Ruscova	RO
+12067575	Roseville	AU
+21034502	Ряжское городское поселение	RU	Ryazskoye settlement
+75152711	Raghabpur	IN		Западная Бенгалия
+60437830	Ramnachandpur	IN
+7384731	Rybie	PL
+7379433	Rumworth	GB
+20231387	Rafael J. García	MX
+20285479	Rincón de Nicolás Romero	MX
+15272035	Raynes Park	GB
+5552708	Richwoods Township	US
+9043804	Randolph Township	US		Миссури
+60437783	Rukunpur	IN
+7283835	Raigiri	IN
+12507881	Rancabolang	ID
+7360682	Roleystone	AU
+2347291	Руксдаун	GB	Rooksdown
+269501	Richmond Township	US		Иллинойс
+60804319	Rampur	IN		Западная Бенгалия
+12226669	Rajm	YE
+20282121	Rinconada del Valle	MX
+20243877	Rinconada de los Ageles	MX
+20285388	Ринкон-Чамула	MX	Rincón Chamula
+957499	Rocky Fork Township	US
+12212719	Ras Ijerri	MA
+61244241	Rancho Alegre	MX
+16017234	Рогозиха	RU	Rogozikha
+3070186	Ройхувуори	FI	Roihuvuori
+9043978	Richmond Township	US		Миссури
+5680312	Rochester Township	US		Иллинойс
+12226682	Raidah Waryad	YE
+1915944	Río Seco	AR
+5479536	Rushville Township	US
+14415195	Reshui	CN
+526908	Ramsloh	DE
+97291738	Riyadh Al Khabra	SA
+131409411	Rumuekini	NG
+60436623	Rajanagar	IN
+2025084	Рязанская	RU	Ryazanskaya
+12048785	Rakovník II	CZ
+15189883	Русский	RU	Russkiy
+60624843	Ramnagar	IN		Западная Бенгалия
+7332423	Riddings	GB
+108377317	River Road	US
+3422682	Red Cliffs	AU
+7292810	Rangeville	AU
+2637979	Раундвей	GB	Roundway
+7291884	Randolph Township	US		Огайо
+7285030	Raiparthy	IN
+7371020	Round Green	GB
+7996737	Rose Township	US
+7322253	Ribbleton	GB
+9044146	Rosedale Township	US
+12450360	Rudravaram	IN		Андхра-Прадеш
+12868442	Руиси	GE	Ruisi
+16121093	Rab‘ al Muqrinī az Za‘līyah	YE
+7366565	Root Township	US
+48734821	Rajgram	IN
+2717072	Roseți	RO
+7238438	Ranibas	NP
+5810970	Rezvan	IR
+107969578	Radisson	US
+7370751	Roudkunda	IN
+7279037	Raceview	AU
+61299064	Rancho Nuevo	MX
+7289736	Rammanahalli	IN
+16017003	Российский	RU	Rosiski
+12226666	Rab‘ Hafj	YE
+13749898	Ruhe Town	CN
+7308130	Regents Park	AU
+12226663	Rab‘ al Wasaţ	YE
+7330704	Richlands	AU
+21196063	Саянтуйское сельское поселение	RU	Rural settlement Sayantuyskoye
+4398447	Ростовка	RU	Rostovka
+7293043	Raniganj	NP
+7298349	Rayabhupalapatnam	IN
+7301601	Rebala	IN
+7379131	Rumailah	SA
+7298366	Rayakuduru	IN
+91870848	Rwimiyaga	RW
+1896048	Ross Township	US		Пенсильвания
+7379721	Runcorn	AU
+7319674	Reynolds Township	US
+1114101	Ржаница	RU	Rzhanitsa
+15940188	Ruicheng Village	TW
+7305632	Reddipalli	IN
+11028285	Rudravaram	IN		Андхра-Прадеш
+23979643	Ribarroja	ES
+28164115	Raipur	IN		Западная Бенгалия
+12226656	Raba'al-Abs	YE
+11076880	Ragya	CN
+5645772	Rincón de San Ginés	ES
+4390682	Расшеватская	RU	Rasshevatskaya
+7281490	Radnor Township	US		Иллинойс
+55632106	Rupnagar	IN
+7305626	Redding Township	US
+49863710	Rancho Cañón Buena Vista	MX
+1987157	Радотин	CZ	Radotín
+7335023	Ringwood North	AU
+7375134	Royalton Township	US
+12226667	Rab‘ Mas‘ūd	YE
+2917757	Rakkestad	NO
+12226685	Raymān	YE
+12448547	Ranga Samudram	IN
+16344101	Raghudevapuram	IN
+24943628	Ramasingavaram	IN
+61989325	Rajapur	IN		Западная Бенгалия
+15272189	Redvales	GB
+7278830	Raby	AU
+10868538	Ramé Town	CN
+23993123	Roses	ES
+3069626	Russell Lea	AU
+108280970	Reedurban	US
+11008672	Regonda	IN
+60436727	Raypur	IN
+15681766	Rajupeta	IN
+7296766	Ravipadu	IN
+10951006	Rongguang Town	CN
+7368458	Rosemeadow	AU
+16696590	Сельское поселение Синьковское	RU	Rural settlement of Sinkovskoye
+9044035	Riverside Township	US		Миссури
+12226659	Rab‘ al Maḩall	YE
+21129707	Ruyenzi	RW
+3425946	Ranasthalam	IN
+7379645	Runaway Bay	AU
+60795144	Raichenga	IN
+4387062	Рагули	RU	Raguli
+30624329	Ruipukur	IN
+12050450	Rybáře	CZ
+61304736	Río Viejo 1.ª Sección	MX
+4396157	Рождествено	RU	Rozhdestveno	Московская область
+60789215	Rango Forest	IN
+14411022	Rezhe Town	CN
+6107876	Riachuelo	AR
+20658538	Сельское поселение «Сотниковское»	RU	Rural settlement Sotnikovskoye
+12226665	Rab' Dhalma	YE
+7311444	Rellivalasa	IN
+13008139	Rayavaram	IN		Андхра-Прадеш
+12226653	Rab‘ ad Daws	YE
+7368783	Roseworth	GB
+6031207	Reddies River Township	US
+24943067	Ramakantapur	IN
+4355359	Русско-Высоцкое	RU	Russko-Vysotskoye
+7306767	Reedy Creek	AU
+21053581	Рио-Бланко	NI	Río Blanco
+12226655	Rab‘ ash Shammarī	YE
+3509865	Radvanice a Bartovice	CZ
+7384866	Rydalmere	AU
+738490	Roby	GB
+12940064	Ratnagiri	IN
+508084	Randol Township	US
+55631135	Rajpur Korabag	IN
+3426204	Rajapet	IN
+60436736	Ramna Etbarnagar Basantapur	IN
+7368489	Rosemount	GB
+17085900	Rambhotlapalem	IN
+7330677	Richland Township	US		Индиана
+4396156	Рождествено	RU	Rozhdestveno	Самарская область
+9043838	Red Oak Township	US
+16344724	Ravinuthala	IN
+12941285	Rolugunta	IN
+12449113	Rachanapalle	IN
+24817415	Rumburk 1	CZ
+61274126	Río Seco y Montaña segunda sección	MX
+96975214	Renmei Village	TW		Тайчжун
+21053585	Росита	NI	Rosita
+2634194	Red Hill	AU
+4395858	Родионово-Несветайское сельское поселение Ростовской области	RU	Rodionovo-Nesvetayskoe
+7334918	Ringlestone	GB
+7296364	Ravela	IN
+23993045	Ripoll	ES
+7298396	Rayavaram	IN		Андхра-Прадеш
+3418333	Rama	ET
+4397512	Ромашкинское сельское поселение	RU	Romashkinskoye rural settlement
+16344315	Rajapudi	IN
+60624983	Ramchandranagar	IN
+30622781	Regupalem	IN
+60421066	Rudranagar	IN		Западная Бенгалия
+9043878	Republic North Township	US
+60441644	Ratua	IN
+13841566	Raofeng Town	CN
+60436187	Rajarampur	IN		Западная Бенгалия
+3929894	Ramnagar	IN		Западная Бенгалия
+138341517	Rancho de los Caballos	MX
+109043390	Río Claro	VE
+7295249	Rastapur	IN
+60616301	Rajendrapur	IN
+24636444	Ножай-Юртовское сельское поселение	RU	rural commune of Nojaï-Iourt
+7289040	Ramarajulanka	IN
+7305608	Reddicherla	IN
+7289077	Ramasamudra	IN
+30624274	Rahmatpur	IN
+7288743	Ramadugu	IN
+4397377	Романовское сельское поселение	RU	Romanovskoye rural settlement
+10883727	Renhua Village	TW
+60794478	Rangamati Tea Garden	IN		Западная Бенгалия
+20547064	Redondela	ES
+20658816	Сельское поселение «Бичурское»	RU	Rural settlement Bichurskoye
+7370069	Rostrevor	AU
+60437070	Rasulpur	IN		Западная Бенгалия
+61930138	Rongmook Ceder Tea Garden	IN
+96975212	Renhe Village	TW		Тайчжун
+60626316	Rudranagar	IN		Западная Бенгалия
+112941709	Ransi gaon	IN
+12940814	Rallahalli	IN
+7301623	Rebbena	IN
+61259780	Ramón López Velarde	MX
+7305554	Redcliffe	AU
+55631152	Ramchandrapur	IN		Западная Бенгалия
+22928906	Ras El Ma	DZ
+20658901	Сельское поселение «Хоринское»	RU	Rural settlement Khorinskoye
+25270407	Río Lindo	HN
+24949627	Ramanathpur	IN
+4414262	Сельское поселение Дороховское	RU	Rural Settlement Dorohovskoe
+60623335	Rashkhali	IN
+13178071	Rende Village	TW		Тайчжун
+96977008	Rende Village	TW		Тайнань
+24045683	Roches Noire	MU
+12226650	Rab‘ al Ḩammah	YE
+12226677	Radmān	YE
+7380656	Ruse	AU
+12448553	Rangapuram	IN		Андхра-Прадеш
+11392404	Ropponmatsu	JP
+16315409	Rupenaguntla	IN
+12449895	Rayalacheruvu	IN
+4391228	Рахьинское городское поселение	RU	Rakhyinskoye urban settlement
+4388266	Развильное	RU	Razvilnoye
+7353853	Rochedale	AU
+4390317	Рассвет	RU	Rassvet
+60478726	Rabibhag	IN
+3533320	Раздольное	RU	Razdolnoe	Краснодарский край
+61940973	Rihe Village	TW
+23979768	Rocafort	ES
+12884102	Рион	GR	Rio
+125777753	Río Grande	US
+16344033	Rangasamudram	IN
+96977010	Renyi Village	TW		Тайнань
+7333286	Rift House	GB
+7313534	Rentapalla	IN
+96975826	Rongquan Village	TW
+14048904	Rongbo Town	CN
+48817824	Richmond West	CA
+7366748	Ropes Crossing	AU
+24014627	Reinosa	ES
+7289473	Rameswaram	IN
+7338671	Riverton	AU
+60626212	Radhakantapur Abad	IN
+60470850	Raghopur	IN
+24011694	Rute	ES
+106597830	Rainbow Springs	US
+57970261	Ramkrishnapur	IN
+60626353	Rajnagar Srinathgram	IN
+16344040	Rangapuram	IN		Андхра-Прадеш
+7334417	Rimbick	IN
+16344078	Rampa Yerrampalem	IN
+23993056	Riudoms	ES
+60749545	Radhanagar	IN		Западная Бенгалия
+136283056	Rancho San Juan	MX
+60623082	Rasapunja	IN
+63940572	Raghabpur	IN		Западная Бенгалия
+10883724	Renxing Town	CN		Хайнань
+55631036	Radhanagar	IN		Западная Бенгалия
+60626107	Ramchandrakhali	IN
+55631246	Raynagar	IN
+60438002	Rampara Faridpur	IN
+73360159	Ronghua Village	TW		уезд Синьчжу
+97025268	Ruiguang Village	TW
+12449940	Ravulacheruvu	IN
+60794541	Raydak Tea Garden	IN
+60789696	Raipur	IN		Западная Бенгалия
+32138206	Rongguang Village	TW
+16344323	Rajavaram	IN		Андхра-Прадеш
+10883801	Renzhuang Town	CN
+7370522	Rothwell	AU
+12449119	Rachumarri	IN
+13008373	Regadigudur	IN
+60380849	Rajpur	IN
+32138778	Ruiyang Village	TW
+60750717	Ranichak	IN
+32138174	Ronghua Village	TW		Тайбэй
+5661640	Renedo de Piélagos	ES
+19837564	Кижингинский сомон	RU	Rural settlement Kizhinginsky somon
+7338397	Riverside	AU
+11137257	Ruifeng Town	CN
+60616539	Rampur	IN		Западная Бенгалия
+60793956	Rangamati Tea Garden	IN		Западная Бенгалия
+12226652	Rab‘ as Sūq	YE
+60443260	Rukundipur	IN
+18798727	Растуново	RU	Rastunovo
+60478727	Rupasgari	IN
+3940636	Romanina	IT
+19837525	Сельское поселение «Петропавловское»	RU	Rural settlement Petropavlovskoye
+57743523	Rameswarpur	IN		Западная Бенгалия
+24008547	Redován	ES
+29025006	Raina	IN
+19836605	Сельское поселение «Турунтаевское»	RU	Rural settlement Turuntayevskoye
+50999	Рождественское сельское поселение	RU	Rozhdestvenskoye rural settlement
+107065542	Rincón del Mar	CO
+96978243	Ruiping Village	TW
+104845956	Rahmoo	IN
+12213196	Рихаб	YE	Rihab
+138605440	Real Solare	MX
+12449120	Racherla	IN		Андхра-Прадеш
+24929461	Rhenock	IN
+16344656	Rayalam	IN
+60615551	Rajballabhpur	IN
+13007544	Ramanakkapeta	IN
+60818667	Ruppur	IN
+6031328	Rock Creek Township	US
+60804623	Ruier Khuthi	IN
+4400911	Русско-Высоцкое сельское поселение	RU	Russko-Vysotskoye rural settlement
+4429646	Сосново-Озерское сельское поселение	RU	Rural settlement Sosnovo-Ozyorskoye
+97020410	Ruifeng Village	TW
+60499420	Rajhati	IN
+120172264	Rociana del Condado	ES
+60470668	Raniganj	IN
+60611448	Rautari	IN
+96974672	Ren'ai Village	TW
+60610312	Radhakantapur	IN
+32136772	Rixiang Village	TW
+120599856	Ramon Cruz, Sr.	PH
+137330816	Real Granada	MX
+10883853	Renhekou Town	CN
+60443354	Raninagar	IN
+20658783	Сельское поселение «Багдаринское»	RU	Rural settlement Bagdarinskoye
+96978184	Ruitang Village	TW
+96977872	Ruiqing Village	TW
+60625113	Rajarampur	IN		Западная Бенгалия
+14935761	Redwood Park	AU
+60436237	Ramna Sekhdighi	IN
+60616671	Ramapur	IN
+33475284	Ricardo Palma	PE
+96973337	Renwu Village	TW
+7335985	Risedale	GB
+28173904	Radhanagar	IN		Западная Бенгалия
+60802050	Ramthenga	IN
+96973353	Renmei Village	TW		уезд Гаосюн
+21194750	Сельское поселение «Курумкан»	RU	Rural settlement Kurumkan
+60421322	Ranha	IN
+60626241	Ramtanunagar	IN
+16344313	Rajapuram	IN
+20658690	Баргузинское сельское поселение	RU	Rural settlement Barguzinskoye
+60802078	Ruidanga Pratham Khanda	IN
+4414040	Сельское поселение «Деревня Верховье»	RU	Rural settlement "Derevnya Verkhov'ye"
+13007770	Rajavolu	IN
+11145952	Ritang Town	CN
+60626488	Rakhalpur	IN
+60437901	Rameswarpur	IN		Западная Бенгалия
+122802529	Rui Sinaura	IN
+13007875	Rapaka	IN
+11008598	Raghunathapally	IN
+60442888	Rangaipur	IN
+29027088	Rasulpur	IN		Западная Бенгалия
+60818341	Radhanagar	IN		Западная Бенгалия
+60616521	Rajbari	IN
+20055363	Кыренское сельское поселение	RU	Rural settlement Kyrenskoye
+60616366	Ranigachhi	IN
+60760345	Ragra	IN
+96977907	Renmei Village	TW		Таоюань
+4388646	Разметелевское сельское поселение	RU	Razmetelevskoye rural settlement
+60615219	Rampur	IN		Западная Бенгалия
+60469946	Rajabhim	IN
+60436607	Ramnagar Chhoemkanun	IN
+13007683	Raghavapuram	IN
+60815586	Rajur	IN
+32136249	Renci Village	TW
+97026743	Renli Village	TW
+19837700	Сельское поселение «Талецкое»	RU	Rural settlement Taletskoye
+3917005	Rumelange	LU
+60437672	Rajdharpara	IN
+13008019	Ramavaram	IN
+96975478	Rinan Village	TW
+22031823	Rural View	AU
+6115672	Río San Pedro	ES
+60436007	Ramchandrabati	IN
+60610359	Rautara	IN
+13007711	Rachapalle	IN		Андхра-Прадеш
+126488510	Roda de Ter	ES
+96978161	Renhe Village	TW		Таоюань
+16315396	Rustumbada	IN
+120171329	Roquetes	ES
+52356498	Riadi	NE
+32138838	Renfu Village	TW
+16344271	Rachapalle	IN		Андхра-Прадеш
+19837541	Сельское поселение «Джидинское»	RU	Rural settlement Dzhidinskoye
+60443411	Rajaram Chak	IN
+19848763	Ransang	PH
+64496100	Ruizhu Village	TW
+4386737	Рабитицкое сельское поселение	RU	Rabititskoye rural settlement
+96974137	Ronghe Village	TW
+96975904	Ruijing Village	TW
+60443357	Rajapur	IN		Западная Бенгалия
+96978138	Renshan Village	TW
+19837206	Сельское поселение «Выдринское»	RU	Rural settlement Vydrinskoye
+10883747	Renhe Village	TW		Тайнань
+11086145	Rixin Village	TW
+96972725	Renchang Village	TW
+13007671	Ragolu	IN
+16344325	rajavaram	IN		Телингана
+60793963	Ranichera Tea Garden	IN
+60626326	Radha Krishnapur	IN
+96974263	Rixing Village	TW
+134127576	Rivas Palacio Colony	BO
+141337783	Роберто Гонсалес	NI	Roberto González
+96974573	Rende Village	TW		Новый Тайбэй
+64496107	Ruixing Village	TW
+96974574	Renyi Village	TW		Новый Тайбэй
+96973143	Ruinan Village	TW
+60652199	Rain	IN
+60499382	Ramchandrapur	IN		Западная Бенгалия
+60626376	Radhanagar	IN		Западная Бенгалия
+130483344	Río Negro	PE
+60611111	Ramnagar	IN		Западная Бенгалия
+60420895	Ramchandrapur	IN		Западная Бенгалия
+96973148	Ruixiang Village	TW
+60610508	Radhanagar	IN		Западная Бенгалия
+60499293	Radhaballabhpur	IN		Западная Бенгалия
+96782134	Ravina-Romagnano	IT
+60626374	Rajnagar	IN		Западная Бенгалия
+97026751	Renhe Village	TW		уезд Хуалянь

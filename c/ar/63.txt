@@ -1,0 +1,3859 @@
+1297	شيكاغو	US	Chicago
+85	القاهرة	EG	Cairo
+4361	كوريتيبا	BR	Curitiba
+1748	كوبنهاغن	DK	Copenhagen
+5465	كيب تاون	ZA	Cape Town
+1533	كاراكاس	VE	Caracas
+1880	كونسبسيون	CL	Concepción
+3114	كانبرا	AU	Canberra
+21197	كيشيناو	MD	Chișinău
+365	كولونيا	DE	Cologne
+11725	تشونغتشينغ	CN	Chongqing
+1352	تشيناي	IN	Chennai
+3733	كوناكري	GN	Conakry
+16567	كولومبوس	US	Columbus	أوهايو
+7903	الدار البيضاء	MA	Casablanca
+10690	كارديف	GB	Cardiff
+30002	تشنغدو	CN	Chengdu
+35381	كولمبو	LK	Colombo
+36312	كالغاري	CA	Calgary
+5823	سبتة	ES	Ceuta
+350	كامبريدج	GB	Cambridge
+376749	جاتجام	BD	Chittagong
+37320	كليفلاند	US	Cleveland	أوهايو
+1903	قطانية	IT	Catania
+906	تشيليابنسك	RU	Chelyabinsk
+43196	سينسيناتي	US	Cincinnati
+16565	شارلوت	US	Charlotte	كارولاينا الشمالية
+79990	كرايستشرش	NZ	Christchurch
+51103	كالي	CO	Cali
+43433	شَنديغار	IN	Chandigarh
+174091	تشانغشا	CN	Changsha
+92161	تشانغتشون	CN	Changchun
+38453	كولومبيا	US	Columbia	كارولاينا الجنوبية
+657461	قرطاجنة	CO	Cartagena
+39984	كان	FR	Cannes	بروفانس ألب كوت دازور
+100188	كلوج نابوكا	RO	Cluj-Napoca
+2795	كيمنتس	DE	Chemnitz
+42168	كليرمون فيران	FR	Clermont-Ferrand
+43595	كوتونو	BJ	Cotonou
+5582862	كوسكو	PE	Cusco
+40881	كارسون سيتي	US	Carson City
+44210	قرطبة	AR	Córdoba
+39042	شايان	US	Cheyenne
+28249	كونكورد	US	Concord	نيوهامبشير
+28249	كونكورد	US	Concord	نيوهامبشير	concord new hampshire
+49258	كولورادو سبرينغز	US	Colorado Springs
+41699	كاستريس	LC	Castries
+44401	كايين	FR	Cayenne
+157053	تشرنيغوف	UA	Chernihiv
+1308	كومو	IT	Como
+36647	كورك	IE	Cork
+41185	كان	FR	Caen	نرمندية
+8969	كانكون	MX	Cancún
+6454	كاليه	FR	Calais
+79808	قسطنطة	RO	Constanța
+5470	تشيبوكساري	RU	Cheboksary
+44564	تشارلستون	US	Charleston	فيرجينيا الغربية
+25262	كا ماو	VN	Cà Mau
+6225	كوفنتري	GB	Coventry
+6231	كَرِمونة	IT	Cremona
+157725	تشيرنوفتسي	UA	Chernivtsi
+52028	تشيانغ مي	TH	Chiang Mai
+170616	تشيبا	JP	Chiba
+3883	قطنصار	IT	Catanzaro
+26590	سيوداد خواريز	MX	Ciudad Juárez
+9885	كويمباتور	IN	Coimbatore
+216075	كن تاه	VN	Cần Thơ
+157055	تشيركاسي	UA	Cherkasy
+49111	كامبريدج، ماساتشوستس	US	Cambridge
+1467	مدينة سيبو	PH	Cebu City
+3214	كوتبوس	DE	Cottbus
+53139	تشيتا	RU	Chita
+81046	شارلوروا	BE	Charleroi
+49242	كوربوس كريستي	US	Corpus Christi
+6662	قاصنة	IT	Cesena
+187346	قسنطينة	DZ	Constantine
+12172	كانتون مدينة بازل	CH	Canton of Basel-Stadt
+168929	كامبو غراندي	BR	Campo Grande
+170762	كويابا	BR	Cuiabá
+103217	تشيستوخوفا	PL	Częstochowa
+168057	كرايوفا	RO	Craiova
+179351	مدينة وستمنستر	GB	City of Westminster
+171617	كامبيناس	BR	Campinas
+35135	كاتالان	BR	Catalão
+61302	تشيواوا	MX	Chihuahua City
+29303	كانتربيري	GB	Canterbury
+3834	كونستانس	DE	Constance
+199712	جناق قلعة	TR	Çanakkale
+16506	تشيسكي بوديوفيتسه	CZ	České Budějovice
+5968	كُونِيَة	IT	Cuneo
+183124	كوتشابامبا	BO	Cochabamba
+47716	تشارلستون	US	Charleston	كارولاينا الجنوبية
+13372	كرارا	IT	Carrara
+3774	تشيلان	CL	Chillán
+6681	كروتوني	IT	Crotone
+170263	تشستر	GB	Chester
+57970	تشانغتشو	CN	Changzhou
+1906	كَزِرتة	IT	Caserta
+103011	قورنثوس	GR	Corinth
+216847	كوكوتا	CO	Cúcuta
+186702	تشاتانوغا	US	Chattanooga
+83236	شاموني	FR	Chamonix-Mont-Blanc
+15092	قسطلونة	ES	Castellón de la Plana
+105037	كاياو	PE	Callao
+37672	كامبورا سان جوفاني	IT	Campora San Giovanni
+69007	خور	CH	Chur
+49272	تشاندلر	US	Chandler
+54886	كوينكا	EC	Cuenca
+211760	كولياكان	MX	Culiacán
+206900	جوروم	TR	Çorum
+486439	سيدار رابيدز	US	Cedar Rapids
+2144	تشيريبوفيتس	RU	Cherepovets
+204245	كويرنافاكا	MX	Cuernavaca
+189133	كيرنز	AU	Cairns
+192541	قطيسفون	IQ	Ctesiphon
+115329	كاماغواي	CU	Camagüey
+239870	كولومبوس	US	Columbus	جورجيا
+5326	تشيركيسك	RU	Cherkessk
+46135	كريتاي	FR	Créteil
+189471	كوبيرتينو	US	Cupertino
+2127	شارلوت تاون	CA	Charlottetown
+459360	كابيندا	AO	Cabinda
+49270	تشولا فيستا	US	Chula Vista
+129677	تشيرنوبل	UA	Chernobyl
+59227	شاوزو	CN	Chaozhou
+192235	سيوداد ديل استي	PY	Ciudad del Este
+3868	كوبيابو	CL	Copiapó
+260911	تشيكلايو	PE	Chiclayo
+49222	تشيسابيك	US	Chesapeake
+184163	كولشيستر	GB	Colchester
+319242	قيسارية ماريتيما		Caesarea Maritima
+207324	كتك	IN	Cuttack
+61301	كامبيتشي	MX	Campeche
+243327	تشانغوون	KR	Changwon
+58675	شنغد	CN	Chengde
+1478	كالوكان	PH	Caloocan
+41158	كورتينا دامبيدزو	IT	Cortina d'Ampezzo
+160483	خيوس	GR	Chios
+1012	تسليه	SI	Celje
+109336	تشونغجين	KP	Chongjin
+80004	كورونيل فابريسيانو	BR	Coronel Fabriciano
+104302	خوجوف	PL	Chorzów
+6737	اسطابة	IT	Castellammare di Stabia
+44211	كورينتس	AR	Corrientes
+416544	تشانغده	CN	Changde
+192896	كارلايل، كمبريا	GB	Carlisle
+58695	سانغتشو	CN	Cangzhou
+190005	سينفويغوس	CU	Cienfuegos
+3810	كويهايكيو	CL	Coyhaique
+14821	كوبورغ	DE	Coburg
+3933	تسيله	DE	Celle
+174002	كولومب	FR	Colombes
+328941	كلاركسفيل	US	Clarksville	تينيسي
+4197	كوكسهافن	DE	Cuxhaven
+185066	شوليه	FR	Cholet
+207935	تشيلبانسينغو	MX	Chilpancingo
+26906	سيوداد بوليفار	VE	Ciudad Bolívar
+210307	سيوداد نيزاهوال كويوتل	MX	Ciudad Nezahualcóyotl
+110017	كاكسياس دو سول	BR	Caxias do Sul
+173338	ستنيي	ME	Cetinje
+207639	تشيتشستر	GB	Chichester
+188082	تشيسكي كروملوف	CZ	Český Krumlov
+114045	شوزو	CN	Chuzhou	آنهوي
+182299	خانية	GR	Chania
+51681	شارلوت أمالي	VI	Charlotte Amalie
+210985	تشيلمسفورد	GB	Chelmsford
+491099	كارلسباد	US	Carlsbad	كاليفورنيا
+494707	كورونا	US	Corona
+459553	شيتومال	MX	Chetumal
+570829	تشيفنغ	CN	Chifeng
+59670	كولومبيا	US	Columbia	ميزوري
+61320	مدينة كوليما	MX	Colima
+244146	كليرواتر	US	Clearwater
+93323	كرزنو	PL	Chrzanów
+214655	جورلي	TR	Çorlu
+462789	كيب كورال	US	Cape Coral
+185346	جيحان	TR	Ceyhan
+487119	كومبتون	US	Compton
+72945	تشانغ تشى	CN	Changzhi
+507080	بويرتو أورداز	VE	Ciudad Guayana
+223177	كاسبر	US	Casper
+331661	سيوداد فكتوريا	MX	Ciudad Victoria
+205119	كاخاماركا	PE	Cajamarca
+206988	شلتنهام	GB	Cheltenham
+416748	تشينزو	CN	Chenzhou
+209925	جنقرة	TR	Çankırı
+12825018	كولون	PA	Colón City
+572231	شانغزو	CN	Chongzuo
+490441	كونكورد	US	Concord	كاليفورنيا
+1645	كاجايان دو آورو	PH	Cagayan de Oro
+42147	تشونغجو	KR	Cheongju
+208038	تشاتشاك	RS	Čačak
+1134454	سانتا آنا دي كورو	VE	Coro
+234184	تشيلم	PL	Chełm
+210667	تشوفو	JP	Chōfu
+949746	كوكس بازار	BD	Cox's Bazar
+56064	كولونيا ديل ساكرامنتو	UY	Colonia del Sacramento
+360870	شيزو	CN	Chizhou
+10395	سيربون	ID	Cirebon
+75336	تشاويانغ	CN	Chaoyang
+200133	خلقيس	GR	Chalcis
+844091	كالابار	NG	Calabar
+432152	تشيكو	US	Chico
+494690	كارسون	US	Carson
+193016	كامبينا غراندي	BR	Campina Grande
+499196	كوستا ميسا	US	Costa Mesa
+271333	كونتاجيم	BR	Contagem
+194325	كانواس	BR	Canoas
+123766	شارلوتسفيل	US	Charlottesville
+499681	كويور دي أليني	US	Coeur d'Alene
+221921	كومودورو ريفادافيا	AR	Comodoro Rivadavia
+1615560	قيسارية		Caesarea
+138367	كامدن	US	Camden	نيوجيرسي
+42148	شونشيون	KR	Chuncheon
+319476	كومانا	VE	Cumaná
+689868	كامبوس دوس غويتاكازس	BR	Campos dos Goytacazes
+491239	كانتون	US	Canton	أوهايو
+3871	كوكيمبو	CL	Coquimbo
+205832	قرفس	GR	Corfu
+221283	كيب كوست	GH	Cape Coast
+505557	كورال سبرنغز	US	Coral Springs
+128261	كارولتون	US	Carrollton	تكساس
+852665	كاري	US	Cary	كارولاينا الشمالية
+622830	كاروارو	BR	Caruaru
+205681	كاسكافل	BR	Cascavel
+493378	كولفر سيتي	US	Culver City
+158095	شارلوتنبورج فلمسدورف	DE	Charlottenburg-Wilmersdorf
+146356	خوموتوف	CZ	Chomutov
+518431	شيمبوتي	PE	Chimbote
+193719	خب	CZ	Cheb
+695511	كوليج ستيشن	US	College Station
+506398	كلاريمونت	US	Claremont
+164197	كوسلادا	ES	Coslada
+34205	كوكبرن تاون	GB	Cockburn Town
+487921	كالف	DE	Calw
+844908	كرولي	GB	Crawley
+577964	تشامبيغن	US	Champaign
+167839	تشاكوفيتش	HR	Čakovec
+10394	شيماهي	ID	Cimahi
+198102	تشيستوبول	RU	Chistopol
+849561	الشلف	DZ	Chlef
+34993	كورمايور	IT	Courmayeur
+506395	تشينو	US	Chino
+633911	تشيغاساكي، كاناغاوا	JP	Chigasaki
+1012419	قامدو	CN	Chamdo
+944395	شاريكار	AF	Charikar
+821363	جزيرة ابن عمر	TR	Cizre
+695565	كونسيل بلوفس	US	Council Bluffs
+303794	كلوفيس	US	Clovis	كاليفورنيا
+216835	كاب هايتيان	HT	Cap-Haïtien
+16048	كرايلسهايم	DE	Crailsheim
+3685	كالاما	CL	Calama
+823600	تشيسترفيلد	GB	Chesterfield
+216853	كامايوري	IT	Camaiore
+49197	كرانستون	US	Cranston
+212561	كالاراش	RO	Călărași
+5655	تشيرنياخوفسك	RU	Chernyakhovsk
+321197	جيشن	PL	Cieszyn
+241122	كومرات	MD	Comrat
+198087	تشيخوف	RU	Chekhov
+629088	كالاباساس	US	Calabasas
+838782	كوفينا	US	Covina
+846040	كاماريلو	US	Camarillo
+271215	كورومبا	BR	Corumbá
+1006296	كملا	BD	Cumilla
+53870	كوريليانو كالابرو	IT	Corigliano Calabro
+387322	سينتينيال	US	Centennial
+107582	سسيس	LV	Cēsis
+79853	كونوي	US	Conway
+671812	تشابل هيل، كارولاينا الشمالية	US	Chapel Hill
+197654	تشايكوفسكي، بيرم كراي	RU	Chaykovsky
+3898	كاستروب راوكسل	DE	Castrop-Rauxel
+3873	كورونل	CL	Coronel
+817387	تشابيكو	BR	Chapecó
+249995	شيا يي	TW	Chiayi City
+941870	كولومبوس	US	Columbus	إنديانا
+852721	تشينو هيلس	US	Chino Hills
+176891	كارابيكويبا	BR	Carapicuíba
+643215	كوكويتلام، كولومبيا البريطانية	CA	Coquitlam
+676778	شفشاون	MA	Chefchaouen
+735025	كابو فريو	BR	Cabo Frio
+726993	مدينة كوتاباتو	PH	Cotabato City
+3765	شيغوانتي	CL	Chiguayante
+217720	جشمة	TR	Çeşme
+889530	تشورنومورسك	UA	Chornomorsk
+42146	تشونان	KR	Cheonan
+537853	كارمل	US	Carmel	إنديانا
+126758	تشيرنوغورسك	RU	Chernogorsk
+1020776	كابو سان لوكاس	MX	Cabo San Lucas
+679169	كوماياغوا	HN	Comayagua
+318245	تشويبالسان	MN	Choibalsan
+399119	تشيتونجويزا	ZW	Chitungwiza
+1444575	تشاغواناس	TT	Chaguanas
+748474	كورفاليس	US	Corvallis
+427559	كورال غيبلز	US	Coral Gables
+487212	سيدار سيتي	US	Cedar City
+734860	كابيل آن دن آيسل	NL	Capelle aan den IJssel
+54156	تشيلسي	US	Chelsea	ماساتشوستس
+31094	تشنغجو	KR	Chungju
+1020646	جنقاية	TR	Çankaya
+326891	City of Ekurhuleni Metropolitan Municipality	ZA
+3744	كاسترو	CL	Castro
+638509	شيمويو	MZ	Chimoio
+681340	سيوداد أوبريجون	MX	Ciudad Obregón
+753034	كاليكسيكو	US	Calexico
+1094207	بلدية تشواني	ZA	City of Tshwane Metropolitan Municipality
+695591	Chandannagar	IN
+502023	كواتزاكوالكوس	MX	Coatzacoalcos
+578221	سيسيرو	US	Cicero	إلينوي
+41827	شيتورغاره	IN	Chittorgarh
+745051	تسيخانوف	PL	Ciechanów
+685224	سايبريس	US	Cypress
+817233	كاوكايا	BR	Caucaia
+213555	كورتي	FR	Corte
+747599	كوفينغتون	US	Covington	كنتاكي
+1439157	كريسيوما	BR	Criciúma
+669305	كوتيا	BR	Cotia
+260282	كونروي	US	Conroe
+658402	سيتروس هيايتس	US	Citrus Heights
+14914	كوسفلد	DE	Coesfeld
+852577	كارلسباد	US	Carlsbad	نيو مكسيكو
+1136204	كاماكاري	BR	Camaçari
+580649	سيلايا	MX	Celaya
+578518	كاثيدرال سيتي	US	Cathedral City
+856772	شيانج راي	TH	Chiang Rai
+202565	قسطنس	FR	Coutances
+1030184	كونكورد	US	Concord	كارولاينا الشمالية
+575316	سيرريتوس	US	Cerritos
+431533	شينغولا	ZM	Chingola
+148473	تشورتكيف	UA	Chortkiv
+985648	كولومبوس	US	Columbus	مسيسيبي
+10124	سيليغون	ID	Cilegon
+79889	كازا غراندي	US	Casa Grande
+1026821	مدينة الكرمل		Carmel City
+849592	كالدويل	US	Caldwell	أيداهو
+693237	تشيتوزي	JP	Chitose
+913406	تشيرتشيق	UZ	Chirchiq
+124377	كناري وارف	GB	Canary Wharf
+926688	كولومبو	BR	Colombo
+211030	تشيرابونجي	IN	Cherrapunji
+866294	كاب جيراردو	US	Cape Girardeau
+279951	Cuddalore	IN
+846606	كولتون	US	Colton
+115465	سييغو دي افيلا	CU	Ciego de Ávila
+841222	كارياسيكا	BR	Cariacica
+1028279	كامبريدج	CA	Cambridge
+740863	تشيسكا ليبا	CZ	Česká Lípa
+16059	كلوبنبورغ	DE	Cloppenburg
+161962	Chełmno	PL
+214948	سغليد	HU	Cegléd
+55595	كاباناتوان	PH	Cabanatuan
+989492	قرطبة	MX	Córdoba
+501090	كاسترو أورديالس	ES	Castro Urdiales
+13030	كوريكو	CL	Curicó
+1140136	سيوداد دي لا باز	GQ	Ciudad de la Paz
+986207	كارفور	HT	Carrefour
+531958	كوياهوغا فولز	US	Cuyahoga Falls
+523240	كونكورد	US	Concord	ماساتشوستس
+948219	كواتشيلا	US	Coachella
+869403	سيوداد دي لا كوستا	UY	Ciudad de la Costa
+197677	تشاباييفسك	RU	Chapayevsk
+79484	كولمان	US	Cullman	ألاباما
+743535	تشيلسي، لندن	GB	Chelsea
+582212	سيدار فولز	US	Cedar Falls
+816699	كولمبورخ	NL	Culemborg
+1650454	شيكوبي	US	Chicopee
+990145	كلاركسديل	US	Clarksdale
+254428	كليفتون	US	Clifton	نيوجيرسي
+333661	كاهوكيا	US	Cahokia
+197942	تشيريمخوفو	RU	Cheremkhovo
+994457	كاسل روك	US	Castle Rock
+198143	تشوسوفوي	RU	Chusovoy
+223496	تشيريو، آيتشي	JP	Chiryū-shi
+69364	كاروج	CH	Carouge
+11198998	شيتور	IN	Chittoor
+503469	ريف كاهول	MD	Cahul
+817954	كيوباتو	BR	Cubatão
+1017651	جنيوت	PK	Chiniot
+8693	Coswig	DE
+1003240	كانون سيتي	US	Cañon City
+985559	كلوفيس	US	Clovis	نيو مكسيكو
+162084	Chystiakove
+248922	كليفلاند هايتس	US	Cleveland Heights
+856151	تشيباتا	ZM	Chipata
+648810	كرو	GB	Crewe
+1185115	مدينة كيب تاون	ZA	City of Cape Town
+991435	سيوداد ديل كارمن	MX	Ciudad del Carmen
+935504	كورونيل اوفييدو	PY	Coronel Oviedo
+1637538	كابو دي سانتو أغوستينو	BR	Cabo de Santo Agostinho
+939602	كورسيكانا	US	Corsicana
+933380	كولاتينا	BR	Colatina
+527268	كاغواس	US	Caguas
+956745	كاكسيتو	AO	Caxito
+862466	جابهار	IR	Chabahar
+994452	كوميرك سيتي	US	Commerce City
+604283	كوفس هاربور	AU	Coffs Harbour
+197860	تشيباركول	RU	Chebarkul
+495826	تشيتا، آيتشي	JP	Chita
+754868	كمبرلاند	US	Cumberland	ماريلند
+25096	كابوياو	PH	Cabuyao
+577511	كاربوندال	US	Carbondale
+723588	كابيماس	VE	Cabimas
+52578	كونكورديا، انتري ريوس	AR	Concordia
+668676	كوليج بارك	US	College Park	ماريلند
+647079	تشيتشيبو	JP	Chichibu
+980040	سيدار بارك	US	Cedar Park
+956690	كورنوال	CA	Cornwall
+740241	Chojnice	PL
+984534	كون رابيدز	US	Coon Rapids
+1321216	Cuautitlán Izcalli	MX
+278877	تشيسكي تشين	CZ	Český Těšín
+534957	كيلبورن	US	Cleburne
+986135	Chhindwara	IN
+337478	تشادتسا	SK	Čadca
+198047	تشيرنوغولوفكا	RU	Chernogolovka
+676421	كلينتون	US	Clinton	آيوا
+983498	كاراغواتاتوبا	BR	Caraguatatuba
+757133	شاشابوياس	PE	Chachapoyas
+161980	تشيهيرين	UA	Chyhyryn
+916603	كودي	US	Cody
+1852070	كارولتون	US	Carrollton	جورجيا
+1482	كافيت سيتي	PH	Cavite City
+694322	تشيكوسه	JP	Chikusei
+504590	كلاوستال تسيللرفيلد	DE	Clausthal-Zellerfeld
+195215	Changhua City	TW
+988739	تشيليكوث	US	Chillicothe	أوهايو
+428829	كارنارفون	GB	Caernarfon
+594171	سيريس	US	Ceres
+272800	قرية جركز	TR	Çerkezköy
+217443	شياتورا	GE	Chiatura
+313640	كوتش بيهار	IN	Cooch Behar
+257859	كام	DE	Cham
+976999	كانيون	US	Canyon
+729006	اتشثام	GB	Chatham
+397905	كولومبيا	US	Columbia	ماريلند
+828753	كورونادو	US	Coronado
+268916	كوتج غروف	US	Cottage Grove
+844140	تشيكوشينو، فوكوكا	JP	Chikushino
+625458	كارميل-بي-ثي-سي	US	Carmel-by-the-Sea
+1963483	سيوداد لوبيز ماتيوس	MX	Ciudad López Mateos
+953506	كوداهي	US	Cudahy	كاليفورنيا
+2213391	كرويدون	GB	Croydon
+652856	كالافات	RO	Calafat
+983026	تشيليواك، كولومبيا البريطانية	CA	Chilliwack
+179757	تشيكوما	JP	Chikuma
+588482	كاربينتيريا	US	Carpinteria
+34995	كوبيخا	BO	Cobija
+932391	كولمبوس	US	Columbus
+577909	تشارلستون	US	Charleston	إلينوي
+694317	تشوشي	JP	Chōshi
+1992093	كورينث	US	Corinth	مسيسيبي
+368045	تشيستر	US	Chester	بنسيلفانيا
+840962	كونسيبسيون	PY	Concepción
+578277	شيكاغو هايتس	US	Chicago Heights
+994925	Corby	GB
+889618	Chuhuiv	UA
+913266	كوس باي	US	Coos Bay
+10762	كولديتس	DE	Colditz
+959443	تشيسترفيلد	US	Chesterfield
+852653	كوكاو بيتش	US	Cocoa Beach
+2346838	City of Johannesburg Metropolitan Municipality	ZA
+1251473	جكوال	PK	Chakwal
+988906	كوكونت كريك	US	Coconut Creek
+868700	سنتراليا	US	Centralia
+984581	كاستانهال	BR	Castanhal
+957934	كراون بوينت	US	Crown Point
+107624	كالابان	PH	Calapan
+211703	Carlow	IE
+841342	كانلونيس	UY	Canelones
+985304	كونيرز	US	Conyers
+917540	سيتي أوف كوميرسي	US	Commerce
+983683	كتاندوفا	BR	Catanduva
+723811	كابياتا	PY	Capiatá
+917838	رأس العين	TR	Ceylanpınar district
+376246	كليرلاكي	US	Clearlake
+219193	Chop	UA
+939959	كواوتلا	MX	Cuautla de Morelos
+30617	كارتاغو	CR	Cartago
+986629	كروفوردسفيل	US	Crawfordsville
+95144	شاتليه	BE	Châtelet
+1992901	تشانهاسين	US	Chanhassen
+69235	Cham	CH
+570312	كونسلهيرو لافايت	BR	Conselheiro Lafaiete
+1761143	كاماراجيبي	BR	Camaragibe
+20070	كريميتشاو	DE	Crimmitschau
+941136	Cruzeiro do Sul	BR
+577478	كريستال ليك	US	Crystal Lake
+962118	كليفلاند	US	Cleveland	تينيسي
+838660	تشينو	JP	Chino
+1451780	تشارنتساوان	AM	Charentsavan
+540861	كلينتون	US	Clinton	مسيسيبي
+2207351	كانتون	US	Canton	جورجيا
+280102	تشسكا	US	Chaska
+986070	خروديم	CZ	Chrudim
+1986600	كوتلر باي	US	Cutler Bay
+274193	كاب داي	FR	Cap-d'Ail
+12126543	شيترال	PK	Chitral
+213169	تشنغتشو	KP	Chongju
+913487	كوركوران	US	Corcoran	كاليفورنيا
+957697	كاشويرينها	BR	Cachoeirinha
+531446	كليرمونت	US	Clermont	فلوريدا
+179841	سيوداد اكونا	MX	Ciudad Acuña
+982554	كوبيل	US	Coppell
+1507709	كاماس	US	Camas
+161605	جلاج	PL	Czeladź
+1805206	كاميتا	BR	Cametá
+674320	سيرو دي باسكو	PE	Cerro de Pasco
+5675279	كولومبيا	US	Columbia	تينيسي
+502749	كوشم	DE	Cochem
+166866	كريسينت سيتي	US	Crescent City
+659823	كونواي	US	Conway	كارولاينا الجنوبية
+988926	كوبر سيتي	US	Cooper City
+736276	تشرنافودا	RO	Cernavodă
+626537	Comines	FR
+2013225	كودو	BR	Codó
+105548	تشيرنوشكا	RU	Chernushka
+113464	تشاتام كينت	CA	Chatham-Kent
+1012688	كورتيز	US	Cortez
+198135	تشودوفو	RU	Chudovo
+932346	كارترزفيل	US	Cartersville
+997107	كاكسياس	BR	Caxias
+996616	Cumbernauld	GB
+966657	كيب كانفرال	US	Cape Canaveral
+79423	كابوت	US	Cabot
+985260	تشاوتشيلا	US	Chowchilla
+577862	كالوميت سيتي	US	Calumet City
+68111	كياسو	CH	Chiasso
+1871106	كلايف	US	Clive
+217057	كلونمل	IE	Clonmel
+1515246	تشوبوك	US	Chubbuck
+1004897	كراتو	BR	Crato
+1020700	Castro Valley	US
+994203	كازين	BA	Cazin
+1017644	شمن	PK	Chaman
+577845	كلينسفيل	US	Collinsville	إلينوي
+985365	سيوداد ماديرو	MX	Ciudad Madero
+1022996	كالهون	US	Calhoun
+565795	تشيانجور	ID	Cianjur
+80092	سنتر بوينت	US	Center Point
+1026376	كامبو لارغو	BR	Campo Largo
+577336	كالبايوغ	PH	Calbayog
+236685	شاليكس، أين	FR	Challex
+2456192	كوكفل	US	Cookeville
+986526	Cáceres	BR
+732125	كاليفورنيا سيتي	US	California City
+1380739	كورتلاند	US	Cortland	نيويورك
+1642808	تشارسادا	PK	Charsadda
+733093	كوف	IE	Cóbh
+925424	Christchurch	GB
+852772	سيرينسيستر	GB	Cirencester
+79364	كلانتون	US	Clanton
+986387	كارديناس	CU	Cárdenas
+2046869	كلارمور	US	Claremore
+483715	كليرفيلد	US	Clearfield	يوتا
+249454	كامبردج	US	Cambridge
+2086257	Canton	US
+986168	كوكاو	US	Cocoa
+775299	تشبنهام	GB	Chippenham
+2794790	تشيكاشا	US	Chickasha
+1065488	تشيني	US	Cheney
+2527605	تشامبلي	US	Chamblee
+80067	كوليدج	US	Coolidge
+976904	سيدار هيل	US	Cedar Hill
+755862	كامبريدج	US	Cambridge	ماريلند
+948168	كلايتون	US	Clayton	كاليفورنيا
+135959	Caacupé	PY
+1998325	كانتون	US	Canton	مسيسيبي
+494533	Condé-sur-l'Escaut	FR
+1823331	كاسيلبيري	US	Casselberry
+1773340	كامبي	BR	Cambé
+859290	كلوكيه	US	Cloquet
+482523	كوتنوود هايتس	US	Cottonwood Heights
+1054450	Centurion	ZA
+575126	سينتراليا	US	Centralia
+50178	كاوايان	PH	Cauayan
+1193960	كوفينغتون	US	Covington	جورجيا
+2153124	كريستفيو	US	Crestview
+79942	كاليرا	US	Calera
+272649	جهارشنبة	TR	Çarşamba
+54273	سنترال فولز	US	Central Falls
+326771	Couvin	BE
+1940361	كليرفيل	US	Collierville
+754725	Carei	RO
+272948	Çukurova district	TR
+1962104	Chalco de Díaz Covarrubias	MX
+1913878	كورالفيل	US	Coralville
+985833	Clacton-on-Sea	GB
+612541	كريف كوير	US	Creve Coeur
+1692	كابادباران	PH	Cabadbaran
+1978865	كولومبيا هايتس	US	Columbia Heights
+532408	كونرسفيل	US	Connersville
+729304	قرطاج	US	Carthage	ميزوري
+312357	شنقيط	MR	Chinguetti
+992665	كانوك	GB	Cannock
+79926	كلاركسفيل	US	Clarksville	أركنساس
+782743	تشينهوي	ZW	Chinhoyi
+755226	تشيشاير	US	Cheshire
+153511	كاروبانو	VE	Carúpano
+79446	كامدن	US	Camden	أركنساس
+966922	كلايتون	US	Clayton	ميزوري
+2444930	كولوسا	US	Colusa
+1626913	كروكستون	US	Crookston
+3346357	ساندفور صدر	BD	Chandpur Sadar Upazila
+537877	تشارلز سيتي	US	Charles City
+483185	كلينتون	US	Clinton	يوتا
+197934	تشيردين	RU	Cherdyn
+749196	Castlebar	IE
+993200	تشيليلابومبوي	ZM	Chililabombwe
+79463	كوتنوود	US	Cottonwood
+1007037	سيركلفيل	US	Circleville
+56427	Capas	PH
+1020688	كاديز	PH	Cadiz
+79406	كاساس أدوبز	US	Casas Adobes
+974087	كوبيراس كوف	US	Copperas Cove
+6354	كاستل فسكاردو	IT	Castel Viscardo
+522025	كادأولزبورغ	DE	Cadolzburg
+222472	كليفلاند	US	Cleveland	مسيسيبي
+263684	Czechowice-Dziedzice	PL
+601137	تشيكوغو، فوكوكا	JP	Chikugo
+1006574	Carmichael	US
+315945	Consolacion	PH
+1002525	كوريبيب	MU	Curepipe
+991020	كوشوكتون	US	Coshocton
+951659	كليرمونت	US	Claremont	نيوهامبشير
+197890	تشيغيم	RU	Chegem
+387861	سيلينا	US	Celina
+2725457	Catia La Mar	VE
+1020709	كاتبالوجان	PH	Catbalogan
+67410	تشيلسيا	US	Chelsea
+985263	كوالينغا	US	Coalinga
+341728	Čukarica City Municipality	RS
+195144	كارول ستريم	US	Carol Stream
+1090050	شوست	UZ	Chust
+121943	كريست هيل	US	Crest Hill
+987126	تشامبلين	US	Champlin
+868777	كونو	US	Conneaut
+990685	تشينتشا ألتا	PE	Chincha Alta
+1010228	كارلايل	US	Carlisle
+996804	كوفيفيل	US	Coffeyville
+983745	كامب فيردي	US	Camp Verde
+948360	كريستال	US	Crystal
+1007232	Cholula de Rivadavia	MX
+727464	كونسبسيون ديل أوروغواي	AR	Concepción del Uruguay
+985266	كورتي ماديرا	US	Corte Madera
+2210265	كورديل	US	Cordele
+2087855	القاهرة	US	Cairo	جورجيا
+456490	Ciney	BE
+388435	كوليج بارك	US	College Park	جورجيا
+1010199	كلاركسبورغ	US	Clarksburg	فيرجينيا الغربية
+1001991	كارابانتشيل	ES	Carabanchel
+174886	Catarman	PH		سامار الشمالية
+95380	Chimay	BE
+373214	تشاو دوك	VN	Châu Đốc
+656378	كانيون لاكي	US	Canyon Lake
+985261	شينو فالي	US	Chino Valley
+30934	Concepcion	PH		Central Luzon
+478869	Chojnów	PL
+1984097	كليمسون	US	Clemson
+1074503	كوفينغتون	US	Covington	واشنطن
+957089	كلير ليك	US	Clear Lake
+989873	كريغ	US	Craig	كولورادو
+576395	كورنينغ	US	Corning	نيويورك
+532803	كالوا	DE	Calau
+835835	كارماذن	GB	Carmarthen
+3841	كولينا	CL	Colina
+2868524	جبوق	TR	Çubuk
+337683	شابلينا	BA	Čapljina
+745062	كريستون	US	Creston
+341777	تشاسلاف	CZ	Čáslav
+54564	Calumpit	PH
+1903180	كارول	US	Carroll
+197954	تشيريبانوفو	RU	Cherepanovo
+79472	كلاي	US	Clay	ألاباما
+1374678	سنترفيل	US	Centreville	فرجينيا
+6321	كالفي ديل أومبريا	IT	Calvi dell'Umbria
+850688	Chełmża	PL
+315851	كاركار	PH	Carcar
+2550281	بلدة كلينتون	US	Clinton Township
+48285	فيلا كارلوس باز	AR	Carlos Paz
+986894	كابيتولا	US	Capitola
+588999	سنترال بوينت	US	Central Point
+197691	تشابليغين	RU	Chaplygin
+1911118	جرمق	TR	Çermik district
+1012924	Ceadîr-Lunga	MD
+1017314	شولبون آتا	KG	Çolpon-Ata
+1827219	Ciudad Benito Juárez	MX
+197643	تشادان	RU	Chadan
+2997606	كورنينغ	US	Corning	كاليفورنيا
+974075	كوليفيل	US	Colleyville
+774973	كامبلسفيل	US	Campbellsville
+1763694	سويداد لينيال	ES	Ciudad Lineal
+337888	تشازما	HR	Čazma
+1961680	Comitán de Domínguez	MX
+2005284	كنبي	US	Canby
+982513	تشايلدريس	US	Childress
+665761	Comines-Warneton	BE
+931778	كاليباتريا	US	Calipatria
+33116	كام رنه	VN	Cam Ranh
+940349	شبوا فولز	US	Chippewa Falls
+1898089	سنترفيل	US	Centerville	آيوا
+985659	Ciechocinek	PL
+990985	كولبيبر	US	Culpeper
+1030194	كامبانا، مقاطعة بوينس آيرس	AR	Campana
+982028	كونفيرس	US	Converse
+980190	سيبولو	US	Cibolo
+606357	سيسنوك	AU	Cessnock
+777429	كيدرتون	US	Cedartown
+1105252	Chilakaluripet	IN
+983598	كاليستوغا	US	Calistoga
+221214	Cugir	RO
+1107962	كولدووتر	US	Coldwater
+103841	Candelaria	PH
+2010938	كولومبيا سيتي	US	Columbia City
+1099274	كلايتون	US	Clayton	كارولاينا الشمالية
+2318398	تشيلمسفورد	US	Chelmsford
+1005786	Cazenga	AO
+272856	جينة	TR	Çine
+1024822	تشامباراك	AM	Chambarak
+982482	كورو	US	Cuero
+1004062	كلايتون	US	Clayton	أوهايو
+502745	كرويسن	DE	Creußen
+649214	جرنغراتة	HU	Csongrád
+548367	Chartres-de-Bretagne	FR
+79436	سنترتون	US	Centerton
+1822776	كورنيليوس	US	Cornelius	أوريغن
+1108185	كوليرين	GB	Coleraine
+992265	خالاندري	GR	Chalandri
+862547	شالوس	IR	Chalus
+928609	كلوفيردالي	US	Cloverdale
+1068849	تشيكتاواغا	US	Cheektowaga
+1363104	كاناندياجو	US	Canandaigua
+80065	تشيكاسو	US	Chickasaw
+1007028	كولتاغ غروف	US	Cottage Grove
+1193800	Chirala	IN
+1650450	كوتاتي، سونوما	US	Cotati
+688557	كرانس مونتانا	CH	Crans-Montana
+5136840	Clyde	AU
+1766348	تشامارتين	ES	Chamartín
+532883	Chaibasa	IN
+249441	شيهاليس	US	Chehalis
+272362	جلدران	TR	Çaldıran
+483235	سنترفيل	US	Centerville	يوتا
+2074197	City of Belgrade	RS
+981520	كاميرون	US	Cameron	تكساس
+772563	كاراكاراى	BR	Caracaraí
+205956	كاندون	PH	Candon
+1018723	کوتبريج	GB	Coatbridge
+1763370	Chamberí	ES
+974334	كورينث	US	Corinth	تكساس
+1022973	كراولي	US	Crowley	لويزيانا
+1915489	Çay	TR
+2028004	كورنيليوس	US	Cornelius	كارولاينا الشمالية
+272867	جوريل	TR	Çivril district
+996502	كلايدبانك	GB	Clydebank
+1014171	كوفينغتون	US	Covington	لويزيانا
+464913	سيدادي فيلها	CV	Cidade Velha
+380987	كوكيوليس	FR	Coquelles
+985966	Cruz Alta	BR
+2464084	Country Club	US		فلوريدا
+1000191	كامبريدج	US	Cambridge	منيسوتا
+2153623	كوزيتا	US	Cusseta
+578911	كانتون	US	Canton	إلينوي
+1031051	كام فا	VN	Cẩm Phả
+1908058	جيلة	TR	Çiğli district
+1094355	ثيوداد جوثمان	MX	Ciudad Guzmán
+138589	تشونبوري	TH	Chonburi
+575518	تشيستر	US	Chester	إلينوي
+501789	كولونيل هايتس	US	Colonial Heights
+1380598	كوهوس	US	Cohoes
+336475	Ćuprija	RS
+994981	كالاوي	US	Callaway
+147955	Cuauhtémoc	MX		ولاية شيواوا
+505176	كالبة	DE	Calbe	سكسونيا أنهالت
+1922408	جمرة	TR	Çumra
+3753	كانيت	CL	Cañete
+80000	تشيلدرسبورغ	US	Childersburg
+655006	كلينتون	US	Clinton	ميزوري
+2375175	سنترفيل	US	Centerville	أوهايو
+575306	القاهرة	US	Cairo	إلينوي
+691583	كليفتون	US	Clifton	أريزونا
+962016	كريستوود	US	Crestwood	ميزوري
+876485	تشوو-كو	JP	Chūō-ku
+978199	كريستال سيتي	US	Crystal City
+1025149	كاديلاك	US	Cadillac
+2710598	تشيري هيل	US	Cherry Hill
+1033978	جزيرة كانفي	GB	Canvey Island
+1067432	Crespin	FR
+51434	Chodzież	PL
+1376400	كريستيانسبورغ	US	Christiansburg
+578589	كاونتري كلاب هيلز	US	Country Club Hills
+888946	شارخي دادري	IN	Charkhi Dadri
+755075	كاتونسفيل	US	Catonsville
+1003686	كومينغ	US	Cumming
+141522	شاتوغيه	CA	Châteauguay
+3723193	كولوني	US	Colonie
+1190907	Chirmiri	IN
+1763376	Centro	ES
+2346469	كاليميسا	US	Calimesa
+397626	كريكفينيسا	HR	Crikvenica
+2747508	Chamarajanagar	IN
+475816	كافالير سور مير	FR	Cavalaire-sur-Mer
+1026185	كلابوزو	VE	Calabozo
+666049	تشويو ياماناشي	JP	Chūō-shi
+837173	Cisnădie	RO
+198145	تشوخلوما	RU	Chukhloma
+111414	Coron	PH
+281481	كانتون	US	Canton	تكساس
+79650	سنتر	US	Centre	ألاباما
+1133193	كوتسفيل	US	Coatesville
+1016933	كوفنتري	US	Coventry	رود آيلاند
+770309	كوا	VE	Cúa
+990153	كومبرن	GB	Cwmbrân
+970371	كراولي	US	Crowley	تكساس
+575129	كارلينفيل	US	Carlinville
+2941325	كوربن	US	Corbin
+341056	Česká Třebová	CZ
+272709	Çaycuma	TR
+991454	كوكيل	US	Coquille
+779188	كوبر بيدي	AU	Coober Pedy
+959568	تشيليكوث	US	Chillicothe	ميزوري
+982603	كالدويل	US	Caldwell	تكساس
+2429670	كانتون	US	Canton	ماساتشوستس
+2638470	كلاركستون	US	Clarkston	جورجيا
+637500	Chumphon	TH
+69739	Calauan	PH
+1079635	Chūō-ku	JP		هوكايدو
+982006	تشانلفيو	US	Channelview
+931656	كلاريندا	US	Clarinda
+69530	Chêne-Bougeries	CH
+756590	Comănești	RO
+521702	كرنوت	CF	Carnot
+53503	كاردينالي	IT	Cardinale
+138548	كابي ماي	US	Cape May
+1907695	تشانوت	US	Chanute
+47036	Crespano del Grappa	IT
+278913	Chakradharpur	IN
+3292506	تشيسترتون	US	Chesterton
+1028151	كروسفيل	US	Crossville
+782857	سيانجوجو	RW	Cyangugu
+492976	Camalig	PH
+315965	قرطبة	PH	Cordova
+1050250	كاتالينا فوتهيلز	US	Catalina Foothills
+61617	كرغلينغن	DE	Creglingen
+955662	تشادرون	US	Chadron
+595297	شيروكي	US	Cherokee
+980878	كلاركستون	US	Clarkston	واشنطن
+997062	تشايافوم	TH	Chaiyaphum
+2360005	كلاركسفيل	US	Clarksville	إنديانا
+909119	Caerphilly	GB
+754721	Corabia	RO
+18730	Cërrik	AL
+79607	كوردوفا	US	Cordova	ألاسكا
+2290501	تشالاتنانغو	SV	Chalatenango
+2470953	كلوسون	US	Clawson
+4311291	Chapai Nawabganj Sadar Upazila	BD
+861194	شاندرابور	IN	Chandrapur
+1004085	Craigavon	GB
+1569290	كوداهي	US	Cudahy	ويسكونسن
+198140	تشوليم	RU	Chulym
+780330	كاربورو	US	Carrboro
+3887802	سنترال سيتي	US	Central
+530197	كوسفيغ	DE	Coswig
+576149	كولومبيا	US	Columbia	إلينوي
+79645	كروسيت	US	Crossett
+837157	كوفاسنا	RO	Covasna
+1144372	كامدن	US	Camden	كارولاينا الجنوبية
+976381	كارثاغ	US	Carthage
+424659	كاليدون	CA	Caledon
+1014306	كيبوليتي	AR	Cipolletti
+1020354	Carrickfergus	GB
+208727	Calabanga	PH
+1015899	تشانثابوري	TH	Chanthaburi
+79253	سنترفيل	US	Centreville	ألاباما
+755090	كلينتون	US	Clinton	ماريلند
+3098721	شوكتو	US	Choctaw
+177572	كلايد	US	Clyde
+2078535	Chorley	GB
+79539	كولومبيانا	US	Columbiana
+51438	Czarnków	PL
+41855	Calasiao	PH
+378782	كلينتون	US	Clinton	أوكلاهوما
+482408	سيدار هيلز	US	Cedar Hills	يوتا
+741400	كامبرلي	GB	Camberley
+117605	كريبل كريك	US	Cripple Creek
+198125	تشكالوفسك	RU	Chkalovsk
+1028791	كاميرون بارك	US	Cameron Park	كاليفورنيا
+1143667	كمبرلاند	US	Cumberland	رود آيلاند
+575118	كلينتون	US	Clinton	إلينوي
+473016	تشيريلاند	US	Cherryland
+1105423	كوكودي	CI	Cocody
+640469	Człuchów	PL
+3860	كونكون	CL	Concón
+2400043	كاسيروس	AR	Caseros
+1075869	Chūō-ku	JP		محافظة تشيبا
+988728	تشارشن	US	Chariton
+1019658	منطقة شاتوشاك	TH	Chatuchak
+3348568	سوقريا	BD	Chakaria Upazila
+757225	كوسبيكو	MT	Cospicua
+59276	Calaca	PH
+19307	Çorovodë	AL
+56424	Camiling	PH
+1931279	كولبي	US	Colby
+998858	كلومبينا	US	Columbiana
+328451	شانتيلي	US	Chantilly
+974104	كلوت	US	Clute
+4507771	Chatmohar Upazila	BD
+136507	شيري هيلز فيليج	US	Cherry Hills Village
+389086	كاربونديل	US	Carbondale
+315450	Compostela	PH		Davao Region
+2464107	Citrus Park	US		فلوريدا
+1774403	Camborne	GB
+274713	Calinog	PH
+748315	Caroebe	BR
+1914623	كريسكو	US	Cresco
+979808	كاغوا	VE	Cagua
+2957730	Char Fasson Upazila	BD
+527467	كولوين باي	GB	Colwyn Bay
+274693	Cabatuan	PH		بيسايا الغربية
+2201160	شفيوت	US	Cheviot
+2464051	Coral Terrace	US
+1132074	تشو-كو	JP	Chūō-ku
+1207951	تشيكوسا-كو	JP	Chikusa-ku
+986306	تشاردن	US	Chardon
+1637322	Cintruénigo	ES
+2248873	Çayeli	TR
+2251630	كلينتون	US	Clinton	تينيسي
+713170	Chiny	BE
+163464	تشارالافي	VE	Charallave
+66815	كلايتون	US	Clayton	ألاباما
+975782	كولومبوس	US	Columbus	تكساس
+2130302	كيسي	US	Cayce
+1007904	كوشينغ	US	Cushing
+56561	Castillejos	PH
+2462776	Commune of Mpanda	BI
+5088055	Chouddagram Upazila	BD
+670079	كليفيدون	GB	Clevedon
+1961329	Ciudad Lerdo	MX
+996048	كوليج	US	College
+2076280	كولومبيا	US	Columbia	مسيسيبي
+39933	Cadrezzate	IT
+1030509	كامبل ريفر، كولومبيا البريطانية	CA	Campbell River
+62611	Carmona	PH
+3349158	Cox's Bazar Sadar Upazila	BD
+755130	كلينتون	US	Clinton	كونيتيكت
+528541	تشالميت	US	Chalmette
+982334	كاريزو سبرينغز	US	Carrizo Springs
+2843015	تشاتسوورث	US	Chatsworth
+195287	Cauayan	PH
+1112702	Columbine	US
+2087489	كوتويي	DO	Cotuí
+823062	Carqueiranne	FR
+5151841	كملا آدرشة صدر	BD	Cumilla Adarsha Sadar Upazila
+2671609	جيروة	TR	Çayırova
+982574	كران	US	Crane
+755947	كارني	US	Carney
+1026633	كاليتا أوليفيا	AR	Caleta Olivia
+2470373	شارلستون	US	Charlestown	إنديانا
+2085574	Chiapa de Corzo	MX
+979151	كوميرك	US	Commerce	تكساس
+1924946	كانفيلد	US	Canfield
+629912	Castelmaurou	FR
+272568	جان	TR	Çan
+5094794	Chhatak Upazila	BD
+858120	كاغوازو	PY	Caaguazú District
+1125738	كونجليتون	GB	Congleton
+1013504	كارمل	US	Carmel	نيويورك
+1156273	تشو-كو، فوكوكا	JP	Chūō-ku
+1017477	كورتيناي، كولومبيا البريطانية	CA	Courtenay
+5071095	Chandina Upazila	BD
+1101367	Clifton	US
+55545	Cabiao	PH
+1089095	Cranford	US
+975928	كروكيت	US	Crockett
+272992	Çınar	TR
+274731	Carles	PH
+995730	كانال فولتون	US	Canal Fulton
+546485	كاسلفورد	GB	Castleford
+649200	كولومبيا فولز	US	Columbia Falls
+3347497	Chirirbandar Upazila	BD
+986644	كلوستون	US	Clewiston
+1922433	جهان بكلو	TR	Cihanbeyli
+681708	سنتر	US	Center	تكساس
+314422	Carmen	PH		دافاو ديل نورت
+1845955	Cuautitlán	MX
+1141046	كروسبي	GB	Crosby
+1250229	ششتيان شريف	PK	Chishtian
+1516159	كوليج بلاس	US	College Place
+1014564	Puerto Francisco de Orellana	EC	Coca
+55547	Cuyapo	PH
+970199	كانيون لاك	US	Canyon Lake
+272782	جليكخان	TR	Çelikhan
+657744	Căușeni	MD
+1072833	تشليسيتو	AR	Chilecito
+4518073	Chunarughat Upazila	BD
+934528	Camphin-en-Pévèle	FR
+179259	Crowborough	GB
+315923	Compostela	PH		بيسايا الوسطى
+191482	Cawayan	PH
+843001	Csorna	HU
+2601326	كولفيل	US	Colville	واشنطن
+843035	Celldömölk	HU
+388767	كارلايسل	US	Carlisle
+857746	Champdani	IN
+315144	Carmen	PH		كوتاباتو
+536567	كالوندرا	AU	Caloundra
+511908	كوفينغتون	US	Covington	فرجينيا
+574889	كرمي	US	Carmi
+755950	كروفتون	US	Crofton
+2213840	كريسويل	US	Creswell
+541209	كلينتون	US	Clinton	إنديانا
+53070	Cabarroguis	PH
+579711	قرطاج	US	Carthage	إلينوي
+1925085	كامبل	US	Campbell
+3749	كايكيونيس	CL	Cauquenes
+1774812	تشاتهام	US	Chatham	ماساتشوستس
+536312	Caballito	AR
+992397	خايذاري	GR	Chaidari
+401296	Cibinong	ID
+5168870	Coppice	GB
+867722	تشاتشيرسك	BY	Chachersk
+746329	سيبيتوكي	BI	Cibitoke
+2248619	جفلك كوي	TR	Çiftlikköy
+771986	Chepstow	GB
+548653	كلاريون	US	Clarion
+587765	Cleethorpes	GB
+1962248	سيوداد هيدالغو	MX	Ciudad Hidalgo
+1003869	كينثيانا	US	Cynthiana
+1012360	كاتوسا	US	Catoosa
+991602	كانلاون	PH	Canlaon
+2430250	كلاركستاون	US	Clarkstown
+620310	سيلنيا	US	Celina
+1890228	كوفينغتون	US	Covington	تينيسي
+1926997	كوركوران	US	Corcoran	منيسوتا
+956909	كاميرون	US	Cameron	ميزوري
+20295608	Chicoloapan de Juárez	MX
+142069	شومبلي	CA	Chambly
+2415330	تشاسيف يار	UA	Chasiv Yar
+972917	كوتولا	US	Cotulla
+117084743	Chūō Ward	JP
+2019171	كوفينغتون	US	Covington	إنديانا
+4507356	Charghat Upazila	BD
+191478	Cataingan	PH
+2551891	Candler-McAfee	US
+2231996	كورتلاند	US	Cortland	أوهايو
+1913996	كونكورديا	US	Concordia
+958049	كريت	US	Crete
+106063	كلوريندا	AR	Clorinda
+174162	كاسيغوران	PH	Casiguran
+208757	Caramoan	PH
+775610	كامروز	CA	Camrose
+2407253	كوتشران	US	Cochran
+754960	شيلوم	US	Chillum
+968158	كت بانك	US	Cut Bank
+3241371	كويتا	US	Coweta
+255736	كانون فولز	US	Cannon Falls
+95318	Chièvres	BE
+1914606	كلاي سنتر	US	Clay Center
+955113	Chavusy	BY
+53852	Casole Bruzio	IT
+1946865	كارفر	US	Carver
+1019598	منطقة كوم ثونغ	TH	Chom Thong
+3595678	Chang'an Town	CN		غوانغدونغ
+1147163	سايبرجايا	MY	Cyberjaya
+1011972	Chibuto	MZ
+244388	Cavallasca	IT
+1001696	سيليبريشن	US	Celebration
+2445485	كوليجدال	US	Collegedale
+426209	كلينتون	US	Clinton	ماساتشوستس
+3347479	Chuadanga Sadar Upazila	BD
+2641980	كلينسفيل	US	Collinsville	أوكلاهوما
+55625581	Commune Ntahangwa	BI
+2282347	كاري	US	Cary	إلينوي
+426922	Cousolre	FR
+1807599	كرستوود	US	Crestwood
+212969	Carigara	PH
+952886	كاروثرزفيل	US	Caruthersville
+1026010	كانال ونشستر	US	Canal Winchester
+2195827	تشيساغو سيتي	US	Chisago City
+982585	كولورادو سيتي	US	Colorado City	تكساس
+49361	Cabagan	PH
+2001181	تشارلز تاون	US	Charles Town
+2165314	بلدية بوبانزا	BI	Commune of Bubanza
+1026368	Chachoengsao	TH
+980525	كلوفرليف	US	Cloverleaf
+79480	سيترونيل	US	Citronelle
+212590	تشيرنا ناد تيسو	SK	Čierna nad Tisou
+1996108	كافالير	US	Cavalier
+974201	كولمان	US	Coleman	تكساس
+2570968	تشناران	IR	Chenaran
+1800737	Capixaba	BR
+314619	Cateel	PH
+1509984	كولفاكس	US	Colfax
+640223	Choszczno	PL
+953490	سيوداد أوجيدا	VE	Ciudad Ojeda
+2464065	Country Walk	US
+575429	كارليل	US	Carlyle
+1052560	سيداربورغ	US	Cedarburg
+970397	كنديان	US	Canadian
+2689380	كوميرك	US	Commerce	جورجيا
+954157	خوينا	PL	Chojna
+79478	كورنينغ	US	Corning	أركنساس
+1046519	Casa de Oro-Mount Helix	US
+2030859	كريستوود	US	Crestwood	كنتاكي
+642346	شوير، منغوليا	MN	Choir
+1005538	Czerwionka-Leszczyny	PL
+575467	شيليكوث	US	Chillicothe
+2872512	كاميلا	US	Camilla
+5029	كولون	CU	Colón
+753851	كامب سبرينغز	US	Camp Springs
+1247513	خولارغوس	GR	Cholargos
+305349	كلينتون	US	Clinton	كارولاينا الشمالية
+195258	Calatrava	PH
+315882	Carmen	PH		بيسايا الوسطى
+603146	Carlos Manuel de Céspedes	CU
+2156023	تشيبلي	US	Chipley
+991515	كنمور	CA	Canmore
+4513744	Chornobaivka	UA
+943380	تشيشمي	RU	Chishmy
+979382	كلاريندون	US	Clarendon
+241239	Carmen	PH		بوهول
+1013549	كانتون	US	Canton	داكوتا الجنوبية
+79336	تشارلستون	US	Charleston	أركنساس
+2672298	تشاناهون	US	Channahon
+555626	Coppenbrügge	DE
+953178	كارل جنكشن	US	Carl Junction
+1017691	كولد لايك	CA	Cold Lake
+5155470	Companiganj Upazila	BD		إقليم جاتجام
+1074444	تشينسالي	ZM	Chinsali
+146659	كلافام	GB	Clapham
+2233170	شارلوت	US	Charlotte	ميشيغان
+260614	Carano	IT
+998951	كولورادو سيتي	US	Colorado City	أريزونا
+198033	تشيرموز	RU	Chyormoz
+19457880	Cumilla Sadar Dakshin Upazila	BD
+999937	Chodov	CZ		إقليم كارلوفي فاري
+981859	كلاركسفيل	US	Clarksville	تكساس
+2570025	تشترلي ستريت	GB	Chester-le-Street
+314593	Caraga	PH
+754698	كوكيسفيل	US	Cockeysville
+201458	Červień	BY
+2074188	كلينتون	US	Clinton	كارولاينا الجنوبية
+142076	كاندياك	CA	Candiac
+2182879	كوتو دي كازا	US	Coto de Caza
+18681428	Cergy-Pontoise	FR
+492406	Culasi	PH
+208296	Cromer	GB
+111427	Culion	PH
+2785870	سيدار ميل	US	Cedar Mill
+578447	كاونتريسايد	US	Countryside
+1505746	كونيل	US	Connell
+587996	Cowes	GB
+49314	Claveria	PH		كاغايان
+1022170	Chokwe	MZ
+737276	Cehu Silvaniei	RO
+931612	Cosnes-et-Romain	FR
+1061305	كلارنس	US	Clarence
+1827599	شيكاغو ريدج	US	Chicago Ridge
+982045	كليفلاند	US	Cleveland	تكساس
+2068090	كاسل بينس	US	Castle Pines
+3892	كيوراناي لاهيو	CL	Curanilahue
+955205	كونراد	US	Conrad
+2746261	كولد سبرينغ	US	Cold Spring
+195676	Claveria	PH		مينداناو الشمالية
+2323222	تشيستر	US	Chester	كارولاينا الجنوبية
+2252920	سيدار ليك	US	Cedar Lake
+518992	Călan	RO
+174177	Castilla	PH
+1076003	تشوما	ZM	Choma
+69037	Collonge-Bellerive	CH
+79387	كامدين	US	Camden
+1374740	كيف سبرينغ	US	Cave Spring
+55546	Carranglan	PH
+59287	Cuenca	PH
+1126267	كونيلسفيل	US	Connellsville
+953943	تشارلزتون	US	Charleston
+612696	كاليس	US	Calais
+2432482	سنترفيل	US	Centerville	جورجيا
+3348460	Chatkhil Upazila	BD
+584115	تشامبوتون، كامبيتشي	MX	Champotón
+1986523	كورنينج	US	Corning
+1012203	سنتر سيتي	US	Central City
+1107717	كولتشستر	US	Colchester
+1065481	كلي إلوم	US	Cle Elum
+829385	Combloux	FR
+1014367	Călărași	MD
+850992	Costești	RO
+851037	Comarnic	RO
+3349024	Chaugachha Upazila	BD
+279130	Crissiumal	BR
+575272	كارولتون	US	Carrollton	إلينوي
+2312679	Calvillo	MX
+2010308	Carrollwood	US
+1104455	Coatepec	MX
+754074	كلاركسبورغ	US	Clarksburg	ماريلند
+3459236	كورام	US	Coram
+371354	كاستيلار	AR	Castelar
+2249559	جنرجق	TR	Çınarcık
+996351	كارينغتون	US	Carrington
+430661	تشوتبور	CZ	Chotěboř
+155748	Claver	PH
+2565407	كوخوتيبيكه	SV	Cojutepeque
+244193	Cagno	IT
+1926675	كاليدونيا	US	Caledonia
+15861	تشرنملي	SI	Črnomelj
+3782	شيمبارونغو	CL	Chimbarongo
+30033	Conner	PH
+967215	تشوتيا	US	Choteau
+2021260	Camenca	MD
+404652	Calape	PH
+1131767	كربونديل	US	Carbondale
+851056	Cristuru Secuiesc	RO
+1916590	تشاتهام	US	Chatham	إلينوي
+1375884	تشيستر	US	Chester	فرجينيا
+2565837	تشالشوابا	SV	Chalchuapa
+272745	Çağlayancerit	TR
+402839	كرومويل	US	Cromwell
+3779	شيلان فيجو	CL	Chillán Viejo
+1133095	كليرتون	US	Clairton
+1044689	كارورا	VE	Carora
+1513976	كوبيفيل	US	Coupeville
+1502643	Cottage Lake	US
+599087	Ciudad Constitución	MX
+5088147	Chauhali Upazila	BD
+755958	كلايمونت	US	Claymont
+522914	Crestline	US
+3242084	Castaic	US
+708408	Caotun Township	TW
+3459193	كوماك	US	Commack
+492363	Caluya	PH
+2215445	شلغوم العيد	DZ	Chelghoum Laïd
+2142739	تشرتش هيل	US	Church Hill
+2246527	سيركل بينس	US	Circle Pines
+978569	كولونيا	US	Colonia
+3742	كاسابلانكا	CL	Casablanca
+578659	Carterville	US
+2546441	ريف تشيوكاي	MY	Chukai
+857581	Chakdaha	IN
+139588	كوت سان لوك	CA	Côte Saint-Luc
+3348451	Chilmari Upazila	BD
+1221976	كومودورو	BR	Comodoro
+1806310	Coronel Sapucaia	BR
+267203	Cembra	IT
+504132	كولمبيرغ	DE	Colmberg
+3346057	سندنايش	BD	Chandanaish Upazila
+711787	Chūō-ku	JP		نييغاتا
+80062	كلينتون	US	Clinton	أركنساس
+3344934	ستلماري	BD	Chitalmari Upazila
+1903373	كوريدون	US	Corydon
+1100440	كليمونس	US	Clemmons
+3315989	Ciudad Evita	AR
+315900	Catmon	PH
+987296	كولما	US	Colma
+56533	Cabangan	PH
+635143	شومون سور لوار	FR	Chaumont-sur-Loire
+3885	كيوراكافاي	CL	Curacaví
+959254	كوستريب	US	Colstrip
+272667	جاتاق	TR	Çatak district
+3349088	Chhagalnaiya Upazila	BD
+130074	كاسل دايل	US	Castle Dale
+755851	تشيسترتاون	US	Chestertown
+1007418	كوبورغ	CA	Cobourg
+49363	Cordon	PH
+1004418	كارليسل	US	Carlisle
+2004588	كابانيما	BR	Capanema
+338616	Čelákovice	CZ
+173404	كولومبيو	PH	Columbio
+1351759	تشاتان	JP	Chatan
+1948398	Çobanlar district	TR
+274749	Concepcion	PH		بيسايا الغربية
+79704	كليو	US	Clio
+2019719	سيميشليا	MD	Cimișlia
+356971	Cabanglasan	PH
+2195685	كوتونوود	US	Cottonwood
+370254	سيوداد دي لا بلاتا	UY	Ciudad del Plata
+375371	Călimănești	RO
+56538	Candelaria	PH		Central Luzon
+962767	Chesham	GB
+6667	Cerbère	FR
+5072096	Changping Town	CN
+850982	Curtici	RO
+2388498	شاباريل	US	Chaparral
+2427389	سنتر لاين	US	Center Line
+1012122	Carol City	US
+508670	Chișineu-Criș	RO
+925446	Cimarron Hills	US
+1015160	Czersk	PL
+736594	Ciudad Mante	MX
+2027835	كونوفر	US	Conover
+684627	كلاي	US	Clay	نيويورك
+1235307	كان	GB	Calne
+1148244	Cypress Lake	US
+16191180	Central Los Angeles	US
+3459283	سنترال آيسلب	US	Central Islip
+384944	برانت	CA	County of Brant
+3778007	Chingford	GB
+580968	كابوداري	VE	Cabudare
+3459299	سينتيريتش	US	Centereach
+2634212	جانك	TR	Canik district
+1070428	تشيرتسي	GB	Chertsey
+1067838	تشارتر أوك	US	Charter Oak
+1963154	Chertanovo Yuzhnoye District	RU
+3031171	Chi Linh	VN
+2080364	كونست	GB	Consett
+3693997	كورونل سواريز	AR	Coronel Suárez
+2559543	تشارلتون	US	Charlton
+1034417	كاب إليزابث	US	Cape Elizabeth
+686736	تشيفيلكوي	AR	Chivilcoy
+1086117	Clark	US
+208738	Camaligan	PH
+3847	كولتايكو	CL	Coltauco
+1107673	كولكابيرهوا	BO	Colcapirhua
+1002807	كاشيو	GW	Cacheu
+729559	كاربنكرو	US	Carencro
+191490	Claveria	PH		ماسبات
+111438	Cuyo	PH
+969004	كوتلفيل	US	Cottleville
+712894	Cianjhen District	TW
+1013858	Chlumec nad Cidlinou	CZ
+155536	Cantilan	PH
+49362	Cabatuan	PH		وادي كاغيان
+600513	كونكورد	US	Concord	ميزوري
+855187	Câmpeni	RO
+69245	Cologny	CH
+978718	كولشستر	US	Colchester
+196114	Clarin	PH		مينداناو الشمالية
+5155471	Companiganj Upazila	BD		إقليم سلهت
+169127	Chitila	RO
+726538	كابيزويلا ديل فالي	ES	Cabezuela del Valle
+79307	كيف سبرينغز	US	Cave Springs
+754233	كالفرتون	US	Calverton	ماريلند
+272939	جوقرجة	TR	Çukurca
+407340	جربان	BG	Chirpan
+277935	Chittaranjan	IN
+68127	قطنوود	US	Cottonwood
+1008765	كليذرو	GB	Clitheroe
+12832	كابوغاو	PH	Cabugao
+341223	Český Brod	CZ
+2600941	كلايتون	US	Clayton	جورجيا
+174906	Catubig	PH
+289328	بلدية كاباريان	CU	Caibarién
+974536	سينكو رانش	US	Cinco Ranch
+1127452	Consolación del Sur	CU
+40393	Caba	PH
+2354222	Crown Heights	US
+1009261	كارليون	GB	Caerleon
+3843	كوليبيولي	CL	Collipulli
+1093741	Citrus Springs	US
+5154013	Commune of Gitega	BI
+1019936	Choceň	CZ
+536114	Carletonville	ZA
+3853920	بلدية بوكينانيانا	BI	Commune of Bukinanyana
+79266	كريولا	US	Creola
+1135270	كوراليس	US	Corrales
+1962823	Chertanovo Tsentralnoye District	RU
+5154022	بلدية ماكامبا	BI	Commune of Makamba
+4453916	بلدية نيانزا لاك	BI	Commune of Nyanza-Lac
+4401010	Commune of Matongo	BI
+2546427	كلاركسفيل	US	Clarkesville	جورجيا
+107460	Calintaan	PH
+2076159	كونواي	US	Conway	نيوهامبشير
+868423	Comalcalco	MX
+3196995	Commune of Rumonge	BI
+1133690	كليرفيلد	US	Clearfield	بنسيلفانيا
+575427	كولونا	US	Colona
+617647	كوميندادور، الياس بينيا	DO	Comendador
+1632497	كانياميرو	ES	Cañamero
+5153999	Commune of Busoni	BI
+722997	Chortoq	UZ
+192091	Caramoran	PH
+918787	Cramlington	GB
+3345863	كالدونيا	US	Caledonia
+1112926	Cheryomushki District	RU
+57121	Crissier	CH
+49062	Calayan	PH
+5154021	Commune of Kirundo	BI
+212958	Capoocan	PH
+886632	Channarayapatna	IN
+3790	شيبيكا	CL	Chépica
+2677190	تشاسكوموس	AR	Chascomús
+275810	Cajvana	RO
+14823641	Commune of Isale	BI
+406267	Caibiran	PH
+988747	كانون بيتش	US	Cannon Beach
+1026256	كاميري	BO	Camiri
+1570063	كولومبوس	US	Columbus	ويسكونسن
+483276	كولفيل	US	Coalville	يوتا
+1962047	Chilapa de Álvarez	MX
+355953	Cuartero	PH
+3296026	شيري فالي	US	Cherry Valley
+1084109	شيري هيل مول	US	Cherry Hill Mall
+1851883	Cheval	US
+955126	Cherykaw	BY
+2058437	تشيلسي	US	Chelsea	ميشيغان
+79249	كوردوفا	US	Cordova	ألاباما
+5154015	Commune of Kayanza	BI
+795395	تشستنوت	US	Chestnut Ridge
+2900960	Çilimli	TR
+1035471	كاراز	PE	Caraz
+404750	Catigbian	PH
+119624	Capalonga	PH
+1043575	كارميلو، أوروغواي	UY	Carmelo
+149271	Chudniv	UA
+1019479	تشيدر	GB	Cheddar
+665968	Chuí	BR
+2738888	قيتروس	US	Citrus
+627434	Carmen	PH		كاراجا
+985669	Chełmek	PL
+3709610	كليفتون بارك	US	Clifton Park
+1555482	Chornomorske
+212951	Calubian	PH
+979959	كلود	US	Claude
+2248630	جاماش	TR	Çamaş
+1517180	كاسكيد	US	Cascade
+407330	Cherven bryag	BG
+31219	سيسيرو	US	Cicero	نيويورك
+269506	Chiatura Municipality	GE
+1193830	Chümoukedima	IN
+3853908	بلدية موجينا	BI	Commune of Mugina
+2429681	كوهاسيت	US	Cohasset
+372315	كارفير	US	Carver
+2174376	سيدار هيلز	US	Cedar Hills	أوريغن
+3878	كونكو	CL	Cunco
+3708	كالديرا	CL	Caldera
+272985	جلدر	TR	Çıldır
+2876630	كروتون أن هادسون	US	Croton-on-Hudson
+882907	كوروزال تاون	BZ	Corozal
+3759	شايتن	CL	Chaitén
+2398391	كالوميت بارك	US	Calumet Park
+1962799	Chertanovo Severnoye District	RU
+167239	Cortlandt	US
+314318	Cagdianao	PH
+955589	Coalville	GB
+137716	Chūō-ku	JP		كوماموتو
+313926	Can-avid	PH
+940433	Cabixi	BR
+406226	Cabucgayan	PH
+208749	Canaman	PH
+3736	كاراهيو	CL	Carahue
+13025343	Chaophraya Surasak	TH
+155558	Carrascal	PH
+679238	Czaplinek	PL
+49313	Camalaniugan	PH
+2282438	Cumbum	IN		تاميل نادو
+5026722	كاميلوس	US	Camillus
+3295716	كوليسفيل	US	Colesville
+404775	Clarin	PH		بيسايا الوسطى
+67150	تشاتوم	US	Chatom
+1072679	تشيكوزن	JP	Chikuzen
+79527	كلارندون	US	Clarendon
+3240418	كانيلتون	US	Cannelton
+1093735	Citrus Hills	US
+1024093	كورونا دي توكسون	US	Corona de Tucson
+3349162	Char Rajibpur Upazila	BD
+5154020	Commune of Kiremba	BI
+69749	Cavinti	PH
+2248704	جفتلر	TR	Çifteler
+4018246	Commune of Gishubi	BI
+5154011	Commune of Gisuru	BI
+272722	جايرلة	TR	Çayırlı
+5154027	Commune of Musongati	BI
+657763	مقاطعة تشيتري	PA	Chitré
+1028261	كامبريدج	NZ	Cambridge
+1029918	Camp Pendleton South	US
+584966	Czarna Białostocka	PL
+241684	كوكرماوث	GB	Cockermouth
+755111	تشيسابيك بيتش	US	Chesapeake Beach
+954421	Chashniki	BY
+1020595	كوفنتري	US	Coventry	كونيتيكت
+3452286	كوبيغ	US	Copiague
+117810	Chard	GB
+816128	Calbiga	PH
+1845155	Cypress Gardens	US
+2190705	سنترال	US	Central
+3853840	Commune of Bugendana	BI
+3880	كيورا كايتشن	CL	Curacautín
+1065474	Chipping Norton	GB
+966181	شينوك	US	Chinook
+52591	Colón	AR
+142107	كووانسفيل	CA	Cowansville
+5154032	Commune of Ngozi	BI
+1873943	شيريفيل	US	Cherryville
+1131752	كولونيال بارك	US	Colonial Park
+559793	كايميتو	CU	Caimito
+5154044	Commune of Tangara	BI
+404825	Cortes	PH		بوهول
+155524	Cagwait	PH
+208717	Cabusao	PH
+1068972	Chegutu	ZW
+1014468	Caranavi	BO
+924100	Choroszcz	PL
+2061316	شوادانجا	BD	Chuadanga
+958240	كامبرلاند	US	Cumberland
+158420	Červený Kostelec	CZ
+3691	كالبوكو	CL	Calbuco
+2248795	جركش	TR	Çerkeş
+3850	كومباربالا	CL	Combarbalá
+1123806	كونسبسيون	AR	Concepción
+356442	Catarman	PH		مينداناو الشمالية
+1015157	Czarne	PL
+2442973	كال سيتي	US	Coal City
+1052498	Cedar Grove	US
+2199102	شاديوتين	GB	Chadderton
+754904	كلوفيرلي	US	Cloverly
+754623	كاليفورنيا	US	California
+3373286	Commune of Gisagara	BI
+970536	کوترال کو	AR	Cutral Có
+1137215	Country Club	US		كاليفورنيا
+1089271	كيب ماي كورت هاوس	US	Cape May Court House
+1044392	كارولينا	US	Carolina Beach
+339112	Černošice	CZ
+656758	Costa Marques	BR
+2327517	Chkhorotsqu Municipality	GE
+24017120	بلنسية	ES	City of Valencia
+1129639	Cookstown	GB
+272652	جات	TR	Çat district
+3804	كوديجيو	CL	Codegua
+65881	كليفلاند	US	Cleveland	ألاباما
+196097	Calamba	PH
+2466860	Chokhatauri Municipality	GE
+12835	Cervantes	PH
+3321325	Chichawatni	PK
+1013885	Chrastava	CZ
+1242795	كيندرفورد	GB	Cinderford
+2574398	كلارندون هيلز	US	Clarendon Hills
+38648	سيسيرو	US	Cicero	إنديانا
+141918	شيبوغامو	CA	Chibougamau
+9696391	Capão Redondo District	BR
+1028164	Caucagua	VE
+754697	كورال هيلز	US	Coral Hills
+5154040	Commune of Rutana	BI
+2575698	سرتي	US	Crete
+2901047	Çarşıbaşı district	TR
+2411306	Cotija de la Paz	MX
+2654603	Chajarí	AR
+4400859	Commune of Muhanga	BI
+3807	كويليميو	CL	Coelemu
+1070214	تشيراو	US	Cheraw
+341053	Česká Skalice	CZ
+663095	Corsham	GB
+1113251	Comala	MX
+2009745	Chashan Town	CN		غوانغدونغ
+5124156	سيوداد ماديرو	AR	Ciudad Madero
+1999201	كاندو	US	Cando
+2602007	كوفا	TT	Couva
+2437702	تشهارباغ	IR	Chaharbagh
+2843528	كلايبول	AR	Claypole, Buenos Aires
+981618	كامب سويفت	US	Camp Swift
+1028196	Cambria	US
+240979	جملدرة	TR	Çamlıdere
+1996975	Caterham	GB
+1025501	Cafayate	AR
+2158475	جتال بيكار	TR	Çatalpınar district
+5154018	Commune of Kiganda	BI
+273813	Calanogas	PH
+528875	Ciudad Ixtepec	MX
+122917	Chislehurst	GB
+4358315	Chkalovski district	RU
+142017	شارماني	CA	Charlemagne
+549434	كاتالينا	US	Catalina
+325736	Ciacova	RO
+372402	كاستروفيل	US	Castroville
+2097797	كاسيلدا	AR	Casilda
+3002001	كريغ	US	Craig	ألاسكا
+29018	Calanasan	PH
+174525	Cajidiocan	PH
+840817	كوردون	FR	Cordon
+174871	Capul	PH
+12834	Caoayan	PH
+1132048	كوري	US	Corry
+1033861	كانتون	US	Canton	كونيتيكت
+754443	تشيفيرلي	US	Cheverly
+17122629	Cazombo	AO
+5071033	Chandgaon Thana	BD
+2153535	Country Club Estates	US
+933355	Cañuelas	AR
+2223843	بلدة كوميرك	US	Commerce Township
+406317	Culaba	PH
+1026307	Chuy	UY
+1105429	Cocoa West	US
+340680	Česká Kamenice	CZ
+1012395	Carnoustie	GB
+3288991	كاتسكيل	US	Catskill
+2463831	Coulsdon	GB
+3308035	Ciénega de Flores	MX
+20221358	Catemaco	MX
+1071519	Chhatarpur	IN
+991363	كورنر بروك	CA	Corner Brook
+857735	Chakapara	IN
+1132688	Carnot-Moon	US
+963358	تشالكو	US	Chalco
+155568	Cortes	PH		كاراجا
+1089449	تشولوكاناس	PE	Chulucanas
+888941	تشرام	IR	Choram
+2230289	كلوفر	US	Clover
+1018505	Cambuslang	GB
+4259064	كليمنتي	SG	Clementi
+3836	كولبيون	CL	Colbún
+2545818	كليبورن	US	Claiborne
+3346557	Commune of Nyabihanga	BI
+1059129	محافظة تشاي نات	TH	Chai Nat
+2964558	Chota	PE
+272835	Çiftlik	TR
+5154026	Commune of Muramvya	BI
+708790	Chaojhou Township	TW
+2605356	Chiautempan	MX
+1028175	كمبورن	GB	Cambourne
+1105163	Cochrane	CA
+1138239	كورا	AU	Cowra
+1051957	كايامب	EC	Cayambe
+954186	كاملبتاون	AU	Campbelltown
+272978	جنكش	TR	Çüngüş
+1997497	Calpulalpan	MX
+1041805	كارليلس	US	Carlisle
+18697265	Cidade Ademar District	BR
+3785	شول شول	CL	Cholchol
+1018369	Corriverton	GY
+5154043	Commune of Ruyigi	BI
+124129	كليركينويل	GB	Clerkenwell
+195272	Candoni	PH
+1029922	Camp Pendleton Mainside	US
+2428972	Combee Settlement	US
+2000092	Ciudad Altamirano	MX
+2462636	Carterton	GB
+3728	كالي ارغا	CL	Calle Larga
+1139440	Crediton	GB
+48290	كوسكيون	AR	Cosquín
+980917	شيكماجالور	IN	Chikmagalur
+1020266	شارترز تاور	AU	Charters Towers
+1066711	شارلستون	US	Charlestown	رود آيلاند
+272692	جودر	TR	Çavdır
+9686033	Campo Limpo District	BR
+1124139	Concordia	MX		ولاية سينالوا
+747798	Coleford	GB
+3788	شونشي	CL	Chonchi
+1141856	Crozet	US
+2412213	تشيلي	US	Chili
+649241	Ciudad Arce	SV
+1058698	Chadwell Heath	GB
+1813015	جيجك طاغ	TR	Çiçekdağı
+2919593	Cantaura	VE
+2756591	تشوني	EC	Chone
+668275	Cullompton	GB
+2007855	خريسوبولي	GR	Chrysoupoli
+142391	كارينيون	CA	Carignan
+1067477	Charlton	GB
+2223832	بلدة تشيسترفيلد	US	Chesterfield Township
+1376378	كولينسفيل	US	Collinsville
+763824	جكرك	TR	Çekerek
+94603	جملي ييلا	TR	Çamlıyayla
+5102399	Chittagong Kotwali Thana	BD
+11168982	تشانساي	PE	Chancay
+2283865	كولد سبرينغز	US	Cold Springs
+893085	Cheltenham Township	US
+111402	Cagayancillo	PH
+1020942	Chatsworth	US
+936861	كريستوود	US	Crestwood Village	نيوجيرسي
+404799	Corella	PH
+3345117	سر بدراسن	BD	Charbhadrasan Upazila
+5154003	Commune of Cankuzo	BI
+1011389	Carluke	GB
+1772344	تشهاردانغه	IR	Chahardangeh
+3667188	شيربورغ	FR	Cherbourg
+770553	Chinaz	UZ
+5059398	Center Township	US		إنديانا
+2636013	Chatteris	GB
+1060628	Chambas	CU
+18466184	Cidade Tiradentes District	BR
+3306219	Conley	US
+1860411	كوتلرفيل	US	Cutlerville
+1023773	تشيودا	JP	Chiyoda
+754571	كابي سانت كلير	US	Cape St. Claire
+2008768	Cullowhee	US
+174575	Corcuera	PH
+888428	شمران	IR	Chamran
+1977617	شونجي	KZ	Chundzha
+1075607	Chocianów	PL
+20251740	Ciudad Melchor Múzquiz	MX
+1814407	كونينغ تاورز نوتيلوس بارك	US	Conning Towers Nautilus Park
+39416	Currimao	PH
+122909	Crystal Palace	GB
+875122	Csákvár	HU
+971555	كنيادا دي غوميز	AR	Cañada de Gómez
+1052557	سيدارهورست	US	Cedarhurst
+1138788	كراميرتون	US	Cramerton
+305029	Catford	GB
+1234905	Crewkerne	GB
+981365	كانوتيلو	US	Canutillo
+18465913	Cidade Dutra District	BR
+876321	Csömör	HU
+603136	Candelaria	CU
+27276	Clarkston Heights-Vineland	US
+1290928	كاريكارا ديل أورينوكو	VE	Caicara del Orinoco
+216088	Central Cikarang	ID
+155548	Carmen	PH		كاراجا
+1131985	Croydon	US
+982128	كاميرون بارك	US	Cameron Park	تكساس
+1016873	Cruz del Eje	AR
+2670707	جيقرة	TR	Çaykara
+1010263	كودنبيت	GB	Cowdenbeath
+2619996	جمشكزك	TR	Çemişgezek
+3313474	تشيسترلاند	US	Chesterland
+1190869	كاتيو	GW	Catió
+1134882	كاميبل تاون	US	Campbelltown
+14823669	بلدية موتيمبوزي	BI	Commune Mutimbuzi
+753806	تشيستر	US	Chester	ماريلند
+25425552	Cortazar	MX
+1028011	محافظة كامانا	PE	Camaná
+2670821	Çamlıhemşin	TR
+997029	Criuleni	MD
+932057	Cos Cob	US
+927810	Cha-am	TH
+2658192	Chaplynka	UA
+1139983	Cricova	MD
+2277969	Ciudad Serdan	MX
+3625184	Cuilápam de Guerrero	MX
+642008	Codru	MD
+2878559	Cadereyta de Montes	MX
+777884	Caledon	ZA
+1614034	Centre	NL
+4400828	Commune of Butaganzwa	BI
+3312424	كاتاكاوس	PE	Catacaos
+2374484	كولن	GB	Colne
+272352	Çal district	TR
+1009509	كولاك	AU	Colac
+5028588	كامبتون هيلز	US	Campton Hills
+4699596	القاهرة	US	Cairo	نيويورك
+1833112	كروثورن	GB	Crowthorne
+3864	كونتيولمو	CL	Contulmo
+2349440	جمعة يري	TR	Cumayeri
+2651278	Comonfort	MX
+20276636	Coyula	MX
+666295	Chipping Sodbury	GB
+1020273	Ciro Redondo	CU
+3381253	Cuitzeo del Porvenir	MX
+3430006	Chandragiri	IN
+2383121	كومستوك بارك	US	Comstock Park
+1072651	تشيكوجو	JP	Chikujō-machi
+639666	Crieff	GB
+1603067	Chulman	RU
+1203194	تشونان	JP	Chōnan-machi
+141547	كونتركور	CA	Contrecœur
+1999604	Castaños	MX
+1190666	Cuncolim	IN
+2007905	كامدن	US	Camden	مين
+1027108	Çaybaşı	TR
+4080544	Chowmuhani	BD
+475022	كومبرلاند	US	Cumberland
+1190690	Curchorem	IN
+675531	قاسم بازار	IN	Cossimbazar
+113101343	Chorrillos	PE
+2717325	تشادغان	IR	Chadegan
+2890579	Clay Township	US		إنديانا
+708216	Ciaotou District	TW
+5179975	كوكساكي	US	Coxsackie
+9694268	Cangaíba District	BR
+2045500	Callington	GB
+1074697	Chiredzi	ZW
+2343015	Chkhorotsqu	GE
+2736106	كروس لانيس	US	Cross Lanes
+2289933	Caracol	BR
+3676331	Commune of Cibitoke	BI
+174544	Calatrava	PH		رومبلون
+2694753	Castlewood	US
+2631684	جيراقجي	UZ	Chirakchi
+1026779	كاستليغار، كولومبيا البريطانية	CA	Castlegar
+2586202	Crystal Lake	US
+2733536	Cronulla	AU
+706704	Cijin District	TW
+3236687	Casma	PE
+101948176	قُرطبة	ES	Córdoba
+1374990	تشامبيرلاين	US	Chamberlayne
+70339	Colombier	CH
+2450904	كت أوف	US	Cut Off
+5181698	Craigieburn	AU
+3008796	القيس	EG	Cynopolis
+1012047	Cupar	GB
+712942	Cishan District	TW
+3695904	Chunian	PK
+27797571	Cadereyta Jiménez	MX
+2083896	Chorkuh	TJ
+3190049	Chandler's Ford	GB
+944734	Chigwell	GB
+5181916	Cranberry Township	US		بنسيلفانيا
+13025	كيوراريهيو	CL	Curarrehue
+2411653	تشاكباي	US	Chackbay
+1285592	Črnomerec	HR
+18466645	Cachoeirinha District	BR
+1075824	Choix	MX
+2734822	Conisbrough	GB
+2670870	Cide	TR
+3395452	Connah's Quay	GB
+727731	Colachel	IN
+3499515	Chivacoa	VE
+2125846	كوتاج غروف	US	Cottage Grove
+1034638	Capinota	BO
+1974698	كويمانس	US	Coeymans
+2261361	Chinde	MZ
+2553931	Clay Cross	GB
+5119375	Cicero Township	US		إلينوي
+3314928	تشيات لاك	US	Cheat Lake
+5033871	كانتون	US	Canton	نيويورك
+1953159	كارليس	US	Carlyss
+1202647	تشوسي	JP	Chōsei-mura
+722585	Caldicot	GB
+1006990	Cobham	GB
+999303	تشستمير	CA	Chestermere
+2972384	Cihuatlán	MX
+13635419	Cuijk	NL
+8345331	Chiconcuac de Juárez	MX
+47002	Carlton	AU		فكتوريا
+1025873	Caimanera	CU
+780815	Cliza	BO
+990746	Chimoré	BO
+1093428	Chynadiyovo	UA
+2005039	Cintalapa de Figueroa	MX
+3462028	سنتر موريشيس	US	Center Moriches
+5165600	Contra Costa Centre	US
+692297	تشامبلاين	US	Champlain
+3710260	كازينوفيا	US	Cazenovia
+913820	كابولتشر	AU	Caboolture
+3646262	Chakvi	GE
+1123798	Concepción de Ataco	SV
+889273	Chata Kalikapur	IN
+932423	تشينا	JP	China
+5024105	Calumet Township	US
+18466046	Cidade Líder District	BR
+2195108	Çameli district	TR
+2581413	كوفدالي	US	Covedale
+5029212	Canacona	IN
+2069940	Chipping Ongar	GB
+1010019	كامنوك	GB	Cumnock
+142206	شاندلر	CA	Chandler
+1156212	تشيزو	JP	Chizu
+5105558	Chowk Azam	PK
+1709322	Centenary District	ZW
+1085611	Carneys Point Township	US
+1022447	Cleckheaton	GB
+1522979	كرنفيلد	GB	Cranfield
+3460848	Congers	US
+272634	Çardak district	TR
+1129877	كوبرتاون	BS	Coopers Town
+2335129	Chorleywood	GB
+491952	Chamzinka, Chamzinsky District, Republic of Mordovia	RU
+20254830	Cacahoatán	MX
+1190631	Choutuppal	IN
+996703	Clonakilty	IE
+933194	كوينسام، دورانغو	MX	Cuencamé
+81019	تشامغردان	IR	Chamgardan
+25463423	الشلالات	MA	Chellalate
+2877571	كالفرتون	US	Calverton	نيويورك
+1002560	Comarapa	BO
+1792879	Canning Town	GB
+5144608	Colerain Township	US
+1754176	تشابكسر	IR	Chaboksar
+187978	Corralejo	ES
+677656	Cleator Moor	GB
+1108196	Coleshill	GB
+272375	Çamardı	TR
+1142811	Cuamba	MZ
+872377	Cherniakhiv	UA
+8262813	Caraballeda	VE
+1020576	Capilla del Monte	AR
+4448359	Ciudad Mendoza	MX
+2160826	Cranbrook	GB		المملكة المتحدة
+5050133	Castle Hill	AU
+1135979	Cosalá	MX
+2915712	Coogee	AU		نيوساوث ويلز
+4453823	Commune of Bwambarangwe	BI
+10262437	Cursino District	BR
+744317	كلستك	GB	Calstock
+708626	Chenggong Township	TW
+506848	Cosamaloapan	MX
+909079	Chunsky	RU
+48800	Chernyshevsk	RU
+196129	Concepcion	PH		مينداناو الشمالية
+2938844	كاريبيتو	VE	Caripito
+9685950	Campo Belo District	BR
+3708470	كراوفورد	US	Crawford
+578024	Carnforth	GB
+2756901	تشيستر	US	Chester	نيويورك
+494231	Coquimatlán	MX
+1062635	Chapala	MX
+13695957	Caijiapo	CN
+994412	Chipinge	ZW
+1018257	كوموكس، كولومبيا البريطانية	CA	Comox
+2944595	Cafunfo	AO
+1003286	Cottingham	GB
+20133103	Compostela	MX
+2300996	كوفرشم	GB	Caversham
+2187816	Champion Heights	US
+2842510	Cherry Hill	US
+2447236	Cerro Azul	MX
+1111888	Churapcha	RU
+970934	Chunchupalle	IN
+1071579	Chiaia	IT
+2457760	Cherdakly	RU
+1510510	Country Homes	US
+546193	كولومبيا	US	Columbia	كونيتيكت
+9037842	Columbia Township	US		ميزوري
+2982741	Collatino	IT
+20241676	Cocula	MX
+821906	Chany	RU
+9698149	Casa Verde District	BR
+18479100	Campo Grande District	BR
+2115563	جلتك	TR	Çeltik
+3344002	Celendín	PE
+3344351	Cajabamba	PE
+2119344	سينترفيل	US	Centerville
+14344229	Chendian Town	CN
+3709224	كاندور	US	Candor
+5088566	Chawkbazar Thana	BD
+149680	كوكفوستيرز	GB	Cockfosters
+3348263	Cutervo	PE
+81021	تشرمهين	IR	Chermahin
+11069569	Caitang	CN
+2252011	جتال زيتون	TR	Çatalzeytin
+5034015	Cantonment Thana	BD
+5091147	Chencun Town	CN
+3681838	Coatepeque	SV
+1998779	Calkiní	MX
+2448303	Cosolapa	MX
+910773	تشيغدومين	RU	Chegdomyn
+1721808	Chechelnyk	UA
+3793560	تشيكماغوشيف	RU	Chekmagush
+2351933	Chivay	PE
+1054191	Centre de Flacq	MU
+2006494	تشلفنت ست بتر	GB	Chalfont St Peter
+3476774	كامبرلاند هيل	US	Cumberland Hill
+11087676	Changli Town	CN
+3461439	سنتربورت	US	Centerport
+8004152	Capital Township	US
+116787	Comber	GB
+11053146	Chongfu Town	CN
+1766619	Chulumani	BO
+14091048	Chang'an	CN
+1129726	كوما	AU	Cooma
+1134243	Chesterbrook	US
+3663629	Catriel	AR
+2681944	Cranleigh	GB
+203050	سونجار	AO	Cuangar
+708677	Cigu District	TW
+1872769	Cutler	US
+1507095	Camano	US
+918845	Chernyanka	RU
+5103763	Chodavaram	IN
+142053	كوتيكوك	CA	Coaticook
+1072648	Cinnaminson Township	US
+858410	Cart Road	IN
+110812156	Castilla	PE
+1960322	Cheadle	GB		المملكة المتحدة
+712944	Cianjin District	TW
+2933923	Cinco Saltos	AR
+9176109	Coyuca de Catalán	MX
+2361780	Chapel-en-le-Frith	GB
+17623836	Cañar	EC
+1094630	Clackamas	US
+2088319	كابرا	IE	Cabra
+5180109	Coyuca de Benítez	MX
+1022781	كليفراك	US	Claverack
+2835036	كورتلاندفيل	US	Cortlandville
+1917547	Celestún	MX
+2543000	تشانغو	ID	Canggu
+272995	جرالة	TR	Çıralı
+5046840	Carrão District	BR
+3243751	Clayton-le-Woods	GB
+2671156	Çamoluk	TR
+2446069	كانتربوري	US	Canterbury
+9666	Croxley Green	GB
+20258263	Ciudad Fernández	MX
+1020789	Creel	MX
+2549952	Cottonwood West	US
+918673	جزيرة كمانو	US	Camano Island
+146676	كرايفورد	GB	Crayford
+1045948	Carterton	NZ
+1117869	Chiplun	IN
+1129607	كوهم	GB	Cookham
+2424690	جودر حصار	TR	Çavdarhisar district
+4371135	تشهاربرج	IR	Chahar Borj
+5163247	Consolação District	BR
+5124173	Ciudad de Armería	MX
+4506954	Chaltyr	RU
+386087	Catterick Garrison	GB
+2000148	Ciudad Tula	MX
+3708356	تشينانغو	US	Chenango
+3710140	كورنوال	US	Cornwall
+5158879	Concord Township	US		إنديانا
+3316435	كومستوك الشمالية الغربية	US	Comstock Northwest
+713090	Cieding District	TW
+9037998	Crocker Township	US
+11405878	Chiba New Town	JP
+2889052	Chichihualco	MX
+5059375	Center Township	US		إنديانا
+130685	كولي	AU	Collie
+5154000	Commune of Butezi	BI
+5055211	Cawang	ID
+5048200	Cascades	US
+5105564	Chowkbazar Thana	BD
+260317	Castlemaine	AU
+992866	Cuatro Ciénegas de Carranza	MX
+13769087	Cizhou Town	CN
+2448664	Chikola	RU
+547166	Castle Donington	GB
+2553556	Campo Quijano	AR
+2420710	كولون، بوينس آيرس	AR	Colón
+3287283	Carlos Casares	AR
+2201571	Costessey	GB
+8345288	تشيفي تشيس	US	Chevy Chase
+710249	Cihtong Township	TW
+735847	Chamrail	IN
+629497	تشيستر	US	Chester	نيوهامبشير
+1112176	Colts Neck	US
+2940279	Carrizal	VE
+7995243	Columbus Township	US
+647356	كوبورغ	AU	Coburg
+2597496	Cheadle Hulme	GB
+979010	Chula Vista	US
+52522	شويل شويل	AR	Choele Choel
+5034183	Canyon Country	US
+2652148	Chornomorske	UA
+728638	Cotgrave	GB
+5190309	Cruz Grande	MX
+3477020	Carle Place	US
+3499395	Chodov	CZ		Prague 11
+4025604	Chistoozyornoye	RU
+5139342	Cochituate	US
+3357981	كلاركسون	US	Clarkson
+2376216	كليفتون	GB	Clifton	المملكة المتحدة
+4518846	Chorny Yar	RU
+2633251	تشمستان	IR	Chamestan
+3894783	Chahuites	MX
+2651369	Cuerámaro	MX
+1107295	Cojímar	CU
+707733	Changjhih Township	TW
+4247181	Cunduacán	MX
+953667	Castillos	UY
+1960354	Ciudad Hidalgo	MX
+141571	كوتو دو لاك	CA	Coteau-du-Lac
+992586	Coronel Pringles	AR
+712769	Changbin Township	TW
+970821	كورينث	US	Corinth	نيويورك
+2375652	Cupcini	MD
+1898781	Cikcilli	TR
+142239	كوكشاير ايتون	CA	Cookshire-Eaton
+4559688	Costa Rica	MX
+1135297	Chihshang Township	TW
+4811373	تشاف وتشمخالة	IR	Chaf and Chamkhaleh
+275678	Chuarrancho	GT
+1621837	تشيرلاك	RU	Cherlak
+3263949	Cofradía	HN
+5018764	Calceta	EC
+5124159	Ciudad Miguel Alemán	MX
+1132458	Churchville	US
+546706	Chabany	UA
+5194336	Cunningham Township	US
+1021903	Chivhu	ZW
+861983	Chachanda	IN
+123365	Canonbury	GB
+1059457	خالاسترا	GR	Chalastra
+12218399	شتوكة	MA	Chtouka
+5161783	Connerton	US
+1024118	تشورلتون كمهاردي	GB	Chorlton-cum-Hardy
+950160	Comarca de Haro	ES
+272779	Çeltikçi	TR
+2457090	Chernomorsky	RU
+10929946	Chengyue Town	CN
+532847	Chinar	RU
+2017040	Chupa, Republic of Karelia	RU
+718340	Chutang Township	TW
+9037583	Chouteau Township	US		ميزوري
+14372756	Chikan	CN
+125777794	Carolina	US
+5052160	Cathays	GB
+984796	Chhora	IN
+5158893	Concord Township	US		أوهايو
+5025685	Cambuci District	BR
+2964506	الشرفة	DZ	Chorfa
+2482483	Chalan Pago-Ordot	US
+3709272	كونكورد	US	Concord	نيويورك
+11074599	Chengtian	CN
+861370	Chak Bankola	IN
+5191888	Cuauhtémoc	MX		ولاية كوليما
+5092313	Cherry Creek	US
+5130830	Clearcreek Township	US
+5188787	Crossroads	ZA
+5165559	Contla	MX
+4007095	Circoscrizione 5	IT
+1320799	Cabramatta	AU
+5147470	Collinsville Township	US
+988058	Caseyville Township	US
+929935	Copley Township	US
+1967078	Chernihivka	UA
+31915930	Cádiz City	ES
+54884	Cariamanga	EC
+20234998	Ciudad Mitras	MX
+7320272	Chuhuyivka	RU
+1094341	Ciudad Ayala	MX
+309382	Central District	TW
+55379	Candelaria	AR
+3309297	كرانبورن	AU	Cranbourne
+2503992	Coalisland	GB
+1874521	Chini Town	CN
+1135953	Corzuela	AR
+3392782	Caminos al Grao	ES
+1968782	Chagoda	RU
+4514667	Chertkovo	RU
+20265036	Coatzintla	MX
+764231	Chiro	ET
+1060709	Chambishi	ZM
+387107	Chicxulub Puerto	MX
+5059417	Center Township	US		إنديانا
+1001959	Cotacachi	EC
+2651808	Cuetzalan	MX
+1140962	Crook	GB
+5041319	Carlingford	AU
+5046649	Carrollton	US
+2876291	Countryside	US
+5059391	Center Township	US		إنديانا
+4504360	Central District	RU
+985769	Corfe Mullen	GB
+1827217	كتونهم	GB	Cottenham
+2393670	Chapel Allerton	GB
+3461799	Country Knolls	US
+858529	Chak Kashipur	IN
+1154656	كانديلاريا دي لا فرونتيرا	SV	Candelaria de la Frontera
+3789937	Circoscrizione 4	IT
+5068668	جالديران	IR	Chaldoran
+212477	Chernigovka	RU
+632020	Clane	IE
+777475	Claygate	GB
+22826817	Chignahuapan	MX
+927181	Clayton-le-Moors	GB
+10929375	Chengguan Town	CN		شنشي
+5130161	Clayton	AU
+3317773	Contamana	PE
+20262542	Crucecita	MX
+2941355	Castel Giubileo	IT
+20135029	Cosoleacaque	MX
+2602934	كوماركا ناخيرا	ES	Comarca de Nájera
+2000843	Chutove	UA
+1446963	Clarkston	GB
+2594146	Chandragadhi	NP
+489790	Chirundu	ZM
+4120924	Ceyranbatan	AZ
+1060403	Chama	ZM
+2565855	Congaz	MD
+2630628	Chocimsk	BY
+4872110	كاواد	AZ	Cavad
+5101314	Chintalapudi	IN		أندرا برديش
+2934668	Camberwell	AU
+5097602	Chilanga	ZM
+53960903	Calinan	PH
+987558	Cape Girardeau Township	US
+2736123	Carlton	GB
+861964	تشوار	IR	Chavar
+3311914	Cuajinicuilapa	MX
+31915927	Cáceres city	ES
+3007503	كوماناكوا	VE	Cumanacoa
+11174324	Cipedes	ID
+2941366	Castel di Leva	IT
+4508384	Chelak	UZ
+540975	كامبريا	US	Cambria
+10929466	Chengguan	CN		قانسو
+2313618	Codsall	GB
+20275232	Capulhuac de Mirafuentes	MX
+3015827	Chatham Township	US		نيوجيرسي
+2648511	Chalk Farm	GB
+2972817	Cinkassé	TG
+1170470	تشلفنت ست غيلس	GB	Chalfont St Giles
+14384424	Changpo Town	CN		غوانغدونغ
+277624	Casino	AU
+3311281	Copalillo	MX
+5032698	Canning Vale	AU
+5059432	Center Township	US		إنديانا
+2717202	Colotlán	MX
+1070775	Chesterfield Township	US		ميزوري
+11088833	Chunwan Town	CN
+14056382	Chengguan Town	CN		نينغشيا
+2512823	Chengxi	CN
+31853186	Chengguan Town	CN		شنشي
+751077	Concepción	BO
+2940794	Casal Palocco	IT
+4365374	تشوبر	IR	Chubar
+8345195	Chemax	MX
+1025657	Clanwilliam	ZA
+2274265	Chengbei	CN
+27772401	Chilón	MX
+11074532	Cheng'an Town	CN
+1013257	كوكنزي أند بورت سيتون	GB	Cockenzie and Port Seton
+1139817	Creve Coeur Township	US
+11092675	Chaoyang Town, Shouyang	CN
+24502	Crouch End	GB
+4620218	Cəhri	AZ
+5158754	Concord	AU
+20233565	Colinas del Aeropuerto	MX
+5184731	Crete Township	US
+3424066	Challapalle	IN
+3516605	Chervonohryhorivka	UA
+9037890	Concord Township	US		ميزوري
+14454951	Chuanbu Town	CN
+2651028	Coaldale	CA
+10929291	Chengdong Town	CN		غوانغدونغ
+1099314	Clayton Township	US
+2447301	Chavinda	MX
+3478150	Carolina Forest	US
+5048182	بلدة كاسكاد	US	Cascade Township
+5091195	Cheng'an, Xinle	CN
+2346743	كوددينغتون	GB	Cuddington
+11110165	تشايغوباو	CN	Chaigoubu
+10929545	Chengguan	CN		قانسو
+15207968	Catamayo	EC
+5043625	Carmen de Areco	AR
+14410452	Changbu	CN
+61249432	Coyotepec	MX
+2624797	تشقابل	IR	Chaqabol
+5122899	Citrus Park	US		أريزونا
+2885138	Concord Township	US		أوهايو
+631325	Ciudad Mier	MX
+27769953	Copainalá	MX
+4151204	Ciudad Guadalupe Victoria	MX
+3344173	Chupaca	PE
+2984657	Comarca de Arnedo	ES
+13725265	Chengzhuang Town	CN		خبي
+14378786	Caotan Town	CN		غوانغدونغ
+5028556	Campsie	AU
+5122271	Cisséla	GN
+5192880	كولتشث	GB	Culcheth
+24001933	Castelldefels	ES
+3708795	كونكلين	US	Conklin
+3709221	كولينس	US	Collins
+5115216	تشوانكو، مقاطعة مينهي	CN	Chuankou
+2723837	Cosío	MX
+19691766	Chigiri	RU
+2595446	Cootamundra	AU
+5150535	Comandante Andresito	AR
+2659033	Churchdown	GB
+5035372	Capilla de Guadalupe	MX
+20211392	Chanal	MX
+11175455	Cisaranten Kulon	ID
+13711463	Changning Town	CN		شنشي
+3412886	Chilamathur	IN
+1072669	Chesterfield Township	US		نيوجيرسي
+9038041	Cullen Township	US
+2087641	Clarenville	CA
+4120953	Corat	AZ
+11053661	Cuizhuang Town	CN
+540674	Carapachay	AR
+24001670	Cornellà de Llobregat	ES
+2145476	Capilla del Señor	AR
+988083	Carbondale Township	US
+131412531	Cayma	PE
+5130036	Clay Township	US		إنديانا
+130483284	Chilca	PE		إقليم جونين
+20275581	Chiautla	MX
+5140553	Coedffranc	GB
+5167419	Coolbaugh Township	US
+1044568	Caroline Springs	AU
+272565	Çamyuva	TR
+10929471	Chengguan Town	CN		قانسو
+2934642	Camatagua	VE
+5189639	Croydon	AU		فكتوريا
+14408005	Chengjiang Town	CN		غوانغدونغ
+899563	كومبانا	RO	Cumpăna
+5072074	Changliu	CN
+2626650	كيتسكاني	MD	Chițcani
+886587	Chechakhata	IN
+5134267	Clinton Township	US		أوهايو
+629427	Caister-on-Sea	GB
+11091174	Caojiang Town	CN
+2940798	Casalotti	IT
+1014545	Cardenden	GB
+10929480	Chengguan Town	CN		قانسو
+1920150	Canyon Rim	US
+11176393	Ciumbuleuit	ID
+886299	Chelad	IN
+1103985	Chikrand	IN
+858395	Chak Bansberia	IN
+1896629	Canfield Township	US
+3788554	Circoscrizione 3	IT
+56241563	Ciudad Real City	ES
+5092874	Chesapeake Ranch Estates	US
+24011946	Chiclana de la Frontera	ES
+2334880	Chickerell	GB
+3693428	Cordovil	BR
+2240615	Cheam	GB
+3664474	Centocelle	IT
+984943	Cariaco	VE
+5071555	Chang'an, Gaocheng	CN
+2457807	Cheryomushki	RU
+744517	Chalford	GB
+2609993	Carlos Tejedor	AR
+5124140	سيوداد كاناتلان	MX	Canatlán
+2475716	Calverton	GB
+3788575	Circoscrizione 2	IT
+4006999	Circoscrizione 6	IT
+2391379	Chemerivtsi	UA
+2506113	Carlton Colville	GB
+247843	كاردونا، أوروغواي	UY	Cardona
+14380109	Changshan Town	CN
+13025353	Chum Phae	TH
+2974855	Ciudad Bolivia	VE
+5789868	Coscomatepec de Bravo	MX
+5138934	كويلسكيل	US	Cobleskill
+5765860	Cherán	MX
+5034002	Cantonment	US
+628212	Černý Most	CZ
+3430139	Chebrolu	IN		أندرا برديش
+18671878	Ciudad Manuel Doblado	MX
+2049676	Coppull	GB
+754568	Chesapeake Ranch Estates-Drum Point	US
+1945471	Chikhli	IN
+54117	كارهيو	AR	Carhué
+1045308	Carrum Downs	AU
+1249896	Cramond	GB
+10929443	تشنغوان	CN	Chengguan	قانسو
+131412522	Ciudad Satelite	PE
+5066838	Chagallu	IN		أندرا برديش
+11087578	Changning Town	CN		شانشي
+14381485	Changqi Town	CN		غوانغدونغ
+10929467	Chengguan Town	CN		قانسو
+1894159	Cumru Township	US
+5168291	Copala	MX
+986043	Caicara de Maturín	VE
+13692351	Chencang	CN
+11053011	Chongwen Town	CN
+85751503	Char Fasson	BD
+11135777	Chidong Town	CN
+10929456	Chengguan Town, Xunyang	CN
+14415328	Chuantang Town	CN
+5188776	Crosspointe	US
+60768623	Cupang	PH
+29430296	Cartagena Casco	ES
+954528	كدوورث	GB	Cudworth
+10929474	Chengguan Town, Hanyin	CN
+1920352	بلدة كومستوك	US	Comstock Township
+962170	Comandante Luis Piedrabuena	AR
+2924106	Cumnor	GB
+3476871	كارنيز بوينت	US	Carneys Point
+5124799	Ciyu	CN
+721388	Chandur	IN
+4541631	Çəmənli	AZ
+11053646	Cui'erzhuang Town	CN
+1018959	Cornwall	CA
+990041	Collier Manor-Cresthaven	US
+3005483	Croydon	AU		نيوساوث ويلز
+4506838	Çaylı, Qazakh	AZ
+3416910	Cheepurupalli	IN
+4514827	Chesma	RU
+5039632	كارينغبا	AU	Caringbah
+11060287	Changxing Town	CN
+1612902	Countesthorpe	GB
+20241694	Cuautepec de Hinojosa	MX
+2344562	Chinnor	GB
+20138891	Ciudad Olmeca	MX
+2585146	Century Village	US
+2061387	كوكس غرين	GB	Cox Green
+2638544	Copceac	MD
+3695060	Coseley	GB
+3071379	Čento	MK
+5184301	Cresaptown	US
+6394302	Chorteppa	TJ
+961963	Centreville Township	US
+5595331	County of Grande Prairie No. 1	CA
+24002162	Colmenar Viejo	ES
+14153899	Caiguan Town	CN
+674808	Chapui	IN
+2918802	كامبرداون	AU	Camperdown
+5102908	Chloraka	CY
+20222319	Cuitláhuac	MX
+1071575	Chiaiano	IT
+13112020	Chennithala-Thripperumthura Grama Panchayat	IN
+610285	Colney Heath	GB
+5099017	شيلانس	EC	Chillanes
+2689111	Ciudad Tecún Umán	GT
+2476358	Charlton Kings	GB
+10929472	Chengguan Town, Yongdeng	CN
+13899978	Chicheng Town	CN
+2916395	Chippendale	AU
+24011583	Cuenca city	ES
+10929428	Chengguan Town	CN		قانسو
+4992166	Croxteth	GB
+2598852	Carindale	AU
+14583192	Changpo Town	CN		هاينان
+4025593	Chern	RU
+5133138	Clifton	GB
+110961720	Castle town of Kagoshima	JP
+2544458	Ceres	AR
+4230853	Conkal	MX
+9037437	Center Township	US		آيوا
+5024796	Cam	GB
+5084196	Charleston Township	US
+6394311	Chorbogh	TJ
+1003362	سترسدال	ZA	Citrusdal
+2398355	Carryduff	GB
+3666307	Charka	IN
+5772898	Clover Creek	US
+20236387	Coalcomán de Vázquez Pallares	MX
+2471775	Clowne	GB
+1845556	Cainscross	GB
+3867357	Casas Grandes	MX
+109318277	Central Tacarigua	VE
+14414559	Chetian Town	CN
+1776567	Center Township	US		بنسيلفانيا
+2984186	Coloncito	VE
+27772384	Chicomuselo	MX
+3010762	Cúpira	VE
+985273	Chinchilla	AU
+2964046	Chiépo	CI
+11110106	Chaibu Town	CN
+3001983	Cradley Heath	GB
+14258486	Chishuiyuan Town	CN
+885624	Char Brahmanagar	IN
+3016644	Clinton Township	US		نيوجيرسي
+2257374	Campo Largo	AR
+5199901	Cyncoed	GB
+3009694	Céchi	CI
+378395	Char Maijdia	IN
+2586177	Chiugiana-La Commenda	IT
+5019410	بلدة كاليدونيا	US	Caledonia Township
+10929510	Chengguan Town	CN		شنشي
+11180266	Chimen Town	CN
+51016	Czerwonak	PL
+5189761	Crucecita	AR
+3428272	Chimakurthi	IN
+10928472	Changba Town	CN		يونان
+10929511	Chengguan	CN		قانسو
+2927134	Cebil Redondo	AR
+28056717	Candelaria	MX
+2005264	بلدة كارولتون	US	Carrollton Township
+19721756	Chusovskoye Urban Settlement	RU
+2368948	الشوافعة	MA	Chouafaa
+20237286	Calimaya de Díaz González	MX
+20275246	Cardenas	MX
+5576951	Cuartel V	AR
+11176407	Cicaheum	ID
+3423970	Chagalamarri	IN
+657123	تشري هينتون	GB	Cherry Hinton
+14285163	جيانتشنغ	CN	Cibihu Town
+1615894	Cheadle	GB		إنجلترا
+4514209	Chornushyne	UA
+5088507	تشويبدة	IR	Chavibdeh
+1058666	Chadiza	ZM
+5148266	Colonia del Sol	MX
+2566363	Carrigtwohill	IE
+13164564	Chixi Town	CN
+20241361	Cajititlán	MX
+55607500	Chokoyan	TD
+5181931	Cranbourne East	AU
+2975618	Clarines	VE
+957522	Casal Morena	IT
+2941365	Castel di Guido	IT
+2270700	Chadwell St Mary	GB
+885599	Chapari	IN
+14392521	Changning	CN
+2964328	Chogoria	KE
+3317724	Caballococha	PE
+23992550	Cerdanyola del Vallès	ES
+10883065	Chande Town	CN
+14379925	Cheban Town	CN
+973355	Cromwell	NZ
+4378019	Colburn	GB
+8004045	Cuba Township	US
+985411	Cuisnahuat	SV
+13953716	Changfeng Town	CN		خبي
+13935926	Caizi	CN
+20218631	Colinas del Roble	MX
+123605	Chelsfield	GB
+14157001	Changchunbu	CN
+3392733	Ciutat Vella	ES
+5142966	Colehill	GB
+769304	Campton Township	US
+5167577	Coombe	GB
+20405629	الشعراء	MA	Choara
+1893417	Caln Township	US
+11186092	Cigending	ID
+14453442	Chuanpu Town	CN
+985418	Caluco	SV
+1044023	Carnikava	LV
+20225431	Ciudad Gustavo Díaz Ordáz	MX
+5033924	Canton Township	US		إلينوي
+5094021	Chestnuthill Township	US
+9189566	Chełm	PL
+8344891	Charcas	MX
+14285672	Caohai Town	CN
+13544031	Ciseureuh	ID
+14412793	Chikeng Town	CN		غوانغدونغ
+15209282	Cheektowaga Northwest	US
+1846916	كلنبروك	GB	Colnbrook
+4776329	Castle Bromwich	GB
+5092506	Cherry Valley Township	US
+5025561	Cambridge Township	US
+2020511	Colden Common	GB
+20229329	Chiautla de Tapia	MX
+10929492	تشينغوان	CN	Chengguan
+11092573	Chaoyi Town	CN
+131323654	Centenario	PE
+2443359	Costești	MD
+15166673	Capacho Nuevo	VE
+13832880	Changgucheng Town	CN
+5100085	Chinaganjam	IN
+8345212	Chena Ridge	US
+11060308	Changning Town	CN		شنشي
+1035409	Carapeguá	PY
+10929453	Chengguan Town, Shibing	CN
+2481568	Coronel Dorrego	AR
+1623878	Chistye Bory	RU
+10929549	Chengguan Town, Jingning	CN
+13976369	Chengjiao Town	CN
+2420303	تشترود	IR	Chatrud
+2458271	Chafford Hundred	GB
+20275386	Cerritos	MX
+11175057	Cipadung Kidul	ID
+5024916	Camalú	MX
+13843540	Chengguan Town	CN		شنشي
+11073122	Charbagh Town	CN
+9037650	Clay Township	US		آيوا
+5158877	Concord Township	US		بنسيلفانيا
+14007285	Chenshi Town	CN
+2330083	Chotomów	PL
+10928960	Chuiyang Town	CN
+3246516	Capitán Sarmiento, Buenos Aires	AR
+780560	Chak Enayetnagar	IN
+956080	Castel Fusano	IT
+3005485	Croydon Park	AU
+3665760	تشالشتر	IR	Chaleshtar
+5116580	Church Crookham	GB
+11053617	Cuijiamiao Town	CN
+5197219	Cwmavon	GB
+20256568	Carlos A. Carrillo	MX
+10997530	Cumbum	IN		أندرا برديش
+5181934	Cranbourne North	AU
+14452643	Chigang Town	CN
+2482882	Corowa	AU
+996085	Chienge	ZM
+539151	Ciudad Insurgentes	MX
+5146570	College Township	US
+13859604	Chengwei Town	CN
+11060494	Changguo Town	CN
+712977	Checheng Township	TW
+99632664	Ciudad Real	GT
+14408594	Chayang Town	CN
+14249605	كويهوا	CN	Cuihua Town
+5090177	Cheltenham	AU
+137660346	سيوداد ساندينو	NI	Ciudad Sandino
+1894547	Channahon Township	US
+14260765	Chenghai Town	CN
+11074023	Cilin Town	CN
+150191	Colindale	GB
+14176730	Changming	CN
+10860052	Campanar	ES
+11038078	Chennur	IN		تلنكانة
+10929425	Chengguan Town, Pingli	CN
+5032799	بلدة كانون	US	Cannon Township
+1950329	Cowley	GB
+325376	Cheddleton	GB
+2943098	Caulfield North	AU
+4515802	Chik	RU
+2602865	Comarca de Santo Domingo de la Calzada	ES
+927987	Castel di Decima	IT
+11060267	Changle Town, Pinglu	CN
+2962633	Chencha	ET
+5139909	Cocoyoc	MX
+4517607	Chudei	UA
+2520804	Clipstone	GB
+2940807	Casanay	VE
+5758968	Cavalero	US
+11069559	Caiyun Town	CN		يونان
+13134307	Chysts	BY
+14414513	Chiguang Town	CN
+2962862	تشستر هيل	AU	Chester Hill
+11173868	Cipadung Kulon	ID
+5136991	Clyde North	AU
+5130024	بلدة كلايتون	US	Clay Township	ميشيغان
+5173908	Cosham	GB
+13202577	Chorkuh jamoat	TJ
+16302153	Cacalomacán	MX
+14283513	Cangshanxi Town	CN
+14315376	Chuanliao Town	CN
+652070	Crigglestone	GB
+128438	Cherrybrook	AU
+5033865	Canton	GB
+7996445	Cedar Creek Township	US		إنديانا
+11102314	Chennur	IN		أندرا برديش
+5098625	Childwall	GB
+5088729	اشبانات	MA	Chbanate
+4386146	Coolangatta	AU
+3404679	Crumlin	GB		ويلز
+5069048	Chalong	TH
+721344	Chintalavalasa	IN
+8311323	České Budějovice 2	CZ
+968765	Caravelí	PE
+13741622	Caiyuan Town	CN		خبي
+5134255	Clinton Township	US		أوهايو
+31851635	Chahe	CN		خبي
+10929390	Chengguan Town, Hezheng	CN
+5167537	Coolspring Township	US
+2457921	Cherusti	RU
+9037948	Cottleville Township	US
+14585611	Changfeng Town	CN		هاينان
+11197161	Cibaduyut	ID
+13719443	Chishui Town	CN		شنشي
+5049691	Castelli	AR
+4507352	Charghat	BD
+5158876	Concord Township	US		أوهايو
+31914790	Cartagena city	ES
+11053935	Cherial	IN
+664930	Czaniec	PL
+1776555	Chippewa Township	US		بنسيلفانيا
+13762722	Chenggouji Town	CN
+3350503	Canterbury	AU		نيوساوث ويلز
+1712242	تاراغوا	BO	Charagua
+1074618	Chipping Norton	AU
+20402574	شرفاء مدغرة	MA	Chorfa M'Daghra
+2992237	Condell Park	AU
+10944589	Cunrui Town	CN
+1896023	Champion Township	US
+11052686	ChongxingTown	CN
+4506545	Chaadayevka	RU
+24014376	Coria del Río	ES
+20275842	Ciudad del Maiz	MX
+5089917	Chellaston	GB
+5043870	كارنيغي	AU	Carnegie
+13723730	Changning Town	CN		خبي
+2379504	Chocznia	PL
+5130164	Clayton	GB
+1109698	Collingwood	AU
+3306480	Crookes	GB
+2720312	Cowes	AU
+24020097	Catarroja	ES
+1992321	Crofton Park	GB
+20261553	Chinautla	MX
+3014459	Chester Township	US		نيوجيرسي
+11091058	Caosi Town	CN
+10915992	Chigan Town	CN
+5026748	Camilo Ponce Enríquez	EC
+13782367	Cishan Town	CN
+5033929	Canton Township	US		أوهايو
+10929551	Chengguan Town	CN		قانسو
+985989	Churuguara	VE
+56604891	Colón	MX
+3740264	Cheremshan	RU
+11055180	Chuandao	CN
+1769310	Collier Township	US
+14035780	Changning Town	CN		تشينغهاي
+5056343	Cecil Township	US
+990061	Cala Millor	ES
+991489	Costa Teguise	ES
+24014388	Camas	ES
+14064100	Chengguan Town, Longde	CN
+1010457	Center Grove Township	US
+4516209	Chirkey	RU
+2136719	Cheslyn Hay	GB
+23986947	Cieza	ES
+14304360	Caiyuan Town	CN		جيجيانغ
+13947195	Chenzhuang Town	CN		خبي
+5167827	بلدة كوبر	US	Cooper Township
+2740386	Crofton	GB		ويكفيلد
+4208884	Cacalchén	MX
+12054760	Chełm Śląski	PL
+2587882	Castle Pines North	US
+14082972	Cuifeng Town	CN		شانشي
+1076154	Chongwe	ZM
+5062190	Centralia Township	US		إلينوي
+932404	Columbia Township	US		أوهايو
+20237474	Cocotitlán	MX
+11053097	Chongxi Town	CN
+609302	Cadishead	GB
+5179122	Coventry Township	US
+27783245	Czuby Północne	PL
+120824853	Concepcion Uno	PH
+3489292	Ciudad Orinoco	VE
+5130929	Clearwater County	CA
+5187462	Croesyceiliog	GB
+5050941	Casula	AU
+4242325	Crucita Parish	EC
+20275048	Campestre las Palomas	MX
+2392547	Cojușna	MD
+14277655	Caoba Town	CN
+20269033	Chinameca	MX
+14584549	Chongxing Town	CN		هاينان
+3430089	Choppadandi	IN
+14158276	Chongxin Town	CN
+23649433	Coihueco	CL
+20402960	الشطيبة	MA	Chtaiba
+11173692	Cirangrang	ID
+14372562	Cangcheng Town	CN
+14165725	Caishen Town	CN
+5093734	Chester Township	US		أوهايو
+11175864	Cipaganti	ID
+3416958	Chityal	IN
+2511569	Casa Grande	PE
+5069823	Chamkoroma	TZ
+5167985	Cooranbong	AU
+5101686	Chippewa Township	US		أوهايو
+5104873	Choppington	GB
+140563692	Catalunan Grande	PH
+2937166	Capacho Viejo	VE
+5124142	Ciudad Cuauhtémoc	MX
+5069844	Chamorshi	IN
+3541520	Chaek	KG
+1088574	Chermside	AU
+20235612	Coatetelco	MX
+1657891	Coronel Du Graty	AR
+5130327	Clayton South	AU
+13778010	Chewang Town	CN
+149701	Church End	GB
+11119877	Chumi	CN
+2196849	Carlton in Lindrick	GB
+5069921	Champaign Township	US
+256652	Cortland Township	US
+12478819	Cigereleng	ID
+10929377	Chengguan Town, Qianyang	CN
+5059400	Center Township	US		إنديانا
+763513	Cremorne	AU
+14183167	Ciying Town	CN		يونان
+12116357	Chiajna	RO
+2963374	Chichiriviche	VE
+10929422	Chengguan Town, Langao	CN
+868112	كوبادين	RO	Cobadin
+5039633	Caringbah South	AU
+11073132	Charak Town	CN
+5132026	Cleveland	US
+75422948	Chaltia	IN
+20149459	Ciudad de Jocotitlán	MX
+11091076	Caozhuang Town	CN
+3662992	Castelluccia	IT
+10930015	Chengzhao Town	CN
+14389730	Chang'an Town	CN		غوانغدونغ
+12110632	Clinceni	RO
+2525611	Chineham	GB
+11073123	Charbagh	CN
+10744554	Carroll Township	US		ميزوري
+27768042	Ciudad de Rafael Lara Grajales	MX
+3430352	Chandarlapadu	IN
+4507348	Charbhadrasan	BD
+3666115	Chandpur	IN		بنغال الغربية
+3399883	سيفن ماور	GB	Cefn Mawr
+841879	Cleveland Township	US
+7995552	Charlestown Township	US		إنديانا
+20229170	Casa Blanca	MX
+5051163	Catacocha	EC
+5181944	Cranbrook	GB		إنجلترا
+5091564	Chenzhuang Town, Lingshou County	CN
+1033731	Canterbury	AU		فكتوريا
+642543	Coronel Marcelino Maridueña	EC
+16898471	Câmpina	RO
+5056649	Cedar Creek Township	US		إنديانا
+2916708	Cordero	VE
+10929624	Chengnanzhuang Town	CN
+11088872	Chunrong Town	CN
+20222195	Coyutla	MX
+13829009	Caohe Town	CN
+137716805	Cruz Blanca	PE
+3696493	Cranbrook	GB		المملكة المتحدة
+5018858	كلكت	GB	Calcot
+4210483	Calderitas	MX
+11048367	Chahe	CN		قويتشو
+18483386	Center of Fortaleza	BR
+5139618	Cockington	GB
+491521	Colquencha	BO
+5139597	Cockett	GB
+987815	Coloma Township	US
+5102536	Chitvel	IN
+5167630	Coomera	AU
+12479313	Cisaranten Bina Harapan	ID
+20237451	Citara	MX
+2946161	Centro Storico	IT
+2956006	شاندرا	KM	Chandra
+5133240	كليفتون هيل	AU	Clifton Hill
+84763814	Čakovice	CZ
+5181937	Cranbourne West	AU
+5062323	Centre Township	US
+14170708	Chama Township	CN
+4227390	Cócorit	MX
+28173696	Cheliyama	IN
+14453960	Chegang Town	CN
+580329	بلدة كولومبيا	US	Columbia Township
+10929506	Chengguan Town	CN		شنشي
+137591962	Crespa Floresta	MX
+16898453	Caracal	RO
+11117630	Chunlin Town	CN
+5120039	Cilybebyll	GB
+18385079	Carenage	TT
+5673055	Carmody Hills-Pepper Mill Village	US
+5161784	Connersville Township	US
+1893897	Coal Township	US
+5019409	Caledonia Township	US
+10929357	تشنغوان	CN	Chengguan	قانسو
+5158902	Concord West	AU
+13950686	Chengguan	CN		قانسو
+20276134	Cojumatlán de Régules	MX
+10929429	Chengguan	CN		قانسو
+20136919	Cuapiaxtla	MX
+2981173	كوبرام	AU	Cobram
+20221724	Chocaman	MX
+12191100	القارة، قنا	EG	Continent
+4295663	Chermen	RU
+5051473	Catarama	EC
+2940792	Casal Boccone	IT
+10870889	Congying Town	CN
+28419329	Chaipat	IN
+12426676	Chillakallu	IN
+10929449	تشنغوان	CN	Chengguan	قانسو
+20237410	Chapultepec	MX		ولاية مكسيكو
+5199740	Cymmer	GB
+13915057	Caofeng Town	CN
+2443240	Clanfield	GB
+13650024	Chegem Vtoroy	RU
+5098987	Chilkur	IN		تلنكانة
+14285003	Caojian Town	CN
+5084211	Charlestown	AU
+14274726	Cangling Town	CN
+1648663	Colombres	AR
+20138909	Colinas del Sol	MX
+20261722	Cuacnopalan	MX
+11087622	Changsa	CN
+5133152	كليفتون	GB	Clifton	إنجلترا
+20233549	China	MX		ولاية نويفو ليون
+11091066	Caochuan Town	CN
+10919808	تشويماتان	CN	Chuimatan Town
+5094614	Cheylesmore	GB
+5066424	Chaddesden	GB
+24012756	Ciempozuelos	ES
+5118335	Churulia	IN
+13475206	Concepción del Oro	MX
+10894876	Cejing Town	CN
+137700465	Cayhuayna	PE
+27536893	الشويحية	MA	Chouihia
+5097591	Chilamkur	IN
+8311324	České Budějovice 3	CZ
+3634304	Clayhall	GB
+7990045	County of Wetaskiwin No. 10	CA
+14259840	Chang'an Town	CN		يونان
+73164050	Ciudad Peronia, Villa Nueva, Guatemala	GT
+11190536	Cibaduyut Kidul	ID
+14304258	Changtu Town	CN
+11060317	Changjiahe Town	CN
+20237288	Calixtlahuaca	MX
+96972685	Caigong Village	TW
+5145966	Collaroy	AU
+14332231	Changjiang Town	CN
+126204406	Carayaca	VE
+2918690	Center Township	US		بنسيلفانيا
+5096576	Chicureo	CL
+52555450	Calahorra	ES
+16898167	Caransebeș	RO
+1750792	Conewago Township	US
+5188285	Cross Creek Township	US
+10878540	Cholaqtërek	CN
+10929241	Chengdong Town	CN		خبي
+16898098	Curtea de Argeș	RO
+11087556	Changhua Town	CN
+17279980	Capula	MX
+11110123	Chaijia Town	CN
+11060376	Changzhuang Town	CN		خبي
+5167541	Coolum Beach	AU
+12112989	Cornetu	RO
+1917133	Comeytrowe	GB
+13025352	Chum Het	TH
+5042941	Carlton	AU		نيوساوث ويلز
+1092821	Corund	RO
+65277192	Crevillente	ES
+24002121	Ciutadella	ES
+5155118	Como	AU
+11011496	Chinnamandem	IN
+11091036	Caojiawu Town	CN
+31853995	Changgang Town	CN		غوانغدونغ
+5178562	بلدة كورتلاند	US	Courtland Township
+1898300	Credit River	US
+13747455	Ciyushan Town	CN
+5644570	Clark Township	US
+113131921	Cheok Ka Village
+20578300	Chakkittapara Grama Panchayat	IN
+16890238	Chilca	PE		منطقة ليما
+3634018	Crofton	GB		إنجلترا
+10744766	Central Township	US		ميزوري
+14062512	Chenou Town	CN
+613371	Clay Township	US		أوهايو
+113973951	Chaguaramas	VE		غواريكو
+10929407	Chengguan Town, Ningshan	CN
+5136817	كلايدتش	GB	Clydach
+1144879	Currie	GB
+5758884	Caucel	MX
+5027251	Camp Hill	AU
+2053639	Crumlin	GB		أيرلندا الشمالية
+11042112	Cengtai Town	CN
+137503076	تشيتشيغالبا	NI	Chichigalpa
+19836149	Chishminsky possoviet	RU
+52104122	Chah Ab	AF
+19736927	Champahati	IN		بنغال الغربية
+28403197	Chebrolu	IN		أندرا برديش
+5092557	Cherryville Township	US
+930297	Cabruta	VE
+4516373	Chistenke
+12478700	Cibaduyut Wetan	ID
+48724274	Chapra	IN
+11052742	Chongning Town	CN
+24015224	Cambrils	ES
+24016460	Calatayud	ES
+3666269	Chapeltown	GB
+5017696	Cairnlea	AU
+2427568	Church	GB
+5101947	Chirnside Park	AU
+672969	Chobruchi	MD
+23986680	Carmona	ES
+666891	Cala Ratjada	ES
+5149882	Columbia Township	US		إنديانا
+5127629	Clarkson	AU
+5087702	Chatham Township	US		إلينوي
+5041414	Carlisle Township	US
+5197228	Cwmbach	GB
+20133261	Concepción de Buenos Aires	MX
+13891773	Caowotan Town	CN
+5026863	Cammeray	AU
+5130758	Clear Lake Township	US
+16300999	Caja Seca	VE
+3661407	Casal de' Pazzi	IT
+12218880	شعيبات	MA	Chaibate
+1848958	Chesterton	GB		Cambridgeshire
+3699382	Cumberland Township	US		بنسيلفانيا
+5099060	Chillicothe Township	US		إلينوي
+20275622	Chilchota	MX
+1847588	Chautara	NP
+7921615	County of Vermilion River	CA
+14093017	Changshanzi Town	CN
+13721207	Ciyutuo	CN
+20136917	Cuapiaxtla de Madero	MX
+5188069	Crosland Moor	GB
+10748091	Churintzio	MX
+5132034	Cleveland	AU
+20222295	Cuautlapan	MX
+14372942	Chishui Town	CN		غوانغدونغ
+20237467	Coatepec Harinas	MX
+13734836	Chenjiapu Town	CN
+11078296	Chuaigutuan Town	CN
+14181756	Cuihua Town	CN
+5196386	Custom House	GB
+12188834	الشراط	MA	Cherrat
+14169610	Changxingbu Town	CN
+5066500	Chadstone	AU
+14157724	Changshi Town	CN
+1776535	Catshill	GB
+2940169	Carrara	AU
+17070452	Çaşgyn	TM
+14333000	Changlai Town	CN
+987855	Canteen Township	US
+11048325	Chahe Town, Weining County	CN
+20265009	Coacoatzintla	MX
+5061924	Central Township	US		إلينوي
+5168050	Coorparoo	AU
+5025563	بلدة كامبريدج	US	Cambridge Township
+11161898	Cipetir	ID
+5179814	Cowplain	GB
+5034501	Capalaba	AU
+5018506	Calamvale	AU
+5073132	اتشابلهل	GB	Chapelhall
+10929669	Chengnan Town	CN
+13756297	Chenguantun Town	CN
+4511998	Chervlyonnaya	RU
+5099264	Chilwell	GB
+13729226	Chenzhuang Town	CN		شنشي
+3679103	Claremont	AU		أستراليا الغربية
+27783246	Czuby Południowe	PL
+2739794	Chainpur	NP
+4517176	Chontaul	RU
+61304888	Cedral	MX
+1014448	Colquiri	BO
+4514018	Chernolesskoye	RU
+5157131	Compton	GB
+13928332	Chedao	CN
+13695417	Changqing	CN
+4025590	Cherkizovo	RU
+14035483	Chengguan Town, Datong	CN
+3001830	Cove	GB
+132445275	Capultitlán	MX
+5090687	Chemung Township	US
+5766039	Chichimila	MX
+1938248	بلدة كلايد	US	Clyde Township
+3412946	Chandra Nagar	NP
+13211221	Chelno-Vershiny	RU
+14030040	Changchi Town	CN
+8345250	Cheshire Village	US
+5116246	Chunchi	EC
+5069871	Champadanga	IN
+5145731	Colinton	GB
+10929939	Chengzhuang Town	CN		شانشي
+11090969	Caowu Town	CN
+20235606	Chiconcuac	MX
+13867038	Chiyan Town	CN
+13966192	Changdao	CN
+10982784	Chinnagotti Gallu	IN
+5072698	Chanubanda	IN
+1026636	Caleta de Fuste	ES
+3430274	Chandra Sekhara Puram	IN
+14152564	Changqi Town	CN		قويتشو
+5182059	Crane Township	US
+5054518	Caulfield South	AU
+5193974	Cumberland Township	US		بنسيلفانيا
+24017189	Cullera	ES
+5120330	Cincinnati Township	US
+5069475	Chamarru	IN
+5128608	كلاتربريج	GB	Clatterbridge
+13905964	Changshanyu Town	CN
+5032320	Canford Heath	GB
+14411509	Changtan Town	CN
+5817332	Chah-e Akrami	IR
+4863466	County of Barrhead No. 11	CA
+134072221	Cuijiazhuang Township	CN
+3428135	Chennekothapalle	IN
+5759515	Cañada Real	ES
+50010790	Cardonal, Atitalaquia	MX
+5745614	Campestre Flamboyanes	MX
+15209275	Chebrolu	IN		أندرا برديش
+11069561	Caitingqiao Town	CN
+24002268	Calella	ES
+20132934	Comachuén	MX
+5086919	Chartiers Township	US
+125777795	Cataño	US
+16898097	Câmpulung	RO
+13941896	Chabu Town	CN
+5134298	Clintonia Township	US
+23986665	Carcaixent	ES
+5028783	Camrose County	CA
+14060955	Chenyuantan	CN
+13699046	Caobi Town	CN
+5087762	Chatou	CN
+5661507	Cholul	MX
+61127668	Cerralvo	MX
+20276317	Constitución el Salado	MX
+5068854	Chalkwell	GB
+5039589	Carina	AU
+10929784	Chengchuan Town	CN
+22290693	Chandpara	IN
+5188053	Crosby Township	US
+1894028	Colebrookdale Township	US
+14170912	Changtian Town	CN		قويتشو
+5084233	Charlestown Township	US		بنسيلفانيا
+1104802	Coburg North	AU
+3765308	Chapirevula	IN
+3437549	Cambridge Park	AU
+4516171	Chiri-Yurt	RU
+11069560	Caiyun Town	CN		يونان
+11054814	Chankou Town	CN
+31503089	Chowdepalle	IN
+10955180	Chapchal	CN
+20138157	Cuichapa	MX
+2368247	Claines	GB
+5033931	Canton Township	US		بنسيلفانيا
+1920306	بلدة تشوكولاي تشارتر	US	Chocolay Charter Township
+5194706	Curepe	TT
+15506930	Choeng Thale	TH
+5182068	كراينبروك	AU	Cranebrook
+962848	Center Township	US		إنديانا
+5071237	Chandole	IN
+20135264	Coxcatlán	MX
+23988057	Cabra	ES
+49901639	Ciudad de Lázaro Cárdenas	MX
+24012608	Coín	ES
+60444755	Chari Anantapur	IN
+5770675	Ciudad Morelos	MX
+5115287	Chubin Dar	IR
+5130021	Clay Township	US		بنسيلفانيا
+5025275	Cambria Township	US
+20236293	Charo	MX
+30024808	Città di Castello	IT
+11053819	Cuimu Town	CN
+21907229	Camden Haven	AU
+5170698	Corio	AU
+19735986	Chak Alampur	IN
+3656770	Capayán	AR
+14060530	Chuandi Town	CN
+10929768	Chengzi Town	CN		يونان
+5054509	كولفيلد	AU	Caulfield
+9037470	Central Township	US		ميزوري
+20276535	Concordia	MX		كواويلا
+5089940	Chelluru	IN
+5099257	Chiluvuru	IN
+49850547	Ciudad Camargo	MX
+12888378	Calabazar de Sagua	CU
+10896931	Chëmirchek	CN
+5148071	Colona Township	US
+5792267	Cruce de Arinaga	ES
+4515305	Chechen-Aul	RU
+20136884	Cuanajo	MX
+3661397	Casal Bruciato	IT
+11054651	Cuo'e Town	CN
+25054015	Choggu Mmanaayili	GH
+5015815	Cabramatta West	AU
+5099379	Chimmad	IN
+19836225	Chegem urban settlement	RU
+2439907	Claremont	AU		تسمانية
+3695963	Cottesloe	AU
+5178917	Cove Bay	GB
+20261503	Chapulco	MX
+24008529	Callosa de Segura	ES
+16898191	Câmpia Turzii	RO
+5175343	Cotham	GB
+5200316	Cypress County	CA
+16898140	Codlea	RO
+11053008	Chongwen Town, Jingyang	CN
+5939834	Ca'n Picafort	ES
+24001928	Castellar	ES
+120824864	Concepcion Dos	PH
+5100115	China Pandraka	IN
+5069202	تشم غلك	IR	ChamGolek
+24014381	Castilleja de la Cuesta	ES
+11060375	Changzhuang Town	CN		خبي
+5134269	Clinton Township	US		إنديانا
+4506939	Chalna	RU
+7017693	County of Newell	CA
+5105481	Chouteau Township	US		إلينوي
+4228484	Colorines	MX
+3697096	Crestmead	AU
+13683962	Cuifeng Town	CN		شنشي
+5130342	Clayton Township	US
+3577266	Çobanlar	TR
+5038359	Cardiff	AU
+13774993	Chadian Town	CN		شنشي
+7591243	County of St. Paul No. 19	CA
+20275642	China	MX		ولاية كامبيتشي
+5844729	Clear Creek Township	US		آيوا
+5043661	Carmi Township	US
+20269057	Coacotla	MX
+11135774	Chihe Town	CN
+24001781	Cubelles	ES
+7996285	بلدة كالوميت	US	Calumet Township
+12427092	Choragudi	IN
+13911205	Chang'an Town	CN		قانسو
+20275845	Ciudad Maya	MX
+11025449	Chinthakommadinne	IN
+5088792	Cheadle Heath	GB
+5055232	Cawston	GB
+11060448	Changmar	CN
+11048402	Chake Town	CN
+49006431	Canóvanas	US
+1532073	Chahe	CN		هاينان
+5199169	Cyfarthfa	GB
+12115966	Curcani	RO
+5101173	Chinnapuram	IN
+24011383	Churriana de la Vega	ES
+11110129	Chaijiamen Town	CN
+24011947	Conil de la Frontera	ES
+55607617	Chuprijhara	IN
+5135066	Clontarf	AU
+24015218	Cunit	ES
+5130432	Cleadon	GB
+14152593	Changsha Town	CN		قويتشو
+24002465	Cardedeu	ES
+5090027	Chelsea	AU
+11092574	Chaona	CN
+23986716	Cartaya	ES
+24002211	Corbera de Llobregat	ES
+15209412	Chennuru – II	IN
+5028192	Campbellfield	AU
+5056122	Cecil Hills	AU
+12170626	Ciorogârla	RO
+98867105	Ciudad Nueva	PE
+11723129	Charvátská Nová Ves	CZ
+3685962	Conca d'Oro	IT
+5092027	Chermside West	AU
+5192625	Cueto	ES
+5057030	Cedarville Township	US
+10929544	Chengguan Town, Fukang	CN
+20149487	Campo Real	MX
+3661395	Casal Bertone	IT
+14168653	Changbao Town	CN
+11060265	Changle Town	CN
+20147049	Cabezas	MX
+15143521	Cheemalapadu	IN
+1891866	Cherokee Township	US
+20229286	Chietla	MX
+3655421	Cannington	AU
+13688441	Chenlu	CN
+1579162	Colonia Benítez	AR
+5024112	Calumpang	PH
+5046634	Carroll Township	US		بنسيلفانيا
+5139595	Cockerton	GB
+11110105	Chaiping Town	CN
+120798458	Cotta	PH
+14386175	Chashan Town	CN		غوانغدونغ
+11028612	C.Belagal	IN
+24014660	Candelaria	ES
+5119376	Cicero Township	US		إنديانا
+3418868	Chivvemla	IN
+14168407	Chaodi Town	CN
+13837237	Cigou Town	CN
+24011945	Chipiona	ES
+5159507	Conemaugh Township	US
+14158866	Chayuan Town	CN
+9037436	Center Township	US		ميزوري
+24017194	Carlet	ES
+5024056	Caluma	EC
+24002393	Canet de Mar	ES
+3941722	Campbelltown	AU
+11092642	Chaoyangwan Town	CN
+5147313	Collingwood Park	AU
+1523684	Chorweiler	DE
+2620875	Chirnogi	RO
+5141276	Cogon	PH
+24012752	Collado Villalba	ES
+60437817	Choa	IN
+3661460	Casalotti di Boccea	IT
+2440414	Čimice	CZ
+20275220	Capácuaro	MX
+4508365	Chelbasskaya	RU
+11078268	Chadian Town	CN		يونان
+96782140	Centro storico-Piedicastello	IT
+14152803	Changgang Town	CN		قويتشو
+11052862	Chonggang Town	CN
+10746824	Chillicothe Township	US		ميزوري
+14415020	Changtang Town	CN
+16961195	Chatta Baria	IN
+20263904	Ciudad Yagul	MX
+13865310	Chang'an Town	CN		شنشي
+187585	Caribia City	VE
+24002258	Caldes de Montbui	ES
+13964332	Changba Town	CN		قانسو
+24019985	Cuarte de Huerva	ES
+5041334	Carlinville Township	US
+34789640	Candelaria	US
+122390625	Canlalay	PH
+60626198	Chhota Molla Khali	IN
+14158892	Changba Town	CN		قويتشو
+5070928	Chandama	TZ
+149659	Childs Hill	GB
+13914468	Chenhu Town	CN
+14287037	Cikai Town	CN
+5032520	Canley Heights	AU
+12156482	Cañitas de Felipe Pescador	MX
+1069125	Chelsea Heights	AU
+5167560	كومبابا كوينزلاند	AU	Coombabah
+11180200	Chil'özek	CN
+5101335	Chintaparthi	IN
+9037756	Clinton Township	US		ميزوري
+5150359	Colyton	AU
+31553134	كورينتو	NI	Corinto
+5049510	Cassop-cum-Quarrington	GB
+5032521	Canley Vale	AU
+10869341	Congluoyu Town	CN
+2963196	شيزاني	KM	Chezani
+3699256	Cullercoats	GB
+14118177	Changlianggou Town	CN
+5059435	Center Township	US		إنديانا
+81654595	City of Omiš	HR
+5050617	Castleton	GB
+13924748	Chijin Town	CN
+6399870	Cabezo de Torres	ES
+5043042	Carlton North	AU
+10909949	Carseldine	AU
+5050325	Castle Vale	GB
+24905900	Chandavaram	IN
+49136106	Campestre	BR
+14181277	Changhu Town	CN
+14172519	Changji Town	CN
+10864487	Chiqtim Town	CN
+10929289	Chengdong Town, Meixian	CN
+11092613	Chaoyangdi	CN
+20147578	Calera Chica	MX
+20269034	Chinampa de Gorostiza	MX
+5047274	Carterville Precinct	US
+3694890	Corviale	IT
+130238	Cap Malheureux	MU
+5071335	Chandragudem	IN
+28122403	Cansojong	PH
+428572	Ciorescu	MD
+10929354	Chengguan	CN		قانسو
+7995384	Chester Township	US		إنديانا
+5070759	Chanceford Township	US
+4503862	Cement	RU
+115213925	Cuquío	MX
+11091048	Caojiawan Town	CN
+14173750	Censong Town	CN
+20241820	Cuitzeo	MX
+5753686	Carrizal de Ingenio	ES
+14395000	Changsha Town	CN		غوانغدونغ
+5194946	Currambine	AU
+20241347	Campestre Villas del Álamo	MX
+14164384	Chang'an Town	CN		سنجان
+5116602	Church Gresley	GB
+16898543	Câmpulung Moldovenesc	RO
+5189682	Croydon North	AU
+13903715	Changcheng Town	CN		قانسو
+5142533	Coldhurst	GB
+5056548	Cecun Town	CN
+10929541	Chengguan Town	CN		شنشي
+5065825	Ceyu	CN
+96972700	Cuiping Village	TW
+9037269	Cassidy Township	US
+20239187	Colinas de Santa Cruz	MX
+20224559	Cuauhtémoc	MX		ولاية تاماوليباس
+55606914	Chak Kanthalia	IN
+11076400	Chaole	CN
+5768582	Churra	ES
+5032769	Cannon Hill	AU
+49970563	Cerro de Ortega	MX
+7611674	County of Stettler No. 6	CA
+13877426	Caoping Town	CN
+5130088	Clayfield	AU
+61240454	Colinas de Santa Fe	MX
+2538137	Cudalbi	RO
+5146490	College Park	GB
+5188303	Cross Gates	GB
+20241531	Colinas de Plata	MX
+13926472	Chicheng	CN
+14330071	Chongyang Town	CN
+109391566	Çarıklı	TR
+14332028	Chengjiang Town	CN		غوانغدونغ
+20135850	Ciudad Coahuila	MX
+28779232	Chanthanimit	TH
+3411273	Chhataul	NP
+5176086	Coulby Newham	GB
+20257879	Cerro Gordo, Salamanca	MX
+24015226	Calafell	ES
+5721747	Chamaz Koti	IR
+20133070	Comoapan	MX
+5015750	Caboolture South	AU
+11364012	Chūzan	JP
+116754530	Cheran	IN
+116762746	Cayaltí	PE
+60794246	Chengmari Tea Garden	IN
+5126971	Clarinda	AU
+5181918	Cranberry Township	US		بنسيلفانيا
+5093854	Chesterton	GB		المملكة المتحدة
+5055079	Caversham	AU
+13933354	Chenggouyi Town	CN
+134072159	Chenzhazi Township	CN
+2418595	Cruz Alta	AR
+5130702	Clear Creek Township	US		إنديانا
+8311385	České Budějovice 7	CZ
+11073117	Chasha Town	CN
+2676702	Calliope	AU
+5032322	Canford Cliffs	GB
+30611754	Chamba	GH
+61290876	Cerro Gordo	MX
+3415084	Chejerla	IN
+5087506	Chataparru	IN
+5023895	Caloundra West	AU
+5049455	Cassiobury	GB
+5098986	Chilkur	IN		تلنكانة
+31530163	كاموابا	NI	Camoapa
+14103238	Chumpaq	CN
+5026329	Cameron Park	AU
+13710462	Chewu Town	CN
+1005309	Chacras de Paysandú	UY
+5195192	Currumbin Waters	AU
+18347376	Chinakakani	IN
+60444520	Chandipur	IN		بنغال الغربية
+10884054	Cangshang	CN
+5147867	بلدة كولوما تشارتر	US	Coloma Charter Township
+5059372	Center Township	US		إنديانا
+79957755	Corró d'Avall	ES
+5116731	Church Village	GB
+5172987	Corrimal	AU
+18460606	Colombiera-Molicciara	IT
+61238445	Coahuayana de Hidalgo	MX
+984715	Cerro Pelado	UY
+5068991	Challney	GB
+8348005	Colonia Tirolesa	AR
+60623423	Chandi	IN
+55607342	Chikanpara	IN
+13891301	Caotan Town	CN		قانسو
+11083725	Caijiahu Town	CN
+13779067	Changling Town	CN
+11052735	Chongtou Town	CN
+5123039	City Beach	AU
+10751088	Cuivre Township	US
+3422611	Chegunta	IN
+60626079	Char Bidyarabad	IN
+60469915	Chitalghata	IN
+15199316	Chamai	TH
+5094639	Cheyyeru	IN
+125792362	Caño Martín Peña	US
+5095918	Chicama	PE
+24011808	Campo de Criptana	ES
+18460530	Casano-Dogana-Isola	IT
+11728989	Chrudim IV	CZ
+60499441	Chinra	IN
+5181733	Craigmore	AU
+125399195	Chandur municipality	IN
+96974620	Chengtai Village	TW
+11074537	Chengjiazhuang Town	CN
+17050382	Chagallu	IN		أندرا برديش
+4507226	Chapayevskoye	RU
+65249600	Chiyo	JP
+23987066	Coria	ES
+60740141	Chinchuria	IN
+15209283	Cheektowaga Southwest	US
+4507791	Chauddagram	BD
+5046010	Carramar	AU
+12219457	شڭران	MA	Chougrane
+2937193	Capannelle	IT
+24008530	Calp	ES
+13796078	Cuijiawan Town	CN
+5099014	Chillakur	IN
+5933858	Concepción Jolalpan	MX
+61273625	Chichicapa	MX
+14388177	Chikeng Town	CN		غوانغدونغ
+11122616	Ciying Town	CN		شانشي
+12996584	Cherlagudi Padu	IN
+1142951	Cubiro	VE
+13902287	Chuanwang Town	CN
+5770667	Ciudad Juárez	MX
+61993345	Cachoeira do Campo	BR
+5073004	Chapel Hill	AU
+60437741	Chhayghari	IN
+13974199	Chenfu Town	CN
+5150756	Combe Down	GB
+24012549	Cehegín	ES
+5135941	Cloverdale	AU
+24002546	Cassà de la Selva	ES
+921503	Carroll Township	US		بنسيلفانيا
+20084659	Churapchinsky nasleg	RU
+15244252	Cristian	RO
+24011244	Cabanillas del Campo	ES
+122802489	Chikkarampalayam	IN
+107722834	Crouch Mesa	US
+24014386	Cantillana	ES
+60616507	Chaital	IN
+14152350	Chengzhai Town	CN
+109658544	Changli	GH
+5097586	Chilakalapalem	IN
+125777796	Cayey	US
+10929731	Chengkou Town	CN
+10895496	Chunkur	CN
+60292236	Chharra	IN
+30023949	Casalpusterlengo	IT
+5746112	Campuzano	ES
+86724617	Campo Elías	VE
+23988222	Canals	ES
+5073880	Charakonda	IN
+14411002	Changtian Town	CN		غوانغدونغ
+5184032	Creigiau	GB
+12997476	Choppela	IN
+60795156	Chamurchi Tea Garden	IN
+868702	Conder	AU
+5745924	Campohermoso	ES
+19837219	Chegem-Vtoroy rural settlement	RU
+8077826	Çäçe	TM
+21408195	Chaeramae	TH
+61246284	Calvario del Carmen	MX
+60817745	Chanchal	IN		بنغال الغربية
+55279048	Can Llong	ES
+12426541	Chinagollapalem	IN
+24020002	Caspe	ES
+5089949	Chelmer Village	GB
+13779494	Chinan Town	CN
+10904749	Chengjiao Town, Mizhi	CN
+5748894	Carapan	MX
+23986797	Caudete	ES
+16858875	Chak Barbaria	IN
+13982111	Chenjiaji Town	CN
+61930133	Chongtong Tea Garden	IN
+9037522	Charrette Township	US
+96974188	Changping Village	TW
+5187591	Cromer	AU
+11053594	Cuijiatou Town	CN
+857625	Calwell	AU
+61244088	Cima del Sol	MX
+61301231	Constancia	MX
+60616078	Chandipur	IN		بنغال الغربية
+11056124	Chuanli	CN
+5170906	Corlette	AU
+61270488	Crucero Tezoyuca	MX
+24008524	Cocentaina	ES
+5167948	Coopers Plains	AU
+24014143	Ciudad Rodrigo	ES
+5767159	Chongoyape	PE
+60615073	Chhaygharia	IN
+3425942	Chinna Chintakunta	IN
+10744091	Campbell No. 2A Township	US
+24008526	Castalla	ES
+1033476	Cannonvale	AU
+15980709	Chao Chet	TH
+5070845	Chanchal	IN		بنغال الغربية
+13930663	Changqingqiao, Ningxian	CN
+5193809	Cumbe	EC
+24017059	Cistérniga	ES
+27124119	Caleta Cruz	PE
+99168499	Chomphon	TH
+5048437	Casey	AU
+15941555	Changrong Village	TW
+137700501	Castillo Grande	PE
+25596184	Chak No. 656/G.B.	PK
+9037474	Centralia Township	US		ميزوري
+131412532	Characato	PE
+13919027	Cedi Town	CN
+5182778	Crawcrook	GB
+61303990	Coronel Gregorio Méndez Magaña	MX
+8311355	České Budějovice 6	CZ
+3661767	Casilino	IT
+9037141	Canaan Township	US
+5166851	Coogee	AU		أستراليا الغربية
+12997043	Chinnathippasamudram	IN
+12997030	Chinnakodur	IN
+5766719	Chirgua	VE
+24012613	Cártama	ES
+5054500	Cauldwell	GB
+5039616	Carine	AU
+5747785	Canteras	ES
+10743972	Calvey Township	US
+14167733	Changba Town	CN		قويتشو
+11055057	Chuankou Township	CN
+7368107	Capel Sound	AU
+538592	Curtin	AU
+10929745	Chenghao Town	CN
+5650644	Cedar Township	US
+5092016	Cherlopalle	IN		أندرا برديش
+10884081	Canggeng Town	CN
+50006763	Cochoapa	MX
+5118916	Chão Bom	CV
+15700354	Chikkala	IN
+23986919	Chiva	ES
+12996987	Chinna Orampadu	IN
+61269724	Caltzontzin	MX
+5032004	Candlewick Lake	US
+14187895	Caijiahui Town	CN
+24017536	Consuegra	ES
+5101292	Chintada	IN
+5071519	Chandurthi	IN
+5103685	Chocopeu	PE
+24012618	Campillos	ES
+5763925	Chablekal	MX
+24011392	Cenes de la Vega	ES
+14591551	Changzheng Town	CN
+5103459	Chobankara	SU
+18987452	Cheuria	BD
+15701295	Chowdavaram	IN
+13766109	Cha Town	CN
+8311335	České Budějovice 5	CZ
+13948100	Chenyuan	CN
+55607026	Charaghata	IN
+24002024	Cervera	ES
+24012754	Colmenarejo	ES
+4518710	Chernoe	RU
+5101332	Chintapalle	IN
+12385168	Cangas de Morrazo	ES
+14074349	Changning Town	CN		شانشي
+6026599	Carthage Township 1	US
+60805154	Chamta	IN
+60739941	Chopra	IN
+24013870	Cambados	ES
+2967798	شاتو غومبير	FR	Château-Gombert
+24017187	Cheste	ES
+5069931	Champapukur	IN
+24009582	Castellbisbal	ES
+120171315	Campos	ES
+5041341	Carlisle	AU
+11092685	Chaoyang	CN
+15700873	Cheepurupalle	IN
+76654616	Chestnut Hill	US
+4508826	Chemodanovka	RU
+20824078	Chak Parankanta Khali	IN
+61291747	Colinas de la Piedad	MX
+57970229	Chanddandaha	IN
+60804242	Chilakhana	IN
+60626080	Chunakhali	IN
+2794199	Cornubia	AU
+61264532	Cieneguitas	MX
+11728983	Chrudim III	CZ
+62905104	Candás	ES
+11083769	Changfeng Town	CN		سنجان
+60610460	Chenga	IN
+24012551	Calasparra	ES
+13896727	Caochuanpu Town	CN
+5181683	Craigie	AU
+2388476	Coamo barrio-pueblo	US
+5138612	Coates	GB
+12996890	China Annaluru	IN
+24014160	Carbajosa de la Sagrada	ES
+12923303	Chintakunta	IN
+11075792	Chagkoglung	CN
+49946845	Colonia Bayardo	MX
+13871826	Caichuan Town	CN
+24008525	Catral	ES
+97177758	Chintalapalle	IN
+11087573	Changning Town	CN		قانسو
+24014631	Corrales de Buelna	ES
+60610409	Chhota Chandghar	IN
+23987098	Cox	ES
+5138631	Coatham	GB
+12997375	Cherukuru	IN		أندرا برديش
+15167355	Carache	VE
+96973056	Caoya Village	TW
+34789278	Caleta de Carquín	PE
+14410931	Chagan Town	CN
+60611481	Chaugachha	IN
+96974599	Chenggong Village	TW		تايبيه الجديدة
+24014632	Colindres	ES
+5059077	Centenary Heights	AU
+5182982	Crawley Green	GB
+13904465	Caiqi Town	CN
+60444576	Chauki Mirdadpur	IN
+24002278	Calonge	ES
+15910499	Changyi Village	TW
+3437520	Claremont Meadows	AU
+60611540	Chand Mari	IN
+5015388	Cabilang Baybay	PH
+60614909	Char Mandalbhag	IN
+24002201	Constantí	ES
+15980683	Chum Saeng	TH
+12997094	Chippada	IN
+134997110	Colinas de Tonalá	MX
+61263985	Cuto del Porvenir	MX
+12427293	Chowlur	IN
+5039596	Carina Heights	AU
+63940589	Chekya	IN
+24001796	Cuéllar	ES
+97025361	Chonglan Village	TW
+61262042	Citlaltépec	MX
+11060262	Changfeng Town	CN		شنشي
+15700549	China Ravuru	IN
+16343254	Chinna Malkapuram	IN
+24009398	Carboneras	ES
+12427043	Chorampudi	IN
+12996777	Chintalapudi	IN		أندرا برديش
+15700077	Chaki Cherla	IN
+2941375	Castellane	FR
+60795134	Chuakhola	IN
+5032351	Cangyanshan	CN
+60793842	Chhat Guzrimari	IN
+11048260	Chashang Town	CN
+32136595	Caiyuan Village	TW
+127509704	Campclar	ES
+12425472	Chandana	IN
+11090292	Chugqênsumdo	CN
+3415123	Chandrugonda	IN
+60615173	Chauberia	IN
+96974253	Chaicheng Village	TW
+10929754	Chengzi Town	CN		خبي
+60611106	Chupria	IN
+5195169	Currimundi	AU
+12996881	Chitrada	IN
+61989362	Chandpur	IN		بنغال الغربية
+60423912	Chauhata	IN
+32135803	Ciyou Village	TW
+5167527	Cooloongup	AU
+14431745	Chifeng	CN
+5167417	Coolbellup	AU
+12426588	Chinnatumbalam	IN
+125778078	Coamo	US
+12425772	Chakkapalle	IN
+13979964	Chenjing Town	CN
+24001998	Centelles	ES
+24013274	Cazorla	ES
+60444788	Chak Seherdi	IN
+115449409	Çayyolu	TR
+60470141	Chaprajhar	IN
+113671968	Cangas del Narcea	ES
+125777804	Corozal	US
+736891	Cinkota	HU
+24002848	Cabrils	ES
+15700624	Chinnakurbalapalle	IN
+90886771	Calenberger Neustadt	DE
+28842069	Can‑asujan	PH
+12997088	Chinnayagudem	IN
+24002579	Cobeña	ES
+60623133	Chandipur	IN		بنغال الغربية
+96975062	Chaoyang Village	TW
+60802291	Chandamari	IN
+26772477	Cocorite	TT
+14180722	Chijiu Town	CN
+12426818	Chennampalle	IN		أندرا برديش
+107695318	Chongyang Village	TW
+13990212	Cêruma	CN
+96973346	Chishan Village	TW
+13904498	Chongxing Town	CN		قانسو
+121893180	Chitain	IN
+60497657	Chilladangi	IN
+5026795	Camira	AU
+97020824	Caoxin Village	TW
+15700490	Chinakondepudi	IN
+12997369	Cherukuwada	IN
+60772421	Chak Bhrigu	IN
+4507744	Chastsy	RU
+19901084	Chikolinsky rural settlement	RU
+61989352	Chandpala Anantapathpur	IN
+12426437	Chityala	IN
+5102084	Chisholm	AU
+11180238	Chibar	CN
+96975602	Caonan Village	TW
+15701089	Cherukuru	IN		أندرا برديش
+12426099	Chalivendala	IN
+9685856	Campina	BR
+96973838	Chongqing Village	TW
+96977817	Chunri Village	TW
+60794485	Chuapara Tea Garden	IN
+60626253	Chandipur	IN		بنغال الغربية
+11728977	Chrudim II	CZ
+60626087	Chatrakhali	IN
+24012758	Cercedilla	ES
+60615985	Chyangdana	IN
+31440604	Carey Park	AU
+32138899	Chengfu Village	TW
+24008835	Calamonte	ES
+60816448	Chupi	IN
+60616629	Chak Patli	IN
+60436387	Char Mathurapur	IN
+5188777	Crosspool	GB
+15701009	Chennamukkapalle	IN
+24012763	Camarma de Esteruelas	ES
+60437847	Chandkati	IN
+5110724	Christies Beach	AU
+96977756	Ciwen Village	TW
+19788393	Chesmenskoye rural settlement	RU
+12426260	Chamaluru	IN
+14139510	Cohor Town	CN
+125777789	Cabo Rojo	US
+12426633	Chiyyedu	IN
+5188311	Cross Heath	GB
+5167944	Coopers Edge	GB
+15939119	Changsha Village	TW
+24009397	Cuevas del Almanzora	ES
+24017114	Castelló	ES
+15701001	Chennampalle	IN		أندرا برديش
+60444491	Chandipurmal	IN
+12996662	Chapala Madugu	IN
+12997398	Cherlopalle	IN		أندرا برديش
+25280613	Cuyamel	HN
+60444789	Chak Bahadurpur	IN
+12996522	Chandrajupalem	IN
+60436637	Char Bansgara	IN
+60626340	Chemagari	IN
+5170545	Corinda	AU
+96975145	Chunshe Village	TW
+60804172	Charaljani	IN
+5194962	Currans Hill	AU
+15700165	Chavali	IN
+24019210	Celrà	ES
+60819518	Chhota Bainan	IN
+60443295	Chhabilpara	IN
+5775805	Cocachacra	PE
+21707413	Can Sant Joan	ES
+11110162	Chaiqiao Village	TW
+97020400	Changgeng Village	TW
+24011402	Cájar	ES
+1058829	Chaguaramas	VE		موناغاس
+60626148	Chimta	IN
+19845690	Candawaga	PH
+24012753	Collado Mediano	ES
+15700038	Challagundla	IN
+60610792	Charkashthasali	IN
+60616516	Chunchura	IN
+60815776	Churpuni	IN
+96973877	Chenghe Village	TW
+14038347	Chengjiashan Town	CN
+24017061	Cigales	ES
+11037404	Co'nyin	CN
+24013912	Campo Real	ES
+60380741	Chenchurya	IN
+17986543	Clinton	AU
+24011385	Chauchina	ES
+24017535	Corral de Almaguer	ES
+96977265	Chongwen Village	TW
+15701304	Chowduvada	IN
+15700985	Chettupalle	IN
+110279997	Chiran-chō Kōri	JP
+106936280	Cut-cot	PH
+138424856	Chapultepec	MX		ولاية بويبلا
+60610971	Chau Gachha	IN
+32136095	Checeng Village	TW
+15209080	Chapel Oaks-Cedar Heights	US
+109318268	Casimiro Vásquez	VE
+73351202	Chedian Village	TW
+11367351	Chūgō	JP
+30592951	Chinakurali	IN
+60654186	Chingur Dania	IN
+60435830	Chandni Daha	IN
+12996658	Chanugondla	IN
+60624436	Chak Barali	IN
+32137931	Chang'an Village	TW		تايبيه
+16858940	Chandrapur	IN
+16929031	Chuncui Village	TW
+5181943	Cranbrook	AU
+11083790	Caohu Town	CN
+120171047	Cúllar Vega	ES
+5159319	Condon	AU
+5185733	Crindau	GB
+60610457	Chichuria	IN
+60623094	Chak Thakurani	IN
+97020247	Changshou Village	TW
+11052717	Chongshan Village	TW
+60611130	Charharipur	IN
+14143419	Chepaizi Town	CN
+25596192	Chak No. 624/G.B.	PK
+96975031	Changqing Village	TW
+60804144	Chhat Rampur Dwitia Khanda	IN
+28873863	Cotcot	PH
+31522337	Cabacao	PH
+96974598	Chengzhou Village	TW
+60610462	Chak Hatisala	IN
+60379942	Chua Masina	IN
+12997444	Chepalappada	IN
+13777156	Chanjiayan Town	CN
+31537369	كاتارينا	NI	Catarina
+120173333	Callosa de Ensarriá	ES
+30024358	Castiglione del Lago	IT
+60478682	Chak Kamala	IN
+24002431	Capellades	ES
+4507229	Chapayevskoye rural settlement	RU
+96974924	Chonglun Village	TW
+16314744	Chinadoddigallu	IN
+24012755	Colmenar de Oreja	ES
+13749075	Changcheng Town	CN		شنشي
+60655221	Chatla	IN
+60436386	Charkabilpur	IN
+32137673	Chengde Village	TW		تايبيه
+60610973	Chandan Nagar	IN
+60380177	Chak Uparsol	IN
+12997490	Chodayapalem	IN
+96972709	Chengchang Village	TW
+60424345	Charkalgram	IN
+15206647	Cabin John-Brookmont	US
+24189752	Cairns North	AU
+20406367	كابيتل جي، كولومبيا البريطانية	CA	Cariboo G
+60623084	Chak Rajumolla	IN
+5110665	Christie Downs	AU
+60611163	Chandra	IN
+60624553	Chandi Hat	IN
+4145615	Cherusti settlement	RU
+60626296	Companir Char	IN
+60471107	Chhota Parua	IN
+60470207	Churakuti	IN
+60795160	Chuna Bhati Tea Garden	IN
+60443367	Chandpur	IN		بنغال الغربية
+139505449	سيوداديلا سان مارتين	NI	Ciudadela San Martín
+60652832	Chanpi	IN
+60498077	Champahati	IN		بنغال الغربية
+97020816	Caolei Village	TW
+60610124	Char Moktappur	IN
+96977838	Changde Village	TW
+60626466	Chhoto Banashyam Nagar	IN
+23956967	Calategas	PH
+60378740	Chak Patra Saer	IN
+126596649	Canonja, la	ES
+12996669	Chamadala	IN
+5087198	Chase Terrace	GB
+60610478	Chandanpur	IN
+5756172	Casillas	ES
+108283288	Cabrera de Mar	ES
+60616411	Chakpachuria	IN
+60437726	Chutipur	IN
+137160726	Changle Village	TW
+28943755	Consuelo	PH
+55819367	Cable Beach	AU
+96977028	Chenggong Village	TW		تاينان
+63982241	Chang'an Village	TW		تاينان
+133458009	Can Pastilla	ES
+96977558	Chengde Village	TW		تاينان
+126540872	Canyelles	ES
+60626174	Chandipur	IN		بنغال الغربية
+142338560	كامبو دي أتيريساخي	NI	Campo de Aterrizaje
+96975146	Chun'an Village	TW
+96975224	Chenping Village	TW
+142091927	كاميلو أورتيغا	NI	Camilo Ortega
+28873849	Calero	PH
+96974479	Chongde Village	TW		تايبيه الجديدة
+96977244	Chongde Village	TW		تاينان
+28458325	Catarman	PH		بوهول
+97023875	Citong Village	TW
+136400683	Chandpur	IN		تريبورة

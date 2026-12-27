@@ -1,0 +1,1939 @@
+61	Washington, D.C.	US
+61	Washington, D.C.	US			washington city d c
+270	Warsaw	PL
+8684	Seoul	KR			wiryeseong
+5465	Cape Town	ZA			west side
+11746	Wuhan	CN
+11746	Wuhan	CN			wu han
+11746	Wuhan	CN			wuhan hubei province
+23430	Ulaanbaatar	MN			wulan batuo
+18125	Manchester	GB			warehouse city
+23661	Wellington	NZ
+23661	Wellington	NZ			wellington new zealand
+23661	Wellington	NZ			wellington nz
+23661	Wellington	NZ			wellington metropolitan area
+3777	Ouagadougou	BF			wagadugu
+9326	Vientiane	LA			wei tien
+9326	Vientiane	LA			wiangchan
+3935	Windhoek	NA
+3935	Windhoek	NA			windhuk
+3935	Windhoek	NA			windhok
+7903	Casablanca	MA			white house
+1799	Wrocław	PL
+1721	Wiesbaden	DE
+42800	Belo Horizonte	BR			white horizon
+16959	Ürümqi	CN			wulumuqi
+2135	Winnipeg	CA
+2135	Winnipeg	CA			winnipeg manitoba
+2135	Winnipeg	CA			winnipeg mb
+38555	Santa Fe	US		New Mexico	white shell water place
+4629	Surat	IN			western presidency
+42622	Suzhou	CN		Jiangsu	woo
+37066	Bismarck	US			west bismarck north dakota
+131818	Oran	DZ			wahran
+25330	Trenton	US		New Jersey	western new jersey
+3955	Weimar	DE
+2999	Würzburg	DE
+2999	Würzburg	DE			wortzburch
+2999	Würzburg	DE			wuerzburg
+2107	Wuppertal	DE
+49266	Wichita	US
+49266	Wichita	US			wichita kansas
+49266	Wichita	US			wichita ks
+102217	Vitebsk	BY			wizebsk
+3014	Wolfsburg	DE
+157144	Vinnytsia	UA			winnica
+42651	Wuxi	CN
+9125	Winterthur	CH
+9125	Winterthur	CH			winterthur zh
+3852	Worms	DE
+3852	Worms	DE			worms germany
+126269	Wolverhampton	GB
+126269	Wolverhampton	GB			wolverhampton west midlands
+126269	Wolverhampton	GB			wolverhampton staffordshire
+126269	Wolverhampton	GB			wolverhampton england
+126269	Wolverhampton	GB			wolverhampton united kingdom
+132679	Willemstad	CW
+132679	Willemstad	CW			williamtown
+132679	Willemstad	CW			willemtown
+174224	Wilmington	US		Delaware
+174224	Wilmington	US		Delaware	wilmington delaware
+174224	Wilmington	US		Delaware	wilmington de
+42635	Wenzhou	CN
+4178	Wetzlar	DE
+49179	Worcester	US
+49179	Worcester	US			worchester massachusetts
+49179	Worcester	US			worcester ma
+125080	Vaasa	FI			wasa
+187861	Wollongong	AU
+187861	Wollongong	AU			wollongong new south wales
+187861	Wollongong	AU			wollongong new south wales australia
+2055	Whitehorse	CA
+2055	Whitehorse	CA			whitehorse yukon
+2055	Whitehorse	CA			whitehorse yt
+182625	Windsor	CA		Ontario
+182625	Windsor	CA		Ontario	windsor ontario
+182625	Windsor	CA		Ontario	windsor on
+7030	Wismar	DE
+1646181	Worcester	GB
+6837	Lutherstadt Wittenberg	DE			wittenberg
+6837	Lutherstadt Wittenberg	DE			wittenberg lutherstadt
+49227	Winston-Salem	US
+172157	Winchester	GB
+172157	Winchester	GB			winchester hampshire
+172157	Winchester	GB			wintanceaster
+172157	Winchester	GB			winchester unparished area
+183551	Waterford	IE
+183551	Waterford	IE			waterford city
+183551	Waterford	IE			waterford ireland
+104036	Ventspils	LV			windau
+104036	Ventspils	LV			windawa
+146317	Veszprém	HU			wesprim
+146317	Veszprém	HU			weissbrunn
+146317	Veszprém	HU			west brunn
+3857	Wilhelmshaven	DE
+217698	Weifang	CN
+131612	Wiener Neustadt	AT
+359990	Wuhu	CN
+178582	Wels	AT
+25563103	Warangal	IN
+200747	Wakayama	JP
+220843	Walvis Bay	NA
+373023	Weihai	CN
+3764	Witten	DE
+128244	Waco	US
+163749	West Palm Beach	US
+109374	Wonsan	KP
+110732	Wałbrzych	PL
+499401	Warren	US		Michigan
+49178	Waterbury	US		Connecticut
+126995	Weinan	CN
+106681	Włocławek	PL
+154607	Warsaw Ghetto	PL
+571652	Wuzhou	CN
+659400	Wilmington	US		North Carolina
+249007	Wuwei	CN
+215733	Warrington	GB
+52465	West Valley City	US
+494728	West Covina	US
+128349	Wichita Falls	US
+4011	Wesel	DE
+948129	Westminster	US		Colorado
+2598	Watford	GB
+212826	West Bromwich	GB
+745594	Wilkes-Barre	US
+4140	Waiblingen	DE
+464955	Windsor	GB
+101530	Wieluń	PL
+208143	Wigan	GB
+216638	Wakefield	GB
+462177	White Plains	US
+181314	Wavre	BE
+4122	Wolfenbüttel	DE
+15982	Wernigerode	DE
+274290	Wattrelos	FR
+496381	Waterloo	US		Iowa
+1305	Wageningen	NL
+578289	Waukegan	US
+7050	Weinheim	DE
+549761	Warwick	GB
+838791	Whittier	US
+61909	Weil am Rhein	DE
+496368	Wrexham	GB
+459600	Wagga Wagga	AU
+487527	Wolfsberg	AT
+736742	Wimbledon	GB
+42131	Wonju	KR
+49195	Warwick	US		Rhode Island
+504530	Walsall	GB
+570768	Wuhai	CN
+52466	West Jordan	US
+14803	Weiden in der Oberpfalz	DE
+276534	Wau	SS
+94919	Waukesha	US
+604517	Wuzhong	CN
+574593	Warri	NG
+493261	Walnut Creek	US
+862733	Warren	US		Ohio
+22636	Wissembourg	FR
+267894	Wakkanai	JP
+14815	Weißenfels	DE
+2003323	Warner Robins	US
+838759	Westminster	US		California
+639408	Waterloo	CA		Ontario
+2769	Warendorf	DE
+671348	Worthing	GB
+222338	Walla Walla	US
+54219	West Haven	US		Connecticut
+204547	Waregem	BE
+837129	Woodland	US		California
+212283	Wells	GB
+661619	Weymouth	GB
+744239	Whangārei	NZ
+22874	Wiesloch	DE
+472621	Wieliczka	PL
+673275	Wolaita Sodo	ET
+82741	Winnenden	DE
+645475	Waxahachie	US
+1055854	Westfield	US		Massachusetts
+500260	Wodzisław Śląski	PL
+646225	Woking	GB
+968	Warburg	DE
+913543	Watsonville	US
+68305	Wetzikon	CH
+9974	Weesp	NL
+253639	Wörgl	AT
+923861	West Des Moines	US
+4171	Willich	DE
+4356	Wedel	DE
+49190	Waltham	US
+672949	Wejherowo	PL
+862672	Woodbury	US		Minnesota
+1016159	Williamsport	US
+166481	West Lafayette	US
+838112	Wheeling	US		West Virginia
+969300	Westland	US
+22872	Walldorf	DE
+54172	Watertown	US		Massachusetts
+44500	Weißenburg in Bayern	DE
+79957	Wasilla	US
+524250	Wenling	CN
+505601	Wassenaar	NL
+505147	Weil der Stadt	DE
+843868	Wrexham County Borough	GB
+970527	Weatherford	US		Texas
+773527	Winona	US		Minnesota
+54195	Weymouth	US
+212856	Wadowice	PL
+165015	Wangen im Allgäu	DE
+209126	Wexford	IE
+503160	Wolfratshausen	DE
+525686	Werder	DE
+61912	Wertheim	DE
+492346	Williamsburg	US		Virginia
+11120	Werl	DE
+14901	Würselen	DE
+850979	Walnut	US
+845623	Weston-super-Mare	GB
+64077	Wil	CH
+492355	Winchester	US		Virginia
+575315	Wheaton	US		Illinois
+950205	West New York	US
+586762	Westport	US		Connecticut
+559514	Wittlich	DE
+958596	Wenatchee	US
+10936	Werne	DE
+990644	Weston	US		Florida
+44498	Weißwasser	DE
+983600	West Sacramento	US
+989567	Wooster	US
+389483	West Allis	US
+520369	Walsrode	DE
+27576	Wettingen	CH
+505433	Waldshut-Tiengen	DE
+572427	Weingarten	DE
+1999172	Williston	US		North Dakota
+54174	Woburn	US
+1000679	Wokingham	GB
+509353	Wittmund	DE
+82911	Weinstadt	DE
+658058	Wakō-shi	JP
+427385	Waidhofen an der Ybbs	AT
+10923	Winterberg	DE
+11119	Warstein	DE
+595348	Wilson	US		North Carolina
+1378026	Watertown	US		New York
+80050	West Memphis	US
+2152414	Winter Garden	US
+1022953	Wyoming	US		Michigan
+492360	Westerstede	DE
+259617	Wasserburg am Inn	DE
+541956	Wittenberge	DE
+492796	Wapakoneta	US
+10784	Wurzen	DE
+54276	Woonsocket	US
+1584	Weinsberg	DE
+1778769	Winter Haven	US
+573599	Weilburg	DE
+14827	Wunstorf	DE
+492543	Wolgast	DE
+1012128	Westfield	US		Indiana
+535674	Weilheim in Oberbayern	DE
+14956	Wesseling	DE
+985255	Wasco	US
+1065503	Watertown	US		South Dakota
+504457	Waghäusel	DE
+620323	Wylie	US
+250733	Wa	GH
+146858	Wembley	GB
+203122	Whistler	CA
+285140	Weiterstadt	DE
+826048	Waddinxveen	NL
+282458	Waldkraiburg	DE
+991162	Woodstock	US		Illinois
+69718	Wädenswil	CH
+932601	West Orange	US
+1006865	Wauwatosa	US
+1026613	Wazirabad	PK
+1986492	Willmar	US
+998675	Wausau	US
+495778	Wunsiedel	DE
+49140	West Hartford	US
+204860	Wegberg	DE
+1633	Wandsbek	DE
+204151	Woodbridge Township	US
+80859	Wentzville	US
+959761	Warrensburg	US
+386338	Whitby	CA
+69374	Wallisellen	CH
+648835	Wildomar	US
+287382	Westfield	US		New Jersey
+11343	Wetter	DE		North Rhine-Westphalia
+706029	Whyalla	AU
+11045	Wipperfürth	DE
+2797172	Woodstock	US		Georgia
+501626	Wildeshausen	DE
+705867	Warrnambool	AU
+140006	Westlake	US
+20077	Werdau	DE
+7959265	Wadi as-Salqa
+4346	Waren	DE
+755018	Westminster	US		Maryland
+673010	Warabi	JP
+994465	Wheat Ridge	US
+1762801	Wilsonville	US
+983426	Winnemucca	US
+755056	Waldorf	US
+505447	Waldkirch	DE
+504533	Weener	DE
+161575	Waltrop	DE
+2003303	West Springfield	US		Massachusetts
+949651	Wilmington	US		Ohio
+730791	Wajir	KE
+1088629	Wayne	US		New Jersey
+1001721	West Fargo	US
+774750	Willows	US
+932097	West Linn	US
+992652	Wellington	US		Florida
+529164	Wadern	DE
+54170	Winthrop	US		Massachusetts
+986852	Windsor	US		California
+852778	Whitby	GB
+1762847	Woodburn	US		Oregon
+1015672	Whanganui	NZ
+11043	Wiehl	DE
+161729	Wülfrath	DE
+7507	Wermelskirchen	DE
+823896	Wajima	JP
+663724	Westbrook	US		Maine
+989967	Wabash	US
+204919	Wassenberg	DE
+755745	Wallingford	US
+989459	West Bend	US
+988914	Worthington	US		Minnesota
+917589	West Richland	US
+1873442	Weirton	US
+81860	Wendlingen am Neckar	DE
+997170	Waterville	US		Maine
+475443	Wildwood	US		Missouri
+474655	Westlake Village	US
+1986513	White Bear Lake	US
+506743	Waltershausen	DE
+935744	Wałcz	PL
+79727	Winslow	US		Arizona
+2233932	Westerville	US
+578301	Wilmette	US
+2152383	Winter Springs	US
+787317	Wujiaqu	CN
+19789	Welwyn Garden City	GB
+503285	Walldürn	DE
+501779	Waynesboro	US		Virginia
+1010244	West Chester	US
+505961	Waldkirchen	DE
+2443384	Winder	US
+564827	Witzenhausen	DE
+5575	Werdohl	DE
+2233824	Willoughby	US
+1914068	Waukee	US
+268001	Wieden	AT
+8248	Wilsdruff	DE
+482386	Washington	US		Utah
+1012003	Windsor	US		Colorado
+2173029	Woodward	US
+519677	Weißenhorn	DE
+11040	Waldbröl	DE
+52902	Września	PL
+1994673	West Point	US		Mississippi
+1022741	Widnes	GB
+1006232	Woolwich	GB
+985302	Winchester	US		Kentucky
+637246	Waipahu	US
+910997	Wyszków	PL
+159572	Wittstock/Dosse	DE
+930149	Wołomin	PL
+1025649	Worcester	ZA
+530067	West Melbourne	US
+992560	Warsaw	US		Indiana
+645022	Wągrowiec	PL
+594697	Washington	US		Pennsylvania
+594249	Wyandotte	US
+61835	Weikersheim	DE
+836965	Władysławowo	PL
+524808	Westervoort	NL
+2087831	Wailuku	US
+1926837	Worthington	US		Ohio
+751076	Włodawa	PL
+913499	Wellingborough	GB
+935043	Wheeling	US		Illinois
+606307	Wodonga	AU
+1370292	Washington Heights	US
+986371	Washougal	US
+82346	Wernau	DE
+983796	Winterset	US
+515637	Waldenbuch	DE
+615027	Waycross	US
+80678	Weilheim an der Teck	DE
+1027105	Woodbury	US		New Jersey
+542533	Waldbronn	DE
+875641	Weiz	AT
+502930	Wertingen	DE
+986378	Woodinville	US
+1362680	Westchester	US		Florida
+976553	Weslaco	US
+26446	Whitefish	US
+1251261	Wah Cantonment	PK
+539592	Wolfhagen	DE
+761885	Washington	US		Missouri
+2089711	Whitehall	US
+966271	West Plains	US
+20050793	Wadi al-Far'a
+984177	Woodside	US
+1024728	Wangaratta	AU
+1375929	Woodbridge	US		Virginia
+79864	Williams	US		Arizona
+79433	Wetumpka	US
+628263	Winfield	US		Kansas
+690417	Währing	AT
+986857	Winters	US
+318532	Wervik	BE
+68244	Wohlen	CH
+10055	Woudenberg	NL
+774784	Winchester	US		Nevada
+588598	Wriezen	DE
+324912	Wąbrzeźno	PL
+580487	West Chicago	US
+522165	Wörth am Rhein	DE
+502855	Werneuchen	DE
+502758	Wemding	DE
+552390	Wittingen	DE
+533317	Wellesley	US
+2003600	Walton-on-Thames	GB
+257561	Wisła	PL
+845469	Worland	US
+2022236	Wake Forest	US
+125225	Wayne	US		Michigan
+558612	Wächtersbach	DE
+2036838	West St. Paul	US
+943352	Webster Groves	US
+2233911	Wadsworth	US
+755202	Wethersfield	US
+953156	Węgrów	PL
+424773	Welland	CA
+575546	Wood Dale	US
+511989	Wiesmoor	DE
+264503	Wildberg	DE
+956218	Warrenton	US		Missouri
+575163	Washington	US		Illinois
+497565	Walcourt	BE
+2136238	West Carrollton	US
+527922	Wehr	DE
+754078	Willimantic	US
+2009757	Woodland Park	US
+241889	Waldsassen	DE
+711474	Waremme	BE
+514160	Weiser	US
+76995	Wörth am Main	DE
+503213	Waldmünchen	DE
+502762	Wassertrüdingen	DE
+982228	Watauga	US
+1380709	Watervliet	US
+2299018	Washim	IN
+974074	Whakatāne	NZ
+271143	Wenshan District	TW
+1999182	Washington	US		Indiana
+991443	Winchester	US		Massachusetts
+1207479	Watertown	US		Wisconsin
+522236	Wendelstein	DE
+1026008	Washington	US		North Carolina
+780923	Wallasey	GB
+1003702	Wisconsin Rapids	US
+82141	Waibstadt	DE
+540107	Waldeck	DE
+82421	Welzheim	DE
+660935	Wattens	AT
+1996092	Wahpeton	US
+32750	Werther	DE
+987118	Waseca	US
+1914026	Webster City	US
+2670140	West Yorkshire Built-up Area	GB
+73817	Winschoten	NL
+1016595	Winnetka	US
+1020589	Woodridge	US
+1812554	Westmont	US		Illinois
+1898611	Westmont	US		California
+1916993	Wesley Chapel	US		Florida
+604851	Wauseon	US
+25135	Wangerooge	DE
+996036	Waverly	US		Iowa
+2203766	Washington Court House	US
+2542048	Weatherford	US		Oklahoma
+989456	Washington	US		Iowa
+502441	Windsbach	DE
+1280233	West Warwick	US
+852528	Wad Madani	SD
+502642	Windischeschenbach	DE
+966405	Webb City	US
+537120	Walker	US		Michigan
+1018448	Washington	GB
+566233	Wildau	DE
+506780	Wolfach	DE
+2600861	Waterford	US		California
+2374047	West Columbia	US
+2714334	Wagoner	US
+697083	Wolfurt	AT
+539564	Wervicq-Sud	FR
+983837	Williamstown	US		Massachusetts
+996556	Wickenburg	US
+3300204	West Seneca	US
+71154	Waldheim	DE
+970540	Wharton	US		Texas
+1003689	Waveland	US
+1248150	Wallsend	GB
+2076167	Warrensville Heights	US
+537491	Westerburg	DE
+80134	Wynne	US
+241866	Willebadessen	DE
+2152326	Wildwood	US		Florida
+969613	White Settlement	US
+1023024	Waconia	US
+2787872	White House	US
+535870	Waterloo	US		Illinois
+1020997	Wadi Al-Seer	JO
+509580	Willingen	DE
+2428840	West Little River	US
+81760	Wittichenau	DE
+2944819	Waku-Kungo	AO
+973033	Webster	US		Texas
+79661	Warren	US		Arkansas
+185601	Wood River	US
+502591	Wolframs-Eschenbach	DE
+79910	Walnut Ridge	US
+986884	Woodlake	US		California
+2116622	Willowick	US
+2281091	Worksop	GB
+506651	Wittenburg	DE
+2022289	Waynesville	US		North Carolina
+669547	Wieringen	NL
+2426909	Wakefield	US		Massachusetts
+543978	Wörrstadt	DE
+1924119	Waite Park	US
+68258	Weinfelden	CH
+491958	Wolnzach	DE
+1778949	Walsenburg	US
+964785	Whitstable	GB
+740865	Wadi Halfa	SD
+2323325	Whitney	US
+1184834	Warren	US		Pennsylvania
+1003815	Wellington	US		Colorado
+1787206	Windsor	US		Connecticut
+660140	Wahoo	US
+502610	Weismain	DE
+519751	Weida	DE
+751153	Węgorzewo	PL
+982459	West University Place	US
+960131	Wickliffe	US
+1961905	Wellington	US		Kansas
+2685585	Williams	US		California
+985254	Weed	US
+852363	Wolsztyn	PL
+598058	Wetter	DE		Hesse
+653962	Wolmirstedt	DE
+3240940	Warr Acres	US
+2224043	Warrenton	US		Oregon
+1028023	Westerly	US
+951858	Wilmington	US		Massachusetts
+488592	Wörth an der Donau	DE
+26364	Wissen	DE
+276857	Warka	PL
+1012031	Wisbech	GB
+572607	Welzow	DE
+2365407	Waterford	US		Michigan
+956989	Wayne	US		Nebraska
+536506	Wahlstedt	DE
+482876	Woods Cross	US
+993232	Winooski	US
+623241	Waterloo	SL
+20771	Wyk auf Föhr	DE
+43983	Wrangell	US
+1842497	Woodhaven	US
+482675	West Point	US		Utah
+2321784	Walthamstow	GB
+52900	Wronki	PL
+1570484	Whitewater	US
+755206	Windsor Locks	US
+1191430	Woodland	US		Washington
+1898553	Willowbrook	US		California
+575268	Watseka	US
+1642364	Woodstock	CA
+660060	Waidhofen an der Thaya	AT
+541616	Weißenthurm	DE
+2677877	Wixom	US
+589670	Waynesville	US		Missouri
+139497	Westmount	CA
+271134	Wanhua District	TW
+595299	Westchester	US		Illinois
+738229	Williamsburg	US		Kentucky
+732407	Winona	US		Mississippi
+483598	West Haven	US		Utah
+1998384	Watford City	US
+1021563	Wyckoff	US
+575514	West Frankfort	US
+1719317	West Puente Valley	US
+526691	Werneck	DE
+2152253	West Miami	US
+655926	West Carson	US
+1957613	Winter Gardens	US
+2423767	Wright	US
+576023	Warrenville	US
+717938	Wschowa	PL
+506560	Wilster	DE
+2464007	Westchase	US
+2334435	Willits	US
+1538358	Workington	GB
+282815	Wyoming	US		Minnesota
+752111	Woodstock	GB
+1898652	West Whittier-Los Nietos	US
+727095	West Monroe	US
+973385	Warnes	BO
+2012613	Winchester	US		Tennessee
+990166	Witney	GB
+1012481	Whitehaven	GB
+20088	Wilkau-Haßlau	DE
+958464	Windom	US
+2155989	West Park	US
+1075889	Wakaba-ku	JP
+20087	Wildenfels	DE
+79555	Weaver	US
+176410	Weehawken	US
+1507767	Wapato	US
+20085	Waldenburg	DE		Saxony
+81756	Wilthen	DE
+983726	Wołów	PL
+537453	Weiler-Simmerberg	DE
+1861278	Witham	GB
+673655	Werlte	DE
+990893	Waukon	US
+679753	West Point	US		New York
+3708823	Warwick	US		New York
+2196019	Willoughby Hills	US
+700397	Wolkersdorf im Weinviertel	AT
+50897	Wachenheim	DE
+754085	Winsted	US
+1087067	Wildwood	US		New Jersey
+817481	Wetherby	GB
+1924228	Wadena	US
+2666737	Western Springs	US
+2079944	West Bridgford	GB
+505972	Waldershof	DE
+1012502	Wick	GB
+611784	Włoszczowa	PL
+2273139	Wiggins	US
+81753	Weißenberg	DE
+1282929	Waynesboro	US		Georgia
+386170	Westborough	US
+1754096	Weybridge	GB
+967311	West Point	US		Nebraska
+925462	Walnut Park	US
+662047	West Union	US
+483256	Washington Terrace	US
+3567036	Webster	US		Massachusetts
+1432	Wanfried	DE
+335580	Wysokie Mazowieckie	PL
+1898521	Windham	US		Connecticut
+1972817	West Rancho Dominguez	US
+950050	Wetaskiwin	CA
+2022331	Waxhaw	US
+502574	Wallenfels	DE
+518460	Wesselburen	DE
+976770	West Odessa	US
+530378	Wegscheid	DE
+3351221	Wazirpur Upazila	BD
+1906290	Wasilków	PL
+608293	Woodstock	US		New York
+79521	Warrior	US
+2233885	Willard	US		Ohio
+1898623	Waterford	US		Connecticut
+166186	Washington	US		Georgia
+541454	Wilhermsdorf	DE
+2563513	Wanaparthi	IN
+583115	Winton	US
+2304357	Westwood	US		Massachusetts
+3240303	Wewoka	US
+274134	Wao	PH
+700769	Wanzleben-Börde	DE
+1413686	Waianae	US
+259811	Waging am See	DE
+1207502	Watertown	US		Connecticut
+2016119	Wahiawa	US
+629056	White Rock	CA
+1570163	Waupun	US
+1017331	Westport	IE
+1772819	Wardha	IN
+507721	Waldenburg	DE		Baden-Württemberg
+982230	West	US
+579020	Wolf Point	US
+503128	Waischenfeld	DE
+2375845	West Pensacola	US
+3458875	Winston	US		Oregon
+1851708	West Bloomfield Township	US
+79444	White Hall	US
+665268	Wilhelmsburg	AT
+504567	Weisendorf	DE
+79381	Waldron	US
+2725722	Walterboro	US
+2371726	Wyoming	US		Ohio
+1569794	Waupaca	US
+1377064	West Springfield	US		Virginia
+79450	Willcox	US
+546530	Wasungen	DE
+955566	Windsor Heights	US
+971979	Warrenton	US		Virginia
+2049231	Wayland	US
+3052936	Watonga	US
+979761	Wellington	US		Texas
+607420	Woodbury	US		Connecticut
+2119444	Wah	PK
+2396722	Wilton	US		Connecticut
+612217	Wabasha	US
+502408	Widdern	DE
+542642	Wirges	DE
+981404	Woodway	US
+913413	Wisconsin Dells	US
+1024911	Welshpool	GB
+1162736	Willems	FR
+1522576	Wendell	US		Idaho
+754435	Woodlawn	US		Maryland
+979821	Wheeler	US
+570294	Weiskirchen	DE
+553724	Wernberg-Köblitz	DE
+953647	Willard	US		Missouri
+1013925	Wray	US
+2635000	Wekiwa Springs	US
+550512	Weitnau	DE
+19792	Ware	GB
+985640	Wojkowice	PL
+1088847	Wharton	US		New Jersey
+2740499	Wilburton	US
+536377	Wiggensbach	DE
+552671	Waldmohr	DE
+988100	Wallingford	GB
+3452101	West Babylon	US
+990137	Walpole	US
+2736542	Wilmore	US
+2011497	Wilmslow	GB
+1375266	Wytheville	US
+967161	Warsaw	US		Missouri
+1019428	Wang Thonglang	TH
+482385	West Bountiful	US
+282747	Westbury	US
+2161532	Welby	US
+570588	Wugu District	TW
+666602	Wiener Neudorf	AT
+732745	Warminster	GB
+160758	Wiesenttal	DE
+1669280	West Athens	US
+2301317	Woodcrest	US
+2166359	Wandsworth	GB
+2119312	Warrington	US
+375252	West Milford	US
+542640	Westford	US
+3315977	Wilde	AR
+1188560	Winneba	GH
+2058457	Walton	US		Kentucky
+80854	Wiesensteig	DE
+2076290	Wells	US		Nevada
+2233921	Wellston	US
+1205296	Watari	JP
+3710240	Webster	US		New York
+846188	Wervershoof	NL
+959598	Weldon Spring	US
+962807	Wareham	US
+1511304	White Center	US
+2670246	Wauconda	US
+551584	Wallersdorf	DE
+623420	Weilmünster	DE
+1131743	Wakabayashi-ku	JP
+1371343	Wuzhen	CN		Zhejiang
+988588	Wyrzysk	PL
+974133	Whitehouse	US
+871451	Wilhering	AT
+2428849	Westwood Lakes	US
+1019417	Watthana	TH
+2322945	Weston	US		Wisconsin
+2031852	Wade Hampton	US
+953957	Wantage	GB
+1972787	Worth	US
+529194	Wolfstein	DE
+2365290	Wilmington Island	US
+1085623	Williamstown	US		New Jersey
+515763	Waidhaus	DE
+1899149	Wapello	US
+1787230	Wymondham	GB
+975246	Wolfforth	US
+27998	Westerland	DE
+551142	Wartenberg	DE
+2011679	Winsford	GB
+912750	Wilbraham	US
+2575441	Whitley Bay	GB
+492224	Wattenscheid	DE
+2223910	Whitestown	US		Indiana
+2496481	Westwego	US
+2847502	Walled Lake	US
+1376367	Wolf Trap	US
+324907	Wieruszów	PL
+1234797	Westbury	GB
+617799	Willenhall	GB
+79311	Ward	US
+1318641	Waimea	US
+2485575	Winfield	US		Illinois
+1021350	Woodbridge	GB
+2024135	Wadesboro	US
+2416945	Windham	US		New Hampshire
+754345	Wilmington Manor	US
+977032	Windcrest	US
+1628565	Windham	US		Maine
+939617	West Ham	GB
+2025513	Weddington	US
+1641927	WaKeeney	US
+2536900	Whitman	US
+2429009	West Perrine	US
+937631	Waterlooville	GB
+2025474	Winterville	US
+948910	Walker	US		Louisiana
+4020333	Winchendon	US
+674516	Wildon	AT
+2542346	White Marsh	US
+977016	White Oak	US		Texas
+1026685	Wellington	GB		Somerset
+755672	Walkersville	US
+3459327	West Islip	US
+970040	Wells Branch	US
+7991947	Wheaton	US		Maryland
+753641	White Oak	US		Maryland
+1988038	Westview	US
+1903308	Warren	US		Minnesota
+2022451	Wendell	US		North Carolina
+311849	Warnemünde	DE
+2668941	Woodmere	US		New York
+3451844	Wantagh	US
+752429	Wannehain	FR
+1375409	Woodstock	US		Virginia
+1027951	Warren	US		Rhode Island
+2018717	Washburn	US
+1082435	West Caldwell	US
+2294729	Waihee-Waiehu	US
+11174	Winnezeele	FR
+980252	Willis	US
+2134514	Wheaton	US		Minnesota
+387045	Waverly	US		Michigan
+662537	Weston	US		Connecticut
+754593	Walker Mill	US
+2536885	Wrentham	US
+932841	Wickford	GB
+2879489	West Hempstead	US
+2462602	White Oak	US		Ohio
+2565620	Weston	US		Massachusetts
+2371316	West Vero Corridor	US
+432359	Westport	US		Massachusetts
+2567541	Westgate	US
+1906323	Wolbrom	PL
+2305757	Wolcott	US
+119936	Windermere	GB
+1801709	Wesoła	PL
+2446241	Wells	US		Maine
+1375996	West Falls Church	US
+942432	Woodmoor	US
+1843074	Wimauma	US
+2423796	Wedgefield	US
+703029	Wettin-Löbejün	DE
+686319	Westhoughton	GB
+1374917	Wyndham	US
+755283	Westbrook	US		Connecticut
+2736054	Winslow	US		Maine
+7999905	Worth Township	US		Illinois
+2139218	Williamsburg	US		Florida
+1944698	Whitefish Bay	US
+2334867	Woodley	GB
+3100004	Waipiʻo	US
+1019402	Winkler	CA
+2502583	Waikoloa Village	US
+1085836	West Freehold	US
+980548	Wake Village	US
+988612	Wieleń	PL
+309356	West District	TW		Taichung
+693460	Wagna	AT
+2738861	White Rock	US
+2305226	Wishaw	GB
+589968	Wengen BE	CH
+2422054	Willow Oak	US
+753461	Wheaton–Glenmont	US
+1904554	Weyburn	CA
+2039207	Williams Lake	CA
+2101079	White City	US		Oregon
+64853	Wiesendangen	CH
+1001679	Wappinger	US
+601652	Wolfeboro	US
+707524	West District	TW		Chiayi City
+569763	Wufeng District	TW
+2027072	Williamston	US
+2414325	Ware	US
+1898698	Wellington	GB		Telford and Wrekin
+2670498	Waterville	US		Ohio
+1093455	White Horse	US
+569768	Wuri District	TW
+2559758	Westminster	US		Massachusetts
+1748687	Wai	IN
+387419	Wareham	GB
+598735	Wheeling Township	US
+2668434	Willow Springs	US
+911983	Waarschoot	BE
+2025657	Woodfin	US
+576212	Wilmington	US		Illinois
+1182287	Weigelstown	US
+706699	West Central District	TW
+1246532	Waunakee	US
+2260662	West Dundee	US
+2464032	West Samoset	US
+1122800	Witkowo	PL
+501023	Wednesbury	GB
+930344	Wānaka	NZ
+1759451	Winchester	US		Connecticut
+2462706	Waltham Abbey	GB
+1030215	Wappingers Falls	US
+1349039	Wakasa	JP
+515184	Winfield	US		Indiana
+1182534	Willow Grove	US
+2345262	Wilton	US		California
+2575984	Whitemarsh Island	US
+261619	Wadebridge	GB
+1502819	Waller	US
+3316182	Woodmere	US		Louisiana
+858184	Wakamatsu-ku	JP
+569644	Wuqi District	TW
+2416692	Willowbrook	US		Illinois
+1026640	Wincanton	GB
+2416264	West Bridgewater	US
+1005384	Wołczyn	PL
+988636	Witnica	PL
+149556	West Hampstead	GB
+2475654	White City	US		Utah
+124046	Wapping	GB
+2375983	Warm Mineral Springs	US
+1506416	Williamsville	US
+978759	Wukro	ET
+2118067	Warwick	AU
+2499782	Westville	US
+644461	Williamson	US		Arizona
+1072819	Willingboro	US
+3316305	Waggaman	US
+2701552	West Modesto	US
+977688	West Livingston	US
+2315750	Wailuā Homesteads	US
+4017800	Walkden	GB
+708083	Wujie Township	TW
+991829	Więcbork	PL
+2096359	Wombwell	GB
+146779	Welling	GB
+2600649	Winthrop Harbor	US
+1871441	West Haven-Sylvan	US
+1155902	Wakuya	JP
+972005	Willow Street	US
+1898540	Woodbridge	US		Connecticut
+7976709	Wayne Township	US		Indiana
+535233	Wimborne Minster	GB
+924675	West Chester Township	US
+570582	Wanli District	TW
+1085439	White Meadow Lake	US
+1615791	Whitefield	GB
+1818988	Walton-on-the-Naze	GB
+2532252	Welcome	US
+942732	Warragul	AU
+1819030	Williston	US		Vermont
+286516	West Slope	US
+2435123	Winthrop	US		Maine
+7972422	Washington Township	US		Indiana
+1830491	Whiston	GB		Knowsley
+1503462	Walnut Grove	US
+2590154	Winona Lake	US
+2569184	Wendover	GB
+2446178	Woodstock	US		Connecticut
+1002413	Wheatfield	US
+2677793	Washington Township	US		New Jersey
+3450402	Waterboro	US
+3460228	Wyandanch	US
+1073777	West Windsor Township	US
+1203708	Watarai	JP
+925734	Winslow	US		New Jersey
+3273927	West Haverstraw	US
+1757774	Wivenhoe	GB
+995263	Woodbridge	US		New Jersey
+7967899	Wangniudun Town	CN
+623025	Wesley Chapel	US		North Carolina
+32728	Wulai District	TW
+3450973	Waldoboro	US
+1234937	Winchcombe	GB
+1184317	West Norriton Township	US
+3679383	Wall Township	US
+1503566	Woods Creek	US
+608830	West Hattiesburg	US
+1156120	Wake	JP
+2066905	Whitestown	US		New York
+2022446	Walkertown	US
+2562576	West Boylston	US
+485401	Washington	US		New Jersey
+2584915	Westcliff-on-Sea	GB
+7995845	Wayne Township	US		Indiana
+634813	Weare	US
+2344977	Wheelersburg	US
+1644523	West Greenwich	US
+2025617	Wrightsboro	US
+377573	Warminster Township	US
+578755	Warren Township	US		Indiana
+3710319	Wilton	US		New York
+27271	West Clarkston-Highland	US
+7976691	Wayne Township	US		Illinois
+7991919	Wheatland Township	US
+1812807	Westgate-on-Sea	GB
+2159997	Withamsville	US
+6166919	West Lealman	US
+1185880	Woodlyn	US
+3072037	Wallkill	US
+2573883	Westwood	US		Michigan
+9096140	Windsor	US		New York
+3460124	West Glens Falls	US
+23016603	West End	US
+9095935	Whitinsville	US
+2025215	Westport	US		North Carolina
+3570246	Wythenshawe	GB
+961072	Winkfield	GB
+2174955	Woodfield	US
+7975154	Waukegan Township	US
+3448950	Williston Park	US
+2197802	Whitmore Lake	US
+2342671	Wath upon Dearne	GB
+7972432	Washington Township	US		Ohio
+3452889	Wesley Hills	US
+4243320	Wailea	US
+367280	Warren	US		New Jersey
+5238954	William C. Morris	AR
+2563357	Werribee	AU
+2438159	Warfield	GB
+101084928	Woodland Kyoto	JP
+3473325	Walden	US
+708815	Wandan Township	TW
+1896067	Whitehall Township	US
+29471	Wotton-under-Edge	GB
+8032979	Woodlawn	US		Virginia
+2335054	Whittlesey	GB
+2671558	Waterford	US		Wisconsin
+652597	Whaley Bridge	GB
+3461211	West Hills	US		New York
+388522	Washington Township	US		Missouri
+1569642	Wind Lake	US
+7970879	Warsaw	US		New York
+2402603	West Salem	US
+3566727	Watsa	CD
+1113295	Winslow	GB
+2343199	West Mersea	GB
+2260198	Wednesfield	GB
+3031615	Wellsville	US
+7994977	White Lake Township	US
+3451990	Woodbury	US		New York
+569760	Waipu District	TW
+1204291	Wanouchi	JP
+974588	Windemere	US
+7985390	West Hills	US		California
+14068792	Wangjiangjing Town	CN
+7970540	Warren Township	US		Illinois
+2572248	Willington	US
+2368471	Whitnash	GB
+3476417	Wading River	US
+1992780	Wood Green	GB
+7969416	Wari Thana	BD
+7972421	Washington Township	US		Michigan
+7999916	Winfield Township	US		Illinois
+7984865	West Concord	US
+3472130	Woodbury	US		New York
+11079668	Wencheng Town	CN		Hainan
+1374855	Waterbury	US		Vermont
+7987027	West Yarmouth	US
+2761927	Walton	GB
+1205996	Wadomari	JP
+3565377	Waliso	ET
+968959	Waltham Cross	GB
+2834428	White River Township	US		Indiana
+1025503	Withernsea	GB
+4105370	Waxitof City District	RU
+1354919	Waki	JP
+2551894	Walmer	GB
+3708450	Williamson	US		New York
+1026645	Walsall Wood	GB
+3708693	Wilna	US
+10834322	Walnut Township	US		Iowa
+97290701	Wadi ad-Dawasir	SA
+3451795	Washingtonville	US
+3708781	Walworth	US
+840684	Whitburn	GB		United Kingdom
+338864	Whitworth	GB
+942193	Wawarsing	US
+1503595	West Side Highway	US
+2396339	Watton	GB
+7958661	Wabash Township	US		Indiana
+4243344	Waikele	US
+1002453	Westhill	GB		Scotland
+6168209	Woodlake	US		Virginia
+9046129	Webster Township	US		Iowa
+2573389	Whickham	GB
+9045961	Washington Township	US		Missouri
+10864921	Wancheng Town	CN
+2430147	Wakefield	US		New Hampshire
+6167009	Westphalia	US
+984214	Whitecourt	CA
+14238852	Wandoor	IN
+2247459	Wistaston	GB
+1771573	West End, Grand Bahama	BS
+3015382	West Deptford Township	US
+2565570	Wolf Lake	US
+11124074	Wu'an Town, Wu'an	CN
+13776833	Weicheng Town	CN		Hebei
+1184727	Wyndmoor	US
+2463088	West and East Lealman	US
+954956	Wau	PG
+1502959	West Lake Stevens	US
+14069181	Wangdian Town	CN
+3570052	Worofla	CI
+1073883	Wantage Township	US
+7972472	Washington Township	US		Iowa
+632258	Whitchurch	GB		United Kingdom
+7982936	Wenquan Town	CN		Guangdong
+2224481	Warrenpoint	GB
+774319	Wakefield-Peace Dale	US
+1519568	Wootton	GB
+931120	Wythall	GB
+2332648	Wondelgem	BE
+2089032	Windlesham	GB
+11124789	Wuling Town	CN
+10877939	Wulan	CN
+1617033	Worsley	GB
+14187351	Weifen Town	CN
+7961019	Wakefield	US		Virginia
+3460111	Wheatley Heights	US
+2491351	Wanstead	GB
+8035777	World Golf Village	US
+3080833	Waterford	US		New York
+10943772	Weiyuan Town	CN
+1896572	Warrington Township	US
+10919764	Wuyang	CN		Guangdong
+1972764	Welwyn	GB
+1013057	Writtle	GB
+8039120	Wuji	CN		Hebei
+835304	Wainwright	CA
+7976731	Wayne Township	US		Indiana
+11079798	Wenfeng Town	CN
+647998	Whitehill	GB
+276274	Wolverton	GB
+7989093	Westmere	US
+1504315	West Valley	US
+1073813	Waterford Township	US
+6168201	Woodburn	US		Virginia
+2312386	Wolseley, Western Cape	ZA
+948302	West Helena	US
+14315311	Wenxi Town	CN
+2768862	Wombourne	GB
+2528648	West End	GB		United Kingdom
+7985245	West Goshen Township	US
+7984940	West Deerfield Township	US
+2227457	Wigton	GB
+959543	Westvale	US
+1612220	Wirksworth	GB
+3709281	Westmoreland	US
+708086	Wanluan Township	TW
+3015373	Washington Township	US		New Jersey
+3115808	Wanda	AR
+1959972	Wilkowice	PL
+10943769	Weiyuan	CN
+2509310	Wallington	GB
+2863697	Winston	US		Florida
+10925797	Weichang Town	CN
+9046167	Wentzville Township	US
+1012058	Williamstown	AU
+7984991	West Drayton	GB
+3398389	Whitchurch	GB		Cardiff
+970583	Washington Township	US		Indiana
+142289	Waterloo	CA		Quebec
+1215896	Winterbourne	GB
+1860823	Wingerworth	GB
+322559	Weilimdorf	DE
+1375183	Whitianga	NZ
+3062919	Warlingham	GB
+1615421	Warmond	NL
+2022320	Wonthaggi	AU
+707754	Wanrong Township	TW
+11124958	Wuyizhen	CN
+584671	Waiuku	NZ
+11079706	Wen'an Town	CN
+593628	Wamel	NL
+7999497	Wood River Township	US
+12221269	Wallingford Center	US
+2181279	Woodbourne-Hyde Park	US
+5010697	Woolton	GB
+2339434	Wailea-Makena	US
+5552283	Winnersh	GB
+7978326	Weathersfield Township	US
+1610331	Westham	GB
+686675	Waterbeach	GB
+633627	West Kirby	GB
+1110026	Welkite	ET
+1072686	Westampton Township	US
+11079916	Wenchang Town	CN
+7980393	Weishui	CN
+10864957	Wan'an, Hongtong County	CN
+3708913	Wawayanda	US
+1002645	Whippany	US
+1182124	Wilkins Township	US
+588718	Woodmansey	GB
+1218503	Wool	GB
+706727	Wangan Township	TW
+10878161	Wushi Town, Leizhou	CN
+10865203	Wanqingsha Town	CN
+7986999	West Whiteland Township	US
+1685664	Wildhorse Township	US
+7985846	West Manchester Township	US
+11092391	Wangbu Town	CN
+7983796	Wescosville	US
+7971207	Warwick Township	US		Pennsylvania
+1004113	Westlock	CA
+2540624	Waikanae	NZ
+2341553	Wormer	NL
+1863505	Wroughton	GB
+2589602	Wealdstone	GB
+2363433	Withington	GB
+1774507	White City	GB
+10863769	Wuyang	CN		Guizhou
+10882077	Wujingfu Town	CN
+11079991	Wenlou Town	CN
+6168166	Wollochet	US
+998331	White Bear Township	US
+10865058	Wanzhuang Town	CN
+7995665	Wayne Township	US		Indiana
+10881486	Wuyun	CN
+19947	Wheathampstead	GB
+7972473	Washington Township	US		Illinois
+2740404	Wooburn	GB
+7977919	Wea Township	US
+7968179	Wantirna South	AU
+3015410	Woolwich Township	US
+385102	West Lampeter Township	US
+7996781	Whitpain Township	US
+2265789	Woodville	GB
+1772261	West Deer Township	US
+7985345	West Hempfield Township	US
+2480324	Wilmington	GB
+139415	Windsor	CA		Quebec
+7975132	Wauconda Township	US
+11124234	Wuqiang Town	CN
+8024546	Windsor	US		Wisconsin
+916063	Wynyard	AU
+2391907	Wetheral	GB
+7974211	Waterloo	US		New York
+7968177	Wantirna	AU
+10882364	Wulongkou Town	CN
+8040132	Wyndham Vale	AU
+678030	Wipkingen	CH
+7996166	Whitemarsh Township	US
+7966720	Walton	US		New York
+392079	Witikon	CH
+13200696	Wanaherang	ID
+882560	Wersten	DE
+2390187	Worplesdon	GB
+2665950	Woolsington	GB
+11123876	Wugong Town	CN		Shaanxi
+146294	Wembley Park	GB
+11087261	Wangcao Town	CN
+14122885	Wensu	CN
+2564361	West Ryde	AU
+2644460	Witley	GB
+8022965	Wilson	US		New York
+11092474	Wangyuan Town	CN
+10881798	Wude Town	CN		Yunnan
+1613441	Willington	GB
+3569828	Woodend	AU
+10882307	Wuli Town	CN
+6032631	Wilson Township	US
+11092484	Wangdu Town	CN
+7983051	Wentworthville	AU
+8030327	Wollaton	GB
+971550	West Thurrock	GB
+777248	Wieliszew	PL
+2400081	Wallan	AU
+7978376	Weaverham	GB
+124021	West Wickham	GB
+1895826	Warwick Township	US		Pennsylvania
+7987270	Westchester Township	US
+13812431	Wangguanzhuang Town	CN
+7971603	Washington	US		Wisconsin
+2070986	Wavertree	GB
+31851053	Wangqiao Town	CN		Shanxi
+7967905	Wangtan	CN
+1992690	Waltham	GB
+1376387	West Gate	US
+7972639	Washwood Heath	GB
+7979800	Weibo	CN
+7984951	West Derby
+7984506	West Bradford Township	US
+2918297	Woollahra	AU
+11079518	Wenjing Town	CN
+2357227	Westbury-on-Trym	GB
+3570069	Wouro Sidy	SN
+590475	Warkworth	NZ
+7986189	West Pennant Hills	AU
+10925808	Weidi Town	CN
+12504885	West Perawang	ID
+14152076	Wenshui Town	CN
+11136596	Wangjiazhai	CN
+1183761	West Goshen	US
+13733228	Woluogu Town	CN
+2559273	Whisper Walk	US
+14059878	Wangtuan Town	CN
+11123892	Wunan Town	CN
+13775696	Weisengzhai Town	CN
+131399765	Wanchaq	PE
+10905073	Wujing Town	CN
+28827104	Wangqiao Town	CN		Hebei
+13832074	Wangjing Town	CN
+991481	Waddington	GB
+10910148	Wofotangzhen	CN
+7998839	White Township	US
+7967082	Wancheng	CN
+10881617	Wuhe	CN		Gansu
+10900959	Wude Town	CN		Yunnan
+10882126	Wuying Town	CN
+7959849	Wahroonga	AU
+7999120	Windsor Township	US		Pennsylvania
+8033053	Woodlesford	GB
+7961956	Walikale	CD
+13823574	Wenren Town	CN
+8030341	Wollert	AU
+7972379	Washington Township	US		Pennsylvania
+10910246	Weicheng Town	CN		Guizhou
+149712	West Hendon	GB
+2353204	West Kingsdown	GB
+2592016	West Moors	GB
+13025393	Warin Chamrap	TH
+10878215	Wujinshan Town	CN
+10834336	Warrensburg Township	US
+10905093	Wuji	CN		Hebei
+2199259	Waldon	US
+7985621	West Kildonan	CA
+33518339	Woerden	NL
+2817234	Woodside	GB
+12227044	Wada'ah	YE
+4019581	Whitwick	GB
+2861086	Wellesbourne	GB
+7989076	Westmead	AU
+727199	Waitara	NZ
+11079853	Wende Town	CN
+955118	Wouw	NL
+776142	Winshill	GB
+8003707	Willetton	AU
+3891562	Wayne	US		Pennsylvania
+7972372	Washington Township	US		Indiana
+8034205	Worcester Park	GB
+10865115	Wanquan	CN		Hainan
+949458	West Monkton	GB
+1502687	West Lake Sammamish	US
+13726407	Wangzhuang Town	CN
+9046482	Windsor Township	US		Missouri
+7980446	Weizhou	CN
+7999113	Willistown Township	US
+2340968	Whittle-le-Woods	GB
+5405664	Weldon	GB
+7989737	Westtown Township	US
+3272747	Willerby	GB
+14011920	Wangwu Town	CN		Henan
+7967896	Wangkou	CN
+2598472	Warndon	GB
+12227053	Wādī al Ḩār	YE
+2615141	Wittem	NL
+7972434	Washington Township	US		Indiana
+10905094	Wujiepu Town	CN
+7985302	West Hanover Township	US
+4019311	Wheelers Hill	AU
+3340246	Wickersley	GB
+2299082	Wilnis	NL
+11092360	Wangting Town	CN
+11079822	Wenmiao Town	CN
+13894629	Weinan Town	CN
+10878210	Wujing	CN
+13823442	Weicun Town	CN
+10865018	Wangtun Town	CN
+14584960	Wengtian Town	CN
+11147619	Waliwang Town	CN
+9046110	Wayne Township	US		Ohio
+14332515	Wengcheng Town	CN
+13716394	Wanglanzhuang Town	CN
+14713514	Western Branch	US
+13977038	Wangzhuangzi Town	CN
+5680056	Washington Township	US		Indiana
+7993522	Whetstone	GB
+9378195	Wrzeszcz Dolny	PL
+13897989	Weidian Town	CN
+13717672	Wangguanying Town	CN
+13941789	Wangsi Town	CN
+8033947	Woolston	GB		City of Southampton
+2836227	Woodside Township	US
+8037155	Worth	GB
+111008413	Westmont	US		New Jersey
+4020987	Worsbrough	GB
+11124080	Wuguanzhai Town	CN
+9046148	Weldon Spring Township	US
+10881518	Wugong Town	CN		Hebei
+8030385	Wollstonecraft	AU
+10885183	Wurenqiao Town	CN
+59775095	Werra-Suhl-Tal	DE
+4742350	West End	GB		England
+9378197	Wrzeszcz Górny	PL
+13698417	Wenshui Town, Longxian	CN
+10882007	Wubaihu Town, Xianghe	CN
+12227069	Wadi Dhaba	YE
+10910188	Wolong Town	CN
+13727210	Weizhuang Town	CN		Shaanxi
+2920346	Wimbledon Park	GB
+13723002	Welin Town	CN
+13925936	Wenquan Town	CN		Gansu
+11125005	Wuyang, Zhang County	CN
+12010545	West Melbourne	AU
+10882312	Wuzhong'an Town	CN
+2104626	Wauchope	AU
+11092397	Wangfu Town	CN
+1939663	Woodridge	AU
+14007913	Wangjiajing Town	CN
+31852586	Wangqiao Town	CN		Shaanxi
+5945719	Winfield Township	US		Indiana
+14283418	Wanqiao Town	CN
+11123786	Wuxiang	CN
+3567161	Welenchiti	ET
+10865184	Wanli	CN
+13788142	Wangkuai Town	CN
+8034481	Wordsley	GB
+14584074	Wangwu Town	CN		Hainan
+10878143	Wulie Town	CN
+11136626	Wangjiapu Town	CN
+10864880	Wanchong Town	CN
+14414170	Waxi Town	CN
+11085932	Wuliangshan Town	CN
+7984981	West Donegal Township	US
+7984641	West Caln Township	US
+10864959	Wan'an Town	CN
+8038694	Wrose	GB
+14001937	Wencheng Town	CN		Hebei
+3634329	West Harrow	GB
+7994159	Whitburn	GB		United Kingdom
+13939656	Wobei Town	CN
+10748506	Worcester Township	US
+8039409	Wuyao Town	CN
+7982172	Wembley	AU
+7981173	Wellard	AU
+11136655	Wangchuan Town	CN		Gansu
+2956781	Wieprz	PL
+2683803	Wynnum	AU
+10864924	Wandi	CN
+7985011	West Earl Township	US
+13795728	Weijiazhuang Town	CN
+8033824	Woolgoolga	AU
+10878129	Wusha	CN
+7967925	Wangxizhang Town	CN
+14193983	Wayao Town	CN
+14591287	Wanling	CN
+7970696	Warriewood	AU
+11079878	Wenjiao Town	CN
+674286	Werrington	GB
+11092447	Wanghong Town	CN
+4019077	West Green	GB
+14177898	Wantanhe Town	CN
+498833	Waihi	NZ
+10865114	Wanquan	CN		Gansu
+14007536	Weijiaqiao Town	CN
+2775129	Woolston	GB		Warrington
+7982948	Wenquan Town	CN		Yunnan
+14258997	Wanchang Town	CN
+10881622	Wuhe	CN		Guangdong
+8039845	Wyke	GB
+2549639	Warrandyte	AU
+10878125	Wujiang Town	CN		Gansu
+13993368	Wangtongyue Town	CN
+10910216	Wolong	CN
+14099352	Wadi Town	CN
+3567289	Wentworth Falls	AU
+14065699	Wangwa Town	CN
+3418809	Waddepalli	IN
+9045946	Washington Township	US		Missouri
+8037185	Worth Township	US		Illinois
+10882360	Wulong	CN		Gansu
+7969498	Warley Town	GB
+7999300	West Cocalico Township	US
+7991895	Wheatland County	CA
+2584884	Winston Hills	AU
+14000407	Wangqiansi Town	CN
+7984566	West Brandywine Township	US
+10878173	Wuluo Town	CN
+13025390	Wichian Buri	TH
+4018131	Wanneroo	AU
+7967263	Wanding Town	CN
+7981524	Wellington Township	US
+13999232	Wangtong	CN
+11077765	Wase Town	CN
+7996927	Whittlesea	AU
+11115697	Wutong Town, Xiaoyi	CN
+11092433	Wangshu Town	CN
+7969158	Wardhannapet	IN
+10943716	Weirong Town	CN
+666517	Wardle	GB
+10865161	Wanhuashan Town	CN
+10881955	Wuquan Town	CN
+10881651	Wubao Town, Zhuolu	CN
+13722749	Wangdianzi Town	CN
+7974550	Waterville Township	US
+11071314	Weizi Town	CN
+8032757	Woodhouse Park	GB
+13827168	Wanglinkou Town	CN
+7996443	Whitfield	GB
+11124863	Wushengyi Town	CN
+8029606	Wola Rzędzińska	PL
+13802835	Wanghuzhai Town	CN
+11123833	Wuhou Town	CN
+10919420	Wuguanying Town	CN
+10882351	Wuma Town, Renhuai	CN
+8021059	Williams Landing	AU
+4479815	West Carleton Township	CA
+13762534	Wudu Town	CN
+10878232	Wumaying	CN
+13687196	Weifeng Town	CN
+13025388	Wang Nam Yen	TH
+7976717	Wayne Township	US		Indiana
+7986802	West Vincent Township	US
+8040236	Wynnum West	AU
+7972456	Washington Township	US		Ohio
+7969670	Warnbro	AU
+7991931	Wheatley Hills	GB
+7978970	Webster Township	US		Michigan
+14935592	Wellington Point	AU
+7974515	Watertown Township	US
+7988627	Westfield	GB
+7985848	West Manheim Township	US
+616787	West Creek Township	US
+8030353	Wolli Creek	AU
+10885819	Weiqi Town	CN
+12227081	Waraf	YE
+7982974	Wentang	CN
+10864869	Wanquan Town, Wanquan County	CN
+7972480	Washington Township	US		Indiana
+535875	West Rockhill Township	US
+5397131	Whitewater Township	US
+11083772	Weihu Town	CN
+10877968	Wupo Town	CN
+12250452	Wadi Hof	EG
+942619	West Lincoln Township	US
+13898111	Wangpu Town	CN
+11079542	Wenru Town	CN
+11070160	Wangdong Town	CN
+14187517	Weijiatan Town	CN
+8001633	Wiley Park	AU
+8024538	Windsor	AU		Victoria
+11137407	Wenlang	CN
+14059599	Weizhou Town	CN
+10878216	Wuzhen	CN		Shaanxi
+10881751	Wufeng Town	CN
+10925101	Wumeng Town	CN
+14163215	Weixin Town	CN		Guizhou
+285228	Washington Township	US		Ohio
+7994091	Whiston	GB		Rotherham
+13774646	Wenquan Town	CN		Shaanxi
+12524899	Wukirsari	ID
+13898457	Wangyi Town	CN
+14167454	Wengxi Town	CN
+10864956	Wan'an, Xinjiang County	CN
+10877864	Wudongde Town	CN
+11080103	Wenfu	CN
+13942656	Weixin Town	CN		Gansu
+28938133	Willesden Green	GB
+8030309	Wollaston	GB
+925096	Warren Township	US		Ohio
+8037471	Woy Woy	AU
+25182764	Walur	IN
+926228	Williamsburg Township	US
+2842032	Walnut Township	US		Ohio
+2564185	West Byfleet	GB
+8033498	Woodvale	AU
+11123855	Wuguan Town	CN
+8003679	Willesborough	GB
+1469016	Wangen	DE
+788178	Wentworth Point	AU
+9378172	Wrotków	PL
+7972489	Washington Township	US		Illinois
+14019299	Wangguantun Town	CN
+7998083	Wibsey	GB
+11147621	Wali Town	CN
+11079802	Wenchuan Town	CN
+8025212	Wingham	AU
+662759	Warner	AU
+10877969	Wutang Town	CN
+10865027	Wanshan Town	CN
+13888017	Wangjiashan Town	CN
+7975373	Wavell Heights	AU
+1722296	Wilten	AT
+11123925	Wulong	CN		Guangdong
+7985424	West Hoxton	AU
+14381546	Wangcungang Town	CN
+14150143	Wenquan Town	CN		Guizhou
+7962941	Wallaceburg	CA
+14168452	Wenping Town	CN
+7972464	Washington Township	US		Ohio
+10932384	Waina	CN
+7989055	Westlock County	CA
+7970877	Warsash	GB
+8032992	Woodlawn-Rockdale-Milford Mills	US
+11080099	Wenci	CN
+7985168	West Footscray	AU
+7985861	West Marion Precinct	US
+7995887	Windsor Charter Township	US
+2567354	Wiblingen	DE
+10882152	Wujie Town	CN
+251314	Wilmington Township	US
+17506887	Wenwu Town	CN
+11080124	Wenluo Town	CN
+7985871	West Mead Township	US
+7972376	Washington Township	US		Indiana
+8025999	Winstanley	GB
+14178151	Wangyou Town	CN
+12227045	Wādi‘ah	YE
+107404548	Watsessing	US
+13901527	Wenquan Town	CN		Gansu
+10834357	Washington Township	US		Iowa
+7993677	Whinmoor	GB
+7976704	Wayne Township	US		Indiana
+113481694	Whitchurch	GB		City of Bristol
+7999106	Wright Township	US
+8022865	Wilnecote	GB
+10881559	Wushi Town	CN		Qinghai
+13887713	Wangxian Town	CN
+14141611	Wenquan Town	CN		Guizhou
+13898290	Wangyao Town	CN
+10881757	Wugongtai Town	CN
+10900956	Wuji Town	CN
+107071528	Wildewood	US
+7970546	Warren Township	US		Indiana
+8022944	Wilson	AU
+7986194	West Pennsboro Township	US
+9372539	Wideopen	GB
+7972416	Washington Township	US		Pennsylvania
+7958650	Wabash Township	US		Indiana
+11083630	Wutong Town	CN
+8039153	Wulensi	GH
+10882147	Wujiao Town	CN
+6032380	Washington Township	US		Arkansas
+7974980	Wattle Grove	AU		New South Wales
+11080217	Wenlong Town	CN
+568114	Wyke Regis	GB
+8034014	Woonona	AU
+13681875	Wangchuan Town	CN		Shaanxi
+7983543	Werneth	GB
+14171757	Wanshui Town	CN
+9373180	Wieniawa	PL
+14023785	Wangzhuangbu Town	CN
+14247428	Wengdu Town	CN
+12227089	Wald ‘Ayyāsh	YE
+2118048	Wangcun Town	CN		Shanxi
+10881725	Wushan	CN
+8040551	Wysoka	PL
+10943717	Weizheng Town	CN
+7686699	West Tarring	GB
+9046236	West Peculiar Township	US
+10943754	Weishe Town	CN
+14005580	Weitun Town	CN
+10865037	Wanfenghu Town, Anlong	CN
+7958550	Wa'alan	YE
+7985201	West Garden Grove	US
+14151257	Wangzhai Town, Fenggang	CN
+2837343	White River Township	US		Indiana
+8032511	Woodchurch	GB
+8034505	Woree	AU
+12227067	Wādī Zubayd	YE
+8032784	Woodingdean	GB
+12227087	Wakīyah	YE
+2566262	Wanroij	NL
+12227064	Wadi Hajaj	YE
+14187604	Watang Town	CN
+7972482	Washington Township	US		Pennsylvania
+10878127	Wujiang Town	CN		Guizhou
+7963243	Wallsend	AU
+11087288	Wanglong Town	CN
+7961501	Walderslade	GB
+7972451	Washington Township	US		Indiana
+10919828	Wuyuan Town	CN
+12227052	Wadi al-Ajbar	YE
+97940796	Wettbergen	DE
+8026598	Winton	GB
+7982179	Wembley Downs	AU
+7963879	Walsworth	GB
+108660777	White Knoll	US
+8029372	Wola, Silesian Voivodeship	PL
+96975147	Wenshan Village	TW		Taichung County
+10834346	Washington Township	US		Missouri
+941495	Williams Township	US		Pennsylvania
+12072769	Westmeadows	AU
+7960019	Waikiki	AU
+11124112	Wujiahe Town	CN
+7990100	Wetherill Park	AU
+774624	Westhill	GB		Scotland
+8028125	Withdean	GB
+9046223	West Lucas Township	US
+10878275	Wulong Town	CN
+11124988	Wuzhen Town	CN
+11077838	Wanlan Town	CN
+12227058	Wādī al ‘Ayn	YE
+7996522	Williamstown Township	US
+13837126	Wang'an Town	CN
+11124108	Wujiagou Town	CN
+15265045	Wang Saphung	TH
+9045785	Walker Township	US
+7976723	Wayne Township	US		Pennsylvania
+120769457	West Crame	PH
+13899536	Wenquantun Town	CN
+14265267	Wenggake Town	CN
+6032588	Wilkesboro Township	US
+7999671	Wigmore	GB
+4216576	Willoughby	AU
+10882062	Wuzhu Town	CN
+10910258	Weizhuang Town	CN		Shanxi
+7984320	West Ardsley	GB
+7989106	Westminster	AU
+7996576	Williams Township	US		Michigan
+7985199	West Fulton Township	US
+8026553	Winthrop	AU
+7974059	Waterford West	AU
+10881621	Wuhe, Wuwei, Gansu	CN
+8027569	Wishart	AU
+8032547	Woodcroft	AU		South Australia
+3569881	Worabe	ET
+10882308	Wuli Town, Yijun	CN
+13877613	Wafangkou Town	CN
+877856	Wölfnitz	AT
+11079707	Wen'anyi	CN
+10878162	Wushi Town	CN		Guangdong
+9046533	Woodbury Township	US
+9286992	West Worthing	GB
+12072397	Waitara	AU
+8033858	Woolloongabba	AU
+10881797	Wude Town, Shiqian	CN
+8024534	Windsor	AU		Queensland
+9046264	Westerville City Township	US
+8023755	Wincheap	GB
+7978181	Weaste	GB
+30890410	West Wodonga	AU
+11136603	Wangjiazhuang Town	CN
+14173092	Wengdong Town	CN
+13896432	Wanghe Town	CN		Gansu
+14172440	Wazhai Town	CN
+9046185	West Branch Township	US
+7987139	Westbourne	GB
+7963149	Wallisdown	GB
+13791486	Weijialou Town	CN
+7974975	Wattle Downs	NZ
+10865122	Wanchao Town	CN
+7974126	Waterhead	GB
+8040287	Wyoming	AU
+13986598	Wangqi	CN
+3387563	Weston	GB
+7987011	West Wollongong	AU
+7974877	Watsonia	AU
+7971132	Warwick Farm	AU
+13844727	Wamiao Town	CN
+10878031	Wuqia Town	CN
+10943771	Weiyuan Town, Youyu	CN
+11137207	Wangji Town	CN
+2119231	Wangcun Town	CN		Shanxi
+10834518	West Republic Township	US
+11079721	Wenjiadian Town	CN
+10300983	Wenfu Village	TW
+14104072	Waxxari	CN
+96973338	Wenwu Village	TW		Kaohsiung
+13875453	Wangyan Town	CN
+10919443	Wujiayao Town	CN
+7987158	Westbrook	GB
+10881782	Wuku	CN
+14045807	Wanghe Town	CN		Shanxi
+10903175	Wulingshan Town	CN
+10865065	Wande Town	CN
+13822608	Wangjiabian	CN
+32138328	Wufen Village	TW
+7968044	Wanniassa	AU
+11079624	Wunhua Village	TW
+12227046	Wādi‘ah Ḩāshid	YE
+724601	Wucheng	CN
+13792780	Wangquze Town	CN
+14102922	Wangmao Town	CN
+7986305	West Pymble	AU
+97695701	Wenqing Village	TW
+7982538	Wendouree	AU
+2366583	Wijk aan Zee en Duin	NL
+10910149	Wofosi Town	CN
+3437489	Werrington	AU
+7961127	Wakerley	AU
+13972899	Wangba Town	CN		Gansu
+111009717	Wakamiya	JP
+27882625	Wuri Village	TW
+55695837	Wannei Village	TW
+11079852	Wende Village	TW
+10905077	Wucheng Town	CN
+13947984	Wangmo	CN
+7986202	West Perth	AU
+925265	Wrenthorpe	GB
+16903747	Worongary	AU
+7969178	Wardley	GB
+9371032	Warley	GB
+7966919	Wamberal	AU
+7969790	Warners Bay	AU
+138566233	Washizu	JP
+30948484	Wenshu Town	CN
+4476251	Watson	AU
+7996276	Whitestone	GB
+14046475	Wangtao Town	CN
+12227086	Wald ‘Āmir	YE
+9045873	Wamego Township	US
+8040186	Wynn Vale	AU
+15921063	Wufeng Village	TW		Hsinchu County
+8032545	Woodcroft	AU		New South Wales
+12227092	Wald Mas‘ūd	YE
+11151898	Woshui Town	CN
+3876622	Wrockwardine Wood	GB
+39060111	Wasud Akola	IN
+8025516	Winmalee	AU
+31431175	West Busselton	AU
+7967795	Wangama	TZ
+12227073	Wādī ‘Alāf	YE
+8039316	Wurtulla	AU
+20081013	Wexham Court	GB
+8037721	Wrekenton	GB
+7980879	Weldiya	ET
+32139088	Wanxing Village	TW
+9046198	West Finley Township	US
+32139461	Wanlong Village	TW
+7989418	Weston Coyney	GB
+12743876	Whalan	AU
+8034012	Woongarrah	AU
+10882194	Wugucheng Town	CN
+8023302	Wilsonton	AU
+64496119	Wenhua Village	TW		Kaohsiung
+32135347	Wenxiang Village	TW
+7961332	Walcot	GB
+7985682	West Lakes	AU
+31440698	Whyalla Stuart	AU
+11042061	Weizha Town	CN
+12227075	Wādī Madhāb	YE
+10919279	Wucanbao Town	CN
+7959323	Wadsley	GB
+24190244	Whyalla Norrie	AU
+32139076	Wanfang Village	TW
+13965126	Wangba Town	CN		Gansu
+7974982	Wattle Grove	AU		Western Australia
+12227072	Wadi Usam	YE
+96977823	Wenzhong Village	TW
+7989265	Westmoreland	GB
+11417880	Wada	JP
+11124104	Wujiazhuang Town, Zhongyang	CN
+14935935	Willagee	AU
+137659671	Waspam	NI
+10864987	Wanjiazhai Town	CN
+8025484	Winklebury	GB
+12430546	W.Govindinne	IN
+2126977	Westy	GB
+11123857	Wuguanyi Town	CN
+96973991	Wuchang Village	TW		New Taipei City
+32139135	Wanmei Village	TW
+7975212	Waurn Ponds	AU
+9046476	Wilson CW Township	US
+61940794	Wangliao Village	TW
+8024607	Windsor Gardens	AU
+11087262	Wangsang	CN
+10919425	Wujiajing Town	CN
+7969914	Warradale	AU
+21053624	Waslala	NI
+16903314	Widcombe	GB
+16765057	Wiltz	LU
+10882344	Wuma	CN
+11123924	Wuping Town	CN
+96973344	Wuhe Village	TW
+32139224	Wanyou Village	TW
+96972689	Wuchang Village	TW		Kaohsiung
+96974294	Wufeng Village	TW		New Taipei City
+24189377	West Mackay	AU
+7985404	West Hobart	AU
+96977963	Wuquan Village	TW
+7969426	Warilla	AU
+73348201	Wainan Village	TW
+32138002	Wenquan Village	TW
+14316238	Wangcunkou Town	CN
+12505566	West Pinang Sebatang	ID
+97325351	Wenxin Village	TW
+7984417	West Beach	AU
+11092373	Wangguan	CN
+73356173	Wenya Village	TW
+32139532	Wannian Village	TW
+13980097	Wangtai Town	CN
+7966734	Walton Court	GB
+64496115	Wenshan Village	TW		Kaohsiung
+114413561	Willow Glen	US
+96975865	Wangtian Village	TW
+32135469	Wenbei Village	TW
+11080129	Wensheng Village	TW
+7973999	Waterford	AU
+11616768	Wakasato	JP
+11124106	Wujiazhuang Town, Fukou	CN
+7989025	Westlands	GB
+73346757	Wensha Village	TW
+137160724	Wentao Village	TW
+96975454	Wenwu Village	TW		Taichung County
+61940451	Wuwang Village	TW
+11079640	Wennan Village	TW
+32135484	Wangxi Village	TW
+73346990	Wenping Village	TW
+7986634	West Tamworth	AU
+31400057	Worrigee	AU
+97021474	Wenshan Village	TW		Miaoli County
+97027264	Wulun Village	TW
+31405829	West Kempsey	AU
+13009127	Waddegudem	IN
+97027369	Wenhua Village	TW		Hsinchu City
+96972765	Wanzhong Village	TW
+97020537	Wulin Village	TW
+97025047	Wanqiao Village	TW
+64496126	Wuhan Village	TW
+73346303	Wayao  Village	TW
+96974010	Wuhua Village	TW
+97027509	Wuling Village	TW
+97027387	Wugong Village	TW
+64358482	Wenlin Village	TW
+137160725	Wenle Village	TW
+137160723	Wenyi Village	TW
+73348240	Wenyuan Village	TW

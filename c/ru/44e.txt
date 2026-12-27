@@ -1,0 +1,149 @@
+1404	Итерзен	DE	Uetersen		ютерзен
+1874	Одесса	UA	Odesa		южная пальмира
+35493	Алма-Ата	KZ	Almaty		южная столица казахстана
+34713	Зальцбург	AT	Salzburg		ювава
+34713	Зальцбург	AT	Salzburg		ювавум
+43070	Донецк	UA	Donetsk		юзовка
+43070	Донецк	UA	Donetsk		юзово
+182852	Куньмин	CN	Kunming		юньнань фу
+13972	Тарту	EE	Tartu		юрьев
+47282	Ош	KG	Osh		южная столица
+134620	Йювяскюля	FI	Jyväskylä		ювяскюля
+131233	Южная Тарава	KI	South Tarawa
+171224	Юджин	US	Eugene
+178382	Юрмала	LV	Jūrmala
+7859	Южно-Сахалинск	RU	Yuzhno-Sakhalinsk
+7859	Южно-Сахалинск	RU	Yuzhno-Sakhalinsk		южносахалинск
+79820	Юма	US	Yuma
+151958	Юэян	CN	Yueyang
+266014	Юнчжоу	CN	Yongzhou
+73073	Юньчэн	CN	Yuncheng
+571918	Юйлинь	CN	Yulin	Гуанси-Чжуанский автономный район
+59233	Юньфу	CN	Yunfu
+496496	Юйси	CN	Yuxi
+488702	Юрика	US	Eureka	Калифорния
+515712	Юйлинь	CN	Yulin	Шэньси
+2495519	Ютика	US	Utica
+169948	Юба-Сити	US	Yuba City
+846402	Юнион-Сити	US	Union City	Калифорния
+16045	Юлих	DE	Jülich
+1011201	Юйяо	CN	Yuyao City
+588834	Юнион-Сити	US	Union City	Нью-Джерси
+207095	Юи	BE	Huy
+263107	Юденбург	AT	Judenburg
+868860	Ювалде	US	Uvalde
+198824	Юрга	RU	Yurga
+983758	Юклид	US	Euclid
+602903	Юрихондзё	JP	Yurihonjo
+598567	Юкайпа	US	Yucaipa
+699777	Юэцин	CN	Yueqing
+852581	Южная Пасадина	US	South Pasadena
+765123	Юрегир	TR	Yüreğir district
+1199067	Юнчэн	CN	Yongcheng
+543800	Юлёярви	FI	Ylöjärvi
+837105	Юкайа	US	Ukiah
+1013568	Южноукраинск	UA	Pivdennoukrainsk
+2176882	Юксекова	TR	Yüksekova district
+198826	Юрьев-Польский	RU	Yuryev-Polsky
+959885	Юниверсити-Сити	US	University City
+862684	Юкка-Валли	US	Yucca Valley
+851668	Юкухаси	JP	Yukuhashi
+633272	Юдзава	JP	Yuzawa	Акита
+79648	Юфола	US	Eufaula	Алабама
+26483	Юлисс	US	Euless
+847569	Юки	JP	Yūki-shi
+1514808	Юниверсити-Плейс	US	University Place
+735583	Юливиеска	FI	Ylivieska
+2073642	Юкон	US	Yukon
+198820	Южноуральск	RU	Yuzhnouralsk
+198816	Южно-Сухокумск	RU	Yuzhno-Sukhokumsk
+198776	Югорск	RU	Yugorsk
+988940	Юстис	US	Eustis
+198842	Юрюзань	RU	Yuryuzan
+3261692	Юнион-Сити	US	Union City	Джорджия
+744491	Юнгбю	SE	Ljungby
+979410	Юниверсити-Парк	US	University Park	Техас
+24846	Юст	DE	Juist
+990455	Юфу	JP	Yufu
+198802	Южа	RU	Yuzha
+1001710	Юнион	US	Union	Миссури
+198852	Юхнов	RU	Yukhnov
+835838	Юрбаркас	LT	Jurbarkas
+637145	Юбари	JP	Yubari
+985341	Юниондейл	US	Uniondale
+1187047	Юнионтаун	US	Uniontown	Пенсильвания
+198834	Юрьевецкое городское поселение	RU	Yuryevets
+570880	Юнхэ	TW	Yonghe District
+79214	Юто	US	Eutaw
+713331	Юаньлинь	TW	Yuanlin City
+1089738	Юнион	US	Union	Нью-Джерси
+2463874	Юниверсити	US	University
+2331187	Юниверсити-Парк	US	University Park	Флорида
+575158	Юрика	US	Eureka	Иллинойс
+985534	Юзефув	PL	Józefów
+429467	Ю	SE	Hjo
+2627209	Юуссуфиа	MA	Youssoufia
+79771	Юнион-Спрингс	US	Union Springs
+706511	Юнкан	TW	Yongkang District
+1810731	Юнион	US	Union	Южная Каролина
+939243	Юмурталык	TR	Yumurtalık
+2372437	Юнион	US	Union	Огайо
+1963119	Южное Бутово	RU	Yuzhnoye Butovo District
+540124	Юли	US	Yulee
+1018285	Юриксвилл	US	Uhrichsville
+963723	Юэлл	GB	Ewell
+2889900	Ювалим		Yuvalim
+1027153	Юсуфели	TR	Yusufeli
+1762858	Юфола	US	Eufaula	Оклахома
+1019575	Юсдаль	SE	Ljusdal
+600699	Южно-Курильск	RU	Yuzhno-Kurilsk
+703023	Южный Анхальт	DE	Südliches Anhalt
+532346	Югавара	JP	Yugawara
+1729098	Юскаран	HN	Yuscarán
+2366829	Южное Тушино	RU	Yuzhnoye Tushino District
+117625	Юримагуас	PE	Yurimaguas
+2366143	Южное Медведково	RU	Yuzhnoye Medvedkovo District
+2422012	Юнион-Парк	US	Union Park
+1963417	Южнопортовый район	RU	Yuzhnoportovy District
+709009	Юйли	TW	Yuli Township
+2086137	Ютокситер	GB	Uttoxeter
+1347481	Юдза	JP	Yuza
+1348807	Юбецу	JP	Yūbetsu-chō
+713050	Юаньли	TW	Yuanli Township
+1156158	Юрихама	JP	Yurihama
+708696	Юйчи	TW	Yuchih Township
+1345625	Юаса	JP	Yuasa
+707892	Юаньшань	TW	Yuanshan Township
+2736169	Юнионтаун	US	Uniontown	Огайо
+1350873	Юсуй	JP	Yūsui-chō
+713817	Юнцзин	TW	Yongchin Township
+1713519	Юник		Junik
+1204269	Юдзава	JP	Yuzawa	Ниигата
+3811362	Юрья	RU	Yurya
+2788555	Юзефослав	PL	Józefosław
+4533523	Юбилейное	UA	Katerynivka
+20210961	Юририя	MX	Yuriria
+1669677	Южный	RU	Yuzhny, Barnaul, Altai Krai
+569800	Южный Сандбю	SE	Södra Sandby
+710033	Юаньчан	TW	Yuanchang Township
+689081	Юдендорф-Штрассенгель	AT	Judendorf-Straßengel
+1203250	Юра	JP	Yura
+708194	Юнъань	TW	Yongan District
+708690	Юйцзин	TW	Yujing District
+4533659	Юго-Запад	RU	Yugo-Zapad Municipal Okrug
+14019997	Юцюань	CN	Yuquan Town
+4967618	Юхары-Тала	AZ	Yuxarı Tala
+2684209	Юргамыш	RU	Yurgamysh
+11131246	Юнбэй	CN	Yongbei Town
+4190824	Южный Каур	ID	South Kaur
+1049706	Южный Брисбен	AU	South Brisbane
+655188	Юрты	RU	Yurty
+1921467	Ютфас	NL	Jutphaas
+4533677	Юго-Камский	RU	Yugo-Kamsky
+19908502	Юктали	RU	Yuktali
+13640274	Юргинское	RU	Yurginskoye
+10885390	Юганьнин	CN	Yêgainnyin Town
+4535537	Юца	RU	Yutsa
+14050167	Юэгай	CN	Yugê
+4534281	Юкковское сельское поселение	RU	Yukkovskoye rural settlement
+141823595	Юри Ордоньес	NI	Yuri Ordóñez

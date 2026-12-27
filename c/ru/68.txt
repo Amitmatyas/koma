@@ -1,0 +1,2662 @@
+8646	Гонконг	CN	Hong Kong
+1757	Хельсинки	FI	Helsinki
+1854	Хошимин	VN	Ho Chi Minh City
+1055	Гамбург	DE	Hamburg
+1858	Ханой	VN	Hanoi
+1563	Гавана	CU	Havana
+16555	Хьюстон	US	Houston	Техас
+18094	Гонолулу	US	Honolulu
+3921	Хараре	ZW	Harare
+1715	Ганновер	DE	Hanover
+1715	Ганновер	DE	Hanover		hannover
+41621	Хайфа		Haifa
+1361	Хайдарабад	IN	Hyderabad
+34664	Хиросима	JP	Hiroshima
+42956	Харбин	CN	Harbin
+4970	Ханчжоу	CN	Hangzhou
+2966	Гейдельберг	DE	Heidelberg
+168225	Хеврон		Hebron
+33486	Хартфорд	US	Hartford	Коннектикут
+40191	Хобарт	AU	Hobart
+25280	Гаррисберг	US	Harrisburg	Пенсильвания
+40921	Хониара	SB	Honiara
+42810	Гавр	FR	Le Havre		havre
+2814	Галле	DE	Halle
+38733	Хелена	US	Helena	Монтана
+38733	Хелена	US	Helena	Монтана	helena montana
+185684	Хэфэй	CN	Hefei
+131301	Хомс	SY	Homs
+45313	Герат	AF	Herat
+36399	Хюэ	VN	Huế
+9920	Харлем	NL	Haarlem
+168652	Харгейса		Hargeisa
+72818	Хайфон	VN	Haiphong
+72818	Хайфон	VN	Haiphong		hai phong
+189823	Хайкоу	CN	Haikou
+181376	Гродно	BY	Hrodna
+192213	Холон		Holon
+133116	Гамильтон	CA	Hamilton
+715	Хайльбронн	DE	Heilbronn
+535534	Хух-Хото	CN	Hohhot
+160544	Ираклион	GR	Heraklion	Крит
+152491	Герцлия		Herzliya
+3185	Хильдесхайм	DE	Hildesheim
+173545	Хама	SY	Hama
+79860	Хантсвилл	US	Huntsville	Алабама
+185125	Хамамацу	JP	Hamamatsu
+25411	Хельсингборг	SE	Helsingborg
+471886	Хадера		Hadera
+28587	Хамадан	IR	Hamadan
+1640079	Хайдарабад	PK	Hyderabad
+2880	Хамм	DE	Hamm
+2871	Хаген	DE	Hagen
+187284	Хургада	EG	Hurghada
+189138	Эрмосильо	MX	Hermosillo
+2904	Херне	DE	Herne
+58570	Ханьдань	CN	Handan
+26418	Хакодате	JP	Hakodate
+49267	Хендерсон	US	Henderson	Невада
+26521	Хальмстад	SE	Halmstad
+59173	Хойчжоу	CN	Huizhou
+200028	Гамильтон	NZ	Hamilton
+207322	Уамбо	AO	Huambo
+58780	Хасселт	BE	Hasselt
+3802	Ханау	DE	Hanau
+103725	Хабнарфьордюр	IS	Hafnarfjörður
+180139	Градец-Кралове	CZ	Hradec Králové
+109356	Хамхын	KP	Hamhung
+209801	Химедзи	JP	Himeji
+157260	Горловка	UA	Horlivka
+144663	Хэнъян	CN	Hengyang
+190184	Харэр	ET	Harar
+5917	Хантингтон-Бич	US	Huntington Beach
+360178	Хуайнань	CN	Huainan
+202158	Хямеэнлинна	FI	Hämeenlinna
+152379	Ход-ха-Шарон		Hod HaSharon
+26881	Хельсингёр	DK	Helsingør
+9934	Хилверсюм	NL	Hilversum
+204720	Херефорд	GB	Hereford
+71355	Хуанган	CN	Huanggang
+190235	Хорсенс	DK	Horsens
+30985	Гамильтон	BM	Hamilton
+49276	Хайалиа	US	Hialeah
+6869	Хайденхайм-ан-дер-Бренц	DE	Heidenheim an der Brenz
+4062	Хамельн	DE	Hamelin
+208863	Хатиодзи	JP	Hachiōji-shi
+244154	Ольгин	CU	Holguin
+332753	Хэцзэ	CN	Heze
+206895	Хаккяри	TR	Hakkâri
+201812	Хаддерсфилд	GB	Huddersfield
+9844	Хелмонд	NL	Helmond
+491114	Хейвард	US	Hayward
+138578	Хобокен	US	Hoboken
+71204	Хуанши	CN	Huangshi
+349983	Хэйхэ	CN	Heihe
+59205	Хэюань	CN	Heyuan
+243846	Эль-Хилла	IQ	Hillah
+360268	Хуайбэй	CN	Huaibei
+249994	Синьчжу	TW	Hsinchu City
+58724	Хэншуй	CN	Hengshui
+468782	Уанкайо	PE	Huancayo
+29245	Гастингс	GB	Hastings
+42664	Хучжоу	CN	Huzhou
+515573	Ханьчжун	CN	Hanzhong
+191914	Хатинохе	JP	Hachinohe
+311321	Эль-Хасака	SY	Hasakah
+416922	Хуайхуа	CN	Huaihua
+571033	Хулун-Буир	CN	Hulunbuir
+234453	Холливуд	US	Hollywood	Флорида
+36160	Хойан	VN	Hội An
+10006	Хенгело	NL	Hengelo
+6938	Хоф	DE	Hof
+75379	Хулудао	CN	Huludao
+243863	Хигасиосака	JP	Higashiōsaka-shi
+186254	Хасково	BG	Haskovo
+216258	Хило	US	Hilo
+42160	Хвасон	KR	Hwaseong
+675568	Хаиль	SA	Ha'il
+7072	Хальберштадт	DE	Halberstadt
+572089	Хэчи	CN	Hechi
+3038	Гельголанд	DE	Heligoland
+270912	Хираката	JP	Hirakata
+199547	Харран	TR	Harran
+193103	Херцег-Нови	ME	Herceg Novi	Херцег-Нови
+342043	Хамптон	US	Hampton	Виргиния
+502199	Хирацука	JP	Hiratsuka
+349982	Хэган	CN	Hegang
+31610	Раздан	AM	Hrazdan
+2574933	Хальхуль		Halhul
+191106	Хаапсалу	EE	Haapsalu
+192904	Гавиржов	CZ	Havířov
+194087	Хиросаки	JP	Hirosaki
+27393	Хернинг	DK	Herning
+404301	Хэби	CN	Hebi
+27136	Эль-Хуфуф	SA	Hofuf
+81824	Хилсборо	US	Hillsboro	Орегон
+651286	Хатъяй	TH	Hat Yai
+255684	Халлайн	AT	Hallein
+572014	Хэчжоу	CN	Hezhou
+21159	Хузум	DE	Husum
+771345	Хелуан	EG	Helwan
+1772825	Хисар	IN	Hisar
+755765	Ауаса	ET	Hawaasa
+688596	Хоторн	US	Hawthorne
+180470	Хуаншань	CN	Huangshan
+124375	Ходмезёвашархей	HU	Hódmezővásárhely
+3971	Херфорд	DE	Herford
+241808	Хантингтон	US	Huntington	Западная Виргиния
+826561	Галифакс	GB	Halifax
+8336	Хоккенхайм	DE	Hockenheim
+755559	Хейгерстаун	US	Hagerstown
+7040	Хомбург	DE	Homburg
+236197	Хино	JP	Hino	Токио
+63970	Херизау	CH	Herisau
+27425	Хиллерёд	DK	Hillerød
+240489	Хигасимураяма	JP	Higashimurayama
+4082	Хаттинген	DE	Hattingen
+79924	Хот-Спрингс	US	Hot Springs	Арканзас
+793809	Уарас	PE	Huaraz
+984788	Хайдун	CN	Haidong
+864827	Глухов	UA	Hlukhiv
+773516	Хеспирия	US	Hesperia
+79950	Гувер	US	Hoover
+852673	Гамильтон	US	Hamilton	Огайо
+386635	Хиконе	JP	Hikone
+375185	Ханфорд	US	Hanford
+273030	Харидвар	IN	Haridwar
+3240427	Хернёсанд	SE	Härnösand
+384464	Хаттисберг	US	Hattiesburg
+989892	Хами	CN	Hami
+948188	Хемет	US	Hemet
+633922	Хитати	JP	Hitachi
+4060	Хюрт	DE	Hürth
+463171	Ханда	JP	Handa
+3985	Хертен	DE	Herten
+736897	Хацукаити	JP	Hatsukaichi
+2889503	Хар-Браха		Har Brakha
+191754	Андай	FR	Hendaye
+138458	Хакенсак	US	Hackensack
+215829	Харрогит	GB	Harrogate
+653372	Хигасихиросима	JP	Higashihiroshima
+504394	Уануко	PE	Huánuco
+936919	Холлистер	US	Hollister
+486562	Хельмштедт	DE	Helmstedt
+856860	Хаммонд	US	Hammond	Индиана
+1615401	Херцогенаурах	DE	Herzogenaurach
+631194	Хай-Пойнт	US	High Point
+868869	Харлинген	US	Harlingen
+761130	Геническ	UA	Henichesk
+317830	Хигасикуруме	JP	Higashikurume
+502209	Хофу	JP	Hōfu-shi
+54132	Хейверилл	US	Haverhill
+1104	Хемер	DE	Hemer
+4094	Хильден	DE	Hilden
+42159	Ханам	KR	Hanam
+215752	Хартлпул	GB	Hartlepool
+698591	Хоэнэмс	AT	Hohenems
+852729	Харлоу	GB	Harlow
+2891177	Хариш		Harish
+317827	Ханамаки	JP	Hanamaki
+16100	Херренберг	DE	Herrenberg
+207753	Хювинкяа	FI	Hyvinkää
+1637790	Холиок	US	Holyoke
+460806	Хадано	JP	Hadano
+14833	Хайнсберг	DE	Heinsberg
+14904	Хойерсверда	DE	Hoyerswerda
+1209404	Пхаан	MM	Hpa-An
+207095	Юи	BE	Huy
+1583289	Хемпстед	US	Hempstead	Нью-Йорк
+502264	Гуменне	SK	Humenné
+864885	Хантсвилл	US	Huntsville	Техас
+524407	Хеппенхайм	DE	Heppenheim
+9928	Хемстеде	NL	Heemstede
+165380	Ганн. Мюнден	DE	Hann. Münden
+714865	Хэджу	KP	Haeju
+713310	Хуалянь	TW	Hualien City
+9930	Херхюговард	NL	Heerhugowaard
+6916	Херцогенрат	DE	Herzogenrath
+605544	Халабджа	IQ	Halabja
+302745	Халль-ин-Тироль	AT	Hall in Tirol
+851027	Хантингтон-Парк	US	Huntington Park
+1638374	Хура		Hura
+489829	Хесан	KP	Hyesan
+576671	Хайленд-Парк	US	Highland Park	Иллинойс
+240891	Хигасиоми	JP	Higashiōmi-shi
+9926	Хемскерк	NL	Heemskerk
+14900	Хальтерн-ам-Зе	DE	Haltern am See
+64116	Хай-Уиком	GB	High Wycombe
+276859	Хайнувка	PL	Hajnówka
+492322	Хайде	DE	Heide
+280557	Хомстед	US	Homestead
+696772	Хитатинака	JP	Hitachinaka
+68286	Хорген	CH	Horgen
+13077	Уальпен	CL	Hualpén
+210003	Халле	BE	Halle
+494529	Хехинген	DE	Hechingen
+828712	Хермоса-Бич	US	Hermosa Beach
+268638	Гадяч	UA	Hadiach
+990001	Эройка-Ногалес	MX	Heroica Nogales
+367780	Хамина	FI	Hamina
+849934	Хейнола	FI	Heinola
+693577	Хайленд	US	Highland	Калифорния
+6961	Хеннеф	DE	Hennef
+694308	Хабикино	JP	Habikino
+954596	Гавличкув-Брод	CZ	Havlíčkův Brod
+4131	Гамильтон	GB	Hamilton
+16107	Хёкстер	DE	Höxter
+27678	Хольстебро	DK	Holstebro
+233369	Ханга-Роа	CL	Hanga Roa
+390788	Хигасиямато	JP	Higashiyamato
+271090	Ирсон	FR	Hirson
+1024667	Хазарибагх	IN	Hazaribagh
+9939	Хёйзен	NL	Huizen
+631265	Аллюен	FR	Halluin
+999123	Хантингтон	US	Huntington	Нью-Йорк
+270465	Хамура	JP	Hamura
+216790	Ханко	FI	Hanko
+495802	Хекинан	JP	Hekinan
+36354	Хайзыонг	VN	Hải Dương
+10044	Хаутен	NL	Houten
+82690	Хорб-на-Неккаре	DE	Horb am Neckar
+959512	Хейстингс	US	Hastings	Небраска
+1020261	Игуэй	DO	Higüey
+1994691	Хайнсвилл	US	Hinesville
+696407	Хакусан	JP	Hakusan
+165140	Хернхут	DE	Herrnhut
+958555	Хатчинсон	US	Hutchinson	Канзас
+211033	Эрсталь	BE	Herstal
+128674	Хуньчунь	CN	Hunchun
+12460009	Халдия	IN	Haldia
+378225	Хаги	JP	Hagi
+357038	Гостомель	UA	Hostomel
+952617	Ортоландия	BR	Hortolândia
+2588837	Хацор-ха-Глилит		Hatzor HaGlilit
+823907	Хигасимацуяма	JP	Higashimatsuyama
+503181	Херцберг	DE	Herzberg am Harz	Нижняя Саксония
+9932	Хейло	NL	Heiloo
+642964	Худиксвалль	SE	Hudiksvall
+985521	Эройка-Гуаймас	MX	Heroica Guaymas
+624352	Холлабрунн	AT	Hollabrunn
+47264	Хассан	IN	Hassan
+850472	Ханно	JP	Hannō
+842011	Гандлова	SK	Handlová
+1057071	Хейс	US	Hays
+615006	Хо	GH	Ho
+79441	Хомер	US	Homer	Аляска
+14896	Хофхайм-ам-Таунус	DE	Hofheim am Taunus
+961975	Ханнибал	US	Hannibal
+58797	Хаттем	NL	Hattem
+321778	Годонин	CZ	Hodonín
+257446	Холихед	GB	Holyhead
+335955	Хендерсонвилл	US	Hendersonville	Теннесси
+162717	Хамминкельн	DE	Hamminkeln
+845461	Хопкинсвилл	US	Hopkinsville
+55425	Хольцминден	DE	Holzminden
+10013	Харденберг	NL	Hardenberg
+29868	Хадерслев	DK	Haderslev
+948140	Hercules	US
+998227	Горишние Плавни	UA	Horishni Plavni
+574553	Гайсин	UA	Haisyn
+25610	Хампстед	GB	Hampstead
+9681	Хертфорд	GB	Hertford
+1010782	Хобс	US	Hobbs
+981218	Херфорд	US	Hereford
+10003	Хаксберген	NL	Haaksbergen
+18998	Херборн	DE	Herborn
+27400	Хафар-эль-Батин	SA	Hafar Al-Batin
+588976	Хапаранда	SE	Haparanda
+6715	Хайденау	DE	Heidenau
+2898928	Хувара		Huwara
+146450	Галич	UA	Halych
+983652	Хаф-Мун-Бей	US	Half Moon Bay
+723677	Уараль	PE	Huaral
+11285	Хетауда	NP	Hetauda
+186557	Хальденслебен	DE	Haldensleben
+538725	Хендрик-Идо-Амбахт	NL	Hendrik-Ido-Ambacht
+79700	Хомвуд	US	Homewood
+504348	Хильдбургхаузен	DE	Hildburghausen
+21185	Йёрринг	DK	Hjørring
+277162	Хаммерсмит	GB	Hammersmith
+225774	Халле	DE	Halle
+986548	Халландейл-Бич	US	Hallandale Beach
+14884	Хюккельхофен	DE	Hückelhoven
+564765	Хайльбад-Хайлигенштадт	DE	Heilbad Heiligenstadt
+1707848	Ханумангарх	IN	Hanumangarh
+20099772	Hugli-Chuchura	IN
+1001742	Холленд	US	Holland
+819595	Хасима	JP	Hashima
+2655024	Хурфейш		Hurfeish
+328601	Хирадо	JP	Hirado
+302785	Хаммельбург	DE	Hammelburg
+478797	Харелбеке	BE	Harelbeke
+1002052	Уачо	PE	Huacho
+847665	Хесслехольм	SE	Hässleholm
+511935	Гаррисонберг	US	Harrisonburg
+825272	Хокуто	JP	Hokuto	Яманаси
+177544	Хоршем	GB	Horsham
+984863	Уэуэтенанго	GT	Huehuetenango
+60475	Харлинген	NL	Harlingen
+161673	Хайлигенхаус	DE	Heiligenhaus
+1999235	Хобарт	US	Hobart	Индиана
+48888	Хверён	KP	Hoeryong
+959425	Хавр	US	Havre
+873565	Хондзё	JP	Honjō-shi
+529185	Харен	DE	Haren
+734134	Хендерсон	US	Henderson	Кентукки
+569692	Хюнфельд	DE	Hünfeld
+490449	Хофгайсмар	DE	Hofgeismar
+577415	Ханьчэн	CN	Hancheng
+1012388	Хофмен-Эстейтс	US	Hoffman Estates
+386968	Хита	JP	Hita
+646886	Хими	JP	Himi
+583462	Хеннигсдорф		Hennigsdorf
+828736	Хиббинг	US	Hibbing
+923815	Худ-Ривер	US	Hood River
+932116	Хиллегом	NL	Hillegom
+850388	Хюга	JP	Hyūga-shi
+695930	Хиракава	JP	Hirakawa
+1626	Гамбург-Митте	DE	Hamburg-Mitte
+1186937	Хейзлтон	US	Hazleton
+823502	Хикари	JP	Hikari
+249480	Гераклеополь	EG	Herakleopolis Magna
+636910	Хитцинг	AT	Hietzing
+1635	Харбург	DE	Harburg	Гамбург
+80008	Хоп	US	Hope
+861255	Хигасикагава	JP	Higashikagawa
+383723	Херенталс	BE	Herentals
+181504	Хёрстель	DE	Hörstel
+336330	Гаррисон	US	Harrison	Нью-Джерси
+857256	Хасуда	JP	Hasuda
+11337	Хердекке	DE	Herdecke
+600761	Horn Lake	US
+2033307	Хьюбер-Хайтс	US	Huber Heights
+930449	Городок	UA	Horodok	Львовская область
+2234599	Голубовка	UA	Holubivka
+3532	Хемел-Хемпстед	GB	Hemel Hempstead
+685640	Хантингдон	GB	Huntingdon
+219417	Хусавик	IS	Húsavík
+668897	Хар-Адар		Har Adar
+79499	Хелена	US	Helena	Алабама
+569626	Хаттерсхайм-на-Майне	DE	Hattersheim am Main
+242880	Хорн-Бад-Майнберг	DE	Horn-Bad Meinberg
+1013717	Хамтрамк	US	Hamtramck
+577973	Харви	US	Harvey	Иллинойс
+765884	Хатимантай	JP	Hachimantai
+842301	Хокуто	JP	Hokuto	Хоккайдо
+924103	Хрубешув	PL	Hrubieszów
+847565	Ханю	JP	Hanyū-shi
+657127	Хопа	TR	Hopa
+1001134	Хилтон-Хед-Айленд	US	Hilton Head Island
+1253663	Хафизабад	PK	Hafizabad
+545340	Хоэн-Нойендорф	DE	Hohen Neuendorf
+510543	Хёхштадт-ан-дер-Айш	DE	Höchstadt an der Aisch
+20073	Хоэнштайн-Эрнстталь	DE	Hohenstein-Ernstthal
+842098	Хасимото	JP	Hashimoto
+699612	Хард	AT	Hard
+263877	Хускварна	SE	Huskvarna
+1627	Северный Гамбург	DE	Hamburg-Nord
+533826	Хессиш-Ольдендорф	DE	Hessisch Oldendorf
+225729	Харзевинкель	DE	Harsewinkel
+2974	Хан	DE	Haan
+80314	Гаррисон	US	Harrison	Арканзас
+79912	Холбрук	US	Holbrook
+823927	Хигасине	JP	Higashine
+838663	Хитатиота	JP	Hitachiōta-shi
+5948939	Husan
+129935	Херримен	US	Herriman
+15716	Хиоки	JP	Hioki
+905721	Хидака	JP	Hidaka	Сайтама
+747545	Хантингтон	US	Huntington	Индиана
+432055	Хамада	JP	Hamada
+750935	Хайлендс-Ранч	US	Highlands Ranch
+1988967	Хьюрон	US	Huron
+985355	Хавайан-Гарденс	US	Hawaiian Gardens
+630874	Хиллиард	US	Hilliard
+492659	Хасфурт	DE	Haßfurt
+521132	Хильпольтштайн	DE	Hilpoltstein
+516448	Хайгер	DE	Haiger
+427153	Хайльсбронн	DE	Heilsbronn
+982462	Хилсборо	US	Hillsboro	Техас
+1203862	Хигасияма	JP	Higashiyama-ku
+2088687	Хамад	BH	Hamad Town
+505909	Хёхштедт-на-Дунае	DE	Höchstädt an der Donau
+953012	Хардинксвелд-Гиссендам	NL	Hardinxveld-Giessendam
+963585	Хейзелвуд	US	Hazelwood
+1015690	Хейстингс	NZ	Hastings
+679224	Хайдубёсёрмень	HU	Hajdúböszörmény
+2895526	Хоф-Аза		Hof Aza Regional Council
+26500	Холтом-Сити	US	Haltom City
+2273128	Хернардо	US	Hernando
+1778806	Хаппи-Валли	US	Happy Valley
+838681	Хитатиомия	JP	Hitachiōmiya-shi
+502865	Херсбрук	DE	Hersbruck
+79257	Хьюитаун	US	Hueytown
+655771	Гиссар	TJ	Hisor
+527883	Хольцгерлинген	DE	Holzgerlingen
+579848	Хадсон	US	Hudson	Огайо
+504820	Хар	DE	Haar
+569659	Хойзенштамм	DE	Heusenstamm
+81012	Хемсбах	DE	Hemsbach
+754773	Глоговец	SK	Hlohovec
+2153814	Хейнс-Сити	US	Haines City
+2028564	Хикори	US	Hickory
+1992894	Хопкинс	US	Hopkins
+5567	Хальфер	DE	Halver
+663011	Хадсунн	DK	Hadsund
+994793	Хейстингс	US	Hastings	Миннесота
+852598	Хилдсберг	US	Healdsburg
+158257	Глучин	CZ	Hlučín
+1609522	Хербрехтинген	DE	Herbrechtingen
+390162	Хуши	RO	Huși
+26497	Hurst	US
+1002537	Сьюдад-Вальес	MX	H. Ayuntamiento de Ciudad Valles
+1517614	Хейли	US	Hailey
+752107	Хайнбург	AT	Hainburg an der Donau
+506864	Хербольцхайм	DE	Herbolzheim
+503226	Харбург	DE	Harburg	Бавария
+388503	Хума	US	Houma
+3476507	Харрисон	US	Harrison
+857297	Хокота	JP	Hokota
+511872	Хигасимацусима	JP	Higashimatsushima
+2777697	Хашмонаим		Hashmonaim
+698719	Хичхон	KP	Huichon
+502235	Хопуэлл	US	Hopewell
+482520	Холладей	US	Holladay
+255888	Хауценберг	DE	Hauzenberg
+2028183	Хантерсвилл	US	Huntersville
+755271	Хамден	US	Hamden
+1120621	Хар-Гило		Har Gilo
+847319	Хида	JP	Hida
+861292	Хитоёси	JP	Hitoyoshi
+260479	Хольцкирхен	DE	Holzkirchen
+1637048	Humen Town	CN
+760224	Голая Пристань	UA	Hola Prystan
+990616	Харидж	GB	Harwich
+1011171	Хилсборо	US	Hillsborough	Калифорния
+819670	Ханнан	JP	Hannan
+4119467	Haris
+503312	Хёсбах	DE	Hösbach
+754367	Хайатсвилл	US	Hyattsville
+505856	Хайгерлох	DE	Haigerloch
+760056	Хиндупур	IN	Hindupur
+13079	Уальки	CL	Hualqui
+754475	Хавр-де-Грас	US	Havre de Grace
+982040	Harker Heights	US
+482646	Hurricane	US
+822585	Хакуй	JP	Hakui
+11038	Хюккесваген	DE	Hückeswagen
+302632	Халльштадт	DE	Hallstadt
+482805	Хебер-Сити	US	Heber City
+10949	Хильхенбах	DE	Hilchenbach
+1014071	Хаммонд	US	Hammond	Луизиана
+595281	Хайалиа-Гарденс	US	Hialeah Gardens
+1922555	Хермистон	US	Hermiston
+629849	Хатван	HU	Hatvan
+19788	Хатфилд	GB	Hatfield	Хартфордшир
+628190	Херриден	DE	Herrieden
+576252	Гаррисберг	US	Harrisburg	Иллинойс
+2273202	Холли-Спрингс	US	Holly Springs	Миссисипи
+71123	Хайнихен	DE	Hainichen
+632750	Хоххайм-ам-Майн	DE	Hochheim am Main
+819387	Хаапавеси	FI	Haapavesi
+1515168	Хейден	US	Hayden
+516540	Хайлигенхафен	DE	Heiligenhafen
+459714	Хастинапур	IN	Hastinapur
+494110	Хельмбрехтс	DE	Helmbrechts
+606324	Херви-Бей	AU	Hervey Bay
+79242	Hartselle	US
+665238	Уплин	FR	Houplines
+638306	Границе	CZ	Hranice
+2422345	Хит	IQ	Hīt
+678740	Хендерсонвилл	US	Hendersonville	Северная Каролина
+12891494	Хендерсон	US	Henderson	Северная Каролина
+519344	Хермескайль	DE	Hermeskeil
+1986612	Хатчинсон	US	Hutchinson	Миннесота
+577450	Хасиенда-Хайтс	US	Hacienda Heights
+840133	Хеллс Китчен	US	Hell's Kitchen
+544699	Херцберг	DE	Herzberg	Бранденбург
+1624192	Хоима	UG	Hoima
+130324	Хоабинь	VN	Hòa Bình
+565611	Хагенов	DE	Hagenow
+2027902	Хавлок	US	Havelock
+219856	Городок	UA	Horodok	Хмельницкая область
+131908	Хановер	US	Hanover	Нью-Гэмпшир
+987113	Хам-Лейк	US	Ham Lake
+868666	Херши	US	Hershey
+316211	Хаапаярви	FI	Haapajärvi
+976567	Хондо	US	Hondo
+498521	Хазелюнне	DE	Haselünne
+771214	Идальго-дель-Парраль	MX	Hidalgo del Parral
+3347430	Хатхазари	BD	Hathazari Upazila
+664723	Хендерсон	US	Henderson	Техас
+258838	Халфети	TR	Halfeti
+565530	Хадамар	DE	Hadamar
+368598	Хартберг	AT	Hartberg
+602629	Хунген	DE	Hungen
+165285	Гуйттинен	FI	Huittinen
+2910942	Хаспин		Haspin
+1771488	Орта-Гинардо	ES	Horta-Guinardó
+1084539	Хаммонтон	US	Hammonton
+954812	Горки	BY	Horki
+538066	Хиршайд	DE	Hirschaid
+2360629	Ханахан	US	Hanahan
+181541	Хорстмар	DE	Horstmar
+499599	Хамонт-Ахел	BE	Hamont-Achel
+326437	Хойбах	DE	Heubach
+30616	Эредия	CR	Heredia
+504040	Хафельберг	DE	Havelberg
+911875	Хёганес	SE	Höganäs
+1020058	Городня	UA	Horodnia
+1774840	Хьюго	US	Hugo	Оклахома
+508180	Халльсберг	SE	Hallsberg Municipality	Эребру
+534259	Хемминген	DE	Hemmingen
+1913788	Хьюго	US	Hugo	Миннесота
+1000333	Уанкавелика	PE	Huancavelica
+2890400	Халамиш		Halamish
+2030155	Холли-Спрингс	US	Holly Springs	Северная Каролина
+262808	Хернальс	AT	Hernals
+671040	Хаконе	JP	Hakone
+988554	Хайд-Парк	US	Hyde Park
+20835	Хёрсхольм	DK	Hørsholm
+54961	Харроу	GB	Harrow
+947405	Харродсберг	US	Harrodsburg
+6031	Хвар	HR	Hvar
+1770704	Хадджа	YE	Hajjah
+1708439	Habra	IN
+406239	Харманли	BG	Harmanli
+558616	Хомберг	DE	Homberg
+577950	Херрин	US	Herrin
+990621	Хокуиам	US	Hoquiam
+969349	Hutto	US
+1001970	От-Гулен	FR	Haute-Goulaine
+543232	Херингсдорф	DE	Heringsdorf
+591848	Гайворон	UA	Haivoron
+391077	Hanover Park	US
+683141	Анню	BE	Hannut
+483297	Highland	US		Юта
+526353	Гарцгероде	DE	Harzgerode
+2916639	Хульда		Hulda
+1026062	Гурзуф		Hurzuf
+12429	Хоутон	US	Houghton
+990319	Хильван	TR	Hilvan district
+667576	Хуахин	TH	Hua Hin
+944368	Хадита	IQ	Haditha
+36519	Хазянг	VN	Hà Giang
+575682	Harvard	US		Иллинойс
+1964172	Harper Woods	US
+502960	Хиршау	DE	Hirschau
+123624	Холборн	GB	Holborn
+2153091	Holly Hill	US
+19798	Хитчин	GB	Hitchin
+1373962	Херндон	US	Herndon
+505862	Хайтерсхайм	DE	Heitersheim
+1330839	Хаката-ку	JP	Hakata-ku
+683465	Эрв	BE	Herve
+653326	Голич	SK	Holíč
+50883	Хетштедт	DE	Hettstedt
+2305817	Хингем	US	Hingham
+502445	Хайдек	DE	Heideck
+830404	Хайдусобосло	HU	Hajdúszoboszló
+577695	Хикори-Хиллс	US	Hickory Hills
+572535	Хитцаккер	DE	Hitzacker
+1001183	Хедемура	SE	Hedemora
+738563	Хакха	MM	Hakha
+155330	Гнивань	UA	Hnivan
+1928529	Hortaleza	ES
+1924152	Хермантаун	US	Hermantown
+519729	Хаслах	DE	Haslach im Kinzigtal
+3452166	Хиксвилл	US	Hicksville
+425877	Хардегзен	DE	Hardegsen
+1378011	Хорнелл	US	Hornell
+1009192	Хопкинтон	US	Hopkinton
+374068	Хорасан	TR	Horasan district
+2091217	Hamaam
+83132	Хюфинген	DE	Hüfingen
+69383	Хинвиль	CH	Hinwil
+2191437	Аджигабул	AZ	Hajigabul
+2920470	Herut
+1026885	Хавери	IN	Haveri
+989616	Хов	GB	Hove
+503048	Холльфельд	DE	Hollfeld
+79671	Хефлин	US	Heflin
+583354	Хейзел-Парк	US	Hazel Park
+720668	Хештгерд	IR	Hashtgerd
+301427	Hatzav
+659918	Хорн	AT	Horn
+503819	Харзефельд	DE	Harsefeld
+1020642	Haymana	TR
+2739389	Гелиополис	EG	Heliopolis
+1008645	Хит	US	Heath	Огайо
+3239635	Хьюсон	US	Hughson
+504225	Хуттурм	DE	Hutthurm
+3418052	Hatiya Upazila	BD
+990130	Хук-ван-Холланд	NL	Hook of Holland
+14570	Хорв	CH	Horw
+1206659	Хигаси	JP	Higashi-ku	Фукуока
+1144366	Хазард	US	Hazard
+650274	Уффализ	BE	Houffalize
+964431	Гаррисонвилл	US	Harrisonville
+720828	Handwara	IN
+376139	Хыныс	TR	Hınıs
+1011270	Хендек	TR	Hendek district
+1940673	Холли-Спрингс	US	Holly Springs	Джорджия
+612260	Хейлсовен	GB	Halesowen
+742785	Хамберг	US	Hamburg
+164009	Хофхайм-ин-Унтерфранкен	DE	Hofheim in Unterfranken
+79462	Гамильтон	US	Hamilton	Алабама
+999293	Hewitt	US
+6780	Хонштайн	DE	Hohnstein
+250908	Highland Village	US
+79858	Хедленд	US	Headland
+613842	Haysville	US
+508445	Хёхберг	DE	Höchberg
+1949403	Хаджипур	IN	Hajipur
+2916622	Harduf
+1901253	Харлан	US	Harlan
+724638	Хогстратен	BE	Hoogstraten
+50899	Хёр-Гренцхаузен	DE	Höhr-Grenzhausen
+491402	Хемау	DE	Hemau
+756957	Хасанкейф	TR	Hasankeyf
+1003903	Хасса	TR	Hassa
+2777981	Хинанит		Hinanit
+514715	Хенгерсберг	DE	Hengersberg
+80675	Хаймсхайм	DE	Heimsheim
+2371766	Harrison	US		Огайо
+955555	Холдредж	US	Holdrege
+679056	Армант	EG	Hermonthis
+1019389	Хадсон	US	Hudson	Висконсин
+1144544	Хайленд-Парк	US	Highland Park	Мичиган
+817118	Хёбн	IS	Höfn
+71129	Харта	DE	Hartha
+970412	Хемпстед	US	Hempstead	Техас
+2427450	Хештпер	IR	Hashtpar
+622764	Химара	AL	Himarë
+1234712	Хавант	GB	Havant
+505729	Хеммор	DE	Hemmoor
+974345	Хамбл	US	Humble
+2649652	Huron	US
+2134249	Homewood	US
+576279	Highland	US		Иллинойс
+3127977	Хартфорд-Сит	US	Hartford City
+945362	Хамптон	US	Hampton	Нью-Гэмпшир
+861256	Хирано-ку	JP	Hirano-ku
+2916763	Хагор		Hagor
+576636	Уамантла	MX	Huamantla
+1020362	Хинкли	GB	Hinckley
+1134006	Хигаси	JP	Higashi-ku	Хоккайдо
+5644	Халленберг	DE	Hallenberg
+239370	Хайтербах	DE	Haiterbach
+1025283	Хамбантота	LK	Hambantota
+750220	Хуедин	RO	Huedin
+54458	Hermosa	PH
+672649	Хермагор-Прессеггер-Зее	AT	Hermagor-Pressegger See
+2417176	Hudson	US
+461436	Хален	BE	Halen
+631666	Холтвилл	US	Holtville
+490514	Хигасиёдогава-ку	JP	Higashiyodogawa-ku
+519928	Хаг	DE	Haag in Oberbayern
+939529	Хинсдейл	US	Hinsdale
+602520	Гамильтон	US	Hamilton	Монтана
+148974	Горохов	UA	Horokhiv
+558563	Хессиш-Лихтенау	DE	Hessisch Lichtenau
+785071	Эрни	FR	Hergnies
+391344	Ондшоот	FR	Hondschoote
+1018245	Highland Heights	US		Огайо
+649908	Хасси-Бахбах	DZ	Hassi Bahbah
+2359234	Хиллвью	US	Hillview
+755773	Харрингтон	US	Harrington
+1922650	Hiawatha	US
+493472	Хоннингсвог	NO	Honningsvåg
+254769	Хокессин	US	Hockessin
+1007845	Холденвилл	US	Holdenville
+80096	Хибер-Спрингс	US	Heber Springs
+149787	Хендон	GB	Hendon
+506856	Хаузах	DE	Hausach
+734966	Хемед		Hemed
+515356	Хинтерцартен	DE	Hinterzarten
+213006	Hilongos	PH
+2903557	Хаджжа		Hajjah
+1708326	Hastsal	IN
+522390	Хоэнмёльзен	DE	Hohenmölsen
+1192964	Ходогайя	JP	Hodogaya-ku
+2890269	Hoshaya
+2159033	Хилсборо	US	Hillsboro	Огайо
+1707695	Halisahar	IN
+157520	Городенка	UA	Horodenka
+5637733	Хадеджия	NG	Hadejia
+932018	Хайленд	US	Highland	Индиана
+865925	Хёнефосс	NO	Hønefoss
+429467	Ю	SE	Hjo
+975198	Хани	TR	Hani
+534476	Хахенбург	DE	Hachenburg
+828850	Гнуштя	SK	Hnúšťa
+1628817	Эрвас	ES	Hervás
+2544149	Гастингс	US	Hastings
+1025701	Хверагерди	IS	Hveragerðisbær
+2255383	Huntley	US
+748068	Хыршова	RO	Hârșova
+1085981	Hackettstown	US
+964591	Хардин	US	Hardin
+541669	Хагенбах	DE	Hagenbach
+79707	Hokes Bluff	US
+219869	Городище	UA	Horodyshche
+1186376	Hermitage	US
+979346	Horizon City	US
+1922641	Хамптон	US	Hampton	Айова
+990253	Хенли-он-Темз	GB	Henley-on-Thames
+961325	Голешов	CZ	Holešov
+739304	Хайдунанаш	HU	Hajdúnánás
+73542	Херольдсберг	DE	Heroldsberg
+1012303	Hazlehurst	US
+507637	Гурон	US	Huron
+520821	Харипур	PK	Haripur
+2373817	Хилсдейл	US	Hillsdale
+507581	Хорнберг	DE	Hornberg
+2889380	HaZor'im
+770233	Хатта	AE	Hatta
+1629019	Хоршем	AU	Horsham
+696585	Херк-де-Стад	BE	Herk-de-Stad
+861264	Хигасисумиёси-ку	JP	Higashisumiyoshi-ku
+800154	Хатьен	VN	Hà Tiên
+520240	Хердорф	DE	Herdorf
+1009987	Hubbard	US
+268791	Глобино	UA	Hlobyne
+631178	Хартсвилл	US	Hartsville
+2022317	Хаунслоу	GB	Hounslow
+547313	Ходженвилл	US	Hodgenville
+200138	Хаймбах	DE	Heimbach
+2580069	Хуб	PK	Hub
+1631984	Хауэлл	US	Howell	Мичиган
+981445	Hidalgo	US
+926940	Hampton	US		Джорджия
+2028024	Гаррисберг	US	Harrisburg	Северная Каролина
+1007088	Хеленсбург	GB	Helensburgh
+1000060	Гумполец	CZ	Humpolec
+1566951	Хабо	SE	Habo
+575417	Хилсборо	US	Hillsboro	Иллинойс
+1141853	Хынчешты	MD	Hîncești
+2777447	Hosen
+1569368	Hartford	US
+677745	Хигасиура	JP	Higashiura
+129996	Hyrum	US
+1641785	Уарте	ES	Huarte
+2729563	Хейзлхерст	US	Hazlehurst
+1075882	Ханамигава-ку	JP	Hanamigawa-ku
+1005759	Уахуапан-де-Леон	MX	Huajuapan de León
+2028013	Хоп-Милс	US	Hope Mills
+954114	Глубокое	BY	Hlybokaye
+475253	Хизан	TR	Hizan
+2081308	Хобарт	US	Hobart	Оклахома
+2671132	Хавза	TR	Havza
+937736	Хот-Спрингс	US	Hot Springs	Южная Дакота
+1821166	Хантерс-Крик	US	Hunter's Creek
+2025231	Hapeville	US
+482638	Hooper	US
+2418271	Hooksett	US
+634309	Хаге	DE	Hage
+268814	Гребёнка	UA	Hrebinka
+144779	Hamtic	PH
+374159	Хеклинген	DE	Hecklingen
+2002161	Хантингберг	US	Huntingburg
+5636856	Habiganj Sadar Upazila	BD
+168701	Хойа	DE	Hoya
+14433	Уэчураба	CL	Huechuraba
+990103	Хаверфордуэст	GB	Haverfordwest
+429358	Халлетсвилл	US	Hallettsville
+994778	High Springs	US
+79571	Генсвилл	US	Hanceville
+1011282	Хайраболу	TR	Hayrabolu
+1138378	Голливуд-Хиллз	US	Hollywood Hills
+2890599	HaGoshrim
+889116	Херсин	IR	Harsin
+1519612	Heyburn	US
+856402	Гурбаново	SK	Hurbanovo
+3346651	Hatibandha Upazila	BD
+655279	Хавса	TR	Havsa
+629415	Хайкендорф	DE	Heikendorf
+129956	Harrisville	US
+920646	Хэйуордс-Хит	GB	Haywards Heath
+855011	Хевеш	HU	Heves
+3347752	Haziganj Upazila	BD
+2599354	Hazel Crest	US
+314808	Hagonoy	PH
+1011290	Хаскёй	TR	Hasköy
+846431	Гринёва	SK	Hriňová
+79676	Хелена — Уэст-Хелена	US	Helena-West Helena
+978707	Горжовице	CZ	Hořovice
+28042	Хольбек	DK	Holbæk
+956470	Ганцевичи	BY	Hancavičy
+986578	Харьявалта	FI	Harjavalta
+678138	Хэйс	GB	Hayes
+261132	Хёрбранц	AT	Hörbranz
+962387	Хилсборо	US	Hillsboro	Миссури
+277434	Хигашинада	JP	Higashinada-ku
+673183	Херцогенбург	AT	Herzogenburg
+975411	Гамильтон	US	Hamilton	Техас
+2281658	Хаддингтон	GB	Haddington
+2901483	Холтон	US	Holton
+80186	Хантсвилл	US	Huntsville	Арканзас
+195322	Hinigaran	PH
+5913039	Houjie Town	CN
+3710418	Haverstraw	US
+2273367	Holyoke	US
+2777329	Hanaton
+947400	Хексем	GB	Hexham
+4495149	Халуагхат	BD	Haluaghat Upazila
+5890971	Homna Upazila	BD
+985701	Хигасинари-ку	JP	Higashinari-ku
+1089749	Hillside	US		Нью-Джерси
+3458917	Hartsville	US
+973936	Хенриетта	US	Henrietta	Техас
+2181592	Харви	US	Harvey	Луизиана
+974187	Хаскелл	US	Haskell
+971430	Харуич	US	Harwich
+1008927	Хилсборо	US	Hillsborough	Северная Каролина
+966428	Херманн	US	Hermann
+255534	Хаг	AT	Haag
+239989	Хисаря	BG	Hisarya
+505519	Хорнебург	DE	Horneburg
+1707839	Халдвани	IN	Haldwani
+1962471	Эройка-Карденас	MX	Heroica Cárdenas
+2461671	Хоб-Саунд	US	Hobe Sound
+1975222	Хуайкхванг	TH	Huai Khwang
+2266776	Harrisburg	US
+768903	Хадсон	US	Hudson	Флорида
+2126669	Холидей	US	Holiday
+2572391	Highland Heights	US		Кентукки
+2278965	Хенриетта	US	Henryetta	Оклахома
+675939	Хопфгартен-им-Бриксенталь	AT	Hopfgarten im Brixental
+1976009	Harwood Heights	US
+577233	Helotes	US
+195336	Hinoba-an	PH
+2013262	Хараста	SY	Harasta
+837167	Хацег	RO	Hațeg
+851042	Хырлэу	RO	Hârlău
+929286	Херн-Бей	GB	Herne Bay
+1009161	Хома-Бей	KE	Homa Bay
+2713588	Урлингам	AR	Hurlingham
+972484	Хаику-Паувела	US	Haiku-Pauwela
+155576	Hinatuan	PH
+483232	Hyde Park	US
+1015916	Хадибу	YE	Hadibu
+425070	Халтон-Хиллс	CA	Halton Hills
+262092	Хейверхил	GB	Haverhill
+927541	Горжице	CZ	Hořice
+1342807	Хаяма	JP	Hayama
+913153	Хоултон	US	Houlton
+1001505	Hallsberg	SE
+2674802	Hillside	US		Иллинойс
+3317366	Херцег-Нови	ME	Herceg Novi Municipality
+19785	Харпенден	GB	Harpenden
+1202229	Хванге	ZW	Hwange
+2586340	Хот-Спрингс-Виллидж	US	Hot Springs Village
+2414338	Holbrook	US		Массачусетс
+2689189	Hayesville	US
+1433206	Глинско	CZ	Hlinsko
+552692	Хермсдорф	DE	Hermsdorf
+954265	Городок	BY	Haradok
+1709695	Хатхрас	IN	Hathras
+704033	Градек-над-Нисоу	CZ	Hrádek nad Nisou
+3452350	Huntington Station	US
+129993	Хэлпер	US	Helper
+1208020	Хино	JP	Hino	Сига
+570334	Херинген	DE	Heringen
+2611824	Halawa	US
+596394	Холлистон	US	Holliston
+967166	Хайт	GB	Hythe
+1023136	Хоназ	TR	Honaz
+2229176	Harahan	US
+1155297	Харима	JP	Harima
+2559706	Хановер	US	Hanover	Массачусетс
+720586	Хештруд	IR	Hashtrud
+2429617	Hanson	US
+3476502	Хоппог	US	Hauppauge
+1154806	Хиноде	JP	Hinode
+385346	Халдиманд	CA	Haldimand County
+170405	Хоэнберг-на-Эгере	DE	Hohenberg an der Eger
+2416719	Хавран	TR	Havran
+2678621	Хауэлл	US	Howell	Нью-Джерси
+2671497	Howard	US
+2559867	Holden	US
+1626252	Омосасса-Спрингс	US	Homosassa Springs
+434165	Хоут	IE	Howth
+2450077	Harrah	US
+575321	Генри	US	Henry
+2414193	Hull	US		Массачусетс
+147816	Гаррахов	CZ	Harrachov
+124394	Хайбери	GB	Highbury
+2603403	Хасилпур	PK	Hasilpur
+1375920	Huntington	US
+1934446	Хинкли	US	Hinckley
+1012535	Хельстон	GB	Helston
+577601	Highwood	US
+1010221	Хейл	GB	Hayle
+11682629	Huaycan	PE
+1026833	Humahuaca	AR
+252325	Хайдудорог	HU	Hajdúdorog
+82453	Хайинген	DE	Hayingen
+82292	Хеттинген	DE	Hettingen
+3349605	Harinakunda Upazila	BD
+1477061	Ходдесдон	GB	Hoddesdon
+173632	Hinunangan	PH
+2369392	Holt	US
+1854660	Home Gardens	US
+928349	Хошиарпур	IN	Hoshiarpur
+1708143	Хардой	IN	Hardoi
+2469849	Гумбольдт	US	Humboldt
+726961	Гамильтон	US	Hamilton Township	Нью-Джерси
+2668429	Homer Glen	US
+1813416	Хавайиан-Парадайс-Парк	US	Hawaiian Paradise Park
+598676	Харардере	SO	Harardhere
+3098591	Генриетта	US	Henrietta
+160709	Отон	BE	Hotton
+20146689	Huixquilucan de Degollado	MX
+1376470	Hudsonville	US
+899461	Хорезу	RO	Horezu
+3346800	Hizla Upazila	BD
+41998	Hadji Mohammad Ajul	PH
+911650	Hajdúsámson	HU
+673406	Химберг	AT	Himberg
+80122	Хьюстон	US	Houston	Аляска
+753632	Hampstead	US		Мэриленд
+982025	Hitchcock	US
+1017052	Хейлшем	GB	Hailsham
+16841546	Haliliye	TR
+571376	Хепнер	US	Heppner
+1075622	Hillsboro	US
+1755397	Хунсур	IN	Hunsur
+1203004	Хираидзуми	JP	Hiraizumi
+1374782	Hybla Valley	US
+578824	Хигаси	JP	Higashi-ku	Айти
+3459180	Holbrook	US		Нью-Йорк
+875464	Higashi-ku	JP		Кумамото
+97446756	Hatta, Hebron
+981699	Хит	US	Heath	Техас
+5286638	Haripur Upazila	BD
+711707	Хигаси-ку	JP	Higashi-ku	Ниигата
+2621513	Горняк	UA	Hirnyk
+1376894	Harriman	US
+2080165	Хайд	GB	Hyde
+1633759	Хакнелл	GB	Hucknall
+647123	Хонитон	GB	Honiton
+267663	Хобокен	BE	Hoboken
+5903504	Хоризон-Уэст	US	Horizon West
+3345361	Харирампур	BD	Harirampur Upazila
+33414	Хоспет	IN	Hosapete
+1349010	Хасиками	JP	Hashikami
+911530	Hajdúhadház	HU
+1010144	Глубока-над-Влтавой	CZ	Hluboká nad Vltavou
+1017008	Hohoe	GH
+974025	Hutchins	US
+503055	Хильтпольтштайн	DE	Hiltpoltstein
+5925962	Huangjiang Town	CN
+2449644	Хейзлмир	GB	Haslemere
+939528	Hadžići	BA
+2429031	Хайленд-Сити	US	Highland City
+591899	Хайленд-Парк	US	Highland Park	Техас
+66256	Хюненберг	CH	Hünenberg
+378591	Халастелек	HU	Halásztelek
+2054167	Хендерсон	US	Henderson	Теннесси
+765434	Хёэр	SE	Höör
+1027758	Гамильтон	US	Hamilton	Джорджия
+979148	Highlands	US
+1374652	Highland Springs	US
+73724	Хигаси	JP	Higashi-ku	Хиросима
+756603	Halfway	US
+606726	Хайнс	US	Hines
+10751434	Horseheads	US
+18481888	Hacienda Santa Fe	MX
+628147	Хорнбах	DE	Hornbach
+696264	Хитцендорф	AT	Hitzendorf
+1025417	Hamur	TR
+80144	Хупер-Бей	US	Hooper Bay
+1203662	Хамакита	JP	Hamakita Ward
+543560	Хоупдейл	US	Hopedale
+2754082	Хосаына	ET	Hosaena
+2746181	Hsipaw	MM
+802075	Hadji Muhtamad	PH
+1375071	Hollins	US
+1867902	Home Garden	US
+1184812	Хантингдон	US	Huntingdon
+213024	Hindang	PH
+1624693	Голице	CZ	Holice
+1078790	Хёго	JP	Hyōgo-ku
+1613686	Эрнандо	US	Hernando
+957393	Хартингтон	US	Hartington
+1206308	Хаэбару	JP	Haebaru
+1630623	Гостивице	CZ	Hostivice
+888705	Хендиджан	IR	Hendijan
+28444	Hettinger	US
+1630298	Хорнвич	GB	Horwich
+1014299	Ханак	TR	Hanak
+960489	Хиброн	US	Hebron
+1023875	Густопече	CZ	Hustopeče
+2466316	Хантингтон-Вудс	US	Huntington Woods
+3423880	Хоссайнпур	BD	Hossainpur Upazila
+2122398	Hardeeville	US
+407183	Хоик	GB	Hawick
+176924	Эройка-Сьюдад-де-Кананеа	MX	Heroica Ciudad de Cananea
+1011157	Хакуба	JP	Hakuba
+1756956	Эрвал	BR	Herval
+2282928	Халстед	GB	Halstead
+762430	Гамильтон	AU	Hamilton
+1206422	Хиранай	JP	Hiranai
+667091	Онель	BE	Honnelles
+2076252	Хилсборо	US	Hillsborough	Нью-Гэмпшир
+71037	Hasan Abdal	PK
+20145539	Huauchinango	MX
+3738335	Hamar	NO
+753976	Hillcrest Heights	US
+1637841	Хангерфорд	GB	Hungerford
+117077169	Hamana-ku	JP
+2423734	Хитроу	US	Heathrow
+2320430	Homeland	US
+13071	Ихуэлас	CL	Hijuelas
+1086441	Holiday City-Berkeley	US
+1131084	Higashi-ku	JP		Сидзуока
+1025781	Холлидейсберг	US	Hollidaysburg
+3322678	Huaquillas	EC
+2166527	Huntertown	US
+1019248	Галифакс	US	Halifax
+2288376	Hawthorn Woods	US
+1203553	Хага	JP	Haga
+3423900	Haimchar Upazila	BD
+668190	Градец-над-Моравици	CZ	Hradec nad Moravicí
+1013970	Саусвел	GB	Heywood
+1639484	Хайтон	GB	Huyton
+1592114	Hazlet	US
+1184795	Хидзи	JP	Hiji
+1013608	Хадли	GB	Hadleigh
+976085	Хемпхилл	US	Hemphill
+712956	Хэмэй	TW	Hemei Township
+2280939	Хорли	GB	Horley
+5639989	Хаджин	SY	Haj قمحانة
+1015021	Хайаннис	US	Hyannis
+1624461	Голешовице	CZ	Holešovice
+1025690	Хелден	NL	Helden
+888725	Ховейзе	IR	Hoveyzeh
+1205642	Хокуэй	JP	Hokuei
+3294097	Говсан	AZ	Hövsan
+2438575	Hamidiya	IR
+783094	Хунсбрук	NL	Hoensbroek
+1019365	Гронов	CZ	Hronov
+708799	Хувэй	TW	Huwei Township
+62329	Хуфорс	SE	Hofors
+1885566	Хамлет	US	Hamlet
+2326854	Хоутон-ле-Спринг	GB	Houghton-le-Spring
+367331	Хилсборо	US	Hillsborough	Нью-Джерси
+166255	Горшовски-Тин	CZ	Horšovský Týn
+888408	Хемидие	IR	Hamidiyeh
+2649771	Харрикейн	US	Hurricane
+73084	Хёйссен	NL	Huissen
+3346722	Hakimpur Upazila	BD
+2158344	Уанта	PE	Huanta
+1587876	Harvard	US		Массачусетс
+747807	Хорсфорт	GB	Horsforth
+1346790	Хегури	JP	Heguri
+20204317	Huejotzingo	MX
+123947	Хайгейт	GB	Highgate
+2407877	Хадишахр	IR	Hadishahr
+861336	Хессельбю-Веллингбю	SE	Hässelby-Vällingby city district
+1587168	Хартфорд	US	Hartford	Вермонт
+2463662	Hampshire	US
+541071	Гулин	CZ	Hulín
+3041404	Highgrove	US
+1017610	Хоргош	RS	Horgoš
+2478103	Haslett	US
+1019560	Хальстахаммар	SE	Hallstahammar
+3248527	Хейстингс-он-Хадсон	US	Hastings-on-Hudson
+675816	Хёршинг	AT	Hörsching
+1354380	Хидака	JP	Hidaka	Хоккайдо
+641158	Гораждёвице	CZ	Horažďovice
+3468992	Holtsville	US
+1261666	Harvest	US
+888947	Хефтгель	IR	Haftkel
+771907	Харем	SY	Harem
+925875	Хатояма	JP	Hatoyama
+2785753	Heber	US
+1508550	Hobart	US		штат Вашингтон
+173641	Hinundayan	PH
+855491	Хигаси-ку	JP	Higashi-ku	Окаяма
+674669	Хесвол	GB	Heswall
+1155361	Хаясима	JP	Hayashima
+1575544	Хангу	PK	Hangu
+2198178	Хейлвуд	GB	Halewood
+1193968	Гамильтон	US	Hamilton	Массачусетс
+5714318	Hengli Town	CN		Гуандун
+11121499	Henglan Town	CN
+2302147	Hadley	US
+1818463	Hidden Valley Lake	US
+1025104	Хазро	TR	Hazro
+2361595	Хаугтон-Риджис	GB	Houghton Regis
+598615	Henniker	US
+153830	Хукоу	TW	Hukou Township
+1035210	Helvécia	HU
+1084390	Heathcote	US
+736588	Хаджибекташ	TR	Hacıbektaş
+684452	Хигворт	GB	Highworth
+888643	Ормуз	IR	Hormuz
+1004584	Хозат	TR	Hozat
+1625366	Холивуд	GB	Holywood
+5687751	Hazardville	US
+1034159	Харстад	NO	Harstad
+1632770	Уамачуко	PE	Huamachuco
+2996356	Хазар	TM	Hazar
+1024929	Эройка-Каборка	MX	Heroica Caborca
+4165655	Хихья	EG	Hihya
+1636399	Хюльтсфред	SE	Hultsfred
+5662968	Haroonabad	PK
+2658391	Горадиз	AZ	Horadiz
+2761303	Holmen	US
+2417249	Hampstead	US		Нью-Гэмпшир
+14422	Уаско	CL	Huasco
+1981105	Хинор	GB	Heanor
+1263457	Хорнси	GB	Hornsea
+924085	Горни-Славков	CZ	Horní Slavkov
+349498	Hadim district	TR
+3477054	Hewlett	US
+679084	Хелена	US	Helena	Арканзас
+5649444	Hanover Township	US		Иллинойс
+753372	Hampton	US		Мэриленд
+1042014	Higashi-ku	JP		Осака
+30410	Hingyon	PH
+155983	Hadji Panglima Tahil	PH
+1819077	Hüyük	TR
+314002	Hernani	PH
+3776565	Худжра-Шах-Муким	PK	Hujra Shah Muqeem
+11177164	Huangpu Town	CN
+2132464	Хеднесфорд	GB	Hednesford
+304491	Хигасиидзу	JP	Higashiizu
+2738432	Хола	KE	Hola
+1574991	Handen	SE
+1025480	Хёлльвикен	SE	Höllviken
+1991249	Хун	LY	Hun
+1616042	Хессл	GB	Hessle
+2122455	Harrison	US		Теннесси
+1625820	Голишов	CZ	Holýšov
+10861606	Хакни-Сентрал	GB	Hackney Central
+1484910	Hebron	US
+3458109	Хампден	US	Hampden
+560668	Hohenschönhausen	DE
+1016908	Хобьо	SO	Hobyow
+1347494	Хироно	JP	Hirono
+30413	Hungduan	PH
+3626259	Гамильтон	US	Hamilton	Нью-Йорк
+1708195	Ховина Хадагали	IN	Hoovina Hadagali
+2993542	Глеваха	UA	Hlevakha
+691566	Hetton-le-Hole	GB
+3478045	Hazel Dell	US
+1351244	Хасами	JP	Hasami
+3240472	Холливуд	US	Hollywood	Южная Каролина
+5642461	Halishahar Thana	BD
+1024091	Хантсвилл	CA	Huntsville
+2556975	Хемсворф	GB	Hemsworth
+569697	Хоули	TW	Houli District
+1357210	Хигасикава	JP	Higashikawa
+816184	Hinabangan	PH
+1627686	Hopkinton	US		Род-Айленд
+2417466	Hollis	US
+3306145	Холли	US	Holly
+924299	Haverford Township	US
+1354815	Хатидзё	JP	Hachijō-machi
+2185924	Heʻeia	US
+3708670	Halfmoon	US
+2671500	Хартленд	US	Hartland
+927713	Хобро	DK	Hobro
+754108	Hillandale	US
+2614231	Хефшеджан	IR	Hafshejan
+710268	Хэнчунь	TW	Hengchun Township
+2221780	Harrison Township	US		Мичиган
+1474335	Холмдел	US	Holmdel Township
+2572425	Харуинтон	US	Harwinton
+2750544	Hermon	US
+785077	Hacılar district	TR
+4243335	Hickam Housing	US
+1610007	Херис	IR	Heris
+1203419	Хигасиагацума	JP	Higashiagatsuma
+5639831	Hazaribagh Thana	BD
+139101	Хэмпстед	CA	Hampstead
+1357054	Хигасикагура	JP	Higashikagura
+635862	Аэдо	AR	Haedo
+1285433	Хёрли	US	Hurley
+81159	Хасселт	NL	Hasselt
+1509120	Hockinson	US
+12947590	Hilmar-Irwin	US
+2723791	Haddam	US
+982273	Homestead Meadows South	US
+1206006	Хигасимиёси	JP	Higashimiyoshi
+2972103	Хедж-Энд	GB	Hedge End
+1016692	Hinton	CA
+1904018	Гумбольдт	CA	Humboldt
+718226	Хуатань	TW	Huatan Township
+13074	Уаланье	CL	Hualañé
+2672697	Hocalar	TR
+1266964	Хаппи-Валли-Гуз-Бей	CA	Happy Valley-Goose Bay
+33412	Хубли	IN	Hubli
+11177095	Huanggang	CN
+768654	Хекмондуайк	GB	Heckmondwike
+1182323	Homeacre-Lyndora	US
+3461320	Хэмптон Бэйс	US	Hampton Bays
+1010169	Холмс-Чапел	GB	Holmes Chapel
+3050619	Холиуэлл	GB	Holywell
+430862	Уармей	PE	Huarmey
+1021859	Hosszúpályi	HU
+2671393	Hales Corners	US
+713564	Хоулун	TW	Houlong Township
+1345541	Хидака	JP	Hidaka	Вакаяма
+1061677	Херенвен	NL	Heerenveen
+2001853	Howland Center	US
+663350	Хатфилд	GB	Hatfield	Донкастер
+2024985	Half Moon	US
+384570	Хоэрт	GB	Haworth
+1743705	Хай-Ривер	CA	High River
+2670987	Хайрат	TR	Hayrat
+1206740	Хирокава	JP	Hirokawa
+27769236	Уистла	MX	Huixtla
+1633919	Уэхутла-де-Реес	MX	Huejutla de Reyes
+718437	Hsiushui Township	TW
+1205194	Хирао	JP	Hirao
+388953	Хольмсунд	SE	Holmsund
+2629142	Хидедж	IR	Hidaj
+1929015	Хесельчакан	MX	Hecelchakán
+1205922	Ханава	JP	Hanawa
+1632892	Уатабампо	MX	Huatabampo
+5739251	Херкимер	US	Herkimer
+2103147	Хогвлит	NL	Hoogvliet
+10921533	Heping Town	CN		Гуандун
+1017160	Худдур	SO	Hudur
+2995174	Глуск	BY	Hlusk
+3276977	Хайлендс	US	Highlands
+959729	Helena Valley Southeast	US
+1345505	Хидакагава	JP	Hidakagawa
+2228680	Hidden Valley	US
+2363471	Harbil	MA
+3016895	Хановер	US	Hanover Township	Нью-Джерси
+1205948	Хаппо	JP	Happo
+1644288	Гёрбю	SE	Hörby
+4120925	Хокмали	AZ	Hökməli
+1204493	Хоки	JP	Hōki-chō
+1617039	Heysham	GB
+11147352	Hongyang Town, Puning	CN
+486566	Хомер	US	Homer	Нью-Йорк
+998452	Hāwera	NZ
+2361633	Haslingden	GB
+961066	Helena Valley West Central	US
+519026	Higuerote	VE
+708820	Сичжоу	TW	Hsichou Township
+2652096	Эройка-Сьюдад-де-Тлахьяко	MX	Heroica Ciudad de Tlaxiaco
+5695982	Хеброн	US	Hebron
+5924961	Huacheng	CN
+14328780	Huadong Town	CN
+5639331	Haimen	CN
+981941	Homestead Meadows North	US
+952515	Харрингэй	GB	Harringay
+973684	Harleysville	US
+1310876	Хокксунн	NO	Hokksund
+2394414	Гвардейское		Hvardiiske
+980157	Hopkinton	US		Нью-Гэмпшир
+617188	Ханстентон	GB	Hunstanton
+1182146	Hampton Township	US		Пенсильвания
+1349156	Хигасидори	JP	Higashidori
+1612253	Холбич	GB	Holbeach
+993076	Хлоце	LS	Hlotse
+2357510	Харбор-Айленд	BS	Harbour Island
+721374	Хаммерфест	NO	Hammerfest
+993667	Хес	NL	Heesch
+4494542	Хаджигандж	BD	Hajiganj Municipality
+1184800	Хикава	JP	Hikawa
+709957	Хунэй	TW	Hunei District
+11073352	Huicheng Town	CN
+83593	Hanwell	GB
+141445	Удсон	CA	Hudson
+2671123	Hisarcık	TR
+746027	Хавелтерберг	NL	Havelterberg
+2324875	Хайэм-Ферерс	GB	Higham Ferrers
+5901240	Hoppers Crossing	AU
+517340	Хелендейл	US	Helendale
+2892693	Хаккулабад	UZ	Haqqulobod
+3458074	Хадсон-Фолс	US	Hudson Falls
+11150454	Haicheng	CN		Гуандун
+786622	Гоща	UA	Hoshcha
+470577	Херренхаузен	DE	Herrenhausen-Stöcken	Нижняя Саксония
+1573538	Hamilton Township	US		Нью-Джерси
+1204817	Ходацусимидзу	JP	Hōdatsu-shimizu-chō
+2892388	Houghton Lake	US
+5683547	Haveli Lakha	PK
+1628403	Хорнкасл	GB	Horncastle
+3942968	Уимангильо	MX	Huimanguillo
+984308	Hebburn	GB
+1027180	Hafik	TR
+11177218	Huangpo Town	CN
+1181981	Horsham Township	US
+3500912	Хеденстед	DK	Hedensted
+3460446	Harris Hill	US
+7999661	Hempfield Township	US
+15055383	Hatirjheel	BD
+12178395	Had Boumoussa	MA
+1210518	Хомбецу	JP	Hombetsu
+3708830	Hastings	US
+3785707	Хиндли	GB	Hindley
+1357163	Хаборо	JP	Haboro
+1984240	Оэнау	PY	Hohenau
+3136437	Hiré	CI
+1203041	Хара	JP	Hara
+1644230	Hönö	SE
+1210489	Хироо	JP	Hiroo
+4448365	Сьюдад-де-Уицуко	MX	Huitzuco
+95674781	Hägersten-Älvsjö city district	SE
+5838711	Хунукма	MX	Hunucmá
+3313526	Homeland Park	US
+1205526	Хатирогата	JP	Hachirogata
+569695	Хэпин	TW	Heping District
+6444763	Hornsby Bend	US
+3357965	Hamlin	US
+4244136	Holland Charter Township	US
+3458328	Hobart	US		Висконсин
+10298710	Гильермо-Энрике-Удсон	AR	Hudson
+2398901	Харден	GB	Hawarden
+3056778	Hoevelaken	NL
+14328747	Huashan Town	CN		Гуандун
+709939	Хуси	TW	Huxi Township
+2569160	Хидон	GB	Hedon
+3496549	Харствилл	AU	Hurstville
+3010697	Hibiscus Coast	NZ
+2270394	Херст	CA	Hearst
+1614057	Haagse Hout	NL
+1007874	Хорнсби	AU	Hornsby
+12207232	Hadayek Helwan	EG
+2748569	Хопельчен	MX	Hopelchén
+2578083	Гребёнки	UA	Hrebinky
+2453038	Горностаевка	UA	Hornostaivka
+1025670	Хайно	NL	Heino
+1185978	Хаманака	JP	Hamanaka
+10751864	Horsham	US
+1601663	Helao Nafidi	NA
+10518562	Хёугесунн	NO	Haugesund
+1345650	Хирогава	JP	Hirogawa
+11146995	Hongmei Town	CN
+2258479	Хитфилд	GB	Heathfield
+942035	Хигасисоноги	JP	Higashisonogi
+35969205	Эраклея	IT	Heraclea
+3112138	Холтен	NL	Holten
+5646005	Hampden Township	US
+766353	Хэмптон	GB	Hampton
+2024069	Хойлейк	GB	Hoylake
+4276710	Hedong, Wuhua County	CN
+1185422	Harrison Township	US		Пенсильвания
+5643550	Hollymead	US
+1206619	Хигасикусира	JP	Higashikushira
+1262211	Highland Lakes	US
+3430080	Хузурабад	IN	Huzurabad
+5651290	Hantai	CN
+3448716	Харпсуэлл	US	Harpswell
+3710617	Hanover	US
+1895368	Hamilton Township	US		Огайо
+4120954	Гаджи-Зейналабдин	AZ	Hacı Zeynalabdin
+5682743	Hillcrest	US
+2442635	Хэмптонс-эт-Бока-Рейтон	US	Hamptons at Boca Raton
+3110195	Хумера	ET	Humera
+2614193	Хебибабад	IR	Habibabad
+14375041	Huguang Town	CN
+2438142	Герат	IR	Herat
+4365932	Хешеджин	IR	Hashatjin
+10931626	Huzhen	CN
+5701703	Hele	CN
+1587114	Хартфорд	GB	Hartford
+1250639	Хомбрух	DE	Hombruch
+10748251	Homer Township	US
+2429530	Голованевск	UA	Holovanivsk
+709000	Хоуби	TW	Houbi District
+2651392	Уамуститлан	MX	Huamuxtitlán
+14408063	Huliao Town	CN
+2473998	Харманджык	TR	Harmancık
+2454407	Hornsey	GB
+5962455	Хиф	GB	Hythe
+1206089	Хисаяма	JP	Hisayama
+7689761	Тайбет-эль-Имам	SY	Hama,Taybat al-Imam
+20751460	Уатуско-де-Чикуэльяр	MX	Huatusco de Chicuellar
+3460378	Hampton Manor	US
+3460450	Highland	US		Нью-Йорк
+18636	Хейзел-Грув	GB	Hazel Grove
+5765917	Гиндарх	AZ	Hindarkh
+11142258	Хэтянь	CN	Hetian Town, Luhe
+1023526	Хасанбейли	TR	Hasanbeyli
+3471123	Хаслингтон	GB	Haslington
+14417585	Heyun Town	CN
+1012137	Harrietstown	US
+3125242	Хаабнеэме	EE	Haabneeme
+5928462	Hudong Town, Lufeng, Guangdong	CN
+2471323	Хорден	GB	Horden
+2890404	Hilton	US
+754068	Heritage Village	US
+11494262	Халден	NO	Halden
+1706489	Handiaya	IN
+11141935	Hechun Town	CN
+2916481	Хорндин	GB	Horndean
+1532108	Huangliu	CN
+1205262	Хирата	JP	Hirata
+11121401	Hengshan Town, Lianjiang	CN
+1698817	Haizhou	CN
+5666116	Harrison Township	US		Индиана
+455496	Höngg	CH
+1503649	Hazel Dell North	US
+2840888	Hobart Township	US
+514633	Харанд	IR	Harand
+2213267	Халстерен	NL	Halsteren
+14058793	Huamachi Town	CN
+5645158	Hamilton Square	US
+4216697	Hunslet	GB
+1706832	Harishpur	IN
+8000414	Harlem Township	US
+20239039	Huetamo de Núñez	MX
+11142221	Hexi Town	CN		Гуандун
+14348111	Hetang Town	CN		Гуандун
+710433	Хвасон	KP	Hwasong concentration camp
+2244488	Хаксби	GB	Haxby
+2670476	Городница	UA	Horodnytsia
+14058455	Hongsibu	CN
+11141888	Hekou Town	CN		Юньнань
+5641345	Hale	GB
+2073045	Хелсби	GB	Helsby
+3308449	Идальготитлан	MX	Hidalgotitlán
+847159	Хенфилд	GB	Henfield
+5953729	Hyde Park Township	US
+1869251	Хассокс	GB	Hassocks
+2469027	Holmfirth	GB
+10916878	Hejiang Town, Huazhou	CN
+2482605	Хоукиндж	GB	Hawkinge
+5759224	Highland	US		Мичиган
+684317	Хайбридж	GB	Highbridge
+1999190	Hampstead	US		Северная Каролина
+11178592	Huangbei Town	CN
+2832649	Харамайя	ET	Haramaya
+11178049	Huanglüe Town	CN
+11146632	Honghe Town	CN
+2675191	Хейзлмер	GB	Hazlemere
+12209102	Haouzia	MA
+3027065	Heteren	NL
+14432752	Haishan Town	CN
+3016654	Haddon Township	US
+14342543	Hongqi Town	CN		Гуандун
+2652133	Хезе	NL	Heeze
+5644328	Hamburg Township	US
+3708212	Hoosick	US
+2100310	Хэйдон-Уик	GB	Haydon Wick
+3029267	Хармелен	NL	Harmelen
+11121700	Hengbei	CN
+5946077	Huailu Town	CN
+4496047	Харперхей	GB	Harpurhey
+135012837	Hazirhat Thana	BD
+17004898	Houara Oulad Raho	MA
+13926955	Huancheng Town	CN
+5900433	Хоупвелл	US	Hopewell Township
+1989574	Губиниха	UA	Hubynykha
+3708679	Hamptonburgh	US
+18691547	Хогевен	NL	Hoogeveen
+13884944	Heping Town	CN		Ганьсу
+5946870	Huron Charter Township	US
+3051137	Халм	GB	Hulme
+1009859	Хагли	GB	Hagley
+3787287	Hoyland	GB
+2829449	Halaba Kulito	ET
+11178575	Huangge Town	CN
+14010212	Haozhuang Town	CN		Шаньси
+11177250	Huangbu Town, Huidong	CN
+9040297	Howland Township	US
+2452067	Hughenden Valley	GB
+5685475	Хоторн	AU	Hawthorn
+2919185	Haymarket	AU
+31853081	Hongshui Town	CN		Ганьсу
+5949897	Эль-Хусейния	EG	Husseiniya
+739011	Харбор-Сити	US	Harbor City
+2085484	Хилтон	GB	Hilton
+854713	Грушево	UA	Hrushovo
+11072910	Hengzhou Town	CN
+660622	Ху-Сент-Вирбор	GB	Hoo St Werburgh
+5666028	Harrison Township	US		Огайо
+10885469	Huishi	CN
+1385108	Hadley Township	US
+11072897	Hengkouzhen	CN
+10905826	Huahu Town	CN
+16576408	Huaura	PE
+1707200	Harharia Chak	IN
+5674774	Hartland Township	US
+14392439	Huzhen Town	CN
+3127439	Harhoura	MA
+2431952	Хорр	IR	Horr
+2328948	Хеленсбург	AU	Helensburgh
+11142392	Hexi Town	CN		Юньнань
+986049	Харвел	GB	Harwell
+847452	Хейвлок-Норт	NZ	Havelock North
+616126	Хук	GB	Hook
+11151166	Haishiwan Town	CN
+33445973	Hoorn	NL
+31028	Houston	GB
+2146341	Хаггерстон	GB	Haggerston
+31916975	Уэска	ES	Huesca
+4144076	Горенка	UA	Horenka
+80821	Хенна	IR	Hana
+1811143	Глубочепы	CZ	Hlubočepy
+10901856	Hualong Town	CN
+2306605	Хоуквелл	GB	Hawkwell
+5935040	Huilong Town	CN		Хэбэй
+3344099	Huaytará	PE
+10905902	Хуацзансы	CN	Huazangsi
+1894974	Hilltown Township	US
+2102400	Hjärup	SE
+1706950	Hatsimla	IN
+181821	Хеверсет	GB	Hethersett
+27769222	Уэуэтан	MX	Huehuetán
+3311595	Hidalgo	MX		Нуэво-Леон
+2604983	Хаммель	DK	Hammel
+1776578	Hopewell Township	US		Пенсильвания
+5681421	Hatfield Township	US
+4576305	Highams Park	GB
+3422582	Хузурнагар	IN	Huzurnagar
+1591522	Хавелте	NL	Havelte
+3139315	Holeta Genet	ET
+2441500	Hommersåk	NO
+2596192	Хелсдон	GB	Hellesdon
+4502644	Хуэйюань	CN	Huiyuan
+2620437	Hasht Bandi	IR
+5639401	Hainault	GB
+11102659	Hanggiya Town	CN
+10931618	Huquan	CN
+2433284	Халбридж	GB	Hullbridge
+13635744	Heath	GB
+3108376	Hongō	JP
+11142188	Hequ Town	CN
+11133259	Hanzhuang Town	CN		Юньнань
+20145546	Huautla de Jiménez	MX
+14176846	Houchang Town, Weng'an	CN
+1015813	Хелсвилл	AU	Healesville
+11121580	Hengqu Town	CN
+5925162	Huaishu	CN
+3243365	Hartley	GB
+11178193	Huangyang Town	CN		Ганьсу
+2466899	Huitzilac	MX
+5882310	Holly Township	US
+13717912	Hancheng Town	CN
+11150887	Haitangwan	CN
+3699290	Харборн	GB	Harborne
+10887259	Houbu Town	CN
+713576	Хэншань	TW	Hengshan Township
+10916790	Heshan	CN
+2697067	Hedi	CN
+10917873	Hou'an Town	CN
+14143028	Hongfenghu	CN
+10905725	Huashan Town	CN		Шэньси
+121623	Hackney Wick	GB
+2368779	Haddada	MA
+2472524	Городнее	UA	Horodnie
+11120671	Huaiyang	CN
+2829341	H̨awţah Sudayr	SA
+2130001	Хейбридж	GB	Heybridge
+1706857	Hatgachha	IN		Западная Бенгалия
+14156254	Huajiang Town	CN
+2307821	Уанкабамба	PE	Huancabamba
+1869819	Хоммельвик	NO	Hommelvik
+5646261	Hampton Park	AU
+2174493	Хартли-Уитни	GB	Hartley Wintney
+3563146	Гайе	CZ	Háje
+14149529	Huaqiu Town	CN
+3423165	Haripurwa	NP
+2486218	Хокли	GB	Hockley
+10918512	Hanguang Town	CN
+5646323	Hampton Township	US		Иллинойс
+5647078	Hancun, Zhao County	CN
+11142387	Hexi Town, Linxi	CN
+10885464	Huichuan Town	CN
+11481947	Hirai	JP
+5751271	Hickory Point Township	US
+5745381	Hesar-e Amir	IR
+11147595	Huodao Town	CN
+1612071	Hadfield	GB
+13894838	Huaniu Town	CN
+10917907	Housuo Town	CN
+1707129	Hijuli	IN
+11072435	Huaixiang	CN
+11178143	Huangliangmeng Town	CN
+14059487	Hexi Town	CN		Нинся-Хуэйский автономный район
+5653413	Эль-Хаклания	IQ	Haqlaniyah
+16898315	Hunedoara	RO
+20416353	Hiadna	MA
+971521	Хэндфорф	GB	Handforth
+1503971	Hazel Dell South	US
+5665100	Harris Township	US		Индиана
+11121511	Hengshui Town, Fengxiang	CN
+31851153	Huanghua Town	CN		Юньнань
+993081	Хопфилд	ZA	Hopefield
+10921700	Hejing Town	CN
+10922234	Hadapu	CN
+4357780	Хамберстон	GB	Humberston
+3507834	Hrabůvka	CZ
+3917600	Гатово	BY	Hatava
+12485497	Hegarmanah	ID
+608406	Харроу-он Хилл	GB	Harrow on the Hill
+907941	Хантли	NZ	Huntly
+7997864	Harrison Township	US		Огайо
+2243312	Harefield	GB		Великобритания
+11149556	Haidong Town	CN
+5654713	Harborcreek Township	US
+12485976	Husein Sastranegara	ID
+5771888	Хирваун	GB	Hirwaun
+11177141	Huanggezhuang Town	CN
+11177905	Huangnihe Town	CN
+31853606	Hanyuan	CN
+20283461	Huehuetoca	MX
+11077862	Huanmadian Town	CN
+11178629	Huanghua Town	CN		Хэбэй
+3563211	Гостиварж	CZ	Hostivař
+9611301	Houzhai Town	CN
+11151185	Haixiu Town	CN
+1885697	Hartenberg-Münchfeld	DE
+11177722	Huanghuai Town	CN
+10921267	Hutubi Town	CN
+751497	Hermoso Campo	AR
+11149193	Хаомэнь	CN	Haomen Town
+31851702	Hongyan Town	CN
+4495294	Хаммам-эль-Алиль	IQ	Hamam al-Alil
+11150541	Haizijie Town	CN
+14450096	Huizhai Town	CN
+2183962	Hoeven	NL
+2062843	Гиль	AZ	Hil
+3783795	Хейдок	GB	Haydock
+4144447	Huilong Town, Xingren County	CN
+11694150	Henry Township	US
+5638913	Хайань	CN	Hai'an
+1073983	Hardyston Township	US
+14412630	Hongcao Town	CN
+20659137	Городское поселение город Балахна	RU	Human settlement in Balakhninsky District
+15223986	Higuera de Zaragoza	MX
+5649452	Hanover Township	US		Индиана
+2601865	Hordle	GB
+2407843	Hockley Heath	GB
+11177344	Huangjiazhai Town	CN
+11150650	Haidai Town	CN
+5690058	Headstone	GB
+12715526	Horten	NO
+11150509	Haitou Town	CN
+15917404	Уандакарео	MX	Huandacareo
+2306092	Horfield	GB
+11179236	Heichi Town	CN
+11142332	Hexibu Town	CN
+11141903	Hekou Town, Luhe	CN
+11778271	Havířov - Město	CZ
+14278716	Hongxi Town	CN
+10921411	Heliao Town	CN
+10901770	Huachu	CN
+10921404	He'an Town	CN
+11141913	Hetai Town	CN
+10901796	Huayu	CN
+11121517	Hengshui Town, Jiangxian	CN
+29296405	Harinas Rural Municipality	NP
+977002	Huntington Township	US		Индиана
+1494212	Ханеда	JP	Haneda
+10916862	Heshui Town, Yangchun	CN
+3894578	Hope Island	AU
+10905984	Huayang	CN		Гуандун
+11177225	Huangping Town	CN		Юньнань
+13727953	Hanjing Town	CN
+10921697	Heyang	CN
+5647681	Handsworth Wood	GB
+14079821	Hucun	CN
+19891665	Haridih	IN
+14383755	Hehua Town	CN		Гуандун
+2804220	Эльвесия	AR	Helvecia
+4494984	Алачо	MX	Halacho
+11174671	Hecheng Town, Heshan	CN
+11121558	Hengli Town	CN		Гуандун
+11177899	Huangnitang	CN
+11177448	Huangling Town	CN
+5902902	Хорбёри	GB	Horbury
+11151432	Hailing	CN
+3425692	Hajariya	NP
+2064434	Городковка	UA	Horodkivka
+11142394	Hexi Town, Gaoping	CN
+3531585	Хомбуш	AU	Homebush
+1072800	Hainesport	US
+4276619	Hedong	CN		Гуандун
+693454	Хоттинген	CH	Hottingen
+5642586	Hall Green	GB
+11141627	Henatuan Town	CN
+11141910	Hegumiao Town	CN
+1514907	Икакос	CU	Hicacos Peninsula
+5646023	Hampreston	GB
+10971349	Husnabad	IN
+12195296	Hel Merbaa	MA
+10885471	Huiwen Town	CN
+11179368	Heishitou Town	CN
+11141981	Hechengjie Town	CN
+5666599	Harrow Weald	GB
+5645193	Hamilton Township	US		Пенсильвания
+5815661	Хантингтон	GB	Huntington
+3844525	Hualahuises	MX
+2414236	Хебден-Ройд	GB	Hebden Royd
+3783625	Хасте	IR	Hasseh
+5944784	Хантерс-Хилл	AU	Hunters Hill
+11141995	Helang Town	CN
+5959052	Хив	IR	Hiv
+11146649	Hongshan Town	CN		Шаньси
+5637534	Had Dra	MA
+14283898	Hedian Town	CN
+3358023	Had Oued Ifrane	MA
+10901826	Huapi	CN
+5922700	Hoxtolgay	CN
+3490551	Горни Почернице	CZ	Horní Počernice
+7997532	Hubbard Township	US
+14416255	Hongfeng	CN
+33443174	Haren	NL
+13946253	Huai Town	CN
+11179177	Heishu Town	CN
+11121502	Hengqiao Town	CN
+14126056	Hanerik	CN
+13750078	Huangdianzhuang Town	CN
+7997329	Huron Township	US
+3633577	Hatch End	GB
+12226521	Ḩaraḑ	YE
+7995410	Honey Creek Township	US
+5763864	Hillside	AU
+13978324	Huangzhuang Town	CN
+11178541	Huangjin Town, Fengshun County	CN
+11178384	Huanghua Town	CN		Гуандун
+11142150	Heshazhen Town	CN
+11142050	Heshan Town, Tongxiang	CN
+5871229	Хисья	SY	Hisyah
+16891972	Hachirud	IR
+12226511	Ḩabīl ar Raydah	YE
+14051150	Huatugou Town	CN
+14156611	Houchang Town	CN		Гуйчжоу
+11133353	Hanwang	CN
+11121630	Hengshishui Town	CN
+9040284	Howell Township	US		Миссури
+1594002	Гейдельберг	AU	Heidelberg
+2158183	Херн	GB	Herne
+11178195	Huangqiang Town	CN
+2088337	Holmestrand	NO
+7999265	Hazle Township	US
+2320562	Глоубетин	CZ	Hloubětín
+13989586	Hanzhuang Town	CN		Хэбэй
+2273941	Hemmesta	SE
+1584114	Haouza	EH
+11121702	Hengpi Town, Enping	CN
+4150638	Грунь	UA	Hrun
+13928872	Hanji Town	CN		Хэбэй
+9040125	High Ridge Township	US
+3107465	Hefshuizen	NL
+20399008	H'Ssyia	MA
+2796971	Хаунд	GB	Hound
+14032962	Haojiazhuang Town	CN
+27769230	Huichapan	MX
+5641122	Халач	TM	Halaç
+120726450	Highway Hills	PH
+5666035	Harrison Township	US		Нью-Джерси
+10885453	Huining Town	CN
+3509815	Горни Мехолупы	CZ	Horní Měcholupy
+5935406	Хукэн	CN	Hukeng Town	Фуцзянь
+5646144	Hampton	AU
+5649461	Hanover Township	US		Пенсильвания
+2595568	Hongqiao	CN
+10916857	Heshui Town, Xingning	CN
+11121557	Hengli Town	CN		Гуандун
+13724002	Hugezhuang Town	CN
+925315	Hanover Township	US		Огайо
+11120639	Huaishuguan Town	CN
+11141202	Hedongdian Town	CN
+10921623	Hesheng Town	CN
+11178097	Huangnian Town	CN
+11151034	Harbor Town	CN
+10925586	Huilong, Gaoyao	CN
+13887087	Hongshanyao	CN
+7998491	Hinckley Township	US
+539480	Hamworthy	GB
+14344404	Hongchang Town	CN
+11142078	Hedi Town, Wenxi	CN
+10887370	Houguan Town	CN
+12624565	Haenam-eup	KR
+31854326	HUashi Town, Luoding	CN
+99471164	Heijō and Sōraku District	JP
+13809832	Hezhao Town	CN
+25454385	Had Al Gharbia	MA
+11121399	Hengshan Town, Guangning	CN
+5759711	Highton	AU
+10921559	Heqing	CN
+13766776	Huangjindi Town	CN
+3401108	Hengoed	GB
+93502536	Hanamsagar	IN
+12249928	Hirriyat Razna	EG
+5685486	Hawthorn East	AU
+48724862	Hariharpara	IN
+476940	Hirslanden	CH
+11075435	Hujiayuan Town	CN
+2210392	Holbeck	GB
+938446	Хаберфилд	AU	Haberfield
+10765911	Harvester Township	US
+11177260	Huangbu Town	CN		Шэньси
+10921532	Heping Town	CN		Ганьсу
+14714446	Harrison	US		Висконсин
+3425976	Holagunda	IN
+3128788	Хавзен	ET	Hawzen
+13793558	Hequan Town	CN
+5876041	Hodge Hill	GB
+2656857	Hongqiao Town	CN
+5904766	Huiramba	MX
+11141345	Hebeiliushansi Town	CN
+12209795	Хиш	SY	Hish
+1318478	Hötting	AT
+2435042	Hassi Berkane	MA
+11177181	Huangtuzhuang Town	CN
+10921601	Hexi Town, Zheng'an	CN
+10886093	Heba Town	CN
+14055157	Haojiaqiao	CN
+14589598	Heshe Town	CN
+11142128	Heqiao Town	CN		Ганьсу
+14589494	Huangtong	CN
+11142418	Hebian	CN
+3784796	Хендерсон	AR	Henderson
+927056	Hamilton Township	US		Огайо
+5647740	Handy Township	US
+11177270	Huangtang Town, Zijin	CN
+10886131	Heguantun	CN
+8048586	Хаёти-Нав	TJ	Hayoti Nav	Согдийская область
+14378829	Hetou Town	CN		Гуандун
+11151426	Haiyang	CN
+11178025	Huangguayuan Town	CN
+13788899	Huangsi Town	CN
+5925856	Huangbizhuang Town	CN
+10917877	Houguanzhai Town	CN
+5666000	Harrison Township	US		Огайо
+13810069	Heying Town	CN
+11141877	Hekou Town	CN		Юньнань
+4119440	Гельмязов	UA	Helmiaziv
+14226271	Hantai Town	CN
+11142435	Heguo Town	CN
+11121627	Hengshitang Town	CN
+5694307	Heathmont	AU
+979349	Heworth	GB		Англия
+20225227	Hacienda Sotavento	MX
+11177970	Huangwan Town	CN
+5644875	Honey Brook Township	US
+20244315	Уэхикилья-эль-Альто	MX	Huejuquilla el Alto
+13759810	Hongmiao Town	CN
+5950807	Hutiaoxia Town	CN
+5646319	Hampton Township	US		Мичиган
+5665956	Harrison Township	US		Индиана
+5653118	Happy Valley	AU
+3783365	Haripur	IN		Западная Бенгалия
+1615604	Heshun Town	CN
+14246010	Houqiao Town	CN
+11178513	Huangdu Town	CN
+14246398	Hehua Town	CN		Юньнань
+11177326	Huangguan Town	CN
+14263087	Huashan Town	CN		Юньнань
+14581236	Hongqi Town	CN		Хайнань
+11141538	Henadian Town	CN
+11150596	Haiwei Town	CN
+11178959	Heicheng Town	CN
+5762605	Hillarys	AU
+11120668	Huaiya Town	CN
+11141241	He'erkou Town	CN
+10916856	Heshui Town, Xinyi	CN
+23986458	Hellín	ES
+11146874	Hongzhou Town	CN
+10905878	Huaxu Town	CN
+11142241	Hetan Town	CN
+7996937	Howell Township	US		Мичиган
+105962684	Honeygo	US
+49277581	Hualmay	PE
+11146922	Hongde Town	CN
+2604951	Хэдли	GB	Headley
+11073415	Huimin Town	CN
+11177643	Huangban Town	CN
+10901836	Huaqi Town	CN		Гуйчжоу
+10917860	Houyi	CN
+5646086	Hampshire Township	US
+738784	Hangleton	GB
+11203874	Haubi	TZ
+4144545	Huilong	CN
+5744439	Хершам	GB	Hersham
+96974664	Hunan Village	TW
+5694413	Heaton	GB
+2649783	Хипсвелл	GB	Hipswell
+11150540	Haizitan Town	CN
+11150789	Haila Town	CN
+3128258	Hastings	AU
+11120661	Huaiqiao Town	CN
+11110918	Hetaoyuan Town	CN
+11177317	Huang'an Town, Yangxian	CN
+10921435	Heping Town	CN		Юньнань
+1390092	Highfields	AU
+11142040	Hezixi Town	CN
+15244612	Hărman	RO
+7677261	Haripur	NP		1-я провинция
+5758468	Highett	AU
+3068077	Хеслингтон	GB	Heslington
+3125514	Had Bouhssoussen	MA
+5693563	Heath Town	GB
+8000577	Harrisburg Township	US
+13717758	Huoshiying Town	CN
+5643015	Холлиуэлл	GB	Halliwell
+14165319	Houchang Town	CN		Гуйчжоу
+5649467	Hanover Township	US		Пенсильвания
+3017015	Holland Township	US		Нью-Джерси
+10948040	Hongdao Town	CN
+11146596	Hongguan Town	CN
+120726451	Hulo	PH
+13964178	Hancun	CN
+11072465	Huai'ancheng Town	CN
+14935436	Helensvale	AU
+11150526	Haizi Town	CN		Юньнань
+13942568	Hetuo Town	CN
+10921931	Halahe Town	CN
+5642656	Hall Township	US
+5657698	Haripur	NP		2-я провинция
+11177634	Huangyang Town	CN		Гуйчжоу
+13843677	Haoping Town	CN
+10886266	Heqiao Town	CN		Хэбэй
+5642748	Hallam	AU
+12226513	Ḩajar	YE
+11150523	Haizi Town	CN		Гуйчжоу
+166602	Hassels	DE
+97291597	Haql	SA
+3418976	Hatpate	NP
+14384242	Hetang Town	CN		Гуандун
+11142391	Hexi	CN
+10921406	Hejiazhuang Town	CN
+13889713	Hepan Town	CN		Ганьсу
+5901470	Хомун	MX	Homun
+20238491	Hacienda los Encinos	MX
+15226687	Huliyurdurga	IN
+10921542	Heping Town	CN		Юньнань
+4145613	Городское поселение Хотьково	RU	Hotkovo urban settlement
+5650957	Hansapur	NP
+5677930	Harworth	GB
+10916978	Hedao Town	CN
+20282033	Hacienda del Bosque	MX
+14046877	Heyin Town	CN
+10922023	Harmodon	CN
+11133370	Hanxue Town	CN
+5926398	Huaxi Town	CN
+10922173	Haxi Town	CN
+14066077	Honghe Town, Pengyang	CN
+5880192	Holgate	GB
+10997263	Handali	TZ
+1599076	Holthausen	DE
+12020208	Horní Litvínov	CZ
+10885431	Huiyi Town	CN
+10901831	Huashaoying Town	CN
+5638973	Haicheng	CN		Нинся-Хуэйский автономный район
+13783090	Hejin Town	CN
+10901763	Huale Town	CN
+1862021	Henbury	GB
+4144647	Huilong Town	CN		Гуандун
+14248479	Huodehong Town	CN
+5744079	Herrin Precinct	US
+11076646	Hujiachi Town	CN
+3141260	Houdeng-Gœgnies	BE
+14333387	Hukou Town	CN
+4120917	Гасанабад	AZ	Həsənabad
+149492	Haverstock	GB
+10916859	Heshui Town, Yinjiang	CN
+3424566	Hichma	NP
+11179206	Heishui Town, Yanhe	CN
+1920145	Howard Township	US		Мичиган
+14153098	Huoshi Town	CN
+11141766	Hoika	CN
+29620876	Huangdi Town	CN
+5646331	Hampton Wick	GB
+5769883	Hirna	ET
+5935783	Hull	US		Висконсин
+10887317	Houcun Town	CN
+5641025	Halaguru	IN
+1255729	Horní Staré Město	CZ
+12227034	Hadfan	YE
+20144293	Hacienda los Fresnos	MX
+5645209	Hamilton Township	US		Пенсильвания
+5882536	Hollywood	GB
+3135680	Hillsborough	GB
+11120625	Huaibai Town	CN
+10921425	Хобоксар	CN	Hoboksar
+5550649	Heathcote	AU
+5647672	Хэндсворт	GB	Handsworth
+5926420	Уаякокотла	MX	Huayacocotla
+11177480	Huangbu Town	CN		Гуандун
+5478784	Хандсворт	GB	Handsworth
+14106050	Hanyang	CN
+14151164	Huaping Town	CN		Гуйчжоу
+5665330	Harrisdale	AU
+11147061	Hongshui Town	CN		Шаньси
+12226531	Haqin	YE
+5665970	Harrison Township	US		Индиана
+13881398	Hongcheng Town	CN
+9040106	Hickory Grove Township	US
+11113578	Hualin Town	CN
+8000675	Helvetia Township	US
+12324458	Hazelbrook	AU
+10887250	Houkou Town	CN
+11177370	Huangzhai Town, Yangqu	CN
+12060114	Hillfields	GB
+4497079	Хейдарабад	IR	Heydarabad, Jahrom
+2120177	Heiyanzi Town	CN
+13688543	Hongshi town	CN
+5665089	Harris Township	US		Пенсильвания
+14056107	Hongguozi Town	CN
+10921936	Hatubuh	CN
+3042998	Hurlstone Park	AU
+5396934	Hardy Township	US
+4310064	Hedong	CN		Ганьсу
+5922480	Howrah	AU
+3635148	Harris Park	AU
+10916990	Hema	CN
+3069640	Herttoniemenranta	FI
+11121564	Henghe Town	CN
+11147084	Hongchi Town	CN
+10916860	Heshui Town, Heping	CN
+11179143	Heisongyi	CN
+11146839	Hongshan Town	CN		Шэньси
+14156811	Huohua	CN
+12226548	Ḩawrah	YE		Хадрамаут
+109597786	Hakata-eki-minami	JP
+14309282	Huaqiao Town	CN		Чжэцзян
+11141900	Hekou Town, Yangchun	CN
+13776483	Hujiaba Town	CN
+13791635	Hanchazhen	CN
+13908375	Humaying Town	CN
+11148382	Хукэн	CN	Hukeng Town	Цзянси
+24236421	Holili	TZ
+12060438	Holsworthy	AU
+13727324	Hujiatuo Town	CN
+11133110	Han'erzhuang Town	CN
+13895975	Hongbu Town	CN
+11177185	Huangtuliangzi Town	CN
+9285912	Hanham	GB
+11178294	Huanghuashan Town	CN
+11141897	Hekou	CN
+13906397	Hanmaying	CN
+4495844	Харинакунда	BD	Harinakunda
+16892062	Halboun	SY
+24817405	Hranice I-Město	CZ
+20209186	Уанимаро	MX	Huanímaro
+4144482	Huilong, Deqing County	CN
+5642914	Hallett Cove	AU
+15224099	Hilltown	GB
+13584811	Hampden Park	GB
+14586621	Hanlin Town	CN
+11133424	Hanyang Town, Hanyin	CN
+1551074	Хердт	DE	Heerdt
+15223018	Harefield	GB		Англия
+11179752	Heilongguan Town	CN
+5643149	Halls Head	AU
+2560634	Houdeng-Aimeries	BE
+9294659	Хаклкоут	GB	Hucclecote
+130483289	Huancán	PE
+5666127	Harrison Township	US		Индиана
+10905945	Huaxi	CN
+1566490	Хаарен	DE	Haaren
+3423173	Hempur	NP
+12460048	Havaligi	IN
+24012732	Humanes de Madrid	ES
+55613419	Hariharpur	IN
+14177476	Hongshuihe Town	CN
+17473152	Haydom	TZ
+13906029	Hushiha Town	CN
+3418298	Hathiyol	NP
+5574538	Harter Township	US
+5681670	Hatiya, Dhawalagiri	NP
+11133234	Hanjiacha Town	CN
+11179021	Heishanzui Town	CN
+11177458	Huangyadong Town	CN
+13903549	Hongxiang Town	CN
+5887146	Holytown	GB
+5645191	Hamilton Township	US		Индиана
+9293187	Годоланец	CZ	Hodolany
+10916766	Hexing Town	CN
+5714337	Hengrove	GB
+7998011	Huntington Township	US		Огайо
+5666065	Harrison Township	US		Огайо
+4499107	Холлинвуд	GB	Hollinwood
+13919736	Handian Town	CN
+11142067	Hezhuangping Town	CN
+15226727	Hulsoor	IN
+11178954	Heituhe Town	CN
+1593221	Hedelfingen	DE
+5765710	Hinchinbrook	AU
+5764364	Hilsea	GB
+96975066	Huilai Village	TW
+3128340	Hattersley	GB
+20230241	Hueytamalco	MX
+11147041	Hongshui	CN
+5899571	Hope Valley	AU
+7998504	Howard Township	US		Огайо
+5644998	Hamilton Hill	AU
+14934824	Harrington Park	AU
+5768297	Хипперхолм	GB	Hipperholme
+586527	High Lane	GB
+10905804	Huaqi Town	CN		Ганьсу
+13760741	Hujiaying Town	CN
+14027649	Homocea	RO
+14141351	Huali Town	CN
+5928374	Hudgi	IN
+2776327	Howald	LU
+5905829	Horsell	GB
+11177356	Huangjiaying Town	CN
+11142012	Hetou Town	CN		Гуандун
+21654254	Higashi-Koshigaya	JP
+13976681	Hanji Town	CN		Ганьсу
+11143330	Hongzhiyi Town	CN
+2975775	Hillsdale	AU
+11177653	Huangguoshu	CN
+12209794	Хайс	YE	Hays
+4144885	Huilong Town	CN		Гуандун
+140301056	Hounslow West	GB
+5889325	Homebush West	AU
+5690181	Heald Green	GB
+11178327	Huanghuatan Town	CN
+15223582	Hendon	GB
+24009329	Huércal-Overa	ES
+11146896	Hongguang Town	CN
+12460618	H Murvari	IN
+20145468	Huapinol	MX
+5933486	Hughesdale	AU
+60436500	Habaspur	IN
+11177167	Huangtu Town, Yanhe	CN
+963318	Horodnic de Sus	RO
+5950805	Huthwaite	GB
+12059871	Henleaze	GB
+11109286	Hurleg Town	CN
+11179257	Heiquan Town	CN
+12227037	Hizam	YE
+20230237	Уэуэтлан-эль-Чико	MX	Huehuetlán el Chico
+12626109	Hupo-myeon	KR
+13708303	Hanjia Town	CN
+73206909	Harike	IN
+5486183	Harrison Township	US		Индиана
+11177838	Huangsha Town, Cixian	CN
+10901810	Huanian Town	CN
+60801139	Hemkumari	IN
+13914253	Huocheng Town	CN
+5904717	Хухи	MX	Huhí
+1522337	Höttinger Au	AT
+10916913	Hesuo Town	CN
+10905672	Huajialing Town	CN
+5900829	Хоктун	MX	Hoctun
+7996203	Hamilton Township	US		Индиана
+20384740	Houderrane	MA
+9286631	Hart Plain	GB
+11083752	Hepan Town	CN		Синьцзян-Уйгурский автономный район
+11178079	Huangshikou Town	CN
+3428629	Halkhori	NP
+5878829	Holbury	GB
+11147060	Hongshui Town	CN		Цинхай
+20144265	Hacienda la Cruz	MX
+11141786	Hekou, Daozhen County	CN
+15216128	Hermosillo	MX
+5878561	Holavanahalli	IN
+11177208	Huangkeng Town, Nanxiong	CN
+5641377	Hale Barns	GB
+5674334	Hartcliffe	GB
+13922219	Hongsi Town	CN
+11178950	Heitu Town	CN
+10749189	Hellam Township	US
+14170659	Huagong	CN
+3334930	Hongmao	CN
+11178885	Heijing Town	CN
+5682105	Hattikuni	IN
+11177954	Huangqu Town	CN
+10886149	Hejiapan Town	CN
+15734023	Hanjiwera	IN
+4277354	Hedong Town, Zhuolu County	CN
+5766094	Хиндли-Грин	GB	Hindley Green
+11073361	Hui'anbao Town	CN
+11528352	Higashitaniyama	JP
+949346	Huerta Grande	AR
+11178043	Huangtian Town	CN
+11178039	Huangtian	CN
+20263211	Héctor Caballero	MX
+127419125	Hahotoe	TG
+5769577	Hire Kotnekal	IN
+13891868	Hongshui Town	CN		Ганьсу
+13843898	Huanggu Town	CN
+11178099	Huangqi Town	CN		Гуандун
+11141870	Hekou Town, Gujiao City	CN
+5643625	Halton	GB
+9040303	Hudson Township	US
+14018617	Huayuantun Town	CN
+11203683	Hombolo	TZ
+11141868	Hekou Town, Fengxian	CN
+5649450	Hanover Township	US		Индиана
+13902085	Huchuan	CN
+12226506	Ḩabābah	YE
+13881274	Honggu	CN
+10901771	Huaziping Town	CN
+7999763	Hillsboro Township	US
+10942855	Haoyi Town	CN
+9291874	Heworth	GB		Великобритания
+28173831	Hakura Badas Gam	IN
+10901835	Huajue Town	CN
+61249654	Hidalgo	MX		Веракрус
+2274320	Хайн-Сен-Пьер	BE	Haine-Saint-Pierre
+47000020	Haarlem-Centrum	NL
+11177955	Huangquqiao Town	CN
+28942249	Harkness	AU
+15227178	Хут	YE	Huth
+13915335	Huasuo	CN
+1966637	Уангелен	AR	Huanguelén
+12226522	Hazib	YE
+16121083	Ḩadnān	YE
+10911133	Houzhen Town	CN
+12226518	Ḩadhrān	YE
+55613586	Helencha	IN
+5757456	High Wycombe	AU
+13795192	Haotan Town	CN
+5904503	Hornsby Heights	AU
+13947584	Hongchuan	CN
+5695372	Hebbur	IN
+11150403	Haikou	CN
+10921445	Heping Town	CN		Юньнань
+11178129	Huangzhu Town	CN
+24011358	Huétor Vega	ES
+14143380	Huanggong Town	CN
+11141432	Hebei	CN		Шаньси
+5637794	Hadfield	AU
+12059873	Henley Beach	AU
+5677778	Harvi	IN
+13844512	Hongchun Town	CN
+13905986	Hongqi Town	CN		Хэбэй
+3419377	Harichaur	NP
+13745592	Haibin Town	CN
+61271526	Hacienda del Sol	MX
+11177450	Huangqiao Town	CN
+11178095	Huangshi Town, Longchuan	CN
+60624952	Harisankarpur	IN
+11177451	Huangyu Town	CN
+5956317	Hylton Red House	GB
+13890788	Hanjiaji Town	CN
+2238127	Haine-Saint-Paul	BE
+11177583	Huangqi Town	CN		Хэбэй
+14710488	Heartland	US
+1651922	Hötting-West	AT
+11694137	Hardin Township	US
+10921534	Heping Town, Fenxi	CN
+11512793	Hoshigamine	JP
+10888289	Houjiazhai Town	CN
+10916818	Hepengxi Town	CN
+13877323	Hongyansi Town	CN
+9275860	Hranice	CZ
+11072463	Huai'an Town	CN
+11178530	Huangjinxia Town	CN
+11141970	Heba	CN
+5943714	Hunnur	IN
+10887277	Houjiamiao Town	CN
+12226510	Habyr	YE
+10922110	Har Buh Town	CN
+2443742	Глиное	MD	Hlinaia
+5645854	Hammond Park	AU
+20264213	Higuerón	MX
+5690152	Heage	GB
+55613755	Hingalganj	IN
+60611233	Habibpur	IN
+21924248	Heathridge	AU
+96975197	Heping Village	TW		Тайчжун
+14180138	Hongtudi Town	CN
+13928209	Hudong Town	CN
+10917912	Houliu Town	CN
+17511377	Huitzila	MX
+12226512	Ḩajāj	YE
+5657443	Hariharpur, Kapilvastu	NP
+14075214	Haobei Town	CN
+13792130	Haozhuang Town	CN		Хэбэй
+5698660	Heidelberg Heights	AU
+12226541	Ḩamadah	YE
+13881129	Huazhuang Town	CN
+11178030	Huangfu Town	CN
+3417404	Harakthawa	NP
+10921569	Hor	CN
+1037986	Holt	AU
+11179358	Heishi Town	CN
+14166898	Huaqiao Town	CN		Гуйчжоу
+11177953	Huangzhu	CN
+58871075	Hiramandalam	IN
+11151522	Hailong Town	CN
+14051345	Hohod	CN
+60437928	Hareknagar	IN
+125777816	Humacao	US
+11179043	Heishan Town	CN
+13924790	Huahai Town	CN
+5698734	Heidelberg West	AU
+11146793	Hongjia Town	CN
+12059592	Harrison	AU
+5645522	Hamlyn Heights	AU
+60745543	Hansghara	IN
+14935817	Huntingdale	AU
+12226532	Hadhar	YE
+24942989	Harua	IN
+32139555	Huaxing Village	TW
+12226546	Ḩumayr Abzār	YE
+11179256	Heihe Town	CN
+13906264	Huodoushan Town	CN
+5644792	Hamilton	AU
+12460842	Hemavathi	IN
+4144829	Huilong Town	CN		Шэньси
+4277378	Hedong, Lianshan County	CN
+5904189	Hornchurch Marshes	GB
+11178571	Huangmen Town	CN
+11141773	Hekou Town	CN		Ганьсу
+96620931	Huatulco	MX
+11141434	Hebei	CN		Шэньси
+116780186	Hậu Hiền	VN
+5642386	Halingali	IN
+11177203	Huangben Town	CN
+2195638	Holland Park	AU
+117842079	Hirao 1-chōme to 5-chōme	JP
+105952700	Hutchison	US
+5742858	Hero Bhanga	IN
+5839922	Hopewell Township	US		Пенсильвания
+13970403	Honghe	CN
+10921420	Hechuan	CN
+5768221	Hipparagi	IN
+13891036	Hongtuliang Town	CN
+4497519	Хизла	BD	Hizla
+5663729	Harpur	GB
+11133351	Hanwang Town, Ziyang	CN
+49856017	Hacienda Blanca	MX
+15224544	Hollington	GB
+23999181	Haro	ES
+10921541	Heping Town	CN		Хайнань
+12019783	Hlouška	CZ
+3420571	Hanwada	IN
+10917902	Houzhuang Village	TW		Тайчжун
+11177165	Huangpu Town, Lechang	CN
+10917891	Houshan Town	CN
+5646195	Hampton East	AU
+12226544	Hamyar	YE		Ибб
+5765741	Хинчли-Вуд	GB	Hinchley Wood
+61294946	Hueyapan	MX
+10885463	Huishan Town	CN
+10887274	Houjiachuan Town	CN
+60437519	Hijal	IN
+11177197	Huangtu Town, Xixian	CN
+5679271	Hasland	GB
+11133349	Hanwang Town	CN
+11710053	Honley	GB
+10886151	Hejiaji Town	CN
+13899382	Huiyao Town	CN
+11146836	Hongshan Town, Jiexiu	CN
+10518673	Havukoski	FI
+13911505	Хунвансы	CN	Hongwansi
+29467196	Hatgobindapur	IN
+13923597	Hangtian Town	CN
+10768011	Holland Township	US		Айова
+10922020	Hairgi	CN
+14043299	Hanbei Town	CN
+13867371	Hongjun Town	CN
+11147150	Hongdu Town	CN
+10922249	Haliha	CN
+6398635	Хиджборак	TJ	Hijborak
+5872124	Hitnal	IN
+11133281	Hanlin	CN
+11178041	Huangtian Town, Sihui	CN
+13895645	Hupo Town	CN
+14935431	Harristown	AU
+11178595	Huangchen	CN
+4556280	Hämeenkylä	FI
+9286441	Hardwick	GB
+61260332	Huinalá	MX
+10764527	Hacımehmet	TR
+13793730	Hongliugou Town	CN
+14332261	Hongshan Town	CN		Гуандун
+9292286	Hillmorton	GB
+63387763	Herrenhausen	DE
+60615423	Hakimpur	IN
+1642893	Heimersdorf	DE
+11178066	Huanggainano Town	CN
+3146110	Hôtel-de-Ville	FR
+13924566	Хунлиувань	CN	Hongliuwan Town
+14275444	Hongtupo Town	CN
+75152723	Halalpur Krishnapur	IN
+5944776	Hunters Quay	GB
+4611037	Horka Domky	CZ
+60616058	Hadipur Chuprijhara	IN
+60610604	Hatkhola	IN
+3125792	Hadj Kaddour	MA
+10894492	Huaqiao Town	CN		Синьцзян-Уйгурский автономный район
+11177910	Huangniwan Town	CN
+12460973	Hosur	IN
+5769775	Hirepadasalgi	IN
+11177367	Huangzhai Town	CN
+11482075	Hirasa	JP
+24011791	Herencia	ES
+5651117	Hanskhali	IN
+12460267	Halaharvi	IN
+60769599	Hanskunda	IN
+13903640	Hanzuo	CN
+12460004	Halukuru	IN
+14935812	Hocking	AU
+572027	Hemlington	GB
+13923238	Huajian Town	CN
+24013940	Huétor Tájar	ES
+63940573	Hutmura	IN
+12625837	Hwangsan-myeon	KR
+60499417	Harish Chak	IN
+96977016	Houbi Village	TW
+5709509	Helmshore	GB
+76451696	Hainholz	DE
+5906359	Horsley	AU
+5759602	High Park	GB
+125778080	Hormigueros	US
+32136659	Huajiang Village	TW
+13191218	Huayllay	PE
+39227417	Hari nau	IN
+73344560	Hupu Village	TW
+12226524	Hasban	YE
+5695744	Hebersham	AU
+96975170	Huizhong Village	TW
+60443216	Hazaratpur	IN
+86733195	Hie	JP
+11150401	Haikou Town	CN
+5644515	Hamersley	AU
+60795205	Haldibari Tea Garden	IN
+60626309	Haradhanpur	IN
+60626324	Harinbari	IN
+12226554	Ḩaysān	YE
+11177223	Huangping Town	CN		Ганьсу
+75152656	Harindanga	IN
+13872680	Huapingzi Town	CN
+24009333	Huércal de Almería	ES
+10901825	Huapiliuzi Town	CN
+5883511	Holmes	GB
+5645523	Hamlyn Terrace	AU
+3785632	Hillcrest	AU
+1570226	Халат-Аммар	SA	Halat Ammar
+12226523	Haza Sahman	YE
+10916995	Heli Town	CN
+32138460	Huxing Village	TW
+11177207	Huangkeng Town, Renhua	CN
+12226537	Halian	YE
+1567927	Hafendorf	AT
+32138766	Hubin Village	TW
+14038418	Hongjing Town	CN
+10931609	Hukou	CN
+5666656	Harrowgate Hill	GB
+31783456	Hamidi	IN
+11152657	Huainingwan Town	CN
+23002062	Hatgachha	IN		Западная Бенгалия
+11178572	Huangzhawan Town	CN
+13904799	Hongshaliang Town	CN
+15223411	Hazlehead	GB
+12227041	Hawzan	YE
+12460716	Hulikera	IN
+12459460	Handri Khairawadi	IN
+11178994	Heijiapu Town	CN
+60444493	Harachandapur	IN
+11710120	Horton	GB
+3784788	Hempstead	GB
+5766187	Hindpool	GB
+60436861	Herampur	IN
+60436966	Hasenpur	IN
+12226550	Ḩawrah	YE		Райма
+60437700	Hati Nagar	IN
+97294649	Hubuna	SA
+60610267	Hanspukuria	IN
+1561876	Hellerhof	DE
+60444668	Hamidpur	IN
+116980179	Harumi-cho	JP
+60624505	Hadia	IN
+60626386	Haripur	IN		Западная Бенгалия
+60499402	Hayatpur	IN
+5674317	Hartburn	GB
+1602798	Hellerhofsiedlung	DE
+32137386	Hougang Village	TW
+4310070	Hedong Town	CN		Ганьсу
+17006623	Highland Park	AU
+109364626	Hakata-ekimae	JP
+60435869	Hilora	IN
+20713118	Hannahstown	GB
+14935441	Holland Park West	AU
+60610413	Haranagar	IN
+96973290	Houzhuang Village	TW		Гаосюн
+12460746	Husainapuram	IN
+14330185	Huaping Town	CN		Гуандун
+32138618	Huzhou Village	TW
+60335633	Хаёти Нав	TJ	Hayoti Nav	Районы республиканского подчинения
+131012353	Hagishō	JP
+12226545	Ḩanbah	YE
+5758555	Highgate Hill	AU
+60794367	Hantupara Tea Garden	IN
+61989350	Hasimnagar	IN
+96975115	Hecheng Village	TW		Тайчжун
+11121583	Hengdu Town	CN
+64412109	Hsiwei Village	TW
+12459461	Hampa	IN
+11142011	Hetou Town	CN		Гуандун
+32137518	HuLu Village	TW
+12459951	Haresamudram	IN
+32136704	Heping Village	TW		Тайбэй
+28786228	Хайдельшайм	DE	Heidelsheim
+11145520	Huishui Town	CN
+12460033	Halvi	IN
+60610591	Hatra	IN
+60478651	Hature Kandarpapur	IN
+96973848	Huadong Village	TW
+13911534	Huangcheng Town	CN
+12226526	Ḩaşbān A‘lá	YE
+60739833	Harirampur	IN
+11178003	Huangniupu Town	CN
+5757873	Highbury	AU
+11121622	Hengqin Town	CN
+60795051	Hedayet Nagar	IN
+32136185	He'an Village	TW		Тайбэй
+60793993	Haihaipathar	IN
+73347630	Huaxin Village	TW
+60795174	Haritalguri Tea Garden	IN
+5950080	Husunabad	IN
+10905987	Huayang	CN		Шэньси
+32136713	Hede Village	TW
+60802413	Hari Bhanga	IN
+11176053	Huangtang Village	TW
+73351207	Hunei Village	TW
+1585299	Hargele	ET
+13012032	Hamsavaram	IN
+96974457	Houde Village	TW
+96973788	Haishan Village	TW
+27193803	Huepetuhe	PE
+60626483	Heramba Gopalpur	IN
+32138535	Huyuan Village	TW
+97024973	Hemei Village	TW
+12020246	Horní Předměstí	CZ
+11513479	Haruyama-chō	JP
+60611513	Hariankha	IN
+60626119	Hiranmoypur	IN
+60435839	Hasimpur	IN
+5906609	Híjar	ES
+5764174	Hillvue	AU
+15952719	Huwei Village	TW
+31844067	Herrera	ES
+49277584	Huayucachi	PE
+24011713	Hinojosa del Duque	ES
+10894503	Hedong Town	CN		Синьцзян-Уйгурский автономный район
+11083702	Haichuan Town	CN
+96975098	Heyuan Village	TW
+24011360	Huéscar	ES
+32138864	Hecheng Village	TW		Тайбэй
+24013262	Huelma	ES
+60816999	Hanrgram	IN
+11142308	Hexi Town	CN		Ганьсу
+130600532	Herrsching am Ammersee	DE
+142338411	Уго Чавес	NI	Hugo Chávez
+97027210	Heqing Village	TW
+97921842	Heideviertel	DE
+10921524	Heping Village	TW		Тайнань
+60443073	Hatinda	IN
+11410035	Harara	JP
+64414489	Hamdallaye	NE
+10948031	Hongcui Village	TW
+11074320	Huaicui Village	TW
+11179652	Heimahe Town	CN
+60610578	Hridaypur	IN
+5920924	Howard Springs	AU
+32137084	Hui'an Village	TW
+11149709	Haizetan Town	CN
+96975093	Heren Village	TW
+96973296	Huishe Village	TW
+5903856	Huallanca	PE
+15223060	Harlescott	GB
+96973847	Huade Village	TW		Новый Тайбэй
+97021711	Houzhuang Village	TW		уезд Мяоли
+60624503	Hat Gachha	IN
+97020389	Huilong Village	TW
+32050625	Haibach	DE
+111621847	Hōjō	JP
+63982244	Haidong Village	TW
+32054323	Hausham	DE
+32136669	Huazhong Village	TW
+96974455	Huguang Village	TW
+24012733	Hoyo de Manzanares	ES
+31286195	Hamyar	YE		Ибб
+130483323	Huamancaca Chico	PE
+13792635	Hongdunjie Town	CN
+122687399	Higashiyama 2-chome	JP
+60478644	Harop	IN
+13786893	Hejiachuan Town	CN
+96973368	Houxie Village	TW
+60756097	Hatihalka	IN
+60616312	Haripur	IN		Западная Бенгалия
+97024976	Hexing Village	TW		уезд Тайнань
+60814550	Hijalgora	IN
+96977958	Houliao Village	TW
+97027571	Hushan Village	TW
+137708733	Huariaca	PE
+10922259	Hazhen Town	CN
+17223429	Higashikata	JP
+96975070	He'an Village	TW		Тайчжун
+60423910	Hatia	IN
+96974554	Hengde Village	TW
+105418508	Hacienda Margarita	MX
+60802356	Haldimohan	IN
+97023707	Hanguang Village	TW
+60420986	Harispur	IN
+5685534	Hawthorne	AU
+60611394	Humnipota	IN
+32134980	Heng'an Village	TW
+96972675	Haisheng Village	TW
+14935714	Hillbank	AU
+96977482	Heshun Village	TW
+97022608	Hudong Village	TW
+97025328	Huashan Village	TW
+97027525	Haibin Village	TW
+97022282	Hedong Village	TW
+96972693	Huimin Village	TW
+73346699	Huaping Village	TW
+96972694	Huifeng Village	TW
+64496112	Hexing Village	TW		Гаосюн
+97023794	Huasheng Village	TW
+60422305	Hatgachha	IN		Западная Бенгалия
+97021650	Haikou Village	TW
+130483291	Hualhuas	PE
+97020284	Hengfeng Village	TW
+97020684	Hua'an Village	TW
+63982291	Haidian Village	TW
+108470387	Huade Village	TW		Тайнань
+73356042	Hengshan Village	TW
+61940694	Huorao Village	TW
+73347635	Huanan Village	TW

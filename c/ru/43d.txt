@@ -1,0 +1,1479 @@
+649	Москва	RU	Moscow		нерезиновая
+60	Нью-Йорк	US	New York City
+60	Нью-Йорк	US	New York City		нью иорк сити
+60	Нью-Йорк	US	New York City		новыи амстердам
+3870	Найроби	KE	Nairobi
+1520	Астана	KZ	Astana		нур султан
+987	Нью-Дели	IN	New Delhi
+987	Нью-Дели	IN	New Delhi		новыи дели
+2634	Неаполь	IT	Naples
+5083	Сиэтл	US	Seattle		нью иорк алки
+3856	Никосия	CY	Nicosia
+33959	Ницца	FR	Nice
+34404	Новый Орлеан	US	New Orleans
+34404	Новый Орлеан	US	New Orleans		нью орлеан
+3674	Ниамей	NE	Niamey
+11751	Нагоя	JP	Nagoya
+3659	Нджамена	TD	N'Djamena
+37100	Окленд	NZ	Auckland		новая зеландия окленд
+883	Новосибирск	RU	Novosibirsk
+883	Новосибирск	RU	Novosibirsk		ново николаевск
+883	Новосибирск	RU	Novosibirsk		ново николаевскии
+883	Новосибирск	RU	Novosibirsk		новониколаевск
+3688	Нуакшот	MR	Nouakchott
+430776	Назарет		Nazareth
+430776	Назарет		Nazareth		нацрат
+37400	Нейпьидо	MM	Naypyidaw
+37400	Нейпьидо	MM	Naypyidaw		наипьидо
+34820	Санто-Доминго	DO	Santo Domingo		новая изабелла
+16666	Нанкин	CN	Nanjing
+16666	Нанкин	CN	Nanjing		наньцзин
+19491	Нячанг	VN	Nha Trang
+19491	Нячанг	VN	Nha Trang		начанг
+2090	Нюрнберг	DE	Nuremberg
+2090	Нюрнберг	DE	Nuremberg		ниренберг
+23197	Нашвилл	US	Nashville	Теннесси
+891	Нижний Новгород	RU	Nizhny Novgorod
+891	Нижний Новгород	RU	Nizhny Novgorod		н новгород
+891	Нижний Новгород	RU	Nizhny Novgorod		новград нижнии
+891	Нижний Новгород	RU	Nizhny Novgorod		новгород низовскои земли
+48256	Днепр	UA	Dnipro		новороссииск
+38234	Нагасаки	JP	Nagasaki
+38234	Нагасаки	JP	Nagasaki		нагасаки нагасаки
+2467	Нассау	BS	Nassau
+226	Нуук	GL	Nuuk
+25804	Тронхейм	NO	Trondheim		нидарос
+25804	Тронхейм	NO	Trondheim		нидарус
+2235	Великий Новгород	RU	Veliky Novgorod		новгород
+41262	Ноттингем	GB	Nottingham
+41262	Ноттингем	GB	Nottingham		ноттингам город в англии
+100188	Клуж-Напока	RO	Cluj-Napoca		напока
+1425428	Ньюкасл-апон-Тайн	GB	Newcastle upon Tyne
+1425428	Ньюкасл-апон-Тайн	GB	Newcastle upon Tyne		ньюкасл на таине
+40881	Карсон-Сити	US	Carson City		невада карсон сити
+1513	Нагпур	IN	Nagpur
+25395	Ньюарк	US	Newark	Нью-Джерси
+25395	Ньюарк	US	Newark	Нью-Джерси	ньюарк штат нью джерси
+25395	Ньюарк	US	Newark	Нью-Джерси	нью арк
+42807	Ним	FR	Nîmes
+40898	Нанси	FR	Nancy
+40898	Нанси	FR	Nancy		нанси на мозеле
+171943	Наньчан	CN	Nanchang
+214178	Наблус		Nablus
+179608	Наньнин	CN	Nanning
+192225	Нетания		Netanya
+55630	Нови-Сад	RS	Novi Sad
+55630	Нови-Сад	RS	Novi Sad		новыи сад
+1851	Архангельск	RU	Arkhangelsk		новохолмогоры
+38834	Нукуалофа	TO	Nukuʻalofa
+38834	Нукуалофа	TO	Nukuʻalofa		нуку алофа
+41572	Николаев	UA	Mykolaiv	Николаевская область
+131620	Натал	BR	Natal
+131620	Натал	BR	Natal		натал риу гранди ду норти
+49145	Нью-Хейвен	US	New Haven	Коннектикут
+49145	Нью-Хейвен	US	New Haven	Коннектикут	нью хеивен коннектикут
+42780	Нинбо	CN	Ningbo
+83324	Сибиу	RO	Sibiu		надьсебен
+6046	Новара	IT	Novara
+102158	Нарва	EE	Narva
+130191	Норидж	GB	Norwich
+130191	Норидж	GB	Norwich		норвич город в англии
+130191	Норидж	GB	Norwich		норвич
+130191	Норидж	GB	Norwich		норич
+128849	Нагано	JP	Nagano
+128849	Нагано	JP	Nagano		нагано нагано
+134121	Намюр	BE	Namur
+134121	Намюр	BE	Namur		намен
+169134	Нара	JP	Nara
+169134	Нара	JP	Nara		нара нара
+179691	Ниигата	JP	Niigata
+179691	Ниигата	JP	Niigata		ниигата ниигата
+80021	Даугавпилс	LV	Daugavpils		невгин
+200235	Насик	IN	Nashik
+200235	Насик	IN	Nashik		нассак
+200235	Насик	IN	Nashik		нашик
+129259	Ниш	RS	Niš
+93358	Орадя	RO	Oradea		надьварад
+57278	Ньюкасл	AU	Newcastle
+168193	Эн-Наджаф	IQ	Najaf		неджеф
+15760	Новороссийск	RU	Novorossiysk
+9733	Нумеа	FR	Nouméa
+244898	Новый Тайбэй	TW	New Taipei City
+5265	Нальчик	RU	Nalchik
+49231	Норфолк	US	Norfolk	Виргиния
+49231	Норфолк	US	Norfolk	Виргиния	норфолк сша
+49231	Норфолк	US	Norfolk	Виргиния	норфолк вирджиния
+2948	Нойс	DE	Neuss
+181966	Наха	JP	Naha
+489898	Нукус	UZ	Nukus
+489898	Нукус	UZ	Nukus		нөкис
+25724	Норрчёпинг	SE	Norrköping
+25724	Норрчёпинг	SE	Norrköping		норчепинг
+25724	Норрчёпинг	SE	Norrköping		норкопинг
+131329	Аррас	FR	Arras		неметоценна
+185582	Ноксвилл	US	Knoxville	Теннесси
+185582	Ноксвилл	US	Knoxville	Теннесси	ноксвиль
+185582	Ноксвилл	US	Knoxville	Теннесси	ноксвилле
+131350	Нишапур	IR	Nishapur
+131350	Нишапур	IR	Nishapur		нешапур
+131350	Нишапур	IR	Nishapur		наисабур
+167749	Нагария		Nahariya
+101254	Ньюпорт	GB	Newport	Уэльс
+93910	Новокузнецк	RU	Novokuznetsk
+171223	Ньиредьхаза	HU	Nyíregyháza
+171223	Ньиредьхаза	HU	Nyíregyháza		ньиредьяза
+171223	Ньиредьхаза	HU	Nyíregyháza		ниредьхаза
+125080	Вааса	FI	Vaasa		николаистад
+125080	Вааса	FI	Vaasa		николаистадт
+125080	Вааса	FI	Vaasa		николаиштадт
+125080	Вааса	FI	Vaasa		николаинкаупунки
+283368	Эр-Ракка	SY	Raqqa		никефории
+283368	Эр-Ракка	SY	Raqqa		никефорион
+486329	Фергана	UZ	Fergana		новыи маргелан
+486329	Фергана	UZ	Fergana		новыи маргилан
+486913	Атырау	KZ	Atyrau		нефтяная столица казахстана
+61445	Нави Мумбаи	IN	Navi Mumbai
+95041	Набережные Челны	RU	Naberezhnye Chelny
+492552	Наманган	UZ	Namangan
+170507	Нантер	FR	Nanterre
+189133	Кэрнс	AU	Cairns		норт кэрнс
+98967	Нижний Тагил	RU	Nizhny Tagil
+69345	Невшатель	CH	Neuchâtel
+69345	Невшатель	CH	Neuchâtel		нешатель
+230104	Нахичевань	AZ	Nakhchivan
+230104	Нахичевань	AZ	Nakhchivan		нахиджеван
+230104	Нахичевань	AZ	Nakhchivan		нахцыван
+230104	Нахичевань	AZ	Nakhchivan		нахчыван
+230104	Нахичевань	AZ	Nakhchivan		нахчеван
+57947	Наньтун	CN	Nantong
+26397	Нитра	SK	Nitra
+404763	Наньян	CN	Nanyang
+234783	Шеки	AZ	Shaki		нуха
+167659	Ноф-ха-Галиль		Nof HaGalil
+335017	Ньюпорт-Ньюс	US	Newport News
+192240	Нортгемптон	GB	Northampton
+156658	Находка	RU	Nakhodka
+178725	Нитерой	BR	Niterói
+175517	Норильск	RU	Norilsk
+163935	Назрань	RU	Nazran
+278204	Ноида	IN	Noida
+170313	Мбомбела	ZA	Mbombela		нелспреит
+206879	Невшехир	TR	Nevşehir
+3958	Нойбранденбург	DE	Neubrandenburg
+40347	Норман	US	Norman
+2174	Нарьян-Мар	RU	Naryan-Mar
+38811	Насирия	IQ	Nasiriyah
+109386	Нампхо	KP	Nampo
+175452	Новочеркасск	RU	Novocherkassk
+3879	Ноймюнстер	DE	Neumünster
+188897	Нова-Игуасу	BR	Nova Iguaçu
+172637	Нижневартовск	RU	Nizhnevartovsk
+243007	Нейпервилл	US	Naperville
+167649	Нетивот		Netivot
+194146	Нигде	TR	Niğde
+68534	Наньпин	CN	Nanping
+143782	Норт-Лас-Вегас	US	North Las Vegas
+168162	Нес-Циона		Ness Ziona
+200733	Никшич	ME	Nikšić	Никшич
+44239	Неукен	AR	Neuquén
+210307	Несауалькойотль	MX	Ciudad Nezahualcóyotl
+243853	Нисиномия	JP	Nishinomiya
+426996	Наньчун	CN	Nanchong
+61434	Неллуру	IN	Nellore
+802	Новы-Сонч	PL	Nowy Sącz
+172657	Нижнекамск	RU	Nizhnekamsk
+135432	Нешер		Nesher
+7033	Нордхаузен	DE	Nordhausen
+48274	Нашуа	US	Nashua
+184184	Нуадибу	MR	Nouadhibou
+323801	Нампула	MZ	Nampula
+219671	Ндола	ZM	Ndola
+239421	Накуру	KE	Nakuru
+54356	Нючёпинг	SE	Nyköping
+59101	Нарвик	NO	Narvik
+79804	Ситка	US	Sitka		ново архангельск
+172601	Нефтекамск	RU	Neftekamsk
+515229	Нгерулмуд	PW	Ngerulmud
+64027	Ньон	CH	Nyon
+68919	Ниндэ	CN	Ningde
+633036	Накхонратчасима	TH	Nakhon Ratchasima
+175480	Ногинск	RU	Noginsk
+426756	Нэйцзян	CN	Neijiang
+36903	Ниньтхуан	VN	Ninh Thuận
+156760	Никополь	UA	Nikopol
+4120	Ной-Ульм	DE	Neu-Ulm
+221734	Насон	KP	Rason
+268873	Ньюпорт-Бич	US	Newport Beach
+206687	Нельсон	NZ	Nelson
+2918829	Нусейрат		Nuseirat Camp
+49147	Нью-Бедфорд	US	New Bedford
+1990163	Нараянгандж	BD	Narayanganj
+235753	Никко	JP	Nikkō-shi
+175433	Новочебоксарск	RU	Novocheboksarsk
+638260	Нейва	CO	Neiva
+175161	Новомосковск	RU	Novomoskovsk
+3967	Нойвид	DE	Neuwied
+202453	Нови-Пазар	RS	Novi Pazar
+54217	Норуолк	US	Norwalk	Коннектикут
+203380	Нейпир	NZ	Napier
+540312	Нагаока	JP	Nagaoka
+851576	Ньяла	SD	Nyala
+128133	Ниагара-Фолс	US	Niagara Falls
+60537	Напа	US	Napa
+242882	Ниситокё	JP	Nishitōkyō-shi
+175470	Новый Уренгой	RU	Novy Urengoy
+1553052	Нусайбин	TR	Nusaybin
+172470	Нерюнгри	RU	Neryungri
+351427	Назрет	ET	Adama
+14424	Надьканижа	HU	Nagykanizsa
+27174	Наджран	SA	Najran
+202337	Нафплион	GR	Nafplio
+494715	Норуолк	US	Norwalk	Калифорния
+4149	Нойштадт-ан-дер-Вайнштрасе	DE	Neustadt an der Weinstraße
+15986	Наумбург	DE	Naumburg	Саксония-Анхальт
+175124	Новокуйбышевск	RU	Novokuybyshevsk
+328846	Нуэво-Ларедо	MX	Nuevo Laredo
+273798	Нарита	JP	Narita
+54264	Ньюпорт	US	Newport	Род-Айленд
+138338	Нью-Брансуик	US	New Brunswick
+274120	Ниагара-Фолс	CA	Niagara Falls
+321331	Нову-Амбургу	BR	Novo Hamburgo
+622633	Нампа	US	Nampa
+488708	Неккарзульм	DE	Neckarsulm
+3928	Нордерштедт	DE	Norderstedt
+744948	Нью-Рошелл	US	New Rochelle
+269980	Ньюри	GB	Newry
+175524	Ноябрьск	RU	Noyabrsk
+241037	Нумадзу	JP	Numazu
+824594	Надор	MA	Nador
+192870	Нокиа	FI	Nokia
+1018	Нова-Горица	SI	Nova Gorica
+952457	Нежин	UA	Nizhyn
+574612	Нью-Браунфелс	US	New Braunfels
+317844	Нисио	JP	Nishio
+165806	Невинномысск	RU	Nevinnomyssk
+12191144	Новый Каир	EG	New Cairo
+10866	Нарни	IT	Narni
+231593	Новы-Тарг	PL	Nowy Targ
+49196	Ньютон	US	Newton	Массачусетс
+49172	Нью-Бритен	US	New Britain
+155809	Новошахтинск	RU	Novoshakhtinsk
+763015	Навои	UZ	Navoiy
+768864	Нонтхабури	TH	Nonthaburi
+311946	Нарын	KG	Naryn
+489902	Нёрдлинген	DE	Nördlingen
+175576	Нягань	RU	Nyagan
+16085	Нойруппин	DE	Neuruppin
+79996	Ном	US	Nome
+41473	Низамабад	IN	Nizamabad
+745906	Нгаундере	CM	Ngaoundéré
+276362	Нове-Замки	SK	Nové Zámky
+4133	Нордхорн	DE	Nordhorn
+172616	Нефтеюганск	RU	Nefteyugansk
+42084	Намъянджу	KR	Namyangju
+389633	Неягава	JP	Neyagawa
+1002799	Нзерекоре	GN	Nzérékoré
+637120	Назилли	TR	Nazilli
+1012460	Нагчу	CN	Nagqu
+193241	Несебыр	BG	Nesebar
+318047	Нарасино	JP	Narashino
+164001	Наро-Фоминск	RU	Naro-Fominsk
+468563	Нова-Фрибургу	BR	Nova Friburgo
+20352	Нойштрелиц	DE	Neustrelitz
+328625	Нагареяма	JP	Nagareyama
+16079	Нинбург	DE	Nienburg/Weser	Нижняя Саксония
+49146	Нью-Лондон	US	New London	Коннектикут
+506586	Ньюарк	US	Newark	Делавэр
+386628	Ниихама	JP	Niihama
+847538	Норт-Чарлстон	US	North Charleston
+33682	Намдинь	VN	Nam Định
+773213	Найнитал	IN	Nainital
+631402	Норуич	US	Norwich	Коннектикут
+79902	Норт-Литл-Рок	US	North Little Rock
+175360	Новотроицк	RU	Novotroitsk
+851004	Новато	US	Novato
+668616	Негомбо	LK	Negombo
+455464	Нордвейк	NL	Noordwijk
+257830	Нейплс	US	Naples
+212984	Нью-Плимут	NZ	New Plymouth
+987491	Новая Каховка	UA	Nova Kakhovka
+79783	Ногалес	US	Nogales
+386691	Ниидза	JP	Niiza
+16461	Нанаймо	CA	Nanaimo
+815721	Ныса	PL	Nysa
+750424	Новополоцк	BY	Navapolack
+328619	Нода	JP	Noda
+173037	Николаевск-на-Амуре	RU	Nikolayevsk-on-Amur
+4071168	Нойкёльн	DE	Neukölln
+10050	Ньивегейн	NL	Nieuwegein
+219039	Надиад	IN	Nadiad
+14887	Ноймаркт	DE	Neumarkt in der Oberpfalz
+6880	Нойнкирхен	DE	Neunkirchen
+1012465	Ньингчи	CN	Nyingchi
+721198	Неджефабад	IR	Najafabad
+695585	Нагапаттинам	IN	Nagapattinam
+21178	Нествед	DK	Næstved
+498027	Насусиобара	JP	Nasushiobara
+844130	Нагахама	JP	Nagahama
+850812	Ньюарк	US	Newark	Калифорния
+1044808	Ньюберг	US	Newburgh	Нью-Йорк
+23968	Нордерней	DE	Norderney
+1915327	Назва	OM	Nizwa
+125652	Нойбург-ан-дер-Донау	DE	Neuburg an der Donau
+460812	Наруто	JP	Naruto
+988123	Ньюнан	US	Newnan
+1645069	Ноблсвилл	US	Noblesville
+14853	Нюртинген	DE	Nürtingen
+430316	Нашенал-Сити	US	National City
+175393	Новоуральск	RU	Novouralsk
+575407	Нормал	US	Normal
+1762878	Нью-Олбани	US	New Albany	Индиана
+5099	Надым	RU	Nadym
+653389	Нобеока	JP	Nobeoka
+17179	Навотас	PH	Navotas
+9949	Нарден	NL	Naarden
+175533	Нурлат	RU	Norlat
+117604	Наго	JP	Nago
+174124	Новодвинск	RU	Novodvinsk
+545119	Нью-Алм	US	New Ulm
+380130	Ньери	KE	Nyeri
+985803	Ндалатандо	AO	N'dalatando
+172671	Нижнеудинск	RU	Nizhneudinsk
+492366	Норден	DE	Norden
+146043	Нерчинск	RU	Nerchinsk
+720045	Нехавенд	IR	Nahavand
+152825	Нафталан	AZ	Naftalan
+173903	Новоалтайск	RU	Novoaltaysk
+7014	Нойштадт-ам-Рюбенберге	DE	Neustadt am Rübenberge
+970482	Накодочес	US	Nacogdoches
+174138	Новозыбков	RU	Novozybkov
+498575	Нортхайм	DE	Northeim
+3584	Нови-Йичин	CZ	Nový Jičín
+1017637	Навабшах	PK	Nawabshah
+986689	Ньюарк	US	Newark	Огайо
+2918013	Неве-Яаков		Neve Yaakov
+503862	Наантали	FI	Naantali
+1012831	Низип	TR	Nizip
+175632	Нанитон	GB	Nuneaton
+980428	Норт-Майами	US	North Miami
+2390257	Нахф		Nahef
+782278	Навпакт	GR	Nafpaktos
+173943	Нововоронеж	RU	Novovoronezh
+591719	Нововолынск	UA	Novovolynsk
+932637	Ньюберг	US	Newberg	Орегон
+876122	Нью-Уэстминстер	CA	New Westminster
+993575	Новай	US	Novi
+20491	Ночера-Умбра	IT	Nocera Umbra
+2155370	Норт-Порт	US	North Port
+1772751	Нандьял	IN	Nandyal
+14920	Ной-Изенбург	DE	Neu-Isenburg
+390812	Нагато	JP	Nagato
+278743	Новогрудок	BY	Navahrudak
+997371	Нетешин	UA	Netishyn
+503711	Норденхам	DE	Nordenham
+959951	Норфолк	US	Norfolk	Небраска
+696777	Ниссин	JP	Nisshin
+428989	Ноборибецу	JP	Noboribetsu
+319463	Нивель	BE	Nivelles
+166183	Набари	JP	Nabari
+944044	Натчез	US	Natchez
+989960	Норт-Платт	US	North Platte
+165773	Невель	RU	Nevel
+157190	Нова-Суль	PL	Nowa Sól
+983606	Норко	US	Norco
+201230	Несвиж	BY	Niasviž
+430864	Нимбурк	CZ	Nymburk
+19588497	Новая столица	EG	The New Capital
+861246	Нагаокакё	JP	Nagaokakyō-shi
+1949850	Налгонда	IN	Nalgonda
+147758	Новгород-Северский	UA	Novhorod-Siverskyi
+983459	Нилополис	BR	Nilópolis
+844052	Накацугава	JP	Nakatsugawa
+591823	Наход	CZ	Náchod
+824111	Ньюпорт	US	Newport	Орегон
+270754	Наг-Хаммади	EG	Nag Hammadi
+820725	Наёро	JP	Nayoro
+1002490	Нью-Берн	US	New Bern
+619443	Нанди	FJ	Nadi
+79870	Нортпорт	US	Northport
+1144835	Нью-Касл	US	New Castle	Пенсильвания
+1657507	Ньютон	US	Newton	Айова
+1010236	Норристаун	US	Norristown
+31503	Нойштадт-ан-дер-Айш	DE	Neustadt an der Aisch
+14810	Неттеталь	DE	Nettetal
+54134	Ньюберипорт	US	Newburyport
+642018	Натори	JP	Natori
+3588743	Норртелье	SE	Norrtälje
+502205	Немуро	JP	Nemuro
+990080	Накала	MZ	Nacala
+991355	Нью-Айбирия	US	New Iberia
+1012424	Накхонситхаммарат	TH	Nakhon Si Thammarat
+513980	Никсар	TR	Niksar
+388091	Норуолк	US	Norwalk	Огайо
+2629444	Насимшахр	IR	Nasimshahr
+12472	Нидеркассель	DE	Niederkassel
+1762809	Ньюпорт	US	Newport	Кентукки
+738356	Ньютаун	US	Newtown	Коннектикут
+503208	Нойзес	DE	Neusäß
+175552	Нюрба	RU	Nyurba
+1711521	Наска	PE	Nazca
+42088	Нонсан	KR	Nonsan
+861221	Накацу	JP	Nakatsu
+999070	Нконгсамба	CM	Nkongsamba
+26489	Норт-Ричленд-Хилс	US	North Richland Hills
+165844	Невьянск	RU	Nevyansk
+695892	Нанао	JP	Nanao
+654299	Несшё	SE	Nässjö
+819587	Носиро	JP	Noshiro
+68593	Наихати	IN	Naihati
+2341892	Нарнаул	IN	Narnaul
+216038	Нейс	IE	Naas
+655874	Ньюбери	GB	Newbury
+996544	Нортфилд	US	Northfield	Миннесота
+1006330	Набадвип	IN	Nabadwip
+385026	Нинове	BE	Ninove
+861621	Нанкоку	JP	Nankoku
+32074	Нойштадт-Кобург	DE	Neustadt bei Coburg
+165160	Ниски	DE	Niesky
+2918718	Наалин		Ni'lin
+666317	Нумата	JP	Numata
+1340579	Нувара-Элия	LK	Nuwara Eliya
+162771	Нойкирхен-Флуйн	DE	Neukirchen-Vluyn
+606186	Норт-Лодердейл	US	North Lauderdale
+1025462	Непалгандж	NP	Nepalgunj
+1800687	Носа-Сеньора-ду-Сокорру	BR	Nossa Senhora do Socorro
+1378018	Норт-Тонавонда	US	North Tonawanda
+1000241	Нью-Филаделфия	US	New Philadelphia
+646805	Нанто	JP	Nanto
+861296	Ногата	JP	Nōgata-shi
+985283	Нью-Касл	US	New Castle	Индиана
+11938328	Нагаон	IN	Nagaon
+253760	Нойзидль-ам-Зе	AT	Neusiedl am See
+165682	Нарткала	RU	Nartkala
+26344	Нагольд	DE	Nagold
+569625	Нидда	DE	Nidda
+930396	Нагакуте	JP	Nagakute
+1012434	Накхонсаван	TH	Nakhon Sawan
+738338	Нюнесхамн	SE	Nynäshamn
+163907	Назарово	RU	Nazarovo
+988752	Николасвилл	US	Nicholasville
+681198	Нсукка	NG	Nsukka
+860669	Нитинан	JP	Nichinan
+623310	Ньивпорт	BE	Nieuwpoort
+985462	Никея	GR	Nikaia
+838652	Накано	JP	Nakano
+1018262	Норт-Риджвилл	US	North Ridgeville
+175601	Няндома	RU	Nyandoma
+246264	Нова-Руда	PL	Nowa Ruda
+49185	Норт-Адамс	US	North Adams
+837960	Нэводари	RO	Năvodari
+509783	Нойенбург-на-Рейне	DE	Neuenburg am Rhein
+290326	Нирасаки	JP	Nirasaki
+755393	Нью-Касл	US	New Castle	Делавэр
+685491	Нихоммацу	JP	Nihonmatsu
+868642	Ньюкасл-андер-Лайм	GB	Newcastle-under-Lyme
+633647	Нака	JP	Naka	Ибараки
+320623	Неум	BA	Neum
+2570924	Назарабад	IR	Nazarabad
+10950	Нетфен	DE	Netphen
+667268	Невада-Сити	US	Nevada City
+912253	Норт-Бей	CA	North Bay
+367070	Нейтик	US	Natick
+2003342	Нит	GB	Neath
+375375	Нью-Смерна-Бич	US	New Smyrna Beach
+754951	Нью-Кейнан	US	New Canaan
+690039	Новы-Двур-Мазовецкий	PL	Nowy Dwór Mazowiecki
+965529	Навальмораль-де-ла-Мата	ES	Navalmoral de la Mata
+172448	Нерехта	RU	Nerekhta
+823513	Намэрикава	JP	Namerikawa
+52999	Ньюмаркет	CA	Newmarket
+156820	Надворная	UA	Nadvirna
+338720	Норт-Чикаго	US	North Chicago
+715171	Наньтоу	TW	Nantou City
+172366	Нелидово	RU	Nelidovo
+1003636	Ньютон	US	Newton	Канзас
+965956	Нансана	UG	Nansana
+846591	Нидлс	US	Needles
+695907	Нинохе	JP	Ninohe
+5671	Неман	RU	Neman
+683938	Нуэва-Лоха	EC	Nueva Loja
+1661181	Нокдим		Nokdim
+174155	Новокубанск	RU	Novokubansk
+943517	Ньюки	GB	Newquay
+833946	Нуэва-Херона	CU	Nueva Gerona
+488625	Нойтраублинг	DE	Neutraubling
+998615	Норт-Олмстед	US	North Olmsted
+1962087	Николас-Ромеро	MX	Nicolás Romero
+124669	Нетенз	IR	Natanz
+1664345	Нидем	US	Needham
+376987	Нове-Место-над-Вагом	SK	Nové Mesto nad Váhom
+1004057	Норт-Ройалтон	US	North Royalton
+986075	Нове-Место-на-Мораве	CZ	Nové Město na Moravě
+499861	Нойштадт	DE	Neustadt in Holstein	Шлезвиг-Гольштейн
+987154	Нью-Хоп	US	New Hope
+1354896	Ноноити	JP	Nonoichi
+2278195	Накитош	US	Natchitoches
+150039	Нёф-Бризах	FR	Neuf-Brisach
+265948	Нойнкирхен	AT	Neunkirchen
+42083	Наджу	KR	Naju
+1005623	Нью-Берлин	US	New Berlin
+173015	Нижняя Тура	RU	Nizhnyaya Tura
+1913915	Норт-Либерти	US	North Liberty
+1193156	Невский район	RU	Nevsky District
+1790206	Нова-Серрана	BR	Nova Serrana
+8751	Носсен	DE	Nossen
+397652	Нашице	HR	Našice
+873596	Ниими	JP	Niimi
+172608	Нефтекумск	RU	Neftekumsk
+847550	Никахо	JP	Nikaho
+175541	Нытва	RU	Nytva
+2183942	Нилюфер	TR	Nilüfer
+286025	Небраска-Сити	US	Nebraska City
+753957	Ногатак	US	Naugatuck
+58342	Нова-Градишка	HR	Nova Gradiška
+170421	Нантан	JP	Nantan
+249046	Неве-Дкалим		Neve Dekalim
+997335	Немиров	UA	Nemyriv
+1820789	Негеде	IR	Naqadeh
+850496	Нанъё	JP	Nanyo
+42087	Намвон	KR	Namwon
+658912	Номи	JP	Nomi
+752257	Нема	MR	Néma
+520338	Накхонпатхом	TH	Nakhon Pathom
+847601	Накама	JP	Nakama
+2723817	Норт-Хемпстед	US	North Hempstead
+503450	Найла	DE	Naila
+869020	Нисиваки	JP	Nishiwaki
+1986542	Нью-Брайтон	US	New Brighton
+581994	Науэн	DE	Nauen
+503145	Нойенштадт-ам-Кохер	DE	Neuenstadt am Kocher
+2915548	Неве-Даниэль		Neve Daniel
+21014	Нибюлль	DE	Niebüll
+664835	Нойбау	AT	Neubau
+8210	Нойштадт	DE	Neustadt in Sachsen	Саксония
+818800	Нор-сюр-Эрдр	FR	Nort-sur-Erdre
+1025851	Новояворовск	UA	Novoyavorivsk
+959584	Невада	US	Nevada	Миссури
+530191	Неа-Иония	GR	Nea Ionia
+871293	Невада	US	Nevada	Айова
+82927	Неккаргемюнд	DE	Neckargemünd
+748020	Нью-Хейвен	US	New Haven	Индиана
+570986	Нортбрук	US	Northbrook
+15281	Никольское	RU	Nikolskoye	Ленинградская область
+2353526	Новоазовск		Novoazovsk
+586285	Норт-Кантон	US	North Canton
+4313079	Нараянгандж-Садар	BD	Narayanganj Sadar Upazila
+847562	Насукарасуяма	JP	Nasukarasuyama
+1000065	Неошо	US	Neosho
+175371	Новоузенск	RU	Novouzensk
+1779875	Нью-Олбани	US	New Albany	Миссисипи
+269473	Нойёттинг	DE	Neuötting
+165790	Невельск	RU	Nevelsk
+540743	Ниддерау	DE	Nidderau
+2353077	Нанкана-Сахиб	PK	Nankana Sahib
+924239	Никса	US	Nixa
+986178	Нью-Порт-Ричи	US	New Port Richey
+546634	Неа-Змирни	GR	Nea Smyrni
+1099422	Невиль-ан-Феррен	FR	Neuville-en-Ferrain
+405317	Нова-Загора	BG	Nova Zagora
+740980	Норвуд	US	Norwood	Огайо
+2483789	Нарасараопет	IN	Narasaraopet
+601166	Найлс	US	Niles	Иллинойс
+262594	Нойштадт-на-Вальднабе	DE	Neustadt an der Waldnaab
+49940	Ньюарк-он-Трент	GB	Newark-on-Trent
+175380	Новоульяновск	RU	Novoulyanovsk
+548790	Найлс	US	Niles	Огайо
+530920	Норт-Хайлендс	US	North Highlands
+60005	Новый Оскол	RU	Novy Oskol
+259289	Нойнкирхен-ам-Бранд	DE	Neunkirchen am Brand
+572431	Нересхайм	DE	Neresheim
+1641049	Ноу Баррис	ES	Nou Barris
+572280	Нойенхаус	DE	Neuenhaus
+271094	Нэйху	TW	Neihu District
+200105	Нидегген	DE	Nideggen
+929689	Нгози	BI	Ngozi
+164954	Неготино	MK	Negotino
+163845	Навашино	RU	Navashino
+130153	Нифай	US	Nephi
+1007647	Найваша	KE	Naivasha
+622562	Ной-Анспах	DE	Neu-Anspach
+175141	Новомичуринск	RU	Novomichurinsk
+1570604	Нина	US	Neenah
+2920311	Нордия		Nordia
+874691	Нандзё	JP	Nanjō-shi
+877184	Намегата	JP	Namegata
+2009813	Нортуич	GB	Northwich
+2415892	Норвуд	US	Norwood	Массачусетс
+132409	Налут	LY	Nalut
+15287	Новая Ладога	RU	Novaya Ladoga
+556471	Неа-Льосия	GR	Ilion
+251137	Найсне	ZA	Knysna
+1380484	Норуич	US	Norwich	Нью-Йорк
+2690579	Норт-Мертл-Бич	US	North Myrtle Beach
+835848	Науйойи-Акмяне	LT	Naujoji Akmenė
+522691	Нойнбург-форм-Вальд	DE	Neunburg vorm Wald
+173883	Новоалександровск	RU	Novoalexandrovsk
+2776849	Наале		Na'ale
+79414	Ньюпорт	US	Newport	Арканзас
+163986	Нариманов	RU	Narimanov
+681803	Ньепп	FR	Nieppe
+918947	Ньютаунабби	GB	Newtownabbey
+42194	Новый Афон	GE	Akhali Atoni
+2614192	Нехалим		Nehalim
+2110515	Наукальпан	MX	Naucalpan de Juárez
+998813	Нарок	KE	Narok
+2698647	Норт-Огаста	US	North Augusta
+2610042	Ньюберри	US	Newberry	Южная Каролина
+754769	Норт-Хейвен	US	North Haven
+985594	Ньюпорт	GB	Newport	Уайт
+2836799	Ньюмен	US	Newman
+567755	Науса	GR	Naoussa
+156809	Новый Роздол	UA	Novyi Rozdil
+376473	Новогродовка		Novohrodivka
+1992792	Норт-Манкейто	US	North Mankato
+1001522	Навохоа	MX	Navojoa
+1001626	Норт-Ванкувер	CA	North Vancouver
+848988	Нордвейкерхаут	NL	Noordwijkerhout
+249935	Нова Дубница	SK	Nová Dubnica
+2003745	Наушера	PK	Nowshera
+5535	Нойенраде	DE	Neuenrade
+753915	Ньюингтон	US	Newington
+847557	Нагаи	JP	Nagai
+522912	Нола	CF	Nola
+172625	Нея	RU	Neya
+1913823	Норт-Бранч	US	North Branch
+656988	Нурмес	FI	Nurmes
+175191	Новопавловск	RU	Novopavlovsk
+173047	Никольск	RU	Nikolsk	Вологодская область
+2326755	Нейвели	IN	Neyveli
+986176	Ноксвилл	US	Knoxville	Айова
+977989	Нью-Милфорд	US	New Milford
+985458	Нивала	FI	Nivala
+986312	Наполеон	US	Napoleon
+2087729	Нирмал	IN	Nirmal
+301889	Норт-Бенд	US	North Bend	штат Вашингтон
+1186623	Нью-Кенсингтон	US	New Kensington
+34372	Ноемберян	AM	Noyemberyan
+82520	Нойффен	DE	Neuffen
+830394	Надькёрёш	HU	Nagykőrös
+591863	Новоукраинка	UA	Novoukrainka
+59246	Нязепетровск	RU	Nyazepetrovsk
+754415	Нью-Карролтон	US	New Carrollton
+173008	Нижняя Салда	RU	Nizhnyaya Salda
+282266	Норт-Форт-Майерс	US	North Fort Myers
+2890467	Нофит		Nofit
+847606	Нагеркойл	IN	Nagercoil
+26707	Наусори	FJ	Nausori
+528679	Ньянза	RW	Nyanza
+1026138	Нонгкхай	TH	Nong Khai
+2777446	Нили		Nili
+578778	Нортлейк	US	Northlake
+172575	Нефтегорск	RU	Neftegorsk	Самарская область
+1026840	Наан		Na'an
+889563	Новый Буг	UA	Novyi Buh
+3053698	Нью-Сити	US	New City
+988576	Накло-над-Нотецён	PL	Nakło nad Notecią
+997478	Новомиргород	UA	Novomyrhorod
+11052	Нюмбрехт	DE	Nümbrecht
+1154588	Нисикё	JP	Nishikyō Ward
+1188068	Нантикок	US	Nanticoke
+175258	Новосиль	RU	Novosil
+149193	Новоднестровск	UA	Novodnistrovsk
+1382713	Ньюмаркет	GB	Newmarket
+172685	Нижние Серги	RU	Nizhniye Sergi
+69372	Нойхаузен-ам-Райнфалль	CH	Neuhausen am Rheinfall
+176229	Нове-Място-Любавске	PL	Nowe Miasto Lubawskie
+1932960	Норт-Сент-Пол	US	North St. Paul
+717774	Намыслув	PL	Namysłów
+173064	Никольск	RU	Nikolsk	Пензенская область
+534634	Наббург	DE	Nabburg
+4312929	Наогаон-Садар	BD	Naogaon Sadar Upazila
+2442951	Найлс	US	Niles	Мичиган
+4313456	Нарсингди-Садар	BD	Narsingdi Sadar Upazila
+741239	Нови-Мароф	HR	Novi Marof
+607203	Новая Одесса	UA	Nova Odesa
+930238	Нюбру	SE	Nybro
+615136	Нидерленд	US	Nederland
+622391	Ниддаталь	DE	Niddatal
+175505	Нолинск	RU	Nolinsk
+1155226	Накагава	JP	Nakagawa-ku	Айти
+888715	Нейриз	IR	Neyriz
+989498	Неполомице	PL	Niepołomice
+1020112	Носовка	UA	Nosivka
+4311291	Навабгандж-Садар	BD	Chapai Nawabganj Sadar Upazila
+720381	Ноушехр	IR	Nowshahr
+2027967	Ньютон	US	Newton	Северная Каролина
+80759	Нойенбюрг	DE	Neuenbürg
+9787	Нют	NL	Nuth
+173925	Новоаннинский	RU	Novoanninsky
+482954	Норт-Логан	US	North Logan
+3204894	Ньюкасл	US	Newcastle	Оклахома
+1647456	Нор-Ачин	AM	Nor Hachn
+1758024	Нава	SY	Nawa
+1004573	Нурдагы	TR	Nurdağı
+847602	Нисиноомоте	JP	Nishinoomote
+172484	Нестеров	RU	Nesterov
+2581974	Норкросс	US	Norcross
+161129	Ноймаркт-Санкт-Файт	DE	Neumarkt-Sankt Veit
+173858	Новая Ляля	RU	Novaya Lyalya
+2000528	Норт-Берген	US	North Bergen
+669104	Норт-Бенд	US	North Bend	Орегон
+163954	Называевск	RU	Nazyvayevsk
+720388	Наин	IR	Nain
+71343	Нивийак	FR	Nivillac
+241761	Нихайм	DE	Nieheim
+1205359	Накахара	JP	Nakahara-ku
+700307	Нойленгбах	AT	Neulengbach
+552643	Нидер-Ольм	DE	Nieder-Olm
+602896	Норт-Бетесда	US	North Bethesda
+163864	Наволоки	RU	Navoloki
+781249	Нерпес	FI	Närpes
+175353	Новосокольники	RU	Novosokolniki
+4314189	Натор-Садар	BD	Natore Sadar Upazila
+650135	Нёфшато	BE	Neufchâteau
+641014	Наумбург	DE	Naumburg	Гессен
+44397	Нашар	MT	Naxxar
+1075455	Накагё	JP	Nakagyō Ward
+2372892	Нью-Олбани	US	New Albany	Огайо
+58475	Николаев	UA	Mykolaiv	Львовская область
+1947523	Наллыхан	TR	Nallıhan
+505196	Нойштадт-на-Орле	DE	Neustadt an der Orla
+194948	Нови-Град	BA	Novi Grad
+123160	Нанюки	KE	Nanyuki
+2890394	Нир-Галим		Nir Galim
+1018201	Нурек	TJ	Norak
+723372	Нарва-Йыэсуу	EE	Narva-Jõesuu
+660960	Норт-Атлборо	US	North Attleborough
+173026	Николаевск	RU	Nikolayevsk
+753219	Нове-Место	CZ	New Town
+1901204	Нью-Прейг	US	New Prague
+920381	Норталлертон	GB	Northallerton
+855122	Нандер	IN	Nanded
+2378447	Норт-Палм-Бич	US	North Palm Beach
+397639	Новска	HR	Novska
+755686	Ньирбатор	HU	Nyírbátor
+1868791	Нью-Хамптон	US	New Hampton
+3347736	Навабгандж	BD	Nawabganj Upazila
+1823206	Нор-Норк	AM	Nor Nork District
+503291	Нойденау	DE	Neudenau
+503414	Нёртен-Харденберг	DE	Nörten-Hardenberg
+983983	Ниско	PL	Nisko
+175407	Новохопёрск	RU	Novokhopyorsk
+149030	Новоселица	UA	Novoselytsia
+772576	Негрешти-Оаш	RO	Negrești-Oaș
+998468	Нельсонвилл	US	Nelsonville
+1203393	Ниси	JP	Nishi-ku	Канагава
+26715	Насину	FJ	Nasinu
+10771	Наунхоф	DE	Naunhof
+175209	Новоржев	RU	Novorzhev
+377650	Наместово	SK	Námestovo
+660484	Ньютон-Эббот	GB	Newton Abbot
+7023989	Ниаматпур	BD	Niamatpur Upazila	Наогаон
+521510	Нессельванг	DE	Nesselwang
+1089234	Ньютон	US	Newton	Нью-Джерси
+6963473	Нангалкот	BD	Nangalkot Upazila
+780521	Накамура	JP	Nakamura-ku
+2748751	Нетрокона-Садар	BD	Netrokona Sadar Upazila
+165153	Нойзальца-Шпремберг	DE	Neusalza-Spremberg
+584682	Нидерштотцинген	DE	Niederstotzingen
+959859	Накада	EG	Naqada
+268463	Нова-Баня	SK	Nová Baňa
+2977081	Наровал	PK	Narowal
+158216	Нассау	DE	Nassau
+2231962	Нью-Карлайл	US	New Carlisle
+651751	Нерпелт	BE	Neerpelt
+664599	Нюкарлебю	FI	Nykarleby
+5395	Новиград	HR	Novigrad
+12197874	Новый Борг-эль-Араб	EG	New Borg El Arab
+1750038	Нормандия	BR	Normandia
+546887	Нью-Балтимор	US	New Baltimore	Мичиган
+1905830	Найтдейл	US	Knightdale
+389942	Немшова	SK	Nemšová
+766168	Надьката	HU	Nagykáta
+1088679	Норт-Брансуик	US	North Brunswick
+531943	Нека	IR	Neka
+239597	Нератовице	CZ	Neratovice
+4325438	Новосибирская агломерация	RU	Novosibirsk metropolitan area
+989427	Новогард	PL	Nowogard
+371158	Нойхаус-ам-Реннвег	DE	Neuhaus am Rennweg
+2302167	Норт-Андовер	US	North Andover
+409102	Никопол	BG	Nikopol
+1000086	Нови-Бор	CZ	Nový Bor
+3345198	Нандайл	BD	Nandail Upazila
+1088133	Натли	US	Nutley
+993507	Нова-Маморе	BR	Nova Mamoré
+179297	Нехою	RO	Nehoiu
+527768	Нидзица	PL	Nidzica
+2666488	Норридж	US	Norridge
+502991	Нойштадт	DE	Neustadt	Гессен
+609414	Нурата	UZ	Nurata
+503330	Нандльштадт	DE	Nandlstadt
+550817	Нойенштайн	DE	Neuenstein
+3347789	Нандиграм	BD	Nandigram Upazila
+3708373	Нью-Уинсор	US	New Windsor
+2483862	Намчи	IN	Namchi
+2000741	Норт-Кингстаун	US	North Kingstown
+491658	Ниттендорф	DE	Nittendorf
+52893	Новы-Томысль	PL	Nowy Tomyśl
+1973855	Неккарштайнах	DE	Neckarsteinach
+1077003	Нантвич	GB	Nantwich
+4311499	Нагарпур	BD	Nagarpur Upazila
+1816652	Наяк	US	Nyack
+573031	Норторф	DE	Nortorf
+2198053	Нокс	US	Knox
+1206001	Накагава	JP	Nakagawa	Фукуока
+846242	Ньив-Леккерланд	NL	Nieuw-Lekkerland
+588544	Ньиверкерк-ан-ден-Эйссел	NL	Nieuwerkerk aan den IJssel
+3339269	Нгалиема	CD	Ngaliema
+2192709	Ньютаунардс	GB	Newtownards
+504051	Небра	DE	Nebra
+1132402	Ниси-ку	JP	Nishi-ku	Фукуока
+83679	Нора	SE	Nora
+738313	Ньив-Никкери	SR	Nieuw Nickerie
+1019675	Нове-Место-над-Метуйи	CZ	Nové Město nad Metují
+985695	Нисинари-ку	JP	Nishinari-ku
+1207921	Нака	JP	Naka-ku	Айти
+891949	Нурафшан	UZ	Nurafshon
+3530435	Нюборг	DK	Nyborg
+1632435	Наваконсехо	ES	Navaconcejo
+275123	Ниси-ку	JP	Nishi-ku	Осака
+376295	Нэкэмте	ET	Nekemte
+963427	Нью-Мадрид	US	New Madrid
+1154552	Ниши	JP	Nishi-ku
+2087800	Нефтечала	AZ	Neftçala
+3345163	Начоле	BD	Nachol Upazila
+651322	Нэсэуд	RO	Năsăud
+986435	Нюкёбинг	DK	Nykøbing Falster
+138474	Нови-Бечей	RS	Novi Bečej
+73729	Ниси	JP	Nishi-ku	Хиросима
+79494	Норт-Поул	US	North Pole
+932690	Недумангад	IN	Nedumangad
+407118	Нови-Пазар	BG	Novi Pazar
+575507	Нашвилл	US	Nashville	Иллинойс
+1154555	Нада	JP	Nada-ku
+1115202	Ндали	BJ	N’Dali
+985765	Нисиёдогава-ку	JP	Nishiyodogawa-ku
+2799572	Нарсингди	BD	Narsingdi
+1905340	Ньюпорт	US	Newport	Теннесси
+1002571	Никель	RU	Nikel
+541843	Нойбулах	DE	Neubulach
+540120	Нойштадт-Глеве	DE	Neustadt-Glewe
+3470764	Наварр	US	Navarre
+551940	Нинбург	DE	Nienburg	Саксония-Анхальт
+1913199	Нортвуд	US	Northwood
+978251	Навасота	US	Navasota
+630796	Нойенкирхен-Фёрден	DE	Neuenkirchen-Vörden
+636416	Насу	JP	Nasu
+4312648	Налитабари	BD	Nalitabari Upazila	Шерпур
+10600995	Ниноцминда	GE	Ninotsminda
+21010	Нордштранд	DE	Nordstrand
+396372	Нин	HR	Nin
+4865016	Никшич	ME	Nikšić Municipality	Республика Черногория
+999654	Норт-Батлфорд	CA	North Battleford
+550261	Нонвайлер	DE	Nonnweiler
+3345832	Нария	BD	Naria Upazila
+379516	Нарасапурам	IN	Narasapuram
+604251	Новы-Двур-Гданьский	PL	Nowy Dwór Gdański
+7009639	Нью-Карачи	PK	New Karachi Town
+1821574	Норт-Валли	US	North Valley
+535747	Наратхиват	TH	Narathiwat
+624847	Нойкирхен	DE	Neukirchen
+508313	Нэдлак	RO	Nădlac
+1203180	Ноги	JP	Nogi
+612713	Нделе	CF	N'Délé
+4312538	Накла	BD	Nakla Upazila
+1207973	Ниси-ку	JP	Nishi-ku	Айти
+164023	Нове	PL	Nowe
+646969	Ненцинг	AT	Nenzing
+2563464	Нарсипатнам	IN	Narsipatnam
+1014345	Нан	TH	Nan
+861618	Нанива-ку	JP	Naniwa-ku
+843006	Надькалло	HU	Nagykálló
+374704	Нинхаген	DE	Nienhagen
+1354276	Нанаэ	JP	Nanae
+643081	Нуэвитас	CU	Nuevitas
+2483960	Нонгпох	IN	Nongpoh
+2630701	Нанакули	US	Nānākuli
+260687	Ноймаркт-ам-Валлерзее	AT	Neumarkt am Wallersee
+1354853	Ниномия	JP	Ninomiya
+2229230	Норт-Окс	US	North Oaks
+1858936	Нуэво-Касас-Грандес	MX	Nuevo Casas Grandes
+706758	Наньцзы	TW	Nanzih District
+2364279	Некрасовка	RU	Nekrasovka District	Москва
+711716	Ниси-ку	JP	Nishi-ku	Ниигата
+3347829	Нагарканда	BD	Nagarkanda Upazila	Фаридпур
+2443490	Наранья	US	Naranja
+1027134	Ньюпорт	GB	Newport	Великобритания
+569538	Наньтунь	TW	Nantun District
+9049730	Нью-Хартфорд	US	New Hartford	Нью-Йорк
+1502377	Норманди-Парк	US	Normandy Park
+1021592	Неа-Филаделфия	GR	Nea Filadelfeia
+927527	Нагуанагуа	VE	Naguanagua
+4312927	Наогаон	BD	Naogaon
+570414	Ниденштайн	DE	Niedenstein
+295367	Надьятад	HU	Nagyatád
+1017251	Нова-Пака	CZ	Nová Paka
+899448	Негрешти	RO	Negrești
+1932484	Наррагансетт	US	Narragansett
+2364381	Ново-Переделкино	RU	Novo-Peredelkino District
+2666482	Норт-Риверсайд	US	North Riverside
+1075863	Нака	JP	Naka-ku	Сидзуока
+63436	Нака	JP	Naka-ku	Хиросима
+2228375	Ниссуа	US	Nisswa
+24231	Наксков	DK	Nakskov
+1018857	Нови-Биджов	CZ	Nový Bydžov
+980084	Нэрн	GB	Nairn
+979741	Ньютон	US	Newton	Техас
+1343021	Наура	AU	Nowra
+955736	Наровля	BY	Naroŭlia
+777162	Накхонпханом	TH	Nakhon Phanom
+2050326	Нортридж	US	Northridge
+182623	Нью-Рокфорд	US	New Rockford
+432397	Нарсак	GL	Narsaq
+2734090	Нузвид	IN	Nuzvid
+680403	Нирштайн	DE	Nierstein
+1014178	Нортфилд	US	Northfield	Иллинойс
+1078801	Нагата	JP	Nagata-ku
+967920	Наканодзё	JP	Nakanojō
+4623904	Нджомбе	TZ	Njombe
+1343166	Намбор	AU	Nambour
+750000	Ньютон-Ле-Виллоус	GB	Newton-le-Willows
+573788	Ньюхейвен	GB	Newhaven
+1517585	Нью-Плимут	US	New Plymouth
+505015	Нордхальбен	DE	Nordhalben
+63233	Насер	EG	Nasser
+1203765	Нюдзэн	JP	Nyūzen-machi
+286753	Ньюпорт	US	Newport	Нью-Гэмпшир
+4322522	Нью-Йорк	UA	Niu-York
+514324	Накасибецу	JP	Nakashibetsu
+1206409	Намбу	JP	Nanbu	Аомори
+266932	Нойхаузен-Нимфенбург	DE	Neuhausen-Nymphenburg
+1003112	Немодлин	PL	Niemodlin
+287722	Нчеленге	ZM	Nchelenge
+31598	Нойштадт-на-Кульме	DE	Neustadt am Kulm
+1963039	Нагатино-Садовники	RU	Nagatino-Sadovniki District
+3268640	Нануэт	US	Nanuet
+51049	Ногалес	CL	Nogales
+1470791	Натсфорд	GB	Knutsford
+1018392	Нахабино	RU	Nakhabino
+26328	Найтсбридж	GB	Knightsbridge
+599186	Нашвилл	US	Nashville	Северная Каролина
+1027131	Нормантон	GB	Normanton
+1946089	Нова-Сажина	PL	Nowa Sarzyna
+852116	Нака-ку	JP	Naka-ku
+610917	Нова-Демба	PL	Nowa Dęba
+1983435	Ньюарк	US	Newark	Нью-Йорк
+1857774	Нельсон	GB	Nelson
+3345339	Никли	BD	Nikli Upazila
+2233964	Навалгарх	IN	Nawalgarh
+2292363	Неа-Макри	GR	Nea Makri
+1963453	Нагатинский Затон	RU	Nagatinsky Zaton District
+686368	Нойхофен-на-Кремсе	AT	Neuhofen an der Krems
+1633145	Неаполис	GR	Neapoli
+1553458	Нур	IR	Nur
+218714	Нтум	GA	Ntoum
+994406	Нортон	ZW	Norton
+1204459	Нагаидзуми	JP	Nagaizumi
+1019083	Напаедла	CZ	Napajedla
+1898680	Норт-Бранфорд	US	North Branford
+954178	Новолукомль	BY	Novalukomĺ
+282460	Надьмарош	HU	Nagymaros
+535902	Нерсборо	GB	Knaresborough
+1020231	Ньюпорт-Пагнелл	GB	Newport Pagnell
+4321798	Ноакхали	BD	Maijdee
+327168	Норф-Уолшэм	GB	North Walsham
+1206796	Нисихара	JP	Nishihara	Окинава
+3460922	Норт-Бабилон	US	North Babylon
+2089107	Ниспорены	MD	Nisporeni
+2136710	Норт-Уэки-Уочи	US	North Weeki Wachee
+431111	Нейдек	CZ	Nejdek
+933345	Ньиртелек	HU	Nyírtelek
+1355522	Наганума	JP	Naganuma
+2574176	Ноокат	KG	Nookat
+1025123	Ниноцминдский муниципалитет	GE	Ninotsminda Municipality
+933442	Надьхалас	HU	Nagyhalász
+710222	Наньцюй	TW	South District
+854949	Ньергешуйфалу	HU	Nyergesújfalu
+530644	Наксос	GR	Naxos
+2448225	Нью-Мартинсвилл	US	New Martinsville
+1689422	Неа-Муданья	GR	Nea Moudania
+625888	Нидераула	DE	Niederaula
+1346730	Натикацуура	JP	Nachikatsuura
+2549731	Немин	IR	Namin
+2370737	Напили-Хоноковаи	US	Napili-Honokowai
+669171	Ньютаун	GB	Newtown
+923811	Нью-Амстердам	GY	New Amsterdam
+2415962	Николаевка		Mykolaivka
+3131938	Ньюкасл	US	New Castle	Нью-Йорк
+1207017	Нонгбуалампху	TH	Nong Bua Lam Phu
+2304578	Ньюмаркет	US	Newmarket
+683858	Нагаё	JP	Nagayo
+933389	Надудвар	HU	Nádudvar
+44603	Накагава	JP	Nakagawa	Тотиги
+1362344	Нохедзи	JP	Noheji
+1346985	Намегава	JP	Namegawa
+3451856	Нью-Гайд-Парк	US	New Hyde Park
+572595	Нойгерсдорф	DE	Neugersdorf
+3339489	Ниани	GN	Niani village
+999572	Нуэва-Эльвесия	UY	Nueva Helvecia
+615661	Наволато	MX	Navolato
+911567	Ньекладхаза	HU	Nyékládháza
+1017227	Ниржани	CZ	Nýřany
+932823	Надьечед	HU	Nagyecsed
+644301	Нойдёрфль	AT	Neudörfl
+1963134	Нагорный район	RU	Nagorny District
+1285601	Новый Загреб-Запад	HR	Novi Zagreb – zapad
+925760	Нестон	GB	Neston
+1012054	Норт-Бервик	GB	North Berwick
+67898	Нюренсдорф	CH	Nürensdorf
+2421958	Нассо-Виллидж-Ратлифф	US	Nassau Village-Ratliff
+2014880	Нуэва-Росита	MX	Nueva Rosita
+2569086	Нью-Милс	GB	New Mills
+1355583	Ниикаппу	JP	Niikappu
+1355427	Нампоро	JP	Nanporo
+1349436	Наканото	JP	Nakanoto
+2418603	Неа Иοниа	GR	Nea Ionia
+1018460	Нёдинге-Нол	SE	Nödinge-Nol
+1898761	Нейплс-Мэйнор	US	Naples Manor
+1898776	Нейплс-Парк	US	Naples Park
+1285623	Новый Загреб-восток	HR	Novi Zagreb – istok
+1025415	Нарман	TR	Narman
+1235919	Нью-Милтон	GB	New Milton
+18405618	Наурызбайский район	KZ	Nauryzbay district
+1015273	Нове-Страшеци	CZ	Nové Strašecí
+762619	Ньив-Амстердам	SR	Nieuw Amsterdam
+2211711	Найтро	US	Nitro
+509011	Нурхак	TR	Nurhak district
+1019481	Нюкёбинг-Морс	DK	Nykøbing Mors
+766027	Нисиго	JP	Nishigō-mura
+711756	Нисикан-ку	JP	Nishikan-ku
+2641218	Нептьюн Тауншип	US	Neptune Township
+201342	Ниамтугу	TG	Niamtougou
+653686	Норф-Петертон	GB	North Petherton
+4322958	Ново-Савиновский район	RU	Novo-Savinovsky City District
+2917479	Нью-Сквер	US	New Square
+1349388	Ното	JP	Noto
+2087583	Нандурбар	IN	Nandurbar
+2429202	Нехбендан	IR	Nehbandan
+2302285	Ньюбери	US	Newbury
+2422655	Никшехр	IR	Nik Shahr
+1203349	Носе	JP	Nose
+1022517	Нчеу	MW	Ntcheu
+2626741	Нижнегорский		Nyzhnohirskyi
+1235872	Нортхэм	GB	Northam
+2356928	Ньямата	RW	Nyamata
+1579038	Насельск	PL	Nasielsk
+705809	Ноглики	RU	Nogliki
+386091	Новач	RO	Novaci
+2008435	Нижегородский район	RU	Nizhegorodsky District	Москва
+746071	Нотр-Дам	US	Notre Dame
+1615832	Нижний Бестях	RU	Nizhny Bestyakh
+2003465	Новая Усмань	RU	Novaya Usman
+2632780	Нахль-э-Таки	IR	Nakhl Taqi
+1347669	Накадомари	JP	Nakadomari
+2090609	Нортвуд	GB	Northwood
+956620	Неа-Эритрея	GR	Nea Erythraia
+83399	Нортхолт	GB	Northolt
+2670226	Нови-Искыр	BG	Novi Iskar
+942474	Нейлси	GB	Nailsea
+969144	Накфа	ER	Nakfa
+1024230	Навля	RU	Navlya
+4325077	Новопсков	UA	Aidar
+2025001	Наурская	RU	Naurskaya
+1346846	Нагава	JP	Nagawa
+4319378	Нижняя Пойма	RU	Nizhnyaya Poyma
+1355445	Наиэ	JP	Naie
+2670399	Неркин Геташен	AM	Nerkin Getashen
+181071	Нью-Ромни	GB	New Romney
+1764166	Нушабад	IR	Nushabad
+1777543	Ноттингли	GB	Knottingley
+1025393	Неиафу	TO	Neiafu
+4318671	Нижегородский район	RU	Nizhegorodsky City District, Nizhny Novgorod	Нижегородская область
+1756903	Нирско	CZ	Nýrsko
+1350888	Нагасима	JP	Nagashima
+1205406	Накагусуку	JP	Nakagusuku
+1234747	Нейлсворф	GB	Nailsworth
+1528182	Норатус	AM	Noratus
+1344396	Накаи	JP	Nakai
+1203545	Нагара	JP	Nagara
+579696	Нью-Хартфорд	US	New Hartford	Коннектикут
+270581	Нуэва-Пас	CU	Nueva Paz
+1347364	Накаяма	JP	Nakayama
+1016827	Ньянголоко	BF	Niangoloko
+1665019	Неон-Психикон	GR	Neo Psychiko
+141595	Николе	CA	Nicolet
+1612100	Норф-Хайкхэм	GB	North Hykeham
+964656	Нуэво-Сан-Хуан-Парангарикутиро	MX	Nuevo San Juan Parangaricutiro
+713755	Нэйпу	TW	Neipu Township
+3342356	Ньярдвик	IS	Njarðvík
+708201	Няосун	TW	Niaosong District
+1822958	Норк-Мараш	AM	Nork-Marash District
+6981573	Нава	MX	Nava
+1965843	Насир	SS	Nasir
+1027893	Надвоицы	RU	Nadvoitsy
+7005421	Нью-Балтимор	US	New Baltimore	Виргиния
+1023691	Набха	IN	Nabha
+2249856	Нью-Тихри	IN	New Tehri
+908337	Нью-Триер	US	New Trier Township
+1345299	Нагаторо	JP	Nagatoro
+4323002	Новоайдар	UA	Novoaidar
+3825900	Норт-Беллмор	US	North Bellmore
+12199525	Новый Бени-Суэйф	EG	New Beni Suef City
+2390466	Намцы	RU	Namtsy
+1156169	Намбу	JP	Nanbu	Тоттори
+1969147	Нэфасит	ER	Nefasit
+3309417	Наута	PE	Nauta
+3428280	Нандигама	IN	Nandigama
+1992503	Новые Санжары	UA	Novi Sanzhary
+367273	Нова-Варош	RS	Nova Varoš
+1370650	Нката-Бей	MW	Nkhata Bay
+2448280	Ногалес	MX	Nogales
+1156411	Нагасу	JP	Nagasu
+1726990	Новомихайловский	RU	Novomikhaylovsky
+4321992	Новая Водолага	UA	Nova Vodolaha
+784402	Нисиайдзу	JP	Nishiaizu
+1023521	Нуэва-Пальмира	UY	Nueva Palmira
+1894350	Нортгемптон	US	Northampton Township
+6963320	Нандикоткур	IN	Nandi Kotkur
+1156096	Наги	JP	Nagi
+1116293	Новый Городок	RU	Novy Gorodok
+769926	Ньюэнт	GB	Newent
+3916335	Нилпхамари	BD	Nilphamari
+2417215	Нью Ипсуич	US	New Ipswich
+1822974	Нубарашенский район	AM	Nubarashen District
+1973774	Ньюкасл	GB	Newcastle
+1275237	Нижняя Дубрава	HR	Donja Dubrava
+1350193	Накатоса	JP	Nakatosa
+4903	Невская Дубровка	RU	Nevskaya Dubrovka
+385229	Норфолк-Каунти	CA	Norfolk County
+2029702	Нхлангано	SZ	Nhlangano
+2543489	Надзибабад	IN	Najibabad
+1184661	Накидзин	JP	Nakijin
+1992513	Немешаево	UA	Nemishaieve
+778474	Нурабад	UZ	Nurobod
+1400454	Нижний Одес	RU	Nižni Odes
+1205885	Накатане	JP	Nakatane
+4122089	Навкат	TJ	Navkat
+1156398	Нанкан	JP	Nankan
+3889296	Новоозёрное		Novoozerne
+64181	Наушахро-Ферозе	PK	Naushahro Feroze
+2637200	Нор-Харберд	AM	Nor Kharberd
+2010524	Нововоронцовка	UA	Novovorontsovka
+701665	Наньао	TW	Nan'ao Township
+477166	Новопокровская	RU	Novopokrovskaya
+3046636	Ньюингтон	GB	Newington
+746096	Норт-Шилдс	GB	North Shields
+4319319	Нижняя Крынка	UA	Nyzhnia Krynka
+2272672	Нигрита	GR	Nigrita
+595853	Накхоннайок	TH	Nakhon Nayok
+3429912	Нарасаннапета	IN	Narasannapeta
+1203949	Нисиидзу	JP	Nishiizu
+947496	Назия	RU	Naziya
+910276	Новый Уоян	RU	Novy Uoyan
+643028	Нахаса	CU	Najasa
+1939876	Нсандже	MW	Nsanje
+1350047	Неде	NL	Neede
+5602740	Нахль	EG	Nekhel
+478147	Нортам	AU	Northam
+6960867	Налеригу	GH	Nalerigu
+2010769	Новотроицкое	UA	Novotroitske	Херсонская область
+918461	Нкуренкуру	NA	Nkurenkuru
+6021485	Набарох	EG	Nabaruh
+2621665	Нимвар	IR	Nimvar
+1978438	Нестеровская	RU	Nesterovskaya
+2714946	Неа-Халкидон	GR	Nea Chalkidona
+3562393	Ньягатаре	RW	Nyagatare district
+934995	Нор Гехи	AM	Nor Geghi
+713592	Наньчжуан	TW	Nanzhuang Township
+1184741	Нисики	JP	Nishiki
+1205685	Нака	JP	Naka-chō	Токусима
+3870377	Некне	IR	Naqneh
+1531107	Нушиншехр	IR	Nushin
+1204802	Намбу	JP	Nanbu	Яманаси
+1203366	Наганохара	JP	Naganohara
+1969345	Нусле	CZ	Nusle
+7057754	Норткот	AU	Northcote
+909074	Новая Игирма	RU	Novaya Igirma
+2484258	Новоспасское	RU	Novospasskoye
+1156415	Нагоми	JP	Nagomi
+2658202	Недригайлов	UA	Nedryhailiv
+4315163	Началово	RU	Nachalovo
+751569	Нидеркорн	LU	Niederkorn
+3793513	Николо-Берёзовка	RU	Nikolo-Beryozovka
+7017236	Ньюбери-Парк	US	Newbury Park
+7018086	Ньюхолл	US	Newhall
+5692505	Наранхос	MX	Naranjos
+1733889	Неон-Карловаси	GR	Karlovasi
+2456204	Ножай-Юрт	RU	Nozhay-Yurt
+1205938	Нисивага	JP	Nishiwaga
+7055628	Норт-Хилс	US	North Hills
+3869927	Нагорск	RU	Nagorsk
+2512787	Новый Торъял	RU	Novy Toryal
+4323758	Новое Девяткино	RU	Novoye Devyatkino
+2476096	Нидж	AZ	Nij
+2705410	Норф-Беддесли	GB	North Baddesley
+4123759	Никольское	UA	Mykilske
+4323223	Новобелокатай	RU	Novobelokatay
+304182	Нгава	CN	Aba Town
+2370538	Нефтегорск	RU	Neftegorsk, Krasnodar Krai	Краснодарский край
+910948	Новый Ургал	RU	Novy Urgal
+2097392	Ньюбиггин-бай-ве-Си	GB	Newbiggin-by-the-Sea
+583647	Неа Агхиалοс	GR	Nea Anchialos
+6962086	Намсус	NO	Namsos
+984871	Новотитаровская	RU	Novotitarovskaya
+1109422	Нарендра-Нагар	IN	Narendra Nagar
+2602934	Нахера	ES	Comarca de Nájera
+369361	Нью-Кросс	GB	New Cross
+3892437	Новофёдоровка		Novofedorivka
+20695	Ньютаун	US	Newtown Township	Пенсильвания
+4324130	Новоильинский район	RU	Novoilinsky City District, Novokuznetsk
+2003648	Новоаганск	RU	Novoagansk
+4318803	Нижнее Казанище	RU	Nizhneye Kazanishche
+3896827	Новониколаевский	RU	Novonikolayevsky, Volgograd Oblast
+3879090	Новобурейский	RU	Novobureysky
+1227651	Нью-Олсфорд	GB	New Alresford
+2633372	Нештаруд	IR	Nashtarud
+1836328	Новая Адыгея	RU	Novaya Adygeya
+1993461	Нижний Ингаш	RU	Nizhny Ingash
+30507	Новоишимское	KZ	Novoishim
+4325394	Новосемейкино	RU	Novosemeykino
+1001478	Новониколаевка	UA	Novomykolaivka
+2420932	Нармашир	IR	Narmashir
+1982848	Нью-Норфолк	AU	New Norfolk
+1991209	Николаевка	RU	Nikolayevka	Еврейская автономная область
+747777	Нейлстон	GB	Neilston
+2591916	Нденде	GA	Ndendé
+13650253	Невер	RU	Never
+4319337	Нижняя Мактама	RU	Nizhnyaya Maktama
+3622630	Новая Маячка	UA	Nova Maiachka
+123329	Накосари-де-Гарсия	MX	Nacozari de García
+4326441	Новые Петровцы	UA	Novi Petrivtsi
+4312524	Накахука	MX	Nacajuca
+2421310	Негур	IR	Negur
+3509196	Нью-Бусса	NG	New Bussa
+708258	Нэймэнь	TW	Neimen District
+2980437	Новая Боровая	UA	Nova Borova
+3008526	Нопальтепек	MX	Nopaltepec
+3879104	Новый Рогачик	RU	Novy Rogachik
+10907104	Нанку	CN	Nankou Town, Meixian
+1612187	Нарборо	GB	Narborough
+3335224	Незлобная	RU	Nezlobnaya
+1750342	Ния	CN	Niya Town
+4317568	Нерубайское	UA	Nerubaiske
+3566413	Неа-Каликратия	GR	Nea Kallikratia
+3307235	Нуэва-Окотепеке	HN	Nueva Ocotepeque
+663344	Нижняя Апша	UA	Nizhnia Apsha
+1103884	Некрасовский	RU	Nekrasovsky
+3879094	Новоивановское	RU	Novoivanovskoye
+658899	Неа-Перамос	GR	Nea Peramos
+4313469	Нартан	RU	Nartan
+2793556	Нортон-Кейнс	GB	Norton Canes
+3879098	Новорайчихинск	RU	Novoraychikhinsk
+4322184	Новая Майна	RU	Novaya Mayna
+4323399	Нововятский район	RU	Novovyatsk
+10908489	Наньцзянь	CN	Nanjian Town
+977376	Некрасовское	RU	Nekrasovskoye
+4320368	Николаевка	RU	Nikolayevka	Ульяновская область
+384538	Нирдже	IR	Narjeh
+4322265	Новая Прага	UA	Nova Praha
+10906965	Наньсань	CN	Nansan Town
+961555	Нисихара	JP	Nishihara	Кумамото
+2006570	Норф-Уингфилд	GB	North Wingfield
+4326166	Новохопёрский	RU	Novokhopyorsky
+4319148	Нижний Куранах	RU	Nizhny Kuranakh
+4326685	Новый Кяхулай	RU	Novy Kyakhulay
+3337485	Ндиум	SN	Ndioum
+4322345	Новая Таволжанка	RU	Novaya Tavolzhanka
+48799	Новокручининский	RU	Novokruchininsky
+2980456	Новогуйвинское	UA	Novohuivynske
+389071	Норбери	GB	Norbury
+4324377	Новолакское	RU	Novolakskoye	Дагестан
+2607273	Нагхан	IR	Naghan
+1856446	Ньювенхаген	NL	Nieuwenhagen
+1021634	Неа-Пендели	GR	Nea Penteli
+4325415	Новосергиевка	RU	Novosergiyevka
+4506751	Нарынкол	KZ	Narynkol
+4324796	Новоорск	RU	Novoorsk
+7016928	Ньюберри	US	Newberry Township	Пенсильвания
+3195166	Новопавловка	KG	Novopavlovka
+4326340	Новые Бурасы	RU	Novye Burasy
+2614683	Несрабад	IR	Nasrabad
+7060549	Нортон	GB	Norton
+771298	Нгаруавахиа	NZ	Ngāruawāhia
+1963147	Нако	MX	Naco
+3242727	Норф-Уилд-Бассет	GB	North Weald Bassett
+4318760	Нижнедевицк	RU	Nizhnedevitsk
+1292268	Нижнесортымский	RU	Nizhnesortymsky
+4326987	Ногир	RU	Nogir
+3336254	Насьян	CI	Nassian
+2471874	Негорелое	BY	Nieharelaje
+4323738	Новое	UA	Nove, Kropyvnytskyi municipality
+4319418	Нижняя Тавда	RU	Nizhnyaya Tavda
+12736408	Наррабин	AU	Narrabeen
+708013	Наньчжоу	TW	Nanjhou Township
+4314081	Насыр-Кортский административный округ	RU	Nasyr-Kort
+4324612	Новомышастовская	RU	Novomyshastovskaya
+2926034	Ниво	DK	Nivå
+4312038	Надтеречное	RU	Lakha Nëvre
+4323926	Новоегорьевское	RU	Novoyegoryevskoye, Altai Krai
+4323287	Нововаршавка	RU	Novovarshavka
+12015671	Новокиевский Увал	RU	Novokiyevsky Uval
+3401149	Ньюбридж	GB	Newbridge
+708375	Наньхуа	TW	Nanhua District
+4326405	Новые Лапсары	RU	Novye Lapsary
+4313104	Нарвский округ	RU	Narvsky Municipal Okrug
+20924631	Нижний Саянтуй	RU	Nizhny Sayantuy
+55625154	Нгодон	TD	Ngondong
+2900431	Натухаевская	RU	Natukhaevskaya
+7008960	Нью-Инн	GB	New Inn
+11696172	Нуэво-Прогресо	MX	Nuevo Progreso	Тамаулипас
+708711	Наньси	TW	Nansi District
+4326801	Новый Сулак	RU	Novy Sulak
+4311463	Нагаево	RU	Nagayevo
+3555707	Неи-Эпивате	GR	Neoi Epivates
+4319000	Нижние Вязовые	RU	Nizhniye Vyazovye
+224764	Новогеоргиевск	UA	Novoheorhiivsk
+4324212	Новокаякент	RU	Novokayakent
+3875620	Ньюбёрн	GB	Newburn
+4325281	Новоселицкое	RU	Novoselitskoye
+7056168	Норф-Маймс	GB	North Mymms
+4323989	Новозавидовский	RU	Novozavidovsky
+4325992	Новотроицкое	UA	Novotroitske	Донецкая область
+4323322	Нововеличковская	RU	Novovelichkovskaya
+4326226	Новочернореченский	RU	Novochernorechensky
+7002958	Нейтрал-Бэй	AU	Neutral Bay
+21341188	Никольское	RU	Nikolskoye, Belgorodsky District, Belgorod Oblast	Белгородская область
+4325331	Новоселье	RU	Novoselye
+4321969	Новая Брянь	RU	Novaya Bryan
+4324499	Новоминская	RU	Novominskaya
+11040776	Нилка	CN	Nilka
+3906456	Новые Атаги	RU	Novye Atagi
+21340914	Никитовка	RU	Nikitovka
+4326247	Новошахтинский	RU	Novoshakhtinsky
+6960925	Налия	IN	Naliya
+6957039	Набур	AZ	Nabur
+4320972	Никольское	RU	Nikolskoye	Астраханская область
+2708002	Норф-Госфорт	GB	North Gosforth
+21852717	Новосадовый	RU	Novosadovy
+4325895	Новосёлово	RU	Novosyolovo
+7070448	Натхол	GB	Nuthall
+2584506	Норф-Хинкси	GB	North Hinksey
+521727	Новая Ляда	RU	Novaya Lyada
+2332337	Ноул	GB	Knowle
+4315856	Невская застава	RU	Nevskaya Zastava
+4322104	Новая Збурьевка	UA	Nova Zburivka
+4320335	Николаевка	UA	Mykolaivka
+3874775	Нерль	RU	Nerl
+2082941	Носалл	GB	Gnosall
+3879089	Новобирюсинский	RU	Novobiryusinsky
+16679252	Навабадский	TJ	Navobod, Rudaki District
+4326840	Новый Чиркей	RU	Novy Chirkey
+4723951	Новоголовка	AZ	Uzuntəpə
+16017069	Нагорный	RU	Nagorny, Biysk, Altai Krai
+4317064	Немчиновка	RU	Nemchinovka
+15262929	Нуэва-Вилья-де-Падилья	MX	Nueva Villa de Padilla
+7012304	Нью Уолтхэм	GB	New Waltham
+3500079	Нержедин	CZ	Neředín
+4322968	Ново-Талицы	RU	Novo-Talitsy
+2929357	Нанторп	GB	Nunthorpe
+13640111	Новобирилюссы	RU	Novobirilyussy
+7009913	Нью-Лондон	US	New London Township	Пенсильвания
+28519875	Налитабари	BD	Nalitabari	Маймансингх
+4323599	Новодевяткинское сельское поселение	RU	Novodevyatkinskoye rural settlement
+4319105	Нижний Дженгутай	RU	Nizhny Dzhengutay
+7022579	Нгорореро	RW	Ngororero
+4311810	Нагутское	RU	Nagutskoe
+18791821	Нежинка	RU	Nezhinka, Orenburg Oblast
+20258461	Нункини	MX	Nunkiní
+24728114	Новотырышкино	RU	Novotyryshkino
+19836082	Нестеровское сельское поселение	RU	Nesterovskoye rural settlement
+3415135	Наркетпалли	IN	Narketpalle
+4319356	Нижняя Омка	RU	Nizhnyaya Omka, Nizhneomsky Rural Okrug, Nizhneomsky District, Omsk Oblast
+4321053	Никольское городское поселение	RU	Nikolskoye urban settlement
+7047857	Нохур	TM	Nohur
+4326835	Новый Хушет	RU	Novy Khushet
+4318487	Нивский	RU	Nivsky
+15041225	Невиллс-Кросс	GB	Neville's Cross
+4325113	Новорождественская	RU	Novorozhdestvenskaya
+1982226	Невигес	DE	Neviges
+19794194	Норфвэй	GB	Northway
+7050597	Норден	GB	Norden
+4323451	Новогорный	RU	Novogornyy
+4323614	Новодеревянковская	RU	Novoderevyankovskaya
+2999039	Навуа	FJ	Navua
+13371702	Некрасовка	RU	Nekrasovka Khabarovsk Krai	Хабаровский край
+4319175	Нижний Нойбера	RU	Nizhny Noybera
+4321981	Новая Бухтарма	KZ	Janabuqtyrma
+31891668	Нандайме	NI	Nandaime
+4328049	Нурадилово	RU	Nuradilovo
+4324398	Новолеушковская	RU	Novoleushkovskaya
+55625127	Нгангара	TD	Ngangara
+4311859	Надежда	RU	Nadeschda
+31891675	Нагароте	NI	Nagarote
+19691635	Новоильинск	RU	Novoilyinsk
+3657243	Нерслинг	GB	Nursling
+18405821	Нижнеиволгинское сельское поселение	RU	Nizhneivolginskoye rural settlement
+20924648	Новолуговое	RU	Novolugovoye, Novosibirsk Oblast
+11129620	Нисаб	YE	Nisab
+985768	Норвуд	AU	Norwood
+12248521	Насиб	SY	Nasib
+20924627	Нижние Тальцы	RU	Nizhniye Taltsy
+4326760	Новый Редант	RU	Novy Redant
+4325523	Новосинеглазово	RU	Novosineglazovskiy
+18793289	Новое Шигалеево	RU	Yaña Şäğäli
+4318993	Нижние Ачалуки	RU	Nizhneye Achaluki
+4318399	Ниаматпур	BD	Niamatpur	Раджшахи
+31812672	Нуэва-Гинея	NI	Nueva Guinea
+4325973	Новотроицкая	RU	Novotroitskaya
+4318259	Нечаевка	RU	Nechayevka
+4323619	Новоджерелиевская	RU	Novodzherelievskaya
+5043042	Норт-Карлтон	AU	Carlton North
+4326264	Новощербиновская	RU	Novoscherbinovskaya
+4322786	Новинки	RU	Novinki, Novinsky selsoviet
+4323627	Новодмитриевская	RU	Novodmitrievskaya
+4326080	Новоукраинское	RU	Novoukrainskoye
+2946796	Новосиньково	RU	Novosinkovo
+7007563	Нью-Фарм	AU	New Farm
+6518937	Новосады	BY	Navasady
+4322902	Новогагатли	RU	Novogagatli
+4324451	Новомалороссийская	RU	Novomalorósiskaya
+4326673	Новый Костек	RU	Novy Kostek
+4323212	Новобейсугская	RU	Novobeysugskaya
+50938	Новый Свет	RU	Novy Svet
+4326548	Новый	RU	Novy
+4321459	Нины	RU	Niny
+4320315	Николаевка	RU	Nikolaevka	Ростовская область
+18793526	Новосмолинский	RU	Novosmolinskiy
+4323987	Новозаведенное	RU	Novozavedennoye
+24728932	Налобиха	RU	Nalobikha
+2839832	Новокорсунская	RU	Novokorsunskaya
+4323796	Новое Леушино	RU	Novoe Leushino
+4320730	Николо-Александровское	RU	Nikolo-Aleksandrovskoye
+7052996	Норманби	GB	Normanby
+4319447	Нижняя Шиловка	RU	Nizhnyaya Shilovka
+4324933	Новопетровское	RU	Novopetrovskoe
+24636444	Ножай-Юртовское сельское поселение	RU	rural commune of Nojaï-Iourt
+85835846	Надвоицкое городское поселение	RU	Nadvoitskoye urban settlement
+4321043	Никольское	RU	Nikolskoye	Костромская область
+4324379	Новолакское	RU	Novolakskoye	Дагестан
+49976012	Навенчаук	MX	Navenchauc
+50994	Новосветское сельское поселение	RU	Novosvetskoye rural settlement
+14485434	Новоладожское городское поселение	RU	Novoladozhskoye urban settlement
+4316284	Незамаевская	RU	Nezamayevskaya
+31891663	Никинохомо	NI	Niquinohomo
+19835892	Николаевское городское поселение	RU	Nikolaev urban settlement	Еврейская автономная область
+4323197	Новобатайск	RU	Novobataysk
+4319358	Нижняя Омра	RU	Nizhnyaya Omra
+6046933	Нуэво-Прогресо	MX	Nuevo Progreso	Кампече
+176591	Новомосковское сельское поселение	RU	Novomoskovskoye
+11885056	Нёдинге	SE	Nödinge
+2405688	Новое Ступино	RU	Novoye Stupino
+4320557	Николаевское городское поселение	RU	Nikolaev urban settlement	Ульяновская область
+4311698	Нагорьевское сельское поселение	RU	Nagorye rural settlement
+4325909	Новосёловский сельсовет	RU	Novosyolovsky Selsovet
+4312279	Назиевское городское поселение	RU	Naziyevskoye urban settlement
+23898025	Никольский сельсовет	RU	Nikolskoye rural settlement
+19837719	Новомакинский сельсовет	RU	Novomakinsky selsoviet
+12248676	Нааджан	SA	Najan
+142338622	Нуэва Вида	NI	Nueva Vida
+4319490	Низинское сельское поселение	RU	Nizinskoye rural settlement

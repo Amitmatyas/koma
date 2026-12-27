@@ -1,0 +1,287 @@
+1218	ירושלים		Jerusalem
+1218	ירושלים		Jerusalem		ירושלם
+1218	ירושלים		Jerusalem		י ם
+1953	ירוואן	AM	Yerevan
+34647	יוהנסבורג	ZA	Johannesburg
+34647	יוהנסבורג	ZA	Johannesburg		יוהאנסבורג
+16555	יוסטון	US	Houston
+38283	יוקוהמה	JP	Yokohama
+38283	יוקוהמה	JP	Yokohama		יוקוהאמה
+3808	יאונדה	CM	Yaoundé
+35484	אל-מדינה	SA	Medina		יתרב
+35484	אל-מדינה	SA	Medina		יתריב
+37995	יאנגון	MM	Yangon
+37995	יאנגון	MM	Yangon		ינגון
+25287	גטבורג	SE	Gothenburg		יטבורי
+887	יקטרינבורג	RU	Yekaterinburg
+3768	יאמוסוקרו	CI	Yamoussoukro
+43070	דונצק	UA	Donetsk		יוזובקה
+48256	דניפרו	UA	Dnipro		יקטרינוסלב
+48256	דניפרו	UA	Dnipro		יקטרינוסלאב
+6610	יקוטסק	RU	Yakutsk
+42462	יורק	GB	York
+37333	לובלין	PL	Lublin		ירושלים דפולין
+2423	ירוסלבל	RU	Yaroslavl
+5687	יריחו		Jericho
+5687	יריחו		Jericho		ירחו
+7568	יוגיאקרטה	ID	Yogyakarta
+3150	ינה	DE	Jena
+46852	יאשי	RO	Iași
+180294	יפו		Jaffa
+182394	יזד	IR	Yazd
+134620	ייבסקילה	FI	Jyväskylä
+134620	ייבסקילה	FI	Jyväskylä		יובסקילה
+134620	ייבסקילה	FI	Jyväskylä		יובסקולה
+128499	יאלטה		Yalta
+128499	יאלטה		Yalta		ילטה
+158292	קרופיבניצקי	UA	Kropyvnytskyi		ייליזבטגרד
+158292	קרופיבניצקי	UA	Kropyvnytskyi		יליזבתגרד
+158292	קרופיבניצקי	UA	Kropyvnytskyi		יליזבטגראד
+158292	קרופיבניצקי	UA	Kropyvnytskyi		ייליזבטגראד
+158292	קרופיבניצקי	UA	Kropyvnytskyi		יליזבטגרד
+211243	יינצ'וואן	CN	Yinchuan
+5449	יושקר-אולה	RU	Yoshkar-Ola
+186237	יואנסו	FI	Joensuu
+186237	יואנסו	FI	Joensuu		יואנסואו
+25415	ינשפינג	SE	Jönköping
+171224	יוג'ין	US	Eugene
+178382	יורמלה	LV	Jūrmala
+210493	ינטאי	CN	Yantai
+7859	יוז'נו-סחלינסק	RU	Yuzhno-Sakhalinsk
+128114	יונקרס	US	Yonkers
+179830	ילגבה	LV	Jelgava
+179830	ילגבה	LV	Jelgava		ילגאבה
+57906	יאנגג'ואו	CN	Yangzhou
+2061	ילונייף	CA	Yellowknife
+25748	יבלה	SE	Gävle
+33345	יבפטוריה		Yevpatoriya
+33345	יבפטוריה		Yevpatoriya		יוופטוריה
+33345	יבפטוריה		Yevpatoriya		יבפאטוריה
+167677	יבנה		Yavne
+71266	ייצ'אנג	CN	Yichang
+743218	יאנובה	LT	Jonava
+205942	ילובה	TR	Yalova
+79820	יומה	US	Yuma
+151958	יו'ה-יאנג	CN	Yueyang
+102728	איפר	BE	Ypres		ייפר
+183199	יואנינה	GR	Ioannina
+183199	יואנינה	GR	Ioannina		יאנינה
+200578	יוקוסוקה	JP	Yokosuka
+57866	ינצ'נג	CN	Yancheng
+205526	יאמאגטה	JP	Yamagata
+427265	ייבין	CN	Yibin
+75150	יינגקואו	CN	Yingkou
+207876	ימאגוצ'י	JP	Yamaguchi
+266014	יונגג'ואו	CN	Yongzhou
+210292	יוזגט	TR	Yozgat
+416669	יי-יאנג	CN	Yiyang
+59209	יאנגג'יאנג	CN	Yangjiang
+158006	יאבוז'נו	PL	Jaworzno
+515388	ין-אן	CN	Yan'an
+73073	יו'נצ'נג	CN	Yuncheng
+571918	יו'לין	CN	Yulin	גואנגשי
+167582	יקנעם עילית		Yokneam Illit
+2282208	יטא		Yatta
+183111	ייהלבה	CZ	Jihlava
+59233	יו'נפו	CN	Yunfu
+102346	יילץ	RU	Yelets
+18459	יונגין	KR	Yongin
+496496	יושי	CN	Yuxi
+363326	ייצ'ון	CN	Yichun	ג'יאנגשי
+383129	יאסוג'	IR	Yasuj
+488702	יוריקה	US	Eureka
+107106	יסטשמביה-זדרוי	PL	Jastrzębie-Zdrój
+515712	יו'לין	CN	Yulin	שאאנשי
+216820	ינגסטאון	US	Youngstown
+349976	ייצ'ון	CN	Yichun	חיילונגג'יאנג
+186569	ימבול	BG	Yambol
+147934	ילניה גורה	PL	Jelenia Góra
+2495519	יוטיקה	US	Utica
+135787	יסנטוקי	RU	Yessentuki
+427557	יא'אן	CN	Ya'an
+499203	יאקימה	US	Yakima
+493518	יורבה לינדה	US	Yorba Linda
+72907	יאנגצ'ו'אן	CN	Yangquan
+1948533	יהוד-מונוסון		Yehud-Monosson
+1686835	ינקייבו		Yenakiieve
+320964	יונגו	JP	Yonago
+135616	ייסק	RU	Yeysk
+191120	יקבפילס	LV	Jēkabpils
+363076	יינגטאן	CN	Yingtan
+169948	יובה סיטי	US	Yuba City
+1000887	יהוד		Yehud
+175459	ייבלאח	AZ	Yevlakh
+143334	ישים	RU	Ishim
+147607	יבלונץ נאד ניסואו	CZ	Jablonec nad Nisou
+466027	ינבוע	SA	Yanbu
+211059	ייהבי	EE	Jõhvi
+42125	יוסו	KR	Yeosu
+135572	יגורייבסק	RU	Yegoryevsk
+846402	יוניון סיטי, קליפורניה	US	Union City
+16045	ייליך	DE	Jülich
+1687708	ירוחם		Yeruham
+821105	יורק	US	York	פנסילבניה
+1679567	יאקובסטד	FI	Jakobstad
+588834	יוניון סיטי	US	Union City
+734479	יצושירו	JP	Yatsushiro
+390358	יגודינה	RS	Jagodina
+135686	יניסייסק	RU	Yeniseysk
+1828708	יעבד		Ya'bad
+135657	יליזובו	RU	Yelizovo
+496479	יוקוטה	JP	Yokote
+263107	יודנבורג	AT	Judenburg
+734378	יונזאווה	JP	Yonezawa
+868860	יובלדי	US	Uvalde
+198824	יורגה	RU	Yurga
+42124	יאנג'ו	KR	Yangju
+31084	יפר	DE	Jever
+661533	יאנגפו	CN	Yangpu District
+602903	יוריהונג'ו	JP	Yurihonjo
+118213	יאמטוקוריאמה	JP	Yamatokōriyama
+42123	יאנגסאן	KR	Yangsan
+199004	ירצבו	RU	Yartsevo
+598567	יוקייפה	US	Yucaipa
+117513	ייגבה	EE	Jõgeva
+721928	ירוסלב	PL	Jarosław
+731805	יאבור	PL	Jawor
+2468131	יפיע		Yafa an-Naseriyye
+2640151	ירכא		Yarka
+848983	יאסלו	PL	Jasło
+1199067	יונגצ'נג	CN	Yongcheng
+543800	יילירבי	FI	Ylöjärvi
+150346	ילוטורובסק	RU	Yalutorovsk
+135665	ימנזלינסק	RU	Yemanzhelinsk
+837105	יוקאיה	US	Ukiah
+42126	יאונגג'ו	KR	Yeongju
+4165497	ייסניצה	SI	Jesenice
+198826	יורייב-פולסקי	RU	Yuryev-Polsky
+21185	יירינג	DK	Hjørring
+1676894	יבנאל		Yavne'el
+959885	יוניברסיטי סיטי	US	University City
+135809	יפרמוב	RU	Yefremov
+486541	ייטרבוג	DE	Jüterbog
+840610	יאמאנאשי	JP	Yamanashi
+550110	יאוביל	GB	Yeovil
+997392	יבוריב	UA	Yavoriv
+135675	ימבה	RU	Yemva
+851668	יוקוהאשי	JP	Yukuhashi
+284317	ינתין	DE	Genthin
+986355	יאמביו	SS	Yambio
+954611	יסניק	CZ	Jeseník
+983832	יאזו סיטי	US	Yazoo City
+258429	יאיצה	BA	Jajce
+819678	יאנאי	JP	Yanai
+989288	ינקטון	US	Yankton
+1514808	יוניברסיטי פלייס	US	University Place
+259046	יליווארה	SE	Gällivare
+861214	יאמאגה	JP	Yamaga
+281371	יאסברן	HU	Jászberény
+2905774	יהודייה		Al-'Abbasiyya
+282948	יידו	CN	Yidu
+198977	יאראנסק	RU	Yaransk
+1988967	יורון	US	Huron
+52840	יארוצ'ין	PL	Jarocin
+586687	יגור		Yagur
+135754	ירשוב	RU	Yershov
+79257	יואיטאון	US	Hueytown
+941441	יאספר	US	Jasper
+2890238	יאנוח-ג'ת		Yanuh-Jat
+199016	יאסנוגורסק	RU	Yasnogorsk
+988940	יוסטיס	US	Eustis
+744491	יונגבי	SE	Ljungby
+8050256	יתמא		Yatma
+1025095	ייט	GB	Yate
+1020192	יוטאנך	ZA	Uitenhage
+2888655	יד בנימין		Yad Binyamin
+199022	יאסני	RU	Yasny
+198802	יוז'ה	RU	Yuzha
+256778	יוזפשטאדט	AT	Josefstadt
+2639602	יסוד המעלה		Yesud HaMa'ala
+998604	יוניברסיטי הייטס	US	University Heights
+6897577	יאסיד		Yasid
+835838	יורבורג	LT	Jurbarkas
+198990	ירובייה	RU	Yarovoye
+492297	יאמפול	UA	Yampil
+1018215	יפרן	LY	Yafran
+1187047	יוניונטאון	US	Uniontown
+847715	ינישוק	LT	Joniškis
+1089738	יוניון	US	Union	ניו ג'רזי
+249259	ינדז'יוב	PL	Jędrzejów
+2890709	יקנעם		Yokneam Moshava
+2305730	ירמות'	US	Yarmouth
+2360561	יאסנבו	RU	Yasenevo District
+999961	יארומייר	CZ	Jaroměř
+1688290	ייסיק	KZ	Esik
+57903	יוהאנגאורגנשטאדט	DE	Johanngeorgenstadt
+985534	יוזפוב	PL	Józefów
+668227	יינבאך	AT	Jenbach
+172251	יברוד	SY	Yabrud
+2113253	ינון		Yinon
+2569123	יוניון	US	Union	קנטקי
+1000900	יפעת		Yifat
+1810731	יוניון, קרוליינה הדרומית	US	Union
+1153939	יוניס	US	Eunice
+57908	יושטדט	DE	Jöhstadt
+540124	יולי	US	Yulee
+1639696	יורקטון	CA	Yorkton
+991840	יאנוב לובלסקי	PL	Janów Lubelski
+549427	יאנושהלמה	HU	Jánoshalma
+2920181	ירחיב		Yarhiv
+4166540	יאצור		Yasur
+963723	יואל	GB	Ewell
+1676876	יבלונובסקי	RU	Yablonovsky
+2889900	יובלים		Yuvalim
+597086	יאלובני	MD	Ialoveni
+940973	יאקו	BF	Yako
+2367611	יארוסלבסקי	RU	Yaroslavsky District
+600699	יוז'נו-קורילסק	RU	Yuzhno-Kurilsk
+2889514	יד רמב״ם		Yad Rambam
+240026	יאספאטי	HU	Jászapáti
+532346	יוגאוורה	JP	Yugawara
+149108	יבלונקובה	CZ	Jablunkov
+579332	יואינג	US	Ewing Township
+639066	ינדי	GH	Yendi
+1658420	ינגייר	UZ	Yangiyer
+514407	יורדאנוב	PL	Jordanów
+1027149	יבוזלי	TR	Yavuzeli
+2061386	יארה	CU	Yara
+994232	יאבלניצה	BA	Jablanica
+2323126	יורק	US	York	מיין
+2704875	יאקימנקה	RU	Yakimanka District
+1963417	יוז'נופורטובי ראיון	RU	Yuzhnoportovy District
+1018156	יאליסוס	GR	Ialysos
+1203731	יושינו	JP	Yoshino
+911550	יאנושומוריה	HU	Jánossomorja
+933597	יאסארוקסאלאש	HU	Jászárokszállás
+2638696	יגוארון	PY	Yaguarón
+1093421	יאסינה	UA	Yasinya
+2086137	יוטוקסיטייר	GB	Uttoxeter
+1156136	יאזו	JP	Yazu
+3477054	יולט	US	Hewlett
+1346952	יאוטסו	JP	Yaotsu
+1350724	יקושימה	JP	Yakushima
+349340	ירמסויה	CY	Germasogeia
+2189137	ירגעלם	ET	Irgalem
+1019810	ירימנטאו	KZ	Ereymentaw
+1102564	יאסלדאן	HU	Jászladány
+1184757	ימאטו	JP	Yamato
+2391335	יארמולינץ	UA	Yarmolyntsi
+1009558	יקימיבקה	UA	Yakymivka
+1380121	יאס	AU	Yass
+630429	יאבוקה	RS	Jabuka
+1016601	יריחו	US	Jericho
+3077771	יבלונה	PL	Jabłonna
+3179587	יקפה	LR	Yekepa
+927875	יאשקול	RU	Yashkul
+1702583	יוקלה	FI	Jokela
+3571354	יקאסה-מה	CI	Yakassé-Mé
+1798280	יוסלי	GB	Yiewsley
+8046742	יאגונה	AU	Yagoona
+8049542	יאראוויל	AU	Yarraville
+24012532	יקלה	ES	Yecla
+2618633	יידינג	GB	Yeading
+687805	יאנולי	GR	Giannouli
+2672122	יז'ובה	PL	Jeżowe
+2600425	ירגאצ'פה	ET	Irgachefe
+9291874	יורת'	GB	Heworth
+141823595	יורי אורדונייס	NI	Yuri Ordóñez

@@ -1,0 +1,2353 @@
+1899	كييف	UA	Kyiv
+4361	كوريتيبا	BR	Curitiba
+34600	كيوتو	JP	Kyoto
+34600	كيوتو	JP	Kyoto		كيوطو
+1748	كوبنهاغن	DK	Copenhagen
+5838	كابل	AF	Kabul
+5465	كيب تاون	ZA	Cape Town
+1865	كوالالمبور	MY	Kuala Lumpur
+3646	كراسنودار	RU	Krasnodar
+3838	كينشاسا	CD	Kinshasa
+8660	كراجي	PK	Karachi
+8660	كراجي	PK	Karachi		كراتشي
+1533	كاراكاس	VE	Caracas
+1880	كونسبسيون	CL	Concepción
+1348	كلكتا	IN	Kolkata
+1348	كلكتا	IN	Kolkata		كلكته
+1348	كلكتا	IN	Kolkata		كالكوتا
+3114	كانبرا	AU	Canberra
+3114	كانبرا	AU	Canberra		كانبيرا
+2316	كوروف	PL	Kurów
+3037	كتمندو	NP	Kathmandu
+3037	كتمندو	NP	Kathmandu		كاتماندو
+21197	كيشيناو	MD	Chișinău
+21197	كيشيناو	MD	Chișinău		كيشينيف
+21197	كيشيناو	MD	Chișinău		كيشينف
+16572	غوانزو	CN	Guangzhou		كانتون مدينه بالصين
+16572	غوانزو	CN	Guangzhou		كوانجو
+16572	غوانزو	CN	Guangzhou		كوانزو
+365	كولونيا	DE	Cologne
+365	كولونيا	DE	Cologne		كولن
+3894	كامبالا	UG	Kampala
+3894	كامبالا	UG	Kampala		كمبالا
+31487	كراكوف	PL	Kraków
+31487	كراكوف	PL	Kraków		كراكوفيا
+31487	كراكوف	PL	Kraków		كراكاو
+31487	كراكوف	PL	Kraków		كاراكاو
+2900	كيتو	EC	Quito
+35178	مدينة الكويت	KW	Kuwait City		كويت
+35178	مدينة الكويت	KW	Kuwait City		كويت العاصمه
+3859	كيغالي	RW	Kigali
+3859	كيغالي	RW	Kigali		كيجالي
+3733	كوناكري	GN	Conakry
+3733	كوناكري	GN	Conakry		كونكاري
+900	قازان	RU	Kazan		كازان
+16567	كولومبوس	US	Columbus	أوهايو
+1959	كونسكوولا	PL	Końskowola
+7903	الدار البيضاء	MA	Casablanca		كاسابلانكا
+34692	كينغستون	JM	Kingston
+10690	كارديف	GB	Cardiff
+10690	كارديف	GB	Cardiff		كرديف
+10690	كارديف	GB	Cardiff		كرديذ
+1829	كالينينغراد	RU	Kaliningrad
+588	كاتوفيتسه	PL	Katowice
+35381	كولمبو	LK	Colombo
+35381	كولمبو	LK	Colombo		كولومبو
+36312	كالغاري	CA	Calgary
+4115712	كاوناس	LT	Kaunas
+48320	كوبه	JP	Kobe
+48320	كوبه	JP	Kobe		كوبي
+48320	كوبه	JP	Kobe		كوبه هيوغو
+48320	كوبه	JP	Kobe		كوبي هيوغو
+350	كامبريدج	GB	Cambridge
+1707	كيل	DE	Kiel
+37320	كليفلاند	US	Cleveland	أوهايو
+37320	كليفلاند	US	Cleveland	أوهايو	كليفلاند اوهايو
+1903	قطانية	IT	Catania		كاتانيا
+1040	كارلسروه	DE	Karlsruhe
+79990	كرايستشرش	NZ	Christchurch
+79990	كرايستشرش	NZ	Christchurch		كرايستشيرش
+79990	كرايستشرش	NZ	Christchurch		كريس تشيرش
+79990	كرايستشرش	NZ	Christchurch		كريستشيرش
+79990	كرايستشرش	NZ	Christchurch		كريستتشيرش
+79990	كرايستشرش	NZ	Christchurch		كريست تشيرش
+182852	كونمينغ	CN	Kunming
+919	كراسنويارسك	RU	Krasnoyarsk
+51103	كالي	CO	Cali
+41819	كانساس سيتي	US	Kansas City
+41819	كانساس سيتي	US	Kansas City		كانسس سيتي
+41819	كانساس سيتي	US	Kansas City		كانزس سيتي مزوري
+66568	كانبور	IN	Kanpur
+38453	كولومبيا	US	Columbia	كارولاينا الجنوبية
+38453	كولومبيا	US	Columbia	كارولاينا الجنوبية	كولومبيا كارولاينا الجنوبيه
+776965	كلايبيدا	LT	Klaipėda
+657461	قرطاجنة	CO	Cartagena		كارتاهينا
+657461	قرطاجنة	CO	Cartagena		كارتاخينا
+39984	كان	FR	Cannes	بروفانس ألب كوت دازور
+100188	كلوج نابوكا	RO	Cluj-Napoca
+162279	كووبيو	FI	Kuopio
+2795	كيمنتس	DE	Chemnitz
+42168	كليرمون فيران	FR	Clermont-Ferrand
+205047	إقليم كردستان العراق	IQ	Kurdistan Region of Iraq		كردستان العراقيه
+3033	كوتنكة	DE	Göttingen
+3033	كوتنكة	DE	Göttingen		كوتنكن
+43595	كوتونو	BJ	Cotonou
+5582862	كوسكو	PE	Cusco
+40881	كارسون سيتي	US	Carson City
+40881	كارسون سيتي	US	Carson City		كارسن سيتي نيفادا
+40881	كارسون سيتي	US	Carson City		كارسن سيتي
+28249	كونكورد	US	Concord	نيوهامبشير
+28249	كونكورد	US	Concord	نيوهامبشير	كونكورد الامريكيه
+28249	كونكورد	US	Concord	نيوهامبشير	كونكورد نيوهامبشاير
+1800	كوتشي	IN	Kochi
+1800	كوتشي	IN	Kochi		كوشين
+164234	كاواساكي، كاناغاوا	JP	Kawasaki
+49258	كولورادو سبرينغز	US	Colorado Springs
+49258	كولورادو سبرينغز	US	Colorado Springs		كولورادو سبرينغس
+41699	كاستريس	LC	Castries
+2865	كاسل	DE	Kassel
+44401	كايين	FR	Cayenne
+1308	كومو	IT	Como
+36647	كورك	IE	Cork
+36647	كورك	IE	Cork		كورك سيتي
+1475	كيزون	PH	Quezon City
+62823	بارانكيا	CO	Barranquilla		كويلا
+8757	قرجيطة	ES	A Coruña		كرونيه
+41185	كان	FR	Caen	نرمندية
+8969	كانكون	MX	Cancún
+6454	كاليه	FR	Calais
+182059	كوماسي	GH	Kumasi
+41753	كلاغنفورت	AT	Klagenfurt am Wörthersee
+3159	كورسك	RU	Kursk
+3104	كوبلنز	DE	Koblenz
+3104	كوبلنز	DE	Koblenz		كوبلنتس
+79808	قسطنطة	RO	Constanța		كونستانتسا
+25262	كا ماو	VN	Cà Mau
+484706	كارقندا	KZ	Karaganda
+25409	كوشيتسه	SK	Košice
+6225	كوفنتري	GB	Coventry
+6231	كَرِمونة	IT	Cremona
+6231	كَرِمونة	IT	Cremona		كريمونا
+171632	ماراكايبو	VE	Maracaibo		كاس امريكا الجنوبيه 2007
+41474	كينغستاون	VC	Kingstown
+172415	كوتايسي	GE	Kutaisi
+2837	كالوغا	RU	Kaluga
+182984	كانو	NG	Kano
+36529	كرج	IR	Karaj
+13678	جِرْجَنْت	IT	Agrigento		كركنت
+131290	كنجه	AZ	Ganja
+157137	كريفي ريه	UA	Kryvyi Rih
+6066	كيميروفو	RU	Kemerovo
+116341	كورتشي	AL	Korçë
+116341	كورتشي	AL	Korçë		كورتشه
+3883	قطنصار	IT	Catanzaro		كتنزارو
+3883	قطنصار	IT	Catanzaro		كاتانزارو
+170521	كاشغر	CN	Kashgar
+5384	كيروف، كيروف أوبلاست	RU	Kirov
+2805	كريفلد	DE	Krefeld
+9885	كويمباتور	IN	Coimbatore
+188806	كيتاكيوشو	JP	Kitakyūshū
+188806	كيتاكيوشو	JP	Kitakyūshū		كيتاكيوشو فوكوكا
+158467	قاليور	IN	Gwalior		كواليا
+216075	كن تاه	VN	Cần Thơ
+216075	كن تاه	VN	Cần Thơ		كان ثو
+199909	كربلاء	IQ	Karbala
+199909	كربلاء	IQ	Karbala		كربلاء المقدسه
+160544	كاندية	GR	Heraklion
+49111	كامبريدج، ماساتشوستس	US	Cambridge
+2592	كوستروما	RU	Kostroma
+199889	كوماموتو	JP	Kumamoto
+168193	النجف	IQ	Najaf		كافي
+3214	كوتبوس	DE	Cottbus
+49242	كوربوس كريستي	US	Corpus Christi
+49242	كوربوس كريستي	US	Corpus Christi		كوربوس كريستي تكساس
+15674	كاغوشيما، كاغوشيما	JP	Kagoshima
+158292	كروبيفنيتسكي	UA	Kropyvnytskyi
+191130	كانازاوا، إيشيكاوا	JP	Kanazawa
+12172	كانتون مدينة بازل	CH	Canton of Basel-Stadt
+185458	كويتة	PK	Quetta
+185458	كويتة	PK	Quetta		كويتا
+28729	قاليقوط	IN	Kozhikode		كاليكوت
+168929	كامبو غراندي	BR	Campo Grande
+170762	كويابا	BR	Cuiabá
+180078	كرمانشاه	IR	Kermanshah
+168057	كرايوفا	RO	Craiova
+171617	كامبيناس	BR	Campinas
+35135	كاتالان	BR	Catalão
+29303	كانتربيري	GB	Canterbury
+29303	كانتربيري	GB	Canterbury		كنتربري
+29303	كانتربيري	GB	Canterbury		كانتربري
+29303	كانتربيري	GB	Canterbury		كنتيربيري
+29303	كانتربيري	GB	Canterbury		كنتربيري
+29303	كانتربيري	GB	Canterbury		كانتيربيري
+128147	كينغستون أبون هال	GB	Kingston upon Hull
+128147	كينغستون أبون هال	GB	Kingston upon Hull		كينغيستون ابون هول
+128147	كينغستون أبون هال	GB	Kingston upon Hull		كينغستون ابون هل
+6049	كيزيل	RU	Kyzyl
+3834	كونستانس	DE	Constance
+170047	سامراء	IQ	Samarra		كافي
+171357	كيشكاميت	HU	Kecskemét
+384544	كارلوفي فاري	CZ	Karlovy Vary
+5968	كُونِيَة	IT	Cuneo
+5968	كُونِيَة	IT	Cuneo		كونيو
+183124	كوتشابامبا	BO	Cochabamba
+157065	كيرتش		Kerch
+152436	كفار سابا		Kfar Saba
+13372	كرارا	IT	Carrara
+102317	كيلسي	PL	Kielce
+102317	كيلسي	PL	Kielce		كيلتسي
+208471	كايفنغ	CN	Kaifeng
+171714	كرمان	IR	Kerman
+188894	كوتاهية	TR	Kütahya
+188894	كوتاهية	TR	Kütahya		كتاهيه
+137271	كوتا كينابالو	MY	Kota Kinabalu
+127063	قارص	TR	Kars		كارس
+6681	كروتوني	IT	Crotone
+6681	كروتوني	IT	Crotone		كروتونه
+167394	كراغوييفاتس	RS	Kragujevac
+167394	كراغوييفاتس	RS	Kragujevac		كراغوييفاتش
+220445	كوتشينغ	MY	Kuching
+203197	كاندي	LK	Kandy
+203197	كاندي	LK	Kandy		كاندي مدينه
+1906	كَزِرتة	IT	Caserta
+1906	كَزِرتة	IT	Caserta		كازيرتا
+3758	كايزرسلاوترن	DE	Kaiserslautern
+3758	كايزرسلاوترن	DE	Kaiserslautern		كايسرسلاوترن
+25457	كارلستاد	SE	Karlstad
+25457	كارلستاد	SE	Karlstad		كارلس تاد
+25457	كارلستاد	SE	Karlstad		كارل ستاد
+103011	قورنثوس	GR	Corinth		كورنثوس
+103011	قورنثوس	GR	Corinth		كورينثوس كورينثيا
+103011	قورنثوس	GR	Corinth		كورينث
+103011	قورنثوس	GR	Corinth		كورينثوس
+103011	قورنثوس	GR	Corinth		كورنثه
+103011	قورنثوس	GR	Corinth		كورنث
+13379	كورغان	RU	Kurgan
+216847	كوكوتا	CO	Cúcuta
+133026	كولومنا	RU	Kolomna
+125905	كيمبرلي	ZA	Kimberley
+105037	كاياو	PE	Callao
+37672	كامبورا سان جوفاني	IT	Campora San Giovanni
+37672	كامبورا سان جوفاني	IT	Campora San Giovanni		كامبورا سان جيوفاني
+205922	كيكيهار	CN	Qiqihar
+239143	كولون، هونغ كونغ	CN	Kowloon
+486282	بافلودار	KZ	Pavlodar		كورياكوفسكي
+243322	كوجرانواله	PK	Gujranwala
+154801	كومسومولسك-نا-أموري	RU	Komsomolsk-on-Amur
+146723	كيسانغاني	CD	Kisangani
+54886	كوينكا	EC	Cuenca
+211760	كولياكان	MX	Culiacán
+156724	كريمنشوك	UA	Kremenchuk
+14155	كوبانغ	ID	Kupang
+26345	كالمار	SE	Kalmar
+330531	كوتة	IN	Kota
+204245	كويرنافاكا	MX	Cuernavaca
+189133	كيرنز	AU	Cairns
+189133	كيرنز	AU	Cairns		كيرنز ولايه كوينزلاند
+12995	كورتريك	BE	Kortrijk
+115329	كاماغواي	CU	Camagüey
+25789	كارلسكرونا	SE	Karlskrona
+192155	كوتكا	FI	Kotka
+158491	فيودوسيا		Feodosiia		كفه
+239870	كولومبوس	US	Columbus	جورجيا
+152406	كريات جات		Kiryat Gat
+46135	كريتاي	FR	Créteil
+46135	كريتاي	FR	Créteil		كريتي
+46135	كريتاي	FR	Créteil		كريتيل
+33345	إيفباتوريا		Yevpatoriya		كوزلوه
+189471	كوبيرتينو	US	Cupertino
+163852	كوبافوغور	IS	Kópavogur
+186234	الكوفة	IQ	Kufa
+152418	كرمئيل		Karmiel
+459360	كابيندا	AO	Cabinda
+205327	كانانغا	CD	Kananga
+3868	كوبيابو	CL	Copiapó
+200267	كاماكورا، كاناغاوا	JP	Kamakura
+327413	كريات شمونة		Kiryat Shmona
+3994	كمبتن	DE	Kempten
+321475	كولام	IN	Kollam
+184163	كولشيستر	GB	Colchester
+491123	كيزيلوردا	KZ	Kyzylorda
+207324	كتك	IN	Cuttack
+234056	كوهيما	IN	Kohima
+210197	كوكس	AL	Kukës
+61301	كامبيتشي	MX	Campeche
+33613	كراماتورسك	UA	Kramatorsk
+155569	كراسنوغورسك	RU	Krasnogorsk
+1015	كوبر	SI	Koper
+202973	كينغستون	CA	Kingston
+651131	كوتا بهارو	MY	Kota Bharu
+153676	كيسلوفودسك	RU	Kislovodsk
+62868	كشالين	PL	Koszalin
+1478	كالوكان	PH	Caloocan
+41158	كورتينا دامبيدزو	IT	Cortina d'Ampezzo
+200251	كوتشي، كوتشي	JP	Kōchi-shi
+152602	كريات آتا		Kiryat Ata
+193965	كامينيتس	UA	Kamianets-Podilskyi
+206116	كبزة	TR	Gebze
+214485	كيزيمو	KE	Kisumu
+80004	كورونيل فابريسيانو	BR	Coronel Fabriciano
+44211	كورينتس	AR	Corrientes
+152501	كريات أونو		Kiryat Ono
+184998	كابوشفار	HU	Kaposvár
+192896	كارلايل، كمبريا	GB	Carlisle
+40623	كفيدلينبورغ	DE	Quedlinburg
+40623	كفيدلينبورغ	DE	Quedlinburg		كويدليندبورغ
+3810	كويهايكيو	CL	Coyhaique
+200166	كيتشنر	CA	Kitchener
+14821	كوبورغ	DE	Coburg
+14821	كوبورغ	DE	Coburg		كوبورج
+174002	كولومب	FR	Colombes
+208318	كادونا	NG	Kaduna
+328941	كلاركسفيل	US	Clarksville	تينيسي
+462161	كينوشا	US	Kenosha
+152567	كريات موصقين		Kiryat Motzkin
+485186	كي ويست	US	Key West
+4197	كوكسهافن	DE	Cuxhaven
+3617	كارلوفاتش	HR	Karlovac
+155993	كلادنو	CZ	Kladno
+240475	كاشان	IR	Kashan
+52842	كاليش	PL	Kalisz
+206881	كلس	TR	Kilis
+152374	كريات بياليك		Kiryat Bialik
+110017	كاكسياس دو سول	BR	Caxias do Sul
+1021	كراني	SI	Kranj
+201932	كوفو، ياماناشي	JP	Kofu
+188179	كوريساري	EE	Kuressaare
+334577	كويتزالتنانغو	GT	Quetzaltenango
+27119	كولدنغ	DK	Kolding
+817578	كوانتان	MY	Kuantan
+491099	كارلسباد	US	Carlsbad	كاليفورنيا
+210470	كاتريني	GR	Katerini
+206891	كيركالي	TR	Kırıkkale
+494707	كورونا	US	Corona
+59213	كينغوان	CN	Qingyuan
+83232	كيرونا	SE	Kiruna
+487679	ألكوبينداس	ES	Alcobendas
+170693	كيفلافيك	IS	Keflavík
+501543	كريات ملاخي		Kiryat Malachi
+155309	كوروليوف	RU	Korolyov
+152387	كريات يام		Kiryat Yam
+145507	كاسبييسك	RU	Kaspiysk
+204382	كوفولا	FI	Kouvola
+59670	كولومبيا	US	Columbia	ميزوري
+856003	كلاغ	MY	Klang
+244146	كليرواتر	US	Clearwater
+93323	كرزنو	PL	Chrzanów
+239580	كيتوي	ZM	Kitwe
+487522	كلوسترنوبرغ	AT	Klosterneuburg
+462789	كيب كورال	US	Cape Coral
+319743	كاشيوا	JP	Kashiwa
+320934	كورومي، فوكوكا	JP	Kurume
+487119	كومبتون	US	Compton
+319740	كاواغويه	JP	Kawagoe	محافظة سايتاما
+15270	كينغيسيب	RU	Kingisepp
+467487	كوراشيكي	JP	Kurashiki
+264206	كورياما	JP	Kōriyama	فوكوشيما
+54452	كومانوفو	MK	Kumanovo
+223177	كاسبر	US	Casper
+205119	كاخاماركا	PE	Cajamarca
+232226	كيلونا	CA	Kelowna
+31583	كابان	AM	Kapan
+490643	كوكشيتو		Kokshetau
+387136	كاواغوتشي	JP	Kawaguchi
+155975	كوتنا هورا	CZ	Kutná Hora
+206317	كرالييفو	RS	Kraljevo
+12825018	كولون	PA	Colón City
+3635276	كرنول	IN	Kurnool
+59018	كاكينادا	IN	Kakinada
+212332	كانتشيبورام	IN	Kanchipuram
+152659	كفر قاسم		Kafr Qasim
+26101	كاسوغاي، آيتشي	JP	Kasugai
+207891	كوكولا	FI	Kokkola
+223439	كورشي، هیروشیما	JP	Kure
+102445	كوفروف	RU	Kovrov
+490441	كونكورد	US	Concord	كاليفورنيا
+144170	كاميشين	RU	Kamyshin
+1645	كاجايان دو آورو	PH	Cagayan de Oro
+167155	كالامازو	US	Kalamazoo
+145810	كيزليار	RU	Kizlyar
+201442	كروشيفاتس	RS	Kruševac
+658240	كاراماي	CN	Karamay
+497952	كوشيغايا	JP	Koshigaya
+103377	ألكسندروف	RU	Alexandrov
+49143	كوينسي	US	Quincy	ماساتشوستس
+110011	كووبجك	PL	Kołobrzeg
+162083	كونوتوب	UA	Konotop
+105444	كامينسك-أورالسكي	RU	Kamensk-Uralsky
+193180	كايآني	FI	Kajaani
+648567	كورغان تبه	TJ	Bokhtar
+155455	كوتلاس	RU	Kotlas
+201391	كوتلا-يارفي	EE	Kohtla-Järve
+14805	كاوفبويرن	DE	Kaufbeuren
+571766	كينشو	CN	Qinzhou
+949746	كوكس بازار	BD	Cox's Bazar
+271917	كوشيرو	JP	Kushiro
+376023	كاسوكابي	JP	Kasukabe
+56064	كولونيا ديل ساكرامنتو	UY	Colonia del Sacramento
+486341	كوفشتاين	AT	Kufstein
+249996	كيلونغ	TW	Keelung
+167895	كالاماتا	GR	Kalamata
+26937	كريستيانستاد	SE	Kristianstad
+844091	كالابار	NG	Calabar
+244509	كيغوما	TZ	Kigoma
+328030	الكوت	IQ	Kut
+52193	كولوميا	UA	Kolomyia
+533764	كينغيانغ	CN	Qingyang
+494690	كارسون	US	Carson
+193016	كامبينا غراندي	BR	Campina Grande
+846502	كوالا ترينغانو	MY	Kuala Terengganu
+499196	كوستا ميسا	US	Costa Mesa
+191793	كارفينا	CZ	Karviná
+271333	كونتاجيم	BR	Contagem
+194325	كانواس	BR	Canoas
+369947	الكاهون	US	El Cajon
+499681	كويور دي أليني	US	Coeur d'Alene
+221921	كومودورو ريفادافيا	AR	Comodoro Rivadavia
+2640074	كفار يونا		Kfar Yona
+145457	كاسيموف	RU	Kasimov
+213278	كودايرا	JP	Kodaira
+155974	كونغور	RU	Kungur
+138367	كامدن	US	Camden	نيوجيرسي
+180176	كوزاني	GR	Kozani
+131266	كرمس آن در دوناو	AT	Krems
+214303	كمشخانة	TR	Gümüşhane
+15379	كنداري	ID	Kendari
+319476	كومانا	VE	Cumaná
+689868	كامبوس دوس غويتاكازس	BR	Campos dos Goytacazes
+58235	كو زهو	CN	Quzhou
+208403	كوموتيني	GR	Komotini
+491239	كانتون	US	Canton	أوهايو
+128228	كيلين	US	Killeen
+208764	كاتفايك	NL	Katwijk
+3871	كوكيمبو	CL	Coquimbo
+153698	كلين	RU	Klin
+271404	كولويزي	CD	Kolwezi
+686813	كسلا	SD	Kassala
+221283	كيب كوست	GH	Cape Coast
+505557	كورال سبرنغز	US	Coral Springs
+128261	كارولتون	US	Carrollton	تكساس
+852665	كاري	US	Cary	كارولاينا الشمالية
+216902	كابوي	ZM	Kabwe
+156704	كوفل	UA	Kovel
+622830	كاروارو	BR	Caruaru
+205681	كاسكافل	BR	Cascavel
+493378	كولفر سيتي	US	Culver City
+132043	كولاب	TJ	Kulob
+695511	كوليج ستيشن	US	College Station
+506398	كلاريمونت	US	Claremont
+48472	كهنه غرغانج	TM	Köneürgenç
+844008	كينت	US	Kent	واشنطن
+64058	كوينز	CH	Köniz
+52845	كونين	PL	Konin
+164197	كوسلادا	ES	Coslada
+146453	كالوش	UA	Kalush
+34205	كوكبرن تاون	GB	Cockburn Town
+487921	كالف	DE	Calw
+242874	كوغانه	JP	Koganei
+844908	كرولي	GB	Crawley
+155148	كوبيسك	RU	Kopeysk
+153380	كينيشما	RU	Kineshma
+735138	كيدايني	LT	Kėdainiai
+6842	كليفه	DE	Kleve
+109092	كيلكيني	IE	Kilkenny
+190847	ألكسندروبولي	GR	Alexandroupolis
+750569	كاكوغاوا، هيوغو	JP	Kakogawa
+192926	كازنلاك	BG	Kazanlak
+34993	كورمايور	IT	Courmayeur
+349979	كيتايهي	CN	Qitaihe
+5640	كوبريفنيتسا	HR	Koprivnica
+534409	كرن	ER	Keren
+79733	كينغمان	US	Kingman
+695565	كونسيل بلوفس	US	Council Bluffs
+303794	كلوفيس	US	Clovis	كاليفورنيا
+270787	كيسمايو	SO	Kismayo
+158904	كورستين	UA	Korosten
+144345	كانسك	RU	Kansk
+203619	كيمي	FI	Kemi
+41106	كوماغايا	JP	Kumagaya
+844033	كينويك	US	Kennewick
+216835	كاب هايتيان	HT	Cap-Haïtien
+473209	كاملوبس، كولومبيا البريطانية	CA	Kamloops
+43981	كيتشيكان	US	Ketchikan
+16048	كرايلسهايم	DE	Crailsheim
+3685	كالاما	CL	Calama
+162890	كسانتن	DE	Xanten
+270225	كيندو	CD	Kindu
+1796771	كوتن	DE	Köthen
+158239	كروميشريش	CZ	Kroměříž
+720403	كاشمر	IR	Kashmar
+889555	كوبيانسك	UA	Kupiansk
+2633158	كفر كنا		Kafr Kanna
+171080	كوتور	ME	Kotor
+216853	كامايوري	IT	Camaiore
+210796	كومارنو	SK	Komárno
+155281	كولديغا	LV	Kuldīga
+265555	كيتامي	JP	Kitami
+49197	كرانستون	US	Cranston
+740456	كيشيوادا	JP	Kishiwada
+103439	ألكسين	RU	Aleksin
+212561	كالاراش	RO	Călărași
+318306	كيليماني	MZ	Quelimane
+261887	كيكويت	CD	Kikwit
+929062	كجرات	PK	Gujrat
+241122	كومرات	MD	Comrat
+496319	كاشيهارا	JP	Kashihara
+629088	كالاباساس	US	Calabasas
+216907	كليبولة	TR	Gelibolu
+985627	كورهوغو	CI	Korhogo
+623049	كابفنبرج	AT	Kapfenberg
+496472	كوانا	JP	Kuwana
+194164	كرويه	AL	Krujë
+838782	كوفينا	US	Covina
+846040	كاماريلو	US	Camarillo
+271215	كورومبا	BR	Corumbá
+1006296	كملا	BD	Cumilla
+317834	كوكوبونجي	JP	Kokubunji
+53870	كوريليانو كالابرو	IT	Corigliano Calabro
+189305	كيوستينديل	BG	Kyustendil
+15979	كيهل	DE	Kehl
+389537	كوماكي، آيتشي	JP	Komaki
+79853	كونوي	US	Conway
+826068	كروسنو	PL	Krosno
+937487	كاتسينا	NG	Katsina
+3898	كاستروب راوكسل	DE	Castrop-Rauxel
+3873	كورونل	CL	Coronel
+335427	كيسارازو	JP	Kisarazu
+941870	كولومبوس	US	Columbus	إنديانا
+816420	كيبدو	CO	Quibdó
+489825	كانغيي	KP	Kanggye
+612773	كراسني لوتش	UA	Khrustalnyi
+176891	كارابيكويبا	BR	Carapicuíba
+39565	كافار	AM	Gavar
+643215	كوكويتلام، كولومبيا البريطانية	CA	Coquitlam
+155947	كوزنتسك	RU	Kuznetsk
+217047	كمر	TR	Kemer
+735025	كابو فريو	BR	Cabo Frio
+222267	كنياكماري	IN	Kanniyakumari
+828782	كويلمس	AR	Quilmes
+144017	كامينسك-شاختينسكي	RU	Kamensk-Shakhtinsky
+7938	كيريشي	RU	Kirishi
+138833	كوم أمبو	EG	Kom Ombo
+825673	كوشينجار	IN	Kushinagar
+155968	كومرتاو	RU	Kumertau
+691685	كيركالدي	GB	Kirkcaldy
+207999	كوسامو	FI	Kuusamo
+842806	كلميم	MA	Guelmim
+331584	كراليندايك	NL	Kralendijk
+537853	كارمل	US	Carmel	إنديانا
+1020776	كابو سان لوكاس	MX	Cabo San Lucas
+679169	كوماياغوا	HN	Comayagua
+738275	كاراتسو	JP	Karatsu
+36081	كوي نهون	VN	Quy Nhon
+748474	كورفاليس	US	Corvallis
+210296	كسانثي	GR	Xanthi
+427559	كورال غيبلز	US	Coral Gables
+734860	كابيل آن دن آيسل	NL	Capelle aan den IJssel
+389515	كارييا، آيتشي	JP	Kariya
+605483	كيدزيرزن كوزله	PL	Kędzierzyn-Koźle
+3959	كربن	DE	Kerpen
+16039783	كريم نجر	IN	Karimnagar
+634022	كيرو، غونما	JP	Kiryū
+3744	كاسترو	CL	Castro
+753034	كاليكسيكو	US	Calexico
+165243	كوستيانتينيفكا	UA	Kostiantynivka
+502023	كواتزاكوالكوس	MX	Coatzacoalcos
+157598	كولمباخ	DE	Kulmbach
+874317	كنكان	GN	Kankan
+1721086	كفر قرع		Kafr Qara
+913209	كوكومو	US	Kokomo
+264665	كتسبويل	AT	Kitzbühel
+817233	كاوكايا	BR	Caucaia
+3191660	كابيندا	CD	Kabinda
+213555	كورتي	FR	Corte
+747599	كوفينغتون	US	Covington	كنتاكي
+1439157	كريسيوما	BR	Criciúma
+1975291	كنبد كاووس	IR	Gonbad-e Kavus
+936768	كيركلاند	US	Kirkland	واشنطن
+669305	كوتيا	BR	Cotia
+609649	كولستان	UZ	Guliston
+260282	كونروي	US	Conroe
+847677	كاولاك	SN	Kaolack
+386677	كوساتسو	JP	Kusatsu	شيغا
+10014	كامبن	NL	Kampen
+14914	كوسفلد	DE	Coesfeld
+852577	كارلسباد	US	Carlsbad	نيو مكسيكو
+1136204	كاماكاري	BR	Camaçari
+153715	كلينتسي	RU	Klintsy
+578518	كاثيدرال سيتي	US	Cathedral City
+460697	كودوغو	BF	Koudougou
+1030184	كونكورد	US	Concord	كارولاينا الشمالية
+7028	كامن	DE	Kamen
+145638	كاشيرا	RU	Kashira
+63905	كروزلينغن	CH	Kreuzlingen
+153663	كيسيليفسك	RU	Kiselyovsk
+1743479	كريات طبعون		Kiryat Tiv'on
+583894	كيسيمي	US	Kissimmee
+156337	كياختا	RU	Kyakhta
+214344	كوتشاني	MK	Kočani
+849116	كرمنتس	UA	Kremenets
+846044	كيارني	US	Kearney
+16013	كونيغز فوسترهاوزن	DE	Königs Wusterhausen
+328176	كفر الشيخ	EG	Kafr el-Sheikh
+985648	كولومبوس	US	Columbus	مسيسيبي
+470369	كولين	CZ	Kolín
+868660	كينغستون	US	Kingston	نيويورك
+16978	كريمسك	RU	Krymsk
+2652222	كسيفة		Kuseife
+330007	كونيتاتشي	JP	Kunitachi
+242593	كوداوتا	GE	Gudauta
+79889	كازا غراندي	US	Casa Grande
+16973	كروبوتكين	RU	Kropotkin
+605160	كمزا	AL	Kamëz
+716127	كيتشون	KP	Kaechon
+154630	كوغاليم	RU	Kogalym
+155893	كستوفو	RU	Kstovo
+849592	كالدويل	US	Caldwell	أيداهو
+634698	كينيما	SL	Kenema
+823988	كاكيغاوا	JP	Kakegawa
+124377	كناري وارف	GB	Canary Wharf
+467471	كاشيما	JP	Kashima	إيباراكي
+926688	كولومبو	BR	Colombo
+79985	كودياك	US	Kodiak
+866294	كاب جيراردو	US	Cape Girardeau
+144264	كاندالاكشا	RU	Kandalaksha
+575750	كوينسي	US	Quincy	إلينوي
+732801	كاليمي	CD	Kalemie
+153565	كيروفو-تشيبيتسك	RU	Kirovo-Chepetsk
+12988	كنوكه- هايست	BE	Knokke-Heist
+2915534	كفر مندا		Kafr Manda
+846606	كولتون	US	Colton
+155331	كورسكوف	RU	Korsakov
+641491	كاكاميغهارا	JP	Kakamigahara
+81722	كامينز	DE	Kamenz
+145799	كيزيليورت	RU	Kizilyurt
+247003	كريات أربع		Kiryat Arba
+54732	كارلسكوغا	SE	Karlskoga
+841222	كارياسيكا	BR	Cariacica
+1028279	كامبريدج	CA	Cambridge
+836836	كوغا	JP	Koga
+158053	كراسنودون	UA	Sorokyne
+146509	كرشيشوفيتسي	PL	Krzeszowice
+16059	كلوبنبورغ	DE	Cloppenburg
+144234	كاناش	RU	Kanash
+172581	كاتني	IN	Katni
+14866	كيرشهايم اونتر تك	DE	Kirchheim unter Teck
+30963	كينغستون	AU	Kingston
+390792	كانوما، توتشيغي	JP	Kanuma
+11443	كديري	ID	Kediri
+609350	كاوانيشي، هيوغو	JP	Kawanishi
+55595	كاباناتوان	PH	Cabanatuan
+501090	كاسترو أورديالس	ES	Castro Urdiales
+578351	كانكاكي	US	Kankakee
+13030	كوريكو	CL	Curicó
+146435	كيمري	RU	Kimry
+216900	كيرافا	FI	Kerava
+1018884	كابول		Kabul
+855724	كامبونج تشام	KH	Kampong Cham
+154682	كوزمودمينسك	RU	Kozmodemyansk
+86536	كومايه	JP	Komae
+986207	كارفور	HT	Carrefour
+208514	كنين	HR	Knin
+531958	كوياهوغا فولز	US	Cuyahoga Falls
+206954	كستورية	GR	Kastoria
+221189	كرابينا	HR	Krapina
+478518	كاليثيا	GR	Kallithea
+600893	كاساما	ZM	Kasama
+995152	كاخوفكا	UA	Kakhovka
+523240	كونكورد	US	Concord	ماساتشوستس
+948219	كواتشيلا	US	Coachella
+156320	كيشتيم	RU	Kyshtym
+921155	كانجار	MY	Kangar
+79484	كولمان	US	Cullman	ألاباما
+387365	كاماغايا	JP	Kamagaya
+816699	كولمبورخ	NL	Culemborg
+155349	كورياجما	RU	Koryazhma
+990145	كلاركسديل	US	Clarksdale
+155936	كوديمكار	RU	Kudymkar
+254428	كليفتون	US	Clifton	نيوجيرسي
+155767	كراسنوتوريينسك	RU	Krasnoturyinsk
+646898	كوماتسو، إيشيكاوا	JP	Komatsu
+243526	كيفهلير	DE	Kevelaer
+989949	كينت	US	Kent	أوهايو
+329754	كيوسه	JP	Kiyose
+155437	كوتلنيش	RU	Kotelnich
+333661	كاهوكيا	US	Cahokia
+925340	كانيف	UA	Kaniv
+208329	كيركوول	GB	Kirkwall
+994457	كاسل روك	US	Castle Rock
+328975	كوبوليتي	GE	Kobuleti
+496080	كادوما	JP	Kadoma
+15883	كامنيك	SI	Kamnik
+27162	كلجك	TR	Gölcük
+155624	كراسنوكامنسك	RU	Krasnokamensk
+734541	كونسو	JP	Kōnosu-shi
+735563	كآرينا	FI	Kaarina
+69364	كاروج	CH	Carouge
+235746	كيسين-نوما، مياغي	JP	Kesennuma
+721060	كازرون	IR	Kazerun7kj
+189361	كلاكسويك		Klaksvík
+569634	كرونبرج إم تانوس	DE	Kronberg im Taunus
+637928	كيميتسو	JP	Kimitsu
+209698	كولهابور	IN	Kolhapur
+866307	كاترنغ	US	Kettering
+817954	كيوباتو	BR	Cubatão
+155108	كوندوبوغا	RU	Kondopoga
+12444	كونيغسفينتر	DE	Königswinter
+47535	كوكي	JP	Kuki
+214212	كارذيتسا	GR	Kardítsa
+327977	كيجماروك	SK	Kežmarok
+714873	كيمتشايك	KP	Kimchaek
+1021220	كجي أورن	TR	Keçiören district
+155632	كراسنوكامسك	RU	Krasnokamsk
+153609	كيروفسك، مورمانسك أوبلاست	RU	Kirovsk
+945084	إلكو	US	Elko
+858352	كيريشيما	JP	Kirishima
+1003240	كانون سيتي	US	Cañon City
+1195983	كوهات	PK	Kohat
+375432	كاهاتا	TR	Kâhta
+985559	كلوفيس	US	Clovis	نيو مكسيكو
+248922	كليفلاند هايتس	US	Cleveland Heights
+14895	كامب-لينتفورت	DE	Kamp-Lintfort
+587715	كوستي	SD	Kosti
+781354	كابورتهالا	IN	Kapurthala
+648810	كرو	GB	Crewe
+155615	كراسنوزنامنسك	RU	Krasnoznamensk
+269447	كيتسينغن	DE	Kitzingen
+27161	كرفز	TR	Körfez
+819578	كانويا	JP	Kanoya
+68165	كلوتين	CH	Kloten
+492778	كيفة	MR	Kiffa
+329503	كالغورلي	AU	Kalgoorlie
+935504	كورونيل اوفييدو	PY	Coronel Oviedo
+502407	كيوسو، آيتشي	JP	Kiyosu
+646858	كامياما	JP	Kameyama
+2632879	كفرياسيف		Kafr Yasif
+284604	كلودزكو	PL	Kłodzko
+1637538	كابو دي سانتو أغوستينو	BR	Cabo de Santo Agostinho
+2350295	كريمينا	UA	Kreminna
+31572	الكرك	JO	Al-Karak
+817278	كيتاهيروشيما	JP	Kitahiroshima	هوكايدو
+939602	كورسيكانا	US	Corsicana
+2640159	كريات عكرون		Kiryat Ekron
+933380	كولاتينا	BR	Colatina
+613602	كوينزتاون	NZ	Queenstown
+527268	كاغواس	US	Caguas
+853175	كاليسبيل	US	Kalispell
+956745	كاكسيتو	AO	Caxito
+14929	كمبن	DE	Kempen
+526335	كيزتيلي	HU	Keszthely
+494305	كلهايم	DE	Kelheim
+72380	كورشاتوف	RU	Kurchatov
+2918647	كفر عقب		Kafr 'Aqab اسرائيل
+994452	كوميرك سيتي	US	Commerce City
+633996	كاميوكا	JP	Kameoka
+326582	كفيدزن	PL	Kwidzyn
+767364	كين	US	Keene	نيوهامبشير
+604283	كوفس هاربور	AU	Coffs Harbour
+955992	كوبرين	BY	Kobryn
+1315249	كنتاو	KZ	Kentau
+1186956	كفار طابور		Kfar Tavor
+103406	ألكسندروفيسك-ساخالينسكي	RU	Alexandrovsk-Sakhalinsky
+819572	كاواتشيناغانو	JP	Kawachinagano
+754868	كمبرلاند	US	Cumberland	ماريلند
+25096	كابوياو	PH	Cabuyao
+820496	كونان، آيتشي	JP	Kōnan-shi
+491603	كيتي	FI	Kitee
+860729	كارا	TG	Kara
+577511	كاربوندال	US	Carbondale
+500877	كاليمبونج	IN	Kalimpong
+161987	كراسنوبيريكوبسك		Yany Kapu
+723588	كابيماس	VE	Cabimas
+47084	كاسوغا، فوكوكا	JP	Kasuga
+52578	كونكورديا، انتري ريوس	AR	Concordia
+668676	كوليج بارك	US	College Park	ماريلند
+207275	كايلا	EE	Keila
+845666	كاندى	BJ	Kandi
+991464	كينير	US	Kenner
+16102	كورنفستهايم	DE	Kornwestheim
+241814	كينغسبورت	US	Kingsport
+576562	كيلمارنوك	GB	Kilmarnock
+956690	كورنوال	CA	Cornwall
+288781	كنزينغتون	GB	Kensington
+1001316	كينيساو	US	Kennesaw
+984534	كون رابيدز	US	Coon Rapids
+1816833	كابشغاي	KZ	Qonayev
+494537	كروناخ	DE	Kronach
+534957	كيلبورن	US	Cleburne
+103427	ألكسييفكا	RU	Alexeyevka	مقاطعة بيلغورود
+145583	كاتشكانار	RU	Kachkanar
+155955	كويبشيف	RU	Kuybyshev
+406358	كوفوريدوا	GH	Koforidua
+676421	كلينتون	US	Clinton	آيوا
+525007	كيرفيل	US	Kerrville
+507854	كارلشتات آم ماين	DE	Karlstadt am Main
+155405	كوتلنيكي	RU	Kotelniki
+509355	كونيغسبرون	DE	Königsbrunn
+54769	كارلسهامن	SE	Karlshamn
+527748	كورور	PW	Koror
+983498	كاراغواتاتوبا	BR	Caraguatatuba
+154661	كوزلسك	RU	Kozelsk
+916603	كودي	US	Cody
+155785	كراسنوفايمسك	RU	Krasnoufimsk
+496412	كورويشي	JP	Kuroishi
+1852070	كارولتون	US	Carrollton	جورجيا
+1482	كافيت سيتي	PH	Cavite City
+7088	كارست	DE	Kaarst
+740974	كوليكورو	ML	Koulikoro
+581179	كامينا	CD	Kamina
+146468	كينيل	RU	Kinel
+504590	كلاوستال تسيللرفيلد	DE	Clausthal-Zellerfeld
+33994	كوانج نجاي	VN	Quảng Ngãi
+428829	كارنارفون	GB	Caernarfon
+215832	كريستينه هامن	SE	Kristinehamn
+2570492	كفر حاباد		Kfar Chabad
+963572	كيركوود	US	Kirkwood	ميزوري
+156837	كوستجن ناد أودران	PL	Kostrzyn nad Odrą
+695917	كيتاكامي، إيواته	JP	Kitakami
+313640	كوتش بيهار	IN	Cooch Behar
+257859	كام	DE	Cham
+976999	كانيون	US	Canyon
+126470821	كوخاف يائير - تسور يغال		Kokhav Ya'ir-Tzur Yig'al
+154704	كولا	RU	Kola
+335769	كفر الدوار	EG	Kafr el-Dawwar
+397905	كولومبيا	US	Columbia	ماريلند
+828753	كورونادو	US	Coronado
+329790	كامايشي، إيواته	JP	Kamaishi
+766464	كايا، بوركينا فاسو	BF	Kaya
+268916	كوتج غروف	US	Cottage Grove
+69216	كوسناخت	CH	Küsnacht
+120103	كاغا، إيشيكاوا	JP	Kaga
+816728	كيوتانابي	JP	Kyōtanabe-shi
+153434	كيرجاتش	RU	Kirzhach
+625458	كارميل-بي-ثي-سي	US	Carmel-by-the-Sea
+158088	كافادارتسي	MK	Kavadarci
+145115	كاراتشيف	RU	Karachev
+953506	كوداهي	US	Cudahy	كاليفورنيا
+500147	كورباخ	DE	Korbach
+2213391	كرويدون	GB	Croydon
+652856	كالافات	RO	Calafat
+156284	كوشفا	RU	Kushva
+155379	كوستوموكشا	RU	Kostomuksha
+2389508	كفار شمارياهو		Kfar Shmaryahu
+588482	كاربينتيريا	US	Carpinteria
+4789666	كانور	IN	Kannur
+970495	كينغزفيل	US	Kingsville
+329775	كيش كونهالاش	HU	Kiskunhalas
+851680	كازو	JP	Kazo
+2576600	كفر كما		Kfar Kama
+739449	كريمبن آن دن آيسل	NL	Krimpen aan den IJssel
+841316	كوداماتسو	JP	Kudamatsu
+34995	كوبيخا	BO	Cobija
+155066	كاردلا	EE	Kärdla
+6419813	كلوكالا	FI	Klaukkala
+737468	كالاماريا	GR	Kalamaria
+56110	كيلبويه	CL	Quilpué
+2366487	كريات يعاريم		Kiryat Ye'arim
+28374	كونغسباكا	SE	Kungsbacka
+932391	كولمبوس	US	Columbus
+1992093	كورينث	US	Corinth	مسيسيبي
+16982	كورغاننسك	RU	Kurganinsk
+155541	كراسنوارميسك، موسكو أوبلاست	RU	Krasnoarmeysk
+840962	كونسيبسيون	PY	Concepción
+153787	كوفيلكينو	RU	Kovylkino
+14571	كرينز	CH	Kriens
+154747	كولتشوجينو	RU	Kolchugino
+853805	كاني غيفو	JP	Kani
+908972	كايزوكا	JP	Kaizuka
+858357	كاتوري	JP	Katori
+155095	كوناكوفو	RU	Konakovo
+913266	كوس باي	US	Coos Bay
+5999	كرويتستال	DE	Kreuztal
+10762	كولديتس	DE	Colditz
+852653	كوكاو بيتش	US	Cocoa Beach
+316841	كارلوفو	BG	Karlovo
+155276	كوركينو	RU	Korkino
+846146	كلاماث فالز	US	Klamath Falls
+776648	كيرني	US	Kearny	نيوجيرسي
+633983	كاشيوازاكي	JP	Kashiwazaki
+988906	كوكونت كريك	US	Coconut Creek
+503185	كونتس	DE	Konz
+16971	كورنوفسك	RU	Korenovsk
+145406	كاربينسك	RU	Karpinsk
+16042	كورشنبرويش	DE	Korschenbroich
+696643	كاشيبا	JP	Kashiba
+841309	كاينان	JP	Kainan
+984581	كاستانهال	BR	Castanhal
+302912	كاكاميغا	KE	Kakamega
+957934	كراون بوينت	US	Crown Point
+143775	كاليازين	RU	Kalyazin
+107624	كالابان	PH	Calapan
+2915542	كفر فراديم		Kfar Vradim
+753864	كوروبي، توياما	JP	Kurobe
+841342	كانلونيس	UY	Canelones
+985304	كونيرز	US	Conyers
+1515177	كونا	US	Kuna
+642006	كورايوشي	JP	Kurayoshi
+876549	كامبوت	KH	Kampot
+542154	كورونادال	PH	Koronadal
+983683	كتاندوفا	BR	Catanduva
+847584	كوكا	JP	Kōka-shi
+723811	كابياتا	PY	Capiatá
+243554	كالكار	DE	Kalkar
+496506	كيتاكاتا	JP	Kitakata
+623382	كيلارني	IE	Killarney
+79422	كيناي	US	Kenai
+995413	كباليمي	TG	Kpalimé
+145261	كارغوبول	RU	Kargopol
+208287	كاونياينن	FI	Kauniainen
+2029146	كانابوليس	US	Kannapolis
+845851	كاساما	JP	Kasama
+376246	كليرلاكي	US	Clearlake
+597594	كيتاناغويا، آيتشي	JP	Kitanagoya
+498219	كفاكنبروك	DE	Quakenbrück
+939959	كواوتلا	MX	Cuautla de Morelos
+15273	كيروفسك، لينينغراد أوبلاست	RU	Kirovsk
+144209	كاميشلوف	RU	Kamyshlov
+30617	كارتاغو	CR	Cartago
+986629	كروفوردسفيل	US	Crawfordsville
+570057	كاربن	DE	Karben
+840595	كاميسو	JP	Kamisu
+325882	كوخاف يعقوب		Kokhav Ya'akov
+697002	كينوكاوا	JP	Kinokawa
+570312	كونسلهيرو لافايت	BR	Conselheiro Lafaiete
+1761143	كاماراجيبي	BR	Camaragibe
+873583	كاشيوارا	JP	Kashiwara
+20070	كريميتشاو	DE	Crimmitschau
+153684	كليموفسك	RU	Klimovsk
+577478	كريستال ليك	US	Crystal Lake
+145476	كاسلي	RU	Kasli
+962118	كليفلاند	US	Cleveland	تينيسي
+145735	كيزل	RU	Kizel
+540861	كلينتون	US	Clinton	مسيسيبي
+577309	كاي، ياماناشي	JP	Kai
+2207351	كانتون	US	Canton	جورجيا
+1986600	كوتلر باي	US	Cutler Bay
+153490	كيروف، كالوغا أوبلاست	RU	Kirov
+158079	كيتشيفو	MK	Kičevo
+214347	كيلكيس	GR	Kilkis
+155963	كولباكي	RU	Kulebaki
+274193	كاب داي	FR	Cap-d'Ail
+523000	كيتالي	KE	Kitale
+583137	كيداباوان	PH	Kidapawan
+913487	كوركوران	US	Corcoran	كاليفورنيا
+957697	كاشويرينها	BR	Cachoeirinha
+531446	كليرمونت	US	Clermont	فلوريدا
+982554	كوبيل	US	Coppell
+985299	كوين كريك	US	Queen Creek
+1507709	كاماس	US	Camas
+145717	كيم	RU	Kem
+1805206	كاميتا	BR	Cametá
+5675279	كولومبيا	US	Columbia	تينيسي
+753752	كمليك	TR	Gemlik
+502749	كوشم	DE	Cochem
+850515	كوساي	JP	Kosai
+155829	كراسني سولاين	RU	Krasny Sulin
+861270	كانونجي، كاغاوا	JP	Kan'onji
+166866	كريسينت سيتي	US	Crescent City
+659823	كونواي	US	Conway	كارولاينا الجنوبية
+988926	كوبر سيتي	US	Cooper City
+986322	كناسألا	FI	Kangasala
+990352	كيزوغاوا	JP	Kizugawa
+868654	كيلسو	US	Kelso
+939758	كلاجوكي	FI	Kalajoki
+79663	ألكسندر سيتي	US	Alexander City
+819646	كاتانو	JP	Katano
+864100	كاتيما موليلو	NA	Katima Mulilo
+1012975	كاولوي	US	Kahului
+2013225	كودو	BR	Codó
+639667	كلكهايم	DE	Kelkheim
+2160189	كدوميم		Kedumim
+469189	كوريهارا، مياغي	JP	Kurihara
+39578	كورمي	MT	Qormi
+492390	كالتنكيرشن	DE	Kaltenkirchen
+1012688	كورتيز	US	Cortez
+538210	ألكسندريا	US	Alexandria
+932346	كارترزفيل	US	Cartersville
+396536	كوتينة	HR	Kutina
+997107	كاكسياس	BR	Caxias
+966657	كيب كانفرال	US	Cape Canaveral
+253445	كولبرمور	DE	Kolbermoor
+155912	كوفانديك	RU	Kuvandyk
+79423	كابوت	US	Cabot
+1002090	كياكويو	BO	Quillacollo
+518204	كفيرفورت	DE	Querfurt
+997121	كريبي	CM	Kribi
+155902	كوبينكا	RU	Kubinka
+160884	كيتمانشوب	NA	Keetmanshoop
+2234599	كيروفسك	UA	Holubivka
+145621	كاشين	RU	Kashin
+1020643	كلباش	TR	Gölbaşı
+577862	كالوميت سيتي	US	Calumet City
+68111	كياسو	CH	Chiasso
+1871106	كلايف	US	Clive
+217057	كلونمل	IE	Clonmel
+155597	كراسنوزافودسك	RU	Krasnozavodsk
+1004897	كراتو	BR	Crato
+39596	كونيغسلوتر	DE	Königslutter am Elm
+155774	كراسنورالسك	RU	Krasnouralsk
+770187	كامينوياما، ياماغاتا	JP	Kaminoyama
+994203	كازين	BA	Cazin
+496499	كازونو، أكيتا	JP	Kazuno
+577845	كلينسفيل	US	Collinsville	إلينوي
+966460	كيركفيل	US	Kirksville
+857285	كيتاموتو	JP	Kitamoto
+1362669	كينتوود	US	Kentwood
+1009199	كيليفي	KE	Kilifi
+997047	كومبا	CM	Kumba
+1022996	كالهون	US	Calhoun
+143839	كامينكا	RU	Kamenka
+61663	كورنتال-مونشينغن	DE	Korntal-Münchingen
+2903619	كفر ثلث		Kafr Thulth
+569661	كونيغشتاين إم تاونوس	DE	Königstein im Taunus
+1800756	كيمادوس	BR	Queimados
+2597901	كاثوا	IN	Kathua
+46866	كلينغنتال	DE	Klingenthal
+646780	كاتاغامي، أكيتا	JP	Katagami
+387211	كاموغاوا	JP	Kamogawa
+951495	كشان	TR	Keşan
+145426	كارتالي	RU	Kartaly
+144123	كاميزياك	RU	Kamyzyak
+513897	كيوتانغو	JP	Kyōtango-shi
+1026376	كامبو لارغو	BR	Campo Largo
+79810	كوتزبيو	US	Kotzebue
+155515	كوخما	RU	Kokhma
+577336	كالبايوغ	PH	Calbayog
+847543	كاتسوياما، فوكوي	JP	Katsuyama
+7705	كومونار	RU	Kommunar
+15886	كرشكو	SI	Krško
+201557	كركي	AZ	Karki
+153549	كيروفغراد	RU	Kirovgrad
+2456192	كوكفل	US	Cookeville
+725826	كوملا	SE	Kumla
+399083	كويكوى	ZW	Kwekwe
+1026445	كابانكالان	PH	Kabankalan
+143614	كالاتشينسك	RU	Kalachinsk
+154725	كولباشيفو	RU	Kolpashevo
+732125	كاليفورنيا سيتي	US	California City
+726565	كيكوغاوا	JP	Kikugawa
+1380739	كورتلاند	US	Cortland	نيويورك
+985822	كابيري مبوشي	ZM	Kapiri Mposhi
+102435	كالاتش-نا-دونو	RU	Kalach-na-Donu
+1762871	كيزر	US	Keizer
+733093	كوف	IE	Cóbh
+482516	كايسفيل	US	Kaysville
+26485	كيلر	US	Keller
+144844	كاراباش	RU	Karabash
+79364	كلانتون	US	Clanton
+504803	كرومباخ	DE	Krumbach
+986387	كارديناس	CU	Cárdenas
+2046869	كلارمور	US	Claremore
+483715	كليرفيلد	US	Clearfield	يوتا
+249454	كامبردج	US	Cambridge
+966819	كيرا	UG	Kira Town
+602976	كلاتوفي	CZ	Klatovy
+516623	كفيكبورن	DE	Quickborn
+146419	كيموفسك	RU	Kimovsk
+2915658	كفر برا		Kafr Bara
+381560	كادوما	ZW	Kadoma
+986168	كوكاو	US	Cocoa
+1006282	كودونغالور	IN	Kodungallur
+768356	كوغا، فوكوكا	JP	Koga
+823493	كوماتسوشيما	JP	Komatsushima
+862700	كينغ سيتي	US	King City	كاليفورنيا
+80067	كوليدج	US	Coolidge
+2361035	كيندال	US	Kendall	فلوريدا
+755862	كامبريدج	US	Cambridge	ماريلند
+153749	كوفدور	RU	Kovdor
+990168	كيثلي	GB	Keighley
+948168	كلايتون	US	Clayton	كاليفورنيا
+838657	كومورو	JP	Komoro
+1998325	كانتون	US	Canton	مسيسيبي
+550623	كنتسينغن	DE	Kenzingen
+2890184	كسرى-كفرسميع		Kisra-Sumei
+1823331	كاسيلبيري	US	Casselberry
+1773340	كامبي	BR	Cambé
+859290	كلوكيه	US	Cloquet
+482523	كوتنوود هايتس	US	Cottonwood Heights
+103390	ألكسندروفيسك	RU	Alexandrovsk
+857194	كونان	JP	Konan
+863739	كاساوكا	JP	Kasaoka
+277669	كيلي	US	Kyle
+50178	كاوايان	PH	Cauayan
+144057	كامين-نا-أوبي	RU	Kamen-na-Obi
+1193960	كوفينغتون	US	Covington	جورجيا
+155560	كراسنوفايشرسك	RU	Krasnovishersk
+431845	كوسونغ	KP	Kusong
+2153124	كريستفيو	US	Crestview
+79942	كاليرا	US	Calera
+1940361	كليرفيل	US	Collierville
+732549	كيوكوك	US	Keokuk
+1913878	كورالفيل	US	Coralville
+612541	كريف كوير	US	Creve Coeur
+1692	كابادباران	PH	Cabadbaran
+155426	كوتلنيكوفو	RU	Kotelnikovo
+1978865	كولومبيا هايتس	US	Columbia Heights
+2604424	كوكب أبو الهيجاء		Kaukab Abu al-Hija
+981796	كاتي	US	Katy
+532408	كونرسفيل	US	Connersville
+153392	كيرييفسك	RU	Kireyevsk
+325164	كايس	ML	Kayes
+992665	كانوك	GB	Cannock
+838654	كيتا إيباراكي	JP	Kitaibaraki City
+653545	كيتا-أكيتا، أكيتا	JP	Kitaakita
+155553	كراسنوارميسك، ساراتوف أوبلاست	RU	Krasnoarmeysk
+79926	كلاركسفيل	US	Clarksville	أركنساس
+974745	كونييتش	BA	Konjic
+1729385	كاريمجانج	IN	Sribhumi
+145012	كاراسوك	RU	Karasuk
+1003060	كويلوز	PT	Queluz
+749189	كونارك	IN	Konark
+772817	كاسوميغاورا	JP	Kasumigaura
+22689354	كفر سوم		Kafr Sawm
+1629873	كفار أدوميم		Kfar Adumim
+2915770	كعبية طباش حجاجرة		Ka'abiyye-Tabbash-Hajajre
+153511	كاروبانو	VE	Carúpano
+79446	كامدن	US	Camden	أركنساس
+516567	كابلن	DE	Kappeln
+966922	كلايتون	US	Clayton	ميزوري
+380146	كورون فينوستا	IT	Graun im Vinschgau
+156209	كورتامايش	RU	Kurtamysh
+588640	كينمور	US	Kenmore	واشنطن
+2444930	كولوسا	US	Colusa
+1014125	كمال باشا	TR	Kemalpaşa	ولاية إزمير
+1626913	كروكستون	US	Crookston
+695911	كوجي، إيواته	JP	Kuji
+483185	كلينتون	US	Clinton	يوتا
+844056	كايزو	JP	Kaizu
+635547	كلشترباخ	DE	Kelsterbach
+696418	كاتسورا	JP	Katsuura
+79463	كوتنوود	US	Cottonwood
+144097	كاميشكوفو	RU	Kameshkovo
+143557	كالاتش	RU	Kalach
+1643630	كلبجر	AZ	Kalbajar
+838684	كوماغانه	JP	Komagane
+659672	كاتسوراغي	JP	Katsuragi
+148890	كيفيرتسي	UA	Kivertsi
+1020688	كاديز	PH	Cadiz
+79406	كاساس أدوبز	US	Casas Adobes
+974087	كوبيراس كوف	US	Copperas Cove
+6354	كاستل فسكاردو	IT	Castel Viscardo
+6424266	كوبر		Kobar
+2291811	كفار عصيون		Kfar Etzion
+15264	كامينوغورسك	RU	Kamennogorsk
+819672	كومانو	JP	Kumano	ميه
+851155	كاساي، هيوغو	JP	Kasai
+83442	كولو	IN	Kullu
+145567	كاتايسك	RU	Kataysk
+1519069	كيتشوم	US	Ketchum
+1007719	كيسي	KE	Kisii
+522025	كادأولزبورغ	DE	Cadolzburg
+222472	كليفلاند	US	Cleveland	مسيسيبي
+1002525	كوريبيب	MU	Curepipe
+991020	كوشوكتون	US	Coshocton
+846335	كاهوكو، إيشيكاوا	JP	Kahoku
+200763	كيرشهايمبولاندن	DE	Kirchheimbolanden
+153412	كيرينسك	RU	Kirensk
+951659	كليرمونت	US	Claremont	نيوهامبشير
+155923	كوفشينوفو	RU	Kuvshinovo
+532459	كايلو	US	Kailua
+248723	كوشو ياماناشي	JP	Koshu
+1020709	كاتبالوجان	PH	Catbalogan
+985263	كوالينغا	US	Coalinga
+195144	كارول ستريم	US	Carol Stream
+121943	كريست هيل	US	Crest Hill
+779614	كينغسبورغ	US	Kingsburg
+911709	كيكوتشي	JP	Kikuchi
+868777	كونو	US	Conneaut
+754776	كرمنيتسا	SK	Kremnica
+1010228	كارلايل	US	Carlisle
+996804	كوفيفيل	US	Coffeyville
+1723411	كسمار	GN	Kamsar
+696425	كاكودا، مياغي	JP	Kakuda
+2048581	كينستون	US	Kinston
+983745	كامب فيردي	US	Camp Verde
+948360	كريستال	US	Crystal
+667103	كفر مصر، بيسان		Kafr Misr
+727464	كونسبسيون ديل أوروغواي	AR	Concepción del Uruguay
+985266	كورتي ماديرا	US	Corte Madera
+2210265	كورديل	US	Cordele
+2430914	كمال شهر	IR	Kamalshahr
+873558	كوشي	JP	Kōshi-shi
+679249	كالوتشا	HU	Kalocsa
+143813	كامباركا	RU	Kambarka
+545177	كونتسلزاو	DE	Künzelsau
+1484530	كانيوهي	US	Kaneohe
+388435	كوليج بارك	US	College Park	جورجيا
+569684	كيرشهاين	DE	Kirchhain
+990392	كانزاكي	JP	Kanzaki
+5569	كيرشبة	DE	Kierspe
+877689	كامي، كوتشي	JP	Kami
+1010199	كلاركسبورغ	US	Clarksburg	فيرجينيا الغربية
+1001991	كارابانتشيل	ES	Carabanchel
+984605	كيرمان	US	Kerman
+2777753	كفار أورانيم		Kfar HaOranim
+578396	كريفا بالانكا	MK	Kriva Palanka
+973998	كيلغور	US	Kilgore
+155122	كوندروفو	RU	Kondrovo
+156066	كوروفسكوي	RU	Kurovskoye
+376901	كاما، فوكوكا	JP	Kama
+656378	كانيون لاكي	US	Canyon Lake
+325919	كفار تبواح		Kfar Tapuach
+1984097	كليمسون	US	Clemson
+1074503	كوفينغتون	US	Covington	واشنطن
+984538	كروتوشين	PL	Krotoszyn
+957089	كلير ليك	US	Clear Lake
+989873	كريغ	US	Craig	كولورادو
+2204078	كلباء	AE	Kalba
+248378	كاتشانيك	XK	Kaçanik
+576395	كورنينغ	US	Corning	نيويورك
+532803	كالوا	DE	Calau
+835835	كارماذن	GB	Carmarthen
+3841	كولينا	CL	Colina
+155133	كونستانتينوفسك	RU	Konstantinovsk
+745062	كريستون	US	Creston
+13289	كوركولا	HR	Korčula
+156261	كيوسا	RU	Kusa
+684494	كاشيما	JP	Kashima	ساغا
+1903180	كارول	US	Carroll
+850359	كيتسوكي، أويتا	JP	Kitsuki
+79472	كلاي	US	Clay	ألاباما
+2046382	كونان	TR	Gönen	ولاية بالي قصر
+61661	كاندرن	DE	Kandern
+6321	كالفي ديل أومبريا	IT	Calvi dell'Umbria
+315851	كاركار	PH	Carcar
+145552	كاتاف-آيفانوفسك	RU	Katav-Ivanovsk
+842844	كاجاران	AM	Qajaran
+155489	كوتوفسك	RU	Kotovsk
+986894	كابيتولا	US	Capitola
+153655	كيرسانوف	RU	Kirsanov
+154785	كومسومولسك	RU	Komsomolsk
+861283	كوباياشي، ميازاكي	JP	Kobayashi
+2321706	كينغستون	GB	Kingston upon Thames
+2916541	كوخاف هشاحر		Kokhav HaShahar
+1004659	كورتالان	TR	Kurtalan
+2997606	كورنينغ	US	Corning	كاليفورنيا
+974075	كوليفيل	US	Colleyville
+774973	كامبلسفيل	US	Campbellsville
+134086	الكفرة	LY	Al Jawf
+2005284	كنبي	US	Canby
+857293	كامو	JP	Kamo
+877164	كاتو، هيوغو	JP	Katō-shi
+530309	كاركيلا	FI	Karkkila
+956954	كاسبي	GE	Kaspi
+143697	كالينينسك	RU	Kalininsk
+143722	كالتان	RU	Kaltan
+931778	كاليباتريا	US	Calipatria
+33116	كام رنه	VN	Cam Ranh
+578989	كيواني	US	Kewanee
+374636	كينيت	US	Kennett
+155745	كراسنولوبدسك، موردوفيا	RU	Krasnoslobodsk
+62755	كاويت	PH	Kawit
+913420	كيرياس جول	US	Kiryas Joel
+990985	كولبيبر	US	Culpeper
+2896936	كفر قدوم		Kafr Qaddum
+1268163	كولساري	KZ	Kulsary
+1030194	كامبانا، مقاطعة بوينس آيرس	AR	Campana
+982028	كونفيرس	US	Converse
+1658752	كاغان	UZ	Kagan
+777429	كيدرتون	US	Cedartown
+501761	كسينغتون	US	Lexington
+983598	كاليستوغا	US	Calistoga
+1107962	كولدووتر	US	Coldwater
+720604	كنغاور	IR	Kangavar
+2010938	كولومبيا سيتي	US	Columbia City
+2005238	كوسيوسكو	US	Kosciusko
+251137	كنيسنا	ZA	Knysna
+1099274	كلايتون	US	Clayton	كارولاينا الشمالية
+253851	كوديكانال	IN	Kodaikanal
+613813	كوسيغ	HU	Kőszeg
+1897952	كوشتيا	BD	Kushtia
+754338	إلكتون	US	Elkton
+982482	كورو	US	Cuero
+1004062	كلايتون	US	Clayton	أوهايو
+389205	الكنتارا	ES	Alcántara
+565620	كولونغسبورن	DE	Kühlungsborn
+502745	كرويسن	DE	Creußen
+2088176	كارغل	IN	Kargil
+1011016	كفاريلي	GE	Kvareli
+156046	كوريلسك	RU	Kurilsk
+638592	كراسلافا	LV	Krāslava
+1210015	كاغا باندورو	CF	Kaga-Bandoro
+1822776	كورنيليوس	US	Cornelius	أوريغن
+1108185	كوليرين	GB	Coleraine
+505160	كوريتس	DE	Kyritz
+1650594	كي بيسكاين	US	Key Biscayne
+130069	كاناب	US	Kanab
+928609	كلوفيردالي	US	Cloverdale
+1363104	كاناندياجو	US	Canandaigua
+1007028	كولتاغ غروف	US	Cottage Grove
+1650450	كوتاتي، سونوما	US	Cotati
+2898490	كفر راعي		Kafr Rai
+720059	كوهدشت	IR	Kuhdasht
+384755	كورثا ليكس	CA	Kawartha Lakes
+542606	كرايشتال	DE	Kraichtal
+688557	كرانس مونتانا	CH	Crans-Montana
+981520	كاميرون	US	Cameron	تكساس
+516578	كيسوتسكى نوفى ميستو	SK	Kysucké Nové Mesto
+406227	كارنوبات	BG	Karnobat
+877209	كونان كوتشي	JP	Kōnan-shi
+772563	كاراكاراى	BR	Caracaraí
+22470	كيرن	DE	Kirn
+205956	كاندون	PH	Candon
+974334	كورينث	US	Corinth	تكساس
+1022973	كراولي	US	Crowley	لويزيانا
+2028004	كورنيليوس	US	Cornelius	كارولاينا الشمالية
+628311	كيتي هوك	US	Kitty Hawk
+22937	كوزل	DE	Kusel
+502934	كلينغنبرغ آم ماين	DE	Klingenberg am Main
+659042	كوريذالوس	GR	Korydallos
+996502	كلايدبانك	GB	Clydebank
+1014171	كوفينغتون	US	Covington	لويزيانا
+1321824	كاميغيو-كو	JP	Kamigyō-ku
+380987	كوكيوليس	FR	Coquelles
+2915463	كيدار		Kedar
+1150733	كينغستون	US	Kingston	تينيسي
+720421	كلبايكان	IR	Golpayegan
+516262	كمنات	DE	Kemnath
+873572	كونيساكي، أويتا	JP	Kunisaki
+1000191	كامبريدج	US	Cambridge	منيسوتا
+1026631	كويكول	AZ	Goygol
+154648	كودينسك	RU	Kodinsk
+2153623	كوزيتا	US	Cusseta
+1358965	كوهوكو-كو	JP	Kōhoku-ku
+578911	كانتون	US	Canton	إلينوي
+1031051	كام فا	VN	Cẩm Phả
+659887	كوتايام	IN	Kottayam
+133819	كارابانوفو	RU	Karabanovo
+501789	كولونيل هايتس	US	Colonial Heights
+1380598	كوهوس	US	Cohoes
+1004454	كوله	TR	Göle
+539726	كاستلاون	DE	Kastellaun
+994981	كالاوي	US	Callaway
+505176	كالبة	DE	Calbe	سكسونيا أنهالت
+3753	كانيت	CL	Cañete
+155990	كوبينو	RU	Kupino
+655006	كلينتون	US	Clinton	ميزوري
+939677	ككسون	TR	Göksun district
+2415374	كراسنوهوريفكا	UA	Krasnohorivka
+986176	كنوكسفيل	US	Knoxville
+691583	كليفتون	US	Clifton	أريزونا
+877232	كامياماكوسا	JP	Kamiamakusa
+962016	كريستوود	US	Crestwood	ميزوري
+978199	كريستال سيتي	US	Crystal City
+1025149	كاديلاك	US	Cadillac
+155797	كراسني كوت	RU	Krasny Kut
+1376400	كريستيانسبورغ	US	Christiansburg
+578589	كاونتري كلاب هيلز	US	Country Club Hills
+15846	كوتاموباغو	ID	Kotamobagu
+845800	كوشيما، ميازاكي	JP	Kushima
+2495402	كفار فيتكين		Kfar Vitkin
+606385	كوينبيان	AU	Queanbeyan
+1011890	كولدا	SN	Kolda
+755075	كاتونسفيل	US	Catonsville
+1003686	كومينغ	US	Cumming
+3723193	كولوني	US	Colonie
+153636	كيرس	RU	Kirs
+1207746	كيتا	JP	Kita-ku
+2346469	كاليميسا	US	Calimesa
+155732	كراسنولوبدسك، فولغوغراد أوبلاست	RU	Krasnoslobodsk
+397626	كريكفينيسا	HR	Crikvenica
+155365	كوستريافو	RU	Kosteryovo
+475816	كافالير سور مير	FR	Cavalaire-sur-Mer
+1026185	كلابوزو	VE	Calabozo
+12060929	كفر الديك		Kafr ad-Dik
+532613	كيرشن	DE	Kirchen
+932039	كيرتلاند	US	Kirtland
+281481	كانتون	US	Canton	تكساس
+1133193	كوتسفيل	US	Coatesville
+80565	كنيتلينغن	DE	Knittlingen
+517260	كونيغسبرغ إن بايرن	DE	Königsberg in Bayern
+1016933	كوفنتري	US	Coventry	رود آيلاند
+985614	كولاموتو	GA	Koulamoutou
+519859	كولباشي	TR	Gölbaşı
+2398546	كنجزلاند	US	Kingsland
+1048147	كامبونج تشنانغ	KH	Kampong Chhnang
+770309	كوا	VE	Cúa
+769709	كيفيسيا	GR	Kifisia
+990153	كومبرن	GB	Cwmbrân
+970371	كراولي	US	Crowley	تكساس
+575129	كارلينفيل	US	Carlinville
+4702652	الكابري		Al-Kabri
+22957	كاندل	DE	Kandel
+2941325	كوربن	US	Corbin
+1001552	كيراتسيني	GR	Keratsini
+1143712	كاناغاوا-كو	JP	Kanagawa-ku
+963038	كاكاني	BA	Kakanj
+991454	كوكيل	US	Coquille
+779188	كوبر بيدي	AU	Coober Pedy
+534792	كمبرغ	DE	Kemberg
+982603	كالدويل	US	Caldwell	تكساس
+2429670	كانتون	US	Canton	ماساتشوستس
+835856	كورشناي	LT	Kuršėnai
+2638470	كلاركستون	US	Clarkston	جورجيا
+81739	كونيغسبروك	DE	Königsbrück
+756667	كروبينا	SK	Krupina
+674311	كيشفاردا	HU	Kisvárda
+996730	كيريشو	KE	Kericho
+931656	كلاريندا	US	Clarinda
+521702	كرنوت	CF	Carnot
+53503	كاردينالي	IT	Cardinale
+138548	كابي ماي	US	Cape May
+3240325	كيندالفيل	US	Kendallville
+1028151	كروسفيل	US	Crossville
+627970	كايلوا-كونا	US	Kailua-Kona
+1050250	كاتالينا فوتهيلز	US	Catalina Foothills
+613003	كاناسين	MX	Kanasín
+61617	كرغلينغن	DE	Creglingen
+339918	كآوفيرينغ	DE	Kaufering
+370034	كرمي تسور		Karmei Tzur
+980878	كلاركستون	US	Clarkston	واشنطن
+1022290	كافو	ZM	Kafue
+2028144	كيرنيرسفيل	US	Kernersville
+155229	كورابلينو	RU	Korablino
+2360005	كلاركسفيل	US	Clarksville	إنديانا
+145187	كارغات	RU	Kargat
+79607	كوردوفا	US	Cordova	ألاسكا
+6346188	كفر مالك		Kafr Malik
+153453	كيريلوف	RU	Kirillov
+2470953	كلوسون	US	Clawson
+12060997	كفل حارس		Kifl Haris
+50877	كلوتسه	DE	Klötze
+975843	كوفمان	US	Kaufman
+1569290	كوداهي	US	Cudahy	ويسكونسن
+776499	كونسكي	PL	Końskie
+956246	كوينسي	US	Quincy	فلوريدا
+2422689	كيركينتيلوخ	GB	Kirkintilloch
+780330	كاربورو	US	Carrboro
+530197	كوسفيغ	DE	Coswig
+576149	كولومبيا	US	Columbia	إلينوي
+155836	كراسني خولم	RU	Krasny Kholm
+79645	كروسيت	US	Crossett
+60013	كوروتشا	RU	Korocha
+837157	كوفاسنا	RO	Covasna
+1144372	كامدن	US	Camden	كارولاينا الجنوبية
+976381	كارثاغ	US	Carthage
+15232245	كفر عبوش		Kafr Abbush
+503352	كرويت	DE	Kreuth
+424659	كاليدون	CA	Caledon
+1014306	كيبوليتي	AR	Cipolletti
+180290	كوساريسكا دوبيكسا	BA	Kozarska Dubica
+1790832	كوالا كنغسار	MY	Kuala Kangsar
+1027111	كينغتنغ	MM	Kengtung
+617032	كيبوي	RW	Kibuye
+3799117	كفر جمال		Kafr Jammal
+957355	كيرني	US	Kearney	ميزوري
+755090	كلينتون	US	Clinton	ماريلند
+155470	كوتوفو	RU	Kotovo
+177572	كلايد	US	Clyde
+79539	كولومبيانا	US	Columbiana
+222420	كومبولشا	ET	Kombolcha
+378782	كلينتون	US	Clinton	أوكلاهوما
+771781	كربنيش	GR	Karpenisi
+940330	كالاباكا	GR	Kalabaka
+741400	كامبرلي	GB	Camberley
+405120	كافارنا	BG	Kavarna
+515943	كيلينغهوزن	DE	Kellinghusen
+117605	كريبل كريك	US	Cripple Creek
+1028791	كاميرون بارك	US	Cameron Park	كاليفورنيا
+1143667	كمبرلاند	US	Cumberland	رود آيلاند
+575118	كلينتون	US	Clinton	إلينوي
+2920307	كفار هس		Kfar Hess
+1308175	كفار فاربورغ		Kfar Warburg
+507741	كيرشنلاميتس	DE	Kirchenlamitz
+1105423	كوكودي	CI	Cocody
+518505	كوبنهايم	DE	Kuppenheim
+2248743	كيوة	TR	Geyve district
+3860	كونكون	CL	Concón
+2400043	كاسيروس	AR	Caseros
+1742139	كينغز ماونتن	US	Kings Mountain
+6346216	كفر صور		Kafr Sur
+6346169	كفر عين		Kafr Ein
+994129	كونتاغورا	NG	Kontagora
+757225	كوسبيكو	MT	Cospicua
+154669	كوزلوفكا	RU	Kozlovka
+1931279	كولبي	US	Colby
+998858	كلومبينا	US	Columbiana
+2918959	كفر دان		Kafr Dan
+155606	كراسنوزنامينسك	RU	Krasnoznamensk
+513823	كوبس	DE	Küps
+6346798	كاهاما	TZ	Kahama
+974104	كلوت	US	Clute
+389086	كاربونديل	US	Carbondale
+1514833	كوينسي	US	Quincy	واشنطن
+1914623	كريسكو	US	Cresco
+979808	كاغوا	VE	Cagua
+527467	كولوين باي	GB	Colwyn Bay
+83661	كلكام	IN	Kulgam
+2357934	كيركي	TM	Kerki
+946227	كيرميت	US	Kermit
+1013673	إلكورن	US	Elkhorn
+1153908	كانازاوا-كو	JP	Kanazawa-ku
+399425	كاستاف	HR	Kastav
+2251630	كلينتون	US	Clinton	تينيسي
+974733	كوانا	US	Quanah
+2904390	كفر برعم		Kafr Bir'im
+1004448	كرمنجك	TR	Germencik
+66815	كلايتون	US	Clayton	ألاباما
+975782	كولومبوس	US	Columbus	تكساس
+2130302	كيسي	US	Cayce
+1022149	كانديرا	TR	Kandıra district
+3306750	كيرنز	US	Kearns
+1007904	كوشينغ	US	Cushing
+670079	كليفيدون	GB	Clevedon
+996048	كوليج	US	College
+2076280	كولومبيا	US	Columbia	مسيسيبي
+6346227	كفر اللبد		Kafr al-Labad
+1949085	كوبوارا	IN	Kupwara
+1030509	كامبل ريفر، كولومبيا البريطانية	CA	Campbell River
+755130	كلينتون	US	Clinton	كونيتيكت
+817218	كرور	IN	Karur
+982334	كاريزو سبرينغز	US	Carrizo Springs
+1153968	كونان-كو	JP	Kōnan-ku	محافظة كاناغاوا
+2087489	كوتويي	DO	Cotuí
+3129405	كالاي	MM	Kalay
+2890455	الكمانة		Kamanneh
+720616	كامياران	IR	Kamyaran
+5151841	كملا آدرشة صدر	BD	Cumilla Adarsha Sadar Upazila
+982574	كران	US	Crane
+755947	كارني	US	Carney
+1026633	كاليتا أوليفيا	AR	Caleta Olivia
+7003034	كتسير		Katzir
+979151	كوميرك	US	Commerce	تكساس
+1924946	كانفيلد	US	Canfield
+2607431	كستل	TR	Kestel district
+858120	كاغوازو	PY	Caaguazú District
+1125738	كونجليتون	GB	Congleton
+1013504	كارمل	US	Carmel	نيويورك
+1017477	كورتيناي، كولومبيا البريطانية	CA	Courtenay
+2308228	كندربل	IN	Ganderbal
+587094	كريمن	DE	Kremmen
+975928	كروكيت	US	Crockett
+521078	كيرشزيون	DE	Kirchseeon
+203630	كنج	TR	Genç
+2573596	كماليا	PK	Kamalia
+995730	كانال فولتون	US	Canal Fulton
+760594	كامينكا-دنيبروفسكا	UA	Kamianka-Dniprovska
+546485	كاسلفورد	GB	Castleford
+649200	كولومبيا فولز	US	Columbia Falls
+986644	كلوستون	US	Clewiston
+1012064	كارويزاوا	JP	Karuizawa
+10768	كيتسشر	DE	Kitzscher
+842018	كرمباخي	SK	Krompachy
+1141046	كروسبي	GB	Crosby
+1516159	كوليج بلاس	US	College Place
+970199	كانيون لاك	US	Canyon Lake
+1004265	كومارنو	UA	Komarno
+1081284	كيبوشي	CD	Kipushi
+783255	كوبوفار	HU	Kapuvár
+616404	كوينيهامل	GW	Quinhamel
+2305839	كايانزا	BI	Kayanza
+2601326	كولفيل	US	Colville	واشنطن
+170730	كانييه	BW	Kanye
+388767	كارلايسل	US	Carlisle
+536567	كالوندرا	AU	Caloundra
+511908	كوفينغتون	US	Covington	فرجينيا
+1851063	كردامير	AZ	Kurdamir
+574889	كرمي	US	Carmi
+755950	كروفتون	US	Crofton
+2213840	كريسويل	US	Creswell
+541209	كلينتون	US	Clinton	إنديانا
+2327969	ألكوا	US	Alcoa
+1925085	كامبل	US	Campbell
+3749	كايكيونيس	CL	Cauquenes
+518419	كونرن	DE	Könnern
+2231962	كارلايل نيو	US	New Carlisle
+10321288	كيش	IR	Kish
+321107	كَاتِين	RU	Katyn
+3906369	إلكديم	TR	İlkadım
+548653	كلاريون	US	Clarion
+1570157	كاوكاونا	US	Kaukauna
+374095	كلاروفو	SK	Kolárovo
+1003869	كينثيانا	US	Cynthiana
+1012360	كاتوسا	US	Catoosa
+156056	كورولوفو	RU	Kurlovo
+3345323	كاهالو	BD	Kahaloo Upazila
+15554012	كاسولو	TZ	Kasulu
+991602	كانلاون	PH	Canlaon
+1025421	كشك	TR	Köşk
+2430250	كلاركستاون	US	Clarkstown
+1890228	كوفينغتون	US	Covington	تينيسي
+1926997	كوركوران	US	Corcoran	منيسوتا
+154711	كولوغريف	RU	Kologriv
+1905830	كنايتديل	US	Knightdale
+956909	كاميرون	US	Cameron	ميزوري
+972917	كوتولا	US	Cotulla
+2019171	كوفينغتون	US	Covington	إنديانا
+2231996	كورتلاند	US	Cortland	أوهايو
+609892	كاسانساي		Kosonsoy
+1913996	كونكورديا	US	Concordia
+958049	كريت	US	Crete
+106063	كلوريندا	AR	Clorinda
+1994665	كينبونك	US	Kennebunk
+174162	كاسيغوران	PH	Casiguran
+775610	كامروز	CA	Camrose
+2407253	كوتشران	US	Cochran
+968158	كت بانك	US	Cut Bank
+3241371	كويتا	US	Coweta
+255736	كانون فولز	US	Cannon Falls
+1562063	كور بينار	TR	Gürpınar
+1914606	كلاي سنتر	US	Clay Center
+1946865	كارفر	US	Carver
+1003953	كنغال	TR	Kangal
+2198691	كاسون	US	Kasson
+586498	كيدوغو	SN	Kédougou
+2445485	كوليجدال	US	Collegedale
+426209	كلينتون	US	Clinton	ماساتشوستس
+568212	كوس	GR	Kos
+1007046	كنتن	US	Kenton
+2641980	كلينسفيل	US	Collinsville	أوكلاهوما
+1003919	كلكيت	TR	Kelkit
+2282347	كاري	US	Cary	إلينوي
+13420029	كسوا، بنغلاديش	BD	Kachua Upazila
+583450	كيتسين	DE	Ketzin/Havel
+290634	كردة	TR	Gerede
+1807599	كرستوود	US	Crestwood
+143481	كادنيكوف	RU	Kadnikov
+952886	كاروثرزفيل	US	Caruthersville
+1026010	كانال ونشستر	US	Canal Winchester
+278967	كرايبورغ أم إن	DE	Kraiburg
+982585	كولورادو سيتي	US	Colorado City	تكساس
+539604	كرانيشفلد	DE	Kranichfeld
+6346196	كفر نعمة		Kafr Ni'ma
+1025799	كاريبا	ZW	Kariba
+980525	كلوفرليف	US	Cloverleaf
+1996108	كافالير	US	Cavalier
+155532	كراسافينو	RU	Krasavino
+974201	كولمان	US	Coleman	تكساس
+1509984	كولفاكس	US	Colfax
+539554	كوليدا	DE	Kölleda
+575429	كارليل	US	Carlyle
+970397	كنديان	US	Canadian
+2689380	كوميرك	US	Commerce	جورجيا
+79478	كورنينغ	US	Corning	أركنساس
+2592625	كوتكي	PK	Ghotki
+984927	كانوس	FI	Kannus
+2030859	كريستوود	US	Crestwood	كنتاكي
+2872512	كاميلا	US	Camilla
+5029	كولون	CU	Colón
+753851	كامب سبرينغز	US	Camp Springs
+305349	كلينتون	US	Clinton	كارولاينا الشمالية
+2305766	كينغستون	US	Kingston	ماساتشوستس
+2198053	كنوكس	US	Knox
+17980	كاترين	AU	Katherine
+1345604	كامينوكاوا	JP	Kaminokawa
+991515	كنمور	CA	Canmore
+979382	كلاريندون	US	Clarendon
+83681	كليكس	SE	Kalix
+1013549	كانتون	US	Canton	داكوتا الجنوبية
+1345954	كوتا	JP	Kota
+952594	إلكينز	US	Elkins
+953178	كارل جنكشن	US	Carl Junction
+1017691	كولد لايك	CA	Cold Lake
+913399	كومباكونام	IN	Kudanthaiyan
+755962	إلكريدج	US	Elkridge
+146659	كلافام	GB	Clapham
+3510599	كيفي	NG	Keffi
+998951	كولورادو سيتي	US	Colorado City	أريزونا
+1274263	كوكمور	RU	Kukmor
+3618115	كوباريد	SI	Kobarid
+1014285	ألكساندريا	GR	Alexandreia
+1204099	كومونو	JP	Komono
+6783	كونيغشتاين	DE	Königstein
+993714	كينورا	CA	Kenora
+981859	كلاركسفيل	US	Clarksville	تكساس
+754698	كوكيسفيل	US	Cockeysville
+2074188	كلينتون	US	Clinton	كارولاينا الجنوبية
+142076	كاندياك	CA	Candiac
+2182879	كوتو دي كازا	US	Coto de Caza
+136618	كي لارغو	US	Key Largo
+578447	كاونتريسايد	US	Countryside
+3345706	كالائي	BD	Kalai Upazila
+1505746	كونيل	US	Connell
+917865	كيلدير	IE	Kildare
+1977737	كراتوفو	MK	Kratovo
+1061305	كلارنس	US	Clarence
+982045	كليفلاند	US	Cleveland	تكساس
+2068090	كاسل بينس	US	Castle Pines
+976759	كونتزي	US	Kountze
+61711	كولسهايم	DE	Külsheim
+3892	كيوراناي لاهيو	CL	Curanilahue
+955205	كونراد	US	Conrad
+2746261	كولد سبرينغ	US	Cold Spring
+990875	كيلوغ	US	Kellogg
+26488	كيندال	US	Kennedale	تكساس
+3619808	كينغ سيتي	US	King City	أوريغن
+79387	كامدين	US	Camden
+1374740	كيف سبرينغ	US	Cave Spring
+2248859	كمشبازار	TR	Gümüşhacıköy
+636133	كاتسن إلنبوغن	DE	Katzenelnbogen
+2709049	كيراز	TR	Kiraz district
+1126267	كونيلسفيل	US	Connellsville
+612696	كاليس	US	Calais
+1003894	كلنار	TR	Gülnar
+1986523	كورنينج	US	Corning
+1107717	كولتشستر	US	Colchester
+1023513	كوراخوف		Kurakhove
+1065481	كلي إلوم	US	Cle Elum
+550808	كالا	DE	Kahla
+1042291	كوكوراكيتا-كو	JP	Kokurakita-ku
+18651998	كوكودالا	CN	Kokdala
+2564821	كاندوكور	IN	Kandukur
+575272	كارولتون	US	Carrollton	إلينوي
+754074	كلاركسبورغ	US	Clarksburg	ماريلند
+3459236	كورام	US	Coram
+371354	كاستيلار	AR	Castelar
+996351	كارينغتون	US	Carrington
+1630122	الكويسكار	ES	Alcuéscar
+1982665	كسيطة	MA	Kassita
+720643	كردكوي	IR	Kordkuy
+1794350	كورشالوي	RU	Kurchaloy
+2565407	كوخوتيبيكه	SV	Cojutepeque
+1926675	كاليدونيا	US	Caledonia
+992087	كمرر	US	Kemmerer
+372482	كالتن نوردهايم	DE	Kaltennordheim
+1015373	كروم	US	Krum
+153734	كنياغينينو	RU	Knyaginino
+1827015	كوردس	TR	Gördes
+1131767	كربونديل	US	Carbondale
+163352	كونغوسي	BF	Kongoussi
+1823735	كناكار زيتون	AM	Kanaker-Zeytun
+402839	كرومويل	US	Cromwell
+195492	كيباها	TZ	Kibaha
+1133095	كليرتون	US	Clairton
+1044689	كارورا	VE	Carora
+955300	كيمبال	US	Kimball
+1513976	كوبيفيل	US	Coupeville
+888418	كوار	IR	Kavar
+755958	كلايمونت	US	Claymont
+990215	كول حصار	TR	Gölhisar
+189392	الكرنك	EG	Karnak
+1203992	كانيه	JP	Kanie
+3459193	كوماك	US	Commack
+993688	كوجكز	TR	Köyceğiz
+1928358	كوارتز هيل	US	Quartz Hill
+978569	كولونيا	US	Colonia
+3742	كاسابلانكا	CL	Casablanca
+1134019	كيوتا-كو	JP	Kiyota-ku
+139588	كوت سان لوك	CA	Côte Saint-Luc
+593256	كوروكشترا	IN	Kurukshetra
+2008189	كوربا	IN	Korba
+776887	كورونيغالا	LK	Kurunegala
+1221976	كومودورو	BR	Comodoro
+504132	كولمبيرغ	DE	Colmberg
+3110254	كابولي	US	Kapolei
+80062	كلينتون	US	Clinton	أركنساس
+1903373	كوريدون	US	Corydon
+1100440	كليمونس	US	Clemmons
+987296	كولما	US	Colma
+722982	كاسان	UZ	Koson
+674175	كامبوف	CD	Kambove
+3885	كيوراكافاي	CL	Curacaví
+959254	كوستريب	US	Colstrip
+858201	كوكورامينامي-كو	JP	Kokuraminami-ku
+130074	كاسل دايل	US	Castle Dale
+587152	كاسونغو	CD	Kasongo
+2029051	كيل ديفل هيلز	US	Kill Devil Hills
+1007418	كوبورغ	CA	Cobourg
+1004418	كارليسل	US	Carlisle
+2004588	كابانيما	BR	Capanema
+960258	كونوهانا-كو	JP	Konohana-ku
+909281	كراسنو ناد كيسوتسو	SK	Krásno nad Kysucou
+1562333	كوزلباغجة	TR	Güzelbahçe district
+173404	كولومبيو	PH	Columbio
+116524	كاوبيلا	BF	Koupéla
+754385	كيترينج	US	Kettering
+79704	كليو	US	Clio
+1017358	كافينغ	PG	Kavieng
+2195685	كوتونوود	US	Cottonwood
+3696367	كهاريان	PK	Kharian
+56114	كوينتيرو	CL	Quintero
+785408	كلادووتر	US	Gladewater
+135667	كرالوسكي خلمتش	SK	Kráľovský Chlmec
+2027835	كونوفر	US	Conover
+1347195	كوماتوري	JP	Kumatori
+684627	كلاي	US	Clay	نيويورك
+1235307	كان	GB	Calne
+580968	كابوداري	VE	Cabudare
+2080364	كونست	GB	Consett
+3693997	كورونل سواريز	AR	Coronel Suárez
+1011883	كيربي	US	Kirby
+1034417	كاب إليزابث	US	Cape Elizabeth
+145669	كيدروفي	RU	Kedrovy
+3847	كولتايكو	CL	Coltauco
+1107673	كولكابيرهوا	BO	Colcapirhua
+1283513	كوماسي	CI	Koumassi
+52602	كوالكواي	AR	Gualeguay
+1002807	كاشيو	GW	Cacheu
+729559	كاربنكرو	US	Carencro
+1860831	كاريماما	BJ	Karimama
+969004	كوتلفيل	US	Cottleville
+645351	كرامفوش	SE	Kramfors
+600513	كونكورد	US	Concord	ميزوري
+978718	كولشستر	US	Colchester
+1346830	كوريو	JP	Kōryō-chō
+726538	كابيزويلا ديل فالي	ES	Cabezuela del Valle
+79307	كيف سبرينغز	US	Cave Springs
+754233	كالفرتون	US	Calverton	ماريلند
+4079521	كيبومن	ID	Kebumen
+2901102	كلياقة	TR	Gölyaka
+1008765	كليذرو	GB	Clitheroe
+976576	كين	US	Keene	تكساس
+12832	كابوغاو	PH	Cabugao
+2600941	كلايتون	US	Clayton	جورجيا
+2469070	كيركبي	GB	Kirkby
+1009261	كارليون	GB	Caerleon
+3843	كوليبيولي	CL	Collipulli
+975882	كويتمان	US	Quitman
+79266	كريولا	US	Creola
+1135270	كوراليس	US	Corrales
+1204741	كومانو	JP	Kumano	محافظة هيروشيما
+2919610	كينغزفورد	US	Kingsford
+2546427	كلاركسفيل	US	Clarkesville	جورجيا
+2112791	كنارك	IR	Konarak
+2076159	كونواي	US	Conway	نيوهامبشير
+1203533	كاننامي	JP	Kannami
+1133690	كليرفيلد	US	Clearfield	بنسيلفانيا
+2092522	كينيث سيتي	US	Kenneth City
+575427	كولونا	US	Colona
+1000823	كمالية	TR	Kemaliye
+617647	كوميندادور، الياس بينيا	DO	Comendador
+1632497	كانياميرو	ES	Cañamero
+170715	كاساني	BW	Kasane
+1707629	كرداس بور	IN	Gurdaspur
+1949385	كيتهال	IN	Kaithal
+3345863	كالدونيا	US	Caledonia
+1347353	كايتا	JP	Kaita
+406353	كوايان	PH	Kawayan
+862556	كليبر	IR	Kaleybar
+2329622	الكرمك	SD	Kurmuk
+1204596	كوتشان	JP	Kutchan
+917848	كيلز	IE	Kells
+988747	كانون بيتش	US	Cannon Beach
+1026256	كاميري	BO	Camiri
+1570063	كولومبوس	US	Columbus	ويسكونسن
+483276	كولفيل	US	Coalville	يوتا
+2471469	كابالو	CD	Kabalo
+79249	كوردوفا	US	Cordova	ألاباما
+1035471	كاراز	PE	Caraz
+1309107	كاراثا	AU	Karratha
+995656	كارستوس	GR	Karystos
+1043575	كارميلو، أوروغواي	UY	Carmelo
+505242	كوبفربرغ	DE	Kupferberg
+681531	كوتنغبرون	AT	Kottingbrunn
+3709610	كليفتون بارك	US	Clifton Park
+979959	كلود	US	Claude
+1517180	كاسكيد	US	Cascade
+1013827	كيلوينينغ	GB	Kilwinning
+1204302	كامييتشي	JP	Kamiichi
+2029553	كينغ	US	King
+1979185	كوينسي	US	Quincy	كاليفورنيا
+2429681	كوهاسيت	US	Cohasset
+372315	كارفير	US	Carver
+3878	كونكو	CL	Cunco
+3708	كالديرا	CL	Caldera
+2876630	كروتون أن هادسون	US	Croton-on-Hudson
+882907	كوروزال تاون	BZ	Corozal
+2398391	كالوميت بارك	US	Calumet Park
+737375	كيمين	KG	Kemin
+3736	كاراهيو	CL	Carahue
+1345287	كاميساتو	JP	Kamisato
+2450147	كنتفيلد	US	Kentfield
+5026722	كاميلوس	US	Camillus
+2901109	كينوك	TR	Göynük
+3295716	كوليسفيل	US	Colesville
+1011935	كورون	TR	Gürün
+79527	كلارندون	US	Clarendon
+3240418	كانيلتون	US	Cannelton
+1206141	كاسويا	JP	Kasuya
+1024093	كورونا دي توكسون	US	Corona de Tucson
+175197	كونوفيتسه	CZ	Kunovice
+943807	كشاب	TR	Keşap
+1028261	كامبريدج	NZ	Cambridge
+1343733	كوشيموتو	JP	Kushimoto
+782190	كاكا، تركمانستان	TM	Kaka
+241684	كوكرماوث	GB	Cockermouth
+1020595	كوفنتري	US	Coventry	كونيتيكت
+684152	كاروزي	BI	Karuzi
+3452286	كوبيغ	US	Copiague
+667652	كينكالا	CG	Kinkala
+1027843	كوروغوي	TZ	Korogwe
+2159855	كهنوج	IR	Kahnuj
+142117	كيركلاند	CA	Kirkland
+3880	كيورا كايتشن	CL	Curacautín
+142107	كووانسفيل	CA	Cowansville
+2640808	كيروندو	BI	Kirundo
+921285	كاليفورنسكي	US	Kalifornsky
+927767	كينسينغتون	US	Kensington
+1131752	كولونيال بارك	US	Colonial Park
+1023324	كوبروكوي	TR	Köprüköy
+559793	كايميتو	CU	Caimito
+1024703	كابيله	NL	Kapelle
+958240	كامبرلاند	US	Cumberland
+2670586	كوروبي	GR	Koropi
+3691	كالبوكو	CL	Calbuco
+1206876	كاندا	JP	Kanda
+753650	كيمب ميل	US	Kemp Mill
+731232	كوروسا	GN	Kouroussa
+3850	كومباربالا	CL	Combarbalá
+1735290	كاسومكنت	RU	Kasumkent
+1123806	كونسبسيون	AR	Concepción
+524984	كيهيدي	MR	Kaédi
+2442973	كال سيتي	US	Coal City
+754904	كلوفيرلي	US	Cloverly
+754623	كاليفورنيا	US	California
+2551174	كول مرمرة	TR	Gölmarmara district
+3452755	كينمور	US	Kenmore	نيويورك
+2087488	كاماتيرو	GR	Kamatero
+146696	كيننجتون	GB	Kennington
+1741385	كيلينغلاي	US	Killingly
+1089271	كيب ماي كورت هاوس	US	Cape May Court House
+1044392	كارولينا	US	Carolina Beach
+1347734	كاهوكو	JP	Kahoku
+3804	كوديجيو	CL	Codegua
+65881	كليفلاند	US	Cleveland	ألاباما
+1242795	كيندرفورد	GB	Cinderford
+2574398	كلارندون هيلز	US	Clarendon Hills
+754697	كورال هيلز	US	Coral Hills
+1351649	كيتاجيما	JP	Kitajima
+1203551	كاساماتسو	JP	Kasamatsu
+3807	كويليميو	CL	Coelemu
+1530148	كاتومبا	AU	Katoomba
+1357008	كورياما	JP	Kuriyama	هوكايدو
+942587	كلاله	IR	Kalaleh
+204957	كالوندبورغ	DK	Kalundborg
+1513681	كامياه	US	Kamiah
+1999201	كاندو	US	Cando
+2305508	كانان	JP	Kanan
+711744	كونان-كو	JP	Kōnan-ku	نييغاتا
+2602007	كوفا	TT	Couva
+2624781	كرهرود	IR	Karahrud
+1021748	كيوبور	VE	Quíbor
+2843528	كلايبول	AR	Claypole, Buenos Aires
+981618	كامب سويفت	US	Camp Swift
+2598762	كومج	TR	Gömeç district
+722938	كتاب	UZ	Kitab
+1347240	كاواماتا	JP	Kawamata
+1023286	كرجوش	TR	Gercüş
+1110973	كورونورا	AU	Kununurra
+985374	كوندارا	GN	Koundara
+549434	كاتالينا	US	Catalina
+372402	كاستروفيل	US	Castroville
+2097797	كاسيلدا	AR	Casilda
+1018531	كركاميش	TR	Karkamış district
+3002001	كريغ	US	Craig	ألاسكا
+840817	كوردون	FR	Cordon
+1778824	كوي سنجق	IQ	Koy Sanjaq
+1154058	كويزالتيبيك	SV	Quezaltepeque
+1132048	كوري	US	Corry
+1033861	كانتون	US	Canton	كونيتيكت
+1203970	كاواجيما	JP	Kawajima
+1088989	كيندال بارك	US	Kendall Park
+1358949	كوساتسو	JP	Kusatsu	غونما
+1023265	كيبان	TR	Keban
+6346073	كافانتشان	NG	Kafanchan
+3088094	كونغولو	CD	Kongolo
+1205184	كوري	JP	Koori
+1023301	كماخ	TR	Kemah
+3288991	كاتسكيل	US	Catskill
+991363	كورنر بروك	CA	Corner Brook
+738869	كركبي إن آشفيلد	GB	Kirkby-in-Ashfield
+1203559	كانماكي	JP	Kanmaki
+1203490	كومياما	JP	Kumiyama
+2230289	كلوفر	US	Clover
+1345551	كاواغويه	JP	Kawagoe	ميه
+2625521	كيتابانغ	ID	Ketapang
+4259064	كليمنتي	SG	Clementi
+1204518	كيتاهيروشيما	JP	Kitahiroshima	محافظة هيروشيما
+1236657	كاليفالا	RU	Kalevala
+3836	كولبيون	CL	Colbún
+2545818	كليبورن	US	Claiborne
+1203523	كانرا	JP	Kanra
+1206602	كياما	JP	Kiyama
+2639152	كبودرأهنغ	IR	Kabudarahang
+1357226	كاميفورانو	JP	Kamifurano
+3296036	كينغستون	US	Kensington	كاليفورنيا
+1203880	كاواي	JP	Kawai
+1028175	كمبورن	GB	Cambourne
+1015322	كوملو	TR	Kumlu district
+3321421	كوت رادها كشن	PK	Kot Radha Kishan
+1023277	كاراز	TR	Kocaköy district
+1350770	كيموتسوكي	JP	Kimotsuki
+1138239	كورا	AU	Cowra
+1051957	كايامب	EC	Cayambe
+954186	كاملبتاون	AU	Campbelltown
+2637921	كاهالوشو	US	Kahaluu
+1041805	كارليلس	US	Carlisle
+6359633	كمرنجير سر	BD	Kamrangirchar Thana
+1156423	كيكويو	JP	Kikuyō-machi
+1010149	كارازهال	KZ	Karazhal
+970187	كينغزلاند	US	Kingsland
+124129	كليركينويل	GB	Clerkenwell
+5491590	كبيروالا	PK	Kabirwala
+3728	كالي ارغا	CL	Calle Larga
+1155233	كامي	JP	Kami	هيوغو
+2528602	كامارغو	MX	Santa Rosalía de Camargo
+1350786	كونيتومي	JP	Kunitomi
+2614223	كليشاد و سودرجان	IR	Kelishad va Sudarjan
+1205414	كامي	JP	Kami	مياغي
+48290	كوسكيون	AR	Cosquín
+26772254	كريستيانساند	NO	Kristiansand
+1202613	كايسي	JP	Kaisei
+1742162	كينغستون	US	Kingston	رود آيلاند
+6380021	كاوخالي، رانغاماتي	BD	Kawkhali (Betbunia) Upazila
+3817549	كوت الأمير عبد الله	IR	Kut-e Abdollah
+1346882	كاميتوندا	JP	Kamitonda
+1615957	كلبورن	GB	Golborne
+1202775	كوجوكوري	JP	Kujūkuri-machi
+1347536	كيسو	JP	Kiso
+1205431	كاغاميشي	JP	Kagamiishi
+142391	كارينيون	CA	Carignan
+1376378	كولينسفيل	US	Collinsville
+2283865	كولد سبرينغز	US	Cold Springs
+544320	كيتغوم	UG	Kitgum
+1753407	كيا شهر	IR	Kiashahr
+2450850	كهريزك	IR	Kahrizak
+1271483	كوتوهيرا	JP	Kotohira
+2024212	كينغز غرانت	US	Kings Grant
+1155179	كاميغوري	JP	Kamigori
+936861	كريستوود	US	Crestwood Village	نيوجيرسي
+1383599	كليموفو	RU	Klimovo
+1011819	كادوقلي	SD	Kaduqli
+1203696	كيتاغاتا	JP	Kitagata
+2338679	كاليفيا ثوريكو	GR	Kalyvia Thorikou
+1205722	كانيغاساكي	JP	Kanegasaki
+1968268	كيجاللا	LK	Kegalle
+1860411	كوتلرفيل	US	Cutlerville
+1002766	كولتسوفو	RU	Koltsovo, Novosibirsk Oblast
+754571	كابي سانت كلير	US	Cape St. Claire
+1203236	كيوتامبا	JP	Kyōtanba-chō
+9017250	كرمانة	UZ	Karmana
+3346052	كافتاي	BD	Kaptai Upazila
+2502864	كينوود	US	Kenwood
+2670812	كل يالي	TR	Gülyalı district
+1814407	كونينغ تاورز نوتيلوس بارك	US	Conning Towers Nautilus Park
+3460406	كينغز بارك	US	Kings Park
+150214	كيلبيرن	GB	Kilburn
+8264065	كنبلة	LK	Gampola
+971555	كنيادا دي غوميز	AR	Cañada de Gómez
+862767	كاكي	IR	Kaki
+1138788	كراميرتون	US	Cramerton
+1205612	كونيمي	JP	Kunimi
+981365	كانوتيلو	US	Canutillo
+2304507	كينغستون	US	Kingston	نيوهامبشير
+2330283	كاتشيفيل	NL	Kaatsheuvel
+1290928	كاريكارا ديل أورينوكو	VE	Caicara del Orinoco
+1010328	كيلسيث	GB	Kilsyth
+982128	كاميرون بارك	US	Cameron Park	تكساس
+2067514	كينيل، كولومبيا البريطانية	CA	Quesnel
+1010263	كودنبيت	GB	Cowdenbeath
+1204853	كوتورا	JP	Kotoura
+1190869	كاتيو	GW	Catió
+1737290	كاوامبوا	ZM	Kawambwa
+1134882	كاميبل تاون	US	Campbelltown
+654945	كيلسو	GB	Kelso
+1205469	كادنا	JP	Kadena
+1358885	كيسيدوغو	GN	Kissidougou
+1010287	كواجوك	SS	Kuajok
+1027277	كوجليقوناق	TR	Güçlükonak
+1346757	كاميكاوا	JP	Kamikawa	محافظة سايتاما
+3317346	كتم	SD	Kutum
+3312424	كاتاكاوس	PE	Catacaos
+2374484	كولن	GB	Colne
+1009509	كولاك	AU	Colac
+1206042	كاواساكي	JP	Kawasaki
+5028588	كامبتون هيلز	US	Campton Hills
+1833112	كروثورن	GB	Crowthorne
+3449107	كينغز بوينت	US	Kings Point
+3864	كونتيولمو	CL	Contulmo
+2383121	كومستوك بارك	US	Comstock Park
+1203117	كيهو	JP	Kihō-chō
+141547	كونتركور	CA	Contrecœur
+3193663	كاسانغولو	CD	Kasangulu
+2007905	كامدن	US	Camden	مين
+2672756	كدل	TR	Güdül
+1351626	كوروشيو	JP	Kuroshio
+475022	كومبرلاند	US	Cumberland
+1206086	كوميجيما	JP	Kumejima
+5179975	كوكساكي	US	Coxsackie
+2736106	كروس لانيس	US	Cross Lanes
+1203304	كواتشي	JP	Kawachi
+1350072	كاميتا	JP	Kamiita
+1351015	كيهوكو	JP	Kihoku
+6346193	كفرنبل	SY	Kafr Nabl
+763770	كوزوفسكا كامينيتشا		Kamenica, Kosovo
+1026779	كاستليغار، كولومبيا البريطانية	CA	Castlegar
+964194	كاوامينامي	JP	Kawaminami
+629799	كوراته	JP	Kurate
+2450904	كت أوف	US	Cut Off
+3303674	كاسر	US	Kaser
+1205839	كادوغاوا	JP	Kadogawa
+1155215	كاميكاوا	JP	Kamikawa	هيوغو
+2534936	كيابمبا	PE	Quillabamba
+1156219	كيبيتشو	JP	Kibi-chūō Chō
+13025	كيوراريهيو	CL	Curarrehue
+1351145	كيتاناكاغوسوكو	JP	Kitanakagusuku
+605972	كينغاروي	AU	Kingaroy
+2125846	كوتاج غروف	US	Cottage Grove
+1351134	كوماكغين	JP	Kumakogen
+1974698	كويمانس	US	Coeymans
+1155346	كاغامينو	JP	Kagamino
+1753380	كوتشصفهان	IR	Kuchesfahan
+1203943	كيسوساكي	JP	Kisosaki
+5033871	كانتون	US	Canton	نيويورك
+1953159	كارليس	US	Carlyss
+1203580	كيونان	JP	Kyonan
+1738431	كلاردشت	IR	Kelardasht
+784698	كاواتانا	JP	Kawatana
+1350738	كين	JP	Kin
+1002580	كويدو	SL	Koidu
+3056013	كوناي سنير	TR	Güneysınır district
+3710260	كازينوفيا	US	Cazenovia
+913820	كابولتشر	AU	Caboolture
+2581413	كوفدالي	US	Covedale
+913181	كولوندا	RU	Kulunda
+3250597	كوداد	IN	Kodad
+1354747	كورا	JP	Kōra-chō
+1010019	كامنوك	GB	Cumnock
+1786728	كرسنة	UA	Krasnoilsk
+2620904	كميجان	IR	Komijan
+1018945	كبويتا	SS	Kapoeta
+1797313	كرتون	TR	Kürtün
+257417	كايتيا	NZ	Kaitāia
+2212083	كيمبرلي	US	Kimberly
+1522979	كرنفيلد	GB	Cranfield
+1129877	كوبرتاون	BS	Coopers Town
+1001226	كامبومبو	ZM	Kabompo
+933194	كوينسام، دورانغو	MX	Cuencamé
+1205954	كايو	JP	Kaiyō-chō
+2877571	كالفرتون	US	Calverton	نيويورك
+1023262	كيغة	TR	Kiğı
+1354884	كيمينو	JP	Kimino
+4702665	الكرمة	IQ	Al-Karmah
+1232016	كاسيس	UG	Kasese
+1011669	كيلو	TD	Kélo
+744317	كلستك	GB	Calstock
+1003328	كارازبورغ	NA	Karasburg
+1206640	كيكاي	JP	Kikai
+2938844	كاريبيتو	VE	Caripito
+72216	كيو	AU	Kew
+3708470	كراوفورد	US	Crawford
+1026705	كيباريسيا	GR	Kyparissia
+1018257	كوموكس، كولومبيا البريطانية	CA	Comox
+14220105	كالبيتيا	LK	Kalpitiya
+2300996	كوفرشم	GB	Caversham
+1184816	كوسو	JP	Kusu
+1347231	كاواكيتا	JP	Kawakita
+546193	كولومبيا	US	Columbia	كونيتيكت
+1741387	كيلينغورث	US	Killingworth
+3708314	كيركلاند	US	Kirkland	نيويورك
+3709224	كاندور	US	Candor
+149680	كوكفوستيرز	GB	Cockfosters
+1203748	كوابه	JP	Kawabe
+1027634	كابوسكاسينغ	CA	Kapuskasing
+3476774	كامبرلاند هيل	US	Cumberland Hill
+1380087	كلتة زمور		Guelta Zemmur
+1206156	كينكو	JP	Kinko
+348737	كاني دينار	IR	Kani Dinar
+1354347	كيووا	JP	Kyowa
+739318	كينغسبوري	US	Kingsbury
+1129726	كوما	AU	Cooma
+1203861	كاوازو	JP	Kawazu
+3708897	كينت	US	Kent	نيويورك
+147127	كينغزبري	GB	Kingsbury
+3119508	كيكو	MA	Guigou
+4811309	كتالم و سادات شهر	IR	Ketalem and Sadat Shahr
+2626972	كلات	IR	Kalat
+1754184	كلاتشاي	IR	Kelachay
+142053	كوتيكوك	CA	Coaticook
+81020	كهريزسنغ	IR	Kahriz Sang
+253296	ألكسندروف غاي	RU	Alexandrov Gai
+1350804	كاميجيما	JP	Kamijima
+14283672	كيبيهو	CN	Xiangcheng Town
+2153507	كنغز كروس	GB	Kings Cross
+2088319	كابرا	IE	Cabra
+1348181	كاريبيب	NA	Karibib
+1022781	كليفراك	US	Claverack
+2835036	كورتلاندفيل	US	Cortlandville
+3792498	كوشنارينكوفا	RU	Kushnarenkovo
+287401	ألكسييفسكويي	RU	Alexeyevskoye
+2446069	كانتربوري	US	Canterbury
+11113457	كياوتو	CN	Qiaotou Town
+972924	كاروماي	JP	Karumai
+743420	كرانيدي	GR	Kranidi
+3492582	كينكاردين	CA	Kincardine
+4165658	كفر صقر	EG	Kafr Saqr
+1206934	كوهوكو	JP	Kōhoku-machi
+2614211	كوشك	IR	Kushk
+146676	كرايفورد	GB	Crayford
+1784816	كورسور	DK	Korsør
+2058593	ألكسندرا ، نيوزيلندا	NZ	Alexandra
+1129607	كوهم	GB	Cookham
+1619596	كيمبسي	AU	Kempsey
+2437207	كوهسار	IR	Kuhsar
+1153721	كوزاكي	JP	Kōzaki-machi
+3710140	كورنوال	US	Cornwall
+1013339	كايابوي	NZ	Kaiapoi
+2671163	كوجة	TR	Güce
+2633975	كرند غرب	IR	Kerend-e Gharb
+3316435	كومستوك الشمالية الغربية	US	Comstock Northwest
+1734917	كاسيمبا	ZM	Kasempa
+130685	كولي	AU	Collie
+3111649	كلميمة	MA	Goulmima
+2420710	كولون، بوينس آيرس	AR	Colón
+1184672	كوكونوه	JP	Kokonoe
+635215	كوالي	KE	Kwale
+1184749	كوسا	JP	Kōsa-machi
+888217	كنارتخته	IR	Konartakhteh
+573632	كاوارا	JP	Kawara
+647356	كوبورغ	AU	Coburg
+2222003	كرونينويتر	US	Kronenwetter
+1184801	كاشيما	JP	Kashima	كوماموتو
+3357981	كلاركسون	US	Clarkson
+2376216	كليفتون	GB	Clifton	المملكة المتحدة
+1771099	كاريز	IR	Kariz, Razavi Khorasan
+1747359	كوسة	TR	Köse
+2416601	كوهبنان	IR	Kuhbanan
+147120	كنسال غرين	GB	Kensal Green
+141571	كوتو دو لاك	CA	Coteau-du-Lac
+12234875	كريفات	MA	Krifate
+970821	كورينث	US	Corinth	نيويورك
+3708350	كيركوود	US	Kirkwood	نيويورك
+142239	كوكشاير ايتون	CA	Cookshire-Eaton
+1205166	كوزوماكي	JP	Kuzumaki
+6346221	كفرزيتا	SY	Kafr Zita
+2778894	كلوانق	IR	Kolvanaq
+2633334	كلار آباد	IR	Kelarabad
+1733889	كارلوفاسي	GR	Karlovasi
+1206635	كوتاكه	JP	Kotake
+3709272	كونكورد	US	Concord	نيويورك
+2407947	كشكسراي	IR	Koshksaray
+6441911	كفرعوان	JO	Kufr 'Awan
+3309297	كرانبورن	AU	Cranbourne
+2620893	كوناني	IR	Kunani
+4364149	كومله	IR	Kumeleh
+1827217	كتونهم	GB	Cottenham
+1154656	كانديلاريا دي لا فرونتيرا	SV	Candelaria de la Frontera
+1014394	كاناواكي	CA	Kahnawake
+6685692	كانوني	UG	Kanoni
+11073110	كابكا	CN	Qabqa
+3792537	كارماسكالي	RU	Karmaskaly
+1204025	كاوانيهون	JP	Kawanehon
+1206598	كوغه	JP	Kōge-machi
+2602934	كوماركا ناخيرا	ES	Comarca de Nájera
+2714384	كيراتيا	GR	Keratea
+1711565	كوروش	RU	Kurush
+13914060	كينغكوان	CN	Qingquan Town
+4872110	كاواد	AZ	Cavad
+3395964	كوفاليا	GR	Koufalia
+3007503	كوماناكوا	VE	Cumanacoa
+2633218	كياكلا	IR	Kiakola
+540975	كامبريا	US	Cambria
+988103	كهوتة	PK	Kahuta
+1013257	كوكنزي أند بورت سيتون	GB	Cockenzie and Port Seton
+4061840	ألكسييفكا	RU	Alexeyevka	بشكيرستان
+2346743	كوددينغتون	GB	Cuddington
+2950062	ألكسندروفسكويي	RU	Alexandrovskoye
+6410537	كيندامبا	CG	Kindamba
+4118025	كفر سعد	EG	Kafr Saad
+81234	كركوند	IR	Karkevand
+3185775	كولهوذهفوشي	MV	Kulhudhuffushi
+5192880	كولتشث	GB	Culcheth
+3708795	كونكلين	US	Conklin
+3709221	كولينس	US	Collins
+60855670	كبكابية	SD	Kebkabiya
+899563	كومبانا	RO	Cumpăna
+2626650	كيتسكاني	MD	Chițcani
+1771078	كندر	IR	Kondor
+5351492	الكدية البيضاء	MA	El Koudia El Beida
+1072214	ألكينو-2، باسكورتوستان	RU	Alkino-2
+12234693	كرديد	MA	Kridid
+1559368	كونان	TR	Gönen	ولاية إسبرطة
+6395311	كتامة	MA	Ketama
+2291815	ألكان-كالا، سيسينيجا	RU	Alkhan-Kala
+247843	كاردونا، أوروغواي	UY	Cardona
+5138934	كويلسكيل	US	Cobleskill
+3199237	كوبيا	GN	Koubia
+54117	كارهيو	AR	Carhué
+773219	كلينن أؤل	RU	Kalininaul
+12235795	كلدمان	MA	Galdamane
+4817429	كمال باشا	TR	Kemalpaşa	ولاية أرتوين
+12234621	كدية بني دغوغ	MA	Koudiat Bni Dghough
+954528	كدوورث	GB	Cudworth
+2423373	كلاته خيج	IR	Kalateh Khij
+3476871	كارنيز بوينت	US	Carneys Point
+5039632	كارينغبا	AU	Caringbah
+2061387	كوكس غرين	GB	Cox Green
+942696	كينغستون	AU	Kingston	تسمانية
+2918802	كامبرداون	AU	Camperdown
+1205734	كونوه	JP	Kunohe
+3119166	كوني جوجو	KM	Koni-Djodjo
+657126	كوغارة	AU	Kogarah
+3111760	كرامة	MA	Gourrama
+4217549	كاتير يورت	RU	Katyr-Yurt
+13359779	كاتو أكيا	GR	Kato Achaia
+2420754	كشكوئيه	IR	Koshkuiyeh
+3400478	كريا فريسي، بيلا	GR	Krya Vrysi
+1846916	كلنبروك	GB	Colnbrook
+3192173	كالفو	CM	Kalfou
+1015056	كالابو	ZM	Kalabo
+4357648	كوه بايه	IR	Kuhpayeh
+12912940	كونغسفنجر	NO	Kongsvinger
+20385749	الكنتور	MA	El Gantour
+14249605	كويهوا	CN	Cuihua Town
+6441918	كفر راكب	JO	Kufr Rakeb
+1135200	كريونيريون، أتيكي	GR	Kryoneri
+4063183	ألكان-يورت، سيسينيجا	RU	Alkhan-Yurt
+12191863	الكنزرة	MA	El Ganzra
+4358642	كمشجه	IR	Komeshcheh
+12252291	كطاية	MA	Guettaya
+12235661	كفرالماء	JO	Kafr Al-Maa
+5043870	كارنيغي	AU	Carnegie
+6272457	كنغزغروف	AU	Kingsgrove
+28500042	كيرديمي	TD	Kirdimi
+7272470	كوينتن	GB	Quinton
+12236295	كندر سيدي خيار	MA	Kandar Sidi Khiar
+12236738	كيسان	MA	Kissane
+12191752	الكريمات	MA	Korimate
+868112	كوبادين	RO	Cobadin
+3556648	كريماستي، دوديكانيسوس	GR	Kremasti
+5018858	كلكت	GB	Calcot
+5573724	كماسة	MA	Gmassa
+3199101	كوستيك	RU	Kostek
+5133240	كليفتون هيل	AU	Clifton Hill
+4702718	الكلابية	SA	Al-Kilabiyah
+2981173	كوبرام	AU	Cobram
+4060986	ألكسندرييسكايا	RU	Aleksandriyskaya
+5133152	كليفتون	GB	Clifton	إنجلترا
+4704185	الكود	YE	Al Kawd
+20384439	الكرعاني	MA	El Gouraani
+5136817	كلايدتش	GB	Clydach
+3563131	كاتسيكاس، إوانينا	GR	Katsikas
+3195491	كروشن	MA	Kerrouchen
+75152768	كوليا	IN	Kulia
+5128608	كلاتربريج	GB	Clatterbridge
+4061011	ألكسندرييا	RU	Aleksandriya
+61989322	كالاريا	IN	Kalaria
+12252290	كدانة	MA	Gdana
+20411078	كشولة	MA	Kechoula
+5182068	كراينبروك	AU	Cranebrook
+17007033	كاف الغار	MA	Kaf El Ghar
+5054509	كولفيلد	AU	Caulfield
+3118884	كنفوذة	MA	Guenfouda
+6434654	كونوبيديانا	GR	Kounoupidiana
+4063184	ألكازوروفو، سيسينيجا	RU	Alkhazurovo
+15982272	كللي	SY	Killi
+6413274	كينغسلي	AU	Kingsley
+5167560	كومبابا كوينزلاند	AU	Coombabah
+31553134	كورينتو	NI	Corinto
+17631609	كتاوة	MA	Ktaoua
+826263	كيلوكوسكي	FI	Kellokoski
+6394851	كيسانغ	MY	Kesang
+31530163	كاموابا	NI	Camoapa
+3197126	كينغستون	AU	Kingston	مقاطعة العاصمة الأسترالية
+14213384	الكفور	EG	el-Kufur
+61391946	كوكس	IQ	Kokis Subdistrict
+11109165	كيكو	CN	Koqu Town
+31811680	كوكرا هيل	NI	Kukra Hill
+31537369	كاتارينا	NI	Catarina
+131343186	كردلان	IQ	Kardalan
+20406367	كابيتل جي، كولومبيا البريطانية	CA	Cariboo G
+116145579	كيلالي	NI	Quilalí
+142338560	كامبو دي أتيريساخي	NI	Campo de Aterrizaje
+142091927	كاميلو أورتيغا	NI	Camilo Ortega

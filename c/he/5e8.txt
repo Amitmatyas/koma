@@ -1,0 +1,574 @@
+220	רומא	IT	Rome
+8678	ריו דה ז'ניירו	BR	Rio de Janeiro
+1773	ריגה	LV	Riga
+3692	ריאד	SA	Riyadh
+1764	רייקיאוויק	IS	Reykjavík
+3805	עמאן	JO	Amman		רבת עמון
+3551	רבאט	MA	Rabat
+34001	רובה	FR	Roubaix
+34370	רוטרדם	NL	Rotterdam
+34370	רוטרדם	NL	Rotterdam		רוטרדאם
+37995	יאנגון	MM	Yangon		ראנגון
+37995	יאנגון	MM	Yangon		רנגון
+158119	רמאללה		Ramallah
+158119	רמאללה		Ramallah		ראמאללה
+158119	רמאללה		Ramallah		ראם אללה
+158119	רמאללה		Ramallah		רמאלה
+908	רוסטוב על הדון	RU	Rostov-on-Don
+30974	רואן	FR	Rouen
+48344	רסיפה	BR	Recife
+48344	רסיפה	BR	Recife		ריסיפי
+48344	רסיפה	BR	Recife		רסיפי
+41087	ראלי	US	Raleigh
+43421	ריצ'מונד	US	Richmond	וירג'יניה
+52535	רוסאריו	AR	Rosario
+13364	רוונה	IT	Ravenna
+41876	ריימס	FR	Reims
+41876	ריימס	FR	Reims		רנס
+2978	רגנסבורג	DE	Regensburg
+2861	רוסטוק	DE	Rostock
+8471	רג'ו די קלבריה	IT	Reggio Calabria
+201051	ראשון לציון		Rishon LeZion
+192807	רמת גן		Ramat Gan
+13369	רימיני	IT	Rimini
+93230	רוואלפינדי	PK	Rawalpindi
+93230	רוואלפינדי	PK	Rawalpindi		רוולפינדי
+43048	רודוס	GR	Rhodes
+2746	ריאזאן	RU	Ryazan
+36281	רוזו	DM	Roseau
+36281	רוזו	DM	Roseau		רוסאו
+36281	רוזו	DM	Roseau		רוזאאו
+172343	רפיח		Rafah
+103717	רובניימי	FI	Rovaniemi
+103717	רובניימי	FI	Rovaniemi		רווניימי
+13360	רג'ו אמיליה	IT	Reggio Emilia
+372773	ראיפור	IN	Raipur
+174461	ראנצ'י	IN	Ranchi
+174461	ראנצ'י	IN	Ranchi		ראנקי
+49218	רוצ'סטר	US	Rochester	ניו יורק
+1647	רייקה	HR	Rijeka
+598	ז'שוב	PL	Rzeszów		רישא
+598	ז'שוב	PL	Rzeszów		ריישה
+598	ז'שוב	PL	Rzeszów		ריישע
+82070	צוֹר	LB	Tyre		רוכלת העמים
+49225	רינו	US	Reno
+221447	רמלה		Ramla
+156739	רובנו	UA	Rivne
+156739	רובנו	UA	Rivne		ראוונא
+156739	רובנו	UA	Rivne		רובנה
+178373	רשת	IR	Rasht
+3085	רויטלינגן	DE	Reutlingen
+49243	ריברסייד	US	Riverside	קליפורניה
+49243	ריברסייד	US	Riverside	קליפורניה	ריברסייד קליפורניה
+2123	רג'יינה	CA	Regina
+25302	רטיבור	PL	Racibórz
+207350	רחובות		Rehovot
+179351	הסיטי של וסטמינסטר	GB	City of Westminster		רובע וסטמינסטר
+207098	רזיאבאד	IN	Ghaziabad
+161491	רדינג	GB	Reading
+11854	ראג'קוט	IN	Rajkot
+160173	רוסה	BG	Ruse
+160173	רוסה	BG	Ruse		רוסא
+160173	רוסה	BG	Ruse		רוסצוק
+171612	ריו ברנקו	BR	Rio Branco
+309164	רעננה		Ra'anana
+3050	רקלינגהאוזן	DE	Recklinghausen
+3050	רקלינגהאוזן	DE	Recklinghausen		רקלינהאוזן
+187284	ע'רדקה	EG	Hurghada		ררדקה
+3097	רמשייד	DE	Remscheid
+4582	רנקגואה	CL	Rancagua
+104740	ראדום	PL	Radom
+26563	רוסקילדה	DK	Roskilde
+26563	רוסקילדה	DK	Roskilde		רוסקילה
+182521	רוסתווי	GE	Rustavi
+233892	רוקפורד	US	Rockford
+4007	רוזנהיים	DE	Rosenheim
+201101	ריז	TR	Rize
+193413	ריבינסק	RU	Rybinsk
+167617	רהט		Rahat
+44206	רסיסטנסיה	AR	Resistencia
+168202	ראש העין		Rosh HaAyin
+845866	רמת השרון		Ramat HaSharon
+192961	רמאדי	IQ	Ramadi
+322155	ראג'שאהי	BD	Rajshahi
+193920	רואי מלמזון	FR	Rueil-Malmaison
+486479	רוצ'סטר	US	Rochester	מינסוטה
+188892	ריבייראו פרטו	BR	Ribeirão Preto
+107094	ריבניק	PL	Rybnik
+193342	רוסטוב	RU	Rostov Veliky
+108679	רודה שלונסקה	PL	Ruda Śląska
+33561	רוזוול	US	Roswell	ניו מקסיקו
+27168	רנדרס	DK	Randers
+495365	ראנצ'ו קוקמונגה	US	Rancho Cucamonga
+180379	רזקנה	LV	Rēzekne
+191889	רקוורה	EE	Rakvere
+491340	רוזוויל	US	Roseville	קליפורניה
+6832	רוונסבורג	DE	Ravensburg
+221734	ראסון	KP	Rason
+478675	ריובמבה	EC	Riobamba
+223718	רדמונד	US	Redmond	וושינגטון
+501796	רואנוק	US	Roanoke
+502141	רישיקש	IN	Rishikesh
+40340	רסין	US	Racine
+213325	ראפיד סיטי	US	Rapid City
+738303	ריינוסה	MX	Reynosa
+237896	רדינג	US	Reading	פנסילבניה
+327022	רוקוויל	US	Rockville
+192758	רמניקו ולצ'ה	RO	Râmnicu Vâlcea
+4031	ריסלסהיים	DE	Rüsselsheim am Main
+193380	רובצובסק	RU	Rubtsovsk
+44242	ריו גז'גוס	AR	Río Gallegos
+208948	רוטורואה	NZ	Rotorua
+636188	ריי	IR	Ray
+179431	רואוד טאון	GB	Road Town
+6874	ראשטאט	DE	Rastatt
+826566	ריואצ'ה	CO	Riohacha
+75634	רשיצה	RO	Reșița
+994514	רנגפור	BD	Rangpur
+3890	ריינה	DE	Rheine
+243699	רשיד	EG	Rosetta
+3791	ראטינגן	DE	Ratingen
+37013	ראומה	FI	Rauma
+163643	ראמנסקויה	RU	Ramenskoye
+23025	רד דיר	CA	Red Deer
+505549	רדווד סיטי	US	Redwood City
+495377	ריצ'מונד	US	Richmond	קליפורניה
+153494	רוטנבורג על הטאובר	DE	Rothenburg ob der Tauber
+9783	רורמונד	NL	Roermond
+495361	רדינג	US	Redding	קליפורניה
+236837	ריצ'מונד	CA	Richmond
+193293	ראוטוב	RU	Reutov
+33555	ריו ראנצ'ו	US	Rio Rancho
+128375	ריצ'רדסון	US	Richardson
+128334	ראונד רוק	US	Round Rock
+1453180	רוהאטק	IN	Rohtak
+217039	רות'רהם	GB	Rotherham
+211037	רוסלארה	BE	Roeselare
+646498	ריברה	UY	Rivera
+5316	רובין	HR	Rovinj
+82960	רוטווייל	DE	Rottweil
+679952	רנטון	US	Renton
+191465	רז'ב	RU	Rzhev
+496368	רקסהאם	GB	Wrexham	רקסהאם
+200908	רת'ימנו	GR	Rethymno
+44208	ראוסון	AR	Rawson
+840678	רדונדו ביץ'	US	Redondo Beach
+2126436	ראס אל-ח'ימה	AE	Ras al-Khaimah
+951051	ראמסר	IR	Ramsar
+8775	ריזה	DE	Riesa
+1012706	רורקלה	IN	Rourkela
+507517	רוצ'סטר	GB	Rochester
+490457	רנדסבורג	DE	Rendsburg
+863683	ראג'גיר	IN	Rajgir
+193328	רוסלאבל	RU	Roslavl
+27541	רוזומברוק	SK	Ružomberok
+2361176	רוסייפה	JO	Russeifa
+506745	רייסוויק	NL	Rijswijk
+753830	רדלנדס	US	Redlands
+158796	ראדומסק	PL	Radomsko
+693638	ריצ'לנד	US	Richland
+182049	רסטנבורג	ZA	Rustenburg
+585176	רוזוול	US	Roswell	ג'ורג'יה
+983451	ריו קוארטו	AR	Río Cuarto
+220668	רוקברין-קאפ-מרטן	FR	Roquebrune-Cap-Martin
+79497	רוג'רס	US	Rogers	ארקנסו
+490025	רצבורג	DE	Ratzeburg
+737689	ריבייראו דאס נבס	BR	Ribeirão das Neves
+378071	רוק ספרינגס	US	Rock Springs
+189650	ראזגרד	BG	Razgrad
+54154	רוויר	US	Revere
+623765	רגבי	GB	Rugby
+818311	רקסברג	US	Rexburg
+193333	רוסוש	RU	Rossosh
+1570801	רוואבי		Rawabi
+474605	רוצ'דייל	GB	Rochdale
+486548	רמאגן	DE	Remagen
+222220	רידרקרק	NL	Ridderkerk
+993444	רוצ'סטר הילס	US	Rochester Hills
+1435144	ראמסוואראם	IN	Rameswaram
+6580	רום	US	Rome
+983714	רונדונופוליס	BR	Rondonópolis
+1771398	רפאע	BH	Riffa
+6896	רדה-וידנבריק	DE	Rheda-Wiedenbrück
+606162	רוקהאמפטון	AU	Rockhampton
+577878	רוק איילנד	US	Rock Island
+910851	רוזמיד	US	Rosemead
+2655682	ריינה		Reineh
+216363	ריבניצה		Rîbnița
+517107	רודולשטאדט	DE	Rudolstadt
+846170	רוזברג	US	Roseburg
+161994	רומני	UA	Romny
+525649	ראש פינה		Rosh Pinna
+922375	רוביז'נה	UA	Rubizhne
+548664	ריצ'מונד, אינדיאנה	US	Richmond
+146510	רחיב	UA	Rakhiv
+525425	רטנאו	DE	Rathenow
+506446	רנצ'ו מיראז'	US	Rancho Mirage
+960774	רוק היל	US	Rock Hill
+661529	ריפון	GB	Ripon
+16113	רדולפצל	DE	Radolfzell am Bodensee
+843868	רקסהאם	GB	Wrexham County Borough	הממלכה המאוחדת
+16086	ריינברג	DE	Rheinberg
+158876	רייניקנדורף	DE	Reinickendorf
+180226	ראצ'ו פאלוס ורדס	US	Rancho Palos Verdes
+529165	רויאל אוק	US	Royal Oak
+135485	רכסים		Rekhasim
+429864	ריהימאקי	FI	Riihimäki
+6586	רומא	US	Rome
+865716	רדיץ'	GB	Redditch
+193277	רוודה	RU	Revda
+736439	רמסגייט	GB	Ramsgate
+383014	רוקוול	US	Rockwall
+546468	רד בלאף	US	Red Bluff
+52998	ריצ'מונד היל	CA	Richmond Hill
+215971	ראפלה	EE	Rapla
+942064	ריו ורדה	BR	Rio Verde
+193403	רוזאייבקה	RU	Ruzayevka
+913390	רסנדה	BR	Resende
+505967	רידלינגן	DE	Riedlingen
+757390	ריצ'מונד	US	Richmond	קנטקי
+985344	ראנצ'ו סנטה מרגריטה	US	Rancho Santa Margarita
+2915661	ראמה		Rameh
+955386	רולה	US	Rolla	מיזורי
+985354	רוצ'סטר, ניו המפשייר	US	Rochester
+12547	ריינבאך	DE	Rheinbach
+5262	רייהן	CH	Riehen
+575804	רפסנג'אן	IR	Rafsanjan
+73532	רופרולדין	DE	Ruhpolding
+498571	רינטלן	DE	Rinteln
+372075	ראיסיו	FI	Raisio
+1021026	רוקי מאונט	US	Rocky Mount
+291277	ריו קלארו	BR	Rio Claro
+862704	רידג'קרסט	US	Ridgecrest
+25893	ראטלנד	US	Rutland
+665489	רויאל טנברידג' וולס	GB	Royal Tunbridge Wells
+318686	רדווילישקיס	LT	Radviliškis
+79424	ראסלוויל	US	Russellville	ארקנסו
+909612	רצ'יטסה	BY	Rechytsa
+516405	רינבק	DE	Reinbek
+933165	רקונקיסטה	AR	Reconquista
+1375280	רסטון	US	Reston
+498560	רוטנבורג על הווימה	DE	Rotenburg an der Wümme
+988916	ריצ'פילד	US	Richfield
+322361	ריבה	DK	Ribe
+986100	רידר	KZ	Ridder
+2615322	רמת ישי		Ramat Yishai
+892431	רדיג'לנד	US	Ridgeland
+431347	רדאוץ	RO	Rădăuți
+1650600	רדמונד	US	Redmond	אורגון
+268219	רונסה	BE	Ronse
+69729	רפרסוויל-יונה	CH	Rapperswil-Jona
+927935	ריביירו פיריס	BR	Ribeirão Pires
+1019424	רופיסקה	SN	Rufisque
+890311	רני	UA	Reni
+139427	רפנטיגני	CA	Repentigny
+1986600	רכס קטלר	US	Cutler Bay
+628118	רידסהיים על הריין	DE	Rüdesheim am Rhein
+1693963	רוקישקיס	LT	Rokiškis
+225621	ריטברג	DE	Rietberg
+193269	רסקאזובו	RU	Rasskazovo
+862727	רד וינג	US	Red Wing
+861580	רוסו	MR	Rosso
+985465	רקובניק	CZ	Rakovník
+829812	רימבסקה סובוטה	SK	Rimavská Sobota
+1207486	רוזוויל	US	Roseville	מישיגן
+823785	רונבי	SE	Ronneby
+130167	רוי	US	Roy
+11114	ריתן	DE	Rüthen
+49659	רוגל	LI	Ruggell
+219907	רובע ויבורג	RU	Vyborgsky District
+2273536	רייפל	US	Rifle
+267888	רוז'ניאבה	SK	Rožňava
+2915530	ראש הנקרה		Rosh HaNikra
+1017387	רוצ'ה	UY	Rocha
+955468	רהצ'וב	BY	Rahachow
+690062	רונה	DK	Rønne
+218768	רבאול	PG	Rabaul
+2271328	ראסטון	US	Ruston
+243474	רס	DE	Rees
+558631	רוטנבורג אן דר פולדה	DE	Rotenburg an der Fulda
+79929	ראסלוויל	US	Russellville	אלבמה
+69745	רנאן	CH	Renens
+193318	רודניקי	RU	Rodniki
+273702	רוקרואה	FR	Rocroi
+2341875	רופנאגר	IN	Rupnagar
+790338	ראשנוב	RO	Râșnov
+1924299	רוג'רס	US	Rogers	מינסוטה
+506775	רוז'איה	ME	Rožaje
+161827	רסן	MK	Resen
+1193156	רובע נבסקי	RU	Nevsky District
+991318	ראדוביש	MK	Radoviš
+2166182	רודפורט	ZA	Roodepoort
+961272	ריצ'מונד	US	Richmond	טקסס
+325244	ריפין	PL	Rypin
+617624	רמניקו סראט	RO	Râmnicu Sărat
+1003082	ראהווי	US	Rahway
+967688	רובאט כרים	IR	Robat Karim
+1267403	רובע קלינין	RU	Kalininsky District
+1379757	ריי	US	Rye
+149059	רווה מזובייצקה	PL	Rawa Mazowiecka
+990990	ראטון	US	Raton
+1677925	רידג'ווד	US	Ridgewood
+1142777	רובע פרונזה	RU	Frunzensky District
+489059	רגן	DE	Regen
+1023330	ראס אל-עין	SY	Ras al-Ayn
+156821	רוהאטין	UA	Rohatyn
+2560260	רומת אל-הייב		Rumat al-Heib
+71180	רוחליץ	DE	Rochlitz
+193388	רודניה	RU	Rudnya
+586070	רדפורד	US	Radford	וירג'יניה
+658562	ראסייני	LT	Raseiniai
+141804	רוין-נוראנדה	CA	Rouyn-Noranda
+68227	רייכטרסוויל	CH	Richterswil
+989843	רוונה	US	Ravenna
+1004761	רוקי ריבר	US	Rocky River
+1544846	רומולוס	US	Romulus
+753930	רידג'פילד	US	Ridgefield
+503737	ריין	DE	Rain
+983866	רדזין פודלסקי	PL	Radzyń Podlaski
+270112	רובע מוסקבה	RU	Moskovsky District, Saint Petersburg
+2916856	ריחאניה		Rehaniya
+487513	רויטה	AT	Reutte
+68250	רורשך	CH	Rorschach
+7282406	ראפאת		Rafat, Salfit
+2028322	רונוק ראפיד	US	Roanoke Rapids
+219745	רובע קירוב	RU	Kirovsky District, Saint Petersburg
+504255	רוטק-אגרן	DE	Rottach-Egern
+148896	רוז'ישצ'ה	UA	Rozhyshche
+2045704	רובינסדייל	US	Robbinsdale
+52898	ראביץ'	PL	Rawicz
+269015	ריידסוויל	US	Reidsville
+2903530	ראס כרכר		Ras Karkar
+985276	רופרט	US	Rupert
+1991004	ראסלוויל, קנטקי	US	Russellville
+2078053	רוקלנד	US	Rockland	מיין
+1018266	רוצ'סטר, מישיגן	US	Rochester
+745981	רביבים		Revivim
+3260888	ריברדייל	US	Riverdale	ג'ורג'יה
+69747	ריינאך	CH	Reinach
+220622	רובע האי וסילי	RU	Vasileostrovsky District
+537268	ריינסברג	DE	Rheinsberg
+1848450	רידינג	US	Reading
+2916585	רשפון		Rishpon
+991186	רוצ'סטר	US	Rochester	אינדיאנה
+541873	רהבורג-לוקום	DE	Rehburg-Loccum
+149163	רדומישל	UA	Radomyshl
+2916818	רמות מנשה		Ramot Menashe
+220316	רובע פושקין	RU	Pushkinsky District
+270124	רובע קראסנוסלסקי	RU	Krasnoselsky District
+635806	רונקל	DE	Runkel
+755701	ראצקווה	HU	Ráckeve
+1023393	רטאלולאו	GT	Retalhuleu
+986189	רד אוק	US	Red Oak
+732538	רמות השבים		Ramot HaShavim
+8770	רדבורג	DE	Radeburg
+986072	רוקיצאני	CZ	Rokycany
+2547954	רומאנה		Rumana
+2020203	ריל	GB	Rhyl
+1142579	רובע המשמר האדום	RU	Krasnogvardeysky District
+71148	רוסוויין	DE	Roßwein
+1000091	ריכנוף נאד קנז'נו	CZ	Rychnov nad Kněžnou
+904046	ראדז'ייחוב	UA	Radekhiv
+1326302	רובע קולפינו	RU	Kolpinsky District
+2534964	רדפורד	US	Redford	מישיגן
+219746	רובע האדמירליות	RU	Admiralteysky District
+575294	רוצ'ל	US	Rochelle
+1254405	רמת השופט		Ramat HaShofet
+1251747	רולנד הייטס	US	Rowland Heights
+1399102	רשפים		Reshafim
+2633533	רמפו	US	Ramapo
+1001416	רוזהאו, מיניסוטה	US	Roseau
+1020753	רוסריטו	MX	Rosarito
+932073	רמת הכובש		Ramat HaKovesh
+371281	רובינסון	US	Robinson
+1002641	ריינלנדר	US	Rhinelander
+1516448	ריגבי	US	Rigby
+140180	רץ	AT	Retz
+700050	רהובות	NA	Rehoboth
+157095	רוטנבורג/אוברלאוזיץ	DE	Rothenburg
+1005356	ראבקה זדרוי	PL	Rabka-Zdrój
+22955	רוקנהאוזן	DE	Rockenhausen
+1020069	ראדיביליב	UA	Radyvyliv
+2667322	רמת יוחנן		Ramat Yohanan
+1931592	ראסל	US	Russell
+1569304	ריבר פולס	US	River Falls
+46900	רודוויש	DE	Rodewisch
+270402	רובע הנופש	RU	Kurortny District
+1007425	רוגוז'ינה	AL	Rrogozhinë
+405742	ראדומיר	BG	Radomir
+1010210	רדרות'	GB	Redruth
+755604	רנדאלסטאון	US	Randallstown
+18737	רשן	AL	Rrëshen
+565492	רודנברג	DE	Rodenberg
+535758	רומהילד	DE	Römhild
+997343	רווה-רוסקה	UA	Rava-Ruska
+270196	רובע פטרוגרד	RU	Petrogradsky District
+3285866	רידספורט	US	Reedsport
+1018418	רייגייט	GB	Reigate
+961808	רוקוויל סנטר	US	Rockville Centre
+2267331	רוזדל	US	Rosedale
+58462	ראס לאנוף	LY	Ras Lanuf
+539463	ריינפלד	DE	Reinfeld
+529488	רייסבאך	DE	Reisbach
+534613	רנכן	DE	Renchen
+578614	רוק פולס	US	Rock Falls
+1005678	ריטמן	US	Rittman
+486720	רובע סולנצבו	RU	Solntsevo District
+336375	רופשיץ	PL	Ropczyce
+3110231	רומונגה	BI	Rumonge
+2500974	ריצ'מונד	GB	Richmond
+1025333	ריפון	US	Ripon
+113639	רנדרזאקר	DE	Randersacker
+1025637	רנטול	US	Rantoul
+2614210	רינתיה		Rinatya
+1013930	ראמוס אריספה	MX	Ramos Arizpe
+1770518	ריברהד	US	Riverhead
+2592299	רואלנד פארק	US	Roeland Park
+766923	רקראו	AR	Recreo
+929605	רזלוג	BG	Razlog
+2890435	רגבה		Regba
+18746	רוסקובץ	AL	Roskovec
+2380585	רוידוסו	US	Ruidoso
+2463109	ראג'ביראג'	NP	Rajbiraj
+2287588	רותרגלן	GB	Rutherglen
+2079395	רוקפורט	US	Rockport
+1922257	רטנגירי	IN	Ratnagiri
+336217	ראדימנו	PL	Radymno
+705180	רוסוס	TR	Arsuz
+776556	רייד	GB	Ryde
+146373	רוזנפלד	DE	Rosenfeld
+609246	ראדזימין	PL	Radzymin
+506515	רוטינגן	DE	Röttingen
+2747056	רוס	US	Ross
+112733	רולוויל	US	Ruleville
+2355927	ראג'מהאל	IN	Rajmahal
+987193	רוגזן	PL	Rogoźno
+958507	רולינג הילס	US	Rolling Hills
+167953	ראקובסקי	BG	Rakovski
+1018116	רוייגי	BI	Ruyigi
+1569965	ריצ'לנד סנטר	US	Richland Center
+325555	רקאש	RO	Recaș
+2127223	רפינה	GR	Rafina
+772856	רולינג פורק	US	Rolling Fork
+754948	ריברדייל פארק	US	Riverdale Park
+182623	רוקפורד החדשה	US	New Rockford
+1207138	רטבורי	TH	Ratchaburi
+1069835	רבוה	PK	Rabwah
+2166239	רוטרדם	US	Rotterdam
+2379971	רואיסליפ	GB	Ruislip
+2281181	רזינה	MD	Rezina
+1963165	ריאזנסקי ראיון	RU	Ryazansky District
+2462183	ריברסייד	US	Riverside	אילינוי
+2536847	רוקלנד	US	Rockland	מסצ'וסטס
+1013850	ריימארוב	CZ	Rýmařov
+2668893	ריברדייל	US	Riverdale	אילינוי
+2018185	רדינג	US	Redding	קונטיקט
+994351	ריו טרסרו	AR	Río Tercero
+2457100	רפיח המצרית	EG	Rafah
+1918091	ריבייר-פילוט	FR	Rivière-Pilote
+1922307	ריקי	PL	Ryki
+2303125	רהובות	US	Rehoboth
+1023298	ראפהייה	TR	Refahiye
+2536885	רנת'אם	US	Wrentham
+258223	רודקי	UA	Rudky
+324875	רדז'יוב	PL	Radziejów
+2366666	רוסטוקינו	RU	Rostokino District
+407383	ראדנבו	BG	Radnevo
+1926981	רוצ'פורד	GB	Rochford
+1851095	רד היל	GB	Redhill
+2195778	רפאל קלסאדה	AR	Rafael Calzada
+3451834	רוזוולט	US	Roosevelt
+749372	רורנבאקה	BO	Rurrenabaque
+1028027	רודניק על נהר סן	PL	Rudnik nad Sanem
+643726	רולה	US	Rolla	דקוטה הצפונית
+97291034	רפחא	SA	Rafha
+1234718	רומזי	GB	Romsey
+1009081	ראיקה	HU	Rajka
+56126	ריו בואנו	CL	Río Bueno
+150106	רמזי	IM	Ramsey
+2001490	רוסמאלן	NL	Rosmalen
+1818241	רוסינוב	CZ	Rousínov
+3461788	רידג'	US	Ridge
+968937	רדקליף	GB	Radcliffe
+2151254	ריצ'מונד	US	Richmond	רוד איילנד
+405554	רקיטובו	BG	Rakitovo
+1632354	רודנה	CZ	Rudná
+1248943	רינגווד	GB	Ringwood
+1385480	רטנה	UA	Ratne
+1020718	רורקי	IN	Roorkee
+2462685	רטפורד	GB	Retford
+2201943	רוטנסטול	GB	Rawtenstall
+2886632	רות'רהית'	GB	Rotherhithe
+2096823	רוברטסון	ZA	Robertson
+3088462	רוזלין היטטס	US	Roslyn Heights
+2162284	רות'וול	GB	Rothwell
+1118954	רוצ'סטר	US	Rochester	מסצ'וסטס
+705385	רוקינגהאם	AU	Rockingham
+3343213	רומא/נומנטאנו	IT	Nomentano
+3057456	רוהמפטון	GB	Roehampton
+2740297	רומפורד	US	Rumford
+1089545	רושל פארק	US	Rochelle Park
+542678	רוסתאק	OM	Rustaq
+909858	רנדוויק	AU	Randwick
+616452	רולסלנרצ'רוגוג	GB	Rhosllanerchrugog
+2338847	רוייטון	GB	Royton
+1023540	רוסאריו	UY	Rosario
+960119	רופינו	AR	Rufino
+2154590	ריפקי	UA	Ripky
+1740709	ריסאלפור	PK	Risalpur
+3015885	רוקווי	US	Rockaway Township
+7283492	רחמאניה	EG	Rahmaniya
+653642	רקיטנוה	UA	Rokytne
+1012076	ריצ'מונד	AU	Richmond	ויקטוריה
+2125362	רדאע	YE	Rada'a
+4846263	רוסטוב	AZ	Rustov
+24896685	רוקבן	SY	Rukban
+2063327	רומא	AU	Roma
+1026829	רדפרן	AU	Redfern
+3709884	ריגה	US	Riga
+846403	רוסטינגטון	GB	Rustington
+991643	רומה	LS	Roma
+1072718	ריברסייד	US	Riverside	ניו ג'רזי
+994367	ראינבק	US	Rhinebeck
+2280901	רוחאס	AR	Rojas
+1006309	רייד	AU	Ryde
+985467	ריידה	YE	Raydah
+2993986	רדשקוביצ'י	BY	Radaškovičy
+19853	רדבורן	GB	Redbourn
+1026184	רדקליף	AU	Redcliffe
+1004716	ראס כבדאנה	MA	Ras Kebdana
+515501	רויאלטון	US	Royalton
+507875	רוצ'סטר	US	Rochester	ניו יורק
+989813	ראשין	PL	Raszyn
+16898442	רומאן	RO	Roman
+7294639	ראס בעלבכ	LB	Ras Baalbek
+2172326	רות'לי	GB	Rothley
+264350	רודס	AU	Rhodes
+2918789	רוסברי	AU	Rosebery
+7352919	רובינה	AU	Robina
+750125	רוסקה פולה	UA	Rus'ke Pole
+3400385	רוקדייל	AU	Rockdale
+7318324	רבסבי	AU	Revesby
+6271112	רוזלנדס	AU	Roselands
+995167	רוז ביי	AU	Rose Bay
+1184885	ריצ'מונד	AU	Richmond	ניו סאות' ויילס
+7371323	ראוז היל	AU	Rouse Hill
+1027868	רודנה	RO	Rodna
+6271095	ריברווד	AU	Riverwood
+6270986	רוזל	AU	Rozelle
+7338654	ריברסטון	AU	Riverstone
+7366681	רוטי היל	AU	Rooty Hill
+16898417	רגין	RO	Reghin
+97291686	רמאח	SA	Rumah
+9311387	רוק פריי	GB	Rock Ferry
+1089930	רוסקובה	RO	Ruscova
+12067575	רוזוויל	AU	Roseville
+7278830	ראבי	AU	Raby
+3069626	ראסל לי	AU	Russell Lea
+7368458	רוזמדו	AU	Rosemeadow
+21053581	ריו בלנקו	NI	Río Blanco
+7384866	ריידלמיר	AU	Rydalmere
+21053585	רוסיטה	NI	Rosita
+7380656	רוז	AU	Ruse
+7366748	רופס קרוסינג	AU	Ropes Crossing
+141337783	רובהרטו גונסאלהס	NI	Roberto González

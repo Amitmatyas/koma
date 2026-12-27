@@ -1,0 +1,843 @@
+1218	Иерусалим		Jerusalem		уршалим
+1218	Иерусалим		Jerusalem		уршалим аль кудс
+11746	Ухань	CN	Wuhan
+23430	Улан-Батор	MN	Ulaanbaatar
+23430	Улан-Батор	MN	Ulaanbaatar		улаанбаатар
+23661	Веллингтон	NZ	Wellington		уэллингтон
+3777	Уагадугу	BF	Ouagadougou
+36036	Львов	UA	Lviv		украинскии пьемонт
+911	Уфа	RU	Ufa
+16959	Урумчи	CN	Ürümqi
+803	Утрехт	NL	Utrecht
+25286	Уппсала	SE	Uppsala
+25286	Уппсала	SE	Uppsala		упсала
+42622	Сучжоу	CN	Suzhou	Цзянсу	усянь
+3012	Ульм	DE	Ulm
+47048	Оулу	FI	Oulu		улеоборг
+47048	Оулу	FI	Oulu		улеаборг
+5627	Ульяновск	RU	Ulyanovsk
+49266	Уичито	US	Wichita
+132754	Эрбиль	IQ	Erbil		урбиллум
+133118	Шанлыурфа	TR	Şanlıurfa		урфа
+5426	Ижевск	RU	Izhevsk		устинов
+2790	Удине	IT	Udine
+14634	Макасар	ID	Makassar		уджунгпанданг
+6816	Улан-Удэ	RU	Ulan-Ude
+6816	Улан-Удэ	RU	Ulan-Ude		удинское
+6066	Кемерово	RU	Kemerovo		усть искитимское
+875	Абакан	RU	Abakan		усть абаканское
+41278	Ульсан	KR	Ulsan
+25579	Умео	SE	Umeå
+42651	Уси	CN	Wuxi
+156711	Ужгород	UA	Uzhhorod
+156711	Ужгород	UA	Uzhhorod		унгвар
+2143	Сыктывкар	RU	Syktyvkar		усть сысольск
+82500	Санкт-Пёльтен	AT	St. Pölten		унтеррадльберг
+82500	Санкт-Пёльтен	AT	St. Pölten		унтерваграм
+179665	Урмия	IR	Urmia
+44254	Ушуая	AR	Ushuaia
+174224	Уилмингтон	US	Wilmington	Делавэр
+174224	Уилмингтон	US	Wilmington	Делавэр	уилмингтон делавэр
+200340	Удайпур	IN	Udaipur	Раджастхан
+200119	Удджайн	IN	Ujjain
+200119	Удджайн	IN	Ujjain		уджаин
+187861	Вуллонгонг	AU	Wollongong		уоллонгонг
+2055	Уайтхорс	CA	Whitehorse
+182625	Уинсор	CA	Windsor
+182625	Уинсор	CA	Windsor		уиндсор
+193802	Уджда	MA	Oujda
+2759	Урбино	IT	Urbino
+49227	Уинстон-Сейлем	US	Winston-Salem
+172157	Уинчестер	GB	Winchester
+183551	Уотерфорд	IE	Waterford
+162548	Усть-Каменогорск	KZ	Oskemen
+207322	Уамбо	AO	Huambo
+487439	Уральск	KZ	Oral
+156974	Усти-над-Лабем	CZ	Ústí nad Labem
+156974	Усти-над-Лабем	CZ	Ústí nad Labem		усти над лабои
+156974	Усти-над-Лабем	CZ	Ústí nad Labem		усти на лабе
+26515	Эстерсунд	SE	Östersund		устерсунд
+359990	Уху	CN	Wuhu
+6025	Горно-Алтайск	RU	Gorno-Altaysk		улала
+189134	Ушак	TR	Uşak
+183394	Вагаршапат	AM	Vagharshapat		учкилиса
+220843	Уолфиш-Бей	NA	Walvis Bay
+200589	Уцуномия	JP	Utsunomiya
+128244	Уэйко	US	Waco
+196934	Уссурийск	RU	Ussuriysk
+194328	Уберландия	BR	Uberlândia
+163749	Уэст-Палм-Бич	US	West Palm Beach
+168245	Умм-эль-Фахм		Umm al-Fahm
+468782	Уанкайо	PE	Huancayo
+499401	Уоррен	US	Warren	Мичиган
+49178	Уотербери	US	Waterbury	Коннектикут
+472925	Ургенч	UZ	Urgench
+197018	Ухта	RU	Ukhta
+208499	Умань	UA	Uman
+571652	Учжоу	CN	Wuzhou
+59473	Ужице	RS	Užice
+326956	Удзи	JP	Uji
+659400	Уилмингтон	US	Wilmington	Северная Каролина
+249007	Увэй	CN	Wuwei
+215733	Уоррингтон	GB	Warrington
+52465	Уэст-Валли-Сити	US	West Valley City
+460222	Улхаснагар	IN	Ulhasnagar
+494728	Уэст-Ковина	US	West Covina
+128349	Уичито-Фолс	US	Wichita Falls
+948129	Уэстминстер	US	Westminster	Колорадо
+2598	Уотфорд	GB	Watford
+212826	Уэст-Бромидж	GB	West Bromwich
+584295	Удупи	IN	Udupi
+745594	Уилкс-Барре	US	Wilkes-Barre
+381733	Убераба	BR	Uberaba
+189157	Утена	LT	Utena
+3949	Унна	DE	Unna
+505208	Уарзазат	MA	Ouarzazate
+208143	Уиган	GB	Wigan
+216638	Уэйкфилд	GB	Wakefield
+462177	Уайт-Плейнс	US	White Plains
+816331	Удонтхани	TH	Udon Thani
+496381	Уотерлу	US	Waterloo	Айова
+196786	Углич	RU	Uglich
+578289	Уокиган	US	Waukegan
+571219	Уланчаб	CN	Ulanqab
+319729	Ураясу	JP	Urayasu
+549761	Уорик	GB	Warwick
+838791	Уиттиер	US	Whittier
+1999000	Уйо	NG	Uyo
+459600	Уогга-Уогга	AU	Wagga Wagga
+736742	Уимблдон	GB	Wimbledon
+9888	Ути	IN	Ooty
+793809	Уарас	PE	Huaraz
+64032	Устер	CH	Uster
+49195	Уорик	US	Warwick	Род-Айленд
+504530	Уолсолл	GB	Walsall
+570768	Ухай	CN	Wuhai
+52466	Уэст-Джордан	US	West Jordan
+27447	Уддевалла	SE	Uddevalla
+94919	Уокешо	US	Waukesha
+604517	Учжун	CN	Wuzhong
+468765	Убе	JP	Ube
+189969	Улцинь	ME	Ulcinj	Улцинь
+493261	Уолнат-Крик	US	Walnut Creek
+273746	Урк	NL	Urk
+862733	Уоррен	US	Warren	Огайо
+504394	Уануко	PE	Huánuco
+852469	Уаргла	DZ	Ouargla
+2003323	Уорнер-Робинс	US	Warner Robins
+738901	Урошевац	XK	Uroševac
+838759	Уэстминстер	US	Westminster	Калифорния
+196946	Усть-Илимск	RU	Ust-Ilimsk
+639408	Уотерлу	CA	Waterloo	Онтарио
+671348	Уэртинг	GB	Worthing
+222338	Уолла-Уолла	US	Walla Walla
+54219	Уэст-Хейвен	US	West Haven
+213127	Укмерге	LT	Ukmergė
+212283	Уэлс	GB	Wells
+844852	Уэда	JP	Ueda
+399270	Уруапан	MX	Uruapan del Progreso
+661619	Уэймут	GB	Weymouth
+196925	Усолье-Сибирское	RU	Usolye-Sibirskoye
+203301	Умуахия	NG	Umuahia
+645475	Уоксахачи	US	Waxahachie
+1055854	Уэстфилд	US	Westfield	Массачусетс
+646225	Уокинг	GB	Woking
+913543	Уотсонвилл	US	Watsonville
+622823	Уругуаяна	BR	Uruguaiana
+845857	Увадзима	JP	Uwajima
+923861	Уэст-Де-Мойн	US	West Des Moines
+765887	Узген	KG	Özgön
+207295	Уусикаупунки	FI	Uusikaupunki
+49190	Уолтем	US	Waltham
+569904	Уахигуя	BF	Ouahigouya
+196845	Урус-Мартан	RU	Urus-Martan
+1016159	Уильямспорт	US	Williamsport
+166481	Уэст-Лафайетт	US	West Lafayette
+838112	Уилинг	US	Wheeling	Западная Виргиния
+969300	Уэстленд	US	Westland
+54172	Уотертаун	US	Watertown	Массачусетс
+13077	Уальпен	CL	Hualpén
+842407	Умм-Каср	IQ	Umm Qasr
+196904	Усинск	RU	Usinsk
+970527	Уэтерфорд	US	Weatherford	Техас
+773527	Уинона	US	Winona	Миннесота
+54195	Уэймут	US	Weymouth
+209126	Уэксфорд	IE	Wexford
+79982	Уналашка	US	Unalaska
+492346	Уильямсберг	US	Williamsburg	Виргиния
+850979	Уолнат	US	Walnut
+845623	Уэстон-сьюпер-Мэр	GB	Weston-super-Mare
+492355	Уинчестер	US	Winchester	Виргиния
+575315	Уитон	US	Wheaton	Иллинойс
+694313	Урума	JP	Uruma
+950205	Уэст-Нью-Йорк	US	West New York
+586762	Уэстпорт	US	Westport	Коннектикут
+695895	Урасоэ	JP	Urasoe
+958596	Уэнатчи	US	Wenatchee
+990644	Уэстон	US	Weston	Флорида
+94747	Угстгест	NL	Oegstgeest
+59096	Унтершлайсхайм	DE	Unterschleißheim
+983600	Уэст-Сакраменто	US	West Sacramento
+923687	Увира	CD	Uvira
+196964	Усть-Кут	RU	Ust-Kut
+389483	Уэст-Аллис	US	West Allis
+197345	Учалы	RU	Uchaly
+1020914	Умтата	ZA	Mthatha
+335010	Ургюп	TR	Ürgüp
+297060	Улгий	MN	Ölgii
+1999172	Уиллистон	US	Williston	Северная Дакота
+27138	Унайза	SA	Unaizah
+502993	Угерске-Градиште	CZ	Uherské Hradiště
+1000679	Уокингхэм	GB	Wokingham
+114147	Уса	JP	Usa
+595348	Уилсон	US	Wilson
+1378026	Уотертаун	US	Watertown	Нью-Йорк
+80050	Уэст-Мемфис	US	West Memphis
+221184	Умаг	HR	Umag
+334985	Унье	TR	Ünye
+2152414	Уинтер-Гарден	US	Winter Garden
+844133	Усику	JP	Ushiku
+492796	Уопаконета	US	Wapakoneta
+858713	Унгены	MD	Ungheni
+822815	Улаангом	MN	Ulaangom
+1778769	Уинтер-Хейвен	US	Winter Haven
+132179	Убонратчатхани	TH	Ubon Ratchathani
+196815	Узловая	RU	Uzlovaya
+1012128	Уэстфилд	US	Westfield	Индиана
+723677	Уараль	PE	Huaral
+1065503	Уотертаун	US	Watertown	Южная Дакота
+1000383	Улан-Хото	CN	Ulanhot
+620323	Уайли	US	Wylie
+105538	Урюпинск	RU	Uryupinsk
+819613	Уодзу	JP	Uozu
+146858	Уэмбли	GB	Wembley
+1002052	Уачо	PE	Huacho
+196975	Усть-Лабинск	RU	Ust-Labinsk
+203122	Уистлер	CA	Whistler
+196938	Усть-Джегута	RU	Ust-Dzheguta
+984863	Уэуэтенанго	GT	Huehuetenango
+196798	Удомля	RU	Udomlya
+326339	Ускюдар	TR	Üsküdar
+932601	Уэст-Ориндж	US	West Orange
+1006865	Уоватоса	US	Wauwatosa
+1986492	Уилмар	US	Willmar
+998675	Уосо	US	Wausau
+49140	Уэст-Хартфорд	US	West Hartford
+321010	Устка	PL	Ustka
+2788830	Умм-эль-Кайвайн	AE	Umm Al Quwain
+80859	Уэнцвилл	US	Wentzville
+959761	Уорренсберг	US	Warrensburg
+386338	Уитби	CA	Whitby
+648835	Уилдомар	US	Wildomar
+287382	Уэстфилд	US	Westfield	Нью-Джерси
+706029	Уайалла	AU	Whyalla
+622565	Узинген	DE	Usingen
+140006	Уэстлейк	US	Westlake
+755018	Уэстминстер	US	Westminster	Мэриленд
+2318927	Улубериа	IN	Uluberia
+922944	Уба	BR	Ubá
+994465	Уит-Ридж	US	Wheat Ridge
+196907	Усмань	RU	Usman
+775225	Узункёпрю	TR	Uzunköprü
+1762801	Уилсонвилл	US	Wilsonville
+983426	Уиннемакка	US	Winnemucca
+196792	Удачный	RU	Udachny
+755056	Уолдорф	US	Waldorf
+782825	Уки	JP	Uki
+2003303	Уэст-Спрингфилд	US	West Springfield
+949651	Уилмингтон	US	Wilmington	Огайо
+196827	Унеча	RU	Unecha
+1088629	Уэйн	US	Wayne	Нью-Джерси
+774750	Уиллоус	US	Willows
+932097	Уэст-Линн	US	West Linn
+54343	Уппландс Весбю	SE	Upplands Väsby
+54170	Уинтроп	US	Winthrop
+986852	Уинсор	US	Windsor	Калифорния
+852778	Уитби	GB	Whitby
+1015672	Уонгануи	NZ	Whanganui
+2565455	Уайрика	US	Yreka
+1018092	Усулутан	SV	Usulután
+2416423	Угледар	UA	Vuhledar
+663724	Уэстбрук	US	Westbrook	Мэн
+989967	Уобаш	US	Wabash
+755745	Уоллингфорд	US	Wallingford
+989459	Уэст-Бенд	US	West Bend
+988914	Уэртингтон	US	Worthington	Миннесота
+1873442	Уиртон	US	Weirton
+997170	Уотервилл	US	Waterville
+475443	Уайлдвуд	US	Wildwood	Миссури
+474655	Уэстлейк-Виллидж	US	Westlake Village
+196833	Урай	RU	Uray
+1014511	Уюни	BO	Uyuni
+1986513	Уайт-Бэр-Лейк	US	White Bear Lake
+196953	Усть-Катав	RU	Ust-Katav
+79727	Уинслоу	US	Winslow	Аризона
+2233932	Уэстервилл	US	Westerville
+578301	Уилметт	US	Wilmette
+580186	Укё	JP	Ukyō Ward
+2152383	Уинтер-Спрингс	US	Winter Springs
+787317	Уцзяцюй	CN	Wujiaqu
+19789	Уэлин-Гарден-Сити	GB	Welwyn Garden City
+1010244	Уэст-Честер	US	West Chester	Пенсильвания
+996670	Урла	TR	Urla
+159814	Услар	DE	Uslar
+861262	Уто	JP	Uto
+2443384	Уайндер	US	Winder
+2233824	Уиллеби	US	Willoughby
+1914068	Уоки	US	Waukee
+43168	Урданета	PH	Urdaneta
+196757	Уварово	RU	Uvarovo
+1994673	Уэст-Пойнт	US	West Point	Миссисипи
+1022741	Уиднс	GB	Widnes
+593948	Умуарама	BR	Umuarama
+985302	Уинчестер	US	Winchester	Кентукки
+27846	Укселёсунд	SE	Oxelösund
+943374	Улиастай	MN	Uliastai
+530067	Уэст-Мельбурн	US	West Melbourne
+992560	Уорсо	US	Warsaw	Индиана
+845792	Усуки	JP	Usuki
+877935	Уннан	JP	Unnan
+999453	Ундзен	JP	Unzen
+850352	Уонума	JP	Uonuma
+13079	Уальки	CL	Hualqui
+572410	Уффенхайм	DE	Uffenheim
+1926837	Уэртингтон	US	Worthington	Огайо
+197006	Устюжна	RU	Ustyuzhna
+913499	Уэллингборо	GB	Wellingborough
+935043	Уилинг	US	Wheeling	Иллинойс
+606307	Уодонга	AU	Wodonga
+863747	Уда	JP	Uda
+983796	Уинтерсет	US	Winterset
+80826	Уинген	DE	Uhingen
+615027	Уэйкросс	US	Waycross
+665238	Уплин	FR	Houplines
+64171	Уцвиль	CH	Uzwil
+1362680	Уэстчестер	US	Westchester	Флорида
+976553	Уэслико	US	Weslaco
+26446	Уайтфиш	US	Whitefish
+196835	Урень	RU	Uren
+2089711	Уайтхолл	US	Whitehall
+966271	Уэст-Плейнс	US	West Plains
+1024728	Уонгаратта	AU	Wangaratta
+79864	Уильямс	US	Williams
+79433	Уэтампка	US	Wetumpka
+628263	Уинфилд	US	Winfield
+851030	Уэнохара	JP	Uenohara
+986857	Уинтерс	US	Winters
+1001297	Устронь	PL	Ustroń
+196839	Уржум	RU	Urzhum
+1938135	Удхампур	IN	Udhampur
+533317	Уэлсли	US	Wellesley
+2003600	Уолтон-он-Темз	GB	Walton-on-Thames
+845469	Уэрленд	US	Worland
+2022236	Уэйк-Форест	US	Wake Forest
+125225	Уэйн	US	Wayne	Мичиган
+2036838	Уэст-Сент-Пол	US	West St. Paul
+943352	Уэбстер-Гровс	US	Webster Groves
+2625910	Умеркот	PK	Umerkot
+755202	Уэтерсфилд	US	Wethersfield
+424773	Уэлленд	CA	Welland
+956218	Уоррентон	US	Warrenton	Миссури
+4474784	Уллахпара	BD	Ullahpara Upazila	Сираджгандж
+1000333	Уанкавелика	PE	Huancavelica
+634130	Уресино	JP	Ureshino
+754078	Уиллимантик	US	Willimantic
+500552	Унеюв	PL	Uniejów
+514160	Уизер	US	Weiser
+1380709	Уотервлит	US	Watervliet
+850373	Укиха	JP	Ukiha
+197351	Уяр	RU	Uyar
+991443	Уинчестер	US	Winchester	Массачусетс
+330409	Усти-над-Орлици	CZ	Ústí nad Orlicí
+1207479	Уотертаун	US	Watertown	Висконсин
+664895	Угерски-Брод	CZ	Uherský Brod
+780923	Уолласи	GB	Wallasey
+1003702	Уисконсин-Рапидс	US	Wisconsin Rapids
+498589	Ункель	DE	Unkel
+1996092	Уопетон	US	Wahpeton
+987118	Уосика	US	Waseca
+1914026	Уэбстер-Сити	US	Webster City
+1016595	Уиннетка	US	Winnetka
+1812554	Уэстмонт	US	Westmont
+1916993	Уэсли-Чепел	US	Wesley Chapel
+604851	Уосеон	US	Wauseon
+996036	Уэйверли	US	Waverly
+2542048	Уэтерфорд	US	Weatherford	Оклахома
+196803	Ужур	RU	Uzhur
+27999	Ульрисехамн	SE	Ulricehamn
+1280233	Уэст-Уорик	US	West Warwick
+510455	Улисс	US	Ulysses
+2600861	Уотерфорд	US	Waterford	Калифорния
+247128	Улвила	FI	Ulvila
+2714334	Уагонер	US	Wagoner
+983837	Уильямстаун	US	Williamstown
+996556	Уикенберг	US	Wickenburg
+70592	Узин	UA	Uzyn
+970540	Уортон	US	Wharton
+650274	Уффализ	BE	Houffalize
+1248150	Уолсенд	GB	Wallsend
+602426	Уаззан	MA	Ouazzane
+535870	Уотерлу	US	Waterloo	Иллинойс
+2428840	Уэст-Литл-Ривер	US	West Little River
+196778	Углегорск	RU	Uglegorsk
+6364	Учкудук	UZ	Uchkuduk
+79661	Уоррен	US	Warren	Арканзас
+79910	Уолнат-Ридж	US	Walnut Ridge
+953368	Усера	ES	Usera
+2281091	Уэрксоп	GB	Worksop
+2022289	Уэйнсвилл	US	Waynesville	Северная Каролина
+2426909	Уэйкфилд	US	Wakefield
+1924119	Уэйт-Парк	US	Waite Park
+576636	Уамантла	MX	Huamantla
+47218	Украинка	UA	Ukrainka
+1778949	Уолсенберг	US	Walsenburg
+964785	Уитстабл	GB	Whitstable
+1184834	Уоррен	US	Warren	Пенсильвания
+1787206	Уинсор	US	Windsor	Коннектикут
+660140	Уаху	US	Wahoo
+985254	Уид	US	Weed
+993707	Улудере	TR	Uludere
+3240940	Уорр-Эйкрс	US	Warr Acres
+2224043	Уоррентон	US	Warrenton	Орегон
+1028023	Уэстерли	US	Westerly
+1637434	Уйрамутан	BR	Uiramutã
+951858	Уилмингтон	US	Wilmington	Массачусетс
+2920013	Удим		Udim
+1012031	Уисбич	GB	Wisbech
+263808	Ургут	UZ	Urgut
+2365407	Уотерфорд	US	Waterford	Мичиган
+956989	Уэйн	US	Wayne	Небраска
+958163	Усть-Ордынский	RU	Ust-Ordynsky
+993232	Уинуски	US	Winooski
+623241	Уотерлу	SL	Waterloo
+2321784	Уолтемстоу	GB	Walthamstow
+1570484	Уайтуотер	US	Whitewater
+755206	Уинсор-Локс	US	Windsor Locks
+575268	Уотсика	US	Watseka
+196922	Усолье	RU	Usolye
+589670	Уэйнсвилл	US	Waynesville	Миссури
+139497	Уэстмаунт	CA	Westmount
+595299	Уэстчестер	US	Westchester	Иллинойс
+1906346	Устшики-Дольне	PL	Ustrzyki Dolne
+732407	Уинона	US	Winona	Миссисипи
+1021563	Уайкофф	US	Wyckoff
+575514	Уэст-Франкфорт	US	West Frankfort
+517938	Унтергрисбах	DE	Untergriesbach
+2464007	Уэстчейз	US	Westchase
+2334435	Уиллитс	US	Willits
+682361	Уничов	CZ	Uničov
+282815	Уайоминг	US	Wyoming
+727095	Уэст-Монро	US	West Monroe
+2012613	Уинчестер	US	Winchester	Теннесси
+990166	Уитни	GB	Witney
+1012481	Уайтхейвен	GB	Whitehaven
+958464	Уиндом	US	Windom
+176410	Уихокен	US	Weehawken
+1861278	Уитем	GB	Witham
+990893	Уокон	US	Waukon
+679753	Уэст-Пойнт	US	West Point	Нью-Йорк
+3708823	Уорик	US	Warwick	Нью-Йорк
+754085	Уинстед	US	Winsted
+1087067	Уайлдвуд	US	Wildwood	Нью-Джерси
+817481	Уэтерби	GB	Wetherby
+1924228	Уодина	US	Wadena
+2079944	Уэст-Бриджфорд	GB	West Bridgford
+1012502	Уик	GB	Wick
+1282929	Уэйнсборо	US	Waynesboro
+386170	Уэстборо	US	Westborough
+1754096	Уэйбридж	GB	Weybridge
+967311	Уэст-Пойнт	US	West Point	Небраска
+1724990	Уэд-Зем	MA	Oued Zem
+1641785	Уарте	ES	Huarte
+662047	Уэст-Юнион	US	West Union
+1005759	Уахуапан-де-Леон	MX	Huajuapan de León
+3567036	Уэбстер	US	Webster	Массачусетс
+1898521	Уиндем	US	Windham	Коннектикут
+2022331	Уаксхо	US	Waxhaw
+14433	Уэчураба	CL	Huechuraba
+1898623	Уотерфорд	US	Waterford	Коннектикут
+2304357	Уэствуд	US	Westwood
+3240303	Уэвока	US	Wewoka
+1207502	Уотертаун	US	Watertown	Коннектикут
+629056	Уайт-Рок	CA	White Rock
+1570163	Уопан	US	Waupun
+1017331	Уэстпорт	IE	Westport
+842279	Утасинай	JP	Utashinai
+982230	Уэст	US	West
+2375845	Уэст-Пенсакола	US	West Pensacola
+3458875	Уинстон	US	Winston
+1013421	Улунди	ZA	Ulundi
+1851708	Уэст-Блумфилд	US	West Bloomfield Township
+79444	Уайт-Холл	US	White Hall
+79381	Уолдрон	US	Waldron
+2725722	Уолтерборо	US	Walterboro
+1569794	Уопака	US	Waupaca
+1025478	Углегорск	UA	Vuhlehirsk
+971979	Уоррентон	US	Warrenton	Виргиния
+2049231	Уэйленд	US	Wayland
+785945	Улад-Теима	MA	Oulad Teima
+3052936	Уотонга	US	Watonga
+2396722	Уилтон	US	Wilton	Коннектикут
+612217	Уабашо	US	Wabasha
+681025	Университет штата Нью-Йорк в Буффало	US	University at Buffalo
+67097	Унтерзен	CH	Unterseen
+369813	Убберген	NL	Ubbergen
+303160	Упернавик	GL	Upernavik
+1024911	Уэлшпул	GB	Welshpool
+979821	Уилер	US	Wheeler
+2483919	Умария	IN	Umaria
+953647	Уиллард	US	Willard
+330171	Уйфехерто	HU	Újfehértó
+2635000	Уикива-Спрингс	US	Wekiwa Springs
+19792	Уэр	GB	Ware
+2713588	Урлингам	AR	Hurlingham
+747898	Уумманнак	GL	Uummannaq
+2740499	Уилбертон	US	Wilburton
+2496842	Украинск		Ukrainsk
+988100	Уоллингфорд	GB	Wallingford
+990137	Уолпол	US	Walpole
+2736542	Уилмор	US	Wilmore
+2011497	Уилмслоу	GB	Wilmslow
+1375266	Уитвилл	US	Wytheville
+967161	Уорсо	US	Warsaw	Миссури
+282747	Уэстбери	US	Westbury
+570588	Угу	TW	Wugu District
+5478122	Ум-эль-Буахи		Oum El Bouaghi
+732745	Уорминстер	GB	Warminster
+2166359	Уондсуэрт	GB	Wandsworth
+2119312	Уоррингтон	US	Warrington
+375252	Уэст-Милфорд	US	West Milford
+542640	Уэстфорд	US	Westford
+1102546	Уме	CI	Oumé
+1949097	Уттаркаши	IN	Uttarkashi
+2076290	Уэлс	US	Wells
+3710240	Уэбстер	US	Webster	Нью-Йорк
+962807	Уэрем	US	Wareham
+1273297	Уб	RS	Ub
+765841	Урлаци	RO	Urlați
+1371343	Учжэнь	CN	Wuzhen
+69109	Урдорф	CH	Urdorf
+2428849	Уэствуд-Лейкс	US	Westwood Lakes
+2322945	Уэстон	US	Weston	Висконсин
+1899149	Уапелло	US	Wapello
+1787230	Уаймондхэм	GB	Wymondham
+2011679	Уинсфорд	GB	Winsford
+995431	Улуфстрём	SE	Olofström
+912750	Уилбрахем	US	Wilbraham
+201429	Узда	BY	Uzda
+2575441	Уитли-Бэй	GB	Whitley Bay
+646809	Уджар	AZ	Ujar
+1355506	Уракава	JP	Urakawa
+2223910	Уайтстаун	US	Whitestown
+617799	Уилленхолл	GB	Willenhall
+79311	Уорд	US	Ward
+2024135	Уэйдсборо	US	Wadesboro
+754345	Уилмингтон-Манор	US	Wilmington Manor
+1628565	Уиндем	US	Windham	Мэн
+939610	Уннао	IN	Unnao
+2025513	Уэддингтон	US	Weddington
+1641927	Уо-Кини	US	WaKeeney
+570113	Урикани	RO	Uricani
+2536900	Уитмен	US	Whitman
+2429009	Уэст-Перрин	US	West Perrine
+2025474	Уинтервилл	US	Winterville
+3305169	Улцинь	ME	Ulcinj Municipality
+3510262	Уроми	NG	Uromi
+945518	Уми	JP	Umi
+3459327	Уэст-Айслип	US	West Islip
+7991947	Уитон	US	Wheaton	Мэриленд
+1988038	Уэствью	US	Westview
+1903308	Уоррен	US	Warren	Миннесота
+2022451	Уэнделл	US	Wendell
+335042	Ушарал	KZ	Usharal
+3451844	Уанто	US	Wantagh
+2018717	Уошберн	US	Washburn
+254928	Уштобе	KZ	Ushtobe
+1018717	Утико	JP	Uchiko-chō
+2134514	Уитон	US	Wheaton	Миннесота
+609406	Уч-Курган	UZ	Uchqoʻrgʻon
+335204	Узюмлю	TR	Üzümlü
+662537	Уэстон	US	Weston	Коннектикут
+2565620	Уэстон	US	Weston	Массачусетс
+2371316	Уэст-Виро-Корридор	US	West Vero Corridor
+432359	Уэстпорт	US	Westport	Массачусетс
+2567541	Уэстгейт-Белведер-Хомс	US	Westgate
+2446241	Уэллс	US	Wells
+1843074	Уимаума	US	Wimauma
+2423796	Уэджефилд	US	Wedgefield
+755283	Уэстбрук	US	Westbrook	Коннектикут
+2736054	Уинслоу	US	Winslow	Мэн
+2139218	Уильямсберг	US	Williamsburg	Флорида
+2048755	Урошевац		Ferizaj Municipality
+1944698	Уайтфиш-Бей	US	Whitefish Bay
+432027	Утинада	JP	Uchinada
+1113891	Уран	IN	Uran
+2305226	Уишо	GB	Wishaw
+2158344	Уанта	PE	Huanta
+2422054	Уиллоу-Ок	US	Willow Oak
+1904554	Уэйберн	CA	Weyburn
+2618048	Умм-Руваба	SD	Umm Ruwaba
+2039207	Уильямс-Лейк	CA	Williams Lake
+1359241	Уттарадит	TH	Uttaradit
+265068	Унтергизинг-Харлахинг	DE	Untergiesing-Harlaching
+569763	Уфэн	TW	Wufeng District
+2027072	Уильямстон	US	Williamston
+2414325	Уэр	US	Ware
+2656174	Ум-Хаджер	TD	Oum Hadjer
+569768	Ужи	TW	Wuri District
+387419	Уорхэм	GB	Wareham
+1803032	Ула	TR	Ula district
+2260662	Уэст-Данди	US	West Dundee
+2464032	Уэст-Самосет	US	West Samoset
+501023	Уэднсбери	GB	Wednesbury
+330259	Упице	CZ	Úpice
+330653	Ували	CZ	Úvaly
+2462706	Уолтхэм-Эбби	GB	Waltham Abbey
+1030215	Уоппинджерс-Фолс	US	Wappingers Falls
+1934124	Усть-Камчатск	RU	Ust-Kamchatsk
+1156290	Утадзу	JP	Utazu
+1206051	Уго	JP	Ugo
+167121	Унгени	RO	Ungheni
+261619	Уэйдбридж	GB	Wadebridge
+1632770	Уамачуко	PE	Huamachuco
+569644	Уци	TW	Wuqi District
+3548253	Уман	MX	Umán
+1026640	Уинкантон	GB	Wincanton
+2416264	Уэст-Бриджуотер	US	West Bridgewater
+149556	Уэст-Хампстед	GB	West Hampstead
+14422	Уаско	CL	Huasco
+124046	Уоппин	GB	Wapping
+2375983	Уорм-Минерал-Спрингс	US	Warm Mineral Springs
+1506416	Уильямсвилл	US	Williamsville
+1843445	Узундере	TR	Uzundere district
+978759	Уыкро	ET	Wukro
+1812809	Ульстейнвик	NO	Ulsteinvik
+1641761	Унгошть	CZ	Unhošť
+2118067	Уорик	AU	Warwick
+1072819	Уиллингборо	US	Willingboro
+973918	Урьянгато	MX	Uriangato
+4017800	Уолкден	GB	Walkden
+708083	Уцзе	TW	Wujie Township
+146779	Уэллинг	GB	Welling
+26511	Усбю	SE	Osby
+535233	Уимборн	GB	Wimborne Minster
+924675	Уэст-Честер	US	West Chester Township	Огайо
+1525509	Унгия	CO	Unguía
+1615791	Уитфилд	GB	Whitefield	Англия
+942732	Уоррагел	AU	Warragul
+1819030	Уиллистон	US	Williston	Вермонт
+1830491	Уистон	GB	Whiston	Ноусли
+2569184	Уэндовер	GB	Wendover
+3135328	Уалидия	MA	Oualidia
+1305638	Угольные Копи	RU	Ugolnye Kopi
+32728	Улай	TW	Wulai District
+3450973	Уолдоборо	US	Waldoboro
+1234937	Уинчкомб	GB	Winchcombe
+276120	Улмени	RO	Ulmeni
+2503912	Ува	RU	Uva
+3302129	Уанголодугу	CI	Ouangolodougou
+13074	Уаланье	CL	Hualañé
+994485	Усть-Баргузин	RU	Ust-Barguzin
+2584915	Уэстклифф-он-Си	GB	Westcliff-on-Sea
+430862	Уармей	PE	Huarmey
+2573267	Усть-Цильма	RU	Ust-Tsilma
+3710319	Уилтон	US	Wilton	Нью-Йорк
+27769236	Уистла	MX	Huixtla
+1633919	Уэхутла-де-Реес	MX	Huejutla de Reyes
+2629780	Ульяновка	RU	Ulyanovka
+4478275	Устиновский район	RU	Ustinovsky District
+1632892	Уатабампо	MX	Huatabampo
+1332721	Утхайтхани	TH	Uthai Thani
+9095935	Уайтинсвилл	US	Whitinsville
+3570246	Уитеншоу	GB	Wythenshawe
+3460245	Уэлли-Коттидж	US	Valley Cottage
+2197802	Уитмор-Лейк	US	Whitmore Lake
+2342671	Уот апон Дерн	GB	Wath upon Dearne
+1203224	Удзитавара	JP	Ujitawara
+1027159	Улаш	TR	Ulaş
+2438159	Уорфилд	GB	Warfield
+526169	Уджиджи	TZ	Ujiji
+2248438	Удайпур	IN	Udaipur
+3473325	Уолден	US	Walden
+2335054	Уиттлси	GB	Whittlesey
+141445	Удсон	CA	Hudson
+652597	Уоли-Бридж	GB	Whaley Bridge
+1012840	Улуборлу	TR	Uluborlu
+7970879	Уорсо	US	Warsaw	Нью-Йорк
+3942968	Уимангильо	MX	Huimanguillo
+1113295	Уинслоу	GB	Winslow
+2343199	Уэст-Мерси	GB	West Mersea
+3031615	Уэлсвилл	US	Wellsville
+1810924	Уренгой	RU	Urengoy
+2280758	Усогорск	RU	Usogorsk
+7985390	Уэст-Хиллз	US	West Hills
+2368471	Уитнэш	GB	Whitnash
+1260625	Ульфт	NL	Ulft
+1019438	Учкекен	RU	Uchkeken
+1374855	Уотербери	US	Waterbury	Вермонт
+7987027	Уэст-Ярмут	US	West Yarmouth
+2761927	Уолтон	GB	Walton
+1025503	Уитернси	GB	Withernsea
+2502618	Усть-Абакан	RU	Ust-Abakan
+2551894	Уолмер	GB	Walmer
+1026645	Уолсолл Вуд	GB	Walsall Wood
+840684	Уитберн	GB	Whitburn	Великобритания
+2987234	Ушачи	BY	Ushachy
+338864	Уитворф	GB	Whitworth
+2396339	Уоттон	GB	Watton
+2247459	Уистестон	GB	Wistaston
+957555	Урагахио	CI	Ouragahio
+2463088	Уэст-энд-Ист-Лилман	US	West and East Lealman
+2651392	Уамуститлан	MX	Huamuxtitlán
+632258	Уитчерч	GB	Whitchurch	Великобритания
+4477943	Успенка	UA	Uspenka
+20751460	Уатуско-де-Чикуэльяр	MX	Huatusco de Chicuellar
+2224481	Уорренпойнт	GB	Warrenpoint
+931120	Уифол	GB	Wythall
+2089032	Уиндлшем	GB	Windlesham
+1617033	Уорсли	GB	Worsley
+2723538	Усть-Кулом	RU	Ust-Kulom
+2491351	Уонстед	GB	Wanstead
+3416970	Удаягири	IN	Udayagiri
+1294073	Увельский	RU	Uvelsky
+3552274	Уринья	VE	Ureña
+2717157	Унчахар	IN	Unchahar
+1972764	Уэлин	GB	Welwyn
+4470294	Уйское	RU	Uyskoye
+647998	Уайтхил	GB	Whitehill
+276274	Уолвертон	GB	Wolverton
+4477419	Уруссу	RU	Urussu
+2768862	Уомборн	GB	Wombourne
+7985245	Уэст-Гошен	US	West Goshen Township
+1612220	Уэрксуэрт	GB	Wirksworth
+2367211	Урмары	RU	Urmary
+2473062	Удельная	RU	Udelnaya
+2989619	Уркос	PE	Urcos
+3277220	Успенское	RU	Uspenskoye, Krasnodar Krai
+1012058	Уильямстаун	AU	Williamstown
+3398389	Уитчёрч	GB	Whitchurch	Кардифф
+142289	Уотерлу	CA	Waterloo	Квебек
+1215896	Уинтерборн	GB	Winterbourne
+3062919	Уорлингем	GB	Warlingham
+4477615	Усатово	UA	Usatove
+2502627	Усть-Донецкий	RU	Ust-Donetsk
+2022320	Уонтагги	AU	Wonthaggi
+2630115	Угловка	RU	Uglovka
+4004692	Уни	RU	Uni
+2502487	Ушумун	RU	Ushumun
+4002515	Убинское	RU	Ubinskoye
+5552283	Уиннерш	GB	Winnersh
+686675	Уотербич	GB	Waterbeach
+633627	Уэст-Кирби	GB	West Kirby
+2475103	Улькан	RU	Ulkan
+1110026	Уольките	ET	Welkite
+31916975	Уэска	ES	Huesca
+4006355	Уразово	RU	Urazovo
+7985846	Уэст-Манчестер	US	West Manchester Township
+1054780	Узян	RU	Uzyan
+27769222	Уэуэтан	MX	Huehuetán
+2363433	Уитингтон	GB	Withington
+1774507	Уайт-Сити	GB	White City
+998331	Уайт-Бэр	US	White Bear Township
+19947	Уитхампстед	GB	Wheathampstead
+4478585	Усть-Чарышская Пристань	RU	Ust-Charyshskaya Pristan
+2480324	Уилмингтон	GB	Wilmington
+2391907	Уэтерол	GB	Wetheral
+20291181	Унион-де-Сан-Антонио	MX	Unión de San Antonio
+7974211	Уотерлу	US	Waterloo	Нью-Йорк
+7996166	Уайтмарш	US	Whitemarsh Township
+2390187	Уорплесдон	GB	Worplesdon
+4475260	Улёты	RU	Ulyoty
+2307821	Уанкабамба	PE	Huancabamba
+2644460	Уитли	GB	Witley
+3569828	Ууденд	AU	Woodend
+7978376	Уиверхэм	GB	Weaverham
+4476418	Управленческий	RU	Upravlenchesky township
+4006652	Усть-Уда	RU	Ust'-Uda
+4478440	Усть-Кинельский	RU	Ust-Kinelsky
+1992690	Уолтхэм	GB	Waltham
+4478405	Усть-Ишим	RU	Ust-Ishim
+2357227	Уэстбери-он-Трим	GB	Westbury-on-Trym
+590475	Уоркуэрт	NZ	Warkworth
+1027029	Улброка	LV	Ulbroka
+991481	Уоддингтон	GB	Waddington
+15917404	Уандакарео	MX	Huandacareo
+1690898	Уруша	RU	Urusha
+2043683	Унцукуль	RU	Untsukul
+10877875	Уши	CN	Uqturpan Town
+4019581	Уитвик	GB	Whitwick
+2861086	Уэлсборн	GB	Wellesbourne
+4166503	Уяйна	SA	'Uyayna
+4002997	Ук	RU	Uk
+4477068	Уркарах	RU	Urkarakh
+3623150	Углеуральский	RU	Ugleuralsky
+776142	Уиншил	GB	Winshill
+3891562	Уэйн	US	Wayne	Пенсильвания
+3412853	Утнур	IN	Utnur
+4478415	Усть-Калманка	RU	Ust-Kalmanka
+2340968	Уиттл-ле-Вудс	GB	Whittle-le-Woods
+5405664	Уэлдон	GB	Weldon
+3272747	Уилерби	GB	Willerby
+3417000	Унди	IN	Undi
+768591	Уссуйе	SN	Oussouye
+2598472	Уорндон	GB	Warndon
+3340246	Уикерсли	GB	Wickersley
+4474907	Ульба	KZ	Ulbi
+10878210	Уцзин	CN	Wujing
+1972943	Удобная	RU	Udobnaya
+7993522	Уэтстоун	GB	Whetstone
+2503889	Уват	RU	Uvat
+4742350	Уэст-Энд	GB	West End
+20291192	Унион-де-Тула	MX	Unión de Tula
+2068633	Уральский	RU	Uralsky, Perm Krai
+4469400	Удимский	RU	Udimsky
+8034481	Уордсли	GB	Wordsley
+7994159	Уитберн	GB	Whitburn	Великобритания
+13640272	Упорово	RU	Uporovo
+20244315	Уэхикилья-эль-Альто	MX	Huejuquilla el Alto
+4477307	Уртааул	UZ	Urtaaul
+2725204	Утарсанда	IN	Utarsanda
+4478498	Усть-Мосиха	RU	Ust-Mosikha
+7996927	Уитлси	AU	Whittlesea
+666517	Уордл	GB	Wardle
+7996443	Уитфилд	GB	Whitfield	Великобритания
+98120390	Унджи	TJ	Unji
+4479815	Уэст-Карлтон	CA	West Carleton Township
+840751	Угржиневес	CZ	Uhříněves
+4469981	Уил	KZ	Oiyl
+12522907	Убуд	ID	Ubud
+5926420	Уаякокотла	MX	Huayacocotla
+7994091	Уистон	GB	Whiston	Ротерем
+20291439	Усмахак	MX	Usmajac
+4478552	Усть-Таловка	KZ	Ust-Talovka
+20209186	Уанимаро	MX	Huanímaro
+7970877	Уорсаш	GB	Warsash
+113481694	Уитчёрч	GB	Whitchurch	Бристоль
+2467285	Уезд над Лесы	CZ	Újezd nad Lesy
+4479423	Учкекенское сельское поселение	RU	Uchkekenskoye rural settlement
+9092073	Успенская	RU	Uspenskaya
+20230237	Уэуэтлан-эль-Чико	MX	Huehuetlán el Chico
+16710586	Успенское	KZ	Ospen
+7961501	Уолдерслейд	GB	Walderslade
+4476336	Упорная	RU	Upornaya
+8026598	Уинтон	GB	Winton
+760506	Университетский квартал	DE	Augsburg-Universitätsviertel
+16266797	Урск	RU	Ursk
+1966637	Уангелен	AR	Huanguelén
+4479252	Уцмиюрт	RU	Utsmiyurt
+4477207	Урожайное	RU	Urozhaynoe
+4475225	Ульяновское городское поселение	RU	Ulyanovskoye urban settlement
+4474786	Уллуая	RU	Ulluaya
+13207778	Усады	RU	Usad
+7974126	Уотерхэд	GB	Waterhead
+3387563	Уэстон	GB	Weston
+19721927	Уйское сельское поселение	RU	Uyskoye rural settlement
+4479425	Учкент	RU	Uchkent
+4476251	Уотсон	AU	Watson
+16710816	Учкулан	RU	Uchkulan
+2502183	Уруп	RU	Urup
+4479054	Утёвка	RU	Utevka
+20658582	Усть-Коксинское сельское поселение	RU	Ust-Koksinskoye selskoye poseleniye
+7959323	Уэдсли	GB	Wadsley
+142338411	Уго Чавес	NI	Hugo Chávez
+21644769	Уватское сельское поселение	RU	Uvat rural settlement

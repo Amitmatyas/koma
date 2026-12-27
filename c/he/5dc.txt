@@ -1,0 +1,800 @@
+84	לונדון	GB	London	אנגליה
+65	לוס אנג'לס	US	Los Angeles
+656	סנקט פטרבורג	RU	Saint Petersburg		לנינגרד
+597	ליסבון	PT	Lisbon
+2868	לימה	PE	Lima
+8673	לאגוס	NG	Lagos
+437	ליובליאנה	SI	Ljubljana
+23768	לאס וגאס	US	Las Vegas	נבדה
+23768	לאס וגאס	US	Las Vegas	נבדה	לאס ווגאס
+23768	לאס וגאס	US	Las Vegas	נבדה	לאס וגס
+456	ליון	FR	Lyon
+3897	לואנדה	AO	Luanda
+24826	ליברפול	GB	Liverpool
+24826	ליברפול	GB	Liverpool		ליוורפול
+36036	לבוב	UA	Lviv
+36036	לבוב	UA	Lviv		לעמבערג
+36036	לבוב	UA	Lviv		לעמברג
+36036	לבוב	UA	Lviv		למברג
+36036	לבוב	UA	Lviv		לביב
+3881	לוסקה	ZM	Lusaka
+3792	לומה	TG	Lomé
+2079	לייפציג	DE	Leipzig
+2079	לייפציג	DE	Leipzig		ליפסיא
+2079	לייפציג	DE	Leipzig		ליפסיה
+1842	לוקסמבורג	LU	Luxembourg
+196163	לובז	PL	Łobez
+3825	ליברוויל	GA	Libreville
+11739	לאהור	PK	Lahore
+3876	לילונגווה	MW	Lilongwe
+1491	לה פאס	BO	La Paz
+648	ליל	FR	Lille
+580	לודז'	PL	Łódź
+580	לודז'	PL	Łódź		לודג
+33405	ליטל רוק	US	Little Rock
+5869	להסה	CN	Lhasa
+41329	לינץ	AT	Linz
+47916	לאקנאו	IN	Lucknow
+47916	לאקנאו	IN	Lucknow		לוקנו
+47916	לאקנאו	IN	Lucknow		לקנאו
+39121	לידס	GB	Leeds
+39121	לידס	GB	Leeds		לידז
+807	לוזאן	CH	Lausanne
+2843	ליבק	DE	Lübeck
+28260	לינקולן	US	Lincoln	נברסקה
+134279	לוהנסק		Luhansk
+134279	לוהנסק		Luhansk		לוגנסק
+3992	לייז'	BE	Liège
+37333	לובלין	PL	Lublin
+42810	לה האבר	FR	Le Havre
+42810	לה האבר	FR	Le Havre		לה הבר
+28237	לאנסינג	US	Lansing
+28237	לאנסינג	US	Lansing		לנסינג
+6761	ליבורנו	IT	Livorno
+6761	ליבורנו	IT	Livorno		ליוורנו
+83065	לסטר	GB	Leicester
+43668	לואיוויל	US	Louisville	קנטקי
+43668	לואיוויל	US	Louisville	קנטקי	לואיסוויל
+16739	לונג ביץ'	US	Long Beach	קליפורניה
+183584	לאנג'ואו	CN	Lanzhou
+4191	לוצרן	CH	Lucerne
+8757	לה קורוניה	ES	A Coruña
+7024	לוגאנו	CH	Lugano
+47837	לעיון	MA	Laayoune
+187136	לוו-יאנג	CN	Luoyang
+187136	לוו-יאנג	CN	Luoyang		לוויאנג
+13373	לוקה	IT	Lucca
+43631	ליידן	NL	Leiden
+45656	לימוז'	FR	Limoges
+3476	ל'אקווילה	IT	L'Aquila
+130514	לוקסור	EG	Luxor
+3490	ליפצק	RU	Lipetsk
+49241	לקסינגטון	US	Lexington	קנטקי
+14467	לה סרנה	CL	La Serena
+1476	לה מאן	FR	Le Mans
+13386	לצ'ה	IT	Lecce
+25390	לייוורדן	NL	Leeuwarden
+82185	לה רושל	FR	La Rochelle
+13410	לאטינה	IT	Latina
+200123	לודהיאנה	IN	Ludhiana
+2167	לונד	SE	Lund
+2910	לודוויגסהאפן	DE	Ludwigshafen
+2938	לברקוזן	DE	Leverkusen
+25413	לינשפין	SE	Linköping
+44059	לה פלאטה	AR	La Plata
+7550	לוצק	UA	Lutsk
+207540	לוד		Lod
+28911	לאהטי	FI	Lahti
+200030	לטקיה	SY	Latakia
+200030	לטקיה	SY	Latakia		לדיקיה
+200030	לטקיה	SY	Latakia		לדקיה
+200030	לטקיה	SY	Latakia		לאטקיה
+200030	לטקיה	SY	Latakia		לאדקיה
+101418	לובמבה	SZ	Lobamba
+189128	לאון	MX	León
+15470	ל'אוספיטלט דה ליוברגט	ES	L'Hospitalet de Llobregat
+187593	לובומבאשי	CD	Lubumbashi
+185632	לימסול	CY	Limassol
+133315	לימריק	IE	Limerick
+92561	לונדון	CA	London
+92561	לונדון	CA	London		לונדון אונטריו
+118958	לוון	BE	Leuven
+118958	לוון	BE	Leuven		לובן
+167668	לייפאיה	LV	Liepāja
+167668	לייפאיה	LV	Liepāja		ליבאבה
+167668	לייפאיה	LV	Liepāja		ליפאיה
+167668	לייפאיה	LV	Liepāja		ליבאווה
+167668	לייפאיה	LV	Liepāja		ליאפייה
+167668	לייפאיה	LV	Liepāja		ליבאו
+178405	לאריסה	GR	Larissa
+178405	לאריסה	GR	Larissa		לריסה
+146351	ליברץ	CZ	Liberec
+171882	לרנקה	CY	Larnaca
+49273	לאבק	US	Lubbock
+190165	לואנג פרבאנג	LA	Luang Prabang
+190165	לואנג פרבאנג	LA	Luang Prabang		לואנגפראבאנג
+190165	לואנג פרבאנג	LA	Luang Prabang		לואנג פראבנג
+190165	לואנג פרבאנג	LA	Luang Prabang		לואנג פראבאנג
+163584	דרי	GB	Derry		לונדונדרי
+180057	לינקולן	GB	Lincoln
+26268	לולאו	SE	Luleå
+26268	לולאו	SE	Luleå		לוליה
+16868	לארדו	US	Laredo
+622	לודוויגסבורג	DE	Ludwigsburg
+203889	לוטון	GB	Luton
+3920	לינבורג	DE	Lüneburg
+3974	לנדסהוט	DE	Landshut
+38968	ליוג'ואו	CN	Liuzhou
+165413	בייקונור	KZ	Baikonur		לנינסק
+49162	לוול	US	Lowell
+68124	לה שו-דה-פון	CH	La Chaux-de-Fonds
+181854	לאפנראנטה	FI	Lappeenranta
+373346	לין-יי	CN	Linyi
+205914	ליג'יאנג	CN	Lijiang
+33264	לאס קרוסס	US	Las Cruces
+25923	לונגיירבין	NO	Longyearbyen
+77433	לגנס	ES	Leganés
+169160	לז'ה	AL	Lezhë
+141810	לאוואל	CA	Laval
+122044	לובנגו	AO	Lubango
+6647	לליטפור	NP	Lalitpur
+228811	לנצ'ראן	AZ	Lankaran
+373564	ליאוצ'נג	CN	Liaocheng
+214215	לה פאס	MX	La Paz
+58710	לאנגפאנג	CN	Langfang
+57756	ליין-יו'נגאנג	CN	Lianyungang
+106274	לגניצה	PL	Legnica
+68862	לונג-ין	CN	Longyan
+141358	לוברצי	RU	Lyubertsy
+360702	לו'אן	CN	Lu'an
+192387	לונדרינה	BR	Londrina
+44236	לה ריוחה	AR	La Rioja
+205905	לנקסטר	GB	Lancaster
+425492	לוג'ואו	CN	Luzhou
+75203	ליאו-יאנג	CN	Liaoyang
+462804	לייקווד	US	Lakewood	קולורדו
+223914	לוביטו	AO	Lobito
+230818	לה	IN	Leh
+33280	ליסצ'נסק	UA	Lysychansk
+16910	לוס אנחלס	CL	Los Ángeles
+426868	לשאן	CN	Leshan
+11935	לוקרנו	CH	Locarno
+485918	ליופאנשווי	CN	Liupanshui
+73156	לינפן	CN	Linfen
+139398	לונגיי	CA	Longueuil
+493840	לורנס	US	Lawrence	קנזס
+128891	לפאייט	US	Lafayette
+485294	לאובן	AT	Leoben
+494711	לנקסטר	US	Lancaster	קליפורניה
+58294	לישווי	CN	Lishui
+215633	לומז'ה	PL	Łomża
+192606	לסקובץ	RS	Leskovac
+3822	לינן	DE	Lünen
+696605	לארקאנה	PK	Larkana
+416988	לואודי	CN	Loudi
+138901	ליברמור	US	Livermore
+3893	לידנשייד	DE	Lüdenscheid
+68972	ליאשטל	CH	Liestal
+320514	לנקסטר	US	Lancaster	פנסילבניה
+487958	לאונדינג	AT	Leonding
+231554	לה סיוטה	FR	La Ciotat
+476800	לשכר גאה	AF	Lashkar Gah
+404599	לווחה	CN	Luohe
+2762100	לפקושה	CY	North Nicosia
+153969	לינדאו	DE	Lindau
+211572	לה לובייר	BE	La Louvière
+7052	לנדאו	DE	Landau in der Pfalz
+73186	לו'ליאנג	CN	Lüliang
+92311	ליאו-יו'אן	CN	Liaoyuan
+339527	לונססטון	AU	Launceston
+237512	לובין	PL	Lubin
+124110	לורטו	IT	Loreto
+6855	לוראך	DE	Lörrach
+572140	לאיבין	CN	Laibin
+207371	ליצ'פילד	GB	Lichfield
+503336	לוטון	US	Lawton
+52892	לשנו	PL	Leszno
+189328	לובץ'	BG	Lovech
+496837	לינצאנג	CN	Lincang
+16026	לימבורג אן דר לאהן	DE	Limburg an der Lahn
+618643	לואנה	AO	Luena
+639452	לייקלנד	US	Lakeland
+241475	לידא	BY	Lida
+838757	לייקווד, לוס אנג'לס, קליפורניה	US	Lakewood
+18780	ליקאסי	CD	Likasi
+494299	לנדסברג אם לך	DE	Landsberg am Lech
+1866604	ליווינגסטון	ZM	Livingstone
+214913	לטיסיה	CO	Leticia
+519810	לונגנאן	CN	Longnan
+327515	לאראמי	US	Laramie
+79435	לייק האווסו סיטי	US	Lake Havasu City
+329609	ליכטנברג	DE	Lichtenberg
+192980	לאמיה	GR	Lamia
+609698	לוריין	US	Lorain
+49163	לורנס	US	Lawrence	מסצ'וסטס
+936780	לה קרוס	US	La Crosse
+33544	לודמיר	UA	Volodymyr
+1828035	ליסבורן	GB	Lisburn
+852645	לונגוויו	US	Longview
+994085	לוקוג'ה	NG	Lokoja
+7010	לאונברג	DE	Leonberg
+26495	לואיסוויל	US	Lewisville
+752460	לוס מוצ'יס	MX	Los Mochis
+272040	ליפטובסקי מיקולאש	SK	Liptovský Mikuláš
+15984	לר	DE	Leer	סקסוניה התחתונה
+747509	לוס גאטוס	US	Los Gatos
+214777	לויה	FI	Lohja
+49188	לין	US	Lynn
+336250	ליינץ	AT	Lienz
+8854	לאס פיניאס	PH	Las Piñas
+612250	לאה	PG	Lae
+3943	ליפשטאט	DE	Lippstadt
+4185	לינגן	DE	Lingen
+944697	לוחה	EC	Loja
+752671	לייק פורסט	US	Lake Forest
+12460	ליר	BE	Lier
+841241	לימירה	BR	Limeira
+54352	לנדסקרונה	SE	Landskrona
+488315	לוסטנאו	AT	Lustenau
+328605	ליזוקה	JP	Iizuka
+1622565	לנוס	AR	Lanús
+953583	ליטלטון	US	Littleton	קולורדו
+864106	לייק צ'ארלס	US	Lake Charles
+501170	לואיסטון	US	Lewiston
+242478	לבוצ'ה	SK	Levoča
+988283	לונגמונט	US	Longmont
+13648	לה טמפון	FR	Le Tampon
+270887	לת'ברידג'	CA	Lethbridge
+638187	לפאייט, אינדיאנה	US	Lafayette
+853552	ליוונה	US	Livonia
+852647	לודי	US	Lodi
+873405	לה גואירה	VE	La Guaira
+1908566	לגונה ביץ'	US	Laguna Beach
+850929	לה מסה	US	La Mesa
+157622	ליסקי	RU	Liski
+190138	לפקדה	GR	Lefkada
+212680	לושניה	AL	Lushnjë
+14484	לאס קונדס	CL	Las Condes
+214670	לולבורגאז	TR	Lüleburgaz
+157666	לובניה	RU	Lobnya
+948086	לגונה ניגל	US	Laguna Niguel
+157482	לנינסק-קוזנצקי	RU	Leninsk-Kuznetsky
+157458	לנינוגורסק	RU	Leninogorsk
+15322	לוגה	RU	Luga
+192700	לייק פלאסיד	US	Lake Placid
+844012	לינצ'בורג	US	Lynchburg	וירג'יניה
+728965	לושנץ	SK	Lučenec
+14817	למגו	DE	Lemgo
+30620	לימון	CR	Limón
+318637	לוס אלמוס	US	Los Alamos
+517569	לה מיראדה	US	La Mirada
+929667	לקסינגטון	US	Lexington	מסצ'וסטס
+482657	לוגן	US	Logan
+876195	לאבלנד	US	Loveland
+7039	לר	DE	Lahr/Schwarzwald	באדן-וירטמברג
+506693	לוויצה	SK	Levice
+849619	לינווד	US	Lynwood	קליפורניה
+837113	לומה לינדה	US	Loma Linda
+581478	לונדנבורג	CZ	Břeclav
+16985	לבינסק	RU	Labinsk
+1001267	לודרהיל	US	Lauderhill
+667650	ליצ'ינגה	MZ	Lichinga
+762009	לאז'ס	BR	Lages
+864124	לוס אלטוס	US	Los Altos
+16911	לוטה	CL	Lota
+570990	לייקווד	US	Lakewood	אוהיו
+4048	לאנגנפלד	DE	Langenfeld
+932577	לארגו	US	Largo	פלורידה
+730944	לגיונובו	PL	Legionowo
+524939	לורש	DE	Lorsch
+157771	ליסבה	RU	Lysva
+12910	לוקרן	BE	Lokeren
+606775	לאראש	MA	Larache
+983974	לימה	US	Lima
+54349	לידינגו	SE	Lidingö
+852704	לומפוק	US	Lompoc
+959502	לי'ס סאמיט	US	Lee's Summit
+856662	לוטוקה	FJ	Lautoka
+983614	לה קווינטה	US	La Quinta
+52474	לייטון	US	Layton
+269517	לובני	UA	Lubny
+956017	לוזיאניה	BR	Luziânia
+272799	לאמו	KE	Lamu
+848287	ליבינגסטון	GB	Livingston
+157493	לנסק	RU	Lensk
+83225	לדנבורג	DE	Ladenburg
+14932	לאנגן	DE	Langen
+40508	לה רומנה	DO	La Romana
+946497	לוקה	PY	Luque
+157576	ליבני	RU	Livny
+284803	לה פאייט	US	Lafayette	קליפורניה
+497148	למבורק	PL	Lębork
+64093	לה לוקל	CH	Le Locle
+852607	לינווד	US	Lynnwood	וושינגטון
+889630	לוזובה	UA	Lozova
+384403	ליטומז'יצה	CZ	Litoměřice
+54185	לאומינסטר	US	Leominster
+2234641	לימן	UA	Lyman
+925908	לקיה		Lakiya
+983805	לייק אוסוויגו	US	Lake Oswego
+975590	לופקין	US	Lufkin
+854109	לואנשיה	ZM	Luanshya
+159325	לידריץ	NA	Lüderitz
+1589806	להבים		Lehavim
+213485	לרוויק	GB	Lerwick
+504334	לאוף אן דר פניץ	DE	Lauf an der Pegnitz
+259120	לאופולדשטאדט	AT	Leopoldstadt
+1015699	לירה	UG	Lira
+874197	למברנה	GA	Lambaréné
+648489	לוזניצה	RS	Loznica
+574314	לאופהיים	DE	Laupheim
+572921	לאוינגן	DE	Lauingen
+1088792	לייקווד	US	Lakewood	ניו ג'רזי
+147895	ליבנאו	DE	Lübbenau/Spreewald
+1755402	ליניארס	BR	Linhares
+40209	לונג ביץ'	US	Long Beach	ניו יורק
+157523	לסנוי	RU	Lesnoy
+1077109	לוקפורט	US	Lockport
+1020384	לאבה	GN	Labé
+194366	לומל	BE	Lommel
+546635	ליאמינגטון ספא	GB	Leamington Spa
+1011181	לה קניאדה פלינטרידג'	US	La Cañada Flintridge
+590932	לוס באנוס	US	Los Banos
+569040	לאהיג'אן	IR	Lahijan
+7057	לרטה	DE	Lehrte
+1762867	ליבנוורת'	US	Leavenworth
+995231	לונג ברנץ'	US	Long Branch
+182805	ליבקה	DE	Lübbecke
+14856	לאצן	DE	Laatzen
+992536	לנקסה	US	Lenexa
+14953	לאגה	DE	Lage	נורדריין-וסטפאליה
+984786	לה קאיה	HT	Les Cayes
+574146	לוקנוולדה	DE	Luckenwalde
+476688	לבדין	UA	Lebedyn
+1016139	לבנון	US	Lebanon	פנסילבניה
+1020083	לדיז'ין	UA	Ladyzhyn
+970174	לורנסוויל	US	Lawrenceville
+983776	לייקוויל	US	Lakeville
+829886	לינדי	TZ	Lindi
+755275	לורל	US	Laurel
+157478	לסוזבודסק	RU	Lesozavodsk
+984162	לומיטה	US	Lomita
+947069	לה לאמנטין	FR	Le Lamentin
+384244	לוקוב	PL	Łuków
+986007	לואוסטופט	GB	Lowestoft
+840668	לה חויה	US	La Jolla
+676171	לאס וגאס	US	Las Vegas	ניו מקסיקו
+237254	לום	BG	Lom
+659860	לייבניץ	AT	Leibnitz
+8129	לובוקלינגאו	ID	Lubuk Linggau
+539645	לויטקירך אן אלגאו	DE	Leutkirch im Allgäu
+748513	לוביסה	FI	Loviisa
+16099	למפרטהיים	DE	Lampertheim
+1000817	ליידרדרופ	NL	Leiderdorp
+575355	לייק פורסט, אילינוי	US	Lake Forest
+860689	לה אסונסיון	VE	La Asunción
+1004712	לינדן	US	Linden	ניו ג'רזי
+492380	לאוונבורג\אלבה	DE	Lauenburg/Elbe
+593529	לגראנג'	US	LaGrange
+984358	לייק וורת'	US	Lake Worth Beach
+642057	לומאס דה סמורה	AR	Lomas de Zamora
+574170	לודוויגספלדה	DE	Ludwigsfelde
+1012089	ליסבורג	US	Leesburg	וירג'יניה
+763595	לסה	NG	Ilesa
+986776	לבנון, אוהיו	US	Lebanon
+509536	לנדאו על האיזר	DE	Landau an der Isar
+934987	לורל, מיסיסיפי	US	Laurel
+722732	ליטומישל	CZ	Litomyšl
+1520670	לבנון	US	Lebanon	טנסי
+1012444	לה חונטה	US	La Junta
+615470	לאס פיידרס	UY	Las Piedras
+23007	ליימן	DE	Leimen
+959398	ליברטי	US	Liberty
+157841	ליודינובו	RU	Lyudinovo
+986005	לנקסטר	US	Lancaster	אוהיו
+283885	לוברטוב	PL	Lubartów
+160405	ליכטנפלס	DE	Lichtenfels
+18768	לאצ'י	AL	Laç
+156768	לבאו	DE	Löbau
+993523	לבנון	US	Lebanon	ניו המפשייר
+181370	לקסינגטון	US	Lexington	קרוליינה הצפונית
+721029	לאר	IR	Lar
+2018808	לה פורטה	US	La Porte
+569639	לאנשטיין	DE	Lahnstein
+12449	לוהמר	DE	Lohmar
+16903	לוס אנדס	CL	Los Andes
+1075847	לוגנספורט	US	Logansport
+614145	ליז'נסק	PL	Leżajsk
+915420	לואימן	FI	Loimaa
+371532	ליסאלה	CD	Lisala
+345331	לנצוט	PL	Łańcut
+1012971	להאינה	US	Lahaina
+504774	לוהר אם מיין	DE	Lohr am Main
+522530	לוקהארט	US	Lockhart
+30351	לה טרינידד	PH	La Trinidad
+157790	לגוב	RU	Lgov
+505191	לוינה	DE	Leuna
+990125	ל'אנל'י	GB	Llanelli
+286702	לידוויל	US	Leadville
+833073	לדי סיאדאו	MM	Pyinmana
+157395	לנגפס	RU	Langepas
+568563	לינקולן	US	Lincoln	אילינוי
+41978	לינגאיין	PH	Lingayen
+746073	ליבנו	BA	Livno
+246884	לואיס	GB	Lewes
+324964	לימנובה	PL	Limanowa
+115723	לובן	PL	Lubań
+157447	לבדיאן	RU	Lebedyan
+632282	ליך	DE	Lich
+948059	לוס אלמיטוס	US	Los Alamitos
+156119	לודוויגסלוסט	DE	Ludwigslust
+819314	לימבה	CM	Limbe
+156614	לאגאן	RU	Lagan
+200122	ליניך	DE	Linnich
+995707	לודוואר	KE	Lodwar
+935886	לוסייל	QA	Lusail
+960253	ליווינגסטון	US	Livingston	מונטנה
+984595	לארקספאר	US	Larkspur
+384433	לנצ'נה	PL	Łęczna
+660183	לאנדק	AT	Landeck
+970608	לוולנד	US	Levelland
+741134	לינדן	GY	Linden
+979944	ליטל אלם	US	Little Elm
+628260	לנגלהיים	DE	Langelsheim
+993431	לקוניה	US	Laconia
+1003630	ליברל, קנזאס	US	Liberal
+6023	לפואה	FI	Lapua
+990138	לה גראנג'	US	La Grange	קנטקי
+868677	לוס אלטוס הילס	US	Los Altos Hills
+517174	ליצן	DE	Lützen
+1018540	ליית'	GB	Leith
+1929511	לונאוולה	IN	Lonavala
+876557	לוגנוויל	VU	Luganville
+954894	לבנון, מיזורי	US	Lebanon
+751123	ליזברק ורמינסקי	PL	Lidzbark Warmiński
+570073	לה מארס	US	Le Mars
+525720	לאופן-אם-נקאר	DE	Lauffen am Neckar
+852929	לה רינקונאדה	PE	La Rinconada
+985238	לובליניק	PL	Lubliniec
+2288052	לגארטו	BR	Lagarto
+404610	לומברד	US	Lombard
+64011	לאוטרברונן	CH	Lauterbrunnen
+1647959	לייק ולס	US	Lake Wales
+325727	לנצ'יצה	PL	Łęczyca
+69726	לנגנטל	CH	Langenthal
+157764	ליסקובו	RU	Lyskovo
+1117969	לרנז'ל דו ז'ארי	BR	Laranjal do Jari
+622569	לוטרבאך	DE	Lauterbach
+1903165	ליטל פולס	US	Little Falls
+504354	לייפהיים	DE	Leipheim
+2278155	לון טרי	US	Lone Tree
+970422	למיסה	US	Lamesa
+1701	ליגאו	PH	Ligao
+69512	ליס	CH	Lyss
+22435	לותרבור	FR	Lauterbourg
+22950	לנדשטול	DE	Landstuhl
+544744	לינדנברג באלגוי	DE	Lindenberg im Allgäu
+575596	לוקפורט, אילינוי	US	Lockport
+18772	ליבראז'ד	AL	Librazhd
+616877	לוני	CZ	Louny
+219058	לוקוסה	BJ	Lokossa
+994475	לאמאר	US	Lamar
+79869	לידס	US	Leeds
+35001	ליסמור	AU	Lismore
+4702744	לובאן א-שרקיה		Al-Lubban ash-Sharqiya
+202736	ליטלפילד	US	Littlefield
+774405	לה צ'וררה	PA	La Chorrera
+2028342	לנור	US	Lenoir
+2153666	לונגווד	US	Longwood
+1904873	לאורינבורג	US	Laurinburg
+69433	לנצבורג	CH	Lenzburg
+501761	לקסינגטון	US	Lexington	וירג'יניה
+974145	לה גראנז'	US	La Grange
+952497	לטרקני	IE	Letterkenny
+968621	לה גראנג'	US	La Grange	אילינוי
+556471	ליו	GR	Ilion
+57057	לואיזיאנה	IT	Lusiana
+959944	לס קורטס	ES	Les Corts
+990112	ליטלהמפטון	GB	Littlehampton
+69721	לה טור-דה-פייל	CH	La Tour-de-Peilz
+1494067	לה בנדה	AR	La Banda
+19801	לטשוורת	GB	Letchworth Garden City
+54961	לונדון	GB	Harrow	הממלכה המאוחדת
+1023953	לייל	US	Lisle
+970581	לייק ג'קסון	US	Lake Jackson
+166684	לימבז'י	LV	Limbaži
+974468	לובומל	UA	Liuboml
+1001456	לונדון	US	London	אוהיו
+201066	לאופן	DE	Laufen
+589460	ליווינגסטון	US	Livingston	ניו ג'רזי
+324922	ליפנו	PL	Lipno
+1785340	לאסרו קארדנאס	MX	Lázaro Cárdenas
+986082	ליטווינוב	CZ	Litvínov
+744259	לודזה	LV	Ludza
+923393	לנטבאריס	LT	Lentvaris
+667790	לסינס	BE	Lessines
+1962295	לאגוס דה מורנו	MX	Lagos de Moreno
+588881	ליהואה	US	Līhuʻe
+15890	לנדאווה	SI	Lendava
+71133	לייסניג	DE	Leisnig
+389945	לויטרסהאוזן	DE	Leutershausen
+2509463	לפיד		Lapid
+579556	לאמבאסה	FJ	Labasa
+390125	לינץ אם ריין	DE	Linz am Rhein
+324897	לאסק	PL	Łask
+2472594	לורנסבורג	US	Lawrenceburg
+931022	לובאצ'וב	PL	Lubaczów
+935686	לרן	GB	Larne
+572172	לאמאר, מיזורי	US	Lamar
+1927010	לייק אלמו	US	Lake Elmo
+1382617	לפורטובו	RU	Lefortovo District
+157439	לאהדנפויה	RU	Lakhdenpokhya
+577923	לה-סאל	US	LaSalle
+1187817	לוק הייבן	US	Lock Haven
+1911450	ליצ'פילד	US	Litchfield	מינסוטה
+373707	לודוש	RO	Luduș
+3061911	לונדון	US	London	קנטקי
+3219865	לאווריו	GR	Lavrio
+2097325	לילברן	US	Lilburn
+2355638	לואיסברג	US	Lewisburg
+79492	לה-פאייט	US	LaFayette	אלבמה
+79263	לאנט	US	Lanett
+755403	ליצ'פילד	US	Litchfield	קונטיקט
+216045	לוקרבי	GB	Lockerbie
+2835325	לומיס	US	Loomis
+1192713	ליווינגסטון	GT	Livingston
+2278204	לורנס	US	Laurens	קרוליינה הדרומית
+1017971	לויקו	MM	Loikaw
+14466	לה ריינה	CL	La Reina
+985548	לובה	GQ	Luba
+63855	ליכטנשטאדט	CZ	Roudnice nad Labem
+847118	ליפאני	SK	Lipany
+756103	לואיס	US	Lewes
+956132	לוניניץ	BY	Luninyets
+1111226	לייק ציריך	US	Lake Zurich
+954132	לפל	BY	Liepieĺ
+14469	לה אוניון	CL	La Unión
+1004066	לוגן, אוהיו, ארצות הברית	US	Logan
+1826180	לינדנפלס	DE	Lindenfels
+200968	להויסק	BY	Lahojsk
+183483	ליכטנאו	DE	Lichtenau
+1000883	לאצ'ין	AZ	Lachin
+1589523	לימונט	US	Lemont
+345243	לאפי	PL	Łapy
+966449	לקסינגטון	US	Lexington	מיזורי
+2283725	לה פאס	HN	La Paz
+2073632	לואיוויל	US	Louisville	מיסיסיפי
+261705	לאקירכן	AT	Laakirchen
+1016911	לינלית'גו	GB	Linlithgow
+269512	לוחביציה	UA	Lokhvytsia
+567010	לובאך	DE	Laubach
+530721	לה קלוסה	FR	La Clusaz
+559033	לובץ	DE	Lübz
+571778	לוין	DE	Leun
+522474	לוונשטיין	DE	Löwenstein
+2279189	לה'פלייס	US	LaPlace
+82382	לאנגנבורג	DE	Langenburg
+1023048	לינצ'בורג	US	Lynchburg	טנסי
+839811	לדלואו	GB	Ludlow
+396474	לודברג	HR	Ludbreg
+1757473	לית'ם סנט אנז	GB	Lytham St Annes
+82230	לייק ז'נבה	US	Lake Geneva
+943502	לנדן	BE	Landen
+249175	לחג'	YE	Lahij
+1811669	לנדובר	US	Landover
+1026657	לאפסקי	TR	Lapseki
+200991	ליובאן	BY	Lyuban
+2029779	לינקנטון	US	Lincolnton
+2588021	לי	GB	Leigh
+997549	ליפובץ	UA	Lypovets
+2420477	לה יוניון	SV	La Unión
+1787181	ליברטיוויל	US	Libertyville
+956922	לנצ'חותי		Lanchkhuti
+1363891	לופ בורי	TH	Lopburi
+148349	למבת'	GB	Lambeth
+565635	לאגה	DE	Laage	מקלנבורג-מערב פומרניה
+3216911	לנקסטר	US	Lancaster	ניו יורק
+57924	לוגאו	DE	Lugau
+1183907	לויטאון	US	Levittown
+923243	לנגלי	CA	Langley
+964678	ליסבורג	US	Leesburg	ג'ורג'יה
+849156	ליבאני	LV	Līvāni
+1207513	לדוק	CA	Leduc
+2889963	להבות חביבה		Lehavot Haviva
+1018859	ליסה נד לבם	CZ	Lysá nad Labem
+475585	לואה	MT	Luqa
+591788	לאניבצי	UA	Lanivtsi
+843025	לאיושמיז'ה	HU	Lajosmizse
+1913327	לושיצה	PL	Łosice
+1018133	ליימינגטון	GB	Lymington
+1963431	ליובלינו	RU	Lyublino District
+1021080	ליפניק על הבצ'ווה	CZ	Lipník nad Bečvou
+79589	ליבינגסטון	US	Livingston
+1002124	לאנארק	GB	Lanark
+871536	לילינפלד	AT	Lilienfeld
+2721225	לוקןסט גרוב	US	Locust Grove
+1850556	לוטרקי	GR	Loutraki
+69714	לה גראן סקונקס	CH	Le Grand-Saconnex
+3130627	לית'יה ספרינגס	US	Lithia Springs
+2336904	לינדנהרסט	US	Lindenhurst
+995369	לומה	SE	Lomma
+2805787	לינטון	US	Linton
+396595	ליפיק	HR	Lipik
+991413	לינרס	MX	Linares
+1000033	לנסקרואן	CZ	Lanškroun
+1822220	לואיוויל	US	Lewisville	קרוליינה הצפונית
+981523	לוס פרנסוס	US	Los Fresnos
+149111	לובסקו	PL	Lubsko
+652027	לבלוק	US	Lovelock
+1828275	לום	CM	Loum
+1878794	לינברוק	US	Lynbrook
+287590	לאונססטון	GB	Launceston
+2569138	ליילנד	GB	Leyland
+611086	לסקו	PL	Lesko
+2367455	ליאנוזובו	RU	Lianozovo District
+2462645	לייטון באזרד	GB	Leighton Buzzard
+1020758	לורטו	MX	Loreto
+6537297	לואישאם	GB	Lewisham
+982431	לינדן	US	Linden	טקסס
+46869	לנגנפלד	DE	Lengenfeld
+2166359	לונדון/וונדסוורת'	GB	Wandsworth
+888694	לורדגן	IR	Lordegan
+2707626	לאס הראס	AR	Las Heras
+956607	לחוביצ'ה	BY	Liachavičy
+994999	לודרדייל-ליד-הים	US	Lauderdale-by-the-Sea
+550424	לאומינסטר	GB	Leominster
+41942	לאברדור	PH	Labrador
+219382	לבובק שלונסקי	PL	Lwówek Śląski
+524732	לינדהרסט	US	Lyndhurst
+2367516	לוסינואוסטרובסקי	RU	Losinoostrovsky District
+663035	לינקולן	US	Lincoln	מסצ'וסטס
+933480	לוהצ'וביצה	CZ	Luhačovice
+956966	לאגודחי	GE	Lagodekhi
+657052	ליסאקובסק	KZ	Lisakov
+326949	לפוגלבה	HR	Lepoglava
+141769	לה טיק	CA	La Tuque
+631720	לה פריה	US	La Feria
+126051	לדיארד	US	Ledyard
+1906235	לומיאנקי	PL	Łomianki
+6484563	לנדהי טוון	PK	Landhi Town
+2453090	לסוויל	US	Leesville
+256477	לארצ'מונט	US	Larchmont
+1368969	לייטונסטון	GB	Leytonstone
+373971	לאוטון	GB	Loughton
+594154	לאפלין	US	Laughlin
+1626288	לונג איטון	GB	Long Eaton
+541590	לי-און-סי	GB	Leigh-on-Sea
+2561304	לה אספרנסה	HN	La Esperanza
+537044	לודוויגספורשטאדט-איזרפורשטאדט	DE	Ludwigsvorstadt-Isarvorstadt
+675616	לנגנצרדורף	AT	Langenzersdorf
+1016169	לארגס	GB	Largs
+600706	ליברטדור חנרל סן מרטין	AR	Libertador General San Martín
+1702713	לורגאן	GB	Lurgan
+1616233	ליידסנדם	NL	Leidschendam
+973047	לולינג	US	Luling
+2199004	לאובה	MD	Leova
+997833	לה פאס	UY	La Paz
+982648	לסי לייקוויו	US	Lacy Lakeview
+1002115	לימאוודי	GB	Limavady
+405585	לוקוביט	BG	Lukovit
+2433090	ליטלטון	US	Littleton	מסצ'וסטס
+2427213	לנקסטר	US	Lancaster	מסצ'וסטס
+753659	לארגו	US	Largo	מרילנד
+2076362	לנוקס	US	Lenox
+693381	לה קיאקה	AR	La Quiaca
+502632	למביג	DK	Lemvig
+987797	ליקסליפ	IE	Leixlip
+1968733	לסטר	US	Leicester
+2366787	לבוברז'ני ראיון	RU	Levoberezhny District
+665868	לוון החדשה	BE	Louvain-la-Neuve
+276119	ליטן	RO	Liteni
+2566566	לימינגטון	CA	Leamington
+2279679	לאודיקיאה פונטיקה	TR	Ladik
+162982	לבנדורף	AT	Leobendorf
+405610	לבסקי	BG	Levski
+714606	לאזארבאץ	RS	Lazarevac
+345316	לאזי	PL	Łazy
+1020039	לוצ'גורסק	RU	Luchegorsk
+2059063	לומונוסובסקי ראיון	RU	Lomonosovsky District
+23188658	לקוטה	CI	Lakota
+995889	לונדק-זדרוי	PL	Lądek-Zdrój
+1626213	ליטלטון	US	Littleton	ניו המפשייר
+28124	לה פאס	PH	La Paz
+3308783	לאייה	US	Lāʻie
+665330	לדבורי	GB	Ledbury
+2115226	ליטיה	SI	Litija
+373626	ליידיסמית'	CA	Ladysmith
+1025872	ליוזנה	BY	Liozna
+1088716	לרינצי	HU	Lőrinci
+2003486	ליבן	CZ	Libeň
+1018016	ליובושקי	BA	Ljubuški
+1005403	לובווקה	PL	Lubawka
+406869	ליאסקובץ	BG	Lyaskovets
+405367	ליובימץ	BG	Lyubimets
+2431181	לטיצ'ב	UA	Letychiv
+1024896	לו	GB	Looe
+767147	לברדור סיטי	CA	Labrador City
+3227602	ליברפול	AU	Liverpool
+2566415	לווסאן	IR	Lavasan
+1442569	לייק גרוב	US	Lake Grove
+144091	למר	NL	Lemmer
+2342620	ליפסקו	PL	Lipsko
+684984	ליכטנוורד	NL	Lichtenvoorde
+142113	לה מאלבה	CA	La Malbaie
+2490294	לונקר	NL	Lonneker
+1012013	לוסימאות'	GB	Lossiemouth
+2718041	לנדווטר	SE	Landvetter
+2446284	לבנון	US	Lebanon	קונטיקט
+123741	לימהאוס	GB	Limehouse
+1743833	לקומב	CA	Lacombe
+280243	לוגה	SN	Nguer Malal
+2333774	לוטרוורת'	GB	Lutterworth
+1012019	לארקהול	GB	Larkhall
+2012391	לה קרוס	MX	La Cruz
+540012	לידני	GB	Lydney
+1997485	ליטלפורט	GB	Littleport
+6709776	ליונס	US	Lyons
+20244479	לה ברסה	MX	La Barca
+1866731	ליובשיבקה	UA	Liubashivka
+48294	לה פלדה	AR	La Falda
+656234	לילרוד	DK	Lillerød
+14478	לאנקו	CL	Lanco
+769578	לינסטד	JM	Linstead
+14470	לאגו ראנקו	CL	Angol
+3217563	לאנהם	US	Lanham
+1073845	ליטל אג הרבור	US	Little Egg Harbor Township
+599866	לב טולסטוי	RU	Lev Tolstoy
+2494413	לויב	BY	Loyew
+1821910	לווין	NZ	Levin
+3477005	לורנס	US	Lawrence	ניו יורק
+2279903	לייכהרדט	AU	Leichhardt
+26703	לאמי	FJ	Lami
+3043002	לידקום	AU	Lidcombe
+2284798	לרוויק	NO	Larvik
+708080	לייו	TW	Lieyu Township
+1612874	ליינדון	GB	Laindon
+23995893	לאון	ES	León
+1186226	לינקולן	NZ	Lincoln
+6705768	לות'רוויל	US	Lutherville
+1826001	לינדן-לימר	DE	Linden-Limmer
+6492291	לאס לומיטס	AR	Las Lomitas
+486577	לנפ	DE	Lennep
+2473421	ליטין	UA	Lityn
+917366	ליובינסקי	RU	Lyubinsky
+518660	לס רוסס	AR	Las Rosas
+1879003	ליסיאנקה	UA	Lysianka
+14874652	לדנר	CA	Ladner
+2639317	לוביישוב	UA	Liubeshiv
+926587	לאס פרחאס	AR	Las Parejas
+3213480	לה ולה דה קורו	VE	La Vela de Coro
+24012545	לורקה	ES	Lorca
+6271966	לקמבה	AU	Lakemba
+257326	לה איגרה	BO	La Higuera
+4256248	לבאשי	RU	Levashi
+986066	ליגרייב	GB	Leagrave
+2868593	ליטל מיסנדן	GB	Little Missenden
+6693294	לואוור אלן	US	Lower Allen Township
+3830185	לנינסקויה	RU	Leninskoye
+24011939	לה לינאה דה לה קונספסיון	ES	La Línea de la Concepción
+930009	ליין קוב	AU	Lane Cove
+985181	לאוודאר	YE	Lawdar
+2681239	ליס	GB	Liss
+2660919	לינדפילד	GB	Lindfield
+6552459	לינפילד	AU	Lindfield
+16898584	לוגוז'	RO	Lugoj
+2067858	לגונה לארגה	AR	Laguna Larga
+12061144	לומיה	AU	Leumeah
+10316445	לאס וריאס	AR	Las Varillas
+5393050	לפרידה	AR	Laprida
+8272809	ליליפילד	AU	Lilyfield
+513127	לאפייט	US	Lafayette Township
+6470814	לידיוול	GB	Ladywell
+6485375	ליין קוב נורת'	AU	Lane Cove North
+6704968	לורנה	AU	Lurnea
+6699746	לוגארנו	AU	Lugarno
+6527803	לפינגטון	AU	Leppington
+31810120	לה פס סנטרו	NI	La Paz Centro
+31811690	לה קונספסיון	NI	La Concepción
+114347825	לה טרינידד	NI	La Trinidad
+56299501	לאס פראדהראס	NI	Las Praderas
+56299498	לה דליה	NI	La Dalia

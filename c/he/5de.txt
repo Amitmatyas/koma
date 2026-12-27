@@ -1,0 +1,1213 @@
+649	מוסקבה	RU	Moscow
+649	מוסקבה	RU	Moscow		מוסקווה
+2807	מדריד	ES	Madrid	מדריד
+235	מונקו	MC	Monaco
+1489	מקסיקו סיטי	MX	Mexico City
+1489	מקסיקו סיטי	MX	Mexico City		מכסיקו סיטי
+1156	מומבאי	IN	Mumbai
+1726	מינכן	DE	Munich
+5806	מכה	SA	Mecca
+2280	מינסק	BY	Minsk
+490	מילאנו	IT	Milan
+14773	מקאו	CN	Macau
+3141	מלבורן	AU	Melbourne
+3141	מלבורן	AU	Melbourne		מלבורן ויקטוריה
+3141	מלבורן	AU	Melbourne		מלבורן אוסטרליה
+3141	מלבורן	AU	Melbourne		מלבורן רבתי
+3141	מלבורן	AU	Melbourne		מלבורן ויקטוריה אוסטרליה
+3141	מלבורן	AU	Melbourne		מלבס קיצור
+3141	מלבורן	AU	Melbourne		מלבז קיצור
+1461	מנילה	PH	Manila
+1335	מונטווידאו	UY	Montevideo
+340	מונטריאול	CA	Montreal
+340	מונטריאול	CA	Montreal		מאנטריאל
+8652	מיאמי	US	Miami
+8652	מיאמי	US	Miami		מיאמי פלורידה
+23482	מרסיי	FR	Marseille
+23482	מרסיי	FR	Marseille		מסיליה
+23482	מרסיי	FR	Marseille		מארסיי
+23482	מרסיי	FR	Marseille		מסליה
+23482	מרסיי	FR	Marseille		מרשיליא
+16554	דנוור	US	Denver		מחוז דנוור
+18125	מנצ'סטר	GB	Manchester
+2449	מוגדישו	SO	Mogadishu
+6022566	מונטה אגאילה	CL	Monte Águila
+34932	בריזבן	AU	Brisbane		מנגין שם אדמה
+34404	ניו אורלינס	US	New Orleans		מחוז אורלינס
+3748	מונרוביה	LR	Monrovia
+3889	מפוטו	MZ	Maputo
+35484	אל-מדינה	SA	Medina		מדינה
+3882	מנאמה	BH	Manama
+3826	מסקט	OM	Muscat
+5831	מלייה	ES	Melilla
+48278	מדיין	CO	Medellín
+48278	מדיין	CO	Medellín		מדזין
+48278	מדיין	CO	Medellín		מדגין
+5092	בולטימור	US	Baltimore		מחוז העיר בולטימור
+3818	מלאבו	GQ	Malabo
+3909	מסרו	LS	Maseru
+8851	מאלגה	ES	Málaga
+2211	מאלמה	SE	Malmö
+9347	מאלה	MV	Malé
+101625	מרקש	MA	Marrakech
+36091	מיניאפוליס	US	Minneapolis
+36091	מיניאפוליס	US	Minneapolis		מינאפוליס
+6441	מונפלייה	FR	Montpellier
+1720	מיינץ	DE	Mainz
+1720	מיינץ	DE	Mainz		מגנצא
+16563	ממפיס	US	Memphis
+37836	מילווקי	US	Milwaukee
+29364	מונטגומרי	US	Montgomery
+1733	מגדבורג	DE	Magdeburg
+40236	מנאוס	BR	Manaus
+121157	משהד	IR	Mashhad
+121157	משהד	IR	Mashhad		משהאד
+3901	מורוני	KM	Moroni
+13666	מסינה	IT	Messina
+3904	מבבנה	SZ	Mbabane
+37133	מריאופול	UA	Mariupol
+37133	מריאופול	UA	Mariupol		מאריופול
+37133	מריאופול	UA	Mariupol		מריופול
+81033	מונטריי	MX	Monterrey
+83317	מוסול	IQ	Mosul
+83317	מוסול	IQ	Mosul		מוצול
+83317	מוסול	IQ	Mosul		מוצל
+2119	מנהיים	DE	Mannheim
+43788	מדיסון	US	Madison	ויסקונסין
+225641	מומבסה	KE	Mombasa
+2742	מינסטר	DE	Münster
+776965	קלייפדה	LT	Klaipėda		ממל
+5168	מחצ'קלה	RU	Makhachkala
+5972	מדן	ID	Medan
+1309	מאסטריכט	NL	Maastricht
+1763	מורמנסק	RU	Murmansk
+22690	מץ	FR	Metz
+23551	מרידה	VE	Mérida
+279	מודנה	IT	Modena
+6252	מונצה	IT	Monza
+12919	מג'ורו	MH	Majuro
+185518	מנדלאי	MM	Mandalay
+79815	מילוז	FR	Mulhouse
+14634	מקאסאר	ID	Makassar
+228405	מאדוראי	IN	Madurai
+228405	מאדוראי	IN	Madurai		מדוראי
+102397	מישקולץ	HU	Miskolc
+171632	מרקאיבו	VE	Maracaibo
+10086	מייסור	IN	Mysore
+41572	מיקולאייב	UA	Mykolaiv
+41572	מיקולאייב	UA	Mykolaiv		מיקולייב
+134291	מרסין	TR	Mersin
+26426	מונטפלייר	US	Montpelier
+26426	מונטפלייר	US	Montpelier		מונטפלייה
+2758	מנשנגלדבך	DE	Mönchengladbach
+154835	מוהילב	BY	Mahilyow
+154835	מוהילב	BY	Mahilyow		מוהילוב
+154835	מוהילב	BY	Mahilyow		מוגילוב
+154835	מוהילב	BY	Mahilyow		מהילוב
+154835	מוהילב	BY	Mahilyow		מוגילב
+3752	מייקופ	RU	Maykop
+49261	מסה	US	Mesa
+1010	מריבור	SI	Maribor
+7968	מגדן	RU	Magadan
+178663	מקנס	MA	Meknes
+178663	מקנס	MA	Meknes		מכנאס
+199440	מקסיקלי	MX	Mexicali
+93347	מוסטר	BA	Mostar
+93347	מוסטר	BA	Mostar		מוסטאר
+130469	מזאר-י שריף	AF	Mazar-i-Sharif
+200237	מיראט	IN	Meerut
+200237	מיראט	IN	Meerut		מירט
+127041	מנגלור	IN	Mangaluru
+127041	מנגלור	IN	Mangaluru		מנגאלור
+79875	מוביל	US	Mobile
+165204	מרידה	MX	Mérida
+52607	מאר דל פלאטה	AR	Mar del Plata
+185453	מולטאן	PK	Multan
+185453	מולטאן	PK	Multan		מולטן
+2899	מילהיים על הרוהר	DE	Mülheim an der Ruhr
+147089	מניסה	TR	Manisa
+147089	מניסה	TR	Manisa		מגנסיה
+147089	מניסה	TR	Manisa		מאניסה
+44237	מנדוסה	AR	Mendoza
+200252	מורליה	MX	Morelia
+50816	מיסיסוגה	CA	Mississauga
+61089	מלאקה	MY	Malacca
+61089	מלאקה	MY	Malacca		מאלאקה
+165995	מלטיה	TR	Malatya
+83407	מונס	BE	Mons
+200022	מצויאמה	JP	Matsuyama
+34267	מיינדזיז'ץ פודלסקי	PL	Międzyrzec Podlaski
+34267	מיינדזיז'ץ פודלסקי	PL	Międzyrzec Podlaski		מזריץ
+34267	מיינדזיז'ץ פודלסקי	PL	Międzyrzec Podlaski		מזריטש פודלסקי
+34267	מיינדזיז'ץ פודלסקי	PL	Międzyrzec Podlaski		מיינדזיזץ פודלאסקי
+95449	מגניטוגורסק	RU	Magnitogorsk
+3132	מרס	DE	Moers
+48370	מנצ'סטר	US	Manchester	ניו המפשייר
+157246	ביטולה	MK	Bitola		מונסטיר
+157246	ביטולה	MK	Bitola		מונאסטיר
+179830	ילגבה	LV	Jelgava		מיטאבה
+179830	ילגבה	LV	Jelgava		מיטאווה
+179830	ילגבה	LV	Jelgava		מיטוי
+179830	ילגבה	LV	Jelgava		מיטאוה
+179830	ילגבה	LV	Jelgava		מיטווה
+179830	ילגבה	LV	Jelgava		מיטאו
+179830	ילגבה	LV	Jelgava		מיטבה
+3869	מרבורג	DE	Marburg
+171866	מידלסברו	GB	Middlesbrough
+171866	מידלסברו	GB	Middlesbrough		מידלסבורו
+165867	מודיעין־מכבים־רעות		Modi'in-Maccabim-Re'ut
+200077	מוריאוקה	JP	Morioka
+221436	מיידוגורי	NG	Maiduguri
+180083	מנטון	FR	Menton
+11445	מאלאנג	ID	Malang
+52101	מידלבורך	NL	Middelburg
+319660	מבוג'י-מאיי	CD	Mbuji-Mayi
+180215	מקאפה	BR	Macapá
+204561	מודסטו	US	Modesto
+131323	מיסראתה	LY	Misrata
+162022	מכלן	BE	Mechelen
+118995	מוש	TR	Muş
+187826	מוסטולס	ES	Móstoles
+188022	מרדין	TR	Mardin
+38927	מאומינג	CN	Maoming
+110218	מוואנזה	TZ	Mwanza
+15847	מאנאדו	ID	Manado
+69354	מונטרה	CH	Montreux
+69354	מונטרה	CH	Montreux		מונטרו
+131605	מראנו	IT	Merano
+157134	מקייבקה	UA	Makiivka
+201613	מאבאשי	JP	Maebashi
+162677	מורום	RU	Murom
+23185	מיטישצ'י	RU	Mytishchi
+332319	מקלה	ET	Mekele
+201516	מיאמי ביץ'	US	Miami Beach
+170313	נלספרייט	ZA	Mbombela		מבומבלה
+8738	מייסן	DE	Meissen
+204308	מיאזאקי	JP	Miyazaki
+59184	מייג'ואו	CN	Meizhou
+235190	מניסאלס	CO	Manizales
+204234	מילטון קינס	GB	Milton Keynes
+486860	מאונטיין ויו	US	Mountain View
+204249	מיטו	JP	Mito
+190583	מיקלי	FI	Mikkeli
+209908	מרמריס	TR	Marmaris
+13135	מצ'רטה	IT	Macerata
+33349	מליטופול	UA	Melitopol
+168140	מודיעין עילית		GANEY MODIIN
+14825	ממינגן	DE	Memmingen
+17872	אליס ספרינגס	AU	Alice Springs		מפרטווה
+426130	מיין-יאנג	CN	Mianyang
+333928	מרקאי	VE	Maracay
+217646	מודאנג'יאנג	CN	Mudanjiang
+5713	מרי	TM	Mary
+230932	מינגצ'ביר	AZ	Mingachevir
+502272	מעלה אדומים		Ma'ale Adumim
+219656	מייקון	US	Macon
+213324	מצומוטו	JP	Matsumoto
+213180	מיידסטון	GB	Maidstone
+243319	מורוגורו	TZ	Morogoro
+387047	מאליבו	US	Malibu
+207321	מצואואה	JP	Matsue
+1508	מקאטי	PH	Makati
+194332	מוז'י דאס קרוזס	BR	Mogi das Cruzes
+189602	מיזולה	US	Missoula
+5222	מגאס	RU	Magas
+360235	מא'אנשאן	CN	Ma'anshan
+146820	מאלבורק	PL	Malbork
+487201	מינוט	US	Minot
+494720	מורנו ואלי	US	Moreno Valley
+180810	מצחתה	GE	Mtskheta
+842779	מטורין	VE	Maturín
+146363	מוסט	CZ	Most
+1351046	מריאמפולה	LT	Marijampolė
+487315	מונטריי	US	Monterey
+168337	מגדל העמק		Migdal HaEmek
+272471	מטאנסס	CU	Matanzas
+335548	מביה	TZ	Mbeya
+152385	מעלות-תרשיחא		Ma'alot-Tarshiha
+27001	מרטין	SK	Martin
+211073	מאטדי	CD	Matadi
+852725	מונטריה	CO	Montería
+211070	מבנדאקה	CD	Mbandaka
+105455	מיאס	RU	Miass
+16665897	מטרופולין ליון	FR	Metropolis of Lyon
+51697	מקיני	US	McKinney
+146456	מוקצ'בו	UA	Mukachevo
+210628	מצ'ידה	JP	Machida
+3846	מינדן	DE	Minden
+14126	מטאראם	ID	Mataram
+685941	מוולמיין	MM	Mawlamyine
+178168	מיטרוביצה		Mitrovica
+621001	מלאנז'ה	AO	Malanje
+40194	מסטלאן	MX	Mazatlán
+320943	מאצודו	JP	Matsudo
+208669	מארינגה	BR	Maringá
+457334	מונקטון	CA	Moncton
+500189	מבאנזה קונגו	AO	M'banza-Kongo
+216912	מולה	TR	Muğla
+333074	מונדו	TD	Moundou
+605021	מראע'ה	IR	Maragheh
+158936	מינרלנייה וודי	RU	Mineralnye Vody
+721455	מיאמי גארדנס	US	Miami Gardens
+215080	מצ'אלה	EC	Machala
+210661	מוסאשינו	JP	Musashino
+2621587	מדינת חתומו	SO	North East State of Somalia
+191805	מלאדה בולסלאב	CZ	Mladá Boleslav
+74195	מנלו פארק	US	Menlo Park
+499189	מרסד	US	Merced
+211055	מייפקינג	ZA	Mahikeng
+109949	מטולה	MZ	Matola
+745168	מיראמר	US	Miramar
+261076	מרגילן	UZ	Margilan
+501766	מרפריסבורו	US	Murfreesboro
+51696	מסקיט	US	Mesquite	טקסס
+44016	מרקהאם	CA	Markham
+208715	מונסתיר	TN	Monastir
+165247	מייווד	US	Maywood	אילינוי
+51698	מקאלן	US	McAllen
+11994	מיראנדה דה אברו	ES	Miranda de Ebro
+14925	מילהאוזן	DE	Mühlhausen/Thuringia
+1006303	מיימנשינג	BD	Mymensingh
+2914814	מחנה הפליטים ג'באליה		Jabalia Refugee Camp
+128321	מידלנד	US	Midland	טקסס
+838787	מוריאטה	US	Murrieta
+487929	מילאצו	IT	Milazzo
+14945	מרזבורג	DE	Merseburg
+203675	מז'ייקיאי	LT	Mažeikiai
+2037471	מחנה רפיח		Rafah Camp
+6400104	מחנה הפליטים ח'אן יונס		Khan Yunis Camp
+163966	מיטה	DE	Mitte	ברלין
+275635	מאסאווה	ER	Massawa
+637555	מונטיגו ביי	JM	Montego Bay
+386487	מאזיר	BY	Mazyr
+845662	מצ'יליפטנאם	IN	Machilipatnam
+310117	מיניה	EG	Minya
+189059	מיטילנה	GR	Mytilene
+664550	מראדי	NE	Maradi
+20188	מונדובי	IT	Mondovì
+68956	מרטיני	CH	Martigny
+158990	מינוסינסק	RU	Minusinsk
+461307	מוזאפרבאד	PK	Muzaffarabad
+159124	מיצ'ורינסק	RU	Michurinsk
+888908	מירזאפור	IN	Mirzapur-cum-Vindhyachal
+427097	מיישאן	CN	Meishan
+487278	מיינינגן	DE	Meiningen
+1062370	מייטקיינה	MM	Myitkyina
+849524	מוסתגאנם	DZ	Mostaganem
+335518	מהבאד	IR	Mahabad
+211227	מופטי	ML	Mopti
+3813	מארל	DE	Marl
+647417	מוחמדיה	MA	Mohammedia
+180775	מולנבק	BE	Molenbeek-Saint-Jean/Sint-Jans-Molenbeek
+46639	מוזדוק	RU	Mozdok
+506428	מישן וייחו	US	Mission Viejo
+1025294	מבשרת ציון		Mevaseret Zion
+738353	מטמורוס	MX	Matamoros
+741793	מצפה רמון		Mitzpe Ramon
+1085274	מרידיאן	US	Meridian
+399322	מוטארה	ZW	Mutare
+739908	מנסניו	MX	Manzanillo
+993859	מארדן	PK	Mardan
+927510	מילפיטאס	US	Milpitas
+36796	מונגר	IN	Munger
+818824	מרואה	CM	Maroua
+986803	מירי	MY	Miri
+852684	מרייטה	US	Marietta
+848672	מאנוקווארי	ID	Manokwari
+1774606	מוטיהרי	IN	Motihari
+309345	מיימנה	AF	Maymana
+220145	מוסקרון	BE	Mouscron
+499927	מוסקו	US	Moscow
+460925	מיכאלובצה	SK	Michalovce
+460835	מרוגאמה	JP	Marugame
+851000	מאדרה	US	Madera
+17175	מאריקינה	PH	Marikina
+930847	מע'אר		Maghar
+2423990	מועצה אזורית שומרון		Shomron Regional Council
+835831	מאונט ורנון	US	Mount Vernon	ניו יורק
+664503	מונטבלו, מחוז לוס אנג'לס, קליפורניה	US	Montebello
+16258	מלדונדו	UY	Maldonado
+836663	מדפורד	US	Medford	אורגון
+161595	מיסלוביצה	PL	Myslowice, Silesian Voivodeship
+506439	מרטינז	US	Martinez
+994096	מקורדי	NG	Makurdi
+460829	מאטסוסאקה	JP	Matsusaka
+670612	מג'דל שמס		Majdal Shams
+272009	מקארסקה	HR	Makarska
+118152	מרידיאן, מיסיסיפי	US	Meridian
+495730	מנזיני	SZ	Manzini
+393829	מרסא מטרוח	EG	Marsa Matruh
+270500	מוחארק	BH	Al-Muharraq
+159139	מוז'יסק	RU	Mozhaysk
+685318	מקטן	PH	Mactan
+277965	מדלינג	AT	Mödling
+220049	מלקאל	SS	Malakal
+31356	מינגורה	PK	Mingora
+651906	מונטס קרלוס	BR	Montes Claros
+15977	מפן	DE	Meppen
+495547	מינדלו	CV	Mindelo
+54145	מדפורד, מסצ'וסטס	US	Medford
+592338	מאראווי	PH	Marawi
+658861	מיילץ	PL	Mielec
+200605	מריגו	FR	Marigot
+220121	מונטנה	BG	Montana
+193420	מיירקוריה צ'וק	RO	Miercurea Ciuc
+49192	מידלטאון, קונטיקט	US	Middletown
+502216	מזוזו	MW	Mzuzu
+932981	מאנסי	US	Muncie
+4086	מנדן	DE	Menden
+927213	מונטריי פארק	US	Monterey Park
+839805	מירטל ביץ'	US	Myrtle Beach
+184864	מגארה	GR	Megara
+704371	מאקאי	AU	Mackay
+54149	מלדן	US	Malden
+12443	מארקט	US	Marquette
+17176	מונטינלופה	PH	Muntinlupa
+737660	מריליה	BR	Marília
+271733	מושי	TZ	Moshi
+368241	מדיסין הט	CA	Medicine Hat
+1094207	מטרופולין צוואנה	ZA	City of Tshwane Metropolitan Municipality
+467498	מנגליה	RO	Mangalia
+668180	מוחנגה	RW	Muhanga
+12241548	מחנה הפליטים ג'נין		Jenin Refugee Camp
+54357	מוטלה	SE	Motala
+16130	מרציג	DE	Merzig
+568610	מנהטן ביץ'	US	Manhattan Beach
+997469	מוהיליב-פודילסקי	UA	Mohyliv-Podilskyi
+11249	מידטאון מנהטן	US	Midtown Manhattan
+856841	מנהטן	US	Manhattan
+157955	מאלגובק	RU	Malgobek
+913243	מנקטו	US	Mankato
+91228	מונטריג'וני	IT	Monteriggioni
+572951	מורון	MN	Mörön
+15899	מורסקה סובוטה	SI	Murska Sobota
+750573	מאיזורו	JP	Maizuru
+1146939	מנבג'	SY	Manbij
+105477	מירני	RU	Mirny	רפובליקת סאחה-יקוטיה
+11017	מאגלאנג	ID	Magelang
+3079750	מע'אזי		Maghazi Camp
+654226	מזרח קילבריד	GB	East Kilbride
+201203	מלדזייצ'נה	BY	Maladzyechna
+952097	מאסקיגן	US	Muskegon
+331099	מוזמביק	MZ	Island of Mozambique
+170732	מאון	BW	Maun
+949779	מלבורן	US	Melbourne
+54220	מרידן	US	Meriden
+985515	מידלטאון, אוהיו	US	Middletown
+755798	מילפורד	US	Milford	קונטיקט
+54189	מרלבורו	US	Marlborough	מסצ'וסטס
+79987	מדיסון, אלבמה	US	Madison
+31002	מאטה אוטו	FR	Mata-Utu
+9085	מנדלויונג	PH	Mandaluyong
+374465	מדיאש	RO	Mediaș
+1949069	מוהאלי	IN	Mohali
+487328	מארקטל	DE	Marktl
+52996	מרשל, טקסס	US	Marshall
+161961	מירהורוד	UA	Myrhorod
+983754	מורהד	US	Moorhead
+657428	מרקה	SO	Merca
+506202	מחוז ספוטסילבניה	US	Spotsylvania County
+119284	מרצאן-הלרסדורף	DE	Marzahn-Hellersdorf
+61890	מרבאך על הנקר	DE	Marbach am Neckar
+983698	מנספילד	US	Mansfield	אוהיו
+23008	מוסבאך	DE	Mosbach
+497130	מאסלז'	NL	Maassluis
+61942	מרגנטהיים	DE	Bad Mergentheim
+320939	מיילניק	CZ	Mělník
+609084	מורגן היל	US	Morgan Hill
+320798	מוהאץ'	HU	Mohács
+1444028	מייסון סיטי	US	Mason City
+994105	מינה	NG	Minna
+989282	מישיגן סיטי	US	Michigan City
+239877	מישן	US	Mission
+643172	מסג'ד סולימאן	IR	Masjed Soleyman
+924252	מילאס	TR	Milas
+579736	מולין	US	Moline
+69401	מורז'	CH	Morges
+577891	מזרח סנט לואיס	US	East St. Louis
+208000	מהאבליפורם	IN	Mamallapuram
+1914736	מזכרת בתיה		Mazkeret Batya
+2777868	מג׳ד אל־כרום		Majd al-Krum
+14878	מטמאן	DE	Mettmann
+156990	מונמות'	GB	Monmouth
+1070920	ממוג'ו	ID	Mamuju
+12447537	מידנפור	IN	Medinipur
+126661	מטיירי	US	Metairie
+917458	מור	US	Moore
+335478	מאריב	YE	Marib
+605244	מהשהר	IR	Mahshahr
+653636	מורגנטאון	US	Morgantown
+170725	מולפולולה	BW	Molepolole
+890671	מנג'ואולי	CN	Manzhouli
+545707	מסקרה	DZ	Mascara
+473250	מקאאה	BR	Macaé
+738250	מלו	UY	Melo
+207406	מושונמגיארובאר	HU	Mosonmagyaróvár
+728226	מערת א-נועמאן	SY	Ma'arrat Nu'man
+200783	מונשאו	DE	Monschau
+605209	מלאייר	IR	Malayer
+641992	מוצו	JP	Mutsu
+913495	מרשלטאון	US	Marshalltown
+54179	מתואן	US	Methuen
+68230	מרן	CH	Meyrin
+926988	מונרוביה	US	Monrovia
+523469	מריאנסקה לאזנייה	CZ	Mariánské Lázně
+618045	מארגט	GB	Margate
+774952	מצוברה	JP	Matsubara
+1011497	מטולה		Metula
+844914	מרסדס	UY	Mercedes
+685857	מדג'ידיה	RO	Medgidia
+947115	מונרו	US	Monroe	לואיזיאנה
+1360304	מוניווה	MM	Monywa
+604990	מארוודשת	IR	Marvdasht
+1191011	מן	CI	Man
+820760	מיהארה	JP	Mihara
+1246119	מיתר		Meitar
+6954	מלה	DE	Melle
+962499	מוריסטאון	US	Morristown
+238803	מיידנהד	GB	Maidenhead
+646684	מטווארה	TZ	Mtwara
+2152404	מנמן	TR	Menemen
+2917278	מעלה עירון		Ma'ale Iron
+988697	מזרח פאלו אלטו	US	East Palo Alto
+636209	מופולירה, רודזיה	ZM	Mufulira
+489806	מלק	AT	Melk
+852693	מקמינוויל	US	McMinnville
+1015727	מבאלה	UG	Mbale City
+990007	מונקלובה	MX	Monclova
+1020490	מירפור חס	PK	Mirpur Khas
+82881	מצינגן	DE	Metzingen
+7062	מונסהיים אם ריין	DE	Monheim am Rhein
+524233	מוסקוגי	US	Muskogee
+482822	מארי	US	Murray	יוטה
+511876	מנאסאס	US	Manassas
+482937	מחוז טולה	US	Tooele
+1832744	מואר	MY	Muar
+659905	מיקולוב	PL	Mikołów
+3021326	מחנה הפליטים דיר אל-בלח		Deir al-Balah Camp
+28419	מנדאן	US	Mandan
+1019431	מ'בור	SN	M'Bour
+541405	מסטרה	IT	Mestre
+923384	מינטונקה	US	Minnetonka
+737547	מאת'רוול	GB	Motherwell
+1922275	מנדסור	IN	Mandsaur
+992289	מסילון	US	Massillon
+277480	מאהה	IN	Mahé
+599694	מזרח שיקגו	US	East Chicago
+159149	מוז'גה	RU	Mozhga
+59169	מו אי ראנה	NO	Mo i Rana
+1005953	מידלנד	US	Midland	מישיגן
+240504	מאקו	HU	Makó
+39520	מוסטה	MT	Mosta
+162698	מצנסק	RU	Mtsensk
+721024	מרנד	IR	Marand
+774998	מייווד	US	Maywood	קליפורניה
+390588	מטקוביץ'	HR	Metković
+770336	מרנאולי	GE	Marneuli
+115403	מנסניו	CU	Manzanillo
+648071	מינסק מזובייצקי	PL	Mińsk Mazowiecki
+49771	מרינסק	RU	Mariinsk
+994436	מונטרוז	US	Montrose
+2538472	מלארד	IR	Malard
+31872	מוסברג אן דר איזר	DE	Moosburg an der Isar
+868205	מינס	UY	Minas
+846413	מיל ואלי	US	Mill Valley
+105465	מירני	RU	Mirny	מחוז ארכנגלסק
+690991	מזרח לוס אנג'לס	US	East Los Angeles
+71170	מיטוויידה	DE	Mittweida
+631517	מריואן	IR	Marivan
+983868	מלאווה	PL	Mława
+110989	מסיק	BE	Maaseik
+705829	מילדורה	AU	Mildura
+950966	מריסוויל	US	Marysville
+526822	מורזוק	LY	Murzuk
+846178	מקקומב	US	McComb
+508231	מארקטרדוויץ	DE	Marktredwitz
+955896	מאסקאטין	US	Muscatine
+980055	מיזורי סיטי	US	Missouri City
+516611	מאיין	DE	Mayen
+691052	מינאב	IR	Minab
+753909	מנצ'סטר	US	Manchester	קונטיקט
+913266	מפרץ קוס	US	Coos Bay
+68283	מורטן	CH	Murten
+1519589	מאונטיין הום	US	Mountain Home
+985636	מריון	US	Marion	אוהיו
+492868	מירצצושלאג	AT	Mürzzuschlag
+54143	מלרוז	US	Melrose
+841979	מנספילד	GB	Mansfield
+678437	מונטקלייר	US	Montclair
+12464	מכנהיים	DE	Meckenheim
+868637	מקספילד	GB	Macclesfield
+64051	מונטה	CH	Monthey
+54268	מזרח פרובידנס	US	East Providence
+644799	מונגו	ZM	Mongu
+1010216	מאונט פלזנט	US	Mount Pleasant	קרוליינה הדרומית
+269908	מארש-א-פאמן	BE	Marche-en-Famenne
+682544	מיקולוב	CZ	Mikulov
+505468	מילהיים	DE	Müllheim im Markgräflerland
+1885071	מילדג'וויל	US	Milledgeville
+2337446	מלנוויל	BJ	Malanville
+127553	מיטנוואלד	DE	Mittenwald
+159230	מורשנסק	RU	Morshansk
+2915771	משהד		Mashhad
+756141	מידלטון	US	Middletown
+498036	מלן	DE	Mölln
+49661	מאורן	LI	Mauren
+12241562	מחנה הפליטים טולכרם		Tulkarm Camp
+498212	מאיירסבורג	DE	Meersburg
+754618	מזרח הארטפורד	US	East Hartford
+857225	מוריאמה	JP	Moriyama
+660428	מיסטלבאך	AT	Mistelbach
+819603	מונקטה	JP	Munakata
+1015100	מונדה	GA	Moanda
+605033	מיאנדואב	IR	Miandoab
+752762	מרת'ר טידוויל	GB	Merthyr Tydfil
+990856	מייפלווד	US	Maplewood	מינסוטה
+668395	מוסורי	IN	Mussoorie
+691016	מוטסמודו	KM	Mutsamudu
+148997	מאלין	UA	Malyn
+986779	מייסון	US	Mason
+606335	מאונט איסה	AU	Mount Isa
+991010	מריט איילנד	US	Merritt Island
+69041	מנדריזיו	CH	Mendrisio
+642810	מיסולונגי	GR	Missolonghi
+158872	מילרובו	RU	Millerovo
+1017594	מרלו	AR	Merlo
+42678	מקאני	SL	Makeni
+739428	מילטון	US	Milton	מסצ'וסטס
+49140	מערב הרטפורד	US	West Hartford
+339258	מוח'א	YE	Mocha
+212150	מרתון	GR	Marathon
+12241567	מחנה הפליטים קלנדיה		Qalandia Camp
+837464	מלצקי	SK	Malacky
+840591	מיושי	JP	Miyoshi
+304801	מידלטאון	US	Middletown	ניו יורק
+502955	מרקטאוברדורף	DE	Marktoberdorf
+31616	מעאן	JO	Ma'an
+556095	מנפלוט	EG	Manfalut
+1994656	מקאלסטר	US	McAlester
+12409351	מעברת שבות עם		Beit Lid Immigration Camp
+516517	מיכלשטאדט	DE	Michelstadt
+849874	מורה	SE	Mora
+55308	מולינגר	IE	Mullingar
+213224	מנן	BE	Menen
+1019496	מוס ג'ו	CA	Moose Jaw
+286068	מאריון	US	Marion
+130134	מואב	US	Moab
+594122	מורגה	US	Moraga
+254356	מורנאו אם שטפלזה	DE	Murnau am Staffelsee
+697557	מיידלינג	AT	Meidling
+79767	מחוז ריינג'ר סאפורד	US	Safford
+753731	מסודה	JP	Masuda
+719537	מוסטפא כמאל פאשא	TR	Mustafakemalpaşa district
+80670	מיהלאקר	DE	Mühlacker
+984780	מסקואיטה	BR	Mesquita
+158101	ממונובו	RU	Mamonovo
+954095	מרסר איילנד	US	Mercer Island
+1814480	מורמוגאו	IN	Mormugao
+536759	מניטווק	US	Manitowoc
+502681	מילטנברג	DE	Miltenberg
+1019160	מונרו	US	Monroe	קרוליינה הצפונית
+159501	מוראבלנקו	RU	Muravlenko
+1136307	מסטמור	AM	Metsamor
+605491	מורו ביי	US	Morro Bay
+991218	מסקיט	US	Mesquite	נבדה
+995533	מונרו	US	Monroe	מישיגן
+984364	מארי	US	Murray	קנטקי
+159081	מיכאילובקה	RU	Mikhaylovka
+250832	מטרסבורג	AT	Mattersburg
+979251	מדיסון, מיסיסיפי	US	Madison
+873578	מיטויו	JP	Mitoyo
+1094500	מריוויל, טנסי	US	Maryville
+992348	מארוסי	GR	Marousi
+960167	מיילס סיטי	US	Miles City
+963138	מקלין	US	McLean
+527887	מדינה	US	Medina	אוהיו
+1010194	מרטינסבורג	US	Martinsburg
+693093	מצ'קוס	KE	Machakos
+482518	מידווייל	US	Midvale
+158010	ממדיש	RU	Mamadış
+731079	מישקוב	PL	Myszków
+1507087	מאונטלייק טראס	US	Mountlake Terrace
+995793	מאונט פרוספקט	US	Mount Prospect
+732851	מיווני	RO	Mioveni
+2075251	מקדונו	US	McDonough
+596044	מודרה	SK	Modra
+52437	מוראנו	IT	Murano
+720318	מאכו	IR	Maku
+1795232	מרנגואפה	BR	Maranguape
+80560	מאולברון	DE	Maulbronn
+13211910	מדינת אל-עוודה		Madinat al-Awda
+2655013	מסעדה		Mas'ade
+79245	מאסל שולס	US	Muscle Shoals
+967746	מורון	AR	Morón
+1986475	מארשל	US	Marshall
+995615	מוסל ביי	ZA	Mossel Bay
+1988986	מיטשל	US	Mitchell
+327348	מאונט גמבייר	AU	Mount Gambier
+2890424	מזרעה		Mazra'a
+4702883	מזרעה א-שרקיה		Al-Mazra'a ash-Sharqiya
+259283	מז'ב	FR	Megève
+577971	מאונט ורנון	US	Mount Vernon	אילינוי
+2895526	מועצה אזורית חוף עזה		Hof Aza Regional Council
+3136423	מיסיליה		Misilyah
+998575	מאונט ורנון	US	Mount Vernon	אוהיו
+989909	מדיסונוויל	US	Madisonville	קנטקי
+2708817	מבוא חורון		Mevo Horon
+57951	מאריינברג	DE	Marienberg
+1000346	מוקגוואה	PE	Moquegua
+2027955	מורסוויל	US	Mooresville
+985482	מריאטה	US	Marietta
+861230	מניווה	JP	Maniwa
+755600	מילפורד	US	Milford	דלאוור
+130242	מיטו	CO	Mitú
+1010225	מידוויל	US	Meadville
+1150751	מונרו	US	Monroe	ג'ורג'יה
+1024669	מואנדה	CD	Moanda
+957284	מריוויל	US	Maryville
+1523476	מאונט ג'ולייט	US	Mt. Juliet
+571922	מינרשטדט	DE	Münnerstadt
+105503	מיסקי	RU	Myski
+82724	מסקירך	DE	Meßkirch
+68261	מיילן	CH	Meilen
+746670	מואילה	GA	Mouila
+2656942	מייבלטון	US	Mableton
+51032	מליפייה	CL	Melipilla
+252731	מרגרטן	AT	Margareten
+1007064	מייפל הייטס	US	Maple Heights
+963309	מרשפילד	US	Marshfield
+575271	מטון	US	Mattoon
+264201	מריהזל	AT	Mariazell
+2430900	מוחמדשהר	IR	Mohammadshahr
+825818	מסייף	SY	Masyaf
+688781	מורצל	BE	Mortsel
+178652	מקסיקו שבמיזורי	US	Mexico
+985306	מרקו	US	Marco Island
+425057	מילטון	CA	Milton
+83443	מנאלי	IN	Manali
+3307925	מיאנוואלי	PK	Mianwali
+2777426	מוקייבלה		Muqeible
+39603	מרתוני	AM	Martuni
+79694	מלוורן	US	Malvern
+1021527	מטוצ'ן	US	Metuchen
+984601	מנדוטה	US	Mendota
+1016981	מינרל ולס	US	Mineral Wells
+1019356	מנדפרה	ER	Mendefera
+27416	מארבלהד	US	Marblehead
+1882183	מעגן מיכאל		Ma'agan Michael
+2372404	מייפילד הייטס	US	Mayfield Heights
+1496283	מורנו	AR	Moreno
+1773521	מדריד/סלמנקה	ES	Salamanca
+478393	מייזוויל	US	Maysville
+81768	מורהארדט	DE	Murrhardt
+1913775	מונטיסלו	US	Monticello	מינסוטה
+334041	מדראס	US	Madras
+3305250	מחוז פודגוריצה	ME	Podgorica Capital City
+576304	מוריס	US	Morris
+714636	מיאקוג'ימה	JP	Miyakojima
+2915596	מלחה		Malha
+574811	מיטנוולדה	DE	Mittenwalde
+720392	מיאנה	IR	Mianeh
+38249350	מחנה הפליטים קוטופאלונג	BD	Kutupalong refugee camp
+325436	מרצ'נק	AT	Marchtrenk
+377975	מריבורו	AU	Maryborough
+3857885	מילפורד	US	Milford	מסצ'וסטס
+1431633	מאונט קלמנס	US	Mount Clemens
+2776900	מצפה יריחו		Mitzpe Yeriho
+664115	מייבוד	IR	Meybod
+1683958	מידבא	JO	Madaba
+1020714	מלרוז פארק	US	Melrose Park
+1938721	משמר העמק		Mishmar HaEmek
+2349502	מינאולה	US	Mineola	ניו יורק
+69030	מינכנשטיין	CH	Münchenstein
+586048	מדונה	LV	Madona
+986302	מונטווידאו	US	Montevideo
+1829357	מילרקריק	US	Millcreek
+2916182	מגדל		Migdal
+4119589	מסחה		Mas-ha
+538915	מילובי	SE	Mjölby
+2776759	מדרשת בן-גוריון		Midreshet Ben-Gurion
+1019991	מרונדרה	ZW	Marondera
+998893	מזרח ליברפול	US	East Liverpool
+1069687	מזרח הארלם	US	East Harlem
+2918645	מתן		Matan
+159071	מיכאילוב	RU	Mikhaylov
+990376	מינאמישימבארה	JP	Minamishimabara
+310895	מאיידין	SY	Mayadin
+6873626	מרכה		Mirka
+1013379	מפטנג	LS	Mafeteng
+6849813	מוח'מאס		Mikhmas
+980109	מונאהנס	US	Monahans
+1641083	מארי ברידג'	AU	Murray Bridge
+79567	מנה	US	Mena
+577638	מונמות	US	Monmouth
+961951	מקוק	US	McCook
+740804	מעלולה	SY	Maaloula
+2074197	מחוז בלגרד	RS	City of Belgrade
+962936	מילטון	US	Milton	פלורידה
+1020419	מדיסון	US	Madison	דקוטה הדרומית
+522651	מרקטברייט	DE	Marktbreit
+2002296	מדריד/רטירו ופאסיו דל ארטה	ES	Retiro
+498545	מלדורף	DE	Meldorf
+1890257	מנגוצ'י	MW	Mangochi
+575379	מרפיסבורו	US	Murphysboro
+304036	מטרופוליס	US	Metropolis
+79496	מונרוויל	US	Monroeville
+12192894	מזרעה אל קבליה		Al-Mazra'a al-Qibliya
+605054	מוראו	AT	Murau
+578373	מונטיצ'לו	US	Monticello
+911020	מונייקי	PL	Mońki
+337123	מית-ע'מר	EG	Mit Ghamr
+66191	מוטנז	CH	Muttenz
+1641893	מורטון גרוב	US	Morton Grove
+502926	מנספלד	DE	Mansfeld
+985279	מורקמב	GB	Morecambe
+933638	מזקבשד	HU	Mezőkövesd
+69783	מינסינגן	CH	Münsingen
+639241	מיינדזיז'ץ	PL	Międzyrzecz
+6758606	מרדה		Marda
+1025387	מאסין	PH	Maasin
+1026818	משמר הנגב		Mishmar HaNegev
+983604	ממות' לייקס	US	Mammoth Lakes
+853835	מינו	JP	Mino
+1992845	מנדוטה הייטס	US	Mendota Heights
+1025838	מחוז פאטום וואן	TH	Pathum Wan
+1978797	מורינו	RU	Murino
+613306	מחלאת	IR	Mahallat
+988140	מרינה דל ריי	US	Marina del Rey
+158393	מגלין	RU	Mglin
+987133	מונטסנו	US	Montesano
+202498	מינכנברג	DE	Müncheberg
+935810	מיידן שר	AF	Maidan Shar
+15243925	מג'דל יאבא		Majdal Yaba
+1002583	מאקוקו	GA	Makokou
+842976	מאטסלקה	HU	Mátészalka
+2579925	מירפור	PK	Mirpur
+736785	מורפת'	GB	Morpeth
+1787576	מנמוניי פולס	US	Menomonee Falls
+201173	מרינה הורקה	BY	Marjina Horka
+1018313	מרטינס פארי	US	Martins Ferry
+2086666	מינאולה	US	Minneola	פלורידה
+744167	מסטיסלב	BY	Mscislaŭ
+500080	מויקובאץ	ME	Mojkovac
+684290	מון-סן-מרטן	FR	Mont-Saint-Martin
+1337703	מטלוק	GB	Matlock
+1011062	מלדון	GB	Maldon
+325924	מעלה מכמש		Ma'ale Mikhmas
+539528	מרלבורו	GB	Marlborough
+991055	מילפורד הייבן	GB	Milford Haven
+570085	מנדיג	DE	Mendig
+3182166	מאונט סטרלינג	US	Mount Sterling
+668214	מאיירהופן	AT	Mayrhofen
+2916830	מייסר		Meiser
+60575479	מזארע א-נובאני		Mazari an-Nubani
+701428	מאגונג	TW	Magong City
+257244	מיטרזיל	AT	Mittersill
+2017682	מונקלואה-ארבקה	ES	Moncloa-Aravaca
+6754648	מראח רבאח		Marah Rabah
+585187	מסידה	MT	Msida
+654729	מקאוקטה	US	Maquoketa
+579017	מרקהאם	US	Markham
+2776772	מרכז שפירא		Merkaz Shapira
+1021427	מורגן סיטי	US	Morgan City
+823721	מגלופוליס	GR	Megalopoli
+1066424	מיידום	EG	Meidum
+2414159	מרשלפילד	US	Marshfield
+2006076	מויינגה	BI	Muyinga
+159134	מוגוצ'ה	RU	Mogocha
+149596	מנה	UA	Mena
+570892	מינצנברג	DE	Münzenberg
+2780056	מרטין	US	Martin
+37718	מוסלבורג	GB	Musselburgh
+1020108	מושצ'יסקה	UA	Mostyska
+2272678	מונטיסלו	US	Monticello	אינדיאנה
+22080932	מחוז פורו	CI	Poro Region
+1000971	מרקונייץ' גראד	BA	Mrkonjić Grad
+2889247	משמרות		Mishmarot
+1924806	מריאנה	US	Marianna
+975754	מדיסונוויל	US	Madisonville	טקסס
+749320	מונור	HU	Monor
+2917270	מצליח		Matzliah
+2920089	מגל		Magal
+623323	מלאבן	GB	Malvern
+658855	מאוטהאוזן	AT	Mauthausen
+2228269	מדינה	US	Medina	מינסוטה
+2920170	מרחביה		Merhavia
+522056	מלנטה	DE	Malente
+593157	מורפטלר	RO	Murfatlar
+684535	מיינארד	US	Maynard
+2890000	מעגלים		Ma'agalim
+3117688	מאיפו	AR	Maipú
+2573437	מחוז קנטרון	AM	Kentron District
+670009	מריה אנזרסדורף	AT	Maria Enzersdorf
+139497	מונטריאול/וסטמאונט–נוטרדאם-דה-גרייס	CA	Westmount
+2890190	מפלסים		Mefalsim
+271073	מחוז ננגאנג	TW	Nangang District
+2917281	מנחמיה		Menahemia
+2625558	מיטינו	RU	Mitino District
+1958176	מריינו	RU	Maryino District
+1008912	מונטסיטו	US	Montecito
+20291	מלכוב	DE	Malchow
+1018321	מאונט פלזנט	US	Mount Pleasant	ניו יורק
+1781692	ממארונק	US	Mamaroneck
+20320	מירוב	DE	Mirow
+959528	מורון	CU	Morón
+10436033	מחוז העיר ברומה	SE	Bromma city district
+505803	מטן	DE	Metten
+781921	מרסשלוק	MT	Marsaxlokk
+2614185	מזור		Mazor
+2918393	מגדים		Megadim
+1000078	מורבסקה טרבובה	CZ	Moravská Třebová
+954079	מספיקווה	US	Massapequa
+69126	מולין	CH	Möhlin
+12238167	מאדמא		Madama, Nablus
+325550	מישלניץ	PL	Myślenice
+2412514	מאונט קיסקו	US	Mount Kisco
+261440	מלרסדורף-פפפנברג	DE	Mallersdorf-Pfaffenberg
+50957	מאלכין	DE	Malchin
+2920119	מגשימים		Magshimim
+2920036	מכמורת		Mikhmoret
+520103	מייזנהיים	DE	Meisenheim
+1004510	מפיקה	ZM	Mpika
+1027041	מרסדס	AR	Mercedes	בואנוס איירס
+1191195	מולד	GB	Mold
+2777766	מנשית זבדה		Manshiya Zabda
+64627	מנדורף	CH	Männedorf
+2888757	מצובה		Matzuva
+180112	מינדן	US	Minden
+570153	מלמסברי	GB	Malmesbury
+325627	מוגילנו	PL	Mogilno
+159240	מוסלסק	RU	Mosalsk
+937718	מנספילד	US	Mansfield	קונטיקט
+576804	מראשטי	RO	Mărășești
+680963	מור	HU	Mór
+717933	מיליץ	PL	Milicz
+983871	מקוב מזובייצקי	PL	Maków Mazowiecki
+2889588	מורשת		Moreshet
+2778355	מסילת ציון		Mesilat Zion
+2920567	מוצא עילית		Motza Illit
+79706	מריון	US	Marion	אלבמה
+179290	מרטווילי	GE	Martvili
+1859663	מזאבוקה	ZM	Mazabuka
+1187804	מדיה	US	Media
+32525	מייפלווד	US	Maplewood	ניו ג'רזי
+1186680	מונאסאן	US	Monessen
+2087713	מורבי	IN	Morbi
+1011051	מסטיה	GE	Mestia
+2025450	מאונד	US	Mound
+1280127	מאנאר	LK	Mannar
+985630	מצובו	GR	Metsovo
+2776974	מולדת		Moledet
+1375384	מאונט ורנון	US	Mount Vernon	וירג'יניה
+2415851	מדפילד	US	Medfield
+855052	מזטור	HU	Mezőtúr
+1186932	מאונט לבנון	US	Mt. Lebanon
+3261046	מורו	US	Morrow
+1017769	מניכובו הראדישטה	CZ	Mnichovo Hradiště
+2920449	משמרת		Mishmeret
+219820	מונאסטירשצ'ה	UA	Monastyryshche
+2888811	מבועים		Mabu'im
+2920057	משמר השבעה		Mishmar HaShiv'a
+3236167	מאצ'יקס	VE	Machiques
+2777088	מאור		Maor
+843009	מרצאלי	HU	Marcali
+3323858	מורדן	GB	Morden
+912378	מוסטי ויילקיה	UA	Velyki Mosty
+643380	מצפה נטופה		Mitzpe Netofa
+69071	מינכנבוכזיי	CH	Münchenbuchsee
+140629139	מכבים		Maccabim
+526539	מונגומו	GQ	Mongomo
+575397	מדיסון	US	Madison	אילינוי
+575426	מקלנסבורו	US	McLeansboro
+1915277	מקינליוויל	US	McKinleyville
+267431	מרסה	MT	Marsa
+3043375	מוגאונג	MM	Mogaung
+324927	מייחוב	PL	Miechów
+957530	מולייטאי	LT	Molėtai
+1365114	מינאטו-קו	JP	Minato-ku
+735215	מידלטאון	US	Middletown	ניו ג'רזי
+2742114	מינוקה	US	Minooka
+748485	מורנינגסייד הייטס	US	Morningside Heights
+1012392	מידלברי	US	Middlebury
+842961	מזברן	HU	Mezőberény
+2776350	מצפה אבי"ב		Mitzpe Aviv
+2777680	משען		Mash'en
+2536810	מידלבורו	US	Middleborough
+1022503	מונסטרישץ'	UA	Monastyryska
+1424514	מריון שבדרום קרוליינה	US	Marion
+1018423	מלטון מאובריי	GB	Melton Mowbray
+1020217	מיינהאד	GB	Minehead
+2626861	מערב דגונינו	RU	Zapadnoye Degunino District
+956464	מיקשביץ'	BY	Mikashevichy
+591872	מלה ויסקה	UA	Mala Vyska
+3452101	מערב בבילון	US	West Babylon
+2446258	מונרו	US	Monroe	קונטיקט
+1021179	מורלי	GB	Morley
+2709339	מבודה	CM	Mbouda
+201218	מיאדזייל	BY	Miadziel
+2501764	מדיק	MA	M'diq
+1807660	מנדוויל	JM	Mandeville
+502965	מרקטשטפט	DE	Marktsteft
+2271504	מידלברג	US	Middleburg
+731325	משאנה דולנה	PL	Mszana Dolna
+32284	מחנה יודוק	KP	Yodok concentration camp
+656579	מלריטה	BY	Malaryta
+1014108	מבאלה	ZM	Mbala
+1013038	מידלטאון	US	Middletown	רוד איילנד
+1783539	מרסדס	AR	Mercedes	קוריינטס
+2366730	מזרח דגונינו	RU	Vostochnoye Degunino District
+2917470	מונסי	US	Monsey
+649514	מוגירוד	HU	Mogyoród
+425586	מילברי	US	Millbury
+1911294	מאונט אייר	US	Mount Ayr
+4024698	מילאנו/צפון העיר	IT	Municipio 9
+2195934	מגנוליה	US	Magnolia
+2892204	מריק	US	Merrick
+973900	מקסיה	US	Mexia
+406500	מזדרה	BG	Mezdra
+540513	מילבורן	US	Millburn
+2622887	מרינה רושצ'ה	RU	Maryina Roshcha District
+775888	מינמיסאנריקו	JP	Minamisanriku
+783570	מרקט הרבורו	GB	Market Harborough
+888964	מהריז	IR	Mehriz
+2028875	מריון, צפון קרולינה	US	Marion
+266841	מיורי	BY	Miory
+2243637	מייסטג	GB	Maesteg
+283023	מאגלוד	HU	Maglód
+687798	מייצ'ם	GB	Mitcham
+2626320	משצ'אנקה	RU	Meshchansky District
+1816961	מאהאן	IR	Mahan
+975522	מנארד	US	Menard
+1261675	מרידיאנוויל	US	Meridianville
+1958011	מוקסוויל	US	Mocksville
+755250	מזרח וינדזור	US	East Windsor
+1354799	מורויאמה	JP	Moroyama
+782591	מרלבורו	US	Marlboro	ניו ג'רזי
+4166063	מדינת א-סאדאת	EG	Sadat City
+1020224	מרי	PK	Murree
+2708658	מוקולו	CM	Mokolo
+1963027	מוז'אייסקי ראיון	RU	Mozhaysky District
+1087192	מרטלון	US	Marlton
+1827283	מגאגה	EG	Maghagha
+851998	מושן	NO	Mosjøen
+851001	מצ'ין	RO	Măcin
+855032	מזקובאצ'האזה	HU	Mezőkovácsháza
+4856305	מחוז קוטור	ME	Kotor Municipality
+1645063	מילאן	US	Milan
+1888230	מאמפה	CM	Mamfe
+2560244	מידלטון	GB	Middleton
+286148	מנהסט	US	Manhasset
+540895	מונגו	TD	Mongo
+957326	מגווי	MM	Magway
+1982155	מיחטרלם	AF	Mihtarlam
+16123873	מראח מעלה		Marah Ma'alla
+405784	מומצ'ילגראד	BG	Momchilgrad
+5802931	מנליאוס	US	Manlius
+657748	מנצ'סטר על הים	US	Manchester-by-the-Sea
+72337	מורוול	AU	Morwell
+550592	מוניציפיו I	IT	Municipio I
+933424	מינדסנט	HU	Mindszent
+1907120	מאסינדי	UG	Masindi
+1818943	מוהאל'ס הוק	LS	Mohale's Hoek
+539787	מרקס ברולצהיים	DE	Markt Berolzheim
+304803	מזצ'אט	HU	Mezőcsát
+508998	מרלו	GB	Marlow
+2023141	מנצ'סטר הצפונית	US	North Manchester
+1072657	מאונט לורל	US	Mount Laurel
+16928	מחיונס	CL	Mejillones
+936639	מאונט הולי	US	Mount Holly
+1027210	מוסחטו	GR	Moschato
+1019303	מורדרכט	NL	Moordrecht
+170830	מסונגה	BW	Masunga
+1963190	מוסקבורצ'יה-סאבורובו	RU	Moskvorechye-Saburovo District
+1886651	מלחובקה	RU	Malakhovka
+1301336	מירפילד	GB	Mirfield
+2367627	מרפינו	RU	Marfino District
+703607	מחוז אנפינג	TW	Anping District
+2641614	מקרוב	UA	Makariv
+605127	מורוליאון	MX	Moroleón
+25659	מרג' עיון	LB	Marjayoun
+1572516	מגדלנה דה קינו	MX	Magdalena de Kino
+139088	מאונט רויאל	CA	Mount Royal
+261418	מיז'היריה	UA	Mizhhirya
+753993	מיצ'לוויל	US	Mitchellville
+1223916	מסטרטון	NZ	Masterton
+141946	מונמאני	CA	Montmagny
+1951400	מפולונגו	ZM	Mpulungu
+2543761	מרקסם	BE	Merksem
+75434	מחרדה	SY	Mharda
+743005	מה הונג סונג	TH	Mae Hong Son
+3505459	מאלון	US	Malone
+1013428	מוחוטלונג	LS	Mokhotlong
+2462706	מנזר וולטהאם	GB	Waltham Abbey
+579689	מורדן	CA	Morden
+451850	מוסומבה	CD	Musumba
+557643	מישן	CA	Mission
+3333478	מדאיא	SY	Madaya
+1186428	מונטגומריוויל	US	Montgomeryville
+1854188	מגראפלט	GB	Magherafelt
+785258	מאלי איג'וש	RS	Mali Iđoš
+3260005	מקט	KZ	Makat
+691739	מטמטה	NZ	Matamata
+509716	מנלי	AU	Manly
+1896917	מיסקה	BO	Mizque
+992747	ממפונג	GH	Mampong
+276004	מורג'ן	RO	Murgeni
+1205928	מוטובו	JP	Motobu
+2916618	מונרו	US	Monroe	ניו יורק
+16494134	מוניציפיו II	IT	Municipio II
+122744	מיידה וייל	GB	Maida Vale
+2719327	מייסן	NO	Mysen
+2481200	מאנגאלסן	NP	Mangalsen
+599114	מונסטרוס	SE	Mönsterås
+1615373	מאסברחט	NL	Maasbracht
+81276	מוניקנדאם	NL	Monnickendam
+429741	מורנט ביי	JM	Morant Bay
+1949551	מוסטובסקוי	RU	Mostovskoy, Krasnodar Krai
+1438701	מבצר ריילי	US	Fort Riley
+3015360	מדפורד	US	Medford	ניו ג'רזי
+32728	מחוז וולאי	TW	Wulai District
+1944828	מונינו	RU	Monino
+2914843	מארוברה	AU	Maroubra
+613441	מידלפארט	DK	Middelfart
+2283203	מהאו	IN	Mhow
+1438673	מילגאי	GB	Milngavie
+284348	מקסברו	GB	Mexborough
+1535327	מוסמן	AU	Mosman
+12716720	מאנדאל	NO	Mandal
+2916103	מסקוט	AU	Mascot
+987748	מאלאהייד	IE	Malahide
+1072712	מורסטאון	US	Moorestown
+3460520	מאהופאק	US	Mahopac
+1700135	מידהרסט	GB	Midhurst
+3710243	מרסלוס	US	Marcellus
+1019407	מיכאילובקה	UA	Mykhailivka
+2084065	מגארמקנט	RU	DAÚD
+1370650	מפרץ נקטה	MW	Nkhata Bay
+2361002	מולז'אנינובסקי ראיון	RU	Molzhaninovsky District
+1008383	מיוזוולברוק	AU	Muswellbrook
+6902293	מונרו	US	Monroe Township	ניו ג'רזי
+4382582	מריקוויל	AU	Marrickville
+2658207	מליניב	UA	Mlyniv
+3284970	ממדקלה	RU	Mamedkala
+6693580	מקונגי	US	Lower Macungie Township
+59819	מודגי	AU	Mudgee
+149654	מזרח פינצ'לי	GB	East Finchley
+1921811	מרקי	KZ	Merki
+1677434	מאי פן	JM	May Pen
+2353893	מוקדאדיה	IQ	Muqdadiyah
+386087	מחנה קטריק	GB	Catterick Garrison
+187859	מורי	AU	Moree
+709018	מחוז גוואנטיין	TW	Guantian District
+2391321	מאנקובקה	UA	Mankivka
+1337651	מארש הארבור	BS	Marsh Harbour
+1771026	מון טאונשיפ	US	Moon Township
+478556	מקסיקו	US	Mexico
+3276135	מאג'אליס	RU	Madzhalis
+3708911	מארבלטאון	US	Marbletown
+953723	מורטרוס	AR	Morteros
+915662	מרקיבקה	UA	Markivka
+282908	מוקה	MU	Moka
+1999815	מורובנייה קורילובצי	UA	Murovani Kurylivtsi
+149688	מיל היל	GB	Mill Hill
+14214072	מיטה	DE	Mitte	סקסוניה
+3315058	מיניגנאן	CI	Minignan
+6722685	מקארה	EC	Macará
+710433	מחנה הוואסונג	KP	Hwasong concentration camp
+6820498	מרילנדס	AU	Merrylands
+2656096	מפרץ סנט הלנה	ZA	St Helena Bay
+1014561	מאריבורו	AU	Maryborough
+24012588	מרבלה	ES	Marbella
+3312697	מידלוטיאן	US	Midlothian
+2379465	מאנמה	NP	Manma
+3305828	מזרח דולוויץ'	GB	East Dulwich
+883803	מיטה	DE	Mitte	סקסוניה התחתונה
+1586921	מוני פונדס	AU	Moonee Ponds
+4302346	מורנבה	AU	Moranbah
+80810	מיימאה	IR	Meymeh
+993913	מלקיניה גורנה	PL	Małkinia Górna
+7665833	מחוז סה	BR	Sé District
+6913013	מורנינגטון	AU	Mornington
+6872779	מירנדה	AU	Miranda
+4278606	מאלי דרבטי	RU	Malye Derbety
+6920500	מאונט דרויט	AU	Mount Druitt
+489458	מוטואקה	NZ	Motueka
+2975767	מטרוויל	AU	Matraville
+2564651	מולוגה		Mologa
+6920590	מאונט אליזה	AU	Mount Eliza
+6773288	מרספילד	AU	Marsfield
+2623877	מיחלה	CZ	Michle
+8273407	מקווארי פארק	AU	Macquarie Park
+2005010	מנור פארק	GB	Manor Park
+24012542	מולינה דה סגורה	ES	Molina de Segura
+101690262	מיי כאדרה	ET	May Cadera
+6937304	מורמבי	RW	Murambi
+441541	מרטון	GB	Marton	Middlesbrough
+1939928	מיטאגונג	AU	Mittagong
+6745056	מלוורן איסט	AU	Malvern East
+122835	מוטינגהאם	GB	Mottingham
+5328732	מזרח קילדונן, ויניפג	CA	East Kildonan
+955941	מונה וייל	AU	Mona Vale
+6914424	מורטדייל	AU	Mortdale
+15850658	מחנה המשפחות	PL	Theresienstadt family camp
+3844238	מנאכ'ה	YE	Manakhah
+6869644	מינטו	AU	Minto
+2681548	מידנבימסטר	NL	Middenbeemster
+1530307	מולולאבה	AU	Mooloolaba
+118974	מזרח ברונסויק	AU	Brunswick East
+6838865	מיקלאובר	GB	Mickleover
+12735837	מויסיי	RO	Moisei
+384807	מישיון הילס	US	Mission Hills
+2499972	מרטון	GB	Murton	דרהאם
+2915709	מאלאבר	AU	Malabar
+6919413	מאונט אנאן	AU	Mount Annan
+826631	מורינסווייל	NZ	Morrinsville
+4293264	מיקוליצ'ין	UA	Mykulychyn
+1776329	מרטון פארק	GB	Merton Park
+45471294	מחנה הריכוז פצ'ורה	UA	Pechera concentration camp
+14935220	מנטון	AU	Mentone
+4291261	מסקר-יורט	RU	Mesker-Yurt
+12241538	מחנה הפליטים נייראב	SY	Al-Nayrab Camp
+1947451	מורדיאלוק	AU	Mordialloc
+12061681	מנאי	AU	Menai
+2236933	מואמה, ניו סאות' ויילס	AU	Moama
+6939635	מארומבינה	AU	Murrumbeena
+6758628	מארדן	GB	Marden
+4179774	מאונט קולאה	AU	Mount Colah
+442075	מרטון	NZ	Marton
+6762533	מריבירנונג	AU	Maribyrnong
+7991895	מחוז ויטלנד	CA	Wheatland County
+6533301	מחוז לת'ברידג'	CA	Lethbridge County
+12734679	מקווארי פילדס	AU	Macquarie Fields
+6908281	מורבנק	AU	Moorebank
+24011707	מונטילה	ES	Montilla
+6773240	מרסדן פארק	AU	Marsden Park
+6923055	מאונט פריצ'רד	AU	Mount Pritchard
+24017026	מדינה דל קמפו	ES	Medina del Campo
+3317188	מיטסודז'ה	KM	Mitsoudjé
+31918671	מונסון	ES	Monzón
+6908064	מורבין	AU	Moorabbin
+16898106	מוינשט	RO	Moinești
+16898235	מורני	RO	Moreni
+3356931	מנלי וייל	AU	Manly Vale
+16898114	מרגיטה	RO	Marghita
+6745046	מלוורן	AU	Malvern
+3437600	מינצ'ינברי	AU	Minchinbury
+247697	מדובנק	AU	Meadowbank
+24012721	מוראלסרסל	ES	Moralzarzal
+6755122	מאריונג	AU	Marayong
+6827232	מיאמי	AU	Miami
+4284032	מוסלובקה	RU	Maslovka
+6842008	מידלטון גריינג'	AU	Middleton Grange
+142092101	מנואל פרננדס	NI	Manuel Fernández
+30027286	מרסיאנו	IT	Marsciano
+131334237	מטארה	NI	Mateare
+137659952	מטיגואס	NI	Matiguás
+22696401	מאלפאיסייו	NI	Malpaisillo
+15256743	מאונט קוק	NZ	Mount Cook
+141958678	מונימבו דה אריבה	NI	Monimbó de Arriba
+30026842	מג'ונה	IT	Magione
+141958677	מונימבו דה אבאחו	NI	Monimbó de Abajo
+24010463	מדינה דה פומר	ES	Medina de Pomar
+138756255	ממוריאל סנדינו	NI	Memorial Sandino
+116037171	מולוקוקו	NI	Mulukukú

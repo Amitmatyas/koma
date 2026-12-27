@@ -1,0 +1,636 @@
+8686	Шанхай	CN	Shanghai
+6602	Страсбург	FR	Strasbourg		штрассбург
+1022	Штутгарт	DE	Stuttgart
+1022	Штутгарт	DE	Stuttgart		штуттгарт
+15174	Шэньчжэнь	CN	Shenzhen
+393	Щецин	PL	Szczecin		штеттин
+11720	Шэньян	CN	Shenyang
+16565	Шарлотт	US	Charlotte
+6397066	Шираз	IR	Shiraz
+42448	Шеффилд	GB	Sheffield
+41963	Шри-Джаяварденепура-Котте	LK	Sri Jayawardenepura Kotte
+41963	Шри-Джаяварденепура-Котте	LK	Sri Jayawardenepura Kotte		шри джаяварденапура
+39042	Шайенн	US	Cheyenne
+58401	Шицзячжуан	CN	Shijiazhuang
+1709	Шверин	DE	Schwerin
+1709	Шверин	DE	Schwerin		шверин город
+133118	Шанлыурфа	TR	Şanlıurfa
+485496	Шымкент	KZ	Shymkent
+170115	Сринагар	IN	Srinagar		шринагар
+59100	Шаньтоу	CN	Shantou
+289693	Шарджа	AE	Sharjah
+81046	Шарлеруа	BE	Charleroi
+83786	Шимла	IN	Shimla	Химачал-Прадеш
+134712	Шяуляй	LT	Šiauliai
+134712	Шяуляй	LT	Šiauliai		шевли
+134712	Шяуляй	LT	Šiauliai		шавли
+134712	Шяуляй	LT	Šiauliai		шауляи
+134712	Шяуляй	LT	Šiauliai		шяуляиское городское самоуправление
+134712	Шяуляй	LT	Šiauliai		шавель
+130212	Секешфехервар	HU	Székesfehérvár		штульвеисенбург
+131638	Шкодер	AL	Shkodër
+207752	Шиллонг	IN	Shillong
+83236	Шамони-Мон-Блан	FR	Chamonix-Mont-Blanc
+198989	Актау	KZ	Aktau	Мангистауская область	шевченко
+9009	Шаффхаузен	CH	Schaffhausen
+80517	Шривпорт	US	Shreveport
+4065	Штральзунд	DE	Stralsund
+4065	Штральзунд	DE	Stralsund		штральзюнд
+644	Шарм-эш-Шейх	EG	Sharm el-Sheikh
+644	Шарм-эш-Шейх	EG	Sharm el-Sheikh		шарм эль шеих
+644	Шарм-эш-Шейх	EG	Sharm el-Sheikh		шарм эл шеих
+644	Шарм-эш-Шейх	EG	Sharm el-Sheikh		шарм аш шеих
+569766	Шахрисабз	UZ	Shahrisabz
+168648	Шопрон	HU	Sopron
+234783	Шеки	AZ	Shaki
+68124	Ла-Шо-де-Фон	CH	La Chaux-de-Fonds		шо де фон
+2127	Шарлоттаун	CA	Charlottetown
+500033	Шах-Алам	MY	Shah Alam
+3549	Шибеник	HR	Šibenik
+59107	Шаогуань	CN	Shaoguan
+42666	Шаосин	CN	Shaoxing
+185066	Шоле	FR	Cholet
+404817	Шанцю	CN	Shangqiu
+71227	Шиянь	CN	Shiyan
+363479	Шанжао	CN	Shangrao
+4126	Швайнфурт	DE	Schweinfurt
+51681	Шарлотта-Амалия	VI	Charlotte Amalie
+260320	Штайр	AT	Steyr
+990657	Шфарам		Shefa-Amr
+181830	Шумен	BG	Shumen
+194531	Шаоян	CN	Shaoyang
+201970	Шрусбери	GB	Shrewsbury
+269960	Шубра-Эль-Хейма	EG	Shobra Elkhema
+59189	Шаньвэй	CN	Shanwei
+386649	Шехре-Корд	IR	Shahr-e Kord
+131495	Ширнак	TR	Şırnak
+49657	Шан	LI	Schaan
+198206	Шахты	RU	Shakhty
+189769	Шальготарьян	HU	Salgótarján
+139473	Шербрук	CA	Sherbrooke
+1211183	Шигадзе	CN	Shigatse
+68155	Швиц	CH	Schwyz
+7027	Штраубинг	DE	Straubing
+838954	Шибирган	AF	Sheberghan
+123766	Шарлотсвилл	US	Charlottesville
+6949	Штаде	DE	Stade
+241116	Ширван	AZ	Shirvan
+501661	Шлезвиг	DE	Schleswig
+349973	Шуанъяшань	CN	Shuangyashan
+4037	Швебиш-Гмюнд	DE	Schwäbisch Gmünd
+192518	Шибам	YE	Shibam
+158095	Шарлоттенбург-Вильмерсдорф	DE	Charlottenburg-Wilmersdorf
+14889	Швабах	DE	Schwabach
+515983	Шанло	CN	Shangluo
+54344	Шеллефтео	SE	Skellefteå
+577964	Шампейн	US	Champaign
+848680	Шихэцзы	CN	Shihezi
+14910	Швебиш-Халль	DE	Schwäbisch Hall
+147243	Штип	MK	Štip
+73020	Шочжоу	CN	Shuozhou
+7082	Штендаль	DE	Stendal
+487500	Шпитталь-ан-дер-Драу	AT	Spittal an der Drau
+388224	Шемахы	AZ	Shamakhi
+158903	Шуша	AZ	Shusha
+158083	Шпандау	DE	Spandau
+4068	Штольберг	DE	Stolberg	Северный Рейн-Вестфалия
+93340	Шугар-Ленд	US	Sugar Land
+2423990	Шомрон		Shomron Regional Council
+63931	Штанс	CH	Stans
+817387	Шапеко	BR	Chapecó
+61936	Штарнберг	DE	Starnberg
+304448	Шохам		Shoham
+676778	Шефшауен	MA	Chefchaouen
+643386	Шуштер	IR	Shushtar
+198155	Шадринск	RU	Shadrinsk
+198358	Шуя	RU	Shuya
+1000454	Шостка	UA	Shostka
+777171	Шаньнань	CN	Lhoka
+972756	Шекхупура	PK	Sheikhupura
+156825	Шептицкий	UA	Sheptytskyi
+638509	Шимойо	MZ	Chimoio
+604385	Шицзуйшань	CN	Shizuishan
+583485	Швац	AT	Schwaz
+21166	Шёвде	SE	Skövde
+494283	Штоккерау	AT	Stockerau
+31350	Шибин-эль-Ком	EG	Shibin Al Kawm
+15339	Шлиссельбург	RU	Shlisselburg
+2663243	Шахрияр	IR	Shahriar
+984834	Шебойган	US	Sheboygan
+158064	Штеглиц-Целендорф	DE	Steglitz-Zehlendorf
+2345008	Шагур		Shaghur
+15922	Шкофья-Лока	SI	Škofja Loka
+318299	Шаи-Шаи	MZ	Xai-Xai
+594109	Шелтон	US	Shelton	Коннектикут
+5628	Шмалленберг	DE	Schmallenberg
+161965	Шепетовка	UA	Shepetivka
+198163	Шали	RU	Shali
+59828	Шебекино	RU	Shebekino
+6863	Шверте	DE	Schwerte
+245126	Шиофок	HU	Siófok
+982379	Шерман	US	Sherman
+986627	Шони	US	Shawnee	Канзас
+16008	Шведт	DE	Schwedt/Oder
+489972	Швехат	AT	Schwechat
+59769	Шокат ас-Суфи		Shokat as-Sufi
+671757	Шрикакулам	IN	Srikakulam
+3232	Шветцинген	DE	Schwetzingen
+14882	Шорндорф	DE	Schorndorf
+16018	Штейнфурт	DE	Steinfurt
+392692	Шумперк	CZ	Šumperk
+572559	Шпремберг	DE	Spremberg
+843999	Шони	US	Shawnee	Оклахома
+388960	Шушинский район	AZ	Shusha District
+489147	Шмалькальден	DE	Schmalkalden
+983657	Шорлайн	US	Shoreline
+41993	Шелехов	RU	Shelekhov
+11293	Швельм	DE	Schwelm
+1017214	Шеридан	US	Sheridan
+1065497	Шейкер-Хайтс	US	Shaker Heights
+608120	Шелбивилл	US	Shelbyville	Индиана
+135421	Шломи		Shlomi
+818765	Шиньянга	TZ	Shinyanga
+729470	Шакопи	US	Shakopee
+16020	Шёнебек	DE	Schönebeck
+504768	Швандорф	DE	Schwandorf
+862105	Шахиншехр	IR	Shahin Shahr
+198190	Шатура	RU	Shatura
+29756	Шахтёрск		Shakhtarsk
+22884	Штутензее	DE	Stutensee
+83292	Шрисхайм	DE	Schriesheim
+69484	Шпиц	CH	Spiez
+2655669	Шааб		Sha'ab
+198349	Шумерля	RU	Shumerlya
+988162	Шомберг	US	Schaumburg
+391626	Шилуте	LT	Šilutė
+765571	Шехреза	IR	Shahreza
+95144	Шатле	BE	Châtelet
+1992901	Шанхассен	US	Chanhassen
+2195037	Шахинбей	TR	Şahinbey district
+325510	Шило		Shilo
+60038	Штурово	SK	Štúrovo
+622891	Шпринге	DE	Springe
+4168823	Шуш	IR	Shush
+61752	Штоках	DE	Stockach
+79681	Шервуд	US	Sherwood	Арканзас
+525409	Штасфурт	DE	Staßfurt
+7395483	Шапа	VN	Sa Pa
+225432	Шлос-Хольте-Штукенброк	DE	Schloß Holte-Stukenbrock
+2029222	Шелби	US	Shelby	Северная Каролина
+390783	Шамкир	AZ	Şəmkir
+388703	Шехиткамиль	TR	Şehitkâmil district
+391361	Шаля	SK	Šaľa
+141980	Шавиниган	CA	Shawinigan
+509676	Швабмюнхен	DE	Schwabmünchen
+11340	Шпрокхёфель	DE	Sprockhövel
+198182	Шарья	RU	Sharya
+707030	Шеппартон	AU	Shepparton
+12058	Шкойдиц	DE	Schkeuditz
+544501	Штадтхаген	DE	Stadthagen
+198311	Шимановск	RU	Shimanovsk
+236685	Шалле	FR	Challex
+23002	Шифферштадт	DE	Schifferstadt
+573514	Штадталлендорф	DE	Stadtallendorf
+653988	Шрирангапатнам	IN	Srirangapatna
+504746	Шробенхаузен	DE	Schrobenhausen
+57953	Шварценберг	DE	Schwarzenberg
+254221	Шладминг	AT	Schladming
+82886	Шрамберг	DE	Schramberg
+504293	Шена	IT	Schenna
+69148	Шлирен	CH	Schlieren
+572864	Шмёльн	DE	Schmölln
+503300	Штадтберген	DE	Stadtbergen
+382061	Шортенс	DE	Schortens
+200567	Штадтлон	DE	Stadtlohn
+522045	Штейн	DE	Stein
+256547	Швангау	DE	Schwangau
+504914	Шлойзинген	DE	Schleusingen
+989471	Шорвью	US	Shoreview
+33418	Шокчанг	VN	Sóc Trăng
+974055	Шерц	US	Schertz
+312357	Шингетти	MR	Chinguetti
+1772763	Шрикалахасти	IN	Srikalahasti
+49655	Шелленберг	LI	Schellenberg
+61734	Шопфхайм	DE	Schopfheim
+983986	Шелтон	US	Shelton	штат Вашингтон
+69774	Штефа	CH	Stäfa
+503893	Шенефельд	DE	Schenefeld
+2601842	Шибли-Умм-аль-Ганам		Shibli-Umm al-Ghanam
+391068	Шаморин	SK	Šamorín
+241358	Шлайден	DE	Schleiden
+569671	Шлюхтерн	DE	Schlüchtern
+516599	Швальмштадт	DE	Schwalmstadt
+1250069	Шикарпур	PK	Shikarpur
+632432	Швальбах	DE	Schwalbach am Taunus
+79568	Шеффилд	US	Sheffield
+2035284	Шантипур	IN	Santipur
+254626	Шилинь	TW	Shilin District
+2639776	Шервуд	US	Sherwood	Орегон
+668631	Шпильберг	AT	Spielberg
+198299	Шенкурск	RU	Shenkursk
+202377	Штайнхайм	DE	Steinheim
+18791	Шияку	AL	Shijak
+61707	Штайнхайм-на-Муре	DE	Steinheim an der Murr
+255012	Шердинг	AT	Schärding
+8856	Штрален	DE	Straelen
+2605676	Шахджадпур	BD	Shahjadpur Upazila
+57941	Шнеберг	DE	Schneeberg
+95380	Шиме	BE	Chimay
+69668	Штеффисбург	CH	Steffisburg
+57955	Штольберг	DE	Stollberg	Саксония
+628304	Шёнинген	DE	Schöningen
+198210	Шахунья	RU	Shakhunya
+198173	Шарыпово	RU	Sharypovo
+116417	Шаторальяуйхей	HU	Sátoraljaújhely
+569643	Шварценбек	DE	Schwarzenbek
+503682	Шёнау-ам-Кёнигсзе	DE	Schönau am Königsee
+605220	Шэронвилл	US	Sharonville
+507592	Швайгерн	DE	Schwaigern
+519688	Шпайхинген	DE	Spaichingen
+145993	Шумиха	RU	Shumikha
+515046	Шютторф	DE	Schüttorf
+26368	Шоттен	DE	Schotten
+1012531	Шапури	BR	Xapuri
+960986	Шугар-Хилл	US	Sugar Hill
+388999	Шерефликочхисар	TR	Şereflikoçhisar
+53904	Шпенге	DE	Spenge
+1969316	Шелбивилл	US	Shelbyville	Теннесси
+668318	Шарошпатак	HU	Sárospatak
+2484025	Шахдол	IN	Shahdol
+145957	Шпола	UA	Shpola
+617806	Шельше	FR	Schœlcher
+604607	Шахтёрское	UA	Shakhtarske
+506738	Шлайц	DE	Schleiz
+503006	Шневердинген	DE	Schneverdingen
+186495	Шклярска-Поремба	PL	Szklarska Poręba
+2915514	Шфаим		Shefayim
+503422	Шварценбах-на-Заале	DE	Schwarzenbach an der Saale
+548367	Шартр-де-Бретань	FR	Chartres-de-Bretagne
+515086	Шельклинген	DE	Schelklingen
+2262385	Шелбивилл	US	Shelbyville	Кентукки
+388797	Шемдинли	TR	Şemdinli
+263974	Штайнау-ан-дер-Штрасе	DE	Steinau an der Straße
+198152	Шагонар	RU	Shagonar
+936839	Шоу-Лоу	US	Show Low
+960557	Шаальвим		Sha'alvim
+281551	Шибгандж	BD	Shibganj Upazila, Nawabganj District	Раджшахи
+260306	Шлирзе	DE	Schliersee
+198306	Шилка	RU	Shilka
+1592000	Ширур	IN	Shirur
+2559909	Шрусбери	US	Shrewsbury
+571191	Шавей-Цион		Shavei Tzion
+141522	Шатоге	CA	Châteauguay
+520932	Шнайттах	DE	Schnaittach
+10881114	Ширван	IR	Shirvan
+552637	Штадтильм	DE	Stadtilm
+2663513	Шибин-эль-Канатир	EG	Shibin el-Qanater
+212570	Швайх	DE	Schweich
+392704	Шураны	SK	Šurany
+8243	Штольпен	DE	Stolpen
+69530	Шен-Бужри	CH	Chêne-Bougeries
+932020	Шерпенхойвель-Зихен	BE	Scherpenheuvel-Zichem
+955662	Шадрон	US	Chadron
+312335	Шпальт	DE	Spalt
+3846983	Шимлеу-Силванией	RO	Șimleu Silvaniei
+691504	Шаргород	UA	Sharhorod
+515958	Шлюссельфельд	DE	Schlüsselfeld
+51427	Шамотулы	PL	Szamotuły
+502392	Шварценбах-ам-Вальд	DE	Schwarzenbach am Wald
+584474	Шварцхайде	DE	Schwarzheide
+520088	Штадтрода	DE	Stadtroda
+552477	Шлиц	DE	Schlitz
+586991	Шторков	DE	Storkow
+570493	Шулинь	TW	Shulin District
+680656	Шюмег	HU	Sümeg
+575659	Шелбивилл	US	Shelbyville	Иллинойс
+730175	Шклов	BY	Shklov
+504872	Шайнфельд	DE	Scheinfeld
+4526629	Шрипур	BD	Sreepur Upazila	Дакка
+967384	Шелби	US	Shelby	Монтана
+1947545	Шухут	TR	Şuhut
+528062	Штауфен-им-Брайсгау	DE	Staufen im Breisgau
+238951	Шеслиц	DE	Scheßlitz
+843043	Шарвар	HU	Sárvár
+64210	Шпрайтенбах	CH	Spreitenbach
+280450	Шайбс	AT	Scheibbs
+988728	Шаритон	US	Chariton
+50889	Шидер-Шваленберг	DE	Schieder-Schwalenberg
+2987563	Шадек	VN	Sa Đéc
+1018273	Шерервилл	US	Schererville
+504297	Штокштадт-на-Майне	DE	Stockstadt am Main
+198332	Шиханы	RU	Shikhany
+622573	Штайнбах	DE	Steinbach
+1025396	Шиваганга	IN	Sivaganga
+3345755	Шерпур	BD	Sherpur Upazila
+986306	Шардон	US	Chardon
+713170	Шини	BE	Chiny
+529745	Шванштеттен	DE	Schwanstetten
+635910	Штауфенберг	DE	Staufenberg
+1187424	Шамокин	US	Shamokin
+388662	Шебинкарахисар	TR	Şebinkarahisar
+178365	Штегаурах	DE	Stegaurach
+392429	Штернберк	CZ	Šternberk
+390946	Шаги	SK	Šahy
+640368	Штум	PL	Sztum
+427292	Штадтштайнах	DE	Stadtsteinach
+647388	Широиши	JP	Shiroishi-ku
+1013670	Шоно	US	Shawano
+4523194	Шерпур-Садар	BD	Sherpur Sadar Upazila
+502971	Шиллингсфюрст	DE	Schillingsfürst
+388544	Шаркёй	TR	Şarköy
+527783	Штюлинген	DE	Stühlingen
+926336	Шахба	SY	Shahba
+1019377	Шахтинск		Shakhtinsk
+388598	Шаркышла	TR	Şarkışla
+541628	Шарбойц	DE	Scharbeutz
+862551	Шахиндеж	IR	Shahin Dezh
+565624	Штрасбург	DE	Strasburg
+606485	Шенгини	AL	Shëngjin
+778162	Шадеган	IR	Shadegan
+187032	Шацк	RU	Shatsk
+1184891	Шарон	US	Sharon
+83039	Шильтах	DE	Schiltach
+2298823	Шелби	US	Shelby Charter Township	Мичиган
+551984	Штайнбах-Халленберг	DE	Steinbach-Hallenberg
+586895	Шерборн	GB	Sherborne
+505099	Штайнвизен	DE	Steinwiesen
+640402	Швентиненталь	DE	Schwentinental
+157266	Штернберг	DE	Sternberg
+142069	Шамбли	CA	Chambly
+1822938	Шенгавит	AM	Shengavit District
+392505	Штрпце		Štrpce	Косово и Метохия
+8792	Штрела	DE	Strehla
+49797	Шёнвальд	DE	Schönwald
+506887	Шнайттенбах	DE	Schnaittenbach
+95318	Шьевр	BE	Chièvres
+628667	Шпангенберг	DE	Spangenberg
+391011	Шальчининкай	LT	Šalčininkai
+61731	Шёнау-им-Шварцвальд	DE	Schönau im Schwarzwald
+603733	Шрунс	AT	Schruns
+1590850	Шелдон	US	Sheldon
+2890648	Шореш		Shoresh
+390969	Шакяй	LT	Šakiai
+1659154	Шахрихан	UZ	Shahrixon
+566553	Шварценфельд	DE	Schwarzenfeld
+145802	Шу	KZ	Shu
+50986	Штавенхаген	DE	Stavenhagen
+490201	Ширлинг	DE	Schierling
+209977	Штефэнешти	RO	Ștefănești
+4523610	Шибпур	BD	Shibpur Upazila
+3346102	Шибчар	BD	Shibchar Upazila	Мадарипур
+57939	Шлеттау	DE	Schlettau
+974977	Шидловец	PL	Szydłowiec
+506082	Шопфлох	DE	Schopfloch
+611919	Шаннон	IE	Shannon
+770599	Шорхэм-бай-Си	GB	Shoreham-by-Sea
+625651	Шёмберг	DE	Schömberg
+390578	Ширан	TR	Şiran
+219601	Шумск	UA	Shumsk
+994737	Штимле		Shtime	Косовский округ
+728438	Шиклош	HU	Siklós
+66697	Штайнхаузен	CH	Steinhausen
+667057	Штрасхоф-ан-дер-Нордбан	AT	Strasshof an der Nordbahn
+2143176	Шушенское	RU	Shushenskoe
+1435893	Шорвуд	US	Shorewood
+2159862	Шехре-Бабек	IR	Shahr-e Babak
+391033	Шамац	BA	Šamac
+765501	Шебестер	IR	Shabestar
+593314	Шарбогард	HU	Sárbogárd
+502580	Шауэнштайн	DE	Schauenstein
+83135	Шроцберг	DE	Schrozberg
+4526622	Шринагар	BD	Sreenagar Upazila	Муншигандж
+1365138	Шонтэй	VN	Sơn Tây
+967215	Шото	US	Choteau
+685128	Штайнц	AT	Stainz
+423371	Штей	RO	Ștei
+2374447	Шалкар	KZ	Shalkar
+4526616	Шрибарди	BD	Sreebardi Upazila
+262655	Шёппенштедт	DE	Schöppenstedt
+1517737	Шошоне	US	Shoshone
+1047741	Шардара	KZ	Shardara
+387971	Шабран	AZ	Shabran
+502939	Штадтпроцельтен	DE	Stadtprozelten
+1155273	Шёва	JP	Shōwa-ku
+165066	Шпротава	PL	Szprotawa
+635143	Шомон-сюр-Луар	FR	Chaumont-sur-Loire
+4521363	Шахрак-э-Шедра	IR	Sadra
+198197	Шахтёрск	RU	Shakhtyorsk
+4520508	Шариатпур-Садар	BD	Shariatpur Sadar Upazila
+391764	Ширвинтос	LT	Širvintos
+371321	Шлапанице	CZ	Šlapanice
+855086	Шайосентпетер	HU	Sajószentpéter
+188247	Шаркад	HU	Sarkad
+4579677	Шах-Файсал	PK	Shah Faisal Town
+661484	Шремс	AT	Schrems
+259019	Штрасвальхен	AT	Straßwalchen
+696374	Шёнберг	DE	Schönberg
+392624	Штети	CZ	Štětí
+2575938	Шупиян	IN	Shopian
+3347262	Шивалая	BD	Shivalaya Upazila
+1003196	Ширнесс	GB	Sheerness
+25024	Шевченково	UA	Shevchenkove	Одесская область
+388603	Шавшат	TR	Şavşat
+3050819	Шахдадкот	PK	Shahdadkot
+665968	Шуи	BR	Chuí
+666695	Штайерберг	DE	Steyerberg
+2428932	Шеди-Хиллс	US	Shady Hills
+162411	Шарур	AZ	Sharur
+999598	Шубин	PL	Szubin
+854987	Шольтвадкерт	HU	Soltvadkert
+2375942	Шугармилл-Вудс	US	Sugarmill Woods
+388842	Шенкая	TR	Şenkaya
+2575075	Шоут	IR	Showt
+81749	Ширгисвальде-Киршау	DE	Schirgiswalde-Kirschau
+855073	Шольт	HU	Solt
+8240	Штадт-Велен	DE	Stadt Wehlen
+72731	Шпарнек	DE	Sparneck
+2006486	Шипрок	US	Shiprock
+569640	Шалу	TW	Shalu District
+172902	Ширван	TR	Şirvan
+31655	Ширндинг	DE	Schirnding
+1026053	Шехре-Джадиде-Хештгерд	IR	Mehestan
+2036966	Шивпури	IN	Shivpuri
+888678	Шазенд	IR	Shazand
+392166	Шлукнов	CZ	Šluknov
+605343	Шаара	MT	Xagħra
+141918	Шибугамо	CA	Chibougamau
+631444	Шафтесбери	GB	Shaftesbury
+388528	Шаркикараагач	TR	Şarkikaraağaç
+731020	Шашэмэнне	ET	Shashamane
+142017	Шарлемань	CA	Charlemagne
+1236661	Шептон-Маллет	GB	Shepton Mallet
+1524502	Ширбин	EG	Sherbin
+754443	Шеверли	US	Cheverly
+3476253	Шервуд-Парк	CA	Sherwood Park
+4519132	Шабкадар	PK	Shabqadar
+275895	Шомкута-Маре	RO	Șomcuta Mare
+675709	Швертберг	AT	Schwertberg
+2318103	Ширли	US	Shirley
+239496	Шерингем	GB	Sheringham
+4523710	Шиели	KZ	Shieli
+2094501	Шексна	RU	Sheksna
+692598	Штадль-Паура	AT	Stadl-Paura
+1545679	Шеппертон	GB	Shepperton
+891639	Шурчи	UZ	Shurchi
+2087676	Шри-Муктсар-Сахиб	IN	Sri Muktsar Sahib
+588146	Шанклин	GB	Shanklin
+1982983	Штефан-Водэ	MD	Ștefan Vodă
+569703	Шэньган	TW	Shengang District	Тайчжун
+2421271	Шейбан	IR	Sheybani
+722941	Шафиркан	UZ	Shafirkan
+754732	Шейди Сайд	US	Shady Side
+3667188	Шербур	FR	Cherbourg
+611556	Шерабад	UZ	Shirabad
+170663	Шакаве	BW	Shakawe
+1019556	Шёбу	SE	Sjöbo
+388673	Шефаатли	TR	Şefaatli
+718372	Шуйшан	TW	Shueishang Township
+2345424	Ширброк	GB	Shirebrook
+1018289	Шелберн	US	Shelburne
+2450654	Шуманай	UZ	Shumanay
+708672	Шаньхуа	TW	Shanhua District
+3472467	Шорт-Хилс	US	Short Hills
+374060	Шамалган	KZ	Shamalgan
+1421532	Шипли	GB	Shipley
+2507706	Шаартуз	TJ	Shaartuz
+97291341	Шакра	SA	Shaqra
+1047824	Шемонаиха	KZ	Shemonaikha
+1136023	Шаруна	EG	Sharuna
+2659505	Шарковщина	BY	Šarkaŭščyna
+660888	Шуахевский муниципалитет	GE	Shuakhevi Municipality
+2231235	Шаклава	IQ	Shaqlawa
+715860	Шэтоу	TW	Shetou Township
+3403059	Шелек	KZ	Shelek
+2566965	Шинфилд	GB	Shinfield
+2638372	Шопоков	KG	Şopokov
+2269015	Шрисайлам	IN	Srisailam
+707988	Шоуфэн	TW	Shoufeng Township
+2174929	Шефорд	GB	Shefford
+692297	Шамплейн	US	Champlain
+2449792	Шепшед	GB	Shepshed
+2575415	Шилдон	GB	Shildon
+13783642	Шэньму	CN	Shenmu Town
+142206	Шандле	CA	Chandler
+924537	Шерегеш	RU	Sheregesh
+714614	Шэньган	TW	Shenkang Township	уезд Чжанхуа
+11129815	Шуйчжай	CN	Shuizhai
+2637676	Шандиз	IR	Shandiz
+276154	Штефанешты	RO	Ștefănești
+919853	Шефт	IR	Shaft
+906612	Шелковская	RU	Shelkovskaya
+2421115	Шаль	IR	Shal
+2037942	Шаховская	RU	Shakhovskaya, Moscow Oblast
+5600888	Шубрахит	EG	Shubra Khit
+2617052	Шехр-э-Пир	IR	Shahr-e Pir
+4115618	Шайдон	TJ	Shaydon
+1188217	Шуругви	ZW	Shurugwi
+2569297	Шифнал	GB	Shifnal
+1002607	Шевченково	UA	Shevchenkove	Харьковская область
+2717915	Шикохабад	IN	Shikohabad
+500208	Ширин	UZ	Shirin
+2993511	Ширяево	UA	Shyriaieve
+13638193	Шабат	TM	Şabat
+2236290	Шипуново	RU	Shipunovo, Shipunovsky Selsoviet, Shipunovsky District, Altai Krai
+888936	Шелемзар	IR	Shalamzar
+4519795	Шаля	RU	Shalya
+1026064	Шехмирзад	IR	Shahmirzad
+3348278	Шахбаг	BD	Shahbag
+2638835	Шацк	UA	Shatsk
+2588702	Шанкилл	IE	Shankill
+2007469	Ширгах	IR	Shirgah
+593890	Шуберинесс	GB	Shoeburyness
+1147452	Шилово	RU	Shilovo
+12375138	Шиен	NO	Skien
+2614259	Шешде	IR	Sheshdeh
+3792892	Шаран	RU	Sharan
+708650	Шуйли	TW	Shueili Township
+863204	Шебанкаре	IR	Shabankareh
+56042	Шуанси	TW	Shuangxi District
+1001092	Широкое	UA	Shyroke
+4527128	Шубаркудук	KZ	Shubarqudyq
+498118	Шехдад	IR	Shahdad
+3597098	Шамилькала	RU	Shamilkala
+304613	Шумилино	BY	Šumilina
+950717	Шпухиль	MX	Xpujil
+390911	Шаца	SK	Šaca
+761259	Шерберн-ин-Элмет	GB	Sherburn in Elmet
+1770672	Ши	NO	Ski
+4520899	Шатки	RU	Shatki
+712929	Шуйлинь	TW	Shueilin Township
+6408022	Шарора	TJ	Sharora	Районы республиканского подчинения
+1002744	Шипицыно	RU	Shipitsyno
+2355142	Шоттон	GB	Shotton
+122584	Шедвелл	GB	Shadwell
+4525984	Шолаккорган	KZ	Sholaqqorghan
+4183214	Шейх-Мансуровский район	RU	Sheikh-Mansurovskiy district
+4519962	Шамхал	RU	Shamkhal
+2511213	Шаркан	RU	Sharkan
+7462245	Шахристан	TJ	Shahristan
+2120815	Шабо	UA	Shabo
+569714	Шиган	TW	Shigang District
+4520403	Шаранга	RU	Sharanga
+4520486	Шаргунь	UZ	Shargʻun
+14920788	Шелимбер	RO	Șelimbăr
+707749	Шаньлинь	TW	Shanlin District
+1973743	Шкло	UA	Shklo
+3653114	Шаумяни	GE	Shaumiani
+2236301	Шира	RU	Shira
+1627105	Шерловая Гора	RU	Sherlovaya Gora
+4526036	Шолоховский	RU	Sholokhovsky
+1009915	Шотс	GB	Shotts
+2523597	Шевингтон	GB	Shevington
+2352917	Шахпурабад	IR	Shahpurabad
+4524022	Шиморское	RU	Shimorskoye
+55607500	Шокоян	TD	Chokoyan
+13626399	Шатлык	TM	Şatlyk
+2328462	Шенли-Черч-Энд	GB	Shenley Church End
+4527391	Шуйдин	CN	Shuiding
+4523612	Шибчар	BD	Shibchar	Дакка
+4520960	Шатрово	RU	Shatrovo
+1400477	Шудаяг	RU	Shudayag
+4519638	Шалакуша	RU	Shalakusha
+4859980	Шелберн	CA	Shelburne
+1072767	Шамонг	US	Shamong Township
+4522808	Шемышейка	RU	Shemysheyka
+10867409	Шанпа	CN	Shangpa Town
+3811195	Шортанды	KZ	Shortandy
+3961069	Шимла	IN	Simla	Западная Бенгалия
+4520607	Шарлык	RU	Sharlyk
+708701	Шаньшан	TW	Shanshang District
+2233493	Шербакуль	RU	Sherbakul
+4522900	Шентала	RU	Shentala
+16432023	Шубарсу	KZ	Shubarsu
+13640153	Шалинское	RU	Shalinskoe
+16719194	Шалушка	RU	Shalushka
+4025736	Шумский	RU	Shumsky
+2377051	Шейх-эль-Хадид	SY	Xîyê
+4025706	Шестаково	RU	Shestakovo
+311862	Шалатин	EG	Shalateen
+2694932	Шенстоун	GB	Shenstone
+285377	Шахан	KZ	Shakhan
+25605827	Шарора	TJ	Sharora Jamoat
+19799993	Шобнол	GB	Shobnall
+7495481	Шервуд	GB	Sherwood
+4522802	Шемордан	RU	Shemordan
+4523674	Шидерты	KZ	Shiderty
+715296	Ширия	RO	Șiria
+2858109	Шкуринская	RU	Shkurinskaya
+1099126	Шукра	YE	Shuqrah
+4524476	Широчанка	RU	Shirochanka
+7504924	Шольгара	AF	Shulgareh
+10911897	Шуанташань	CN	Shuangtashan Town
+4519632	Шалажи	RU	Shalazhi
+6168428	Шкан	MX	X-Can
+4519959	Шамхал-Термен	RU	Shamkhal-Termen
+4520998	Шатурторф	RU	Shaturtorf
+12238451	Шаами-Юрт	RU	Shaami-Yurt
+16020212	Шиловское городское поселение	RU	Shilovskoye urban settlement
+4521367	Шахринав	TJ	Shahrinav
+4519603	Шакша	RU	Shaksha, Ufa
+12569873	Шарын	KZ	Sharyn
+4528205	Шыгырдан	RU	Shygyrdan
+97238373	Шараф	TJ	Sharaf
+4522992	Шепсинское сельское поселение	RU	Shepsinskoe
+20658710	Шебалинское сельское поселение	RU	Shebalinskoye rural settlement
+16721211	Шунгенское сельское поселение	RU	Shungen rural settlement
+4522666	Шелковская волость	RU	Shelkovskaya volost'

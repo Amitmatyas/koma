@@ -1,0 +1,120 @@
+585	אוסלו	NO	Oslo		כריסטיאניה
+1348	קולקטה	IN	Kolkata		כלכותה
+35178	כווית סיטי	KW	Kuwait City
+79990	כרייסטצ'רץ'	NZ	Christchurch
+79990	כרייסטצ'רץ'	NZ	Christchurch		כריסטצרץ
+205047	כורדיסטן העיראקית	IQ	Kurdistan Region of Iraq
+749	חרונינגן	NL	Groningen		כרונינגן
+172415	כותאיסי	GE	Kutaisi
+36529	כרג'	IR	Karaj
+199909	כרבלא	IQ	Karbala
+199909	כרבלא	IQ	Karbala		כרבלה
+199909	כרבלא	IQ	Karbala		כרבאלא
+185458	כוויתה	PK	Quetta
+185458	כוויתה	PK	Quetta		כוותה
+180078	כרמאנשאה	IR	Kermanshah
+152436	כפר סבא		Kfar Saba
+171714	כרמאן	IR	Kerman
+69007	כור	CH	Chur
+186234	כופה	IQ	Kufa
+152418	כרמיאל		Karmiel
+160483	כיוס	GR	Chios
+240475	כאשאן	IR	Kashan
+93323	כשאנוב	PL	Chrzanów
+152659	כפר קאסם		Kafr Qasim
+200133	כלקיס	GR	Chalcis
+2640074	כפר יונה		Kfar Yona
+686813	כסלא	SD	Kassala
+126415	כובאני	SY	Aïn al-Arab
+720403	כאשמר	IR	Kashmar
+2633158	כפר כנא		Kafr Kanna
+537853	כרמל	US	Carmel	אינדיאנה
+1721086	כפר קרע		Kafr Qara
+328176	כפר א-שייח'	EG	Kafr el-Sheikh
+2652222	כסייפה		Kuseife
+2915534	כפר מנדא		Kafr Manda
+1018884	כאבול		Kabul
+328975	כובולתי	GE	Kobuleti
+721060	כאזרון	IR	Kazerun7kj
+1195983	כוהאת	PK	Kohat
+985559	כלוביס	US	Clovis
+492778	כיפה	MR	Kiffa
+2632879	כפר יאסיף		Kafr Yasif
+31572	כרכ	JO	Al-Karak
+2918647	כפר עקב		Kafr 'Aqab اسرائيل
+1186956	כפר תבור		Kfar Tavor
+2570492	כפר חב״ד		Kfar Chabad
+126470821	כוכב יאיר צור יגאל		Kokhav Ya'ir-Tzur Yig'al
+335769	כפר א-דוואר	EG	Kafr el-Dawwar
+625458	כרמל ליד הים	US	Carmel-by-the-Sea
+2389508	כפר שמריהו		Kfar Shmaryahu
+2576600	כפר כמא		Kfar Kama
+2915542	כפר ורדים		Kfar Vradim
+69235	כאם	CH	Cham
+325882	כוכב יעקב		Kokhav Ya'akov
+2903619	כפר ת'ולת'		Kafr Thulth
+925424	כרייסטצ'רץ'	GB	Christchurch
+2915658	כפר ברא		Kafr Bara
+2890184	כסרא-סמיע		Kisra-Sumei
+2604424	כאוכב אבו אל-היג׳א		Kaukab Abu al-Hija
+1629873	כפר אדומים		Kfar Adumim
+2915770	כעביה-טבאש-חג'אג'רה		Ka'abiyye-Tabbash-Hajajre
+6424266	כובאר		Kobar
+2291811	כפר עציון		Kfar Etzion
+667103	כפר מצר		Kafr Misr
+2430914	כמאלשהר	IR	Kamalshahr
+2777753	כפר האורנים		Kfar HaOranim
+325919	כפר תפוח		Kfar Tapuach
+2204078	כלבאא	AE	Kalba
+2916541	כוכב השחר		Kokhav HaShahar
+2896936	כפר קדום		Kafr Qaddum
+2898490	כפר ראעי		Kafr Rai
+720059	כוהדשת	IR	Kuhdasht
+1376400	כריסטיאנסבורג, וירג'יניה	US	Christiansburg
+2495402	כפר ויתקין		Kfar Vitkin
+12060929	כפר א-דיכ		Kafr ad-Dik
+4702652	כאברי		Al-Kabri
+370034	כרמי צור		Karmei Tzur
+6346188	כפר מאלכ		Kafr Malik
+12060997	כיפל חארת'		Kifl Haris
+15232245	כפר עבוש		Kafr Abbush
+3799117	כפר ג'מאל		Kafr Jammal
+222420	כומבולצ'ה	ET	Kombolcha
+2920307	כפר הס		Kfar Hess
+1308175	כפר ורבורג		Kfar Warburg
+6346216	כפר סור		Kafr Sur
+6346169	כפר עין		Kafr Ein
+2918959	כפר דאן		Kafr Dan
+2339223	כברי		Kabri
+2904390	כפר בירעם		Kafr Bir'im
+2392212	כפר מנחם		Kfar Menahem
+6346227	כפר א-לבד		Kafr al-Labad
+2890455	כמאנה		Kamanneh
+2920122	כפר סירקין		Kfar Sirkin
+2919879	כרמי יוסף		Karmei Yosef
+2890199	כפר הנגיד		Kfar HaNagid
+1013504	כרמל	US	Carmel	ניו יורק
+2889616	כפר יהושע		Kfar Yehoshua
+2890846	כפר יחזקאל		Kfar Yehezkel
+574889	כרמי	US	Carmi
+2915737	כפר נטר		Kfar Netter
+6346196	כפר ניעמה		Kafr Ni'ma
+2778044	כפר ביל"ו		Kfar Bilu
+2919897	כפר הרא״ה		Kfar Haroeh
+2889604	כמון		Kamon
+2777722	כוכב מיכאל		Kokhav Michael
+1982665	כאסיתא	MA	Kassita
+430661	כוטייבור	CZ	Chotěboř
+720643	כורדכוי	IR	Kordkuy
+2889590	כפר פינס		Kfar Pines
+189392	כרנך	EG	Karnak
+1987828	כארלי	GE	Kareli
+1778824	כוי סנג'ק	IQ	Koy Sanjaq
+2007855	כריסופולי	GR	Chrysoupoli
+2586558	כותלי	PK	Kotli
+3303674	כתר	US	Kaser
+2626972	כלאת נאדרי	IR	Kalat
+4165658	כפר צקר	EG	Kafr Saqr
+5607284	כפר שכר	EG	Tesfa - Kafr Shokr
+632020	כלאן	IE	Clane
+12235661	כפר אל-מאע	JO	Kafr Al-Maa

@@ -1,0 +1,109 @@
+1218	ירושלים		Jerusalem		עיר הקודש
+3805	עמאן	JO	Amman
+47492	עזה		Gaza City
+126084	עכו		Acre
+93338	גזיאנטפ	TR	Gaziantep		ענתאב
+5687	יריחו		Jericho		עיר התמרים
+131694	עדן	YE	Aden
+179351	הסיטי של וסטמינסטר	GB	City of Westminster		עיריית וסטמינסטר
+45942	ענאבה	DZ	Annaba
+187284	ע'רדקה	EG	Hurghada
+180522	עקבה	JO	Aqaba
+173731	ע'זני	AF	Ghazni
+152462	עפולה		Afula
+167109	אגר	HU	Eger		ערלוי
+152473	ערד		Arad
+168648	שופרון	HU	Sopron		עדענבורג
+168648	שופרון	HU	Sopron		עדינבורג
+168648	שופרון	HU	Sopron		עדנבורג
+3868	עמק קופיאפו	CL	Copiapó
+530171	עג'מאן	AE	Ajman
+366010	עמארה	IQ	Amarah
+3303148	עבסאן אל-כבירה		Abasan al-Kabira
+205681	עכסן	BR	Cascavel
+2568887	עראבה		Arraba	מחוז הצפון
+757398	עתלית		Atlit
+2915935	ערערה		Ar'ara
+1026821	עיר הכרמל		Carmel City
+1141858	עג'לון	JO	Ajloun
+867102	ע'ריאן	LY	Gharyan
+626199	ערער	SA	Arar
+2463999	עראבה		Arraba	נפת ג'נין
+2061100	ענאתא		'Anata
+1968636	עומר		Omer
+2915541	עַרְעַרַה בַּנֶּגֶב		Ar'arat an-Naqab
+842854	עלי סביח	DJ	Ali Sabieh
+1261045	ע'ג'ר		Ghajar
+377111	עיילבון		Eilabun
+27138	עניזה	SA	Unaizah
+2890836	עספיא		Isfiya
+4703304	עובידייה		al-Ubeidiya
+2701952	ענבתא		Anabta
+730195	עין מאהל		Ein Mahil
+345921	עדה	US	Ada
+337539	עשרה ברמדאן	EG	10th of Ramadan City
+2918963	עזון		Azzoun
+2915756	עילוט		Ilut
+277674	עזאז	SY	Azaz
+2905293	עוורתא		Awarta
+1956376	עלי		Eli
+2777705	עלי זהב		Alei Zahav
+246431	עתיל		Attil
+2915143	עמנואל		Immanuel
+4540438	עקאבה		'Aqqaba
+225376	עברי	OM	Ibri
+2095241	עוזייר		Uzeir
+2597135	עפרה		Ofra
+380096	עדווה	ET	Adwa
+60977	ענג'ר	LB	Anjar
+2859313	עארה		'Ara
+4540421	עג'ור		'Ajjur
+2916873	עין נקובא		Ein Naqquba
+2777543	עץ אפרים		Etz Efraim
+2917274	עין קנייא		Ein Qiniyye
+172597	עמראן	YE	ʿAmrān
+2896973	עסירה אל-קבלייה		Asira al-Qibliya
+1017673	עיסא	BH	Isa Town
+2918965	עין ע'זאל		Ayn Ghazal
+2821768	עאבוד		Aboud
+983750	עמק גן עדן	US	Paradise Valley
+1283521	עדן, קרוליינה הצפונית	US	Eden
+4699844	עג'ה		Ajjah
+335565	עיר הכוכבים	RU	Zvyozdny Gorodok
+2845667	עלמון		Almon
+4670714	עבוין		Abwein
+2920028	עין ראפה		Ein Rafa
+2627229	עזריקם		Azrikam
+2777159	ערב אל עראמשה		Arab al-Aramshe
+2351767	עאלי	BH	A'ali
+4702414	ע'אבסייה		Al-Ghabisiyya
+2159819	עליאבאד כתול	IR	Aliabad-e Katul
+1011116	עמק פורטולה	US	Portola Valley
+2920301	עין שריד		Ein Sarid
+2776320	עדי		Adi
+2449546	ערוגות		Arugot
+2920293	עין ורד		Ein Vered
+460736	עמידייה	IQ	Amedi
+2843398	עמינדב		Aminadav
+2916646	עין דור		Ein Dor
+2890894	עין הבשור		Ein HaBesor
+2889568	עתניאל		Otniel
+2920046	עשרת		Aseret
+5557756	ע'ויר אבו שושה		Ghuwayr Abu Shusha
+2889725	עזריה		Azaria
+2889931	עין אילה		Ein Ayala
+2777566	עין יעקב		Ein Ya'akov
+2920178	עולש		Olesh
+2889564	עצמון-שגב		Atzmon
+2888729	עין המפרץ		Ein HaMifratz
+12222260	עארורה		'Arura
+55344636	עיראק בורין		Iraq Burin
+481427	עמודה	SY	Amoudah
+1276081	עתק	YE	Ataq
+705884	ערתה	DJ	Arta
+2449386	עיר סן פדרו	MX	San Pedro
+643944	עסלויה	IR	Asaluyeh
+26338	עאליי	LB	Aley
+27125371	עיידון	JO	Aydoun
+1022731	עמק דרייטון	CA	Drayton Valley
+2452067	עמק הואנדן	GB	Hughenden Valley

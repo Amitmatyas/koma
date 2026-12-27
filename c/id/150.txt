@@ -1,0 +1,233 @@
+406	TR	איסטנבול	Istanbul	إسطنبول	Стамбул
+82070	LB	צוֹר	Tyre	صور	Сур
+42134	KR	איוואנג	Uiwang	يوانغ	Ыйван
+346006	RS	אדה	Ada	أدا	Ада
+15178902	SY	א-שדאדי	Al-Shaddadeh	الشدادي	Эш-Шаддада
+2915990	AU	אולטימו	Ultimo
+803990		בית סאחור	Beit Sahour	بيت ساحور	Бейт-Сахур
+1686	PH	בוטואן	Butuan	بوتوان	Бутуан
+807830	US	ברברטון	Barberton	باربرتون	Барбертон
+80022	US	בת'אל	Bethel	بيثل	Бетел
+231318	MY	ג'והור באהרו	Johor Bahru	جوهر بهرو	Джохор-Бару
+79766	US	ג'ספר	Jasper	جاسبر	Джаспер
+216982	GR	גרבנה	Grevena	غريفينا	Гревена
+721046	IR	גונאבד	Gonabad	غناباد	Гонабад
+688534	AT	גונסקירכן	Gunskirchen		Гунскирхен
+534166	CI	גראן-ברבי	Grand-Béréby		Гран-Береби
+186006	CN	דינגשי	Dingxi	ديغنشي	Динси
+2966	DE	היידלברג	Heidelberg	هيدلبرغ	Гейдельберг
+522390	DE	הוהנמולזן	Hohenmölsen	هوهنمولزن	Хоэнмёльзен
+178582	AT	ולס	Wels	فيلز	Вельс
+287382	US	וסטפילד	Westfield	وستفيلد	Уэстфилд
+1248150	GB	וולסנד	Wallsend		Уолсенд
+1819030	US	ויליסטון	Williston	ويليستون	Уиллистон
+379030	HU	זאלאסנטגרוט	Zalaszentgrót		Заласентгрот
+426646	OM	ח'סב	Khasab	ولاية خصب	Эль-Хасаб
+645014	HU	טורקווה	Túrkeve		Туркеве
+1997462	MX	טיקול	Ticul	تيكول	Тикуль
+16898198	RO	טורדה	Turda
+7861654	US	טיירון	Tyrone Township	بلدة تيرون	Тайрон
+151958	CN	יו'ה-יאנג	Yueyang	يوييانغ	Юэян
+1009558	UA	יקימיבקה	Yakymivka		Акимовка
+8046742	AU	יאגונה	Yagoona
+8854	PH	לאס פיניאס	Las Piñas	لاس بيناس	Лас-Пиньяс
+985238	PL	לובליניק	Lubliniec	لوبلينيتس	Люблинец
+541590	GB	לי-און-סי	Leigh-on-Sea	لي أون سي	Ли-он-Си
+48278	CO	מדיין	Medellín	ميديلين	Медельин
+7062	DE	מונסהיים אם ריין	Monheim am Rhein	مونهايم أم راين	Монхайм-на-Рейне
+2917270		מצליח	Matzliah
+149654	GB	מזרח פינצ'לי	East Finchley		Ист-Финчли
+101690262	ET	מיי כאדרה	May Cadera	ماي كادرا
+26518	SE	סדרחלייה	Södertälje	سودرتاليا	Сёдертелье
+192918	LY	סברתה	Sabratha	صبراتة	Сабрата
+2321558	US	ספרינג היל	Spring Hill	سبرينغ هيل	Спринг-Хилл
+575126	US	סנטרליה	Centralia	سينتراليا	Сентрейлия
+614294	BY	סלאבהראד	Slawharad		Славгород
+7617942	GB	סטוקברידג'	Stockbridge		Стокбридж
+757398		עתלית	Atlit	عتليت، حيفا	Атлит
+172438	GB	פיטרבורו	Peterborough	بيتربرة	Питерборо
+237206	UA	פאבלוהראד	Pavlohrad	بافلوجراد	Павлоград
+82838	DE	פרוידנשטאדט	Freudenstadt	فرويدنشتات	Фройденштадт
+934294	US	פריס	Paris	باريس	Парис
+405654	BG	פירדופ	Pirdop		Пирдоп
+241814	US	קינגספורט	Kingsport	كينغسبورت	Кингспорт
+7265686		קבלאן	Qabalan	قبلان
+755862	US	קמברידג'	Cambridge	كامبريدج	Кеймбридж
+996502	GB	קליידבנק	Clydebank	كلايدبانك	Клайдбанк
+498582	DE	קרל גוצקוב	Gützkow	غوتسكو	Гюцков
+153494	DE	רוטנבורג על הטאובר	Rothenburg ob der Tauber	روتنبورغ أب دير تاوبر	Ротенбург-об-дер-Таубер
+628118	DE	רידסהיים על הריין	Rüdesheim am Rhein	روديشيم أم راين	Рюдесхайм-на-Рейне
+81046	BE	שרלרואה	Charleroi	شارلوروا	Шарлеруа
+548502	RO		Anina		Анина
+705686	AU		Albany Creek
+14558614	KZ		Aqzhar		Акжар
+14127766	CN		Azadbagh Town
+12225942	YE		Al-Manar	عزلة المنار
+19735446	IN		Achintya Nagar
+16022	DE		Barsinghausen	بارزينغهاوزن	Барзингхаузен
+265110	DE		Buchloe	بوشلو	Бухлоэ
+854934	PK		Bhawana	بهاونا	Бхавана
+1014934	GB		Burgess Hill	بورغس هيل	Бёрджесс-Хилл
+13058966	BD		Bijoynagar Upazila
+8003990	US		Bremen Township
+1973910	RU		Batyrevo	باتيريفو، كوفاسيجا	Батырево
+2162582	GB		Beeston
+782998	CI		Bécédi Brignan
+8253334	MX		Buctzotz		Букцоц
+97291158	SA		Baljurashi	بلجرشي	Бальджурши
+4863126	BR		Barra Funda District
+4992150	AZ		Bərgüşad
+4967574	AU		Brighton
+4897942	US		Bethel Township
+13773718	CN		Baimianxia Town
+10892438	CN		Badaogou Town, Shangyi
+1805206	BR		Cametá	كاميتا	Камета
+5105558	PK		Chowk Azam
+3412886	IN		Chilamathur
+1920150	US		Canyon Rim
+3425942	IN		Chinna Chintakunta
+96977558	TW		Chengde Village
+2355094	US		Donaldsonville	دونالدسونفيل	Доналдсонвилл
+2220438	US		Deschutes River Woods	دوستشتيس ريفر وودز
+1093270	RO		Diosig
+10932630	CN		Duowen Town
+10870422	CN		Dongfang
+10935190	CN		Dayu Town
+10937238	CN		Daji Town
+60626070	IN		Debipur Gurguria
+22893206	BD		Elenga
+5338774	IN		Edlapalle
+1525398	IN		Farooqnagar		Фарукнагар
+2862998	US		Freeland	فريلاند
+5491350	US		Franklin Center
+2108566	GB		Featherstone
+20408470	MA		Fezouane	فزوان
+32138134	TW		Fuxing Village
+55702	PH		Guagua		Гуагуа
+79254	US		Greensboro	غرينسبورو	Гринсборо
+23986070	ES		Gandia
+1886102	US		Genesee	غينيسي
+5519254	NE		Galmi
+1203862	JP		Higashiyama-ku	هيغاشياما-كو	Хигасияма
+665238	FR		Houplines		Уплин
+1206422	JP		Hiranai	هيراناي	Хиранай
+1210518	JP		Hombetsu	هونبيتسو	Хомбецу
+608406	GB		Harrow on the Hill		Харроу-он Хилл
+11121558	CN		Hengli Town
+96972694	TW		Huifeng Village
+840598	JP		Itako	إتاكو	Итако
+2394006	AZ		Jabrayil	جبرائيل	Джебраил
+1714838	IN		Jasdan		Джасдан
+1004438	TR		Kaş	قاش	Каш
+502934	DE		Klingenberg am Main	كلينغنبرغ آم ماين	Клингенберг-на-Майне
+1347734	JP		Kahoku	كاهوكو	Кахоку
+446870	DE		Kalk		Кёльн-Кальк
+1206934	JP		Kōhoku-machi	كوهوكو	Кохоку
+21445270	RW		Kabarondo
+79482006	IN		Kashimnagar
+4207254	RU		Kadi-Yurt		Кади-Юрт
+15691670	IN		Kunuthuru
+157590	RU		Likino-Dulyovo	ليكينو-دوليوفو	Ликино-Дулёво
+24012694	ES		Las Rozas de Madrid
+3906454	RU		Ligovka-Yamskaya Municipal Okrug		Лиговка-Ямская
+20239766	MX		La Lira
+11173014	CN		Lushi Town
+11175062	CN		Luwo Town
+12033686	CZ		Litomyšl-Město
+390806	JP		Musashimurayama	موساشيموراياما	Мусасимураяма
+185238	JP		Miyoshi	ميوشي	Миёси
+11175830	CN		Mazhang Town
+11115414	CN		Meilong Town
+4284566	RU		Matveev Kurgan		Матвеев-Курган
+1077654	RO		Mihail Kogălniceanu	ميهايل كوغالنيتشيانو
+12243606	MA		Metrane	مطران
+97316502	SA		Mahd adh Dhahab	مهد الذهب
+11175574	CN		Mawan Town
+6813846	AU		Melville
+13005462	IN		Maddurupadu
+1018262	US		North Ridgeville	نورث ريدجفيل	Норт-Риджвилл
+1000086	CZ		Nový Bor		Нови-Бор
+525718	US		North Laurel	نورث لوريل
+2483862	IN		Namchi		Намчи
+1782934	US		Norwood Township
+6986390	IN		Nedunuru
+4414870	RU		Novokayakentsky selsoviet		Сельсовет «Новокаякентский»
+925078	US		Oxford Township
+13664406	KZ		Oital		Ойтал
+3356822	VE		Ortíz
+208022	PL		Police		Полице
+1027734	CN		Pingxiang	بينغشيانغ، قوانغشي	Пинсян
+1399190	US		Port Washington	بورت واشنطن	Порт-Вашингтон
+278678	UA		Pomichna		Помошная
+49604502	US		Pompton Plains
+12438166	IN		Putrela
+11078038	CN		Paipu
+7132054	GN		Panziazou
+7169942	US		Perry Township
+7203990	US		Pleasant Township
+4361366	RU		Petrovskoye		Петровское
+24009366	ES		Pilar de la Horadada
+5648790	US		Poplar Grove Township
+16338582	IN		Pasumarru
+130547350	DE		Pullach im Isartal
+14002326	CN		Qinglan Town
+49814	DE		Rehau	رهاو	Рехау
+1181846	US		Radnor Township
+3349654	BD		Ramgarh Upazila
+3272598	SE		Rydebäck		Рюдебёк
+7320726	GB		Rhiwbina
+60626326	IN		Radha Krishnapur
+7830			Sudak	سوداق	Судак
+1927062	US		Spring Lake Park	سبرينغ ليك بارك	Спринг-Лейк-Парк
+482966	US		Sunset	صنسيت
+1829014	US		Spring Grove	سبرينغ غروف	Спринг-Гров
+30358	PH		Sablan
+304278	IN		Surendranagar	سارندرنجر	Сурендранагар
+989846	PL		Siewierz		Севеж
+1351062	JP		Saka	ساكا	Сака
+1203350	JP		Shirakawa	شيراكاوا	Сиракава
+26764438	PE		San Sebastián
+3927190	IT		San Donato - San Vitale
+4406422	RU		Samarsky City District		Самарский район
+20248726	MX		San Sebastián del Sur		Сан-Себастьян-дель-Сур
+20137366	MX		San Felipe del Progreso
+11656342	JP		Seika and Nishikizu District
+7580566	AU		Spring Hill
+7543702	GB		Smallthorne
+13790102	CN		Shiwan Town
+61292950	MX		San Jerónimo Coyula
+61245078	MX		San Bartolo Oxtotitlán
+10894486	CN		Shiyu Town
+431254	US		Twinsburg	توينسبورغ	Туинсберг
+4450198	MX		Tacotalpa		Такотальпа
+22893718	MX		Tepetlaoxtoc de Hidalgo
+131696790	DZ		Timimoun	تيميمون	Тимимун
+23979414	ES		Tavernes de la Valldigna
+11545750	JP		Take
+24011926	ES		Trebujena
+23991190	ES		Toro
+60498070	IN		Tinna
+123962518	NE		Tagabati
+27894678	SE		Upplands Väsby and Sollentuna
+20658582	RU		Ust-Koksinskoye selskoye poseleniye		Усть-Коксинское сельское поселение
+1018006	BA		Vitez		Витез
+4009878	RU		Verbilki	فيربيلكي	Вербилки
+536982	US		Vernon Township
+24013462	ES		Valverde del Camino
+984214	CA		Whitecourt
+7985302	US		West Hanover Township
+7974550	US		Waterville Township
+8044694	CN		Xinzhaidian
+13967510	CN		Xiyu
+10958742	CN		Xiaozhai Town, Lantian
+97022102	TW		Xiabu Village
+96975510	TW		Xiushui Village
+869014	JP		Yabu	يابو، هيوغو	Ябу
+11168150	CN		Yanjiao		Яньцзяо
+11101078	CN		Yangxie Town
+19908502	RU		Yuktali		Юктали
+13978518	CN		Yanzhi Town
+58006	DE		Zschopau	تشوباو	Чопау
+8066198	NG		Zango
+10948246	CN		Zongying Town
+32139414	TW		Zhangwen Village

@@ -1,0 +1,1128 @@
+956	Beijing	CN			zhongdu
+8686	Shanghai	CN			zanghae
+1435	Zagreb	HR
+34647	Johannesburg	ZA			zajnb
+72	Zurich	CH
+72	Zurich	CH			zurich switzerland
+1449	Genoa	IT			zena
+35493	Almaty	KZ			zailiyskoe
+30340	Zhengzhou	CN
+37133	Mariupol	UA			zhdanov
+157835	Zaporizhzhia	UA
+157835	Zaporizhzhia	UA			zaporizhzhya
+157835	Zaporizhzhia	UA			zaporizhia
+147402	Zapopan	MX
+156713	Zhytomyr	UA
+156713	Zhytomyr	UA			zhitomir
+156713	Zhytomyr	UA			zytomyr
+156713	Zhytomyr	UA			zitomir
+156713	Zhytomyr	UA			zytomierz
+598	Rzeszów	PL			zheshuv
+598	Rzeszów	PL			zesova
+793	Zwolle	NL
+793	Zwolle	NL			zwolle overijssel
+3370	Zadar	HR
+3370	Zadar	HR			zara
+158292	Kropyvnytskyi	UA			zynovievsk
+158292	Kropyvnytskyi	UA			zinovivsk
+163490	Sidon	LB			zidon
+59095	Zhuhai	CN		Guangdong
+126321	Eisenstadt	AT			zeljezno
+59223	Zhongshan	CN		Guangdong
+140561	Zahedan	IR
+170415	Stara Zagora	BG			zara
+25797	Žilina	SK
+25797	Žilina	SK			zsolna
+25797	Žilina	SK			zylina
+3778	Zwickau	DE
+104720	Zielona Góra	PL
+59144	Zhanjiang	CN
+103892	Zabrze	PL
+68814	Zhangzhou	CN
+26432	Zoetermeer	NL
+2222874	Zanzibar City	TZ
+146699	Zanjan	IR
+59164	Zhaoqing	CN
+28994	Zunyi	CN
+198370	Zibo	CN
+171018	Zlín	CZ
+68144	Zug	CH
+68144	Zug	CH			zug zg
+1629	Zamboanga	PH
+58650	Zhangjiakou	CN
+145972	Zamość	PL
+184046	Zenica	BA
+197379	Zhangjiajie	CN
+60037	Zalaegerszeg	HU
+148062	Zarqa	JO
+187895	Zonguldak	TR
+198266	Zhuzhou	CN
+57958	Zhenjiang	CN		Jiangsu
+198061	Zhoukou	CN
+198240	Zhumadian	CN
+144786	Zakopane	PL
+140087	Zlatoust	RU
+140304	Zagazig	EG
+139242	Zacatecas	MX
+147975	Zaria	NG
+197519	Zhaotong	CN
+144880	Zakynthos	GR
+197402	Zhangye	CN
+185336	Zugdidi	GE
+147187	Zaozhuang	CN
+29015	Zigong	CN
+58324	Zhoushan	CN
+136435	Zhukovsky	RU
+109535	Zutphen	NL
+11874	Zvolen	SK
+198399	Zichron Yaakov
+26569	Zahlé	LB
+201125	Zrenjanin	RS
+204365	Zinder	NE
+104407	Zgierz	PL
+214956	Znojmo	CZ
+158459	Żagań	PL
+1000852	Zhanaozen	KZ
+72536	Zheleznogorsk	RU		Kursk Oblast
+16017	Zweibrücken	DE
+136834	Zvenigorod	RU
+219117	Zomba	MW
+139743	Zelenodolsk	RU
+138986	Zabid	YE		Al Hudaydah Governorate
+207030	Ziyang	CN
+221503	Zawiya	LY
+202776	Ziguinchor	SN
+16087	Zeitz	DE
+145292	Zalău	RO
+27494	Zermatt	CH
+157200	Zittau	DE
+167800	Zakho	IQ
+135869	Zheleznogorsk	RU		Krasnoyarsk Krai
+956117	Zhmerynka	UA
+197922	Zhongwei	CN
+393171	Żory	PL
+145333	Zama	JP
+231167	Zuwara	LY
+184454	Zeewolde	NL
+136310	Zhigulyovsk	RU
+136576	Zäy	RU
+148827	Zawiercie	PL
+149024	Zviahel
+200905	Zhodzina	BY
+373059	Żywiec	PL
+147929	Zgorzelec	PL
+230843	Zushi	JP
+211260	Zaandam	NL
+623594	Zolochiv	UA
+187572	Zell am See	AT
+139024	Zabol	IR
+148849	Żary	PL
+189419	Zemun	RS
+244692	Zwijndrecht	NL
+63986	Zofingen	CH
+155981	Zerbst	DE
+393251	Żyrardów	PL
+169237	Zduńska Wola	PL
+5584	Zelenogradsk	RU
+639054	Zhovti Vody	UA
+837765	Zhlobin	BY
+59704	Zelenogorsk	RU		Krasnoyarsk Krai
+5398	Zülpich	DE
+136715	Zarechny	RU		Penza Oblast
+226884	Zossen	DE
+146811	Zanesville	US
+5408	Zaprešić	HR
+136692	Zaraysk	RU
+393426	Žatec	CZ
+207259	Zliten	LY
+141290	Znamensk	RU		Astrakhan Oblast
+139867	Zeya	RU
+136792	Zarinsk	RU
+1532373	Zaltbommel	NL
+145865	Zamora de Hidalgo	MX
+734315	Zestaponi	GE
+394453	Žďár nad Sázavou	CZ
+136690	Zababdeh
+136471	Zavodoukovsk	RU
+72977	Zirndorf	DE
+139840	Zernograd	RU
+2920220	Zemer
+219769	Zolotonosha	UA
+231517	Zvornik	BA
+140012	Zima	RU
+203018	Zile	TR
+864836	Zhovkva	UA
+2658228	Zarzir
+29624	Zhubei City	TW
+244506	Zwettl	AT
+136585	Zakamensk	RU
+2898722	Za'atara
+393925	Žiar nad Hronom	SK
+191300	Zentsūji-shi	JP
+172146	Zhongli District	TW
+147548	Zagatala	AZ
+204391	Zinjibar	YE
+136528	Zavolzhye	RU
+218691	Zollikon	CH
+135829	Zheleznovodsk	RU
+592145	Znamianka	UA
+39518	Żabbar	MT
+136813	Zvenigovo	RU
+147697	Zarafshon	UZ
+139794	Zelenokumsk	RU
+136669	Zapolyarny	RU
+249166	Złotów	PL
+145719	Zambrów	PL
+136629	Zaozyorsk	RU
+136758	Zarechny	RU		Sverdlovsk Oblast
+136490	Zavolzhsk	RU
+58006	Zschopau	DE
+10026	Zwartewaterland	NL
+226941	Zottegem	BE
+62268	Zeulenroda-Triebes	DE
+58002	Zwönitz	DE
+46850	Zelenogorsk	RU		Saint Petersburg
+136411	Zhukovka	RU
+889579	Zlatopil	UA
+161899	Złotoryja	PL
+2155683	Zephyrhills	US
+135968	Zheleznogorsk-Ilimsky	RU
+184481	Zehdenick	DE
+197859	Zhonghe District	TW
+205332	Zion	US
+163091	Zwiesel	DE
+219836	Zvenyhorodka	UA
+248999	Ząbki	PL
+202831	Zihuatanejo	MX
+246693	Ząbkowice Śląskie	PL
+187636	Zella-Mehlis	DE
+1106097	Zmiiv	UA
+136848	Zverevo	RU
+136223	Zherdevka	RU
+393309	Žabljak	ME
+136383	Zhukov	RU
+248959	Zărnești	RO
+136361	Zhirnovsk	RU
+184873	Zeil am Main	DE
+200917	Zaslaŭje	BY
+136551	Zadonsk	RU
+324941	Żnin	PL
+187544	Zell am Harmersbach	DE
+475802	Zaranj	AF
+246956	Zárate	AR
+394310	Županja	HR
+203929	Zimnicea	RO
+582033	Zolote	UA
+141342	Zubtsov	RU
+61618	Zell im Wiesental	DE
+140117	Zlynka	RU
+2354450	Zhdanivka
+15930	Zagorje ob Savi	SI
+12214541	Zalafa
+669778	Zuhres
+44392	Żejtun	MT
+136456	Zavitinsk	RU
+44417	Żurrieq	MT
+917690	Zuunmod	MN
+2231416	Zharkent	KZ
+189268	Zeltweg	AT
+3240452	Zachary	US
+197045	Zeven	DE
+141373	Zuyevka	RU
+971153	Zionsville	US
+141260	Zmeinogorsk	RU
+136656	Zapadnaya Dvina	RU
+335565	Zvyozdny Gorodok	RU
+218259	Zoeterwoude	NL
+219770	Zhashkiv	UA
+72373	Zaozyorny	RU
+218375	Zografou	GR
+230860	Zusmarshausen	DE
+175581	Zhongzheng District	TW
+213183	Zalishchyky	UA
+136340	Zhizdra	RU
+393860	Žepče	BA
+2392142	Zefta	EG
+147750	Zarasai	LT
+187252	Zekharia
+10779	Zwenkau	DE
+8063414	Zaatari refugee camp	JO
+997359	Zhydachiv	UA
+44573	Żebbuġ	MT
+640713	Zelenodolsk	UA
+148091	Zarrentin am Schaalsee	DE
+271167	Zhongshan District	TW
+148928	Zboriv	UA
+8066201	Zangon Kataf	NG
+394166	Živinice	BA
+199017	Zielonka	PL
+139248	Zacatecoluca	SV
+247868	Zörbig	DE
+1962272	Zitácuaro	MX
+2176973	Zugdidi Municipality	GE
+781706	Zillah	US
+147736	Zarand	IR
+269547	Zinkiv	UA
+147630	Zara	TR
+147332	Zapfendorf	DE
+149035	Zastavna	UA
+765759	Zarrin Shahr	IR
+520162	Zhabinka	BY
+244821	Zwingenberg	DE
+8065098	Zakiganj Upazila	BD
+631387	Žalec	SI
+246634	Zábřeh	CZ		Šumperk District
+1633740	Zymohiria	UA
+2665223	Zhob	PK
+145472	Zambana	IT
+189058	Zellingen	DE
+2227857	Zimmerman	US
+227070	Zoutleeuw	BE
+1924219	Zumbrota	US
+81076	Zierikzee	NL
+42755	Zelo Surrigone	IT
+158272	Žamberk	CZ
+61102	Zintan	LY
+147196	Zapala	AR
+2889834	Zeitan
+249049	Złocieniec	PL
+139018	Zabok	HR
+207100	Ziębice	PL
+206000	Zirl	AT
+198220	Zhujiajiao	CN
+176217	Žabalj	RS
+718014	Zuoying District	TW
+199094	Zierenberg	DE
+2626861	Zapadnoye Degunino District	RU
+662097	Zorynsk	UA
+862107	Zamoskvorechye District	RU
+145673	Zamboanguita	PH
+955564	Zhytkavichy	BY
+15229190	Zajira Upazila	BD
+31614	Zell im Fichtelgebirge	DE
+161893	Żukowo	PL
+269438	Zavodske	UA
+2464187	Zestaponi Municipality	GE
+206085	Zistersdorf	AT
+2879423	Zacatelco	MX
+205607	Zirc	HU
+69675	Zollikofen	CH
+189273	Zelów	PL
+2378055	Zhetisay	KZ
+994239	Zavidovići	BA
+1963114	Zyablikovo District	RU
+227072	Zouérat	MR
+1046268	Zhanatas	KZ
+2008454	Zyuzino District	RU
+396550	Zlatar	HR
+2283736	Zamora	EC
+148064	Zarraga	PH
+1002944	Zdzieszowice	PL
+22011	Zoufftgen	FR
+207196	Zlatna	RO
+379030	Zalaszentgrót	HU
+393228	Żychlin	PL
+713729	Zhunan Township	TW
+2448294	Zacapu	MX
+967558	Zapata	US
+4118131	Zalingei	SD
+713780	Zhudong Township	TW
+24690	Zabaykalsk	RU
+2043177	Zavodski District	BY
+231399	Zvishavane	ZW
+1018868	Zhitikara	KZ
+1790862	Zlatograd	BG
+393138	Żmigród	PL
+2105593	Zumpango de Ocampo	MX
+888646	Zarqan	IR
+168905	Zbąszyń	PL
+229664	Zumarraga	PH
+169536	Zebulon	US
+1881641	Zaysan	KZ
+31926034	Zaragoza	ES
+1897640	Zwoleń	PL
+219827	Zomergem	BE
+8066198	Zango	NG
+1840466	Zeeland	US
+4191285	Zemun City Municipality	RS
+477033	Zheshart	RU
+8070478	Zhangmutou Town	CN
+15902007	Zhengzhou High-Tech Industrial Development Zone	CN
+229727	Zumpango del Río	MX
+8070970	Zhongtang Town	CN
+393220	Żuromin	PL
+747796	Zardab	AZ
+393592	Železný Brod	CZ
+197930	Zhongxing New Village	TW
+167731	Zawadzkie	PL
+227614	Zubří	CZ
+1027021	Zhatay	RU
+143401	Zahna-Elster	DE
+204477	Zingem	BE
+184459	Zeghanghane	MA
+144416	Zaio	MA
+76960	Zevenbergen	NL
+1088790	Zsámbék	HU
+2268181	Zelenchukskaya	RU
+147782	Zaraza	VE
+393043	Żarów	PL
+1865961	Zephyrhills West	US
+20204353	Zacatlán	MX
+16651870	Zhetisu district
+2241166	Zuni Pueblo	US
+7202634	Zhongluotan Town	CN
+1946049	Zagórz	PL
+1347874	Zao	JP
+2084833	Zamyn-Üüd	MN
+4184110	Zayeltsovsky City District	RU
+23090991	Zuénoula	CI
+139595	Zacharo	GR
+3846375	Zongolica	MX
+4187834	Zasviyazhsky District, Ulyanovsk	RU
+4183259	Zavolzhsky District, Ulyanovsk	RU
+3296894	Zafarobod	TJ
+227017	Zouan-Hounien	CI
+4186573	Zapadniy okrug	RU
+21757017	Zianagar Upazila	BD
+2536685	Zheleznodorozhniy District	RU
+1028289	Züünkharaa	MN
+4178962	Zhelenodorozhny District	RU
+16652734	Zavodskoy District	RU
+20249482	Zapotlanejo	MX
+891867	Zaamin	UZ
+4741801	Zhanakorgan	KZ
+2618952	Zeĺva	BY
+2007480	Zirab	IR
+1149071	Znamenskoye, Chechen Republic	RU
+718221	Zhongpu Township	TW
+1020492	Zubova Polyana	RU
+12645852	Zvezdara	RS
+10875702	Zhongshu Town	CN
+4183260	Zavolzhskiy District	RU
+167783	Zawoja	PL
+228211	Zuffenhausen	DE
+14413849	Zicheng	CN
+2628600	Zelenoborsky	RU
+718362	Zhuqi Township	TW
+909067	Zalari	RU
+10909690	Zhanlong	CN
+1021805	Zhapu Town	CN
+4183182	Zavodsky District	RU
+3884178	Zhosaly	KZ
+2423427	Zehak	IR
+4178970	Zheleznodorozhny District	RU		Khabarovsk Krai
+2511110	Zavyalovo	RU
+707851	Zihguan District	TW
+228666	Zuidlaren	NL
+4178956	Zheleznodorozhny District	RU		Voronezh Oblast
+4178967	Zheleznodorozhny District	RU		Buryatia
+3574567	Zagné	CI
+20295289	Zapotiltic	MX
+2450195	Zarch	IR
+11123397	Zhengding Town	CN
+3499406	Záběhlice	CZ
+3574797	Zaouiet Sousse	TN
+712947	Zhuangwei Township	TW
+4178963	Zheleznodorozhny City District	RU		Samara Oblast
+7340425	Zumpahuacán	MX
+14415884	Zhilong	CN
+4183258	Zavolzhsky City District, Yaroslavl	RU
+3576146	Zou	CI
+184374	Zeeburg	NL
+1779185	Znamensk	RU		Kaliningrad Oblast
+4178943	Zheleznodorozhny District	RU		Ryazan Oblast
+4178955	Zheleznodorozhny City District	RU		Altai Krai
+1897000	Zheleznodorozhny	RU
+3574839	Zaranou	CI
+1863045	Zemetchino	RU
+1000856	Zimovniki	RU
+20295109	Zacualtipan	MX
+8070457	Zhangbei	CN
+4177934	Zhalagash	KZ
+8070614	Zhaozhou	CN
+3123958	Zaltan	LY
+2636133	Zolakar	AM
+4178964	Zheleznodorozhny City District	RU		Novosibirsk Oblast
+11075878	Zhaxi Town	CN
+145470	Zambezi	ZM
+1025983	Zavodskoy, Republic of North Ossetia-Alania	RU
+16319283	Zafarwal	PK
+4178969	Zheleznodorozhnyy District, Ulyanovsk	RU
+2614183	Zavareh	IR
+1976359	Zhansugirov	KZ
+2010577	Zolochiv, Kharkiv Oblast	UA
+2616762	Zahedshahr	IR
+2877763	Zarumilla	PE
+16651573	Zhelznodorozhny District	RU
+10875620	Zhongxin Town	CN		Guangdong
+11077807	Zhenwen	CN
+4186206	Zanevskoye urban settlement	RU
+2586396	Zouar	TD
+713773	Zhuolan Township	TW
+10874896	Zhongdong Town	CN		Guangdong
+12226688	Zārah	YE
+4178957	Zheleznodorozhny District	RU		Krasnoyarsk Krai
+1409442	Zalukokoazhe	RU
+12750430	Zeta Municipality	ME
+377431	Zaviyeh	IR
+8074648	Zoumi	MA
+4179772	Zhetibay	KZ
+1988802	Zymna Voda	UA
+8069074	Zengcun	CN
+1616224	Zelhem	NL
+2123546	Zacualpan de Amilpas	MX
+13995175	Zhengkou Town	CN
+11147480	Zhouquan	CN
+10874909	Zhongcheng Town	CN		Yunnan
+4192310	Zirə	AZ
+11107621	Zaoqiang Town	CN
+2222274	Zovuni	AM
+20295068	Zacoalco de Torres	MX
+20295499	Zinapécuaro de Figueroa	MX
+8069420	Zerkten	MA
+3143543	Zarichne	UA
+8070473	Zhangjiazhuang Town	CN
+11152102	Zhuolu Town	CN
+138977	Zabierzów	PL
+2652127	Zakharivka	UA
+2562216	Zuya
+84572977	Zbraslav	CZ
+2754055	Zuidwolde	NL
+708017	Zhuoxi Township	TW
+11094504	Zhusha	CN
+20236723	Zacatepec de Hidalgo	MX
+12214560	Zemrane Charqia	MA
+1001865	Zaprudnya	RU
+1977266	Zhigalovo	RU
+629448	Zavety Ilyicha	RU
+4183361	Zavyalovo, Altai Krai	RU
+2474296	Zaoksky	RU
+13872126	Zhuanlu Town	CN
+13711331	Zhenyuan Town	CN
+3889732	Zaozerne
+11066856	Zhangjiachuan Town	CN
+80830	Zibashahr	IR
+4185212	Zalesovo	RU
+14409743	Zhuanshui Town	CN
+80828	Zayandeh Rud	IR
+12997851	Zahirabad	IN
+2422793	Ziaabad	IR
+988815	Znamenka	RU
+3623612	Zauralsky	RU
+2273055	Zielonki, Lesser Poland Voivodeship	PL
+4846469	Zərdabi	AZ
+11072290	Zhongxin Town	CN		Guangdong
+675946	Zelenivka	UA
+12214765	Zouada	MA
+13682868	Zhongnan Town	CN
+2629412	Zarrin Rud	IR
+8066209	Zanhuang Town	CN
+14180314	Zhaocheng Town	CN
+4189600	Zverinogolovskoye	RU
+4184166	Zaigrayevo	RU
+2026647	Zilair	RU
+11062673	Zhuangli	CN
+2420214	Zeydabad	IR
+2500688	Zubin Potok Municipality
+27575641	Zenkovsky District	RU
+20244520	Zimapán	MX
+2541521	Zegzel	MA
+3574981	Zaida	MA
+8982491	Zhensheng Town	CN
+169521	Zebrzydowice	PL
+4189131	Zayukovo	RU
+4194435	Zubovo	RU
+14185914	Zhehai Town	CN
+6410528	Zainabobod	TJ
+14143124	Zhanjie Town	CN
+4023883	Zarechye	RU
+713767	Zaoqiao Township	TW
+8070465	Zhangduangu	CN
+246628	Zábřeh	CZ		Moravian-Silesian Region
+10875190	Zhongtun Town	CN
+8066337	Zaouiat Ahansal	MA
+11072764	Zongzhai Town	CN		Qinghai
+10920850	Zhouwangmiao	CN
+2351813	Zazeran	IR
+2017117	Zigortan	CN
+11123475	Zhengguo Town	CN
+8000007	Zion Township	US
+2477628	Zinacantán	MX
+4024608	Znamenka, Znamensky District, Tambov Oblast	RU
+11120435	Zhenzi Town	CN
+14286559	Zhangfeng Town	CN
+3576458	Zégo	CI
+10920884	Zhoutian Town, Huilai	CN
+719511	Zarnaq	IR
+10875566	Zhongxin Town	CN		Yunnan
+14246735	Zhen'an Town	CN
+498142	Zangiabad	IR
+11075841	Zawa Town	CN
+2363612	Żołynia	PL
+3576445	Zéaglo	CI
+14281866	Zhulin Town	CN
+14285972	Zhefang Town	CN
+10920226	Zhouyuan Town	CN
+4192775	Znamyanka Druga	UA
+107658630	Zamora city	ES
+141468	Zhanybek	KZ
+8073976	Zongshizhuang Town	CN
+20295355	Zaragoza	MX		Coahuila
+11066441	Zhangerzhuang Town	CN
+8070123	Zhanakala	KZ
+3575987	Zonneu	CI
+4894815	Zawyet el-Maiyitin	EG
+10875808	Zhongzhou	CN
+11077979	Zhangzheng	CN
+3575180	Zemrane	MA
+4025763	Zheleznodorozhny, Ust-Ilimsky District, Irkutsk Oblast	RU
+2919706	Zetland	AU
+4193644	Zolotukhino	RU
+10875456	Zhongchuan	CN
+4189828	Zvyozdny	RU
+11121262	Zhangpu Town	CN
+14184249	Zhuji Town	CN
+166838	Zavala	MZ
+4023650	Zagoryansky	RU
+1771417	Zemio	CF
+553133	Zirara	MA
+20295485	Zimatlán de Álvarez	MX
+5668631	Zi Safal	YE
+10955712	Zhaizi Town	CN
+1921196	Zeeland Charter Township	US
+10920774	Zhoujiang Town	CN
+18777684	Zasechnoe	RU
+11067247	Zhangcunji Town	CN
+10872665	Zhonghe	CN		Hainan
+3594358	Żabianka-Wejhera-Jelitkowo-Tysiąclecia	PL
+10875522	Zhongzhang Town	CN
+3317700	Zitlala	MX
+2275300	Zefyri	GR
+228153	Zudáñez	BO
+10944056	Ziwei Town	CN		Hebei
+8070008	Zghira	MA
+14383660	Zhenjiang	CN		Guangdong
+14278741	Zhuyuan Town	CN		Yunnan
+14281825	Zhujie Town	CN
+17104877	Zacapoaxtla	MX
+3024221	Znamenskoye	RU
+13733942	Zhichuan Town	CN
+10955716	Zhaigang Town	CN
+14171993	Zhong'an	CN
+14391740	Zhenlong Town	CN		Guangdong
+13972260	Zhaogezhuang Town	CN		Hebei
+10872663	Zhonghe	CN		Guizhou
+11067657	Zhangxibu Town	CN
+13970295	Zangtun Town	CN
+11107648	Zaolin Town, Qishan	CN
+3574980	Zaïbo	CI
+4120382	Zavetnoye	RU
+8064382	Zaggota	MA
+13735861	Zunhua Town	CN
+10875818	Zhongjianhe Town	CN
+11066810	Zhangguantun Town	CN
+8063409	Zaaroura	MA
+10874872	Zhongba Town	CN		Guangdong
+10928476	Zhishan Town	CN
+11145433	Zeyazhen	CN
+4504968	Zhapek Batyr	KZ
+10921318	Zuitou	CN
+8070991	Zhongyuan	CN
+4119461	Zlinka	UA
+8066338	Zaouia Annahlia	MA
+10875415	Zongling Town	CN
+10913707	Zhaogong Town	CN
+10921118	Zhoupi Town	CN
+14308685	Zhu'ao Town	CN
+11066576	Zhanglan	CN
+4194911	Zyryanskoye	RU
+14185152	Zhuyuan Town	CN		Yunnan
+13874592	Zhengzhang Town	CN
+13816353	Zizong Town	CN
+8070602	Zhaoba Town	CN
+4026832	Zığ	AZ
+14146858	Zhuhai	CN		Guizhou
+11056271	Zhoucheng Town	CN		Yunnan
+14385727	Zhenlong Town	CN		Guangdong
+2584556	Ždanovičy	BY
+10922458	Zhejue Town	CN
+10920410	Zhoujiashan Town	CN
+14454613	Zhen'an	CN
+13788232	Zhucun	CN
+11062632	Zhuangtou Town	CN		Shaanxi
+11067198	Zhangyi	CN
+10875765	Zhongshui Town	CN
+4023885	Zargan-e Karaneh	IR
+10955642	Zhaile Town	CN
+11089025	Zhaoling Town	CN
+11066894	Zhangjiawan Town	CN		Guizhou
+13922681	Zhifangtou Town	CN
+84593853	Zličín	CZ
+13980886	Zhengjiaheyan Town	CN
+5013586	Zəyəm Cırdaxan	AZ
+11067003	Zhangzhuang Town, Pingding	CN
+11145360	Zezhang Town	CN
+14176877	Zhucang	CN		Guizhou
+14129628	Zhaokang Town	CN
+13685174	Zu'an Town	CN
+11066425	Zhangyi Town	CN
+11062627	Zhuangtou Town	CN		Shaanxi
+14415857	Zhapo Town	CN
+8071339	Ziaida	MA
+31852173	Zhao Town	CN
+4178708	Zhelezinka	KZ
+9046602	Zempoala	MX		Hidalgo
+11067483	Zhangdeng Town	CN
+11077801	Zhentai Town	CN
+12544286	Zhezkent	KZ
+11057027	Zuojiawu Town	CN
+10921023	Zhouqin Town	CN
+10874924	Zhongpu Town	CN		Hebei
+13763714	Zhangliji Town	CN
+10946132	Zhaiwu	CN
+4189998	Zdovbitsia	UA
+10957511	Zunzuzhuang Town	CN
+20232951	Zaragoza	MX		Puebla
+10875844	Zhongchao Town	CN
+10872675	Zhonghe Town	CN		Yunnan
+14277728	Zhicun Town	CN
+12214854	Zaitoune	MA
+8066336	Zaouia Sidi Tahar	MA
+13989058	Zhaoqiao Town	CN
+13808462	Zhangtai Town	CN
+11066572	Zhangliuzhuang Town	CN
+10892108	Zünmoxong	CN
+10875170	Zhongzhai Town	CN
+14159337	Zhucang	CN		Guizhou
+8070769	Zhengmo	CN
+13764623	Zhanghedian Town	CN
+12214252	Zaouiat Sidi Ben Hamdoun	MA
+11056907	Zuowei Town	CN
+11056949	Zuogezhuang Town	CN
+10948246	Zongying Town	CN
+4188355	Zaterechny	RU
+11072219	Zhizhong Town	CN
+4189307	Zvannoye	RU
+8070466	Zhangguzhuang	CN
+10872645	Zhonghe Town	CN		Yunnan
+11093715	Zhugezhuang Town	CN		Hebei
+11094178	Zhuchang Town	CN
+11094177	Zhuchang	CN
+13981329	Zhaojiajuan Town	CN
+2649225	Zevenhuizen	NL
+10860462	Zelené Předměstí	CZ
+14333405	Zhuji	CN
+4187199	Zarechensk	RU
+11093973	Zhudian Town	CN
+11067291	Zhangqiao	CN
+13927204	Zhaomaotao Town	CN
+13726708	Zhaozhuang Town	CN		Shaanxi
+10944068	Ziwu Town	CN		Yunnan
+3317432	Zorritos	PE
+13892911	Zaojiao	CN
+11067514	Zhangxiutun Town	CN
+11067378	Zhanghong Town	CN
+13810888	Zhaocun Town	CN
+8074757	Zrarda	MA
+10872656	Zhongheying Town	CN
+14080517	Zhaoyu Town	CN
+11088386	Zangang Town	CN
+12214246	Zaouiat Saiss	MA
+14170199	Zhengtun Town	CN
+13823851	Zangcun Town	CN
+13715237	Zhengzhuangzi Town	CN
+4187761	Zoria	UA
+14183136	Zhihe	CN
+3575587	Ziogouiné	CI
+12214261	Zaouiat Lakouacem	MA
+11067638	Zhangying	CN
+14170789	Zhexiang Town	CN		Guizhou
+20274283	Zempoala	MX		Veracruz
+11093713	Zhugezhuang Town	CN		Hebei
+14577187	Zuntan Town	CN
+14286145	Zhedao Town	CN
+13881055	Zhaochuan Town	CN		Hebei
+13745946	Zushan Town	CN
+2855805	Zwanenburg	NL
+10838648	Zumbehl Township	US
+8067053	Zaspa-Młyniec	PL
+4184611	Zakan-Yurt	RU
+13723398	Zhaodu Town	CN
+10876659	Zhongguan	CN		Guizhou
+12544143	Zhanabazar	KZ
+3576503	Zéo	CI
+14053711	Zhenbeibu	CN
+10898115	Zëkti Town	CN
+14149946	Zhengchang	CN
+11087059	Zaosheng Town	CN
+11087072	Zaoyang Town	CN
+4024098	Zelenogradsky	RU
+10872638	Zhongtai	CN
+10874876	Zhongping Town	CN		Guizhou
+14181611	Zhuanlong Town	CN
+10955727	Zhaiying Town	CN
+12545535	Zhibek Zholy	KZ
+11067420	Zhangtan Town	CN
+10955673	Zhaiba Town	CN
+20421090	Znada	MA
+8064399	Zagmouzen	MA
+8070931	Zhonghan Town	CN
+10875841	Zhongtan Town	CN
+10913714	Zhaokua Town	CN
+10948080	Zongdi	CN
+10871881	Zhongxing Town	CN
+13734329	Zhiyang Town	CN
+14174745	Zhaoxing	CN
+20419878	Zaouiat Ben Hmida	MA
+10875211	Zhongshan Town	CN		Gansu
+11067486	Zhangbaiwan Town	CN
+11066475	Zhanghuiting Town	CN
+13838922	Zhaozhuang Town	CN		Hebei
+3575524	Zikisso	CI
+10898119	Zerong Town	CN
+10876836	Zhonghanzhuang Town	CN
+13872040	Zhulinguan Town	CN
+4737934	Zhympity	KZ
+13663158	Zhalpaqtobe	KZ
+11094408	Zhuwangpu Town	CN
+8065293	Zalasewo	PL
+2025858	Zavetnyy	RU
+11076321	Zhaowang Town	CN
+11116617	Zongxi Town	CN
+10920922	Zhouwo Town	CN
+11107645	Zaolin Town	CN
+11072765	Zongzhai Town	CN		Gansu
+14067014	Zhenluo	CN
+11121171	Zhangshi	CN
+4119174	Zasheyek, Murmansk Oblast	RU
+10875675	Zhongcun	CN
+11094183	Zhuming Town	CN
+8067054	Zaspa-Rozstaje	PL
+11144726	Zhugan Town	CN
+10920298	Zhoucheng Town	CN		Shaanxi
+14150891	Zhennan Town	CN
+10920306	Zhoushizhuang Town	CN
+14264033	Zhedong Town	CN
+13709483	Zhitian Town	CN
+14414305	Zishi	CN
+11077294	Zhao'an Town	CN
+12226694	Zarājah	YE
+13781412	Zhenchuan Town	CN		Shaanxi
+11093862	Zhujiachang Town	CN
+11123465	Zhengcun Township	CN
+11066842	Zhangjiayuan Town	CN
+11072338	Zhongcheng Town	CN		Guizhou
+7271631	Zaymishche	RU
+20240726	Zacamulpa	MX
+10922452	Zhezhuang Town	CN
+16369284	Zahesi	GE
+4186184	Zandak	RU
+14159567	Zhongzhai	CN		Guizhou
+24728407	Zudilovo	RU
+11076525	Zheqiao Town	CN
+14177260	Zhemi Town	CN
+13825464	Zhaogezhuang Town	CN		Hebei
+11075807	Zhaba	CN
+11091604	Zengtian Town	CN
+13753348	Zhucaoying	CN
+11066839	Zhangjiabao Town	CN
+4120132	Zmeyskaya	RU
+5837933	Zaghmarz	IR
+11066903	Zhangjiabian Town	CN
+20295550	Zitlaltépec	MX
+2262442	Zeeland	NL
+10920704	Zhoucun Town	CN
+11062660	Zhuangkeji Town	CN
+4193745	Zolskaya	RU
+13793874	Zhuanjing Town	CN
+4190450	Zelenchukskoye rural settlement	RU
+11067026	Zhangdian Town, Tunliu	CN
+11072293	Zhongxin	CN
+8066828	Zarkt	MA
+14171137	Zhexiang Town	CN		Guizhou
+13842273	Zijingguan Town	CN
+8070930	Zhongguyue	CN
+10875925	Zhongjie Town	CN
+10874877	Zhongping Town	CN		Guizhou
+11075012	Zhanhe Town	CN
+4177764	Zhavoronki	RU
+12188091	Zrizer	MA
+13840082	Zhaobeikou Town	CN
+14286408	Zhanxi Town	CN
+14158404	Zhongshan	CN		Guizhou
+13741071	Zhaodianzi	CN
+13906534	Zhangshanying Town	CN
+219830	Zona Industriale	IT
+10875171	Zhongzhai	CN		Gansu
+10874928	Zhongbu	CN
+11121250	Zhangxi	CN
+4194504	Zubutli-Miatli	RU
+13709752	Zhengjia Town	CN
+14181019	Zhushan Town	CN
+11147448	Zhouzai Town	CN
+24009432	Zafra	ES
+10920882	Zhoutian Town, Renhua	CN
+13683845	Zhuyu Town	CN
+13689622	Zhaojin Town	CN
+8064291	Zaffergadh	IN
+10886852	Zuotuan Town	CN
+10875385	Zhongshan Town	CN		Yunnan
+11108825	Zhelin Town, Raoping	CN
+10883690	Zaling	CN
+11062599	Zhuangshang Town	CN
+11067027	Zhangdian Town, Pinglu	CN
+10876770	Zhongpu Town	CN		Gansu
+10876846	Zhongji Town	CN
+8071918	Zillmere	AU
+13925298	Zhuanqukou Town	CN
+127607809	Zapote	PH
+8982637	Zixi Town	CN
+4178532	Zhdanovsky, Nizhny Novgorod Oblast	RU
+10920396	Zhoujia	CN
+13873071	Zhaochuan Town	CN		Shaanxi
+10875446	Zhongchuan, Huining	CN
+14259470	Zhongming Town	CN
+11123324	Zhengxing Town	CN
+10955728	Zhaihao Town	CN
+1966278	Zhirnov	RU
+9073483	Zaragoza	MX		Veracruz
+4195019	Zyazikov-Yurt	RU
+23896186	Zarech	RU
+14171684	Zhouxi Town	CN
+14170271	Zhuchangping Township	CN
+11145375	Zêqu	CN
+11079462	Zhengdong Town	CN
+10876593	Zhongying Town	CN
+10871658	Zhongdong Town	CN		Gansu
+14629335	Ziddi	TJ
+10874868	Zhongba Town	CN		Gansu
+11066844	Zhangjiazhai Town	CN
+11142782	Zhiping Town	CN
+13947737	Zhifang	CN
+13866660	Zhaowan Town	CN
+20240748	Zaragoza de Guadalupe	MX
+10874862	Zhongba	CN
+13907856	Zhitan Town	CN
+10885985	Zuolong Town	CN
+10876665	Zhongjiao Town	CN
+16653317	Zarechnyi	KZ
+14408228	Zhourui Town	CN
+5820831	Zeh-e Kalut	IR
+60616293	Zafarpur	IN		West Bengal
+13664318	Zhambyl	KZ
+13836907	Zoumayi Town	CN
+13775077	Zhenchuan Town	CN		Shaanxi
+11109037	Zhatian Town	CN
+11123352	Zhengda Town	CN
+13906766	Zhangjiying Town	CN
+14048696	Zhengzhuang Town	CN		Shanxi
+11077313	Zhaoxian Town, Linxian	CN
+4182751	Zabrody	RU
+96974177	Zhongyuan Village	TW
+11111299	Zaima Town	CN
+12214253	Zaouiat Sidi Hamza	MA
+11072301	Zhonghe, Gaolan County	CN
+10875165	Zhongzhai Town, Yanhe	CN
+14097446	Ziniquanzi Town	CN
+13791339	Zhaoshipan Town	CN
+4194860	Zykovo	RU
+10875709	Zhongliang Town	CN
+11144734	Zhuxi Town	CN
+96974544	Zhengyi Village	TW		New Taipei City
+3445658	Zarugumilli	IN
+11077316	Zhaoxian Town, Linyou	CN
+10875188	Zhongping Town	CN		Yunnan
+14044562	Zhangyuan Town	CN
+115430582	Zentrum-West	DE
+3574580	Zagoué	CI
+5834893	Zarkesh, Razavi Khorasan	IR
+8070923	Zhongguan	CN		Hebei
+14149317	Zhima Town	CN
+11123582	Zhenglu Town	CN
+24839810	Zhongzhuang Village	TW
+13965479	Zhoujiaba Town	CN
+115430780	Zentrum-Nordwest	DE
+14275902	Zhaojiadian Town	CN
+10872589	Zhongchang Town	CN
+61242862	Zapote del Valle	MX
+11062657	Zhuangmo Town	CN
+12226696	Zurayqah ash Shām	YE
+19837117	Zayukovo rural settlement	RU
+10872622	zhongyuan Town	CN
+96972770	Zhengxing Village	TW		Kaohsiung
+13746102	Zhanyaowan Town	CN
+10875504	Zhongmiao Town	CN
+10948245	Zongai Town	CN
+11066895	Zhangjiatan Town	CN
+14068393	Zhangzha Town	CN
+14317188	Zhukou Town	CN
+10950732	Zaibian Town	CN
+138605438	Zibatá	MX
+10875786	Zhongquan Town	CN
+10920430	Zhoujiajian Town	CN
+14315601	Zhenbu Town	CN
+73355988	Zhongxing Village	TW		Hsinchu County
+10944063	Ziwu Town	CN		Shaanxi
+12226701	Zindan	YE
+10875770	Zhongchi Town	CN
+10875489	Zhongping Town	CN		Hainan
+11067248	Zhangcunyi Town	CN
+11072333	Zhongcui Village	TW
+19851746	Zhongyan Village	TW
+13740368	Zhengzhuang Town	CN		Shaanxi
+64496093	Zhenbei Village	TW
+50006761	Zacoalpan	MX
+11109330	Zhupu Town	CN
+11093851	Zhuguanzhai Town	CN
+10948077	Zongja Town	CN
+4414277	Zhavoronkovskoye rural settlement	RU
+12226690	Zabid	YE		Ibb Governorate
+32136031	Zhongzheng Village	TW		Taipei
+13662682	Zavoronezhskoe	RU
+10876668	Zhongke Town	CN
+73357844	Zhubei Village	TW
+3575046	Zea	VE
+18613585	Zalukokoazhe urban settlement	RU
+4145513	Zelenoborsky urban settlement	RU
+96974307	Zhongshan Village	TW		New Taipei City
+6170982	Zarandona	ES
+11066893	Zhangjiawan Town	CN		Shaanxi
+12544178	Zhangatalap	KZ
+10876612	Zohngxing Town	CN
+11091480	Zengjia Town	CN
+24685108	Zaval'noye	RU
+11076516	Zhejiaping Town	CN
+4181844	Zhuravskoye	RU
+73357853	Zhuren Village	TW
+32138472	Zhoumei Village	TW
+13792538	Zhouhe Town	CN
+16926472	Zhongyang Village	TW		Taipei
+96977822	Zhuangjing Village	TW
+14280428	Zhuilijie Town	CN
+18651275	Zhongxin Village	TW		New Taipei City
+19837838	Zavoronezhskiy rural settlement	RU
+14016204	Zhenchengdi Town	CN
+32135814	Ziqiang Village	TW		Taipei
+96974207	Zhongping Village	TW
+4178928	Zheleznodorozhnyy	RU
+13750553	Zhiluo Town	CN
+96977771	Zhongcheng Village	TW		Taoyuan
+11130971	Ziwei Town	CN		Guizhou
+11093865	Zhujiagua	CN
+107102191	Zhonglun Village	TW
+11066969	Zhangyaoxian Town	CN
+13793393	Zhenjing Town	CN
+96975567	Zhulin Village	TW
+96974293	Zhangbei Village	TW
+4186320	Zaozerye	RU
+10885950	Zogemema	CN
+32139287	Zhanglin Village	TW
+24019778	Zuera	ES
+13987805	Zangbawa	CN
+14173346	Zhulin Town, Tianzhu	CN
+32138632	Ziyang Village	TW
+10877460	Zhutian	CN
+11107633	Zaolinping Town	CN
+32139346	Zhengda Village	TW		Taipei
+11077978	Zhangbu Town	CN
+11107516	Zaoyuan Town, Changwu	CN
+11142892	Zhanshang Town	CN
+13838422	Zijing Town	CN
+32138708	Zixing Village	TW
+113380357	Zambrano	HN
+60625245	Zafarpur	IN		West Bengal
+32137631	Zhishan Village	TW		Taipei
+16016757	Zayarsk	RU
+11126482	Zangge	CN
+4414296	Zakharovskoye rural settlement	RU
+61940506	Zhengqiang Village	TW
+32138281	Zhenhua Village	TW
+11122923	Zheu	CN
+96972728	Zhonghe Village	TW		Kaohsiung
+32135537	Zhisheng Village	TW
+11123618	Zhengyang Town	CN
+96973378	Zhuwei Village	TW		Kaohsiung County
+96974458	Zhongxiao Village	TW		New Taipei City
+32137040	Zhongxing Village	TW		Taipei
+10872673	Zhonghe Town	CN		Yunnan
+13865723	Zhongbao Town	CN
+97023097	Zhanghe Village	TW
+96977820	Zhongning Village	TW
+12226698	Zurayqah al Yaman	YE
+5649223	Zoo	DE
+96973131	Zhunan Village	TW
+8070482	Zhangshiyan	CN
+11107464	Zhihe Town	CN
+10875616	Zhongxin Village	TW		Taichung
+96977827	Zhongde Village	TW
+15952652	Ziqiang Village	TW		Tainan
+32136039	Zhonghua Village	TW
+10875294	Zhongshanjian Town	CN
+4414835	Zubutli-Miatlinsky selsoviet	RU
+10284679	Žichlínské Předměstí	CZ
+32135573	Zhongqing Village	TW
+97021421	Zhuyi Village	TW
+24016821	Zaratán	ES
+13887963	Zhaoyanhe Town	CN
+97022281	Zhuying Village	TW
+10865215	Zhangba Town	CN
+32139414	Zhangwen Village	TW
+12241871	Zalim	SA
+96975315	Zhongyang Village	TW		Taichung
+64412104	Zhaoyang Village	TW
+96973306	Zhongxing Village	TW		Kaohsiung County
+96977970	Zhiba Village	TW
+10920813	Zhouwan Town	CN
+96974176	Zhonglong Village	TW
+32138227	ZhiRen Village	TW
+96978092	Zixin Village	TW
+32135354	Zhongqin Village	TW
+11091579	Zengxi Town	CN
+64496127	Zhengyi Village	TW		Kaohsiung
+96974950	Zhongming Village	TW
+96977858	Zhongsheng Village	TW
+32135191	Zhongji Village	TW
+32135230	Zhufu Village	TW
+13832622	Zhuanmiao Town	CN
+32138485	Ziyun Village	TW
+96974145	Zhonggang Village	TW
+96976565	Zhenshan Village	TW
+63982225	Zhounan Village	TW
+96974957	Zhongcheng Village	TW		Taichung
+19836873	Zyazikov-Yurt rural settlement	RU
+4184700	Zaklinskoye rural settlement	RU
+96974356	Zhuwei Village	TW		New Taipei City
+11066853	Zhangjiashan Town	CN
+96974132	Zhongmei Village	TW
+97027364	Zhenxing Village	TW
+32139521	Zhangjiao Village	TW
+32139247	Zhangxin Village	TW
+11066874	Zhangjiahe Town	CN
+97026568	Zhuquan Village	TW
+64496110	Zhongxiao Village	TW		Kaohsiung
+97027202	Zhonghe Village	TW		Keelung
+73362420	Zhongzheng Village	TW		Hsinchu County
+96975905	Zhebu Village	TW
+49294819	Zorneding	DE
+97024291	Zhuwei Village	TW		Tainan County
+97026648	Zhongcheng Village	TW		Hualien County
+138594298	Zakia	MX
+131694015	Zaouiet Debbagh	DZ
+96974662	Zhonghu Village	TW
+96977892	Zili Village	TW
+96975924	Zhonghe Village	TW		Taichung
+96973091	Zhongchun Village	TW
+97274389	Zhengxing Village	TW		Taoyuan
+96973045	Zhengda Village	TW		Kaohsiung
+96975439	Zhongshan Village	TW		Taichung
+96975105	Zhishan Village	TW		Taichung
+63982227	Zhoubei Village	TW
+97023235	Zhongshan Village	TW		Nantou County
+64496096	Zhenxi Village	TW
+97027274	Zhuangguan Village	TW
+96977917	Zhongyi Village	TW
+96974397	Zhengde Village	TW
+64496123	Zhennan Village	TW
+96976051	Zhongzheng Village	TW		Tainan
+97025339	Zhongzheng Village	TW		Pingtung County
+96974070	Zhongxi Village	TW

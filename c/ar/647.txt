@@ -1,0 +1,1040 @@
+8646	هونغ كونغ	CN	Hong Kong
+8646	هونغ كونغ	CN	Hong Kong		هونك كونك
+8646	هونغ كونغ	CN	Hong Kong		هونق كونق
+8646	هونغ كونغ	CN	Hong Kong		هونج كونج
+1757	هلسنكي	FI	Helsinki
+1055	هامبورغ	DE	Hamburg
+1055	هامبورغ	DE	Hamburg		همبورغ
+1055	هامبورغ	DE	Hamburg		همبرغ
+1858	هانوي	VN	Hanoi
+1563	هافانا	CU	Havana
+16555	هيوستن	US	Houston	تكساس
+18094	هونولولو	US	Honolulu
+3921	هراري	ZW	Harare
+1715	هانوفر	DE	Hanover
+34664	هيروشيما	JP	Hiroshima
+34664	هيروشيما	JP	Hiroshima		هيروشيما هيروشيما
+34664	هيروشيما	JP	Hiroshima		هيروشيما اليابانيه
+3799	بورتو نوفو	BJ	Porto-Novo		هوجبونو
+42956	هاربن	CN	Harbin
+4970	هانغتشو	CN	Hangzhou
+4970	هانغتشو	CN	Hangzhou		هانغجو
+4970	هانغتشو	CN	Hangzhou		هانجتشو
+4970	هانغتشو	CN	Hangzhou		هانزو
+2966	هيدلبرغ	DE	Heidelberg
+2966	هيدلبرغ	DE	Heidelberg		هايدلبيرغ
+2966	هيدلبرغ	DE	Heidelberg		هايدلبرغ
+168225	الخليل		Hebron		هيبرون
+33486	هارتفورد	US	Hartford	كونيتيكت
+33486	هارتفورد	US	Hartford	كونيتيكت	هارتفورد كنتيكت
+40191	هوبرت	AU	Hobart
+25280	هاريسبرج	US	Harrisburg
+25280	هاريسبرج	US	Harrisburg		هاريسبرغ بنسيلفانيا
+25280	هاريسبرج	US	Harrisburg		هاريسبرگ پنسيلڤانيا
+40921	هونيارا	SB	Honiara
+2814	هاله	DE	Halle	سكسونيا أنهالت
+2814	هاله	DE	Halle	سكسونيا أنهالت	هله
+38733	هيلينا	US	Helena	مونتانا
+38733	هيلينا	US	Helena	مونتانا	هلينا مونتانا
+45313	هراة	AF	Herat
+45313	هراة	AF	Herat		هرات
+45313	هراة	AF	Herat		هيرات
+132754	أربيل	IQ	Erbil		هولير
+36399	هويه	VN	Huế
+9920	هارلم	NL	Haarlem
+9920	هارلم	NL	Haarlem		هارليم
+168652	هرجيسا		Hargeisa
+168652	هرجيسا		Hargeisa		هرجيسه
+72818	هايفونغ	VN	Haiphong
+72818	هايفونغ	VN	Haiphong		هيفونج
+189823	هايكو	CN	Haikou
+181376	غرودنو	BY	Hrodna		هرودنا
+133116	هاميلتون	CA	Hamilton
+133116	هاميلتون	CA	Hamilton		هميلتون انتاريو
+133116	هاميلتون	CA	Hamilton		هميلتون
+715	هايلبرون	DE	Heilbronn
+535534	هوهوت	CN	Hohhot
+160544	كاندية	GR	Heraklion		هيراكليون
+160544	كاندية	GR	Heraklion		هيراقليون
+152491	هرتسليا		Herzliya
+3185	هيلدسهايم	DE	Hildesheim
+3185	هيلدسهايم	DE	Hildesheim		هلدسهايم
+79860	هنتسفيل	US	Huntsville
+79860	هنتسفيل	US	Huntsville		هانتسفيل
+79860	هنتسفيل	US	Huntsville		هانتزفبل الاباما
+185125	هاماماتسو	JP	Hamamatsu
+185125	هاماماتسو	JP	Hamamatsu		هاماماتسو شيزوكا
+25411	هلسينغبورغ	SE	Helsingborg
+28587	همدان	IR	Hamadan
+28587	همدان	IR	Hamadan		همذان
+2880	هام	DE	Hamm
+2871	هاغن	DE	Hagen
+2871	هاغن	DE	Hagen		هاجن
+45942	عنابة	DZ	Annaba		هيبون
+2904	هيرنه	DE	Herne
+58570	هاندان	CN	Handan
+26418	هاكوداته	JP	Hakodate
+26418	هاكوداته	JP	Hakodate		هاكوداتي
+49267	هندرسون	US	Henderson	نيفادا
+178835	بعلبك	LB	Baalbek		هياكل بعلبك
+178835	بعلبك	LB	Baalbek		هيليوبوليس
+26521	هالمستاد	SE	Halmstad
+59173	هويزو	CN	Huizhou
+200028	هاميلتون	NZ	Hamilton
+200028	هاميلتون	NZ	Hamilton		هاميلتون نيوزيلندا
+200028	هاميلتون	NZ	Hamilton		هاملتون نيوزيلندا
+207322	هوامبو	AO	Huambo
+58780	هَسِلت	BE	Hasselt
+58780	هَسِلت	BE	Hasselt		هاسلت
+58780	هَسِلت	BE	Hasselt		هصلط
+3802	هاناو	DE	Hanau
+3802	هاناو	DE	Hanau		هانو
+103725	هافنارفيوردور	IS	Hafnarfjörður
+180139	هرادتس كرالوفه	CZ	Hradec Králové
+180139	هرادتس كرالوفه	CZ	Hradec Králové		هراديتش كرالوفي
+109356	هامهنغ	KP	Hamhung
+209801	هيميجي، هيوغو	JP	Himeji
+157260	هورليفكا	UA	Horlivka
+144663	هنغيانغ	CN	Hengyang
+190184	هرر	ET	Harar
+360178	هواينان	CN	Huainan
+202158	هامينلينا	FI	Hämeenlinna
+152379	هود هشارون		Hod HaSharon
+26881	هيليسينكور	DK	Helsingør
+9934	هيلفرسوم	NL	Hilversum
+204720	هيرفورد	GB	Hereford
+71355	هوانغقانغ	CN	Huanggang
+190235	هورسينس	DK	Horsens
+30985	هاميلتون، جزر برمودا	BM	Hamilton
+49276	هياليه	US	Hialeah
+6869	هايدنهايم	DE	Heidenheim an der Brenz
+4062	هاملن	DE	Hamelin
+208863	هاتشيؤوجي	JP	Hachiōji-shi
+244154	هولغوين	CU	Holguin
+332753	هيزي	CN	Heze
+201812	هدرسفيلد	GB	Huddersfield
+9844	هيلموند	NL	Helmond
+491114	هايوارد	US	Hayward
+138578	هوبوكين	US	Hoboken
+71204	هوانغشي	CN	Huangshi
+59205	هيوان	CN	Heyuan
+360268	هوايبي	CN	Huaibei
+58724	هنغشوي	CN	Hengshui
+29245	هيستينغز	GB	Hastings
+42664	هوتشو	CN	Huzhou
+515573	هانتشونغ	CN	Hanzhong
+191914	هاتشينوه	JP	Hachinohe
+416922	هوايهوا	CN	Huaihua
+571033	هولونبوير	CN	Hulunbuir
+234453	هوليوود	US	Hollywood	فلوريدا
+36160	هوي أن	VN	Hội An
+10006	هينجيلو	NL	Hengelo
+6938	هوف	DE	Hof
+75379	هولوداو	CN	Huludao
+243863	هيغاشي-أوساكا	JP	Higashiōsaka-shi
+186254	هاسكوفو	BG	Haskovo
+216258	هيلو	US	Hilo
+42160	هواسونغ	KR	Hwaseong
+7072	هلبرشتات	DE	Halberstadt
+572089	هيشي	CN	Hechi
+3038	هليغولاند	DE	Heligoland
+270912	هيراكاتا	JP	Hirakata
+193103	هرسك نوفي	ME	Herceg Novi
+342043	هامبتون	US	Hampton	فرجينيا
+502199	هيراتسوكا، كاناغاوا	JP	Hiratsuka
+349982	هيغانغ	CN	Hegang
+31610	هرازدان	AM	Hrazdan
+191106	هابسالو	EE	Haapsalu
+192904	هافروف	CZ	Havířov
+194087	هيروساكي	JP	Hirosaki
+27393	هرنينغ	DK	Herning
+404301	هيبى	CN	Hebi
+27136	الهفوف	SA	Hofuf
+81824	هيلسبورو	US	Hillsboro	أوريغن
+651286	هات ياي	TH	Hat Yai
+255684	هالين	AT	Hallein
+572014	هيشو	CN	Hezhou
+21159	هوسوم	DE	Husum
+688596	هاوثورني	US	Hawthorne
+752681	ألهامبرا	US	Alhambra
+180470	هوانغشان	CN	Huangshan
+124375	هدمزوفازارهلي	HU	Hódmezővásárhely
+3971	هرفورد	DE	Herford
+241808	هنغتينغتون	US	Huntington
+826561	هاليفاكس	GB	Halifax
+8336	هوكنهايم	DE	Hockenheim
+755559	هاجرستاون	US	Hagerstown
+7040	هومبورغ	DE	Homburg
+236197	هينو	JP	Hino	طوكيو
+63970	هيراسايو	CH	Herisau
+27425	هيليرود	DK	Hillerød
+240489	هيغاشيموراياما	JP	Higashimurayama
+4082	هاتينغن	DE	Hattingen
+79924	هت سبرينغز	US	Hot Springs	أركنساس
+793809	هواراس	PE	Huaraz
+984788	هايدونغ	CN	Haidong
+864827	هلوخيف	UA	Hlukhiv
+773516	هيسبيريا	US	Hesperia
+79950	هوفر	US	Hoover
+852673	هاملتن	US	Hamilton
+386635	هيكونا	JP	Hikone
+375185	هانفورد	US	Hanford
+273030	هاريدوار	IN	Haridwar
+3240427	هارنوساند	SE	Härnösand
+384464	هاتيسبورغ	US	Hattiesburg
+948188	هيميت	US	Hemet
+633922	هيتاتشي	JP	Hitachi
+4060	هورت	DE	Hürth
+463171	هاندا، آيتشي	JP	Handa
+3985	هيرتن	DE	Herten
+736897	هاتسوكايجي	JP	Hatsukaichi
+2889503	هار براخا		Har Brakha
+138458	هاكينساك	US	Hackensack
+215829	هاروغيت	GB	Harrogate
+653372	هیغاشیهیروشیما، هیروشیما	JP	Higashihiroshima
+504394	هانوكو	PE	Huánuco
+936919	هوليستير	US	Hollister
+486562	هلمشتيت	DE	Helmstedt
+856860	هاموند	US	Hammond	إنديانا
+1615401	هرتسوغن آوراخ	DE	Herzogenaurach
+631194	هاي بوينت	US	High Point
+868869	هارلينغن	US	Harlingen
+761130	هينيتشيسك	UA	Henichesk
+317830	هيغاشيكورومه	JP	Higashikurume
+502209	هوفا	JP	Hōfu-shi
+54132	هافر هيل	US	Haverhill
+1104	هيمر	DE	Hemer
+4094	هيلدن	DE	Hilden
+42159	هانام	KR	Hanam
+215752	هارتلبول	GB	Hartlepool
+698591	هوونامس	AT	Hohenems
+852729	هارلو	GB	Harlow
+317827	هاناماكي، إيواته	JP	Hanamaki
+16100	هيرنبرغ	DE	Herrenberg
+207753	هوفينكا	FI	Hyvinkää
+1637790	هوليوك	US	Holyoke	ماساتشوستس
+460806	هادانو، كاناغاوا	JP	Hadano
+14833	هاينسبرغ	DE	Heinsberg
+14904	هويرسفيردا	DE	Hoyerswerda
+207095	هوي	BE	Huy
+1583289	هيمبستيد	US	Hempstead	نيويورك
+502264	هوميني	SK	Humenné
+864885	هانتسفيل	US	Huntsville	تكساس
+524407	هيبنهايم	DE	Heppenheim
+9928	هيمستيده	NL	Heemstede
+714865	هياجو	KP	Haeju
+713310	هوالين	TW	Hualien City
+9930	هيرهوخوفارد	NL	Heerhugowaard
+6916	هرتسوغنرات	DE	Herzogenrath
+851027	هونتينغتون بارك	US	Huntington Park
+489829	هييسان	KP	Hyesan
+576671	هايلاند بارك	US	Highland Park	إلينوي
+240891	هيغاشيومي	JP	Higashiōmi-shi
+9926	هيمسكيرك	NL	Heemskerk
+64116	هاي ويكومب	GB	High Wycombe
+492322	هايدة	DE	Heide
+280557	هومستيد	US	Homestead
+696772	هيتاتشي-ناكا	JP	Hitachinaka
+68286	هورغن	CH	Horgen
+13077	هوالبين	CL	Hualpén
+210003	هاله	BE	Halle
+494529	هشينغن	DE	Hechingen
+828712	هيرموسا بيتش	US	Hermosa Beach
+268638	هادياتش	UA	Hadiach
+990001	هيرويكا نوغاليس	MX	Heroica Nogales
+367780	هامنة	FI	Hamina
+849934	هينولا	FI	Heinola
+693577	هايلاند	US	Highland	كاليفورنيا
+6961	هيننف	DE	Hennef
+694308	هابيكينو	JP	Habikino
+996056	هرقلية	TR	Ereğli	ولاية قونية
+954596	هافليتشكوف برود	CZ	Havlíčkův Brod
+4131	هميلتون	GB	Hamilton
+16107	هوكستر	DE	Höxter
+210087	هرموبوليس	GR	Ermoupoli
+27678	هولستيبرو	DK	Holstebro
+233369	هانجا روا	CL	Hanga Roa
+390788	هيغاشي ياماتو	JP	Higashiyamato
+271090	هيرسون	FR	Hirson
+1024667	هزاري باغ	IN	Hazaribagh
+9939	هاوزن	NL	Huizen
+999123	هنتنغتون	US	Huntington	نيويورك
+270465	هامورا	JP	Hamura
+216790	هانكو	FI	Hanko
+495802	هيكينان، آيتشي	JP	Hekinan
+36354	هاي دونج	VN	Hải Dương
+10044	هاوتن	NL	Houten
+82690	هورب أم نيكار	DE	Horb am Neckar
+959512	هاستينغس	US	Hastings
+1994691	هاينزفيل	US	Hinesville
+696407	هاكوسان، إيشيكاوا	JP	Hakusan
+165140	هيرنهوت	DE	Herrnhut
+958555	هتشنسون	US	Hutchinson
+211033	هيرستال	BE	Herstal
+128674	هونتشون	CN	Hunchun
+378225	هاغي	JP	Hagi
+357038	هوستوميل	UA	Hostomel
+823907	هيغاشيماتسوياما	JP	Higashimatsuyama
+503181	هرتسبرغ آم هارتس	DE	Herzberg am Harz
+9932	هي لو	NL	Heiloo
+642964	هيودكسفال	SE	Hudiksvall
+985521	هيرويكا غوايماس	MX	Heroica Guaymas
+624352	هولابرون	AT	Hollabrunn
+850472	هانو	JP	Hannō
+842011	هاندلوفا	SK	Handlová
+1057071	هايز	US	Hays
+615006	هو	GH	Ho
+79441	هومير	US	Homer
+14896	هوفهايم أم تاونوس	DE	Hofheim am Taunus
+961975	هانيبال	US	Hannibal
+58797	هاتيم	NL	Hattem
+321778	هودونين	CZ	Hodonín
+335955	هيندرسونفيل	US	Hendersonville
+162717	هامينكلن	DE	Hamminkeln
+845461	هوبكينزفيل	US	Hopkinsville
+55425	هولتسميندن	DE	Holzminden
+10013	هاردنبيرخ	NL	Hardenberg
+29868	هادرسلف	DK	Haderslev
+948140	هيركوليس	US	Hercules
+998227	هوريشني بلافني	UA	Horishni Plavni
+574553	هايسين	UA	Haisyn
+25610	هامبستاد	GB	Hampstead
+1010782	هوبز	US	Hobbs
+981218	هيرفورد	US	Hereford
+10003	هاكسبيرخن	NL	Haaksbergen
+18998	هيربورن	DE	Herborn
+509739	هويي	RW	Butare
+588976	هاباراندا	SE	Haparanda
+6715	هايدناو	DE	Heidenau
+146450	هاليتش	UA	Halych
+983652	هالف موون باي	US	Half Moon Bay
+723677	هوارال	PE	Huaral
+11285	هيتاودا	NP	Hetauda
+186557	هالدنسليبن	DE	Haldensleben
+538725	هندريك- إيدو- أمباخت	NL	Hendrik-Ido-Ambacht
+79700	هوموود	US	Homewood	ألاباما
+504348	هيلدبورغهاوزن	DE	Hildburghausen
+277162	هامرسميث	GB	Hammersmith
+225774	هاله	DE	Halle	شمال الراين-وستفاليا
+986548	هالانديل بيتش	US	Hallandale Beach
+14884	هوكلهوفن	DE	Hückelhoven
+564765	هايلباد هايليغنشتات	DE	Heilbad Heiligenstadt
+1001742	هولاند	US	Holland
+819595	هاشيما	JP	Hashima
+328601	هيرادو	JP	Hirado
+302785	هاملبورغ	DE	Hammelburg
+478797	هاريل بيك	BE	Harelbeke
+1002052	هواتشو	PE	Huacho
+847665	هسلهولم	SE	Hässleholm
+511935	هاريسونبورغ	US	Harrisonburg
+825272	هوكوتو، ياماناشي	JP	Hokuto
+984863	هویهويتينانكو	GT	Huehuetenango
+60475	هارلينجن	NL	Harlingen
+161673	هايليغنهاوس	DE	Heiligenhaus
+1999235	هوبرت	US	Hobart	إنديانا
+48888	هويريونغ	KP	Hoeryong
+959425	هافري	US	Havre
+873565	هونجو	JP	Honjō-shi
+529185	هارن	DE	Haren
+734134	هندرسون	US	Henderson	كنتاكي
+569692	هونفلد	DE	Hünfeld
+490449	هوفغايزمار	DE	Hofgeismar
+577415	هانتشنغ	CN	Hancheng
+1012388	هوفمان استيتس	US	Hoffman Estates
+386968	هيتا، أويتا	JP	Hita
+646886	هيمي، توياما	JP	Himi
+583462	هنينغسدورف		Hennigsdorf
+828736	هيبينغ	US	Hibbing
+923815	هوود ريفير	US	Hood River
+932116	هيليخوم	NL	Hillegom
+850388	هايوغا، ميازاكي	JP	Hyūga-shi
+695930	هيراكاوا	JP	Hirakawa
+1186937	هازلتون	US	Hazleton
+823502	هيكاري	JP	Hikari
+636910	هيتسينغ	AT	Hietzing
+80008	هوب	US	Hope
+861255	هيغاشيكاغاوا، كاغاوا	JP	Higashikagawa
+383723	هيريننتالز	BE	Herentals
+181504	هورستل	DE	Hörstel
+336330	هاريسون	US	Harrison	نيوجيرسي
+857256	هاسودا	JP	Hasuda
+11337	هيردكه	DE	Herdecke
+600761	هورن ليك	US	Horn Lake
+2033307	هوبر هايتس	US	Huber Heights
+930449	هورودوك	UA	Horodok	مقاطعة لفيف
+3532	هيميل هيمبستيد	GB	Hemel Hempstead
+685640	هانتينغدون	GB	Huntingdon
+668897	هار أدار		Har Adar
+79499	هيلينا	US	Helena	ألاباما
+569626	هاترسهايم آم ماين	DE	Hattersheim am Main
+242880	هورن-باد ماينبرغ	DE	Horn-Bad Meinberg
+1013717	هامتراميك	US	Hamtramck
+577973	هارفي	US	Harvey	إلينوي
+765884	هاتشيمانتاي، إيواته	JP	Hachimantai
+842301	هوكوتو	JP	Hokuto
+847565	هانيا	JP	Hanyū-shi
+545340	هوين نويندورف	DE	Hohen Neuendorf
+510543	هوشتات أن در آيش	DE	Höchstadt an der Aisch
+20073	هوينشتاين-إرنستال	DE	Hohenstein-Ernstthal
+842098	هاشيموتو	JP	Hashimoto
+263877	هوسكفارنا	SE	Huskvarna
+533826	هسيش أولدندورف	DE	Hessisch Oldendorf
+225729	هارزهفينكل	DE	Harsewinkel
+2974	هان	DE	Haan
+80314	هاريسون	US	Harrison	أركنساس
+79912	هولبروك	US	Holbrook	أريزونا
+823927	هيغاشينا، ياماغاتا	JP	Higashine
+838663	هيتاتشي-أوتا	JP	Hitachiōta-shi
+129935	هيريمان	US	Herriman
+15716	هيوكي	JP	Hioki
+905721	هيداكا	JP	Hidaka	محافظة سايتاما
+747545	هنتنغتون	US	Huntington	إنديانا
+432055	هامادا، شيمانه	JP	Hamada
+750935	هايلندز رانش	US	Highlands Ranch
+1988967	هورون	US	Huron	داكوتا الجنوبية
+985355	هاوييان غاردينس	US	Hawaiian Gardens
+630874	هيليارد	US	Hilliard
+492659	هاسفورت	DE	Haßfurt
+521132	هيلبولتشتاين	DE	Hilpoltstein
+516448	هايغر	DE	Haiger
+427153	هايلسبرون	DE	Heilsbronn
+982462	هيلزبورو	US	Hillsboro	تكساس
+1203862	هيغاشياما-كو	JP	Higashiyama-ku
+505909	هوشتات أن در دوناو	DE	Höchstädt an der Donau
+953012	هاردينكسفيلد- خيسيندام	NL	Hardinxveld-Giessendam
+963585	هازلوود	US	Hazelwood
+1015690	هاستينجس، نيوزيلندا	NZ	Hastings
+26500	هالتوم سيتي	US	Haltom City
+2273128	هيرناندو	US	Hernando
+1778806	هابي فالي	US	Happy Valley
+838681	هيتاتشي-أوميا	JP	Hitachiōmiya-shi
+502865	هيرسبروك	DE	Hersbruck
+79257	هويتاون	US	Hueytown
+527883	هولتسغيرلينغن	DE	Holzgerlingen
+579848	هدسن	US	Hudson
+504820	هار	DE	Haar
+569659	هويزنشتام	DE	Heusenstamm
+81012	همسباخ	DE	Hemsbach
+754773	هلوهوفيتس	SK	Hlohovec
+2153814	هينز سيتي	US	Haines City
+2028564	هيكري	US	Hickory
+1992894	هوبكنز	US	Hopkins
+5567	هالفر	DE	Halver
+663011	هادسوند	DK	Hadsund
+994793	هاستينغز	US	Hastings	منيسوتا
+852598	هيلدسبورغ	US	Healdsburg
+1609522	هربرشتينغن	DE	Herbrechtingen
+390162	هوشي	RO	Huși
+26497	هورست	US	Hurst
+1517614	هايلي	US	Hailey
+506864	هيربولتسهايم	DE	Herbolzheim
+503226	هاربورغ	DE	Harburg
+388503	هوما	US	Houma
+3476507	هارريسون	US	Harrison
+857297	هوكوتا	JP	Hokota
+511872	هيغاشي-ماتسوشيما، مياغي	JP	Higashimatsushima
+698719	هويتشون	KP	Huichon
+502235	هوبويل	US	Hopewell
+482520	هولاداي	US	Holladay
+255888	هاوتسنبرغ	DE	Hauzenberg
+2028183	هانترسفيل	US	Huntersville
+755271	هامدن	US	Hamden
+1120621	هار جيلو		Har Gilo
+847319	هيدا غيفو	JP	Hida
+861292	هيتويوشي	JP	Hitoyoshi
+260479	هولزكيرشن	DE	Holzkirchen
+760224	هولا بريستان	UA	Hola Prystan
+990616	هارويتش	GB	Harwich
+1011171	هيلسبورووغ	US	Hillsborough
+819670	هانان	JP	Hannan
+754367	هايتسفيل	US	Hyattsville
+505856	هايغرلوخ	DE	Haigerloch
+754475	هافر دي غريس	US	Havre de Grace
+982040	هاركر هايتس	US	Harker Heights
+482646	هوريكان	US	Hurricane	يوتا
+822585	هاكوي، إيشيكاوا	JP	Hakui
+11038	هوكيسفاغن	DE	Hückeswagen
+302632	هالشتات	DE	Hallstadt
+482805	هيبر سيتي	US	Heber City
+10949	هيلشنباخ	DE	Hilchenbach
+1014071	هاموند	US	Hammond	لويزيانا
+595281	هياليه غاردنز	US	Hialeah Gardens
+1922555	هيرميستون	US	Hermiston
+629849	هاتفان	HU	Hatvan
+19788	هاتفيلد	GB	Hatfield
+628190	هير ريدن	DE	Herrieden
+576252	هاريسبورغ	US	Harrisburg	إلينوي
+2273202	هولي سبرينغز	US	Holly Springs	مسيسيبي
+71123	هاينيشن	DE	Hainichen
+632750	هخهايم أم ماين	DE	Hochheim am Main
+819387	هابافيسي	FI	Haapavesi
+1515168	هايدن	US	Hayden
+516540	هايليغنهافن	DE	Heiligenhafen
+494110	هلمبرشتس	DE	Helmbrechts
+79242	هارتسيل	US	Hartselle
+2422345	هيت	IQ	Hīt
+678740	هينديرسونفيل	US	Hendersonville
+12891494	هندرسون	US	Henderson	كارولاينا الشمالية
+519344	هيرمسكايل	DE	Hermeskeil
+1986612	هوتشينسون	US	Hutchinson
+577450	هاسيندا هايتس	US	Hacienda Heights
+544699	هرتسبرغ	DE	Herzberg
+1624192	هويما	UG	Hoima
+130324	هوا بنه	VN	Hòa Bình
+2027902	هافلوك	US	Havelock
+219856	هورودوك	UA	Horodok	خملنيتسكي أوبلاست
+131908	هانوفر	US	Hanover	نيوهامبشير
+987113	هام ليك	US	Ham Lake
+868666	هرشي	US	Hershey
+316211	هابايارفي	FI	Haapajärvi
+976567	هوندو	US	Hondo
+498521	هازلونه	DE	Haselünne
+3347430	هاتهزاري	BD	Hathazari Upazila
+664723	هندرسون	US	Henderson	تكساس
+565530	هادامار	DE	Hadamar
+368598	هارتبرغ	AT	Hartberg
+602629	هونغن	DE	Hungen
+1084539	هاممونتون	US	Hammonton
+954812	هوركي	BY	Horki
+538066	هيرشآيد	DE	Hirschaid
+2360629	هاناهان	US	Hanahan
+181541	هورستمار	DE	Horstmar
+499599	هامُنت-آخل	BE	Hamont-Achel
+326437	هويباخ	DE	Heubach
+504040	هافلبرغ	DE	Havelberg
+1020058	هورودنيا	UA	Horodnia
+1774840	هوغو	US	Hugo	أوكلاهوما
+1069687	هارلم الشرقية	US	East Harlem
+534259	همينغن	DE	Hemmingen
+1913788	هوغو	US	Hugo	منيسوتا
+1000333	هوانكافليكا	PE	Huancavelica
+2030155	هولي سبرينغز	US	Holly Springs	كارولاينا الشمالية
+671040	هاكونه، كاناغاوا	JP	Hakone
+988554	هايد بارك	US	Hyde Park	نيويورك
+54961	هارو	GB	Harrow
+947405	هارودسبورغ	US	Harrodsburg
+558616	هومبرغ	DE	Homberg
+577950	هيرين	US	Herrin
+990621	هوكويام	US	Hoquiam
+969349	هوتو	US	Hutto
+543232	هيرينجسدورف	DE	Heringsdorf
+591848	هايفورون	UA	Haivoron
+166002	هوت العليا	NZ	Upper Hutt
+391077	هانوور بارك	US	Hanover Park
+483297	هايلاند	US	Highland	يوتا
+526353	هارتسغروده	DE	Harzgerode
+2916639	هولدا		Hulda
+12429	هوتون	US	Houghton
+36519	ها جيانج	VN	Hà Giang
+575682	هارفارد	US	Harvard
+1964172	هاربر وودز	US	Harper Woods
+502960	هيرشاو	DE	Hirschau
+123624	هولبورن	GB	Holborn
+2153091	هولي هيل	US	Holly Hill
+19798	هيتشن	GB	Hitchin
+1373962	هيرندون	US	Herndon
+505862	هايترسهايم	DE	Heitersheim
+1330839	هاكاتا-كو	JP	Hakata-ku
+653326	هليتش	SK	Holíč
+50883	هيتشتيت	DE	Hettstedt
+2305817	هينغهام	US	Hingham
+502445	هايدك	DE	Heideck
+577695	هيكوري هيلز	US	Hickory Hills
+572535	هيتسآكر	DE	Hitzacker
+1001183	هيديمورا	SE	Hedemora
+738563	هاكا	MM	Hakha
+155330	هنيفان	UA	Hnivan
+1924152	هيرمانتاون	US	Hermantown
+3452166	هيكسفيلي	US	Hicksville
+425877	هاردغسن	DE	Hardegsen
+1378011	هورنيل	US	Hornell
+1009192	هوبكينتون	US	Hopkinton	ماساتشوستس
+83132	هوفينغن	DE	Hüfingen
+69383	هينفيل	CH	Hinwil
+989616	هوف	GB	Hove
+503048	هولفلد	DE	Hollfeld
+79671	هيفلن	US	Heflin
+583354	هازل بارك	US	Hazel Park
+720668	هشتغرد	IR	Hashtgerd
+1025593	هام الشرقية	GB	East Ham
+1008645	هيث	US	Heath	أوهايو
+3239635	هوغسون	US	Hughson
+504225	هوتهورم	DE	Hutthurm
+1144366	هازارد	US	Hazard
+650274	هوفاليز	BE	Houffalize
+964431	هاريسونفيل	US	Harrisonville
+720828	هندوار	IN	Handwara
+1940673	هولي سبرينجز	US	Holly Springs
+742785	هامبورغ	US	Hamburg
+164009	هوفهايم بايرن	DE	Hofheim in Unterfranken
+79462	هاميلتون، ألاباما	US	Hamilton
+999293	هيويت	US	Hewitt
+6780	هونشتاين	DE	Hohnstein
+250908	هايلاند فيلدج	US	Highland Village
+79858	هيدلاند	US	Headland
+613842	هايسفيل	US	Haysville	كانساس
+1901253	هارلان	US	Harlan
+724638	هوخستراتن	BE	Hoogstraten
+50899	هور-غرنتسهاوزن	DE	Höhr-Grenzhausen
+491402	هماو	DE	Hemau
+514715	هينغيرسبيرغ	DE	Hengersberg
+80675	هايمسهايم	DE	Heimsheim
+2371766	هاريسون	US	Harrison	أوهايو
+955555	هولدريج	US	Holdrege
+1019389	هدسون	US	Hudson
+1144544	هايلاند بارك	US	Highland Park	ميشيغان
+817118	هوفن	IS	Höfn
+71129	هارتا	DE	Hartha
+970412	هيمبستيد	US	Hempstead	تكساس
+2427450	هشتبر	IR	Hashtpar
+622764	هيمارا	AL	Himarë
+505729	هموور	DE	Hemmoor
+974345	هامبل	US	Humble
+2649652	هورون	US	Huron	كاليفورنيا
+2134249	هوموود	US	Homewood	إلينوي
+576279	هايلاند	US	Highland	إلينوي
+3127977	هارتفورد سيتي	US	Hartford City
+945362	هامبتون	US	Hampton	نيوهامبشير
+861256	هيرانو-كو	JP	Hirano-ku
+576636	هوامانتلا	MX	Huamantla
+1020362	هينكلي	GB	Hinckley
+1134006	هيغاشي-كو	JP	Higashi-ku	هوكايدو
+5644	هالنبرغ	DE	Hallenberg
+239370	هايترباخ	DE	Haiterbach
+1025283	هامبانتوتا	LK	Hambantota
+2417176	هودسون	US	Hudson
+631666	هولتفيلي	US	Holtville
+490514	هيغاشيودوغاوا-كو	JP	Higashiyodogawa-ku
+519928	هأغ	DE	Haag in Oberbayern
+939529	هينديل	US	Hinsdale
+602520	هاميلتون	US	Hamilton	مونتانا
+148974	هوروكيف	UA	Horokhiv
+558563	هسيش ليشتناو	DE	Hessisch Lichtenau
+1018245	هايلاند هايتس	US	Highland Heights	أوهايو
+2359234	هيلفيو	US	Hillview
+755773	هارينغتون	US	Harrington
+1922650	هياواثا	US	Hiawatha
+254769	هوكيسين	US	Hockessin
+1007845	هولدنفيل	US	Holdenville
+80096	هيبير سبرينغز	US	Heber Springs
+149787	هندون	GB	Hendon
+764830	هرقلية	TR	Araklı district	ولاية طربزون
+506856	هاوزاخ	DE	Hausach
+522390	هوهنمولزن	DE	Hohenmölsen
+1192964	هودوغايا-كو	JP	Hodogaya-ku
+2159033	هيلزبورو	US	Hillsboro	أوهايو
+157520	هورودينكا	UA	Horodenka
+5637733	هاديجيا	NG	Hadejia
+932018	هايلاند ،مقاطعة ليك	US	Highland
+865925	هونفوس	NO	Hønefoss
+429467	هيو	SE	Hjo
+975198	هاني	TR	Hani
+534476	هاخنبورغ	DE	Hachenburg
+828850	هنوشتا	SK	Hnúšťa
+1628817	هيرفاس	ES	Hervás
+2544149	هاستينغز	US	Hastings	ميشيغان
+2255383	هانتلي	US	Huntley
+1085981	هاكيتستاون	US	Hackettstown
+964591	هاردن	US	Hardin
+541669	هاغنباخ	DE	Hagenbach
+79707	هوكس بلف	US	Hokes Bluff
+219869	هوروديشتشي	UA	Horodyshche
+1186376	هيرميتاغ	US	Hermitage
+979346	هورايزن سيتي	US	Horizon City
+1922641	هامبتون	US	Hampton	آيوا
+990253	هنلي أون تيمز	GB	Henley-on-Thames
+73542	هيرولدسبيرغ	DE	Heroldsberg
+1012303	هازلهورست	US	Hazlehurst	مسيسيبي
+507637	هورون	US	Huron	أوهايو
+520821	هري بور	PK	Haripur
+2373817	هيلزدال	US	Hillsdale
+507581	هورنبرغ	DE	Hornberg
+2889380	هزورعيم		HaZor'im
+1629019	هورشام	AU	Horsham
+861264	هيغاشيسوميوشي-كو	JP	Higashisumiyoshi-ku
+520240	هردورف	DE	Herdorf
+1009987	هوبارد	US	Hubbard
+268791	هلوبيني	UA	Hlobyne
+631178	هارتسفيل	US	Hartsville	كارولاينا الجنوبية
+2022317	هونسلو	GB	Hounslow
+547313	هودغنفيل	US	Hodgenville
+200138	هايمباخ	DE	Heimbach
+1631984	هويل	US	Howell
+981445	هيدالغو	US	Hidalgo
+926940	هامبتون	US	Hampton	جورجيا
+2028024	هاريسبورغ	US	Harrisburg	كارولاينا الشمالية
+1566951	هابو	SE	Habo
+575417	هيلزبورو	US	Hillsboro	إلينوي
+1141853	هينسشتي	MD	Hîncești
+1569368	هارتفورد	US	Hartford	ويسكونسن
+677745	هيغاشيورا	JP	Higashiura
+129996	هيروم	US	Hyrum
+1641785	هوارتي	ES	Huarte
+2729563	هازلهورست	US	Hazlehurst	جورجيا
+1075882	هاناميغاوا-كو	JP	Hanamigawa-ku
+2028013	هوب ميلز	US	Hope Mills
+2081308	هوبرت	US	Hobart	أوكلاهوما
+937736	هت سبرينغز	US	Hot Springs	داكوتا الجنوبية
+2025231	هابفيل	US	Hapeville
+482638	هوبر	US	Hooper
+2418271	هوكسيت	US	Hooksett
+268814	هريبينكا	UA	Hrebinka
+374159	هكلينغن	DE	Hecklingen
+2002161	هونتينغبورغ	US	Huntingburg
+168701	هويا	DE	Hoya
+14433	هويتشورابا	CL	Huechuraba
+990103	هافرفوردويست	GB	Haverfordwest
+429358	هاليتسفيل	US	Hallettsville
+994778	هاي سبرنغز	US	High Springs
+79571	هينسفيل	US	Hanceville
+1138378	هوليوود هيلز	US	Hollywood Hills
+889116	هرسين	IR	Harsin
+1519612	هيبورن	US	Heyburn
+856402	هوربانوفو	SK	Hurbanovo
+129956	هاريسفيل	US	Harrisville
+855011	هفش	HU	Heves
+2599354	هازل كرست	US	Hazel Crest
+314808	هاغونوي	PH	Hagonoy
+1011290	هاسكوي	TR	Hasköy
+846431	هرينوفا	SK	Hriňová
+79676	هيلينا ويست هيلانا	US	Helena-West Helena
+978707	هوشوفيتسه	CZ	Hořovice
+678138	هايز	GB	Hayes
+261132	هوربرانز	AT	Hörbranz
+962387	هيلزبورو	US	Hillsboro	ميزوري
+277434	هيغاشينادا-كو	JP	Higashinada-ku
+4072051	هشتغريا	BD	Atgharia Upazila
+975411	هاميلتون	US	Hamilton	تكساس
+2281658	هادينغتون	GB	Haddington
+2901483	هولتون	US	Holton
+80186	هانتسفيل	US	Huntsville	أركنساس
+195322	هينيغاران	PH	Hinigaran
+3710418	هافرستراو	US	Haverstraw
+2273367	هوليوك	US	Holyoke	كولورادو
+947400	هكسهام	GB	Hexham
+985701	هيغاشيناري-كو	JP	Higashinari-ku
+3458917	هارتسفيل	US	Hartsville	تينيسي
+973936	هنريتا	US	Henrietta	تكساس
+2181592	هارفي	US	Harvey	لويزيانا
+974187	هاسكل	US	Haskell
+971430	هارويتش	US	Harwich
+1008927	هيلزبورو	US	Hillsborough	كارولاينا الشمالية
+966428	هيرمان	US	Hermann
+239989	هيساريا	BG	Hisarya
+1707839	هالدواني	IN	Haldwani
+2266776	هاريسبورغ	US	Harrisburg	داكوتا الجنوبية
+2572391	هايلاند هايتس	US	Highland Heights	كنتاكي
+2278965	هنريتا	US	Henryetta	أوكلاهوما
+1976009	هاروارد هايتس	US	Harwood Heights
+577233	هيلوتيس	US	Helotes
+929286	هيرن باي	GB	Herne Bay
+2713588	هرلينغام، بوينس آيرس	AR	Hurlingham
+483232	هايد بارك	US	Hyde Park	يوتا
+425070	هالتون هيلس	CA	Halton Hills
+1342807	هاياما	JP	Hayama
+2674802	هيلسايد	US	Hillside
+1202229	هوانج	ZW	Hwange
+2586340	هوت سبرينغز	US	Hot Springs Village
+2414338	هولبروك	US	Holbrook	ماساتشوستس
+2689189	هايسفيل	US	Hayesville	أوريغن
+3452350	هونتينغتون ستاشن	US	Huntington Station
+129993	هلبر	US	Helper
+1208020	هينو	JP	Hino	شيغا
+570334	هرينغن	DE	Heringen
+596394	هوليستون	US	Holliston
+2229176	هاراهان	US	Harahan
+1155297	هاريما	JP	Harima
+2559706	هانوفر	US	Hanover	ماساتشوستس
+720586	هشترود	IR	Hashtrud
+2429617	هانسون	US	Hanson
+3476502	هاوبباوج	US	Hauppauge
+1154806	هينوده-ماتشي	JP	Hinode
+385346	هالديماند	CA	Haldimand County
+170405	هوينبرغ أن در إيغر	DE	Hohenberg an der Eger
+2671497	هووارد	US	Howard
+2559867	هولدين	US	Holden
+2450077	هارا	US	Harrah
+575321	هنري	US	Henry
+2414193	هول	US	Hull	ماساتشوستس
+147816	هاراخوف	CZ	Harrachov
+124394	هايبري	GB	Highbury
+2603403	هاسيلبور	PK	Hasilpur
+1375920	هانتينغتون	US	Huntington
+1934446	هينكلي	US	Hinckley
+1012535	هيلستون	GB	Helston
+1026833	هوماهواكا	AR	Humahuaca
+82453	هاينغن	DE	Hayingen
+82292	هتينغن	DE	Hettingen
+2369392	هولت	US	Holt
+1854660	هوم غاردينس	US	Home Gardens
+928349	هشيار بور	IN	Hoshiarpur
+1708143	هردوي	IN	Hardoi
+2469849	همبولت	US	Humboldt
+3098591	هنريتا	US	Henrietta	نيويورك
+1376470	هدسونفيل	US	Hudsonville
+80122	هيوستن	US	Houston	ألاسكا
+753632	هامبستيد	US	Hampstead	ماريلند
+982025	هيتشكوك	US	Hitchcock
+571376	هيبنر	US	Heppner
+1075622	هيلزبورو	US	Hillsboro	داكوتا الشمالية
+1203004	هيرايزومي	JP	Hiraizumi
+1374782	هيبلا فالي	US	Hybla Valley
+3459180	هولبرووك	US	Holbrook
+981699	هيث	US	Heath	تكساس
+1376894	هاريمان	US	Harriman
+2080165	هايد	GB	Hyde
+647123	هونيتون	GB	Honiton
+267663	هوبوكين	BE	Hoboken
+1349010	هاشيكامي	JP	Hashikami
+974025	هاتشينز	US	Hutchins
+503055	هيلتبولتشتاين	DE	Hiltpoltstein
+591899	هايلاند بارك	US	Highland Park	تكساس
+2054167	هندرسون	US	Henderson	تينيسي
+1027758	هاملتون	US	Hamilton
+979148	هايلاندز	US	Highlands
+1374652	هايلاند سبرينغز	US	Highland Springs
+73724	هيغاشي-كو	JP	Higashi-ku	محافظة هيروشيما
+756603	هالفواي	US	Halfway
+606726	هاينز	US	Hines
+10751434	هورسهيدس	US	Horseheads
+628147	هورنباخ	DE	Hornbach
+80144	هوبر باي	US	Hooper Bay
+543560	هوبديل	US	Hopedale
+1375071	هولينز	US	Hollins
+1867902	هوم غاردن	US	Home Garden
+1184812	هنتينغدون	US	Huntingdon
+1078790	هيوغو-كو	JP	Hyōgo-ku
+957393	هارتينغتون	US	Hartington
+1206308	هايبارو	JP	Haebaru
+888705	هنديجان	IR	Hendijan
+28444	هتينغر	US	Hettinger
+960489	هيبرون	US	Hebron	نبراسكا
+2466316	هنتنغتون وودز	US	Huntington Woods
+2122398	هارديفيل	US	Hardeeville
+407183	هاويك	GB	Hawick
+1011157	هاكوبا	JP	Hakuba
+762430	هاميلتون	AU	Hamilton
+1206422	هيراناي	JP	Hiranai
+667091	هونويل	BE	Honnelles
+2076252	هيلسبورو	US	Hillsborough	نيوهامبشير
+3738335	هامر	NO	Hamar
+753976	هيلكريست هايهتس	US	Hillcrest Heights
+1637841	هنغرفورد	GB	Hungerford
+1026053	هشتغرد الجديد	IR	Mehestan
+2423734	هيثرو	US	Heathrow
+2320430	هوملاند	US	Homeland
+1086441	هوليداي سيتي بيركلي	US	Holiday City-Berkeley
+3322678	هواكويياس	EC	Huaquillas
+2166527	هانترتاون	US	Huntertown
+1019248	هالفيكس	US	Halifax
+2288376	هاوثورن وودز	US	Hawthorn Woods
+1203553	هاغا	JP	Haga
+3423900	هائمسر	BD	Haimchar Upazila
+1592114	هازليت	US	Hazlet
+1184795	هيجي	JP	Hiji
+976085	هيمبهيل	US	Hemphill
+5639989	هجين قمحانة	SY	Haj قمحانة
+1015021	هاينيس	US	Hyannis
+1205642	هوكاي	JP	Hokuei
+3294097	هوسان	AZ	Hövsan
+62329	هوفوش	SE	Hofors
+1885566	هاملت	US	Hamlet
+2649771	هوريكان	US	Hurricane	فيرجينيا الغربية
+73084	هاوسن	NL	Huissen
+2158344	هوانتا	PE	Huanta
+1587876	هاروارد	US	Harvard
+1346790	هيغوري	JP	Heguri
+123947	هايغيت	GB	Highgate
+2407877	هادي شهر	IR	Hadishahr
+1587168	هارتفورد	US	Hartford	فيرمونت
+2463662	هامبشاير	US	Hampshire
+3041404	هايغروف	US	Highgrove
+2478103	هاسليت	US	Haslett
+3248527	هاستينغز أون هدسون	US	Hastings-on-Hudson
+3468992	هولتسفيل	US	Holtsville
+1261666	هارفست	US	Harvest
+888947	هفتغل	IR	Haftkel
+925875	هاتوياما	JP	Hatoyama
+2785753	هيبر	US	Heber
+1508550	هوبرت	US	Hobart	واشنطن
+1155361	هاياشيما	JP	Hayashima
+1575544	هنكو	PK	Hangu
+2302147	هادلي	US	Hadley
+1818463	هيدن فالي لاك	US	Hidden Valley Lake
+598615	هنيكر	US	Henniker
+1084390	هيثكوت	US	Heathcote
+1625366	هوليوود	GB	Holywood
+5687751	هازاردفيل	US	Hazardville
+1034159	هارستاد	NO	Harstad
+1632770	هواماتشوكو	PE	Huamachuco
+1024929	هيريكا كابوركا	MX	Heroica Caborca
+4165655	ههيا	EG	Hihya
+1636399	هولتسفريد	SE	Hultsfred
+2658391	هوراديز	AZ	Horadiz
+2761303	هولمن	US	Holmen
+2417249	هامبستيد	US	Hampstead	نيوهامبشير
+14422	هواسكو	CL	Huasco
+3477054	هيولت	US	Hewlett
+753372	هامبتون	US	Hampton	ماريلند
+1819077	هيوك	TR	Hüyük
+304491	هيغاشيزو	JP	Higashiizu
+2738432	هولا	KE	Hola
+1991249	هون	LY	Hun
+2122455	هاريسون	US	Harrison	تينيسي
+1484910	هيبرون	US	Hebron	كونيتيكت
+3458109	هامبدين	US	Hampden
+1016908	هبيا	SO	Hobyow
+1347494	هيرونو	JP	Hirono
+3626259	هاميلتون	US	Hamilton	نيويورك
+2993542	هليفاخا	UA	Hlevakha
+691566	هتون-لو-هول	GB	Hetton-le-Hole
+1351244	هاسامي	JP	Hasami
+3240472	هوليوود	US	Hollywood	كارولاينا الجنوبية
+1024091	هانتسفيل	CA	Huntsville
+2556975	همسوورث	GB	Hemsworth
+2412883	هوكتمبر	AM	Sardarapat
+1357210	هيغاشيكاوا	JP	Higashikawa
+1627686	هوبكينتون	US	Hopkinton	رود آيلاند
+2417466	هوليس	US	Hollis
+3306145	هوليدي	US	Holly
+1354815	هاتشيجو	JP	Hachijō-machi
+3708670	هالفمون	US	Halfmoon
+2671500	هارتلاند	US	Hartland
+927713	هوبرو	DK	Hobro
+754108	هيلانديل	US	Hillandale
+2614231	هفشجان	IR	Hafshejan
+2572425	هاروينتون	US	Harwinton
+2750544	هيرمون	US	Hermon
+1610007	هريس	IR	Heris
+1203419	هيغاشي أغاتسوما	JP	Higashiagatsuma
+5639831	هزاري باغ، داكا	BD	Hazaribagh Thana
+1357054	هيغاشيكاغورا	JP	Higashikagura
+635862	هايدو	AR	Haedo
+1285433	هارلي	US	Hurley
+81159	هَسِلت	NL	Hasselt
+1509120	هوكينسون	US	Hockinson
+2723791	هادام	US	Haddam
+982273	هومستياد ميدوز ساوث	US	Homestead Meadows South
+1206006	هيغاشيميوشي	JP	Higashimiyoshi
+1016692	هينتون	CA	Hinton
+1904018	هومبولت	CA	Humboldt
+33412	هوبلي	IN	Hubli
+1010169	هولمز تشابل	GB	Holmes Chapel
+3050619	هوليول	GB	Holywell
+430862	هوارمي	PE	Huarmey
+2671393	هالس كورنرز	US	Hales Corners
+1345541	هيداكا	JP	Hidaka	محافظة واكاياما
+1061677	هيرينفين	NL	Heerenveen
+2001853	هاولاند سنتر	US	Howland Center
+2024985	هالف مون	US	Half Moon
+384570	هاوورث	GB	Haworth
+1743705	هاي ريفر	CA	High River
+1206740	هيروكاوا	JP	Hirokawa
+1205194	هيراو	JP	Hirao
+2629142	هيدج	IR	Hidaj
+1205922	هاناوا	JP	Hanawa
+5739251	هيركيمر	US	Herkimer
+3276977	هايلاندس	US	Highlands
+959729	هيلينا فالي ساوثيست	US	Helena Valley Southeast
+1345505	هيداكاغاوا	JP	Hidakagawa
+1205948	هابو	JP	Happo
+1204493	هوكي	JP	Hōki-chō
+486566	هومر	US	Homer
+998452	هاويرا	NZ	Hāwera
+961066	هيلينا فالي ويست سنترال	US	Helena Valley West Central
+5695982	هيبران	US	Hebron
+981941	هومستياد ميدوز نورث	US	Homestead Meadows North
+2394414	هفاردييسكي، كريم		Hvardiiske
+980157	هوبكينتون	US	Hopkinton	نيوهامبشير
+1349156	هيغاشيدوري	JP	Higashidori
+1073947	هانوفر الشرقية	US	East Hanover
+1184800	هيكاوا	JP	Hikawa
+141445	هدسون	CA	Hudson
+517340	هلندايل	US	Helendale
+3458074	هادسون فالس	US	Hudson Falls
+786622	هوشتشا	UA	Hoshcha
+1204817	هوداتسوشيميزو	JP	Hōdatsu-shimizu-chō
+2892388	هوتون لاك	US	Houghton Lake
+3460446	هاريس هيل	US	Harris Hill
+1210518	هونبيتسو	JP	Hombetsu
+3708830	هاستينغ	US	Hastings
+1357163	هابورو	JP	Haboro
+1984240	هوهيناو	PY	Hohenau
+1203041	هارا	JP	Hara
+1644230	هونو	SE	Hönö
+1210489	هيرو	JP	Hiroo
+3313526	هوملاند بارك	US	Homeland Park
+1205526	هاتشيروغاتا	JP	Hachirogata
+3357965	هاملين	US	Hamlin
+3458328	هوبرت	US	Hobart	ويسكونسن
+3056778	هوفيلاكن	NL	Hoevelaken
+2270394	هيرست	CA	Hearst
+2578083	هريبينكي، كيييفسكا	UA	Hrebinky
+2453038	هورنوستاييفكا	UA	Hornostaivka
+1185978	هاماناكا	JP	Hamanaka
+10751864	هورشام	US	Horsham
+942035	هيغاشيسونوجي	JP	Higashisonogi
+766353	هامبتون	GB	Hampton
+1206619	هيغاشيكوشيرا	JP	Higashikushira
+1262211	هايلاند ليكس	US	Highland Lakes
+3448716	هاربسويل	US	Harpswell
+3710617	هانوفر	US	Hanover	نيويورك
+5682743	هيلكريست	US	Hillcrest
+2438142	هرات	IR	Herat
+4365932	هشجين	IR	Hashatjin
+1587114	هارتفرد	GB	Hartford
+2429530	هولوفانيفسك	UA	Holovanivsk
+1206089	هيساياما	JP	Hisayama
+3460378	هامبتون مانور	US	Hampton Manor
+11142258	هيتيان	CN	Hetian Town, Luhe
+3471123	هسلينغتون	GB	Haslington
+1012137	هاريتستاون	US	Harrietstown
+2471323	هوردن	GB	Horden
+2890404	هيلتون	US	Hilton
+1976006	هريسيفسكي، كريم		Gresivsky
+1205262	هيراتا	JP	Hirata
+514633	هرند	IR	Harand
+4216697	هونسلت	GB	Hunslet
+2670476	هورودنيتسيا	UA	Horodnytsia
+2073045	هلسبي	GB	Helsby
+3143543	هفاردييسكي، دنيبروبيتروفسكا	UA	Zarichne
+847159	هنفيلد	GB	Henfield
+1999190	هامبستد	US	Hampstead
+2675191	هزلمر	GB	Hazlemere
+3708212	هوسكيت	US	Hoosick
+17004898	هوارة أولاد رحو	MA	Houara Oulad Raho
+1989574	هوبينيكا	UA	Hubynykha
+3708679	هامبتون بورغ	US	Hamptonburgh
+3051137	هلمة	GB	Hulme
+2452067	هوندن ولي	GB	Hughenden Valley
+3127439	هرهورة	MA	Harhoura
+847452	هافلوك الشمالية	NZ	Havelock North
+4144076	هورينكا	UA	Horenka
+1811143	هلوبوتشيبي	CZ	Hlubočepy
+20394656	هري	MA	Lehri
+10905902	هاوزانغسي	CN	Huazangsi
+2604983	هامل	DK	Hammel
+1591522	هافيلته	NL	Havelte
+2620437	هشت بندي	IR	Hasht Bandi
+13635744	هيث	GB	Heath
+121623	هاكني ويك	GB	Hackney Wick
+3563146	هاجي	CZ	Háje
+20416353	الهيادنة	MA	Hiadna
+971521	هاندفورث	GB	Handforth
+751858	هليبوكيي بوتيك، زاكارباتسكا	UA	Glibokii Potik
+11149193	هاومن	CN	Haomen Town
+2306092	هورفيلد	GB	Horfield
+2064434	هورودكيفكا	UA	Horodkivka
+5959052	هيو	IR	Hiv
+16891972	هتشيرود	IR	Hachirud
+4703935	الهدا	SA	Al Hada
+12249928	هرية رزنة	EG	Hirriyat Razna
+14714446	هاريسون	US	Harrison	ويسكونسن
+3128788	هوزن	ET	Hawzen
+4119440	هيلميازيف	UA	Helmiaziv
+5935783	هول	US	Hull	ويسكونسن
+10922073	هالابولا	CN	Qarabura
+28901442	الهيايضة	MA	Lahyayda
+13911505	هونغوانسي	CN	Hongwansi
+13924566	هونغ ليو وان	CN	Hongliuwan Town
+142338411	هوغو تشافيز	NI	Hugo Chávez

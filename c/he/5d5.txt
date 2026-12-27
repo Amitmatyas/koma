@@ -1,0 +1,888 @@
+1741	וינה	AT	Vienna
+61	וושינגטון די. סי.	US	Washington, D.C.
+270	ורשה	PL	Warsaw
+270	ורשה	PL	Warsaw		ווארשא
+270	ורשה	PL	Warsaw		וארשה
+270	ורשה	PL	Warsaw		ורשא
+33986	ולפראיסו	CL	Valparaíso
+33986	ולפראיסו	CL	Valparaíso		ולפריסו
+33986	ולפראיסו	CL	Valparaíso		ואלפראיסו
+216	וילנה	LT	Vilnius
+216	וילנה	LT	Vilnius		וילנא
+216	וילנה	LT	Vilnius		ווילנה
+216	וילנה	LT	Vilnius		ווילנא
+641	ונציה	IT	Venice
+641	ונציה	IT	Venice		ויניציאה
+11746	ווהאן	CN	Wuhan
+11746	ווהאן	CN	Wuhan		ווחאן
+24639	ונקובר	CA	Vancouver
+23661	ולינגטון	NZ	Wellington
+23661	ולינגטון	NZ	Wellington		וולינגטון
+3777	ואגאדוגו	BF	Ouagadougou
+173474	וליקו טרנובו	BG	Veliko Tarnovo
+9326	ויינטיאן	LA	Vientiane
+3935	וינדהוק	NA	Windhoek
+914	וולגוגרד	RU	Volgograd
+959	ולדיווסטוק	RU	Vladivostok
+1799	ורוצלב	PL	Wrocław
+1844	ואדוץ	LI	Vaduz
+1844	ואדוץ	LI	Vaduz		ואדוז
+1844	ואדוץ	LI	Vaduz		ודוז
+1721	ויסבאדן	DE	Wiesbaden
+23800	ולטה	MT	Valletta
+23800	ולטה	MT	Valletta		ואלטה
+21194	וונג טאו	VN	Vũng Tàu
+79980	ואראנסי	IN	Varanasi
+79980	ואראנסי	IN	Varanasi		וראנאסי
+79980	ואראנסי	IN	Varanasi		וראנסי
+79980	ואראנסי	IN	Varanasi		ואראנאסי
+79980	ואראנסי	IN	Varanasi		ורנסי
+2028	ורונה	IT	Verona
+2135	ויניפג	CA	Winnipeg
+3940	ויקטוריה	SC	Victoria
+43509	גואיאקיל	EC	Guayaquil		ואיאקיל
+159610	ולורה	AL	Vlorë
+134279	לוהנסק		Luhansk		וורושילובגרד
+3426	וורונז'	RU	Voronezh
+6506	וארנה	BG	Varna
+6506	וארנה	BG	Varna		ורנה
+131818	אוראן	DZ	Oran		והראן
+25475	בתומי	GE	Batumi		ואטי
+3955	ויימאר	DE	Weimar
+2999	וירצבורג	DE	Würzburg
+2107	וופרטל	DE	Wuppertal
+49266	ויצ'יטה	US	Wichita
+200016	ויסאקפאטנאם	IN	Visakhapatnam
+2132	ויקטוריה	CA	Victoria
+2684	ולדימיר	RU	Vladimir
+102217	ויטבסק	BY	Vitebsk
+102217	ויטבסק	BY	Vitebsk		וויטבסק
+49259	וירג'יניה ביץ'	US	Virginia Beach
+11909	ואדודארה	IN	Vadodara
+6537	ויצ'נצה	IT	Vicenza
+6537	ויצ'נצה	IT	Vicenza		ויצנזה
+173270	וראקרוס	MX	Veracruz
+3014	וולפסבורג	DE	Wolfsburg
+157144	ויניצה	UA	Vinnytsia
+157144	ויניצה	UA	Vinnytsia		ויניצא
+157144	ויניצה	UA	Vinnytsia		ויניטסיה
+157144	ויניצה	UA	Vinnytsia		ויניציה
+6816	אולן-אודה	RU	Ulan-Ude		ורחניאודינסק
+5239	ולדיקווקז	RU	Vladikavkaz
+1957	וולוגדה	RU	Vologda
+83061	ואן	TR	Van
+6285	וארזה	IT	Varese
+127623	ונטה	FI	Vantaa
+5384	קירוב	RU	Kirov	מחוז קירוב	ויאטקה
+14657	ויבורג	RU	Vyborg
+42651	וושי	CN	Wuxi
+9125	וינטרטור	CH	Winterthur
+9125	וינטרטור	CH	Winterthur		וינטרתור
+25412	וסטרוס	SE	Västerås
+25412	וסטרוס	SE	Västerås		ווסטרוס
+200017	ויג'יאוואדה	IN	Vijayawada
+200017	ויג'יאוואדה	IN	Vijayawada		ויגיוואדה
+131429	ואחאקה	MX	Oaxaca City
+3852	וורמס	DE	Worms
+3852	וורמס	DE	Worms		ורמייזא
+3852	וורמס	DE	Worms		וורמיישא
+179351	הסיטי של וסטמינסטר	GB	City of Westminster		וסטמינסטר
+126269	וולברהמפטון	GB	Wolverhampton
+126269	וולברהמפטון	GB	Wolverhampton		וולברהמפתון
+126269	וולברהמפטון	GB	Wolverhampton		וולברהאמפטון
+126269	וולברהמפטון	GB	Wolverhampton		וולברהאמפתון
+132679	וילמסטאד	CW	Willemstad
+132679	וילמסטאד	CW	Willemstad		וילמשטאד
+174224	וילמינגטון	US	Wilmington	דלאוור
+42635	ונג'ואו	CN	Wenzhou
+4178	וצלר	DE	Wetzlar
+49179	ווסטר	US	Worcester	מסצ'וסטס
+125080	ואסה	FI	Vaasa
+187861	וולונגונג	AU	Wollongong
+187861	וולונגונג	AU	Wollongong		וולונגונג ניו סאות ויילס
+187861	וולונגונג	AU	Wollongong		וולוונגונג ניו סאות ויילס
+187861	וולונגונג	AU	Wollongong		וולוונגונג אוסטרליה
+54880	ולנסיה	VE	Valencia
+582	וילרבאן	FR	Villeurbanne
+160687	ואלדיביה	CL	Valdivia
+2055	וייטהורס	CA	Whitehorse
+182625	וינדזור	CA	Windsor
+7030	ויסמר	DE	Wismar
+168376	ויטוריה	BR	Vitória
+483522	פילאך	AT	Villach		וילאך
+1646181	ווסטר, אנגליה	GB	Worcester
+1646181	ווסטר, אנגליה	GB	Worcester		וורסשטייר
+6837	ויטנברג	DE	Lutherstadt Wittenberg
+49227	וינסטון סיילם	US	Winston-Salem
+172157	וינצ'סטר	GB	Winchester
+183551	ווטרפורד	IE	Waterford
+1023574	ורהוביצה	CZ	Vrahovice
+184345	ויניה דל מאר	CL	Viña del Mar
+26152	וקשה	SE	Växjö
+26152	וקשה	SE	Växjö		וואקשו
+26152	וקשה	SE	Växjö		וקכה
+104036	ונטספילס	LV	Ventspils
+3639	ורבניה	IT	Verbania
+62337	ונדזור	AM	Vanadzor
+146317	וספרם	HU	Veszprém
+3857	וילהלמסהאפן	DE	Wilhelmshaven
+217698	וייפאנג	CN	Weifang
+131612	וינר נוישטאדט	AT	Wiener Neustadt
+131612	וינר נוישטאדט	AT	Wiener Neustadt		וינר נוישטט
+359990	ווחו	CN	Wuhu
+133529	וורקוטה	RU	Vorkuta
+321475	וקולאם	IN	Kollam
+200036	וולוס	GR	Volos
+234053	ונקובר	US	Vancouver
+178582	ולס	AT	Wels
+25563103	וורנגל	IN	Warangal
+200747	וקאיאמה	JP	Wakayama
+183394	וארארשאפאט	AM	Vagharshapat
+220843	ואלוויס ביי	NA	Walvis Bay
+13625	ויבו ולנטיה	IT	Vibo Valentia
+373023	וייהאי	CN	Weihai
+210886	וייארמוסה	MX	Villahermosa
+3764	ויטן	DE	Witten
+44840	ויליאנדי	EE	Viljandi
+27116	ויילה	DK	Vejle
+128244	וייקו	US	Waco
+376903	ואיידופר	CO	Valledupar
+191759	ונטימיליה	IT	Ventimiglia
+5867	ווקובאר	HR	Vukovar
+163749	וסט פאלם ביץ'	US	West Palm Beach
+109374	וונסן	KP	Wonsan
+110732	ולבז'יך	PL	Wałbrzych
+5420	ואראז'דין	HR	Varaždin
+21176	ויבורג	DK	Viborg
+495373	ואסיליה	US	Visalia
+98995	וולז'סקי	RU	Volzhsky
+72248	ויטרי-סור-סן	FR	Vitry-sur-Seine
+12292	ויאריאל	ES	Vila-real
+468782	ואנקיו	PE	Huancayo
+490434	ונטורה	US	Ventura
+3865	וילינגן שוונינגן	DE	Villingen-Schwenningen
+499401	וורן	US	Warren	מישיגן
+49178	ווטרברי	US	Waterbury	קונטיקט
+133838	ווטקינסק	RU	Votkinsk
+749224	וייאביסנסיו	CO	Villavicencio
+126995	ויינאן	CN	Weinan
+106681	ולוצלאווק	PL	Włocławek
+101825	וליקיה לוקי	RU	Velikiye Luki
+133175	וולגודונסק	RU	Volgodonsk
+571652	ווג'ואו	CN	Wuzhou
+495353	ויקטורוויל	US	Victorville
+334197	וילה וליה	BR	Vila Velha
+659400	וילמינגטון	US	Wilmington	קרוליינה הצפונית
+208445	ולחו	US	Vallejo
+249007	וו-ויי	CN	Wuwei
+215733	ורינגטון	GB	Warrington
+108037	ולמירה	LV	Valmiera
+52465	וסט ואלי סיטי	US	West Valley City
+494728	וסט קובינה	US	West Covina
+68160	ווה	CH	Vevey
+128349	ויצ'יטה פולס	US	Wichita Falls
+174744	וילה אלמנה	CL	Villa Alemana
+4011	וזל	DE	Wesel
+948129	וסטמינסטר	US	Westminster	קולורדו
+33428	וין	VN	Vinh
+300577	ולור	IN	Vellore
+2598	ווטפורד	GB	Watford
+212826	וסט ברומיץ'	GB	West Bromwich
+178531	וידין	BG	Vidin
+205271	וורו	EE	Võru
+745594	וילקס-בארה	US	Wilkes-Barre
+268729	ויצ'דה	CO	Vichada Department
+4140	וויבלינגן	DE	Waiblingen
+464955	וינדזור	GB	Windsor
+102307	ויאזמה	RU	Vyazma
+101530	ויילון	PL	Wieluń
+505208	ורזאזאת	MA	Ouarzazate
+21168	ורברג	SE	Varberg
+208015	ולייבו	RS	Valjevo
+22062839	ויטוריה דה קונקיסטה	BR	Vitória da Conquista
+208143	ויגאן	GB	Wigan
+193905	ולגה	EE	Valga
+210007	ולארדינגן	NL	Vlaardingen
+44013	ווהן	CA	Vaughan
+237699	וואקאמאצו	JP	Aizuwakamatsu
+216638	וייקפילד	GB	Wakefield
+462177	וייט פליינס	US	White Plains
+202954	ורוויה	BE	Verviers
+192269	וסלוי	RO	Vaslui
+4122	וולפנביטל	DE	Wolfenbüttel
+15982	ורניגרודה	DE	Wernigerode
+496381	ווטרלו	US	Waterloo
+1305	ואחנינגן	NL	Wageningen
+578289	ווקיגן	US	Waukegan
+7050	ויינהיים	DE	Weinheim
+549761	ווריק	GB	Warwick
+838791	ויטייר	US	Whittier
+61909	וייל אם ריין	DE	Weil am Rhein
+459600	וואגה וואגה	AU	Wagga Wagga
+487527	וולפסברג	AT	Wolfsberg
+736742	וימבלדון	GB	Wimbledon
+189502	וראצה	BG	Vratsa
+211645	וראניה	RS	Vranje
+115527	ויקטוריה דה לאס טונאס	CU	Las Tunas
+42131	וונג'ו	KR	Wonju
+276176	וולטה רדונדה	BR	Volta Redonda
+793809	ואראס	PE	Huaraz
+49195	ווריק	US	Warwick	רוד איילנד
+504530	וולסול	GB	Walsall
+157050	ולס	MK	Veles
+570768	ווהאי	CN	Wuhai
+111048	וליקי אוסטיוג	RU	Veliky Ustyug
+52466	וסט ג'ורדן	US	West Jordan
+924241	ויסטה	US	Vista
+221495	וינקובצי	HR	Vinkovci
+14803	ויידן אין דר אוברפלאץ	DE	Weiden in der Oberpfalz
+15248	וסוולוז'סק	RU	Vsevolozhsk
+276534	ואו	SS	Wau
+15245	וולחוב	RU	Volkhov
+94919	ווקשה	US	Waukesha
+604517	ווג'ונג	CN	Wuzhong
+574593	וארי	NG	Warri
+493261	ולנאט קריק	US	Walnut Creek
+1637471	וידישה	IN	Vidisha
+157200	וזיטאו	DE	Zittau
+862733	וורן	US	Warren	אוהיו
+22636	ויסמבור	FR	Wissembourg
+504394	וואנוקו	PE	Huánuco
+14815	וייסנפלס	DE	Weißenfels
+44240	ויידמה	AR	Viedma
+2003323	וורנר רובינס	US	Warner Robins
+133075	וידנויה	RU	Vidnoye
+1010240	ולדוסטה	US	Valdosta
+203892	ויסגינס	LT	Visaginas
+318418	וילוורדה	BE	Vilvoorde
+331141	וליקה גוריקה	HR	Velika Gorica
+838759	וסטמינסטר, קליפורניה	US	Westminster
+639408	ווטרלו	CA	Waterloo
+2769	וארנדורף	DE	Warendorf
+209329	ורשאץ	RS	Vršac
+134181	וישני וולוצ'יוק	RU	Vyshny Volochyok
+214575	ואנדום	FR	Vendôme
+493787	ויקסבורג	US	Vicksburg
+671348	וורת'ינג	GB	Worthing
+222338	וואלה וואלה	US	Walla Walla
+54219	וסט הייבן	US	West Haven
+204547	וארכם	BE	Waregem
+837129	וודלנד	US	Woodland
+518985	וראמין	IR	Varamin
+850031	וידה	BJ	Ouidah
+133293	וולז'סק	RU	Volzhsk
+14904	וויירצה	DE	Hoyerswerda
+212283	וולס	GB	Wells
+207408	ואץ	HU	Vác
+661619	ויימות'	GB	Weymouth
+472621	וייליצ'קה	PL	Wieliczka
+201722	וריה	GR	Veria
+645475	וואקסהאצ'י	US	Waxahachie
+3562943	וולנובאחה	UA	Volnovakha
+1055854	וסטפילד	US	Westfield	מסצ'וסטס
+784496	ויקטוריה	US	Victoria
+193229	ויסוקו	BA	Visoko
+500260	וודז'יסלאב שלזיה	PL	Wodzisław Śląski
+646225	ווקינג	GB	Woking
+968	ורבורג	DE	Warburg
+913543	וטסונוויל	US	Watsonville
+68305	וציקון	CH	Wetzikon
+9974	וויספ	NL	Weesp
+253639	ורגל	AT	Wörgl
+4171	ויליך	DE	Willich
+1004257	וישהורוד	UA	Vyshhorod
+132972	ולסק	RU	Velsk
+63922	ורנייה	CH	Vernier
+49190	וולת'ם	US	Waltham
+569904	ואיגויה	BF	Ouahigouya
+862672	וודבארי	US	Woodbury
+1016159	ויליאמספורט	US	Williamsport
+166481	וסט לפאייט	US	West Lafayette
+838112	וילינג	US	Wheeling
+153881	ויינלנד	US	Vineland
+22872	ולדורף	DE	Walldorf
+54172	ווטרטאון	US	Watertown	מסצ'וסטס
+752334	וינוהרדיב	UA	Vynohradiv
+44500	וייסנבורג	DE	Weißenburg in Bayern
+13077	ואלפן	CL	Hualpén
+79957	ואסילה	US	Wasilla
+132947	ולדאי	RU	Valday
+505601	ווסנאר	NL	Wassenaar
+505147	וייל	DE	Weil der Stadt
+266168	וירוביטיצה	HR	Virovitica
+134163	ויקסה	RU	Vyksa
+970527	וות'רפורד	US	Weatherford
+133102	ויצ'וגה	RU	Vichuga
+773527	וינונה	US	Winona	מינסוטה
+54764	וסטרוויק	SE	Västervik
+54195	ויימות'	US	Weymouth
+212856	ודוביצה	PL	Wadowice
+209126	וקספורד	IE	Wexford
+503160	וולפראצהאוזן	DE	Wolfratshausen
+997421	ואסילקיב	UA	Vasylkiv
+525686	ורדר על ההאפל	DE	Werder
+61912	ורטהיים על מיין	DE	Wertheim
+1018584	וייה נואבה	GT	Villa Nueva
+492346	ויליאמסבורג	US	Williamsburg
+11120	ורל	DE	Werl
+54759	ונרסבורג	SE	Vänersborg
+14901	וורסלן	DE	Würselen
+845623	וסטון-סופר-מר	GB	Weston-super-Mare
+64077	ויל	CH	Wil
+492355	ווינצ'סטר	US	Winchester
+575315	וייטון	US	Wheaton
+586762	וסטפורט	US	Westport
+559514	ויטליך	DE	Wittlich
+958596	ונאטצ'י	US	Wenatchee
+10936	ורנה	DE	Werne
+990644	וסטון	US	Weston	פלורידה
+44498	וייסוואסר	DE	Weißwasser
+989567	ווסטר	US	Wooster	אוהיו
+389483	וסט אליס	US	West Allis
+520369	ולסרודה	DE	Walsrode
+27576	וטינגן	CH	Wettingen
+239266	וישגראד	BA	Višegrad
+997541	ורש	UA	Varash
+505433	ולדשאוט-טיינגן	DE	Waldshut-Tiengen
+1999172	ויליסטון	US	Williston	דקוטה הצפונית
+54174	ווברן	US	Woburn
+1000679	ווקינגהם	GB	Wokingham
+509353	ויטמונד	DE	Wittmund
+427385	ויידהופן אן דר איבס	AT	Waidhofen an der Ybbs
+1024731	ואיאדוליד	MX	Valladolid
+10923	וינטרברג	DE	Winterberg
+739491	וולקוביסק	BY	Vawkavysk
+1378026	ווטרטאון	US	Watertown	ניו יורק
+80050	וסט ממפיס	US	West Memphis
+615451	ווזנסנסק	UA	Voznesensk
+1104773	וובצ'נסק	UA	Vovchansk
+134296	ויאזניקי	RU	Vyazniki
+61928	וייהינגן אן דר אנץ	DE	Vaihingen an der Enz
+1022953	ויומינג	US	Wyoming
+492360	וסטרשטדה	DE	Westerstede
+259617	ווסרבורג שעל האין	DE	Wasserburg am Inn
+79695	וסטאוייה הילס	US	Vestavia Hills
+541956	וינטנברגה	DE	Wittenberge
+492796	וואפקונטה	US	Wapakoneta
+10784	וורצן	DE	Wurzen
+54276	וונסוקט	US	Woonsocket
+1584	וינסברג	DE	Weinsberg
+983511	ואליניוס	BR	Valinhos
+1778769	וינטר הייבן	US	Winter Haven
+573599	ויילבורג	DE	Weilburg
+492543	וולגסט	DE	Wolgast
+752348	ויקטוריה	MT	Rabat
+535674	ויילהיים אין אובר באיירן	DE	Weilheim in Oberbayern
+985255	וסקו	US	Wasco
+1065503	ווטר טאון	US	Watertown
+132957	ואלויקי	RU	Valuyki
+519552	וינה/לאנדשטרסה	AT	Landstraße
+504457	וגהאוזל	DE	Waghäusel
+207589	ואל ד'יזר	FR	Val-d'Isère
+513417	וסטין	CZ	Vsetín
+39542	ורדניס	AM	Vardenis
+250733	ואה	GH	Wa
+146858	ומבלי	GB	Wembley
+984863	ווטננגו	GT	Huehuetenango
+282458	ואלדקרייבורג	DE	Waldkraiburg
+69718	ודנסוויל	CH	Wädenswil
+932601	וסט אורנג'	US	West Orange
+1006865	וואוואטוסה	US	Wauwatosa
+998675	ווסו	US	Wausau
+1633	ונדסבק	DE	Wandsbek
+79696	ואן בורן	US	Van Buren
+80859	ונצוויל	US	Wentzville
+482828	ורנל	US	Vernal
+133089	ויליויסק	RU	Vilyuysk
+959761	וורנסבורג	US	Warrensburg
+386338	וויטבי	CA	Whitby
+648835	ווילדומר	US	Wildomar
+287382	וסטפילד	US	Westfield	ניו ג'רזי
+11343	וטר	DE	Wetter
+63979	ורסואה	CH	Versoix
+634231	וימרבי	SE	Vimmerby
+706029	ויאלה	AU	Whyalla
+2797172	וודסטוק	US	Woodstock	ג'ורג'יה
+134302	ויאטסקיה פוליאני	RU	Vyatskiye Polyany
+705867	וורנמבול	AU	Warrnambool
+747987	וייל	US	Vail
+1010367	ולרה	VE	Valera
+140006	וסטלייק	US	Westlake
+20077	ורדאו	DE	Werdau
+636910	וינה/היצינג	AT	Hietzing
+7959265	ואדי א-סלקא		Wadi as-Salqa
+4346	וארן	DE	Waren
+755018	וסטמינסטר, מרילנד	US	Westminster
+323774	וואלקה	LV	Valka
+985685	ויטוריה דה סנטו אנטאו	BR	Vitória de Santo Antão
+1762801	וילסונוויל	US	Wilsonville
+983426	וינמאקה	US	Winnemucca
+375651	ולסקה מזיריצי	CZ	Valašské Meziříčí
+265682	וודסטנה	SE	Vadstena
+755056	ולדורף	US	Waldorf
+505447	ואלדקירך	DE	Waldkirch
+504533	ונר	DE	Weener
+773853	וניס	US	Venice
+161575	ואלטרופ	DE	Waltrop
+730791	ואג'יר	KE	Wajir
+133299	ווקטיל	RU	Vuktyl
+1088629	ויין	US	Wayne	ניו ג'רזי
+54771	ורנאמו	SE	Värnamo
+548097	וישגראד	HU	Visegrád
+1001721	ווסט פארגו	US	West Fargo
+405114	ולינגראד	BG	Velingrad
+585857	וינסנס	US	Vincennes
+54170	וינתורפ	US	Winthrop
+989284	ורמיליון	US	Vermillion
+852778	ויטבי	GB	Whitby
+1015672	וואנגנוי	NZ	Whanganui
+2565455	ואיריקה	US	Yreka
+823896	ואג'ימה	JP	Wajima
+954569	וישקוב	CZ	Vyškov
+80037	ואלדז	US	Valdez
+105392	ויטגרה	RU	Vytegra
+755745	וולינגפורד	US	Wallingford
+1873442	ויירטון	US	Weirton
+997170	ווטרוויל	US	Waterville
+989955	ואנדרבילפארק	ZA	Vanderbijlpark
+219762	וולוצ'יסק	UA	Volochysk
+474655	וסטלייק וילג'	US	Westlake Village
+288685	וילאריסה	PY	Villarrica
+935744	וולץ'	PL	Wałcz
+79727	וינסלו	US	Winslow
+133052	ורקהוטורייה	RU	Verkhoturye
+2233932	וסטרוויל	US	Westerville
+578301	וילמט	US	Wilmette
+2152383	וינטר ספרינגס	US	Winter Springs
+787317	ווג'יאצ'ו'	CN	Wujiaqu
+979546	ורנון	US	Vernon
+19789	ולין גרדן סיטי	GB	Welwyn Garden City
+503285	ולדורן	DE	Walldürn
+1010244	וסט צ'סטר	US	West Chester
+1756745	ויז'ה מרסדס	AR	Villa Mercedes
+2443384	וינדר	US	Winder
+323593	ויטרי-אן-אטרואה	FR	Vitry-en-Artois
+564827	ויצנהאוזן	DE	Witzenhausen
+2233824	ווילובי	US	Willoughby
+268001	וידן	AT	Wieden
+1012003	וינדזור	US	Windsor	קולורדו
+519677	וייסנהורן	DE	Weißenhorn
+11040	ואלדברל	DE	Waldbröl
+52902	וורשנא	PL	Września
+1022741	וידנס	GB	Widnes
+1006232	ווליץ'	GB	Woolwich
+986681	וירג'יניה	US	Virginia
+654812	וינה/מריהילף	AT	Mariahilf
+985302	וינצ'סטר	US	Winchester	קנטקי
+637246	ואיפאהו	US	Waipahu
+910997	וישקוב	PL	Wyszków
+159572	ויטשטוק	DE	Wittstock/Dosse
+930149	וולומין	PL	Wołomin
+1025649	ווסטר	ZA	Worcester
+992560	ורשה	US	Warsaw
+645022	ונגרוביץ	PL	Wągrowiec
+456495	וירטון	BE	Virton
+594697	ושינגטון	US	Washington
+594249	וינדו	US	Wyandotte
+61835	וייקרסהיים	DE	Weikersheim
+836965	ולדיסלבובו	PL	Władysławowo
+2087831	ואיילאוקו	US	Wailuku
+491535	וימפפן	DE	Bad Wimpfen
+1926837	ורת'ינגטון	US	Worthington
+751076	ולודבה	PL	Włodawa
+511216	ורבאס	RS	Vrbas
+913499	ולינגבורו	GB	Wellingborough
+1370292	וושינגטון הייטס	US	Washington Heights
+10052	ויאנן	NL	Vianen
+983796	וינטרסט	US	Winterset
+515637	ואלדנבוך	DE	Waldenbuch
+664835	וינה/נויבאו	AT	Neubau
+1027105	וודבורי	US	Woodbury
+875641	וייז	AT	Weiz
+181632	וילייקה	BY	Vileyka
+1362680	וסטצ'סטר	US	Westchester	פלורידה
+1251261	וואה קנטט	PK	Wah Cantonment
+539592	וולפהאגן	DE	Wolfhagen
+761885	וושינגטון	US	Washington	מיזורי
+966271	וסט פליינס	US	West Plains
+20050793	ואדי אל-פארעה		Wadi al-Far'a
+984177	וודסייד	US	Woodside
+1375929	וודבידג'	US	Woodbridge
+79864	ויליאמס	US	Williams
+48285	ויז'ה קרלוס פאס	AR	Carlos Paz
+600671	ויליאווה	ES	Villava/Atarrabia
+318532	וורוויק	BE	Wervik
+68244	ווהלן	CH	Wohlen
+10055	וודנברג	NL	Woudenberg
+588598	וירצן	DE	Wriezen
+324912	וובז'נז'ו	PL	Wąbrzeźno
+502758	ומדין	DE	Wemding
+769446	ון נויס	US	Van Nuys
+596609	וישאו דה סוס	RO	Vișeu de Sus
+533317	וולזלי	US	Wellesley
+2003600	וולטון על התמזה	GB	Walton-on-Thames
+125225	ויין	US	Wayne	מישיגן
+712272	וסיליבקה	UA	Vasylivka
+943352	ובסטר גרובס	US	Webster Groves
+2233911	וואדסוורת'	US	Wadsworth
+750427	וודיצה	HR	Vodice
+755202	וות'רספילד	US	Wethersfield
+953156	ונגרוב	PL	Węgrów
+264503	וילדברג	DE	Wildberg
+956218	וורנטון	US	Warrenton	מיזורי
+755681	וארפאלוטה	HU	Várpalota
+132960	וליז'	RU	Velizh
+754078	וילימנטיק	US	Willimantic
+241889	ולדסזן	DE	Waldsassen
+3476571	ואלי סטרים	US	Valley Stream
+1011003	ואני	GE	Vani
+134206	ויאזמסקי	RU	Vyazemsky
+133071	וטלוגה	RU	Vetluga
+577674	ונדאליה	US	Vandalia
+2299018	ואשים	IN	Washim
+852272	וילקובישק	LT	Vilkaviškis
+994287	וליקה קלדושה	BA	Velika Kladuša
+1999182	ושינגטון שבאינדיאנה	US	Washington
+991443	וינצ'סטר	US	Winchester	מסצ'וסטס
+1207479	ווטרטאון	US	Watertown	ויסקונסין
+1026008	וושינגטון	US	Washington	קרוליינה הצפונית
+780923	וואלוסי	GB	Wallasey
+1012951	ורקלה	IN	Varkala
+540107	ולדק	DE	Waldeck
+82421	ולצהיים	DE	Welzheim
+660935	ואטנס	AT	Wattens
+1996092	ואפיטון	US	Wahpeton
+64147	ויספ	CH	Visp
+1914026	ובסטר סיטי	US	Webster City
+1084640	ונטנור סיטי	US	Ventnor City
+73817	וינסחוטן	NL	Winschoten
+1016595	וינטקה	US	Winnetka
+1812554	וסטמונט	US	Westmont
+25135	ונגרוגה	DE	Wangerooge
+996036	וייברלי	US	Waverly
+2542048	ווד'רפורד	US	Weatherford
+504534	ויסנברון	DE	Eltmann
+1280233	וסט ווריק	US	West Warwick
+2091217	ואדי אל-חמאם		Hamaam
+852528	וואד מדאני	SD	Wad Madani
+141731	ויקטוריוויל	CA	Victoriaville
+36063	וצ'ש	HU	Vecsés
+1018448	וושינגטון, טיין אנד ויר	GB	Washington
+1012615	ואנג ויינג	LA	Vang Vieng
+54358	ולנטונה	SE	Vallentuna
+999916	ויסוקה מיטו	CZ	Vysoké Mýto
+438	ורחניקה	SI	Vrhnika
+697083	וולפורט	AT	Wolfurt
+132981	וירייה	RU	Vereya
+983837	ויליאמסטאון	US	Williamstown
+2014975	וילה ריקה	US	Villa Rica
+713225	וילניאנסק	UA	Vilniansk
+71154	ולדהיים	DE	Waldheim
+970540	וורתון	US	Wharton
+1003689	וייבלנד	US	Waveland
+1248150	וולסנד	GB	Wallsend
+1001109	ווקסהולם	SE	Vaxholm
+830300	ואלפובו	HR	Valpovo
+835843	וריאנה	LT	Varėna
+602426	וזאן	MA	Ouazzane
+639428	ורקנודניפרובסק	UA	Verkhnodniprovsk
+149118	ויז'ניץ	UA	Vyzhnytsia
+1023024	וקוניה	US	Waconia
+754781	ורבובץ	HR	Vrbovec
+1020997	ואדי אל-סרע	JO	Wadi Al-Seer
+509580	וילינגן	DE	Willingen
+973033	ובסטר	US	Webster
+502591	וולפרמס-אשנבך	DE	Wolframs-Eschenbach
+960109	ורסיילז	US	Versailles
+200978	ואיינר	CL	Vallenar
+2281091	וורקסופ	GB	Worksop
+2022289	ויינסוויל	US	Waynesville
+669547	ווירינגן	NL	Wieringen
+2426909	וייקפילד	US	Wakefield
+543978	וורשטאט	DE	Wörrstadt
+1003693	ויניטה	US	Vinita
+200876	וולוז'ין	BY	Valozhyn
+576636	ואמנטלה	MX	Huamantla
+2525523	ויז'ה מריה	AR	Villa María
+740865	ואדי חאלפה	SD	Wadi Halfa
+1787206	וינדזור	US	Windsor	קונטיקט
+660140	ואהו	US	Wahoo
+519751	ויידה	DE	Weida
+960131	ויקליף	US	Wickliffe
+141937	ואל-ד'ור	CA	Val-d'Or
+2570726	ודנג'ר	IN	Vadnagar
+938820	ויראט	FI	Virrat
+1028023	וסטרלי	US	Westerly
+488592	ורת שעל הדנובה	DE	Wörth an der Donau
+276857	וורקא	PL	Warka
+1012031	ויסבך	GB	Wisbech
+2365407	ווטרפולד	US	Waterford
+1889146	ונדו טוארטו	AR	Venado Tuerto
+536506	ואהלשטדט	DE	Wahlstedt
+1914040	וינטון	US	Vinton
+623241	ווטרלו	SL	Waterloo
+820244	ורפיי	FR	Verfeil
+20771	ויק אאוף פהר	DE	Wyk auf Föhr
+2321784	וולת'אמסטו	GB	Walthamstow
+52900	ורונקי	PL	Wronki
+1642364	וודסטוק	CA	Woodstock
+595299	וסטצ'סטר	US	Westchester	אילינוי
+1008595	ורכלאבי	CZ	Vrchlabí
+732407	וינונה	US	Winona	מיסיסיפי
+1021563	וייקוף	US	Wyckoff
+2152253	וסט מיאמי	US	West Miami
+1538358	וורקינגטון	GB	Workington
+752111	וודסטוק	GB	Woodstock
+1012481	וויתהאבן	GB	Whitehaven
+533860	ויחינו-ז'ולבינו	RU	Vykhino-Zhulebino District
+176410	וויהוקן	US	Weehawken
+983726	וולוב	PL	Wołów
+537453	ויילר זימרברג	DE	Weiler-Simmerberg
+1861278	ויטהאם	GB	Witham
+679753	וסט פוינט	US	West Point	ניו יורק
+3708823	ווריק	US	Warwick	ניו יורק
+50897	ושנהיים	DE	Wachenheim
+754085	וינסטד	US	Winsted
+1087067	ויילדווד	US	Wildwood
+817481	וות'רביי	GB	Wetherby
+703158	ולקה מזיז'יצה	CZ	Velké Meziříčí
+2666737	וסטרן ספרינגס	US	Western Springs
+2079944	וסט ברידג'פורד	GB	West Bridgford
+1012502	ויק	GB	Wick
+611784	ולושצ'ובה	PL	Włoszczowa
+782147	ואלטיצה	CZ	Valtice
+386170	וסטבוראו	US	Westborough
+1754096	ווייברידג'	GB	Weybridge
+967311	וסט פוינט	US	West Point	נברסקה
+1724990	וואדי זם	MA	Oued Zem
+861805	ונוקובו	RU	Vnukovo
+1005759	ווחואפאן דה לאון	MX	Huajuapan de León
+1432	ונפריד	DE	Wanfried
+335580	ויסוקה מזובייצק	PL	Wysokie Mazowieckie
+1898521	וינדהם	US	Windham
+518460	וסלבורן	DE	Wesselburen
+213916	ורגינה	GR	Vergina
+1906290	וסילקוב	PL	Wasilków
+608293	וודסטוק	US	Woodstock	ניו יורק
+1898623	ווטרפורד	US	Waterford	קונטיקט
+166186	וושינגטון	US	Washington	ג'ורג'יה
+2304357	ווסטהוד	US	Westwood
+1570163	וואפון	US	Waupun
+276145	ויקובו דה סוס	RO	Vicovu de Sus
+1104747	ואלקי	UA	Valky
+1851708	וסט בלומפיליד	US	West Bloomfield Township
+79444	וייט הול	US	White Hall
+252061	ואליה לוי מיהיי	RO	Valea lui Mihai
+971979	וורנטון	US	Warrenton	וירג'יניה
+979761	ולינגטון	US	Wellington
+2396722	וילטון	US	Wilton	קונטיקט
+612217	ואבאשה	US	Wabasha
+2465110	וורוך	TJ	Vorukh
+913413	ויסקונסין דלס	US	Wisconsin Dells
+754435	וודלואן	US	Woodlawn
+979821	ווילר	US	Wheeler
+953647	וילרד	US	Willard
+2861838	ואלי סנטר	US	Valley Center
+518559	וייטקה	BY	Vetka
+988100	ולינגפורד	GB	Wallingford
+990137	וולפול	US	Walpole
+2011497	וילמסלו	GB	Wilmslow
+482385	וסט באונטיפול	US	West Bountiful
+282747	וסטבורי	US	Westbury
+666602	וינר נוידורף	AT	Wiener Neudorf
+652896	וורה	AL	Vorë
+542640	וסטפורד	US	Westford
+911600	ואשארושנמן	HU	Vásárosnamény
+1087483	ורונה	US	Verona
+962807	ויירהאם	US	Wareham
+1511304	וייט סנטר	US	White Center
+1371343	וו-ז'אן	CN	Wuzhen
+988588	וירז'יסק	PL	Wyrzysk
+261383	ויוו פארק-וינדזור הילס	US	View Park−Windsor Hills
+1657303	ויז'ה אנחלה	AR	Villa Ángela
+953957	ונטג'	GB	Wantage
+2280502	ויז'ה גוברנדור גאלבס	AR	Villa Gobernador Gálvez
+954610	ורחניאדזבינסק	BY	Vyerkhnyadzvinsk
+1899149	ואפלו	US	Wapello
+27998	וסטרלנד	DE	Westerland
+2575441	וויטלי ביי	GB	Whitley Bay
+492224	ווטנשייד	DE	Wattenscheid
+2367430	וויקובסקי	RU	Voykovsky District
+2847502	וולדו לייק	US	Walled Lake
+324907	ויירושוב	PL	Wieruszów
+1234797	וסטברי	GB	Westbury
+923574	וורהוט	NL	Voorhout
+617799	וילנהול	GB	Willenhall
+1021350	וודברידג'	GB	Woodbridge
+939617	וסט האם	GB	West Ham
+2025474	ווינטרוויל	US	Winterville
+2717308	ורזקאן	IR	Varzaqan
+1026685	ולינגטון	GB	Wellington
+178876	ואנינו	RU	Vanino
+1013919	וימפרק	CZ	Vimperk
+3459327	ווסט איסליפ	US	West Islip
+404958	ורשץ	BG	Varshets
+311849	וארנמינדה	DE	Warnemünde
+855066	וסטה	HU	Vésztő
+2668941	וודמר	US	Woodmere
+1375409	וודסטוק	US	Woodstock	וירג'יניה
+3267776	ולוסמבו	CD	Lusambo
+980252	ויליס	US	Willis
+662537	וסטון	US	Weston	קונטיקט
+2879489	ווסט המפסטד	US	West Hempstead
+2608258	וורדינגבורג	DK	Vordingborg
+1906323	וולברום	PL	Wolbrom
+2305757	וולקוט	US	Wolcott
+119936	וינדרמיר	GB	Windermere
+2037758	ורחובינה	UA	Verkhovyna
+686319	וסטהוטון	GB	Westhoughton
+1017988	ולאסניצה	BA	Vlasenica
+685369	ויק	IS	Vík í Mýrdal
+2620432	ורדנבורג	ZA	Vredenburg
+146747	ווקסהול	GB	Vauxhall
+1008983	וודניאני	CZ	Vodňany
+1019402	וינקלר	CA	Winkler
+2305226	וישו	GB	Wishaw
+1904554	וייבורן	CA	Weyburn
+398436	ורגוראץ	HR	Vrgorac
+757298	ווסקופויה	AL	Moscopole
+1001679	וואפינג'ר	US	Wappinger
+996067	ומאלה	FI	Vammala
+2414325	וייר	US	Ware
+2559758	וסטמינסטר	US	Westminster	מסצ'וסטס
+387419	וירהאם	GB	Wareham
+662985	וינוהרדי	CZ	Vinohrady
+16425426	ולדימירסקו	RO	Vladimirescu
+1122800	ויטקובו	PL	Witkowo
+501023	ונסבורי	GB	Wednesbury
+930344	ואנקה	NZ	Wānaka
+1030215	וופינגר	US	Wappingers Falls
+1182534	וילו גרוב	US	Willow Grove
+1073929	וורהיז טאונשיפ	US	Voorhees Township
+149556	וסט המפסטד	GB	West Hampstead
+2917260	ויסנטה לופס	AR	Vicente López
+124046	וופינג	GB	Wapping
+1506416	ויליאמסוויל	US	Williamsville
+2118067	ווריק	AU	Warwick
+2527509	וילה פלוריטו	AR	Villa Fiorito
+4017800	ווקדן	GB	Walkden
+146779	ולינג	GB	Welling
+535233	וימבורן מינסטר	GB	Wimborne Minster
+570582	ואנלי	TW	Wanli District
+1026673	ונטנור	GB	Ventnor
+1615791	וויטפילד	GB	Whitefield
+942732	וורגול	AU	Warragul
+1819030	ויליסטון	US	Williston	ורמונט
+1830491	ויסטון	GB	Whiston
+2446178	וודסטוק	US	Woodstock	קונטיקט
+1002413	ויטפילד	US	Wheatfield
+3450402	ווטרבורו	US	Waterboro
+4827	ויריצה	RU	Vyritsa
+1757774	ויוונהו	GB	Wivenhoe
+3679383	וול טאונשיפ	US	Wall Township
+1051025	וישקובו	UA	Vyshkovo
+2066905	וייטסטאון	US	Whitestown
+2562576	וסט בוילסטון	US	West Boylston
+2584915	וסטקליף-שעל-שפת-הים	GB	Westcliff-on-Sea
+2315179	וירום	DK	Virum
+1093414	וליקי ביצ'קיב	UA	Velykyi Bychkiv
+3710319	וילטון	US	Wilton	ניו יורק
+1633919	וחוטלה דה רייס	MX	Huejutla de Reyes
+1011863	ויקקה	TL	Viqueque
+3570246	וית'נשו	GB	Wythenshawe
+4106309	וליקה נובוסילקה	UA	Velyka Novosilka
+3452889	ווסלי הילס	US	Wesley Hills
+367280	וורן	US	Warren	ניו ג'רזי
+2563357	ווריבי	AU	Werribee
+925686	וופנפיורדור	IS	Vopnafjörður
+3473325	וולדן	US	Walden
+10391466	ויז'ה לוסוריאגה	AR	Villa Luzuriaga
+2391347	וינקיבצי	UA	Vinkivtsi
+7970879	ורסו	US	Warsaw
+7985390	וסט הילס	US	West Hills
+2470394	וורונוב	BY	Voranava
+1992780	ווד גרין	GB	Wood Green
+1374855	ווטרברי	US	Waterbury	ורמונט
+1025503	וית'רנסי	GB	Withernsea
+5385291	וסט מידלנדס	GB	Erdington
+2551894	וולמר	GB	Walmer
+774319	וייקיפילד פיס דייל	US	Wakefield-Peace Dale
+2089032	ווינדלשם	GB	Windlesham
+3322237	ונלו	NL	Venlo
+2491351	וואנסטד	GB	Wanstead
+3080833	ווטרפורד	US	Waterford	ניו יורק
+1972764	ולווין	GB	Welwyn
+705952	וראטיסלביצ'ה	CZ	Vratislavice nad Nisou
+948302	וסט הלנה	US	West Helena
+2227457	ויגטון	GB	Wigton
+4109156	ורחוביה	RU	Verkhovye
+176749	וילינגילי	MV	Villingili
+1012058	ויליאמסטאון	AU	Williamstown
+7984991	ווסט דרייטון	GB	West Drayton
+1003349	ויליירסדורפ	ZA	Villiersdorp
+4092262	וליקו בולדינו	RU	Bolshoye Boldino
+5010697	וולטון	GB	Woolton
+633627	וסט קירבי	GB	West Kirby
+1002645	וויפני	US	Whippany
+1657333	וילה ברתט	AR	Villa Berthet
+2341553	וורמר	NL	Wormer
+2363433	וייתנגטון	GB	Withington
+1400464	ויווז'	RU	Voyvozh
+2909553	וירשינו-דרסונסקיי	RU	Vershino-Darasunsky
+916063	ויניארד	AU	Wynyard
+7996166	וייטמארש טאונשיפ	US	Whitemarsh Township
+2307821	ואנקאבמבה	PE	Huancabamba
+146294	ומבלי פארק	GB	Wembley Park
+1911414	וירג'ניה ווטר	GB	Virginia Water
+2564361	וסט רייד	AU	West Ryde
+2644460	ויטלי	GB	Witley
+2916164	ונציה הקטנה	GB	Little Venice
+7983051	ונטוורת'וויל	AU	Wentworthville
+2070986	ווייברטרי	GB	Wavertree
+2918297	וולהרה	AU	Woollahra
+7986189	וסט פננט הילס	AU	West Pennant Hills
+80820	ואזוון	IR	Vazvan
+7959849	ווארונגה	AU	Wahroonga
+7989076	וסטמיד	AU	Westmead
+3891562	וויין	US	Wayne
+7993522	וטסטון	GB	Whetstone
+8037155	וורת'	GB	Worth
+8030385	וולסטונקרפט	AU	Wollstonecraft
+2916383	ווקלוז	AU	Vaucluse
+12010545	וסט מלבורן	AU	West Melbourne
+8034481	וורדסלי	GB	Wordsley
+4125319	וורוז'בה	UA	Vorozhba
+7970696	ווריווד	AU	Warriewood
+733581	ויטקוביצה	CZ	Vítkovice
+2584884	ווינסטון הילס	AU	Winston Hills
+8021059	ויליאמס לנדינג	AU	Williams Landing
+8030353	ווליי קרייק	AU	Wolli Creek
+8001633	ויילי פארק	AU	Wiley Park
+8024538	וינדזור	AU	Windsor
+2137484	ורסנרה	BE	Varsenare
+7930977	וילווד	AU	Villawood
+8037471	ווי ווי	AU	Woy Woy
+23992366	וילסאר דה מאר	ES	Vilassar de Mar
+7985424	וסט הוקסטון	AU	West Hoxton
+7970877	וארסאש	GB	Warsash
+3554588	ונייה	CA	Vanier
+113481694	ויטצ'רץ'	GB	Whitchurch
+7974980	וואטל גרוב	AU	Wattle Grove
+7686699	וסט טארינג	GB	West Tarring
+7990100	וות'ריל פארק	AU	Wetherill Park
+137766088	וייה רקונסיליאסיון	NI	Villa Reconciliación
+137766105	וייה ונצואלה	NI	Villa Venezuela
+16898548	ואטרה דורניי	RO	Vatra Dornei
+4216576	וילובי	AU	Willoughby
+12072397	וואיטרה	AU	Waitara
+7971132	ווריק פארם	AU	Warwick Farm
+7986305	וסט פימבל	AU	West Pymble
+7982538	ונדורי	AU	Wendouree
+3437489	וורינגטון	AU	Werrington
+8032545	וודקרופט	AU	Woodcroft
+8025516	ווינמאלי	AU	Winmalee
+12743876	וואלאן	AU	Whalan
+137659671	ואספן	NI	Waspam
+21053624	ואסללה	NI	Waslala
+138868272	וייה ליברטד	NI	Villa Libertad
+137424181	וייה רבולוסיון	NI	Villa Revolución

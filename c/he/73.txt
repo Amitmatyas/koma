@@ -1,0 +1,6751 @@
+334	סינגפור	SG	Singapore
+2887	סנטיאגו דה צ'ילה	CL	Santiago
+656	סנקט פטרבורג	RU	Saint Petersburg
+1754	סטוקהולם	SE	Stockholm
+3130	סידני	AU	Sydney
+8684	סיאול	KR	Seoul
+174	סאו פאולו	BR	São Paulo
+8686	שאנגחאי	CN	Shanghai
+62	סן פרנסיסקו	US	San Francisco
+472	סופיה	BG	Sofia
+11194	סרייבו	BA	Sarajevo
+384	סקופיה	MK	Skopje
+5083	סיאטל	US	Seattle
+6602	שטרסבורג	FR	Strasbourg
+2471	צנעא	YE	Sanaa
+1022	שטוטגרט	DE	Stuttgart
+39420	סוצ'י	RU	Sochi
+18013	סקרמנטו	US	Sacramento
+37951	סאפורו	JP	Sapporo
+16552	סן דייגו	US	San Diego	קליפורניה
+15174	שנג'ן	CN	Shenzhen
+34820	סנטו דומינגו	DO	Santo Domingo
+975	סן אנטוניו	US	San Antonio
+16553	סן חוזה	US	San Jose
+23337	סולט לייק סיטי	US	Salt Lake City
+34713	זלצבורג	AT	Salzburg
+7525	סבסטופול	UA	Sevastopol
+5332	סראטוב	RU	Saratov
+2907	סוקרה	BO	Sucre
+5753	סמרקנד	UZ	Samarkand
+3070	סן חוסה	CR	San José
+3110	סן סלוודור	SV	San Salvador
+36947	סלבדור	BR	Salvador
+393	שצ'צ'ין	PL	Szczecin
+894	סמרה	RU	Samara
+38022	סנט לואיס	US	St. Louis
+11720	שניאנג	CN	Shenyang
+11462	סורבאיה	ID	Surabaya
+28848	סיינט פול	US	Saint Paul
+38807	סובה	FJ	Suva
+6397066	שיראז	IR	Shiraz
+28515	ספרינגפילד	US	Springfield	אילינוי
+3932	סאו טומה	ST	São Tomé
+38555	סנטה פה	US	Santa Fe	ניו מקסיקו
+1724	זארבריקן	DE	Saarbrücken
+43509	גואיאקיל	EC	Guayaquil		santiago de guayaquil
+40811	סוחומי	GE	Sukhumi
+4629	סוראט	IN	Surat
+46747	סנדאי	JP	Sendai
+42448	שפילד	GB	Sheffield
+19566	סימפרופול	UA	Simferopol
+2337	סמולנסק	RU	Smolensk
+42622	סוג'ואו	CN	Suzhou	ג'יאנגסו
+41963	סרי ג'ייוורדנפורה-קוטה	LK	Sri Jayawardenepura Kotte
+36262	סנט ג'ונס	AG	St. John's
+42716	סנט אטיין	FR	Saint-Étienne
+2751	סיינה	IT	Siena
+43919	סיילם	US	Salem	אורגון
+58401	שה-ג'יאג'וואנג	CN	Shijiazhuang
+79848	סאות'המפטון	GB	Southampton
+41211	סן חואן	US	San Juan
+1848	סן מרינו	SM	San Marino
+41547	סנט ג'ורג'	GD	St. George's
+1709	שוורין	DE	Schwerin
+13670	סירקוזה	IT	Syracuse
+1663	ספליט	HR	Split
+134635	סאיטאמה	JP	Saitama
+133118	אורפה	TR	Şanlıurfa
+81581	סגד	HU	Szeged
+170688	סנטה קרוס דה לה סיירה	BO	Santa Cruz de la Sierra
+1083	סלרנו	IT	Salerno
+485496	שימקנט	KZ	Shymkent
+170115	סרינגאר	IN	Srinagar
+5343	סרנסק	RU	Saransk
+23157	סאמרסט	GB	Somerset
+13629	סאסארי	IT	Sassari
+160450	סמסון	TR	Samsun
+11025	סמראנג	ID	Semarang
+83324	סיביו	RO	Sibiu
+23051	סוונסי	GB	Swansea
+5206	סטברופול	RU	Stavropol
+47045	סן-דני	FR	Saint-Denis
+2766547	דן בוס	NL	's-Hertogenbosch
+49244	סנטה אנה	US	Santa Ana
+47164	סנטה מוניקה	US	Santa Monica
+134514	סואץ	EG	Suez
+49236	סיינט פיטרסברג	US	St. Petersburg
+81882	סנטוס	BR	Santos
+59100	שאנטואו	CN	Shantou
+289693	שארג'ה	AE	Sharjah
+159288	סנטה ברברה	US	Santa Barbara
+28441	סאו לואיס	BR	São Luís
+156752	סומי	UA	Sumy
+174691	שיזואוקה	JP	Shizuoka
+20714	סוואן	KR	Suwon
+117040	סנטיאגו דה קובה	CU	Santiago de Cuba
+2143	סיקטיבקר	RU	Syktyvkar
+83786	שימלה	IN	Shimla
+131335	סו פולס	US	Sioux Falls
+10566	ססקטון	CA	Saskatoon
+188336	צפת		Safed
+37792	סינט טראודן	BE	Sint-Truiden
+134712	שיאוליאי	LT	Šiauliai
+15684	סגוביה	ES	Segovia
+107401	סיוואס	TR	Sivas
+179833	סומגאיט	AZ	Sumgait
+2082	סנט ג'ונס	CA	St. John's
+128069	סירקיוז	US	Syracuse
+2942	זולינגן	DE	Solingen	נורדריין-וסטפאליה
+130212	סקשפהרוואר	HU	Székesfehérvár
+82500	סנקט פלטן	AT	St. Pölten
+131233	דרום טאראווה	KI	South Tarawa
+13320	סאבונה	IT	Savona
+163490	צידון	LB	Sidon
+170047	סאמרא	IQ	Samarra
+25607	סנט גאלן	CH	St. Gallen
+187805	ספוקיין	US	Spokane
+83813	סוואנה	US	Savannah
+131638	שקודרה	AL	Shkodër
+486168	סן ברנרדינו	US	San Bernardino
+105060	סוסנוביץ	PL	Sosnowiec
+105060	סוסנוביץ	PL	Sosnowiec		sosnovits
+134902	סטוק-און-טרנט	GB	Stoke-on-Trent
+49158	ספרינגפילד	US	Springfield	מסצ'וסטס
+207752	שילונג	IN	Shillong
+209016	סנטה מרתה	CO	Santa Marta
+204271	סן לואיס פוטוסי	MX	San Luis Potosí
+3167	זיגן	DE	Siegen
+36307	סלטה	AR	Salta
+49240	סטוקטון	US	Stockton
+49221	סקוטסדייל	US	Scottsdale
+68136	סיון	CH	Sion
+54898	סן קריסטובל דה לה לגונה	ES	San Cristóbal de La Laguna
+42007	סומבטהיי	HU	Szombathely
+191204	סולימאניה	IQ	Sulaymaniyah
+53077	סלטיו	MX	Saltillo
+44255	טוקומאן	AR	San Miguel de Tucumán
+9009	שפהאוזן	CH	Schaffhausen
+123196	שדרות		Sderot
+12258	סבאדל	ES	Sabadell
+80517	שריבפורט	US	Shreveport
+11711	סיאם ריפ	KH	Siem Reap
+152027	סן-נאזר	FR	Saint-Nazaire
+160642	סולסברי	GB	Salisbury
+188304	סנדרלנד	GB	Sunderland
+61944	סמיי	KZ	Semey
+44244	סנטה פה	AR	Santa Fe
+4065	שטרלזונד	DE	Stralsund
+170415	סטארה זאגורה	BG	Stara Zagora
+644	שארם א-שייח'	EG	Sharm el-Sheikh
+168843	סארי	IR	Sari
+193428	סאקאי	JP	Sakai
+159260	סנטה קלרה	US	Santa Clara
+4803	סורקרטה	ID	Surakarta
+569766	שאחריסאבז	UZ	Shahrisabz
+183002	סורגוט	RU	Surgut
+168648	שופרון	HU	Sopron
+599416	סינופ	TR	Sinop
+237847	סולאפור	IN	Solapur
+41599	שווינואוישצ'ה	PL	Świnoujście
+209779	סגמיהארה	JP	Sagamihara
+203476	פורט בלייר	IN	Srivijayapuram
+234783	שקי	AZ	Shaki
+466046	סלא	MA	Salé
+271395	סקרנטון	US	Scranton
+181276	סולנוק	HU	Szolnok
+3200	זלצגיטר	DE	Salzgitter
+272093	סננדג'	IR	Sanandaj
+466221	סילט	BD	Sylhet
+135615	ספרינגפילד	US	Springfield	מיזורי
+49169	סטמפורד	US	Stamford
+51679	סאיפאן	US	Saipan
+486877	סאות בנד	US	South Bend
+14499	סמרינדה	ID	Samarinda
+500033	שה אלם	MY	Shah Alam
+319804	סאן-יה	CN	Sanya
+185084	Siirt	TR
+274584	סן פדרו סולה	HN	San Pedro Sula
+488125	סלינאס	US	Salinas
+170287	סובוטיצה	RS	Subotica
+196489	סטרליטאמק	RU	Sterlitamak
+68965	זולותורן	CH	Solothurn
+348972	סקיז	IR	Saqqez
+3549	שיבניק	HR	Šibenik
+643883	סיאלקוט	PK	Sialkot
+19344	סן פדרו דה לה פאס	CL	San Pedro de la Paz
+59107	שאוגואן	CN	Shaoguan
+42666	שאושינג	CN	Shaoxing
+26476	סונדסוואל	SE	Sundsvall
+200942	סווינדון	GB	Swindon
+217426	סווטו	ZA	Soweto
+33581	סלוביאנסק	UA	Sloviansk
+191652	סנטו אנדרה	BR	Santo André
+6494	סלחרד	RU	Salekhard
+44253	סנטיאגו דל אסטרו	AR	Santiago del Estero
+9863	סאלם	IN	Salem
+184403	סאו ברנרדו דו קאמפו	BR	São Bernardo do Campo
+196486	סטאריי אוסקול	RU	Stary Oskol
+42108	סונגנאם	KR	Seongnam
+211590	סנטה קלרה	CU	Santa Clara
+244004	סטיף	DZ	Sétif
+44241	סן חואן	AR	San Juan
+45197	שוויינטוחלוביצה	PL	Świętochłowice
+156882	סאמוס	GR	Samos
+491132	סנטה קלריטה	US	Santa Clarita
+190499	סברוודווינסק	RU	Severodvinsk
+203308	שימונוסקי	JP	Shimonoseki
+212991	סנטה רוזה	US	Santa Rosa
+185332	סאטו מארה	RO	Satu Mare
+162413	סירת	LY	Sirte
+54140	סיילם	US	Salem	מסצ'וסטס
+242895	סהרנפור	IN	Saharanpur
+189288	סטרטפורד על נהר אייבון	GB	Stratford-upon-Avon
+273779	סן-לואי	SN	Saint-Louis
+147738	סנט הלייר	JE	Saint Helier
+178385	סליבן	BG	Sliven
+182923	סטרלינג	GB	Stirling
+46400	סוצ'אבה	RO	Suceava
+188901	סורוקאבה	BR	Sorocaba
+10126	סראנג	ID	Serang
+208459	סאניווייל	US	Sunnyvale
+404817	שאנגצ'יו	CN	Shangqiu
+71227	שה-ין	CN	Shiyan
+83114	סאו גונסלו	BR	São Gonçalo
+92689	סופוט	PL	Sopot
+193722	סרגייב פוסאד	RU	Sergiyev Posad
+203995	סאות'אנד-און-סי	GB	Southend-on-Sea
+6157	סייניוקי	FI	Seinäjoki
+363479	שאנגז'או	CN	Shangrao
+4126	שווינפורט	DE	Schweinfurt
+193443	סאלאבאט	RU	Salavat
+191642	סאו ז'וזה דוס קאמפוס	BR	São José dos Campos
+260320	שטייר	AT	Steyr
+335506	סלטו	UY	Salto
+990657	שפרעם		Shefa-Amr
+390583	סארי	CA	Surrey
+15757	סוזדל	RU	Suzdal
+181830	שומן	BG	Shumen
+194531	שאו-יאנג	CN	Shaoyang
+20929	סג'ונג	KR	Sejong
+194067	סרפוחוב	RU	Serpukhov
+105048	שטולפ	PL	Słupsk
+360643	סוג'ואו	CN	Suzhou	אנחווי
+209766	סאגה, יפן	JP	Saga
+193821	סומיר	FR	Saumur
+12245	סטנלי	FK	Stanley
+5087	סיליגורי	IN	Siliguri
+56134	סלמנקה	CL	Salamanca
+26518	סדרחלייה	SE	Södertälje
+14891	זול	DE	Suhl
+92297	סה-פינג	CN	Siping
+1294439	סלאלה	OM	Salalah
+4686	סלבונסקי ברוד	HR	Slavonski Brod
+159232	סנטה קרוז	US	Santa Cruz
+4019	זינדלפינגן	DE	Sindelfingen
+44217	סן סלבדור דה חוחוי	AR	San Salvador de Jujuy
+192181	São José do Rio Preto	BR
+68614	סאנמינג	CN	Sanming
+201970	שרוסברי	GB	Shrewsbury
+269960	שוברא אל-ח'ימה	EG	Shobra Elkhema
+211907	סלאו	GB	Slough
+79804	סיטקה	US	Sitka
+168330	סח'נין		Sakhnin
+203045	סמנאן	IR	Semnan
+59189	שאן-ויי	CN	Shanwei
+386649	שהרכורד	IR	Shahr-e Kord
+57787	סוצ'יין	CN	Suqian
+236083	סובאלק	PL	Suwałki
+739664	סנטה אנה	SV	Santa Ana
+204709	סכידאם	NL	Schiedam
+131495	Şırnak	TR
+160584	סוורודונצק	UA	Siverskodonetsk
+169943	סן מטאו	US	San Mateo
+243293	סקונדי-טקורדי	GH	Sekondi-Takoradi
+487988	סיינט אוגוסטין	US	St. Augustine
+10128	דרום טאנגראנג	ID	South Tangerang
+2219	סיזראן	RU	Syzran
+106268	שטארגרד	PL	Stargard
+18655	סטוקפורט	GB	Stockport
+349985	סוויחווה	CN	Suihua
+5647	סובטסק	RU	Sovetsk	מחוז קלינינגרד
+217568	סרקונדה	GM	Serekunda
+489255	סו סיטי	US	Sioux City
+49657	שאן	LI	Schaan
+68986	סנט מוריץ	CH	St. Moritz
+198206	שאחטי	RU	Shakhty
+847610	סרמבן	MY	Seremban
+192119	סיסאק	HR	Sisak
+323414	סימי ואלי	US	Simi Valley
+491540	סרסוטה	US	Sarasota
+404636	סאנמנשיה	CN	Sanmenxia
+2292517	פיליפוויל	DZ	Skikda
+193226	סרנדה	AL	Sarandë
+868631	סוקור	PK	Sukkur
+156243	סינוויג'ו	KP	Sinuiju
+13127	סיינט ניקלאס	BE	Sint-Niklaas
+189769	שלגוטריאן	HU	Salgótarján
+139473	שרברוק	CA	Sherbrooke
+852276	סידי בל-עבאס	DZ	Sidi Bel Abbès
+192501	ספרנבולו	TR	Safranbolu
+328000	ססבו	JP	Sasebo
+319813	שדליץ	PL	Siedlce
+653510	סויטה	JP	Suita
+426644	סווינינג	CN	Suining
+14950	זינסהיים	DE	Sinsheim
+828357	סאנשיין קוסט	AU	Sunshine Coast
+1211183	שיגאצה	CN	Shigatse
+855997	סרגודה	PK	Sargodha
+740833	סנטה מריה	BR	Santa Maria
+193898	סברומורסק	RU	Severomorsk
+198369	שיולקובה	RU	Shchyolkovo
+68155	שווייץ	CH	Schwyz
+71401	סוויג'ואו	CN	Suizhou
+336350	סוקוטו	NG	Sokoto
+6226	סנט אולבנס	GB	St Albans
+44162	קטמרקה	AR	San Fernando del Valle de Catamarca
+7027	שטראובינג	DE	Straubing
+316887	סן-פול	FR	Saint-Paul
+838954	שברגאן	AF	Sheberghan
+59698	סווקופמונד	NA	Swakopmund
+207311	סוזוקה	JP	Suzuka
+182428	סיליסטרה	BG	Silistra
+210987	סאלו	FI	Salo
+333476	סגו	ML	Ségou
+722827	סיקאסו	ML	Sikasso
+203403	סנט ג'ון	CA	Saint John
+1972013	סלפית		Salfit
+6149	זוסט	DE	Soest
+49012	סן לואיס אוביספו	US	San Luis Obispo
+51687	סופרייז	US	Surprise
+249884	סן-פייר	FR	Saint-Pierre	ראוניון
+14912	סארלואי	DE	Saarlouis
+876876	סובנג ג'איה	MY	Subang Jaya
+193177	סנדומייז'	PL	Sandomierz
+6949	שטאדה	DE	Stade
+331380	סקנקטדי	US	Schenectady
+643953	סנטה מריה	US	Santa Maria
+189761	סקסארד	HU	Szekszárd
+139229	סאגנה	CA	Saguenay
+820235	סן קריסטובל	VE	San Cristóbal
+272254	סאו ויסנטה	BR	São Vicente
+196384	סוליקמסק	RU	Solikamsk
+126805	סט. קתרינס	CA	St. Catharines
+241116	שירוואן	AZ	Shirvan
+927243	סטרלינג הייטס	US	Sterling Heights
+201729	סאנוק	PL	Sanok
+501661	שלזוויג	DE	Schleswig
+52472	סנט ג'ורג'	US	St. George
+211629	נבדה	US	Sparks	נבדה
+189295	סרוב	RU	Serov
+44243	סן לואיס	AR	San Luis
+349973	שוואנג-יאשאן	CN	Shuangyashan
+202422	סלמיס	GR	Salamis Island
+4037	שווביש גמינד	DE	Schwäbisch Gmünd
+47952	סלפורד, אנגליה	GB	Salford
+92364	סונג-יו'אן	CN	Songyuan
+196479	סטאראיה רוסה	RU	Staraya Russa
+672458	סן מיגל	SV	San Miguel
+192918	סברתה	LY	Sabratha
+683512	סבונלינה	FI	Savonlinna
+388108	סוהאג	EG	Sohag
+925598	סן אנג'לו	US	San Angelo
+845720	סנקטי ספיריטוס	CU	Sancti Spíritus
+190002	סלייגו	IE	Sligo
+158923	סטרי	UA	Stryi
+192518	שיבאם	YE	Shibam
+319959	סן-לורן-די-מרוני	FR	Saint-Laurent-du-Maroni
+137203	סנדקן	MY	Sandakan
+194037	Seraing	BE
+22642	סארגמין	FR	Sarreguemines
+745120	סנט ג'וזף	US	St. Joseph
+204475	סומבור	RS	Sombor
+659450	סנטרם	BR	Santarém
+194338	סאו קרלוס	BR	São Carlos
+14889	שוואבך	DE	Schwabach
+914884	סנדי ספרינגס	US	Sandy Springs
+515983	שאנגלוו	CN	Shangluo
+54344	סקלפטה	SE	Skellefteå
+193909	סברסק	RU	Seversk
+185678	סן-פייר	FR	Saint-Pierre	סן-פייר ומיקלון
+667738	San Bruno	US
+848680	שה-חדזה	CN	Shihezi
+14910	שוואביש האל	DE	Schwäbisch Hall
+202362	ספנטו גאורגה	RO	Sfântu Gheorghe
+147243	שטיפ	MK	Štip
+851034	סן ליאנדרו	US	San Leandro
+73020	שווג'ואו	CN	Shuozhou
+7082	שטנדאל	DE	Stendal
+631915	סן רפאל	US	San Rafael
+39526	סלימה	MT	Sliema
+79724	ספרינגדייל	US	Springdale
+21180	סילקבורג	DK	Silkeborg
+40325	ספרינגפילד	US	Springfield	אוהיו
+14870	זיגבורג	DE	Siegburg
+174262	סנט פיטר פורט	GG	Saint Peter Port
+506411	סן מרקוס	US	San Marcos
+487500	שפיטל אן דר דראו	AT	Spittal an der Drau
+193522	סארוב	RU	Sarov
+79941	סלמה	US	Selma
+765553	סבזוואר	IR	Sabzevar
+388224	שמאחי	AZ	Shamakhi
+609831	סן פדרו	CI	San-Pédro
+193505	סרפול	RU	Sarapul
+158903	שושה	AZ	Shusha	שושה
+743521	סקרבורו	GB	Scarborough
+195769	צ'ימלהואקאן	MX	Santa María Chimalhuacán
+158083	שפנדאו	DE	Spandau
+505807	סריוון	KP	Sariwon
+206957	סרס	GR	Serres
+49199	סומרוויל	US	Somerville
+734442	Sōka-shi	JP
+337636	Saint-Sébastien-sur-Loire	FR
+54756	סאנדוויקן	SE	Sandviken
+63964	סרנן	CH	Sarnen
+688275	São Leopoldo	BR
+58794	Satna	IN
+207748	Sillamäe	EE
+82858	זיגמרינגן	DE	Sigmaringen
+650630	סיליפקה	TR	Silifke
+459690	סאו ז'ואאו דה מריטי	BR	São João de Meriti
+605472	סן רמון	US	San Ramon
+506375	Sunrise	US
+153647	סנט הלנס	GB	St Helens
+5460	סטנלבוש	ZA	Stellenbosch
+4068	שטולברג	DE	Stolberg
+93340	שוגר לנד	US	Sugar Land
+478818	סאו ז'וזה דוס פיניאיס	BR	São José dos Pinhais
+26837	סורונג	ID	Sorong
+7830	Sudak
+337530	Sarh	TD
+48814	סטרומיצה	MK	Strumica
+155984	זאלפלד	DE	Saalfeld
+387396	שווידניצה	PL	Świdnica
+867586	סלט	JO	Salt
+780534	Sumbe	AO
+39865	ספא	BE	Spa
+2423990	מועצה אזורית שומרון		Shomron Regional Council
+491754	זנפטנברג	DE	Senftenberg
+10397	סוקאבומי	ID	Sukabumi
+914055	סן ניקולאס דה לוס גארסה	MX	San Nicolás de los Garza
+719	סגינו	US	Saginaw	מישיגן
+63931	סטאנס	CH	Stans
+44215	סנטה רוסה	AR	Santa Rosa
+927537	Serra	BR
+982353	סן מרקוס, טקסס	US	San Marcos
+838772	סאות' גייט	US	South Gate
+61936	שטארנברג	DE	Starnberg
+311099	א-סווידא	SY	Suwayda
+304448	שוהם		Shoham
+675070	סן קלמנטה	US	San Clemente
+207074	סלאטינה	RO	Slatina
+15335	סוסנובי בור	RU	Sosnovy Bor
+196498	Stupino	RU
+79891	סיירה ויסטה	US	Sierra Vista
+384516	סן-לואי	FR	Saint-Louis
+2448062	סילואן		Silwan
+643386	שושתר	IR	Shushtar
+967648	סאו קאוטנו דו סול	BR	São Caetano do Sul
+944769	Silchar	IN
+826782	סטפורד	GB	Stafford
+765518	סאווה	IR	Saveh
+736834	סנט קלאוד	US	St. Cloud
+14907	זנקט אינגברט	DE	Sankt Ingbert
+70231	סלבוטיץ'	UA	Slavutych
+198155	שדרינסק	RU	Shadrinsk
+499493	סטו	JP	Seto
+3183470	סיגטונה	SE	Sigtuna
+1015654	סנטו דומינגו	EC	Santo Domingo
+158485	Siemianowice Śląskie	PL
+198358	שויה	RU	Shuya
+486985	זאלצוודל	DE	Salzwedel
+463165	סו סיינט מיירי	CA	Sault Ste. Marie
+1000454	שוסטקה	UA	Shostka
+768506	סייט	TR	Söğüt
+504690	Sakata	JP
+201243	סלוצק	BY	Slutsk
+15640	סנט ז'ואן דספי	ES	Sant Joan Despí
+216897	Siverek	TR
+524894	סן קריסטובל דה לאס קאסאס	MX	San Cristóbal de Las Casas
+863576	סלונים	BY	Slonim
+156593	סמביר	UA	Sambir
+972756	שייחאופורה	PK	Sheikhupura
+1043513	סינסלחו	CO	Sincelejo
+194438	Sibay	RU
+196397	סורטוולה	RU	Sortavala
+19795	סטיבנג'	GB	Stevenage
+156825	שפטיצקי	UA	Sheptytskyi
+755566	סליסברי	US	Salisbury	מרילנד
+604385	שה-דזווישאן	CN	Shizuishan
+498011	Sakura	JP		צ'יבה
+40268	ספרינגפילד	US	Springfield	אורגון
+738748	סיטווה	MM	Sittwe
+583485	שוואץ	AT	Schwaz
+773432	סנט צ'ארלס, מיזורי	US	St. Charles
+201393	סליהורסק	BY	Salihorsk
+193636	סבובודני	RU	Svobodny
+21166	סקובדה	SE	Skövde
+6979	סינגן	DE	Singen
+72704	סודזה	RU	Sudzha
+27469	סכאכא	SA	Sakakah
+462840	ספישסקה נובה ואס	SK	Spišská Nová Ves
+156053	סרברניצה	BA	Srebrenica
+2734	סקרנביץ	PL	Skierniewice
+503146	סטארוגארד גדנסקי	PL	Starogard Gdański
+768007	סאות'הייבן	US	Southaven
+494283	שטוקראו	AT	Stockerau
+523778	שייוואל	PK	Sahiwal
+183228	זלפלדן	AT	Saalfelden am Steinernen Meer
+737670	סוזאנו	BR	Suzano
+488545	ספיקניסה	NL	Spijkenisse
+31350	שיבין אל-כום	EG	Shibin Al Kawm
+15339	שליסלבורג	RU	Shlisselburg
+429215	סנגלי	IN	Sangli
+643929	שונאן	JP	Shūnan-shi
+938739	סן לורנסו	PY	San Lorenzo
+2663243	שהריאר	IR	Shahriar
+984834	שבויגן	US	Sheboygan
+943270	סוחאר	OM	Sohar
+196386	Solnechnogorsk	RU
+342428	סאפוק	US	Suffolk
+840951	סוראט טהאני	TH	Surat Thani
+502434	זאנגרהאוזן	DE	Sangerhausen
+158064	שטגליץ-צלנדורף	DE	Steglitz-Zehlendorf
+173813	סטנפורד	US	Stanford
+1048700	Sibu	MY
+51878	סאן ויטו דאי נורמני	IT	San Vito dei Normanni
+927122	דרום סן פרנסיסקו	US	South San Francisco
+4090	סנט אוגוסטין	DE	Sankt Augustin
+193662	Severobaykalsk	RU
+23070	סנייק	NL	Sneek
+397343	סוליהול	GB	Solihull
+213296	סינאיה	RO	Sinaia
+794813	Songea	TZ
+517407	זונדרסהאוזן	DE	Sondershausen
+465698	סיגולדה	LV	Sigulda
+2345008	שגור		Shaghur
+55740	San Fernando	PH		מרכז לוזון
+15922	שקופיה לוקה	SI	Škofja Loka
+195662	סלאביאנסק-על-קובאן	RU	Slavyansk-na-Kubani
+42113	Siheung	KR
+18207676	סיהאנוקוויל	KH	Sihanoukville
+753891	סן מיגל דה איינדה	MX	San Miguel de Allende
+318404	סילוואסה	IN	Silvassa
+750679	א-סמאווה	IQ	Samawah
+923780	סן חואן קפיסטרנו	US	San Juan Capistrano
+857107	סריר	TR	Sarıyer
+594109	שלטון	US	Shelton
+5628	Schmallenberg	DE
+161965	שפטיבקה	UA	Shepetivka
+161970	סאקי		Saky
+198163	שאלי	RU	Shali
+953437	סן גבריאל	US	San Gabriel
+192888	סמוליאן	BG	Smolyan
+59828	Shebekino	RU
+499047	סאדו	JP	Sado
+6863	שוורטה	DE	Schwerte
+633945	סייג'ו	JP	Saijo
+245126	שיופוק	HU	Siófok
+605224	סירג'אן	IR	Sirjan
+945404	סילבן	TR	Silvan
+14169	Singkawang	ID
+506202	מחוז ספוטסילבניה	US	Spotsylvania County
+200709	סלוביצה	PL	Słubice
+837211	סכוונינגן	NL	Scheveningen
+34106	סרניה	CA	Sarnia
+158053	קרסנודון	UA	Sorokyne
+982379	Sherman	US
+247248	Sambhal	IN
+80041	סדונה	US	Sedona
+502250	סטאונטון	US	Staunton
+42103	סאגוויפו	KR	Seogwipo
+846939	ספניש טאון	JM	Spanish Town
+181550	Slyudyanka	RU
+986627	Shawnee	US
+207736	סנט אנדרוז	GB	St Andrews
+853785	סורוקה	MD	Soroca
+193473	סאלסק	RU	Salsk
+11021	סלאטיגה	ID	Salatiga
+16008	שווט על האודר	DE	Schwedt/Oder
+390798	סנטאנדרה	HU	Szentendre
+406037	סיניאני	GH	Sunyani
+917836	Suruç	TR
+988065	ספוקיין ואלי	US	Spokane Valley
+737270	סור	OM	Sur
+499278	זונברג	DE	Sonneberg
+927163	סרטוגה	US	Saratoga	קליפורניה
+646912	Sano	JP
+1861984	Seberang Perai	MY
+976955	סקרדו	PK	Skardu
+755741	סילבר ספרינג	US	Silver Spring
+569676	זנקט ונדל	DE	Sankt Wendel
+751140	סטאלובה וולה	PL	Stalowa Wola
+923845	סן דימאס	US	San Dimas
+173849	São José	BR
+852714	סטילווטר	US	Stillwater
+489972	שווכאט	AT	Schwechat
+52470	Sandy	US		יוטה
+59769	שוקאט אס סופי		Shokat as-Sufi
+948050	סיב	OM	Seeb
+770470	סטארקוויל	US	Starkville
+824009	Sayama	JP
+1650620	סלינה	US	Salina
+15471	סנט אדריה	ES	Sant Adrià de Besòs
+846406	סן פרננדו	US	San Fernando
+818019	סטאת	MA	Settat
+494631	ססניץ	DE	Sassnitz
+773325	ספרטנבורג	US	Spartanburg
+1801321	Salamanca	MX
+21179	סונדרבורג	DK	Sønderborg
+581562	סטארה	IN	Satara
+15918	סלובן גראדץ	SI	Slovenj Gradec
+141977	סן-ז'אן-סור-רישלייה	CA	Saint-Jean-sur-Richelieu
+671757	סריקאקולאם	IN	Srikakulam
+923799	Santee	US
+845097	סוקודה	TG	Sokodé
+196357	Snezhinsk	RU
+3232	שווצינגן	DE	Schwetzingen
+320519	סנקי	GE	Senaki
+215723	Slobozia	RO
+14882	שורנדורף	DE	Schorndorf
+593039	סיל ביץ'	US	Seal Beach
+1013537	Singaraja	ID
+16018	Steinfurt	DE
+490883	Sri Ganganagar	IN
+847607	סאנדה	JP	Sanda
+392692	Šumperk	CZ
+572559	שפרמברג	DE	Spremberg
+605002	שאהרוד	IR	Shahrud
+156858	סטרוגה	MK	Struga
+745074	שייראדז	PL	Sieradz
+988159	סאות'פילד	US	Southfield
+1144357	סרטוגה ספרינגס	US	Saratoga Springs
+115323	Sumbawanga	TZ
+1815899	Sobral	BR
+208260	סן-פול-דה-ואנס	FR	Saint-Paul-de-Vence
+876176	סלג'וק	TR	Selçuk
+629584	Susanville	US
+990764	סן פרננדו דה אפורה	VE	San Fernando de Apure
+390587	Samobor	HR
+15309	סרטולובו	RU	Sertolovo
+843999	שוני	US	Shawnee
+495821	Saku	JP
+383234	סן קרלוס	US	San Carlos
+781510	סנטה קרוז דו סול	BR	Santa Cruz do Sul
+680596	סן פדרו דה מקוריס	DO	San Pedro de Macorís
+56136	San Bernardo	CL
+106909	Strängnäs	SE
+388960	שושה	AZ	Shusha District
+208098	סיסימיוט	GL	Sisimiut
+219595	סמילה	UA	Smila
+841226	סטה לגואס	BR	Sete Lagoas
+850869	סן מרינו	US	San Marino
+751094	סטרחוביצה	PL	Starachowice
+985265	San Jacinto	US
+334874	סיגט	RO	Sighetu Marmației
+1011435	סביטלובודסק	UA	Svitlovodsk
+611867	סנאר	SD	Sengs
+496431	Sakaiminato	JP
+983863	San Pablo	US
+852581	סאות' פסדנה	US	South Pasadena
+786770	סנפורד	US	Sanford
+984577	סופיריור	US	Superior
+39625	סוואן	AM	Sevan
+489147	שמלקלדן	DE	Schmalkalden
+942135	Sumaré	BR
+42112	סונצ'און	KR	Suncheon
+192898	סלפוס	IS	Selfoss
+513727	סמטרדיה	GE	Samtredia
+749283	סן חואן	PH	San Juan
+463937	סנט תומאס	US	Saint Thomas
+983657	Shoreline	US
+41993	Shelekhov	RU
+1949422	Saharsa	IN
+80018	סן לואיס	US	San Luis
+23044	סן רפאל	AR	San Rafael
+913386	סקות'ורפ	GB	Scunthorpe
+601950	Shibata	JP		ניאיגטה
+516529	זלינגשטאט	DE	Seligenstadt
+280755	Spitak	AM
+15720	Satsumasendai	JP
+1006367	São José de Ribamar	BR
+39551	Sisian	AM
+1023712	סן פרננדו	TT	San Fernando
+494604	סנקט פייט אן דר גלאן	AT	St. Veit an der Glan
+15311	סלאנצי	RU	Slantsy
+11293	שוולם	DE	Schwelm
+740288	סנטה קרוס דה מומפוס	CO	Santa Cruz de Mompós
+193595	סבטלוגורסק	RU	Svetlogorsk
+983849	Stanton	US		קליפורניה
+828729	סאוסליטו	US	Sausalito
+850344	Sakado	JP
+193580	Sayanogorsk	RU
+73022	סיטארד	NL	Sittard
+510413	Sullana	PE
+504754	זולטאו	DE	Soltau
+1010203	סאמטר	US	Sumter
+76010	Santa Rosa	PH
+644002	סקרז'יסקו-קמיינה	PL	Skarżysko-Kamienna
+377965	סן ניקולאס דה לוס ארוז'וס	AR	San Nicolás de los Arroyos
+640680	נובומוסקובסק	UA	Samar
+1017214	Sheridan	US		ויומינג
+988741	סנט לואיס פארק	US	St. Louis Park
+196415	סוסנוגורסק	RU	Sosnogorsk
+864675	סן חוסה דל גואביארה	CO	San José del Guaviare
+750760	סלידרכט	NL	Sliedrecht
+162845	Sonthofen	DE
+942122	Sapucaia do Sul	BR
+324394	סרנאט	IN	Sarnath
+605521	Stará Ľubovňa	SK
+992507	Spring Valley	US		נבדה
+817273	Sanjō-shi	JP
+524349	Seyhan	TR
+1065497	שייקר הייטס	US	Shaker Heights
+975549	Seguin	US
+642828	סולין	HR	Solin
+868647	סאות'פורט	GB	Southport
+11592	סונומה	US	Sonoma
+381038	סאיס	EG	Sais
+40584	סן פרננדו סיטי	PH	San Fernando
+988919	סטטסבורו	US	Statesboro
+127026	סאקורי	JP	Sakurai
+795595	סונגלה	TH	Songkhla
+193082	סבישטוב	BG	Svishtov
+608120	שלביוויל	US	Shelbyville	אינדיאנה
+135421	שלומי		Shlomi
+755140	סטרטפורד	US	Stratford
+198364	Shchekino	RU
+818765	שיניינגה	TZ	Shinyanga
+822559	סולבנג	US	Solvang
+729470	שקופי	US	Shakopee
+1451808	Sabará	BR
+482552	Spanish Fork	US
+753075	ברצלונה/סאנטס-מונז'ואיק	ES	Sants-Montjuïc
+986634	סולט סנט מרי	US	Sault Ste. Marie
+16020	שונבק	DE	Schönebeck
+2028813	סולסברי	US	Salisbury
+605256	Shimada	JP
+5984	Sibolga	ID
+983747	סנטה ברברה ד'אואסטה	BR	Santa Bárbara d'Oeste
+504768	Schwandorf	DE
+1243772	סמאנוד	EG	Samannud
+2633019	שגב שלום		Shaqib al-Salam
+13124930	סומה	TR	Soma
+250485	סוכצ'ב	PL	Sochaczew
+16938	San Dorligo della Valle	IT
+196483	סטארודוב	RU	Starodub
+997429	סטרוקונסטנטינוב	UA	Starokostiantyniv
+862105	שאהינשהר	IR	Shahin Shahr
+279000	סאות' שילדס	GB	South Shields
+42105	סוסאן	KR	Seosan
+52467	South Jordan	US
+848999	שצ'סינק	PL	Szczecinek
+840957	סמנדה	TR	Samandağ
+503818	Socorro	US		ניו מקסיקו
+6015	Sundern	DE
+1027100	Savar Upazila	BD
+851492	Shibukawa	JP
+198190	Shatura	RU
+180192	סינופ	BR	Sinop
+989418	סטוקטון-און-טיס	GB	Stockton-on-Tees
+965754	San Felipe	VE
+985348	סנטה פאולה	US	Santa Paula
+1798241	Santa Catarina	MX		נואבו לאון
+1022954	St. Clair Shores	US
+530794	זומרדה	DE	Sömmerda
+29756	Shakhtarsk
+847598	Sabae	JP
+251022	סנקט יוהאן אים פונגאו	AT	St Johann im Pongau
+873536	Sōja-shi	JP
+22884	Stutensee	DE
+482879	Springville	US
+193569	Satka	RU
+1815367	סרמפור	IN	Serampore
+526318	Santana de Parnaíba	BR
+988209	סמאמיש	US	Sammamish
+983602	סאות' לייק טאו	US	South Lake Tahoe
+685509	Santiago de Veraguas	PA
+669979	סנט ג'וליאן	MT	St. Julian's
+83292	Schriesheim	DE
+1000927	סוקאל	UA	Sokal
+592526	סביון		Savyon
+69484	שפיץ	CH	Spiez
+1019949	Surigao City	PH
+723246	Santa Tecla	SV
+857202	סנוקי	JP	Sanuki
+4531	סולטאניה	IR	Soltaniyeh
+1012854	Söke	TR
+646847	Sodegaura	JP
+338009	שימה	JP	Shima
+1844446	Sokolohirsk	UA
+819664	Sukagawa	JP
+990342	Sakai	JP		פוקואי
+188011	Santo Domingo	CL
+42163	Sangju	KR
+2655669	שעב		Sha'ab
+196374	Sovetskaya Gavan	RU
+79709	סירסי	US	Searcy
+496448	Shiogama	JP
+198349	Shumerlya	RU
+503633	זולצבאך-רוזנברג	DE	Sulzbach-Rosenberg
+917693	סנטנה דו ליברמנטו	BR	Santana do Livramento
+193575	Safonovo	RU
+855059	Sakaide	JP
+2898808	סילת אל-חארית'יה		Silat al-Harithiya
+838666	Shikokuchūō-shi	JP
+1012881	Silopi	TR
+868196	סאטון קולדפילד	GB	Sutton Coldfield
+10935	Selm	DE
+966486	סדאליה	US	Sedalia
+1815099	סן חואן דל ריו	MX	San Juan del Río
+76001	San Pablo	PH
+640798	Synelnykove	UA
+1020659	Sincan district	TR
+608207	סנדאסקי	US	Sandusky
+987745	סוורדס	IE	Swords
+988162	שאומבורג	US	Schaumburg
+5665	סבטלי	RU	Svetly
+387502	שווייצ'ה	PL	Świecie
+847546	Saiki	JP
+196446	Spassk-Dalny	RU
+983593	Selma	US		קליפורניה
+1749424	סניז'נה	UA	Snizhne
+754788	סנינה	SK	Snina
+958676	סמירנה	US	Smyrna	ג'ורג'יה
+986325	ספאג'א	EG	Safaga
+993749	Sunrise Manor	US
+146551	סבליאבה	UA	Svaliava
+1764163	Santo Antônio de Jesus	BR
+216978	סיני	HR	Sinj
+462985	סוואניס	BE	Soignies
+331566	סנדנסקי	BG	Sandanski
+2308046	Sparta	GR
+986900	Seaside	US
+271925	סוזופול	BG	Sozopol
+643878	סטצו	JP	Settsu
+28031	סבנדבורג	DK	Svendborg
+519187	Shiroi	JP
+862658	סטילווטר, מינסוטה	US	Stillwater
+694840	São Gabriel da Cachoeira	BR
+985072	SeaTac	US
+694923	Shinshiro	JP
+391626	שילוטה	LT	Šilutė
+990163	Sterling	US		קולורדו
+861239	Sanʼyō-Onoda	JP
+991395	צעדה	YE	Saada
+2148635	Sabirabad	AZ		Sabirabad District
+987345	סטרובילסק	UA	Starobilsk
+765571	שהרזא	IR	Shahreza
+152748	סן וית	BE	Sankt Vith
+750587	Shirakawa	JP		פוקושימה
+984721	Steamboat Springs	US
+79577	Scottsboro	US
+1944489	San Pedro Garza García	MX
+669688	סקדובסק	UA	Skadovsk
+196525	Susuman	RU
+986432	סטאובנוויל	US	Steubenville
+2195037	Şahinbey district	TR
+279028	זימרינג	AT	Simmering
+511352	Sinpo	KP
+873528	Sanmu	JP
+985256	Soledad	US
+325510	שילה		Shilo
+60038	שטורובו	SK	Štúrovo
+765806	סלמאס	IR	Salmas
+196378	סוקול	RU	Sokol	מחוז וולוגדה
+622891	Springe	DE
+4168823	שוש	IR	Shush
+61752	Stockach	DE
+997512	סארני	UA	Sarny
+553956	סטייטסוויל	US	Statesville
+995727	Sacaba	BO
+26065	סאות' ברלינגטון	US	South Burlington
+576937	סטארי קרים	UA	Staryi Krym
+388070	סמוקוב	BG	Samokov
+79681	Sherwood	US		ארקנסו
+271922	סרמסקי קרלובצי	RS	Sremski Karlovci
+942235	Santa Luzia	BR
+525409	שטספורט	DE	Staßfurt
+54522	סטרונגולי	IT	Strongoli
+955359	סבייטלהורסק	BY	Svyetlahorsk
+657190	Sainte-Luce-sur-Loire	FR
+1000642	סאמיט	US	Summit
+180082	סטרז'בוי	RU	Strezhevoy
+948045	Santa Fe Springs	US
+715946	סאנצ'ון	KP	Sunchon
+1100303	סיגורי	GN	Siguiri
+1649301	סר-י פול	AF	Sar-e Pol
+7395483	Sa Pa	VN
+225432	שלוס הולטה-שטוקנברוק	DE	Schloß Holte-Stukenbrock
+259466	סן	HR	Senj
+681999	סן פרנסיסקו דה מקוריס	DO	San Francisco de Macorís
+174096	Sorsogon City	PH
+928701	St. Cloud	US
+15306	סבטוגורסק	RU	Svetogorsk
+2029222	שלבי	US	Shelby	קרוליינה הצפונית
+183515	Salzkotten	DE
+985536	סקוקי	US	Skokie
+2909143	סינג'יל		Sinjil
+369628	סומוטו	JP	Sumoto
+846338	סואה	JP	Suwa
+390783	שמקיר	AZ	Şəmkir
+857272	Shiojiri	JP
+981525	Stephenville	US
+50180	Santiago	PH		נפת איסבלה
+855634	סרובה	BW	Serowe
+914860	Sahuarita	US
+388703	Şehitkâmil district	TR
+79477	סילאסוגה	US	Sylacauga
+194670	סקופין	RU	Skopin
+105520	Semiluki	RU
+49812	זלב	DE	Selb
+877202	Shiki	JP
+10895	San Gemini	IT
+193906	Severouralsk	RU
+502627	Senden	DE
+1796467	São Lourenço da Mata	BR
+215177	סקיין	DK	Skagen
+79767	מחוז ריינג'ר סאפורד	US	Safford
+391361	שלה	SK	Šaľa
+860647	Seki	JP
+1014248	סונסונטה	SV	Sonsonate
+1645080	Simões Filho	BR
+1012935	Salihli	TR
+750407	סניצה	SK	Senica
+750224	סטראקוניצה	CZ	Strakonice
+755698	צוויטאו	CZ	Svitavy
+651744	סאנדוויקה	NO	Sandvika
+847594	שימבארה	JP	Shimabara
+978175	Sulphur Springs	US
+844542	סרקמיש	TR	Sarıkamış
+979796	Snyder	US
+1763574	סאו מתאוס	BR	São Mateus
+3240318	Sapulpa	US
+2321558	ספרינג היל	US	Spring Hill
+141980	שויניגן	CA	Shawinigan
+193586	Sajanshk	RU
+509676	Schwabmünchen	DE
+963597	St. Peters	US
+1797298	Sirsa	IN
+503751	Syke	DE
+204087	סויסאן סיטי	US	Suisun City
+383278	סולנה ביץ'	US	Solana Beach
+505930	Songrim	KP
+193604	Svetlograd	RU
+732986	Salaspils	LV
+16052	זלצה	DE	Seelze
+1994845	סנטנה	BR	Santana
+1754389	סנה מדוריירה	BR	Sena Madureira
+823955	Sagae	JP
+196392	סורוצ'ינסק	RU	Sorochinsk
+250935	סאנט מארטי	ES	Sant Martí
+11340	שפרוקהבל	DE	Sprockhövel
+986314	Strongsville	US
+1012849	סריק	TR	Serik
+983435	סן חוסה דה מאז'ו	UY	San José de Mayo
+166946	Shimanto	JP
+198182	שארייה	RU	Sharya
+996433	Smyrna	US
+54768	סנטה מריה	PH	Santa Maria
+999117	San Juan de Los Morros	VE
+387387	Świdnik	PL
+707030	שפרטון	AU	Shepparton
+1020484	Satpayev
+983845	South El Monte	US
+79919	Seward	US
+1044814	סאניסייד	US	Sunnyside	וושינגטון
+134678	סן אנדרס	CO	San Andrés
+174427	Sanger	US		קליפורניה
+12058	Schkeuditz	DE
+544501	שטדטהאגן	DE	Stadthagen
+1000166	South Portland	US
+198311	Shimanovsk	RU
+1020696	Silay	PH
+2151584	סאני איילס ביץ'	US	Sunny Isles Beach
+939389	Skara	SE
+838809	Sennan	JP
+1251234	Sadiqabad	PK
+1013249	Secaucus	US
+985526	סילבר סיטי	US	Silver City
+727383	סוקולוב	CZ	Sokolov
+868971	Satte	JP
+141263	Selebi-Phikwe	BW
+991209	סטיבנס פוינט	US	Stevens Point
+844417	סטון טאון	TZ	Stone Town
+939127	St. Albert	CA
+932261	סידני	CA	Sydney
+502230	Salem	US		וירג'יניה
+39678	Stepanavan	AM
+42109	סוקצ'ו	KR	Sokcho
+23002	Schifferstadt	DE
+75621	סלמיה	SY	Salamiyah
+573514	שטאדטאלנדורף	DE	Stadtallendorf
+653988	Srirangapatna	IN
+193557	Sasovo	RU
+696456	Sōma-shi	JP
+504746	שרובנהאוזן	DE	Schrobenhausen
+842810	סמארה		Smara
+57953	שווארצנברג	DE	Schwarzenberg
+254221	שלאדמינג	AT	Schladming
+1007079	Stow	US		אוהיו
+988156	סלידל	US	Slidell
+648732	סנט דייווידס	GB	St Davids
+988744	סטיוארט	US	Stuart
+653402	Shimoda	JP
+548989	זינציג	DE	Sinzig
+82886	שראמברג	DE	Schramberg
+462766	Solan	IN
+10907	Stroncone	IT
+196531	סיסרט	RU	Sysert
+467020	Sospel	FR
+326312	סבליאבו	BG	Sevlievo
+457820	Sangatte	FR
+253236	Simbach am Inn	DE
+625095	Sehnde	DE
+981346	ספרינג	US	Spring	טקסס
+2579193	Sirajganj	BD
+5787	Sabang	ID
+86206	Saue	EE
+913220	סאנדפוינט	US	Sandpoint
+193922	Segezha	RU
+482618	Saratoga Springs	US
+194693	סלבגורוד	RU	Slavgorod
+732433	סאג׳ור		Sajur
+932699	San Miguelito District	PA
+1640261	סאלינה קרוס	MX	Salina Cruz
+740756	סטרטפורד	CA	Stratford
+1650613	St. Helens	US
+63110	Silang	PH
+973729	Southlake	US
+1594054	סמית'טאון	US	Smithtown
+385327	סאו בורז'ה	BR	São Borja
+504293	Schenna	IT
+847577	Susono	JP
+69148	שליירדן	CH	Schlieren
+724182	סנט אייבס	GB	St Ives
+953567	Sonora	US		קליפורניה
+2018200	Sanford	US		מיין
+42102	Samcheok	KR
+572864	Schmölln	DE
+1022733	סייל	GB	Sale
+754730	סלונטה	RO	Salonta
+42100	Sacheon	KR
+61920	Sachsenheim	DE
+2631643	סאות'האמפטון	US	Southampton
+2022913	Sanford	US		קרוליינה הצפונית
+2414524	סבטובה	UA	Svatove
+850461	Suzaka	JP
+503300	Stadtbergen	DE
+2898957	סילת א-דהר		Silat adh Dhahr
+1998315	Seymour	US		אינדיאנה
+986174	Sebastian	US
+988276	Salida	US		קולורדו
+958617	סמרגון	BY	Smarhon
+382061	Schortens	DE
+196402	Sosnovoborsk	RU		מחוז קרסנויארסק
+840603	Shinjō-shi	JP
+1442470	Santoña	ES
+41538	South Dum Dum	IN
+200567	שטאדטלוהן	DE	Stadtlohn
+522045	שטיין	DE	Stein
+871209	סולווזי	ZM	Solwezi
+998626	סידני	US	Sidney
+194623	Sim	RU
+196359	Sobinka	RU
+742160	Shijōnawate-shi	JP
+981845	טקסס	US	Sweetwater
+751154	Susaki	JP
+377834	סנטש	HU	Szentes
+1001891	סאקו	US	Saco
+754790	סנץ	SK	Senec
+959484	סקוטבלאף	US	Scottsbluff
+598266	סקוטס ואלי	US	Scotts Valley
+1963359	San Juan Bautista Tuxtepec	MX
+985258	Shafter	US
+1001927	Sastamala	FI
+256547	שוואנגאו	DE	Schwangau
+79475	Somerton	US
+696394	Sakura	JP		טוצ'יגי
+837478	סבינוב	SK	Sabinov
+482405	Syracuse	US
+153331	סינגידה	TZ	Singida
+193724	סלבקוב	CZ	Slavkov u Brna
+504914	Schleusingen	DE
+989471	Shoreview	US
+132189	סנט מרק	HT	Saint-Marc
+955690	סינג'אר	IQ	Sinjar
+196377	Sovetsky	RU		מחוז טיומן
+953181	Szczytno	PL
+566156	זולמס	DE	Solms
+33418	Sóc Trăng	VN
+851804	Shimotsuke	JP
+1018173	Sagaing	MM
+70598	סקווירה	UA	Skvyra
+141724	סנט-ג'רום	CA	Saint-Jérôme
+275636	זימרן	DE	Simmern/Hunsrück
+492619	San Jose de Buenavista	PH
+1495814	Spring Hill	US
+196481	Staritsa	RU
+540934	זזן	DE	Seesen
+432099	Sycamore	US
+1613105	סוקולוב פודלסקי	PL	Sokołów Podlaski
+174026	Sierra Madre	US
+974055	Schertz	US
+194048	סרדובסק	RU	Serdobsk
+951436	סלידובו		Selydove
+1772763	Srikalahasti	IN
+1729385	Sribhumi	IN
+49655	שלנברג	LI	Schellenberg
+984597	San Anselmo	US
+995718	San Carlos	VE
+1114083	Southbridge	US
+846877	סמבוקו	JP	Semboku
+740853	סיגטסנטמיקלוש	HU	Szigetszentmiklós
+818403	סוקולקה	PL	Sokółka
+1765582	סאריה-סאנט ג'רבאזי	ES	Sarrià-Sant Gervasi
+20148959	San Pedro Zacachimalpa	MX
+80016	Siloam Springs	US
+2898863	צוריף		Surif
+61734	שופפהיים	DE	Schopfheim
+578481	St. Charles	US		אילינוי
+59831	Stroitel	RU		מחוז בלגורוד
+214057	סלטיירנרנס	IS	Seltjarnarnes
+196507	Sudogda	RU
+2225836	Sason	TR
+858382	Sō	JP
+983986	Shelton	US
+661707	סטורברידג'	GB	Stourbridge
+194648	Skovorodino	RU
+69774	סטפה	CH	Stäfa
+503893	Schenefeld	DE
+2220501	Sand Springs	US
+570267	Sanchong District	TW
+2045683	Savage	US		מינסוטה
+2155447	סימפסונוויל	US	Simpsonville
+746839	סדרהמן	SE	Söderhamn
+56135	San Antonio, Chile	CL
+2740	Sendenhorst	DE
+919402	סיילם באוהיו	US	Salem
+7263	סוואהלונטו	ID	Sawahlunto
+985349	סיגנל חיל	US	Signal Hill
+2601842	שבלי – אום אל-גנם		Shibli-Umm al-Ghanam
+655258	Sukumo	JP
+1004734	Springboro	US
+79259	Saraland	US
+2466841	סן חוסטו	AR	San Justo
+2088134	סן חוסה דל קאבו	MX	San José del Cabo
+391068	שמורין	SK	Šamorín
+699599	סנקט יוהאן אין טירול	AT	St. Johann in Tirol
+196387	סול-איליטסק	RU	Sol-Iletsk
+1024736	Suifenhe	CN
+1994826	Salto	BR
+241358	Schleiden	DE
+1903286	Spencer	US
+1025390	San Carlos	PH
+650810	Sulphur	US		לואיזיאנה
+569671	שליכטרן	DE	Schlüchtern
+516599	Schwalmstadt	DE
+100943	Sorbolo	IT
+510840	סטורם לייק	US	Storm Lake
+744247	סאלדוס	LV	Saldus
+119706	סאות'גייט	US	Southgate
+1250069	Shikarpur	PK
+10901	San Venanzo	IT
+632432	Schwalbach am Taunus	DE
+533241	שימוצומה	JP	Shimotsuma
+1516815	Star	US
+79568	שפילד	US	Sheffield
+387463	שווייבודז'ין	PL	Świebodzin
+819620	Seiyo	JP
+373542	סיגטבר	HU	Szigetvár
+939838	סבנאואקס	GB	Sevenoaks
+2035284	Santipur	IN
+2168431	Sevierville	US
+858367	Sōsa-shi	JP
+195683	Slobodskoy	RU
+83167	זולץ על הנקר	DE	Sulz am Neckar
+1937304	סנטה ריטה	BR	Santa Rita
+995380	סן לואיס ריו קולורדו	MX	San Luis Río Colorado
+982395	Stafford	US		טקסס
+254626	שילין	TW	Shilin District
+75938	Santa Cruz	PH
+1003641	סאות' סט. פאול	US	South St. Paul
+9869	Son en Breugel	NL
+1144389	St. Matthews	US
+978968	Solon	US
+2674097	Selçuklu	TR
+2639776	Sherwood	US		אורגון
+196466	Sredneuralsk	RU
+857234	שוברה	JP	Shōbara-shi
+2910964	סלאמה		Sallama
+959409	Streetsboro	US
+926146	Sandwich	US		מסצ'וסטס
+952992	סייפטי הארבור	US	Safety Harbor
+581213	São Pedro da Aldeia	BR
+668631	Spielberg	AT
+568764	Spearfish	US
+823489	Shiroishi	JP
+198299	Shenkursk	RU
+2030552	שושינסק	KZ	Shchuchinsk
+196528	Sukhoy Log	RU
+202377	Steinheim	DE
+18791	שיאק	AL	Shijak
+1587131	Soubré	CI
+1020674	Samal	PH		Davao del Norte
+61707	Steinheim an der Murr	DE
+255012	שרדינג	AT	Schärding
+120783	סלם	US	Salem
+558620	Sarstedt	DE
+507147	Sunagawa	JP
+8856	Straelen	DE
+2155162	סמינול	US	Seminole	פלורידה
+196358	Snezhnogorsk	RU		מחוז מורמנסק
+898727	סולבסבורי	SE	Sölvesborg
+42371	Sermide	IT
+514179	Sankt Andrä	AT
+961229	Sikeston	US
+328647	סולינה	RO	Sulina
+2605676	Shahjadpur Upazila	BD
+1962080	Soledad de Graciano Sánchez	MX
+79844	Stuttgart	US
+141873	Saint-Hyacinthe	CA
+2777713	סולם		Sulam
+57941	שניברק	DE	Schneeberg
+69668	Steffisburg	CH
+187807	San Fernando	CL
+691691	Setouchi	JP		אוקיאמה
+2300959	סקרסדייל	US	Scarsdale
+766942	Shibetsu	JP		הוקאידו
+57955	Stollberg	DE
+6483	Sebnitz	DE
+628304	Schöningen	DE
+50991	שוורזנץ	PL	Swarzędz
+531275	South Whittier	US
+110668	Stebnyk	UA
+7123	סורסי	CH	Sursee
+141699	סט איל	CA	Sept-Îles
+3260995	Stockbridge	US
+198210	Shakhunya	RU
+429676	סרד	SK	Sereď
+387260	Śrem	PL
+198173	Sharypovo	RU
+985173	סברינג	US	Sebring
+7424625	סרטא		Sarta
+2573090	Suryapet	IN
+1639930	סנלוויל	US	Snellville
+578314	סטרלינג	US	Sterling	אילינוי
+1502468	Sedro-Woolley	US
+196369	סובטסק	RU	Sovetsk	מחוז קירוב
+571136	סנטה	RS	Senta
+116417	שאטוראליאויהיי	HU	Sátoraljaújhely
+1773521	מדריד/סלמנקה	ES	Salamanca
+125733	סנט הלנה	US	St. Helena
+83036	St. Georgen im Schwarzwald	DE
+990350	Sakuragawa	JP
+146013	Shchigry	RU
+1012639	Sakon Nakhon	TH
+569643	Schwarzenbek	DE
+2189505	סאנסקי מוסט	BA	Sanski Most
+943290	Sainshand	MN
+503682	שנאו על אגם המלכים	DE	Schönau am Königsee
+605220	שרונוויל	US	Sharonville
+1390081	Santa Teresa del Tuy	VE
+374458	סטרטפורד	GB	Stretford	טראפורד
+997522	Shcholkine
+939964	Scherpenzeel	NL
+966911	South Sioux City	US
+1416753	סיתרה	BH	Sitra
+1000227	סומרסורת'	US	Somersworth
+79945	Spanish Fort	US
+1911131	Sartell	US
+507592	Schwaigern	DE
+482869	South Salt Lake	US
+632361	סידי איפני	MA	Sidi Ifni
+196390	סולצי	RU	Soltsy
+823526	שינגו	JP	Shingu
+926559	ספרינגפילד	US	Springfield	וירג'יניה
+519688	ספאיכינגן	DE	Spaichingen
+15916	Sežana	SI
+196464	Srednekolymsk	RU
+386862	Sylvania	US
+145993	Shumikha	RU
+387449	שווייבודז'יצה	PL	Świebodzice
+989280	סטארגיס	US	Sturgis
+515046	Schüttorf	DE
+185323	Springfield	US		טנסי
+193930	Seltso	RU
+55599	סן חוסה	PH	San Jose
+193941	Semikarakorsk	RU
+26368	שוטן	DE	Schotten
+7266	Solok	ID
+95139	Sant'Agostino	IT
+208389	סבהא	LY	Sabha
+196520	Surovikino	RU
+960986	Sugar Hill	US
+782928	סטופבה	SK	Stupava
+1009996	Springdale	US		אוהיו
+54763	San Miguel	PH		Bulacan
+858378	Shibushi	JP
+388999	Şereflikoçhisar	TR
+79816	סיינט ג'ונס	US	St. Johns
+4418748	סידי בנור	MA	Sidi Bennour
+1858545	Suwanee	US
+135434	שיח' דנון		Sheikh Danun
+1006586	Sun City	US
+2030615	סטפנוגורסק		Stepnogorsk
+482606	South Ogden	US
+850479	Saito	JP
+1430729	Sarıçam district	TR
+745005	סוחה בסקידזקה	PL	Sucha Beskidzka
+53904	Spenge	DE
+187802	San Felipe	CL
+970802	סגינו	US	Saginaw	טקסס
+587069	זילו	DE	Seelow
+54762	San Ildefonso	PH		Bulacan
+2794	Sassenberg	DE
+196526	סוחיניצ'י	RU	Sukhinichi
+1969316	שלביוויל	US	Shelbyville	טנסי
+2029443	סונז'ה	RU	Sunzha
+668318	שארושפטק	HU	Sárospatak
+193641	סבז'	RU	Sebezh
+2484025	Shahdol	IN
+161967	שלאבה	PL	Sławno
+2154827	South Miami	US
+1002908	Sunland Park	US
+145957	שפולה	UA	Shpola
+617806	Schœlcher	FR
+80849	Süßen	DE
+478036	שונהובן	NL	Schoonhoven
+604607	Shakhtarske	UA
+1345322	Shiraoka	JP
+1025065	סליפי הולו	US	Sleepy Hollow
+993515	Sauk Rapids	US
+457052	Saint-Michel	FR
+374692	Santaquin	US
+958586	Santa Cruz de Barahona	DO
+947304	סאמרוויל	US	Summerville
+506738	שלייץ	DE	Schleiz
+247240	Svätý Jur	SK
+503006	Schneverdingen	DE
+457865	שולצ'וב	PL	Sulechów
+7660566	Sylhet Sadar Upazila	BD
+186495	שקלרסקה פורמבה	PL	Szklarska Poręba
+15917	Slovenska Bistrica	SI
+2915514	שפיים		Shefayim
+750413	סטרופקוב	SK	Stropkov
+2141024	סורוטי	UG	Soroti
+46319	Sükhbaatar	MN
+1569489	סאן פריירי	US	Sun Prairie
+1909193	South Euclid	US
+765536	סרח'ס	IR	Sarakhs
+844166	סנטיאגו טקיסקיאק	MX	Santiago Tequixquiac
+2493295	Svitlodarsk	UA
+503422	Schwarzenbach an der Saale	DE
+2018823	Shively	US
+1001941	San José de las Lajas	CU
+833845	Svidník	SK
+196516	סוראז'	RU	Surazh
+193631	Svirsk	RU
+2483929	Simdega	IN
+2038082	St. Michael	US
+79250	Southside	US
+193917	Sevsk	RU
+193936	Semyonov	RU
+196476	Staraya Kupavna	RU
+1325255	שדות ים		Sdot Yam
+755736	סמירנה	US	Smyrna	דלאוור
+9867	Sint-Oedenrode	NL
+981827	סן בניטו	US	San Benito
+1650230	סאנט אנדראו	ES	Sant Andreu
+515086	Schelklingen	DE
+196501	Suvorov	RU
+1000662	סטמפורד	GB	Stamford
+2416599	Sandy	US		אורגון
+510827	סטז'לצה אופולסקייה	PL	Strzelce Opolskie
+946143	סיר'נאר'י	GE	Sighnaghi
+257438	Saugus	US
+3495356	Sapele	NG
+659996	סן אנטון	AT	Sankt Anton am Arlberg
+1446379	Streamwood	US
+985549	Sitia	GR
+862516	סרדשת	IR	Sardasht
+2262385	Shelbyville	US		קנטקי
+615975	סקגוויי	US	Skagway
+194030	Sergach	RU
+1084242	סומרס פוינט	US	Somers Point
+284242	סניבל	US	Sanibel
+985264	Sebastopol	US
+15320	Syasstroy	RU
+4420707	Sirajganj Sadar Upazila	BD
+107511	San Jose	PH		Occidental Mindoro
+196533	Sychyovka	RU
+611587	South Valley	US
+388797	Şemdinli	TR
+1009308	צפרו	MA	Sefrou
+2241892	Shepherdsville	US
+1000951	סנוקוולמי	US	Snoqualmie
+2303714	סאמרסט	US	Somerset
+263974	Steinau an der Straße	DE
+620327	Sachse	US
+954300	Santa Rosa de Copán	HN
+196497	Strunino	RU
+198152	Shagonar	RU
+537778	ספישסקה פודהרדייה	SK	Spišské Podhradie
+936839	Show Low	US
+366907	Sveti Nikole	MK
+939727	Somero	FI
+616258	Sulzbach	DE
+79393	סולדוטנה	US	Soldotna
+930262	Sala	SE
+960557	שעלבים		Sha'alvim
+724815	סן איגנסיו	BZ	San Ignacio
+502024	Seminole	US
+1967802	סאן מיגל	AR	San Miguel
+534206	סן-ז'רווה-לה-בן	FR	Saint-Gervais-les-Bains
+2107439	סטלייט ביץ'	US	Satellite Beach
+2156221	ספרינגפילד	US	Springfield	פלורידה
+581862	San Juan	US
+921619	St. Marys	US		ג'ורג'יה
+404614	South Holland	US
+755663	Seaford	US		דלאוור
+2354470	Sukhodilsk	UA
+953198	סוליובק	PL	Sulejówek
+587746	סירט	RO	Siret
+1787527	Sagay	PH
+281551	Shibganj Upazila, Nawabganj District	BD
+260306	שליירזה	DE	Schliersee
+2151592	South Daytona	US
+54765	San Rafael	PH		מרכז לוזון
+877216	Shisō-shi	JP
+387406	סווידווין	PL	Świdwin
+198306	Shilka	RU
+1000056	סושיצה	CZ	Sušice
+196380	סוליגאליץ'	RU	Soligalich
+999004	Srebrenik	BA
+1922386	Suluova	TR
+577816	סטריטור	US	Streator
+212791	Sultan Kudarat	PH
+1503540	South Hill	US		וושינגטון
+2384654	סנור		Sanur, Jenin
+543639	Saarburg	DE
+132605	Sindangan	PH
+2089594	סידי קאסם	MA	Sidi Kacem
+1530936	סידהארטנגר	NP	Siddharthanagar
+9864	Schijndel	NL
+986923	שאסטה לייק סיטי	US	Shasta Lake
+586448	Sassandra	CI
+1592000	Shirur	IN
+2559909	שרוברי	US	Shrewsbury
+571191	שבי ציון		Shavei Tzion
+889549	Snihurivka	UA
+2276394	Scottsburg	US
+2320876	סיאון	YE	Seiyun
+7592	Sungai Penuh	ID
+216794	סטאריה לדוגה	RU	Staraya Ladoga
+135983	Saltos del Guairá	PY
+520932	שנייטאך	DE	Schnaittach
+1025629	Sreemangal Upazila	BD
+843014	סרווש	HU	Szarvas
+156263	Siasi	PH
+676136	סטרטפורד	GB	Stratford	הממלכה המאוחדת
+218980	סמיאטיץ'	PL	Siemiatycze
+2624434	סיסייד	US	Seaside
+571215	סואכין	SD	Suakin
+2073595	Senatobia	US
+165845	סטורנוויי	GB	Stornoway
+482387	Smithfield	US		יוטה
+520267	Saikai	JP
+10881114	Shirvan	IR
+6603	Steenvoorde	FR
+1187059	סאנברי	US	Sunbury
+552637	Stadtilm	DE
+528416	סנט אנתוני	US	St. Anthony
+1017678	Salyan	AZ
+947107	Selah	US
+976464	סיגוביל	US	Seagoville
+648536	סימריסהמן	SE	Simrishamn
+314486	Santo Tomas	PH		Davao Region
+994954	Superior	US
+10859501	סטונג טרנג	KH	Stung Treng
+755156	סוורן	US	Severn
+2663513	Shibin el-Qanater	EG
+846345	Suzu	JP
+772614	סיינט אוסטל	GB	St Austell
+1940853	Siversk	UA
+979579	Socorro	US		טקסס
+148990	סנובסק		Snovsk
+584825	סקורניצ'שט	RO	Scornicești
+2777785	שדה נחמיה		Sde Nehemia
+995488	סנדהרסט	GB	Sandhurst
+1023550	South Milwaukee	US
+956932	סגארג'ו	GE	Sagarejo
+194708	Slavsk	RU
+2606645	Shibganj Upazila	BD
+608394	Schuyler	US
+212570	Schweich	DE
+52903	שרודה	PL	Środa Wielkopolska
+966224	סיוורד	US	Seward
+392704	שורני	SK	Šurany
+532164	Seydişehir	TR
+966516	Sidney	US		נברסקה
+79893	South Tucson	US
+1948344	Simav district	TR
+947353	Silverton	US
+57200	St. Pete Beach	US
+795401	ספרינג ואלי	US	Spring Valley
+8243	Stolpen	DE
+2523774	Seferihisar district	TR
+931178	סיילם	US	Salem	אינדיאנה
+3346765	Sitakunda Upazila	BD
+952665	סגוולה	CI	Séguéla
+959533	Sidney	US		מונטנה
+996590	סוק סנטר	US	Sauk Centre
+1013909	סלאני	CZ	Slaný
+1931467	סנט פטר	US	St. Peter
+2901023	Stoneham	US
+1002557	סאפיתא	SY	Safita
+971700	סטארי גראד	RS	Stari Grad City Municipality
+1004614	סאבור	TR	Savur district
+147747	סטורוז'ינץ	UA	Storozhynets
+1002388	סקאוהיגן	US	Skowhegan
+196394	Sorsk	RU
+572667	Seßlach	DE
+932020	Scherpenheuvel-Zichem	BE
+2321929	Sopore	IN
+956565	סטולין	BY	Stolin
+59061593	Sangareddy	IN
+312335	Spalt	DE
+3846983	שימלאו סילבאניי	RO	Șimleu Silvaniei
+2916823	סנדלה		Sandala
+2984962	Sallisaw	US
+2180831	Sweetwater	US		פלורידה
+405789	סבילנגראד	BG	Svilengrad
+642783	St. Marys	US		אוהיו
+2421897	South Miami Heights	US
+765671	Saravan	IR
+266915	Siegsdorf	DE
+864655	Serhetabat	TM
+991263	סלאטינה	HR	Slatina
+2076311	סקארבורו	US	Scarborough
+691504	שרהורוד	UA	Sharhorod
+515958	Schlüsselfeld	DE
+268485	זולינגן	DE	Sulingen	סקסוניה התחתונה
+142010	Sorel‐Tracy	CA
+639224	סלופצה	PL	Słupca
+196399	Sosensky	RU
+940829	סירוהי	IN	Sirohi
+51427	שמוטולי	PL	Szamotuły
+1515461	Spanaway	US
+2359952	Sidi Slimane	MA
+2283714	סנטה ברברה	HN	Santa Bárbara
+502392	Schwarzenbach am Wald	DE
+1012915	Sungurlu	TR
+572040	South Amboy	US
+748559	סטרמסטד	SE	Strömstad
+957506	St. Ann	US
+2075078	San Lorenzo	US		קליפורניה
+661451	Sankt Valentin	AT
+259636	Suonenjoki	FI
+922840	סרפסייד	US	Surfside
+2031207	שתולים		Shtulim
+584474	Schwarzheide	DE
+5789	Subulussalam	ID
+977991	סקגנס	GB	Skegness
+528189	שלבי	US	Shelby	אוהיו
+520088	שטאדטרודה	DE	Stadtroda
+552477	Schlitz	DE
+198400	Shchuchye	RU
+586991	Storkow	DE
+570493	Shulin District	TW
+582447	סנט מריס	US	St. Marys
+680656	שימג	HU	Sümeg
+977059	סנטה פה	US	Santa Fe	טקסס
+280588	סקירשן אם וולרסה	AT	Seekirchen am Wallersee
+1755283	סן רמון דה לה נואבה אוראן	AR	San Ramón de la Nueva Orán
+201421	סטוובצי	BY	Stowbtsy
+201265	סמולביצ'י	BY	Smalavičy
+575659	Shelbyville	US		אילינוי
+990328	Solhan	TR
+301924	סקבינה	PL	Skawina
+852318	סוויט	SK	Svit
+928392	שרפץ	PL	Sierpc
+2263213	Sheffield Lake	US
+989683	Spirit Lake	US
+194001	Sengiley	RU
+730175	שקלוב	BY	Shklov
+314965	Santa Cruz	PH		Davao Region
+1023133	Susurluk	TR
+2006102	Strășeni	MD
+505849	זולצבורג	DE	Sulzburg
+504872	Scheinfeld	DE
+863240	Sarab	IR
+120357	Sulzbach am Main	DE
+7215385	Singra Upazila	BD
+193704	Saint-Briac-sur-Mer	FR
+488965	סונגדו	KR	Songdo
+193652	סוורו-קורליסק	RU	Severo-Kurilsk
+2920107	שער אפרים		Sha'ar Efraim
+1505974	Snohomish	US
+163507	סאות' קינגסטאון	US	South Kingstown
+4526629	Sreepur Upazila	BD		Dhaka Division
+1321832	סקיו-קו	JP	Sakyō-ku
+2075535	Surman	LY
+1000136	ספידוויי	US	Speedway
+967384	שלבי	US	Shelby	מונטנה
+2353496	סרדינה-בודה	UA	Seredyna-Buda
+15919	Slovenske Konjice	SI
+693140	Santa Cruz del Quiché	GT
+2372425	סבן הילס	US	Seven Hills
+156818	סניאטין	UA	Sniatyn
+195090	Siaton	PH
+1947545	Şuhut	TR
+1517173	Soda Springs	US
+528062	Staufen im Breisgau	DE
+238951	שסליץ	DE	Scheßlitz
+843043	שארוואר	HU	Sárvár
+1516936	סלמון	US	Salmon
+980545	South Houston	US
+2001937	San Blas-Canillejas	ES
+994957	Sweet Home	US
+979468	Seabrook	US		טקסס
+826076	סייני	PL	Sejny
+984562	סנטה ויטוריה דו פלמאר	BR	Santa Vitória do Palmar
+3348614	Sarail Upazila	BD
+1001154	סולפטאו	SE	Sollefteå
+271124	Songshan District	TW
+391938	Shchastia	UA
+196443	Spassk	RU
+64210	שפרייטנבאך	CH	Spreitenbach
+512771	Stará Turá	SK
+5998871	Sinnuris	EG
+165482	Smithfield	US		קרוליינה הצפונית
+59764	San Jose	PH
+280450	Scheibbs	AT
+196514	Suoyarvi	RU
+1514115	Sequim	US
+52100	Stia	IT
+50889	Schieder-Schwalenberg	DE
+60090	Selbitz	DE
+2987563	Sa Đéc	VN
+79552	Satsuma	US
+1018273	Schererville	US
+2776755	שמשית		Shimshit
+1004526	Sorgun	TR
+4407943	Santhia Upazila	BD
+2483850	Sidhi	IN
+504297	Stockstadt am Main	DE
+122401	Santa Barbara	PH
+1520232	Shelley	US
+198332	Shikhany	RU
+1012846	Sandıklı	TR
+956268	Sunset Hills	US
+622573	Steinbach	DE
+196388	Solvychegodsk	RU
+1025396	Sivaganga	IN
+755102	Severna Park	US
+3345715	Sonargaon Upazila	BD
+1510183	Sumner	US
+316318	San Fernando	PH		Central Visayas
+141505	Saint-Eustache	CA
+3347099	Shajahanpur Upazila	BD
+849441	סנט ג'ון	US	Saint John
+966660	סקרבורו	TT	Scarborough
+2534229	Security-Widefield	US
+858607	סטרין	NL	Strijen
+765582	Sarpol-e Zahab	IR
+594610	סורצ'ין	RS	Surčin City Municipality
+42031	סן פביאן	PH	San Fabian
+263306	שדה ורבורג		Sde Warburg
+2114103	Swainsboro	US
+23958347	Savar	BD
+730707	Sindi	EE
+3345755	Sherpur Upazila	BD
+1757529	South San Jose Hills	US
+1088317	סאלם	US	Salem
+155288	Sibutu	PH
+52546	סן לורנצו	AR	San Lorenzo
+1084176	Somerset	US		ניו ג'רזי
+1025969	Sai Mai	TH
+1012351	Sutherlin	US
+79385	Shimizu-ku	JP
+30923	San Antonio	PH		מרכז לוזון
+316332	San Francisco	PH		Central Visayas
+1012644	סנופלייק	US	Snowflake
+2498438	South Lyon	US
+1023655	Salamá	GT
+529745	Schwanstetten	DE
+2164117	סן איסידרו	AR	San Isidro
+1962063	Silao	MX
+590828	Spring Valley	US		קליפורניה
+1933076	Sioux Center	US
+281749	סטראוד	GB	Stroud
+1376559	סטוני ברוק	US	Stony Brook
+635910	Staufenberg	DE
+2361658	Sangolquí	EC
+4445416	Sujanagar Upazila	BD
+429430	סימי	GR	Symi
+1187424	Shamokin	US
+949535	סן פרנסיסקו	AR	San Francisco
+2321266	סנדבץ'	GB	Sandbach
+1024100	סאן סיטי וסט	US	Sun City West
+1020087	Sviatohirsk	UA
+2316326	שדה עוזיהו		Sde Uziyahu
+388662	סבינקארהיסר	TR	Şebinkarahisar
+178365	שטגאוראך	DE	Stegaurach
+2890345	סלעית		Sal'it
+1703483	Saran	KZ
+174373	Siquijor	PH
+392429	שטרנברק	CZ	Šternberk
+390946	שאהי	SK	Šahy
+640368	שטום	PL	Sztum
+2047919	סטארק	US	Starke
+1949410	Sasaram	IN
+3414556	סליילסה	DK	Slagelse
+1570402	סטווטון	US	Stoughton
+1002177	סטונהייבן	GB	Stonehaven
+427292	Stadtsteinach	DE
+183329	Saffron Walden	GB
+55590	Santa Rosa	PH		Nueva Ecija
+856385	סווטה נדליה	HR	Sveta Nedelja
+316350	San Remigio	PH		Central Visayas
+842228	Sangüesa/Zangoza	ES
+624465	Saffré	FR
+647388	Shiroishi-ku	JP
+483292	Salem	US		יוטה
+56656	Santa Cruz	PH		מרכז לוזון
+1013670	Shawano	US
+4523194	Sherpur Sadar Upazila	BD
+1026567	Steinbach	CA
+950924	Samalut	EG
+196469	Sretensk	RU
+1515408	Silverdale	US
+208985	Sipocot	PH
+186037	זאנקט גואר	DE	Sankt Goar
+837161	סניקולאו-מארה	RO	Sânnicolau Mare
+979844	Sinton	US
+1073108	Shimbay	UZ
+49348	Solana	PH
+984831	Söderköping	SE
+2025884	Saruhanlı	TR
+135864	Santa Elena	EC
+1626044	סיטינגבורן	GB	Sittingbourne
+196435	ספאס דמינסק	RU	Spas-Demensk
+1019470	Skive	DK
+55591	Santo Domingo	PH		מרכז לוזון
+966017	Smithville	US		מיזורי
+55727	Santa Ana	PH		מרכז לוזון
+502971	שילינגספירסט	DE	Schillingsfürst
+7417108	Sandwip Upazila	BD
+388544	Şarköy	TR
+3345108	Sariakandi Upazila	BD
+56137	סן קרלוס	CL	San Carlos
+527783	שטילינגן	DE	Stühlingen
+1027115	Sipalay	PH
+926336	שאבה	SY	Shahba
+513395	Seehausen	DE
+1019377	Shakhtinsk
+1094372	San Vicente	SV
+1935566	סוקולניקי	RU	Sokolniki District
+5300138	Satkhira Sadar Upazila	BD
+979834	סן דייגו	US	San Diego	טקסס
+1569582	ספרטה	US	Sparta
+388598	Şarkışla	TR
+7646990	Suruh
+700618	סאמג'יון	KP	Samjiyon
+2229136	Schiller Park	US
+888309	Susangerd	IR
+1007917	סמינול	US	Seminole	אוקלהומה
+3348344	Sadullapur Upazila	BD
+1019152	סן מרטין דה לוס אנדס	AR	San Martín de los Andes
+541628	Scharbeutz	DE
+7215367	Saidpur Upazila	BD
+31990	סאן סאבה	US	San Saba
+768	סופטאר	HR	Supetar
+2056675	סאות' צ'ארלסטון	US	South Charleston
+862551	Shahin Dezh	IR
+2360105	San Pablo de las Salinas	MX
+591591	סדברי	US	Sudbury
+2375873	Sun City Center	US
+1924137	St. Joseph	US
+2665241	Swabi	PK
+1380435	Salamanca	US
+565624	שטרסבורג אוקרמרק	DE	Strasburg
+1017683	Siyazan	AZ
+841380	סלווקוב	PL	Sławków
+59784	San Pascual	PH
+20728762	סוסיא		Susya, Har Hebron
+55573	San Leonardo	PH
+195106	Sibulan	PH
+957490	Sullivan	US		מיזורי
+606485	Shëngjin	AL
+778162	Shadegan	IR
+149155	סמניבקה	UA	Semenivka
+2028106	Southern Pines	US
+33334	Sikar	IN
+187032	Shatsk	RU
+1184891	שרון	US	Sharon	פנסילבניה
+161912	Solec Kujawski	PL
+677952	Saint-Florent	FR
+165195	זייפהנרסדורף	DE	Seifhennersdorf
+241125	סוברנצה	SK	Sobrance
+7645526	סורדא		Surda, Ramallah
+3287278	Soddy-Daisy	US
+2339581	Sturgis	US
+627190	San Francisco	PH		Caraga
+135993	San Pedro de Ycuamandiyú	PY
+83039	שילטאך	DE	Schiltach
+2298823	שלבי צ'רטר טאוונשיפ	US	Shelby Charter Township
+2384347	Sapanca	TR
+982510	Sonora	US		טקסס
+513757	Sun Valley	US
+1018565	סמטוויק	GB	Smethwick
+2002499	Sayre	US
+604516	סנטגוטהארד	HU	Szentgotthárd
+14920600	San Francisco Coacalco	MX
+260547	Siddipet	IN
+1993517	Saatly	AZ
+2205508	סנט ג'וזף, מישיגן	US	St. Joseph
+1823298	St. James	US		מינסוטה
+474669	סצ'חרה	GE	Sachkhere
+83434	סאותהול	GB	Southall
+3349141	Saghata Upazila	BD
+1523372	סנט. סימונס	US	St. Simons
+173986	Surallah	PH
+376233	סאקואני	RO	Săcueni
+1962265	San Martíu Texmelucac	MX
+1023257	סוולנדאם	ZA	Swellendam
+431779	שצ'וצ'ין	BY	Shchuchyn
+581609	שצ'ירק	PL	Szczyrk
+551984	שטיינבאך-האלנברג	DE	Steinbach-Hallenberg
+55724	San Luis	PH		מרכז לוזון
+527846	סלבי	GB	Selby
+970224	Santo Antônio do Içá	BR
+253435	Sveti Ivan Zelina	HR
+1021319	סדברי	GB	Sudbury
+483249	Santa Clara	US
+1018225	סנט נאוטס	GB	St Neots
+104063	San Francisco	PH
+984858	Saarijärvi	FI
+80029	Smiths Station	US
+586895	שרבורן	GB	Sherborne
+7342161	Satkania Upazila	BD
+187893	סן פדרו דה אטקמה	CL	San Pedro de Atacama
+1026976	Sale	AU
+505099	Steinwiesen	DE
+544623	Savalou	BJ
+739308	סיביטי	CG	Sibiti
+149173	סקורני	UA	Sokyriany
+324892	סטשוב	PL	Staszów
+194020	סרפירמוביץ'	RU	Serafimovich
+3493021	ספנסר	US	Spencer
+640402	שוונטיננטל	DE	Schwentinental
+1013456	Spruce Grove	CA
+157266	Sternberg	DE
+2652055	San Andrés Tuxtla	MX
+2372872	Struthers	US
+2463902	South Bradenton	US
+2276170	Sheridan	US		קולורדו
+5241708	San Tan Valley	US
+1927062	Spring Lake Park	US
+1822938	Shengavit District	AM
+929946	סן מיגל דה קוסומל	MX	San Miguel de Cozumel
+2625675	סטרוגינו	RU	Strogino District
+486720	רובע סולנצבו	RU	Solntsevo District
+421913	סאות'ינגטון	US	Southington
+1011256	Saray	TR		Tekirdağ Province
+1257603	Sutter Creek	US
+998621	St. Clairsville	US
+2671223	שירלי	US	Shirley
+3347673	Shyamnagar Upazila	BD
+39507	San Ġwann	MT
+392505	Štrpce
+3239732	Sulphur	US		אוקלהומה
+2474056	San Pablo del Monte	MX
+8792	שטרלה	DE	Strehla
+2609291	Savè	BJ
+1077022	Shimogyō-ku	JP
+304478	סאליבן	US	Sullivan
+267708	סובאטה	RO	Sovata
+49797	Schönwald	DE
+506887	Schnaittenbach	DE
+377396	Samundri	PK
+1023559	Sturgeon Bay	US
+16897309	Süleymanpaşa	TR
+51494	Solano	PH
+1114007	שרון	US	Sharon	מסצ'וסטס
+397733	סלוני	HR	Slunj
+497445	סנטה מריה	CV	Santa Maria
+656185	סאות' אורנג'	US	South Orange
+628667	שפאנגנברג	DE	Spangenberg
+837154	סימריה	RO	Simeria
+986737	סוקהוטהאי	TH	Sukhothai Thani
+784229	Szigethalom	HU
+187974	Santa Juana	CL
+391011	שיילצ'נינקי	LT	Šalčininkai
+1020055	סוסניבקה	UA	Sosnivka
+2371380	San Andreas	US
+619937	Swift Current	CA
+1862368	St. Augustine Beach	US
+2773268	Scappoose	US
+575273	Silvis	US
+246288	סטז'גום	PL	Strzegom
+196458	ספאסק-ריאזאנסקי	RU	Spassk-Ryazansky
+1772719	Santa Rosa do Purus	BR
+492742	Sibalom	PH
+1003201	Staffanstorp	SE
+196373	Sovetsk	RU
+981911	Selma	US		טקסס
+374670	San Carlos	UY
+3348563	Shailkupa Upazila	BD
+1773060	São Miguel do Iguaçu	BR
+1000182	Sandstone	US
+1011112	Saint-Lunaire	FR
+61731	שנאו אים שוורצוואלד	DE	Schönau im Schwarzwald
+2283301	Spring Creek	US
+713740	Saint-Hubert	BE
+274387	Sultan Naga Dimaporo	PH
+1019915	Sivrihisar district	TR
+7567323	South Fulton	US
+603733	שרונס	AT	Schruns
+555604	Salzhemmendorf	DE
+2601028	Stanwood	US
+1022802	St. Johns	US
+40212	ספרינגפילד	US	Springfield	ורמונט
+1590850	Sheldon	US
+55572	San Isidro	PH		מרכז לוזון
+1010479	Sincik	TR
+2890648	שורש		Shoresh
+835423	סטז'יז'וב	PL	Strzyżów
+1853778	סלין	US	Saline
+316404	Sibonga	PH
+564757	סנקט גוארסהאוזן	DE	Sankt Goarshausen
+660576	Seeboden am Millstätter See	AT
+54119	סן פדרו, ארגנטינה	AR	San Pedro
+390969	שאקי	LT	Šakiai
+2202003	סגבנה	BJ	Ségbana
+962845	Shrewsbury	US
+1333077	Skhirat	MA
+713142	Sanmin District	TW
+368574	ספלה	SE	Säffle
+3349054	Sharsha Upazila	BD
+1987082	St. Martinville	US
+3345281	Singair Upazila	BD
+549971	Sontra	DE
+2885796	Sandersdorf-Brehna	DE
+56486	Santa Ignacia	PH
+220383	סטארי גראד	HR	Stari Grad
+719954	סטז'לין	PL	Strzelin
+1659154	Shahrixon	UZ
+566553	Schwarzenfeld	DE
+1011964	Sürmene	TR
+145802	שו	KZ	Shu
+275295	San Joaquin	PH
+11375186	Southern Kyoto Prefecture	JP
+142039	Salaberry-de-Valleyfield	CA
+50167	San Mariano	PH
+686387	Saraburi	TH
+985711	Suminoe-ku	JP
+577352	Sandwich	US		אילינוי
+847336	סצ'ובצה	SK	Sečovce
+649075	Spearman	US
+3347743	Sonatala Upazila	BD
+1020263	San Pedro de Jujuy	AR
+471984	Saint-Macaire	FR
+251691	San Jose	PH		Dinagat Islands
+107042	Santa Cruz	PH
+2488555	סארנדי	AR	Sarandí
+1994597	Saltash	GB
+678885	Santa Leopoldina	BR
+43143	Sison	PH		מחוז אילוקוס
+196522	סורסק	RU	Sursk
+50986	שטפנהאגן	DE	Stavenhagen
+544969	Sonnewalde	DE
+28723548	Saint-James	FR
+490201	Schierling	DE
+854996	סרנץ'	HU	Szerencs
+570349	Sanxia District	TW
+575509	Staunton	US
+209977	Ștefănești	RO
+1112096	Summerlin South	US
+2018774	Stayton	US
+1071779	Sawara-ku	JP
+1185203	Spalding	GB
+4523610	Shibpur Upazila	BD
+314980	Santa Maria	PH		Davao Region
+2335680	Sensuntepeque	SV
+134613	Selenicë	AL
+155334	Sitangkai	PH
+1926959	St. Francis	US		מינסוטה
+831718	סאוד'אורקרוקור	IS	Sauðárkrókur
+3346102	Shibchar Upazila	BD
+57939	Schlettau	DE
+16346883	Suborno Char Upazila	BD
+1155010	סומה-קו	JP	Suma-ku
+2674024	Summit	US		אילינוי
+1008737	Semily	CZ
+773203	סשהלומבאטה	HU	Százhalombatta
+677300	סן פדרו	BZ	San Pedro Town
+173792	Sogod	PH		מזרח ויסאיאס
+2367583	צפון מדבדקובו	RU	Severnoye Medvedkovo District
+2140804	Semporna	MY
+1342787	סמוקאווה	JP	Samukawa
+754862	South Laurel	US
+2917084	שדה יעקב		Sde Ya'akov
+985702	Sumiyoshi-ku	JP
+1724848	סימל	IQ	Semel
+42039	San Manuel	PH		מחוז אילוקוס
+974977	שידלובייץ	PL	Szydłowiec
+54465	Samal	PH		בטאן
+583775	Stewartville	US
+483278	South Weber	US
+935834	Sângeorz-Băi	RO
+2919886	סתריה		Sitria
+506082	שופפלוך	DE	Schopfloch
+2368142	Silver Springs Shores	US
+2536859	Stoughton	US
+282822	St. Anthony	US
+2795652	סילבסטר	US	Sylvester
+630676	סרייגש	KZ	Saryagash
+611919	שאנון	IE	Shannon
+3345271	Sarishabari Upazila	BD
+2920039	שריגים		Srigim
+3545565	Sampaloc	PH
+581082	Spring Valley	US		אילינוי
+55725	San Simon	PH
+802171	Sumisip	PH
+2344927	סינדירגי	TR	Sındırgı
+357371	San Fernando	PH		Northern Mindanao
+765771	Sowme'eh Sara	IR
+275368	Sara	PH
+1927024	St. Paul Park	US
+111707	San Vicente	PH		פלאוואן
+2286520	Severance	US
+2241864	סן פרננדו	AR	San Fernando
+770599	Shoreham-by-Sea	GB
+54006	Spezzano Piccolo	IT
+625651	Schömberg	DE
+986180	ספרינגפילד	US	Springfield	קנטקי
+143227	Saint-Georges	CA
+111719	Sofronio Española	PH
+2367469	טושינו הצפונית	RU	Severnoye Tushino District
+45744	Sathon	TH
+1019611	Suan Luang	TH
+2579218	South Elgin	US
+1153579	Saiwai-ku	JP
+659435	Sarıkaya	TR
+2679162	סנקה	US	Seneca
+982012	Sanger	US		טקסס
+390578	Şiran	TR
+7638781	Sunamganj Sadar Upazila	BD
+219601	שומסק	UA	Shumsk
+1709669	San Juan de los Lagos	MX
+1144348	South Pasadena	US
+1153930	Seya-ku	JP
+104071	San Narciso	PH
+1001939	Stenungsund	SE
+1754543	Santa Isabel do Rio Negro	BR
+4405561	Sakhipur Upazila	BD
+994737	Shtime
+208966	San Jose	PH		מחוז ביכול
+191630	San Pascual	PH		מסבאטה
+1641918	Shiloh	US		אילינוי
+731606	Saint-Georges	FR
+2731787	Samba	IN
+994217	סייניצה	RS	Sjenica
+212419	Soreang	ID
+2206702	ספרינגפילד	US	Springfield	ג'ורג'יה
+728438	שיקלוש	HU	Siklós
+913962	סקולה	UA	Skole
+1640242	Seaford	GB
+66697	Steinhausen	CH
+1877325	Savannah	US		טנסי
+667057	Strasshof an der Nordbahn	AT
+4416552	Sirajdikhan Upazila	BD
+2233853	Salida	US		קליפורניה
+2143176	Shushenskoe	RU
+1435893	שורווד	US	Shorewood
+2159862	שהר באבכ	IR	Shahr-e Babak
+1729611	Sherrelwood	US
+987786	Skoczów	PL
+123627	סטפני	GB	Stepney
+391033	שאמאץ	BA	Šamac
+13139252	Samut Prakan	TH
+1025794	Somerset	US		פנסילבניה
+1347149	Shimamoto	JP
+132610	Siocon	PH
+1015172	סולייוב	PL	Sulejów
+59773	San Luis	PH
+1757279	Sibut	CF
+7450091	Senbagh Upazila	BD
+56476	San Jose	PH		מרכז לוזון
+2563435	Sircilla	IN
+585420	Santa Venera	MT
+765501	Shabestar	IR
+40521	Santo Tomas	PH		מחוז אילוקוס
+1027898	סמיתפילד	US	Smithfield
+47348	Solbiate	IT
+1374763	Short Pump	US
+593314	שארבוגארד	HU	Sárbogárd
+503379	סקנדרבורג	DK	Skanderborg
+1947487	Sarıgöl	TR
+2443708	San Carlos Park	US
+1019420	Saphan Sung	TH
+387307	Środa Śląska	PL
+1008750	Stříbro	CZ
+1284453	Sivasagar	IN
+1006355	Sagar	IN
+2305776	Somerset	US		מסצ'וסטס
+502580	Schauenstein	DE
+83135	Schrozberg	DE
+2308441	Shorewood	US		אילינוי
+577281	South Beloit	US
+40517	San Juan	PH		מחוז אילוקוס
+2423149	סאות' האדלי	US	South Hadley
+12880	Santa Cruz	PH		מחוז אילוקוס
+193455	Salair	RU
+50171	San Mateo	PH
+1510736	Salmon Creek	US
+2073622	סטון מאונטיין	US	Stone Mountain
+262609	סקוץ' פליינס	US	Scotch Plains
+4526622	Sreenagar Upazila	BD
+672587	זנקט אנדרה-וורדרן	AT	Sankt Andrä-Wördern
+316432	Sogod	PH		Central Visayas
+173556	Senator Ninoy Aquino	PH
+605059	Spišská Belá	SK
+3346694	Sonagazi Upazila	BD
+2567178	Shorewood	US		מינסוטה
+315014	Sulop	PH
+613472	Sun Lakes	US
+1017892	סאסווטה	HR	Sesvete
+777619	Strehaia	RO
+1913425	Sibley	US
+1207067	Surin	TH
+610649	Santa Rosa	US
+3355629	Stavanger/Sandnes	NO
+275264	San Dionisio	PH
+482966	Sunset	US		יוטה
+1365138	Sơn Tây	VN
+1000438	שצ'אבניקה	PL	Szczawnica
+1001639	Světlá nad Sázavou	CZ
+685128	Stainz	AT
+389382	סאבוי	US	Savoy
+423371	Ștei	RO
+2374447	שלקר	KZ	Shalkar
+4526616	Sreebardi Upazila	BD
+1803373	Santo Antônio do Sudoeste	BR
+1204965	Shibata	JP		מיאגי
+995647	סידמת'	GB	Sidmouth
+1202728	Shirahama	JP
+1010188	Scheemda	NL
+1027004	Santa Rita	VE		ארגואה
+356368	Sigma	PH
+2352156	Sundergarh	IN
+608360	Somers	US		קונטיקט
+2734216	Savarkundla	IN
+2917993	שדי חמד		Sdei Hemed
+262655	Schöppenstedt	DE
+42036	San Jacinto	PH		מחוז אילוקוס
+132599	Sibuco	PH
+1946253	St. Ignace	US
+55731	Santo Tomas	PH		מרכז לוזון
+1517737	Shoshone	US
+493409	Santo Domingo	PH		מחוז ביכול
+3964916	Sonqor	IR
+1375109	Smithfield	US		וירג'יניה
+187936	San Vicente de Tagua Tagua	CL
+2073541	Sarayönü district	TR
+718038	Sulęcin	PL
+65195	Suhr	CH
+3056724	סיוסט	US	Syosset
+1345351	Sugito	JP
+1261704	Saks	US
+208937	Sagñay	PH
+196400	Sosnovka	RU		מחוז קירוב
+2023995	Sauk Village	US
+973116	Stanton	US		טקסס
+142064	Saint-Constant	CA
+7560748	Sonaimuri Upazila	BD
+2415936	סיצ'ואיט	US	Scituate
+995752	San Ignacio de Velasco	BO
+2566526	Suratgarh	IN
+966006	Savannah	US		מיזורי
+511929	Sommerhausen	DE
+1047741	שרדרה	KZ	Shardara
+166302	סטורס	US	Storrs
+1639909	Sarayköy	TR
+1093479	San Antonio	PY
+2226992	Sergeant Bluff	US
+75948	Siniloan	PH
+387971	Shabran	AZ
+314721	San Isidro	PH		Davao Region
+979939	Seymour	US		טקסס
+285323	סטיינז	GB	Staines-upon-Thames
+4408049	Sapahar Upazila	BD
+2563482	Saluru	IN
+155318	Simunul	PH
+2422092	South Venice	US
+2558498	Sandersville	US
+3349131	Shahrasti Upazila	BD
+855717	סריי סיסופון	KH	Serei Saophoan
+107612	Socorro	PH		Oriental Mindoro
+765487	סרווסתאן	IR	Sarvestan
+502939	Stadtprozelten	DE
+772805	Sokobanja	RS
+1026284	Salinas	EC
+1155273	Shōwa-ku	JP
+165066	Szprotawa	PL
+718021	Siaogang District	TW
+2599043	סומבררטה	MX	Sombrerete
+1004566	Suşehri	TR
+132594	Siayan	PH
+191621	San Jacinto	PH		מסבאטה
+667098	סאמסאט	TR	Samsat
+3445011	Sattenapalli	IN
+49337	Santa Ana	PH		עמק קגאיאן
+955969	סאן ואלי	US	Sun Valley
+2086267	Swampscott	US
+1042630	Suruga-ku	JP
+1025844	סטארי סמביר	UA	Staryi Sambir
+703023	Südliches Anhalt	DE
+4521363	Sadra	IR
+991036	San Juan Bautista	US
+75943	Santa Maria	PH
+274357	Salvador	PH
+198197	שחטיורסק	RU	Shakhtyorsk
+12188944	Shorouk city	EG
+1808441	Strood	GB
+588955	Santiago	PH		Caraga
+2433835	San Bernardo del Viento	CO
+1903425	סאק סיטי	US	Sac City
+780731	סגהאלום	HU	Szeghalom
+1017572	South Bend	US
+2010445	Sabinas	MX
+155917	Socorro	PH		Caraga
+1026911	סונדובה וישנייה	UA	Sudova Vyshnia
+629479	טוואנטפק	MX	Santo Domingo Tehuantepec
+376269	Spanish Springs	US
+4520508	Shariatpur Sadar Upazila	BD
+627260	Sibagat	PH
+208950	San Fernando	PH		איי קמרינס
+212808	Sultan sa Barongis	PH
+324888	Sępólno Krajeńskie	PL
+676241	זיגהארטסקירכן	AT	Sieghartskirchen
+1637062	Stavroupoli	GR
+3423934	Sadarpur Upazila	BD
+2083624	Savski Venac City Municipality	RS
+1001935	סטרנראר	GB	Stranraer
+1280257	סטרי סונץ'	PL	Stary Sącz
+104044	San Andres	PH
+1891939	סליפורד	GB	Sleaford
+264818	סאנשה	CN	Sansha
+3346361	Standish	US
+1014607	סנט ג'ונסברי	US	St. Johnsbury
+2142574	נפת סמטרדיה	GE	Samtredia Municipality
+545508	São José do Cedro	BR
+56647	San Narciso	PH		מרכז לוזון
+1348760	Shiraoi	JP
+1153916	Sakae-ku	JP
+55734	Sasmuan	PH
+7397672	סאדר טאון	PK	Saddar Town
+73718	Saeki-ku	JP
+982803	Stratford	US
+662477	סאות' וינדזור, קונטיקט, ארצות הברית	US	South Windsor
+275280	San Enrique	PH		מערב ויסאיאס
+71151	Sayda	DE
+968335	St. Robert	US
+407110	סופוט	BG	Sopot
+3246527	Sambrial	PK
+478066	Satkhira	BD
+2539627	Skiatook	US
+12867	San Juan	PH		אילוקוס סור
+1776167	סורח'ה	IR	Sorkheh
+2428888	Southchase	US
+2024555	Spring Lake	US
+550287	Sailly-lez-Lannoy	FR
+1647344	נפת סאגרג'ו	GE	Sagarejo Municipality
+1359220	Samut Sakhon	TH
+195883	Salay	PH
+124780	Siay	PH
+357396	Sumilao	PH
+11544714	Sidoarjo	ID
+854918	סצ'ני	HU	Szécsény
+3241435	Santiago	MX
+863058	סאמרסייד	CA	Summerside
+919908	Siġġiewi	MT
+978805	Suphan Buri	TH
+212802	Sultan Mastura	PH
+3046589	St. Louis	US
+1021683	Sykies	GR
+627210	San Luis	PH		Caraga
+2019785	Sunset	US		פלורידה
+28456847	Stonecrest	US
+316386	Santander	PH
+666373	סאין	RO	Seini
+142072	סנט-לין-לורנטיד	CA	Saint-Lin–Laurentides
+816471	Santa Rita	PH
+142156	Sainte-Julie	CA
+753836	Suffield	US
+1210679	Shinhidaka	JP
+994379	סטרלינג	US	Sterling	וירג'יניה
+2668495	Steger	US
+2734171	Scott	US
+155625	San Miguel	PH		Caraga
+958847	סקידל	BY	Skidzieĺ
+7585734	Sreepur Upazila	BD		Khulna Division
+889731	Sahneh	IR
+1015036	Skarszewy	PL
+391764	שירווינטוס	LT	Širvintos
+2384358	Savaştepe district	TR
+2384255	San Francisco del Rincón	MX
+212766	Shariff Aguak	PH
+24343	סלח'ד	SY	Salkhad
+516131	סקיפטון	GB	Skipton
+2889137	Selden	US
+173965	Santo Niño	PH		South Cotabato
+371321	Šlapanice	CZ
+855086	שיוסנטפטר	HU	Sajószentpéter
+2563400	Samarlakota	IN
+3348603	Shalikha Upazila	BD
+2002947	Salisbury	US		מסצ'וסטס
+954480	St. John	US
+2710676	St. Albans	US		וירג'יניה המערבית
+1021218	Sambizanga	AO
+42044	San Quintin	PH		מחוז אילוקוס
+1019904	Saray	TR		ואן
+2001652	St. Francis	US		ויסקונסין
+753950	סימסברי	US	Simsbury
+42043	San Nicolas	PH		מחוז אילוקוס
+743859	שירה	ET	Shire
+107519	Santa Cruz	PH		Occidental Mindoro
+1932994	דרום ברונסוויק	US	South Brunswick
+2299073	סטורפורט על הסוורן	GB	Stourport-on-Severn
+132613	Sirawai	PH
+668324	San Adrián	ES
+2429142	Sarasota Springs	US
+3478081	Selembao	CD
+275910	Sântana	RO
+576644	Skoghall	SE
+188247	שרקד	HU	Sarkad
+603400	Slobozia	MD
+4579677	Shah Faisal Town	PK
+1018239	סלקירק	CA	Selkirk
+39653	San Nicolas	PH		Ilocos Norte
+173735	Saint Bernard	PH
+132586	Salug	PH
+867704	סנדז'ישוב מלופולסקי	PL	Sędziszów Małopolski
+661484	Schrems	AT
+212784	South Upi	PH
+43145	סואל	PH	Sual
+568249	Sládkovičovo	SK
+1001231	שְצָ'אבְנוֹ-זְדְרוּי	PL	Szczawno-Zdrój
+2905623	Sweetwater	US		טנסי
+500666	Sirdaryo	UZ
+1004290	שקוד	LT	Skuodas
+259019	Straßwalchen	AT
+50856	Seeland	DE
+818418	Saint-Jean-de-Sixt	FR
+917350	סאות'בורי	US	Southbury
+2453259	סורביטון	GB	Surbiton
+850974	Segarcea	RO
+2321750	ספרינגפילד	US	Springfield	מישיגן
+356338	Sapian	PH
+640587	Sankt Florian	AT
+1001322	סיצוב	PL	Syców
+696374	Schönberg	DE
+392624	סטטי	CZ	Štětí
+1442399	Santacruz	CO
+142087	Sainte-Thérèse	CA
+3906617	Serdivan district	TR
+3347088	Saturia Upazila	BD
+142426	Saint-Lazare	CA
+2575938	Shopian	IN
+840162	San Andres	PH		מחוז ביכול
+671704	סדהיו	SN	Sédhiou
+155274	Sapa-Sapa	PH
+1894082	סן אנטוניו אואסטה	AR	San Antonio Oeste
+1802095	São Francisco do Guaporé	BR
+1505643	Sultan	US
+717399	Strzelce Krajeńskie	PL
+132591	Sergio Osmeña Sr.	PH
+2704327	סוקול	RU	Sokol District	מוסקבה
+56138	San Clemente	CL
+979980	Socorro	CO
+387568	Stallings	US
+275312	San Miguel	PH		מערב ויסאיאס
+615138	Soběslav	CZ
+1062270	Sakura-ku	JP
+49336	Sanchez Mira	PH
+104052	San Antonio	PH
+12882	Santa Lucia	PH		אילוקוס סור
+405628	Sierra Bullones	PH
+56584	San Felipe	PH
+3347262	Shivalaya Upazila	BD
+1568157	St. James	US		ניו יורק
+492673	San Remigio	PH		מערב ויסאיאס
+1018781	San Diego	VE
+356853	Santa Elena	PH
+2145339	Smithville	US		טנסי
+4526627	Sreepur	BD
+1203237	Seika	JP
+3139238	סאטון	GB	Sutton
+954162	סילסבי שבטקסס	US	Silsbee
+548878	סלאטון	US	Slaton
+313825	San Lorenzo	PH
+683015	Saint-Jans-Cappel	FR
+1025823	סטפנסטמינדה	GE	Stepantsminda
+1003196	שירנס	GB	Sheerness
+939236	Springfield	US		קולורדו
+664716	Sur	TR
+12692	Santa Maria	PH		אילוקוס סור
+578343	Szentlőrinc	HU
+146667	סטרטהאם	GB	Streatham
+980553	Sealy	US
+2355851	Santa Helena	BR
+598088	שצ'וקינו	RU	Shchukino District
+922701	Sitapur	IN
+3500883	סלמינה	GR	Salamina
+405472	Sagbayan	PH
+2454255	Stowmarket	GB
+630358	Sedlčany	CZ
+166009	Sierning	AT
+316370	Santa Fe	PH		Central Visayas
+2364933	דרום סן גבריאל	US	South San Gabriel
+4166063	מדינת א-סאדאת	EG	Sadat City
+1019371	Studénka	CZ
+16694762	Saryarka District	KZ
+42055	Santa Maria	PH		מחוז אילוקוס
+1020364	Swanley	GB
+25024	Shevchenkove	UA		מחוז אודסה
+627231	Santa Josefa	PH
+187831	San Javier	CL
+985616	Sävsjö	SE
+388603	Şavşat	TR
+514457	Stevenson	US
+59777	San Nicolas	PH
+2189258	St. Andrews	US
+1895761	Saraqib	SY
+114984	San Antonio de los Baños	CU
+201403	Staryja Darohi	BY
+1042008	Sakai-ku	JP
+1089300	Springdale	US		ניו ג'רזי
+7390500	SITE Town	PK
+18987579	Shantiganj Upazila	BD
+3050819	Shahdadkot	PK
+614294	סלאבהראד	BY	Slawharad
+969396	San Francisco Gotera	SV
+2450798	Signal Mountain	US
+668237	סקלמרסדייל	GB	Skelmersdale
+239068	Sierra Vista Southeast	US
+701497	Sinying District	TW
+2280675	Siahkal	IR
+2365359	סוויבלובו	RU	Sviblovo District
+314468	Sawata	PH
+304189	סטרז'ניצה	CZ	Strážnice
+5030	סגואה לה גראנדה	CU	Sagua La Grande
+1349448	שיצ'ינוהה	JP	Shichinohe
+2275932	Seymour	US		קונטיקט
+167792	סרמאשו	RO	Sărmașu
+3469089	סייוויל	US	Sayville
+155355	South Ubian	PH
+195056	San Jose	PH		נגרוס אוריינטל
+139437	Saint-Lambert	CA
+1203168	Shimizu	JP		שיזואוקה
+1398653	סטאליברידג'	GB	Stalybridge
+673805	Sankt Peter in der Au	AT
+2249997	סינגריי	MD	Sîngerei
+666695	Steyerberg	DE
+2428932	Shady Hills	US
+3976365	Sturbridge	US
+2150258	Seffner	US
+1374664	Sudley	US
+51493	Santa Fe	PH		עמק קגאיאן
+701639	סואאו	TW	Su'ao Township
+39677	Solsona	PH
+2119187	Sutton in Ashfield	GB
+1963171	בוטובו הצפונית	RU	Severnoye Butovo District
+2691345	Socastee	US
+4358682	Sahand	IR
+2003995	San Juan Opico	SV
+1027659	Strabane	GB
+12891	Sinait	PH
+2600411	Senoia	US
+162411	Sharur	AZ
+191606	San Fernando	PH		מסבאטה
+1001897	סן אנטוניו דה פאלה	GQ	San Antonio de Palé
+212778	Shariff Saydona Mustapha	PH
+1207432	Si Sa Ket	TH
+314257	Sulat	PH
+1349406	Shika	JP
+999598	שובין	PL	Szubin
+1787559	Saint Albans	US
+854987	שולטוואדקרט	HU	Soltvadkert
+956099	Spanish Lake	US
+855001	סאבאדסאלאש	HU	Szabadszállás
+1441919	San Jacinto	CO
+981860	Sterling City	US
+2375942	Sugarmill Woods	US
+876483	Sambalpur	IN
+175230	San Roque	PH		Northern Samar
+388842	Şenkaya	TR
+4252384	Shombo	BI
+2575075	Showt	IR
+81749	Schirgiswalde-Kirschau	DE
+855073	שולט	HU	Solt
+1076109	סוויסלוץ'	BY	Svislač
+1507851	Steilacoom	US
+1794989	Sete Quedas	BR
+50164	San Manuel	PH		עמק קגאיאן
+893325	נפת סצ'חרה	GE	Sachkhere Municipality
+427600	סקיגהארה	JP	Sekigahara
+1849112	Skidaway Island	US
+981781	Sunnyvale	US
+581164	Summerfield	US		קרוליינה הצפונית
+12885	Santo Domingo	PH		מחוז אילוקוס
+994585	סקווייז'ינה	PL	Skwierzyna
+2439624	Selsey	GB
+2159472	Seria	BN
+274369	Sapad	PH
+53074	Saguday	PH
+559801	סאן קריסטובל	CU	San Cristóbal
+49346	Santo Niño	PH		עמק קגאיאן
+69393	זנוואלד	CH	Sennwald
+8240	Stadt Wehlen	DE
+72731	Sparneck	DE
+274057	Saguiaran	PH
+142190	Sainte-Catherine	CA
+1968465	Sanniquellie	LR
+2006486	Shiprock	US
+2660326	Seýdi
+4165945	שייח' זאיד	EG	Sheikh Zayed City
+728412	סבנטה	VE	Sabaneta
+247807	סווני	RO	Săveni
+2919487	St. Gabriel	US
+2744182	Saihat	SA
+981914	Sansom Park	US
+1206887	Shime	JP
+782157	Shisui	JP
+313844	Sibunag	PH
+2300140	סיטקי	SZ	Siteki
+577997	Stevenson Ranch	US
+3308397	Sehwan	PK
+2078862	San Diego Country Estates	US
+155618	San Agustin	PH		Caraga
+1014103	Serinhisar	TR
+158432	Stochov	CZ
+2009799	Sanxiang Town	CN
+1086321	Saddle Brook	US
+3347529	Sarankhola Upazila	BD
+840823	Saulkrasti	LV
+1027550	Selim	TR
+107606	San Teodoro	PH
+569640	Shalu District	TW
+2572958	סיהור	IN	Sihor
+387336	Shiwa	JP
+970898	San Elizario	US
+816454	Santa Margarita	PH
+2718234	סמירום	IR	Semirom
+888080	Safashahr	IR
+81175	Steenwijk	NL
+492707	Sebaste	PH
+426341	Salton City	US
+142333	Saint-Bruno-de-Montarville	CA
+172902	Şirvan	TR
+2588491	Sarahs	TM
+2081638	Stickney	US
+958157	סזימובו אוסטי	CZ	Sezimovo Ústí
+14345722	Shishan Town	CN		גואנגדונג
+985764	Shaxi Town	CN		גואנגדונג
+31655	Schirnding	DE
+50158	San Agustin	PH		נפת איסבלה
+1026244	סן חואקין	BO	San Joaquín
+852883	סקון	GB	Scone
+405544	San Miguel	PH		Central Visayas
+1204211	Shimosuwa	JP
+1974441	San Martin	US
+213341	San Isidro	PH		מזרח ויסאיאס
+1185729	סאונדסבורג	US	Stroudsburg
+2490876	נפת סנקי	GE	Senaki Municipality
+50176	Santo Tomas	PH		נפת איסבלה
+314999	Sarangani	PH
+405708	סטמבוליסקי	BG	Stamboliyski
+50175	Santa Maria	PH		עמק קגאיאן
+2200776	Swartz Creek	US
+7636355	Sullah Upazila	BD
+2357921	Sülüktü	KG
+1776633	Salehiyeh	IR
+1365478	Shari	JP
+13060024	Siddhirganj thana	BD
+59788	Santa Teresita	PH
+954519	סיינו	BY	Syanno
+253825	סאלצ'ה	RO	Salcea
+2465593	סנטיאגו פפסקיארו	MX	Santiago Papasquiaro
+284529	סן קריסטובל וראפאס	GT	San Cristóbal Verapaz
+2305836	Swan Hill	AU
+1925191	Samastipur	IN
+2036966	שיבפורי	IN	Shivpuri
+2716505	סטמפורד היל	GB	Stamford Hill
+1023553	סטרלינג	US	Sterling	מסצ'וסטס
+990771	סולטחובאדן	SE	Saltsjöbaden
+2407286	Sardrud	IR
+2031428	סידנאיה	SY	Saidnaya
+1373937	South Boston	US
+876227	Seewalchen am Attersee	AT
+314197	Salcedo	PH		Eastern Samar
+1185930	ספרינגפילד	US	Springfield Township	פנסילבניה
+3451999	Seaford	US		ניו יורק
+3287732	Sellersburg	US
+888678	Shazand	IR
+1019452	סטיכקיסהולמור	IS	Stykkishólmur
+138671	South District	TW		טאיג'ונג
+196222	Sapang Dalaga	PH
+392166	Šluknov	CZ
+1946041	סוחדניוב	PL	Suchedniów
+173754	San Juan	PH		Southern Leyte
+3010939	Salmon Arm	CA
+1920412	San Francisco Solano	AR
+316303	Samboan	PH
+2430708	Schofield Barracks	US
+1953363	נפת סיר'נאר'י	GE	Sighnaghi Municipality
+1026366	Sonepur	IN
+4426460	Sovetsky City District	RU		טטרסטן
+1361155	Samut Songkhram	TH
+1203337	Sakai	JP		איבראקי
+2552553	Sedam	IN
+1936982	סנט קלר	US	St. Clair
+1787284	Siesta Key	US
+7496512	Shijie Town	CN
+2148571	סוהאם	GB	Soham
+1027608	South Lebanon	US
+196233	Sinacaban	PH
+174659	San Agustin	PH		רומבלון
+730546	Satsuma	JP
+1348827	Shōnai-machi	JP
+2026441	Selma	US		קרוליינה הצפונית
+1750378	סנדי	GB	Sandy
+2518620	סן איסידרו	CR	San Isidro de El General
+854913	סיקסו	HU	Szikszó
+1202754	Sakae	JP		צ'יבה
+742014	Stuarts Draft	US
+1340535	Sarkand	KZ
+167602	Sankt Ruprecht an der Raab	AT
+1203139	Sangō	JP
+50163	San Isidro	PH		עמק קגאיאן
+918619	סולוטבינו	UA	Solotvyno
+631444	שאפטסבורי	GB	Shaftesbury
+710222	South District	TW		טאינאן
+2602785	San Antonio del Táchira	VE
+49342	Santa Teresita	PH		עמק קגאיאן
+213378	Santa Fe	PH		מזרח ויסאיאס
+1649886	Soumaâ	DZ
+1886476	סונה	SE	Sunne
+2366807	סאביולובסקי	RU	Savyolovsky District
+1025304	Stronie Śląskie	PL
+1898575	סוקל	US	Soquel
+1016717	Selenginsk	RU
+305508	סבנה לה מאר	JM	Savanna-la-Mar
+208995	Siruma	PH
+50174	San Pablo	PH		נפת איסבלה
+39673	סאראט	PH	Sarrat
+132337	San Pablo	PH		Zamboanga Peninsula
+1508201	Silver Firs	US
+369863	Svedala	SE
+2305713	Stafford	US		קונטיקט
+291211	Sollenau	AT
+175183	San Isidro	PH		מזרח ויסאיאס
+987997	סיראקוב	PL	Sieraków
+3273919	סאפרן	US	Suffern
+1332942	Skuteč	CZ
+521280	Sheboygan Falls	US
+3236446	Sechura	PE
+1206958	Shiroishi-chō	JP
+40500	San Gabriel	PH		לה יוניון
+3248111	Shahdadpur	PK
+541348	סאות'סי	GB	Southsea
+13957085	סאו פיליפה	CV	São Filipe
+388528	Şarkikaraağaç	TR
+16897338	Swansea Bay City Region	GB
+406143	סבוגה	BG	Svoge
+59086	סובה ריקה		Suva Reka
+731020	ששאמנה	ET	Shashamane
+2450994	Shamli	IN
+2536927	Seekonk	US
+4419079	Sicuani	PE
+132601	Sibutad	PH
+3831507	Sverdlovsky District	RU
+860681	Södermalm city district	SE
+1203068	Shirosato	JP
+406470	סליבניצה	BG	Slivnitsa
+780455	סברני	RU	Severny District
+50160	San Guillermo	PH
+10366796	Sacomã District	BR
+1977749	Sormovsky City District	RU
+478272	Shichigahama	JP
+2617802	Sunbury	US
+1374853	Spotsylvania Courthouse	US
+1027124	Stoke Mandeville	GB
+1009003	Staré Město	CZ		מחוז משנה אוהרסקי הראדיץ'
+2228888	Seppa	IN
+1615386	Sassenheim	NL
+661736	סאות' ריידינג	US	South Riding
+406657	Sveti Vlas	BG
+2024154	Siler City	US
+1913522	Sidney	US		איווה
+2093120	Scottdale	US
+2074180	Santiago Pinotepa Nacional	MX
+378879	Saidu Sharif	PK
+1858565	Sultanhisar	TR
+174281	Santa Magdalena	PH
+1930452	סיראהה	NP	Siraha
+1236661	Shepton Mallet	GB
+2265487	Seymour	US		טנסי
+1524502	Sherbin	EG
+2152085	Southwest Ranches	US
+142170	Saint-Basile-le-Grand	CA
+174354	San Juan	PH
+213357	San Miguel	PH		מזרח ויסאיאס
+2302325	Swansea	US
+2540118	Santo Tomé	AR
+2358935	Sannohe	JP
+1817531	סן לואיס	CU	San Luis
+507846	Sebiș	RO
+179185	Shingū-machi	JP
+836034	Shilong Town	CN
+754646	South Kensington	US
+1005414	שטרלנו	PL	Strzelno
+132317	San Miguel	PH		Zamboanga Peninsula
+2674010	Sarıoğlan	TR
+2569095	St Ives	GB
+3959608	Shipai Town	CN
+40557	Sudipen	PH
+2093156	סמפיה	ZM	Samfya
+1014315	Santa Lucía	UY
+12884	Santiago	PH		אילוקוס סור
+194512	Skanör med Falsterbo	SE
+4426466	Sovetskiy rayon of Rostov-on-Don	RU
+1009298	Swanage	GB
+30073	Santa Marcela	PH
+1348962	Sakaki	JP
+2015490	Sky Lake	US
+1962484	San Luis de la Paz	MX
+3476253	Sherwood Park	CA
+912030	Sint-Amands	BE
+2447267	Salvatierra	MX
+425786	's-Gravenzande	NL
+56471	San Clemente	PH
+187961	Santa Bárbara	CL
+12709357	Sinfra	CI
+3292703	Saugerties	US
+1206130	Sasaguri	JP
+1805309	South Barrington	US
+155864	San Francisco	PH		Caraga
+992910	Sobótka	PL
+20286690	Sahuayo de Morelos	MX
+141492	Sainte-Anne-des-Plaines	CA
+933775	Sándorfalva	HU
+187847	סן חוסה דה מאיפו	CL	San José de Maipo
+2449386	עיר סן פדרו	MX	San Pedro
+314239	San Policarpo	PH
+1348478	Shizukuishi	JP
+55893348	Seville city	ES
+255780	Singrauli	IN
+175203	San Jose	PH		Northern Samar
+1756357	Sesheke	ZM
+275329	San Rafael	PH		מערב ויסאיאס
+3708471	Somers	US		ניו יורק
+2341774	South Apopka	US
+2045076	Savyetski District	BY
+2718731	סינגור	IN	Singur
+942842	סמיחוב	CZ	Smíchov
+4519132	Shabqadar	PK
+1155044	Satosho	JP
+2622049	Sugar Grove	US
+2569065	Swadlincote	GB
+2229196	Sadasivpet	IN
+637218	Svesa	UA
+10296798	Siah Cheshmeh	IR
+2323239	Silver Springs	US
+1204276	Shōwa-chō	JP
+1374873	Seven Corners	US
+195523	San Enrique	PH
+43140	Santo Tomas	PH		מחוז אילוקוס
+1349563	Sera	JP
+275895	Șomcuta Mare	RO
+2345850	Stonegate	US
+3709831	סטוני פוינט	US	Stony Point
+2270851	סנקה פולס	US	Seneca Falls
+2464039	South Patrick Shores	US
+10368359	Sapopemba District	BR
+2391830	Sabinas Hidalgo	MX
+1829014	Spring Grove	US
+912934	סן פייטרו	IT	San Pietro Island
+173774	Silago	PH
+755927	St. Charles	US		מרילנד
+30358	Sablan	PH
+2449737	Stone	GB		סטפורדשייר
+132353	Sominot	PH
+3708563	Salina	US
+970166	Scenic Oaks	US
+2560012	Southborough	US
+2345990	Seaham	GB
+314220	San Julian	PH
+3709805	Southold	US
+1007711	Sunbury	AU
+2474275	סוראמי	GE	Surami
+2651377	San Felipe	MX
+1365666	Satun	TH
+405646	סרדץ	BG	Sredets
+675709	שוורטברג	AT	Schwertberg
+755246	סטיבנסוויל	US	Stevensville
+1640231	סנטה רוזליה	MX	Santa Rosalía
+7428679	Sawran	SY
+2318103	Shirley	US
+3452058	South Farmingdale	US
+2464095	Southeast Arcadia	US
+12875	Santa Catalina	PH
+2428901	Southgate	US
+2586369	St. Augustine Shores	US
+239496	שרינגהאם	GB	Sheringham
+3251369	Shakargarh	PK
+1203439	Shioya	JP
+1641705	סלאביצ'ין	CZ	Slavičín
+368320	Samborondón	EC
+2248768	Söğütlü	TR
+4523710	Shieli	KZ
+1004686	Sandnessjøen	NO
+174667	San Andres	PH		רומבלון
+141738	Sainte-Agathe-des-Monts	CA
+1897942	סימיטלי	BG	Simitli
+375215	Seabrook	US		ניו המפשייר
+4426458	Sovetsky raion, Krasnoyarsk	RU
+543008	Svirstroy	RU
+2461509	Stansbury Park	US
+1373665	Strasburg	US
+3545567	סנטה קרוז	PH	Santa Cruz
+2094501	Sheksna	RU
+28958	Santa Monica	PH
+692598	Stadl-Paura	AT
+1545679	שפרטון	GB	Shepperton
+1504136	Summit	US		וושינגטון
+2571376	San Ignacio	PY
+570355	Sanzhi District	TW
+7431006	Schaumburg Township	US
+1928157	Sterling	US		אלסקה
+386388	Sevilla	PH
+2619068	Stjørdalshalsen	NO
+1803292	Serranópolis do Iguaçu	BR
+21757105	Saltha Upazila	BD
+3886817	סוויטלנד	US	Suitland
+1853969	סן ויסנטה דה קנטה	PE	San Vicente de Cañete
+891639	Shurchi	UZ
+2528602	Santa Rosalía de Camargo	MX
+2569174	Staveley	GB
+3111100	Springs	US
+39059	Skurup	SE
+304278	Surendranagar	IN
+2087676	Sri Muktsar Sahib	IN
+175267	Silvino Lobos	PH
+195899	Sugbongcogon	PH
+956340	Sappington	US
+12894	Suyo	PH
+2427247	Sutton	US
+126297	Sultan Dumalondong	PH
+142436	Sainte-Marthe-sur-le-Lac	CA
+2295295	Southwood Acres	US
+12873	סנטה	PH	Santa
+816396	San Jorge	PH
+387194	שמיגל	PL	Śmigiel
+7490646	Shatian Town	CN
+989846	Siewierz	PL
+331306	Šenov	CZ
+59052	Skutskär	SE
+2563979	Sankrail	IN
+32018493	Shibuyunji District	ZM
+990709	Sipe Sipe	BO
+588146	Shanklin	GB
+174702	Santa Fe	PH		רומבלון
+2574529	Stanford-le-Hope	GB
+988586	Sianów	PL
+40536	Santol	PH
+36090	Sagada	PH
+1351062	Saka	JP
+1235885	Seaton	GB		הממלכה המאוחדת
+155905	Sison	PH		Caraga
+1205588	Sue	JP
+1247774	Somerton	GB
+4445602	Suzak	KG
+779963	Skarpnäck city district	SE
+2776537	Seven Oaks	US
+924360	סטנלי	GB	Stanley
+7496652	Shiling Town	CN
+1412166	Strawberry	US
+1036505	Setana	JP
+1982983	Ștefan Vodă	MD
+192665	San Miguel	PH		מחוז ביכול
+1643816	סאלדאנהאה	ZA	Saldanha
+1086154	Springfield Township	US		ניו ג'רזי
+1184447	Shaler Township	US
+6644691	Sun Village	US
+650393	St. Rose	US
+2530693	סנמונורום	KH	Senmonorom
+501656	Sal Rei	CV
+174676	San Fernando	PH		רומבלון
+569703	Shengang District	TW
+2462665	Scituate	US
+2788918	Sherwood Manor	US
+9073639	San Miguel Zinacantepec	MX
+999607	סנדז'ישוב	PL	Sędziszów
+3472203	Sanghar	PK
+115915391	Saki	NG
+1203293	Shirako	JP
+3091420	Simsbury Center	US
+2338468	South Woodham Ferrers	GB
+7560733	Sonadanga Thana	BD
+550498	Stowe	US
+1019525	Sevenum	NL
+3974584	Stow	US		מסצ'וסטס
+7405416	Salman Pak	IQ
+260503	Sabunçu	AZ
+2324252	South Sarasota	US
+3293338	South Gate Ridge	US
+69612	Sevelen	CH
+2421271	Sheybani	IR
+2601700	Santa Teresa	US
+224635	Sendling-Westpark	DE
+7396478	Sabujbagh Thana	BD
+1203689	Shibayama	JP
+722941	Shafirkan	UZ
+2560184	Southam	GB
+406523	ספטמוורי	BG	Septemvri
+754732	Shady Side	US
+1154955	Shin'onsen	JP
+3471500	San José	GT
+356549	Sagay	PH		Northern Mindanao
+1024653	Senafe	ER
+946827	סוואי מדופור	IN	Sawai Madhopur
+761408	ספרינגס	ZA	Springs
+2441398	Sangrur	IN
+2717832	ספטה	GR	Spata
+12868	San Vicente	PH		אילוקוס סור
+511729	סנטורקה	US	Santurce
+611556	Shirabad	UZ
+280853	Selouane	MA
+1744021	Stony Plain	CA
+26772333	סטוונגר	NO	Stavanger
+170663	Shakawe	BW
+1367916	Sa Kaeo	TH
+2302156	סאות'ויק	US	Southwick
+2708896	St. Martin	US
+2674205	Sultandağı	TR
+356803	San Lorenzo Ruiz	PH
+2307472	San Borja	BO
+7419141	Santa Ana	PH		אזור מנילה רבתי
+537161	Sibanicú	CU
+3474232	Saumlaki	ID
+1354787	Shirataka	JP
+1003272	סולקוביצה	PL	Sułkowice
+720856	Singarayakonda	IN
+754528	South Gate	US
+142102	Saint-Augustin-de-Desmaures	CA
+425780	's-Gravendeel	NL
+7582432	Sredets District	BG
+3067441	San José de Guanipa	VE
+1205034	Suō-ōshima-chō	JP
+2674090	Selendi	TR
+1022236	Susuz	TR
+20146559	San Mateo Atenco	MX
+2024197	St. Stephens	US
+4363869	Sabashahr	IR
+570363	Shenkeng District	TW
+1508156	Sudden Valley	US
+4439422	Stanytsia Luhanska	UA
+2598735	Sawgrass	US
+2646550	Summit Park	US
+173763	San Ricardo	PH
+33798	Surahammar	SE
+2143101	San José de Chiquitos	BO
+387095	Ścinawa	PL
+753629	Springdale	US		מרילנד
+766174	San Francisco Menéndez	SV
+4426474	Sovetsky District	RU		בשקורטוסטן
+12863	San Esteban	PH
+1025776	St Agnes	GB
+1020602	Scotia	US
+1347655	סוטוגאהמה	JP	Sotogahama
+2364235	Sarız district	TR
+1019556	Sjöbo	SE
+1527491	Swaffham	GB
+36061	Sabangan	PH
+2718157	San Juan Ostuncalco	GT
+2575363	סווינטון	GB	Swinton
+2671116	Salıpazarı district	TR
+2412883	Sardarapat	AM
+1857610	Smedjebacken	SE
+1937212	Senirkent district	TR
+1765382	Siechnice	PL
+20390194	Sidi Yahya Zaer	MA
+2219517	Spennymoor	GB
+4426436	Sovetsky Administrative Okrug	RU
+1972315	Samphanthawong	TH
+1349102	Shōdoshima-chō	JP
+638725	Stęszew	PL
+7494590	Sher-e-Bangla Nagar	BD
+2243048	Sussex	US
+3474752	Sayyan	YE
+582712	Suai	TL
+1641810	Serebryanye Prudy	RU
+2325710	South Highpoint	US
+141652	Sainte-Marie	CA
+1004192	סנט בוניפאס	CA	Saint Boniface
+3460300	סאות' האנטינגטון	US	South Huntington
+141584	Saint-Colomban	CA
+712856	Sinsing District	TW
+990510	סנט אנדראו דה פאלומאר	ES	Sant Andreu de Palomar
+1563449	סן אנטוניו דה לוס קוברס	AR	San Antonio de los Cobres
+12856	Salcedo	PH		אילוקוס סור
+991291	Skënderaj
+7665632	São Mateus District	BR
+1184480	Sayo	JP
+29025955	Sadar Dakshin Upazila	BD
+2730163	Stapleford	GB
+986288	Socopó	VE
+576287	Szada	HU
+14378482	Suicheng Town	CN		גואנגדונג
+3573941	Săliște	RO
+980992	Santa Teresa	BR
+388673	Şefaatli	TR
+36076	Sadanga	PH
+16628333	San Francisco Tesistán	MX
+1249656	Street	GB
+718372	Shueishang Township	TW
+1022144	Sivaslı	TR
+2345424	שיירברוק	GB	Shirebrook
+1357180	Shintotsukawa	JP
+4410160	Sverdlovsky Okrug	RU
+1018289	שלברן	US	Shelburne
+4426465	Sovetsky City District, Nizhny Novgorod	RU
+928543	Sivrice	TR
+6959881	San Andrés Cholula	MX
+2631265	Soghad	IR
+2143410	South Cleveland	US
+2024732	סילבר לייק	US	Silver Lake
+142560	Sainte-Adèle	CA
+754720	Suitland-Silver Hill	US
+3483299	Sidi Taibi	MA
+4759	סעידיה	MA	Saïdia
+2450654	Shumanay	UZ
+1349050	Shinano	JP
+1641774	Starý Plzenec	CZ
+708672	Shanhua District	TW
+155876	San Isidro	PH		Caraga
+3472467	שורט הילס	US	Short Hills
+2723786	South Berwick	US
+29116	Sallapadan	PH
+2545249	Sultanpur Lodhi	IN
+1529447	סאווראן	UA	Savran
+374060	צ'מולגן	KZ	Shamalgan
+2651304	San José Iturbide	MX
+13409879	Si Racha	TH
+706439	Sinshih District	TW
+1835597	San Salvador Atenco	MX
+1421532	שיפלי	GB	Shipley
+986821	Susz	PL
+7665615	São Lucas District	BR
+259298	San Isidro	PH		Central Visayas
+4426468	Sovetsky City District	RU		מחוז נובוסיבירסק
+2507706	Shaartuz	TJ
+4426469	Sovetsky City District	RU		מחוז סמרה
+569090	Senanga	ZM
+2568748	Santa Elena de Uairén	VE
+143360	Saint-Sauveur	CA
+916728	Suzun	RU
+1203700	Sakuho	JP
+1086752	Strathmore	US
+2280835	Siavonga	ZM
+1275240	Suntar	RU
+1350858	Saza	JP
+710286	Siluo Township	TW
+2228059	Savelugu	GH
+302791	San Vicente	PH		מחוז ביכול
+516605	סנדאון	GB	Sandown
+1245502	סאלום	EG	Sallum
+1204293	Seiro	JP
+2476184	Sants	ES
+97291341	Shaqra	SA
+7568983	South Yarmouth	US
+2422035	Siaya	KE
+1276280	סטנייבץ	HR	Stenjevec
+1047824	Shemonaikha	KZ
+1186204	Shibetsu	JP		הוקאידו
+51004	סיברסקי	RU	Siversky
+174689	San Jose	PH		רומבלון
+2726255	Saitual	IN
+630692	סנט אנ'ס ביי	JM	Saint Ann's Bay
+2669041	St. Augustine South	US
+3448869	סי קליף	US	Sea Cliff
+29133	San Quintin	PH		Abra
+1136023	Sharuna	EG
+736725	San Francisco de los Romo	MX
+1011327	Starominskaya	RU
+2022557	Stokesdale	US
+2023378	Sawmills	US
+7420360	Santiago Teyahualco	MX
+941861	St Just	GB
+619440	סאבוסאבו	FJ	Savusavu
+20296763	Santa Cruz Xoxocotlán	MX
+2659505	שרקובשצ'יזנה	BY	Šarkaŭščyna
+2234098	Siwan	IN
+1770801	Su-ngai Kolok	TH
+1181670	Schlusser	US
+4426475	Sovetskii District	RU
+660888	Shuakhevi Municipality	GE
+608320	Santo Niño	PH		Samar
+454586	Saúde District	BR
+1184326	Solymár	HU
+3461948	South Lockport	US
+4198387	Sekayu	ID
+2197879	Schriever	US
+2231235	Shaqlawa	IQ
+892684	Stadtbezirk Bonn	DE
+7419863	Santa Rosa	EC
+5482273	San Blas	MX		נאיאריט
+124900452	Sangatta	ID
+715860	Shetou Township	TW
+3403059	Shelek	KZ
+2449561	Santiago Tianguistenco	MX
+252679	Schwabing-Freimann	DE
+1187088	Scott Township	US		פנסילבניה
+2566965	Shinfield	GB
+2027223	St. James	US		קרוליינה הצפונית
+2511472	Stratmoor	US
+1753385	Sangar	IR
+2412133	Stafford Township	US
+386653	Saddlebrooke	US
+7414682	סן לורנסו	EC	San Lorenzo
+7491687	Shyampur Thana	BD
+514390	סמייז	UA	Simeiz
+187866	San Nicolás	CL
+2415433	Sarableh	IR
+20248948	Sayula	MX
+992775	San Pedro de Alcántara	ES
+778540	San Joaquín	VE
+544242	Souda	GR
+1498128	Salqin	SY
+9044818	Springfield Township	US		מיזורי
+1205751	Sakawa	JP
+2638372	Şopokov	KG
+1015401	Sumbas	TR
+2269015	סריסאילם	IN	Srisailam
+1556536	Swalmen	NL
+1025531	סלטו	AR	Salto
+2048526	Southborough	GB
+2583107	Samukh	AZ
+2991575	Santa Clara del Cobre	MX
+141511	Saint-Félicien	CA
+888424	Saman	IR
+707988	Shoufeng Township	TW
+1720696	Southampton	US
+671366	Stąporków	PL
+2174929	Shefford	GB
+1072216	Sülysáp	HU
+7508668	Sidi Bibi	MA
+2229730	Şalpazarı	TR
+2418091	Swanzey	US
+2031463	סנטו טומה	AR	Santo Tomé
+1206753	Shintomi	JP
+981360	San Leon	US
+4448363	Sahagun City	MX
+2462696	Snodland	GB
+2190620	Sunnyslope	US
+2448285	Santiago Jamiltepec	MX
+4121964	Somoniyon	TJ
+2429147	Sarayan	IR
+1181268	Shanor-Northvue	US
+390530	Sidney	CA
+2008008	São Nicolau	BR
+1002144	סאות'פורט	AU	Southport
+4230273	Slobozhanske	UA		מחוז חרקיב
+1813994	סטוקסברידג'	GB	Stocksbridge
+2551392	South Haven	US
+1785679	Sambéra	NE
+7504795	Shujabad	PK
+1528514	Sarukhan	AM
+1884316	סן קרלוס דה בוליבר	AR	San Carlos de Bolívar
+405674	Sikatuna	PH
+2046751	Sylvan Lake	CA
+1633376	סקונדיליאנו	IT	Secondigliano
+3358826	Stenhousemuir	GB
+3045920	Sabattus	US
+770913	Sintang	ID
+1718330	סוסניציה	UA	Sosnytsia
+2022344	Swannanoa	US
+3708487	Southport	US
+2097829	Sovetsky	RU		מארי אל
+155849	San Benito	PH
+1972771	Sturtevant	US
+167235	San Antonio del Sur	CU
+3960539	Silino District	RU
+735384	Shimokitazawa	JP
+1186585	Sinhua District	TW
+4428376	Solonytsivka	UA
+3476942	Sebeta	ET
+1205416	Shinchi	JP
+1010137	Sélibaby	MR
+1931438	Saginaw Charter Township	US
+4426455	Sovetsky District	RU		וולגוגרד
+270090	San Nicolás de Bari	CU
+81086	Sas van Gent	NL
+706522	Sanxing Township	TW
+3472184	Sangalkam	SN
+146705	סידקאפ	GB	Sidcup
+1018794	סידירוקסטרו	GR	Sidirokastro
+2560685	Sarenga	IN		מערב בנגל
+816413	San Jose de Buan	PH
+1195159	Skydra	GR
+787279	Stony Stratford	GB
+3510597	Séitifla	CI
+2043122	Skenderaj Municipality
+2538840	Solvay	US
+4426456	Soviet District	RU		מחוז וורונז'
+2272373	סרנז'ה	ZM	Serenje
+25463425	Saâda	MA
+3958518	Severny	RU
+44581	Sinyi Township	TW
+816435	San Sebastian	PH
+7418551	Sanjiao Town	CN		גואנגדונג
+3452261	Salisbury	US		ניו יורק
+2449792	Shepshed	GB
+1206790	שין-קמיגוטו	JP	Shinkamigoto
+2417239	סטרת'הם	US	Stratham
+7616121	Sti Fadma	MA
+3461801	Scotchtown	US
+175163	San Antonio	PH		מזרח ויסאיאס
+2575415	שילדון	GB	Shildon
+2617065	Saadat Shahr	IR
+13783642	Shenmu Town	CN
+12859	San Emilio	PH
+3846784	San Felipe Jalapa de Díaz	MX
+2279685	סטנמור	GB	Stanmore
+1433341	Southwell	GB
+794044	Suhareka Municipality
+1346871	Shimonita	JP
+924537	Sheregesh	RU
+7665693	São Rafael District	BR
+1018325	סטראתמור	CA	Strathmore
+3461366	Sound Beach	US
+474463	Sosva	RU
+4357618	Safadasht	IR
+1120978	Sotouboua	TG
+714614	Shenkang Township	TW
+1203698	Shintō-mura	JP
+936644	Seabrook	US		מרילנד
+70735459	St. George	US
+2706524	Sans Souci	US
+11129815	Shuizhai	CN
+2152012	Sawston	GB
+657912	Sultanhanı	TR
+7420040	Santana District	BR
+2637676	Shandiz	IR
+2038147	Salvador Mazza	AR
+2557043	Sulakyurt	TR
+1156548	Setouchi	JP		קגושימה
+1012407	סנטה מריה	AR	Santa María
+3474869	Saïoua	CI
+4410163	Sverdlovskiy District	RU
+858040	Skärholmen city district	SE
+7420462	Santo Amaro District	BR
+7501510	Shorkot	PK
+2289459	Sinyavino	RU
+4429986	Sofiivska Borschahivka	UA
+81028	Sedeh Lenjan	IR
+2380873	Skaneateles	US
+1972491	Stratford	NZ
+174717	Santa Maria	PH		רומבלון
+3483152	Sidi Abdallah Ghiat	MA
+2432859	Slinger	US
+1019897	סולואולו	TR	Süloğlu
+610998	Steyning	GB
+2361606	סיסטון	GB	Syston
+1183912	Shiloh	US		פנסילבניה
+3890910	Santa Catarina Juquila	MX
+20295356	San Salvador Tizatlalli	MX
+276154	שטפנשט	RO	Ștefănești
+1851842	St Columb Major	GB
+2274413	Seryshevo	RU
+12864	San Ildefonso	PH		מחוז אילוקוס
+1572971	Seyitgazi	TR
+919853	Shaft	IR
+684267	סטוטפולד	GB	Stotfold
+14955813	Sandnes	NO
+2219347	San Carlo all'Arena	IT
+6133445	Spring Valley Lake	US
+906612	Shelkovskaya	RU
+2932988	סן חוסה דה מטאן	AR	San José de Metán
+2654892	סאלי	SN	Saly
+1011429	Slobozhanske	UA		דנפרופטרובסק
+5474197	סימאונובגרד	BG	Simeonovgrad
+2717997	Salcajá	GT
+9078559	Sodus	US
+4417705	Sernovodskoye	RU
+3265279	Salhab	SY
+4408890	Saryözek	KZ
+3044377	South Snyderville Basin	US
+8082042	שרודמיצ'ה	PL	Śródmieście
+1974445	Santo Tomás	PE
+3831538	Staroye Kryukovo District	RU
+2421115	Shal	IR
+4426453	Sovetsky City District	RU		מחוז אסטרחן
+1156223	Shōō-chō	JP
+533476	Sisakht	IR
+2037942	Shakhovskaya, Moscow Oblast	RU
+1005022	San Carlos del Zulia	VE
+7513210	Siguirini	GN
+2221968	Suamico	US
+124234	סנט ג'יימס	GB	St James's
+1204478	Shikama	JP
+3461433	Sago	CI
+3483771	סיקנסי	CI	Sikensi
+2417035	Sandown	US
+327502	Sarıveliler	TR
+1087245	Succasunna-Kenvil	US
+3501230	Sullivan	US		ניו יורק
+2183319	San Juan Zitlaltepec	MX
+3709125	Stillwater	US
+1210322	Slavyanka, Primorsky Krai	RU
+5600888	Shubra Khit	EG
+24014650	Santa Cruz de Tenerife	ES
+12217644	Sidi Hajjaj Oued Hassar	MA
+7589378	St. Joseph Township	US		אינדיאנה
+1002769	Savinsky	RU
+2617493	Sareyn	IR
+15274845	San José del Castillo	MX
+2617052	Shahr-e Pir	IR
+719564	Siminshahr	IR
+1633367	Scampia	IT
+3452249	South Valley Stream	US
+2121249	Stainforth	GB
+2613878	Sureshjan	IR
+2624792	Senjan	IR
+2051585	Stafford	US		וירג'יניה
+782264	Sartana	UA
+4115618	Shaydon	TJ
+1208741	Shibecha	JP
+591900	Sawbridgeworth	GB
+1188217	Shurugwi	ZW
+7413489	San Buenaventura	MX		קואווילה
+123219	ספיטלפילדס	GB	Spitalfields
+2299099	Solnechny	RU
+1192872	Srednyaya Akhtuba	RU
+1247777	South Molton	GB
+7507650	Sicklerville	US
+3316919	Sullurpeta	IN
+667610	סינגלטון	AU	Singleton
+2670711	Saraykent	TR
+32380	Sergeyev	KZ
+6620651	Seydikemer district	TR
+3485198	Sipilou	CI
+175247	San Vicente	PH		Northern Samar
+599251	Sparta	US
+1203350	Shirakawa	JP		גיפו
+3460197	South Hill	US		ניו יורק
+713611	Shinyuan Township	TW
+984411	Severskaya	RU
+2548707	San Pedro La Laguna	GT
+51557	Sainte-Anne-des-Monts	CA
+570387	Shimen District	TW
+7587543	St. Charles Township	US
+1182551	Sanatoga	US
+43399067	San Bernardino Tlaxcalancingo	MX
+966989	Sufian	IR
+7399585	Sahel Oulad H'Riz	MA
+2219104	Stodůlky	CZ
+1182024	South Park Township	US
+7419297	Santa Cecília District	BR
+2305496	סאקיב	JO	Sakib
+3471521	San Juan Bautista	VE
+142097	Saint-Raymond	CA
+10916687	Simapu	CN
+7997670	Sylvania Township	US
+1997646	Suksun	RU
+1018703	Shields	US
+2403040	Suran	IR
+3420046	סינגיה	NP	Singiya
+252543	סטארה מוראביצה	RS	Stara Moravica
+3452024	Searingtown	US
+1205491	Shimogō-machi	JP
+2569297	Shifnal	GB
+1966003	Suzemka	RU
+1002607	Shevchenkove	UA		מחוז חרקיב
+2633224	Salman Shahr	IR
+25247576	Sakassou	CI
+2117403	Sävja	SE
+26720	Sigatoka	FJ
+7588925	St. John Township	US
+7396274	Saboba	GH
+4120554	Saqba	SY
+3470832	Saranap	US
+4407227	San Agustín	MX
+4371417	Shahedshahr	IR
+20136336	San Buenaventura	MX		מקסיקו
+2717915	Shikohabad	IN
+3479066	seventh sector of Marseille	FR
+2843145	Stickney Township	US
+47045335	Saparmyrat Türkmenbaşy	TM
+7419262	Santa Bárbara del Zulia	VE
+13100072	Sandefjord	NO
+3594194	Śródmieście	PL		פומורסקיה
+745811	San Fernando	MX		טמאוליפס
+3708420	Southeast	US
+767798	סאות קווינספרי	GB	South Queensferry
+2301531	Santiago Ixcuintla	MX
+3072164	San Juan de Colón	VE
+2740715	Savage-Guilford	US
+1351533	San Lorenzo	IT
+64781432	Shah Ali Thana	BD
+1210752	Sing Buri	TH
+7645373	Suran	SY
+4407951	Santiago de Teapa	MX
+2282217	San José de Gracia	MX		אגואסקליינטס
+3475036	Stone Ridge	US
+3916390	Svetly Yar	RU
+955868	Sandiacre	GB
+708188	Syuejia District	TW
+4120861	Saray	AZ
+4352427	סידני שבמדינת ניו יורק	US	Sidney
+4426454	Sovetskiy District	RU		מחוז בריאנסק
+9044634	Sni-A-Bar Township	US
+24695054	Saint Sampson	GG
+608400	Slovianoserbsk	UA
+46632	סמידוביץ'	RU	Smidovich
+2229767	Suryaraopeta	IN
+7580696	ספרינג	US	Spring Township	פנסילבניה
+1771053	Sangan	IR
+2287976	Sonzacate	SV
+1806246	Sprowston	GB
+500208	Shirin	UZ
+31854445	Shiwan	CN
+2678895	סאות'גייט	GB	Southgate
+3846486	Soledad de Doblado	MX
+3405481	Sidi Smail	MA
+2509609	Sunchales	AR
+14329332	Shitan Town	CN
+846497	Segbroek	NL
+2735433	Srirampur	IN		מערב בנגל
+2472743	Silsden	GB
+530885	Stoke Gifford	GB
+126579	סטנסטנד מאונטפיצ'ט	GB	Stansted Mountfitchet
+3978485	Sverdlovsky	RU
+4409652	Saýat	TM
+2733464	Sahajadpur	IN
+1941746	Santa Ponça	ES
+1027650	Sernur	RU
+2369044	Sidi Mohamed Lahmar	MA
+10832624	סן חוסה וייה דה איינדה	MX	San José Villa de Allende
+3831532	Savyolki District	RU
+11406839	Senri New Town	JP
+569245	South Normanton	GB
+2523090	Suchiapa	MX
+4417399	Serebryansk	KZ
+2418764	Sandalfoot Cove	US
+1187489	Spry	US
+1709560	Seyyedan	IR
+2297365	Strašnice	CZ
+1169573	Sid L'Mokhtar	MA
+2618791	St Blazey	GB
+250072	Svobodny, Sverdlovsk Oblast	RU
+2993511	Shyriaieve	UA
+3057885	Satipo	PE
+13638193	Şabat	TM
+7450095	Senboku New Town	JP
+10375640	São Domingos District	BR
+889017	Sarvabad	IR
+2642428	Saint-Charles-Borromée	CA
+3709104	Shawangunk	US
+2236290	Shipunovo, Shipunovsky Selsoviet, Shipunovsky District, Altai Krai	RU
+2639390	סבן סיסטרס	GB	Seven Sisters
+2734077	Sarapaka	IN
+2224562	Saraktash	RU
+888936	Shalamzar	IR
+598446	Sakahogi	JP
+7264445	Sanzao	CN
+2843234	South Hooksett	US
+266226	Springfield Township	US		אוהיו
+541541	Staroshcherbinovskaya	RU
+530736	Shipston-on-Stour	GB
+1970117	Salinas	UY
+3187639	Sandersdorf	DE
+4519795	Shalya	RU
+518097	סרטוגה	US	Saratoga	ניו יורק
+163977	Slave Lake	CA
+1026064	Shahmirzad	IR
+3947955	San Sebastián Salitrillo	SV
+985810	סקואר	IS	Skógar
+2438644	Shahediyeh	IR
+1013348	Sudislavl	RU
+261029	Sharifabad	IR
+3472567	Santa Ana del Táchira	VE
+3392954	Sindos	GR
+861903	Sain Qaleh	IR
+2194010	Sunbury-on-Thames	GB
+2651188	Saucillo	MX
+3710635	Schodack	US
+3279635	Saginaw Township North	US
+1210528	Shimizu	JP		הוקאידו
+709004	Sigang District	TW
+6119502	San Pablo Autopan	MX
+20132198	Santa Teresa	MX		מקסיקו
+1780998	סאנינגדייל	GB	Sunningdale
+2376078	Stevenston	GB
+4426473	Sovetsky District	RU		בוריאטיה
+2165973	סמילדה	NL	Smilde
+7665638	São Miguel Paulista District	BR
+6120034	Sandston	US
+141565	Sainte-Catherine-de-la-Jacques-Cartier	CA
+1002717	סכורל	NL	Schoorl
+3623579	Svetly	RU
+287691	Surte	SE
+669805	Stonehouse	GB		הממלכה המאוחדת
+1018756	Saltcoats	GB
+23992498	Santander City	ES
+1783527	Sütçüler	TR
+4526883	Shtime Municipality
+6646469	South Monrovia Island	US
+7397576	Sadarghat	BD
+1187208	Safonovo, Murmansk Oblast	RU
+6135493	Summerfield	US		מרילנד
+2104233	סידנהאם	GB	Sydenham
+10661956	Sarpsborg	NO
+430812	Sint-Michiels	BE
+377588	Sheikh Othman	YE
+953645	South Elmsall	GB
+2146886	St Stephen-in-Brannel	GB
+2628984	Sîngera	MD
+1186129	Shiranuka	JP
+84082	Sake	CD
+3348278	Shahbag	BD
+2448344	San Juan Cacahuatepec	MX
+953775	Şaphane	TR
+1552353	Santana	ST
+4417182	Sergokala	RU
+116442617	Salamanca City	ES
+1205805	Soeda	JP
+989452	Schaghticoke	US
+6135006	Succasunna	US
+11105829	Shamshabad	IN
+3472617	Santa Cruz	VE
+2429190	Sarbisheh	IR
+2638835	שאצק	UA	Shatsk
+2588702	Shankill	IE
+4409518	Sahil	AZ
+12217698	Sidi Ali Ben Hamdouche	MA
+2007469	Shirgah	IR
+474528	St Albans	AU
+1770115	Salehabad	IR
+374627	Şabanözü	TR
+20024660	Santa Ana Nextlalpan	MX
+7650120	Sutrapur Thana	BD
+3946809	San Antonio del Monte	SV
+3485744	sixth sector of Marseille	FR
+1049218	סאות'בנק	AU	Southbank
+2097530	Sowerby Bridge	GB
+15329	Santa Rosa de Calamuchita	AR
+1210187	Shihoro	JP
+3471566	San Mateo	VE		ארגואה
+7418968	Sansando	GN
+1999588	San Marcos	MX		גררו
+593890	Shoeburyness	GB
+1147452	Shilovo	RU
+1002883	Smirnykh	RU
+12375138	Skien	NO
+2614259	Sheshdeh	IR
+2332298	סלטברן לצד הים	GB	Saltburn-by-the-Sea
+842200	Sébikotane	SN
+2610892	Sadabad	IR
+7460147	Shacheng Town, Huailai	CN
+2627731	סוהרוורד	IR	Sohrevard
+3792892	Sharan	RU
+992883	Sonoyta	MX
+2505670	Sint-Kruis	BE
+14416974	Shijiao Town	CN		גואנגדונג
+176286	Severomuysk	RU
+142504	סן רמי	CA	Saint-Rémi
+3947434	סן חואן	CR	San Juan
+20248642	San Miguel el Alto	MX
+938802	Santa Maria degli Angeli	IT
+570382	Shiding District	TW
+2342088	Stella	IT
+7600294	Stantonbury	GB
+14379980	Shiling	CN
+4507469	Shar
+28609	Staraya Maina	RU
+569800	Södra Sandby	SE
+772507	סלקירק	GB	Selkirk
+1210175	Shintoku	JP
+278100	Śmiłavičy	BY
+3709888	Sweden	US
+14384292	Shigu, Gaozhou	CN
+708650	Shueili Township	TW
+121289961	Shahjahanpur Thana	BD
+7606901	Steinkjer	NO
+26764438	San Sebastián	PE
+2449180	Santo Domingo Zanatepec	MX
+863204	Shabankareh	IR
+2633297	Sorkhrud	IR
+2359472	Stuttgart-Ost	DE
+1020441	שצ'ז'ץ	UA	Shchyrets
+2621745	Segeneiti	ER
+2733982	Salap	IN
+4145619	Shchyolkovsky District	RU
+522152	Santa Bárbara	MX		צ'יוואווה
+1014530	Shinahota	BO
+1999944	סטריז'בקה	UA	Stryzhavka
+4404036	Savyntsi	UA
+11129658	Shuikou Town, Kaiping	CN
+1784163	Sarandí del Yí	UY
+766307	Sinaloa de Leyva	MX
+14328478	Shilou Town	CN
+2475908	סנטה אלנה	AR	Santa Elena
+3054408	Simcoe	CA
+3450375	Suncook	US
+2396153	סן פבלו וייה דה מיטלה	MX	San Pablo Villa de Mitla
+2753600	South Monroe	US
+3490368	Songon	CI
+3426021	Srungavarapukota	IN
+2345261	Stepnoye, Sovetsky District, Saratov Oblast	RU
+953712	Sibirsky, Altai Krai	RU
+931854	Sugarland Run	US
+23993246	Santa Coloma de Gramenet	ES
+6118756	San Francisco Acuautla	MX
+3472230	Sangouiné	CI
+56042	Shuangxi District	TW
+7505787	Shuyang	CN
+2393691	Scott Lake	US
+97290972	Sabya	SA
+377059	Soccavo	IT
+3906458	Smolninskoye Municipal Okrug	RU
+13975891	Shengfang Town	CN
+10912152	Shuangshui Town	CN
+1861963	Sulusaray	TR
+2187271	סדג'לי	GB	Sedgley
+2215523	Saltspring Island	CA
+2198509	San Miguel de Salcedo	EC
+1001092	Shyroke	UA
+3949007	Santa Elena de la Cruz	GT
+1616235	Storvreta	SE
+4527128	Shubarqudyq	KZ
+1357679	Shikaoi	JP
+3739840	Starosubkhangulovo	RU
+3332715	Starye Atagi	RU
+498118	שהדאד	IR	Shahdad
+7415008	San Nicolas	PH		אזור מנילה רבתי
+2359473	Stuttgart-West	DE
+3485096	Sinématiali	CI
+2407786	Shendabad	IR
+3472554	Santa	CI		Montagnes District
+348992	Serishabad	IR
+986156	Siquisique	VE
+3461735	Saint-Amable	CA
+2620766	סיריכ	IR	Sirik
+2224962	Somers	US		ויסקונסין
+3492087	סאוג'ין שורס	CA	Saugeen Shores
+747456	South Ockendon	GB
+20229516	San Juan Cuautlancingo	MX
+3597098	Shamilkala	RU
+10373307	Songo	MZ
+11227668	Smithville	US		ניו ג'רזי
+304613	שומילינה	BY	Šumilina
+14328637	Shiqi Town	CN
+7581218	Springvale	AU
+43371504	Sayestaganj Upazila	BD
+7419898	Santa Rosa Jáuregui	MX
+58871035	Sompeta	IN
+1970038	סליז'ארובו	RU	Selizharovo
+7504749	Shuibu	CN
+8272780	סטרת'פילד	AU	Strathfield
+133283029	Soroti City	UG
+388894	Şenpazar	TR
+915653	Sofrino	RU
+1997557	Salinas de Hidalgo	MX
+2502342	Sawtry	GB
+934017	Singtam	IN
+2362701	Suchodol	RU
+14417679	Shitan	CN
+987529	St. Clair Township	US		אילינוי
+12215261	Saniat Berguig	MA
+20293310	San Martín Azcatepec	MX
+1203851	Shōwa-mura	JP
+20240116	San Jerónimo Cuatro Vientos	MX
+1016047	San Javier	AR
+888767	Safiabad	IR
+14451215	Shenquan Town	CN
+2733159	Sukdal	IN
+16699112	Sovetsky district	RU		פרימוריה
+2047233	Swanton	US
+4404519	Sadarak	AZ
+4407868	Santa María Moyotzingo	MX
+390911	Šaca	SK
+3068588	San Sebastián	VE
+1615351	's-Graveland	NL
+7561654	Songying	CN
+2427424	Surak	IR
+10903224	Shihezi Headquarters Farm	CN
+1014474	San Pedro de Lloc	PE
+2006601	Schoonebeek	NL
+7508639	Sidi Al Kamel	MA
+983021	Sandy Hook	US
+978269	Savannah	US		טקסס
+2733967	Sahapur	IN		מערב בנגל
+4406481	Samashki	RU
+2066177	San Dionisio Ocotepec	MX
+713031	Sandimen Township	TW
+2421146	Sagezabad	IR
+4441932	סטפניבקה	UA	Stepanivka
+1001064	Solone	UA
+970554	Sangonera la Verde	ES
+6132809	South Run	US
+3489051	Sokone	SN
+12562768	סורטובה	KZ	Sortobe
+2304575	Saltney	GB
+710313	Sihhu Township	TW
+1888183	Salem Lakes	US
+4429644	Sosnovo-Ozerskoye	RU
+7427684	Savage	US		מרילנד
+3471654	סן יסידרו	US	San Ysidro
+13573053	Shenwan Town	CN
+1009247	Smithers	CA
+4116601	Selwyn	CA
+10368145	Santo Amaro	BR
+141500	Sainte-Anne-de-Bellevue	CA
+1999195	Santa Eulalia	MX
+7564520	Soulouta	GN
+7654021	Swatara Township	US
+9073986	Santa Anita	MX
+1026610	Severoonezhsk	RU
+14276435	Shishan Town	CN		יונאן
+13635828	Suleya	RU
+4412456	Severo-Yeniseysky	RU
+4446340	Suponevo	RU
+7496199	Shields Township	US
+7666130	Sérédou	GN
+775696	Srikantabati	IN
+7402846	Sakarçäge	TM
+2596049	Sandridge	GB
+10944940	Sunzhen Town	CN
+5601237	Sahel Selim	EG
+7581079	Springfield Township	US		אוהיו
+142044	Saint-Césaire	CA
+2915698	סארי הילס	AU	Surry Hills
+761259	Sherburn in Elmet	GB
+1770672	Ski	NO
+2063589	Stratton St Margaret	GB
+7649340	Susquehanna Township	US
+1780381	Sånta Rita-Sumai	US
+1976992	San Juan	TT
+1245683	San Juan	PE
+4520899	Shatki	RU
+4405699	Salar	UZ
+24012689	San Sebastián de los Reyes	ES
+13200465	Sukahaji	ID
+3708689	Sand Lake	US
+4440729	Staroutkinsk	RU
+7567970	South Moline Township	US
+2269003	Semender	RU
+670294	Stuttgart-Süd	DE
+2656096	מפרץ סנט הלנה	ZA	St Helena Bay
+2629440	Sojas	IR
+677249	Siatista	GR
+4426445	Soviet District	RU		מחוז ריאזאן
+7565985	South Amherst	US
+3793428	Sterlibashevo	RU
+1004103	Stratford	CA
+10904718	Shiliting Town	CN		גואנגדונג
+124290768	Sheladize	IQ
+712929	Shueilin Township	TW
+4409547	Sakhnovshchyna	UA
+3924821	Sanchursk	RU
+3483271	Sidi Moussa El Majdoub	MA
+1351507	San Ferdinando	IT
+6408022	Sharora	TJ
+4446635	Surskoye	RU
+976847	Santa Rita	VE		סוליה
+3965637	סאות'וויק	GB	Southwick
+1783586	Sarandí Grande	UY
+2060955	Sagopshi	RU
+4444175	Stroykeramika	RU
+10865914	Sanchahe Town	CN		יונאן
+5637432	San Lorenzo Tepaltitlán	MX
+20231908	Sanctorum	MX		פואבלה
+2369961	Springfield	GB		אסקס
+3463513	St. Vital	CA
+3978518	Svecha	RU
+25052494	San Isidro	PH		אזור מנילה רבתי
+7618827	Stone	GB		Kent
+7523819	סאניסייד	US	Sunnyside	ניו יורק
+2304617	סאות' יארה	AU	South Yarra
+11145023	Sant Antoni de Portmany	ES
+7568934	South Whitehall	US
+1002744	Shipitsyno	RU
+957351	Seven Kings	GB
+2355142	Shotton	GB
+122584	שיידוול	GB	Shadwell
+4525984	Sholaqqorghan	KZ
+3308578	San Mateo Mexicaltzingo	MX
+2449374	San Pedro Quiatoni	MX
+12217709	Sidi Aissa Ben Ali	MA
+4183214	Sheikh-Mansurovskiy district	RU
+20295420	San Sebastián el Grande	MX
+7433951	Scio Township	US
+16694511	Santiago Tulantepec	MX
+23992317	Sant Cugat del Vallès	ES
+2391293	סטארה סיניאווה	UA	Stara Syniava
+4423206	Slatyne	UA
+11140563	Shalang Town	CN
+4426464	Sovetsky District	RU		מחוז אוריול
+2733166	Siduli	IN
+888966	Sefiddasht	IR
+719081	Sarkhon Kalateh	IR
+3479804	Sérihi	CI
+96634633	Sovetskiy district	RU		טולה
+586659	Santa María Huatulco	MX
+1771102	Salami	IR
+1972455	Santa Ana	MX
+14389408	Shidong	CN
+7446089	Sefsaf	MA
+821890	Stockton Heath	GB
+1631800	San Giovanni a Teduccio	IT
+915670	Selyatino	RU
+713806	Sanyi Township	TW
+1645039	Sarmin	SY
+61275615	Santa Lucía del Camino	MX
+4405656	San Gabriel	EC
+4342712	Stanway	GB
+3098785	San Martín Hidalgo	MX
+1398505	Stuttgart-Nord	DE
+7434008	Scioto Township	US		אוהיו
+65270	סטבישצ'ה	UA	Stavyshche
+14522524	סדג'פילד	GB	Sedgefield
+14371014	Shijie	CN
+4519962	Shamkhal	RU
+429855	סואס	UY	Sauce
+32362117	Sovetsky District	RU		מחוז אורנבורג
+1072776	Southampton Township	US		ניו ג'רזי
+1011948	Stewarton	GB
+1023631	Sanare	VE
+2511213	Sharkan	RU
+19832995	St Annes	GB
+25454428	Souihla	MA
+3493381	סיפריה	TT	Siparia
+2736088	Seacroft	GB
+3025340	second sector of Marseille	FR
+3514767	Susanino	RU
+10867574	Shangyang	CN
+4404723	Sadovoe	RU
+11175242	Sarijadi	ID
+14131739	Seriqbuya	CN
+11153228	Shenzhou Town	CN
+2733627	Shankhanagar	IN
+7553067	Socorro District	BR
+2445553	Stara Vyzhivka	UA
+602726	San Pedro Pochutla	MX
+48832917	Selva Alegre	PE
+7588416	St. James-Assiniboia	CA
+2362296	Skhodnya	RU
+6119540	San Pedro Cahro	MX
+6118715	San Fernando	PE
+12512995	Sekeloa	ID
+23992295	Sant Boi de Llobregat	ES
+39198321	Sovetsky District	RU		מחוז טמבוב
+14544612	Sollentuna	SE
+11110436	Shuzi Town	CN
+1541556	סטברן	NO	Stavern
+7462245	Shahristan	TJ
+14110591	Shahe Town	CN		שאנשי
+14104324	Shengrenjian Town	CN
+2790142	Saginaw Township South	US
+6119380	San Mateo Otzacatipan	MX
+984769	Stokenchurch	GB
+281844	San Javier	BO
+2056073	Sappemeer	NL
+11151747	Shecheng	CN
+2120815	Shabo	UA
+569714	Shigang District	TW
+20146893	San Miguel Coatlinchán	MX
+98756097	Salgar	CO
+13764448	Shangcheng Town	CN
+2733688	Satigachha	IN
+1846787	Sarıyahşi	TR
+3483233	Sidi Hajjaj	MA
+3056019	Sarıcakaya district	TR
+3773169	Sant Martí de Provençals	ES
+3965520	סאות' מלבורן	AU	South Melbourne
+3412916	Simandepalle	IN
+2318190	St. Ferdinand Township	US
+4424989	Smolenskoye, Altai Krai	RU
+302613	סטוק פוג'ס	GB	Stoke Poges
+1416961	San Benito	BO
+6135507	Summit View	US
+20296665	Santa Cruz del Valle	MX
+20240260	San Pablo Atlazalpan	MX
+3947747	San Pablo Tacachico	SV
+848815	Snezhnogorsk	RU		מחוז קרסנויארסק
+12217677	Sidi Abed, El Jadida	MA
+3473607	Sarhala	CI
+1020072	Semenivka	UA
+2373384	Svobody	RU
+2290813	Sivaki	RU
+1745995	St. Paul	CA
+3921788	Soto la Marina	MX
+641245	South Kirkby and Moorthorpe	GB
+51021	Suchy Las	PL
+9044738	Spanish Lake Township	US
+11104853	Songzhu	CN
+10944812	Suncun	CN
+3462310	Solnechnodolsk	RU
+583723	South Fayette Township	US
+1617245	Swinton	GB
+2779438	San Lorenzo	SV
+1616337	Schipluiden	NL
+21585332	San Antonio de Ibarra	EC
+20142387	San José el Alto	MX
+176823	San Matías	BO
+4520403	Sharanga	RU
+2620427	Suza	IR
+3491243	Sorobango	CI
+3110104	Sima	KM
+2283212	Shiloh	US		אוהיו
+32387	Saumalkol	KZ
+4358842	Shalman	IR
+4196176	Santa Cruz Atizapán	MX
+3886356	Scaggsville	US
+3927190	San Donato - San Vitale	IT
+4145601	Stupino urban settlement	RU
+11140415	Shahu Town, Enping	CN
+1819433	Santa Ana del Yacuma	BO
+2299108	Solnechny, Krasnoyarsk Krai	RU
+4440073	Starobaltachevo	RU
+12511431	Sadang Serang	ID
+3482902	Sianhala	CI
+985689	Seymour	AU
+11143890	Silun	CN
+20134114	San Antonio de la Cal	MX
+10866892	Sanjiao	CN		גואנגדונג
+4520486	Shargʻun	UZ
+14920788	Șelimbăr	RO
+2066233	Strathpine	AU
+7534773	Sketty	GB
+2620760	Seydun	IR
+952999	Souk Tlet El Gharb	MA
+707749	Shanlin District	TW
+7581085	Springfield Township	US		מישיגן
+3927195	Santo Stefano	IT
+649238	Sileby	GB
+2838661	Steele Creek	US
+3961098	Simojovel de Allende	MX
+2471143	סטארובין	BY	Starobin
+1783032	Sompting	GB
+927937	Simbi	ML
+97290928	Sharurah	SA
+7516063	Silver Hill	US
+20292773	San Julián	MX
+20287632	San Antonio la Isla	MX
+5942529	San Jerónimo de Juárez	MX
+7665833	מחוז סה	BR	Sé District
+11102362	Shah Makdam Thana	BD
+16016046	Solovyovsk	RU
+14476026	Srikurmam	IN
+606345	Shamva	ZW
+4443640	Streletskoye	RU
+12217195	Soualem Trifiya	MA
+2108379	San Clemente del Tuyú	AR
+7624885	Stroud Township	US
+2593284	Sparkbrook	GB
+1013550	Strathaven	GB
+11129647	Shuikou	CN		גואנגדונג
+1977288	Sadakhlo	GE
+11152826	Shenjing	CN
+3947453	San Julián	SV
+7996981	Sycamore Township	US		אוהיו
+4425127	Smolyaninovo	RU
+7417855	Sangardo	GN
+7580886	Springettsbury Township	US
+7637900	Summit Township	US		מישיגן
+4792286	Şağlaser	AZ
+10924513	Sijiu	CN
+7496784	Shilu	CN
+4417842	Sertolovskoye urban settlement	RU
+1973743	Shklo	UA
+3474658	Sawla	ET
+12215290	Sebaa Rouadi	MA
+46922	Sigayevo	RU
+1784539	San Ramón	UY
+1999854	Sutysky	UA
+10865496	Santai Town	CN
+3653114	שאומיאני	GE	Shaumiani
+10947854	Songdaokou Town	CN
+3927199	Savena	IT
+2448820	San Gabriel Chilac	MX
+3469561	Salal	TD
+4416667	Serafimovsky	RU
+4406422	Samarsky City District	RU
+13667521	Sulak	RU
+10932231	Shamalbagh	CN
+3483181	Sidi Allal Tazi	MA
+15277645	Sidi Yacoub	MA
+141366	Saint-Pie	CA
+7414941	סן מיגל	PH	San Miguel
+1746019	Stettler	CA
+7408562	Samana	GN
+584751	San Buenaventura	MX		צ'יוואווה
+3503097	San Juan de Marcona	PE
+7418220	Sanhe, Taishan	CN
+968060	St. Albans	US		ורמונט
+14379392	Shicheng Town	CN		גואנגדונג
+14944624	Sogolon	GN
+11145763	Sayu Town	CN		יונאן
+4441079	Staryi Krym	UA
+11104260	Songkou Town	CN
+4416242	Sennoy	RU
+20272984	Santiago Tuxtla	MX
+2073382	Surkhakhi	RU
+3424035	Sakhinetipalle	IN
+4215261	Sofiivka	UA
+3499380	Střížkov	CZ
+7498670	Shirley	GB		Solihull
+3510725	Sémien	CI
+7578756	Splott	GB
+61246390	San Isidro	MX
+4413098	Seybaplaya	MX
+1764096	Sefidshahr	IR
+2173192	Sturry	GB
+11140505	Shaxi	CN
+14417503	Shantang Town	CN
+10867200	Shangyun Town	CN
+3708814	Schroeppel	US
+82307	Sofiyivka	UA
+2268251	Selhurst	GB
+2651955	San Diego de la Unión	MX
+831752	Serednie Vodiane	UA
+2041007	Staplehurst	GB
+11138031	Shentang	CN
+2223279	Santa Teresita	AR
+3482552	Shoul	MA
+10925318	Sijie Town	CN
+31852824	Shanhe	CN		גאנסו
+2236301	Shira	RU
+1648848	Sawley	GB
+60768593	Sucat	PH
+2209215	סאו ז'ואאו דוש אנגולרש	ST	São João dos Angolares
+3076557	Studley	GB
+7416166	סנדרסטד	GB	Sanderstead
+6120061	Sangaree	US
+12602634	Soheul	KR
+10868338	Shangguan Town	CN		שאנשי
+16864736	Saka	MA
+525163	סן ג'סינטו	UY	San Jacinto
+20293552	San Mateo del Mar	MX
+10867129	Sanrao	CN
+11112893	Sangyuan, Wuqiao County	CN
+4406764	Samoylovka	RU
+146346	Sudbury	GB
+10996011	Sirari	TZ
+5181027	Songbai Town, Yangchun	CN
+6118383	San Antonio Tecómitl	MX
+2840987	Sugar Grove Township	US
+13939096	Suning Town	CN
+1321117	Santoshpur	IN
+7448829	Selston	GB
+61275725	Santa María Atzompa	MX
+4440515	Staronizhestebliyevskaya	RU
+10868336	Shangrao	CN
+23992325	Sant Feliu de Llobregat	ES
+7640407	Sunji	CN
+3483238	Sidi Jaber	MA
+7508818	Sidi Slimane Moul Al Kifane	MA
+1085929	San Pietro a Patierno	IT
+7408982	Sambailo	GN
+20383603	Skoura Ahl El Oust	MA
+10866216	Sankeshu Town	CN
+1768817	Suq	IR
+1182063	סטו טאונשיפ	US	Stowe Township
+11104534	Songlindian Town	CN
+20389806	Sidi Chiker	MA
+20232102	Santiago Momoxpan	MX
+2560710	Sankarpur	IN		מערב בנגל
+3486986	Smimou	MA
+925775	Springfield Township	US		אוהיו
+10866399	Sanqu Town	CN
+3965139	Sosnovka	RU		מחוז טמבוב
+3472563	Santa Ana	VE
+12516931	Sukaraja	ID
+4440437	Starokorsunskaya	RU
+3951105	Savino (urban locality), Savinsky District, Ivanovo Oblast	RU
+252781	Silvolde	NL
+61261337	San Vicente	MX		נאיאריט
+3472573	Santa Bárbara	VE
+130226	Skippack Township	US
+3464192	Sainte-Brigitte-de-Laval	CA
+11140208	Shahe Town	CN		יונאן
+20146091	San Martín de las Pirámides	MX
+6120947	Same	TZ
+46211	סולברי	US	Solebury Township
+1111533	Sarare	VE
+1627105	Sherlovaya Gora	RU
+3463534	Saint-Zotique	CA
+20141028	San Jorge Pueblo Nuevo	MX
+20283878	Santiago Tlacotepec	MX
+4526036	Sholokhovsky	RU
+10868190	Shangsha	CN
+14146942	Shiqiao Town	CN		גוויג'ואו
+7581090	Springfield Township	US		אוהיו
+1449543	San Jorge	AR
+20231874	San Rafael Tlanalapan	MX
+7508691	Sidi Boumoussa	MA
+13801657	Sujiazhuang Town	CN
+13640243	Svetly	RU		מחוז אורנבורג
+2094826	Strzałkowo	PL
+2693675	Southwater	GB
+5494621	Silver Spring Township	US
+11178963	Sanhe	CN		נינגשיה
+1009915	Shotts	GB
+6119500	San Pablo	VE
+378822	סוקירניציה	UA	Sokyrnytsia
+2612131	Snaresbrook	GB
+27768095	San Fernando	MX		צ'יאפס
+141613	Saint-Joseph-de-Beauce	CA
+1759580	Sixaola	CR
+1770170	Sefid Sang	IR
+4427488	Sokolskoe	RU
+4431330	Spirovo	RU
+20240206	Santa María Totoltepec	MX
+10820787	St. Francois Township	US
+20275169	San Juan Cancuc	MX
+12226783	Şayf	YE
+1990310	San Lázaro	PY
+20224898	San Francisco Tetlanohcan	MX
+2777579	Sørumsand	NO
+33479520	San Isidro	PE
+3946808	San Antonio de las Vueltas	CU
+3494239	Springfield	GB		הממלכה המאוחדת
+12217710	Sidi Aissa Ben Slimane	MA
+3492590	South Bruce Peninsula	CA
+7460002	Shabad	IN
+3657458	Sopot City Municipality	RS
+1008368	San José de Barlovento	VE
+3976094	Strizhi	RU
+17019366	Sidi Youssef Ben Ahmed	MA
+2374864	Star, Bryansk Oblast	RU
+10866749	Sanying Town	CN		נינגשיה
+5403170	Spring Ridge	US
+10904501	Shibalianshan Town	CN
+3116953	Steenwijkerwold	NL
+12741759	סאת'רלנד	AU	Sutherland
+10866308	Sanjiang	CN		גואנגדונג
+10867224	Shangguan Town	CN		יונאן
+11130173	Shuiluo Town	CN
+2523597	Shevington	GB
+1154985	Saint Pierre	MU
+14454719	Shicheng Town	CN		גואנגדונג
+7418225	Sanhe, Zunyi County	CN
+3463156	Saint-Philippe	CA
+10866492	Sanjia Town, Yangchun	CN
+1204648	Sekikawa	JP
+14380075	Shijing Town	CN		גואנגדונג
+1771074	Soltanabad	IR
+2352917	Shahpurabad	IR
+7638050	Sumpter Township	US
+4524022	Shimorskoye	RU
+135700348	Santa Catalina, Buenos Aires	AR
+11138149	Shenjiatun Town	CN
+10912627	Shuanglongying Town	CN
+4446392	Su-Psekh	RU
+4418348	Sibirtsevo	RU
+20244136	San José el Verde	MX
+11140328	Shahe Town, Linze County	CN
+2297905	Soho	GB
+20145298	San Luis Acatlán	MX
+2817339	Starotitarovskaya	RU
+2591872	Somercotes	GB
+7661298	Symmes Township	US
+12226779	Şa‘ḑah	YE
+20284668	Santa María Rayón	MX
+11186374	Sukabungah	ID
+11139599	Shakou, Yingde	CN
+7636858	Sulutepe	AZ
+6119071	San José del Valle	MX
+1821203	Sortland	NO
+3486243	Skhour Rehamna	MA
+10944837	Sunshi Town	CN
+7508686	Sidi Boubker El Haj	MA
+10925284	Sizhilan	CN
+16628428	San Lorenzo Almecatla	MX
+952821	Sredny	RU
+11139603	Shakouji Town	CN
+7399580	Sahel	MA
+2264395	Sidmant el-Gebel	EG
+4408597	Sariosiyo	UZ
+10944946	Suntaoji Town	CN
+20421355	Saadla	MA
+4427447	Sokilnyky	UA
+3485235	Sirasso	CI
+7419763	Santa María Tonameca	MX
+2219283	San Antonio	AR
+10865637	Sankeng	CN
+289131	Shangzhuang	CN
+11045482	Sampul	CN
+20254659	San Jose el Quince	MX
+13958792	Shijingcun Town	CN
+7494359	Shenze	CN
+7508814	Sidi Redouane	MA
+967629	San Bernardo	AR
+20232783	Santa Ana Xalmimilulco	MX
+2368874	Sfafaa	MA
+15128846	Sotnikovo	RU
+569277	Siempurgo	CI
+4429697	Sosnovskoye	RU
+4407294	San Miguel Canoa	MX
+3471366	San Basilio	IT
+3708890	Scriba	US
+7525085	Sinta	GN
+2733472	Sadpur	IN
+4405424	Sakmara	RU
+11140805	Shayuan Town	CN
+7508798	Sidi Moussa Lhamri	MA
+16166786	Samhyang-eup	KR
+10904745	Shilipu Town	CN
+11039612	Shangbi Town	CN
+13626399	Şatlyk	TM
+2361767	Skelton-in-Cleveland	GB
+2328462	Shenley Church End	GB
+7643571	Superior Township	US
+3471495	San Josecito	VE
+7513741	Sikhourou	GN
+2181249	St. Willebrord	NL
+7628998	Sturgeon County	CA
+4448599	Syava	RU
+921787	Shawnee Township	US
+10956971	Shoushansi Town	CN
+9074087	Santa María Ajoloapan	MX
+11034041	San José de Sisa	PE
+599375	סנטה מריה דל טולה	MX	Santa María del Tule
+7440369	Seaford	AU
+3958515	Severnoye	RU		מחוז נובוסיבירסק
+14391999	Shiba Town	CN
+2397181	Spondon	GB
+20389756	Sidi Ettiji	MA
+4190824	South Kaur	ID
+2733670	Serpur	IN		מערב בנגל
+7490237	Sharon Township	US		אוהיו
+54803598	Stadtbezirk II	DE
+3483305	Sidi Zouine	MA
+2292395	Skåre	SE
+1184191	Stonybrook-Wilshire	US
+2001906	Santa Clara	AR
+11095192	Shanyang Town	CN
+268059	Stanthorpe	AU
+7418547	Sanjia	CN
+18419392	Santa María del Oro	MX		דורנגו
+1754098	Sargatskoye	RU
+3483774	Sikolo	CI
+10944870	Sungandian Town	CN
+4527391	Shuiding	CN
+20261020	Santa María del Río	MX
+2310677	San Pedro Puxtla	SV
+4440128	Starovelichkovskaya	RU
+13884359	Shidong, Gaolan County	CN
+13025387	Sattahip	TH
+1049706	דרום בריזביין	AU	South Brisbane
+13025411	Saen Suk	TH
+2440843	Sætre	NO
+11072583	Siyang Town	CN
+97291193	Samtah	SA
+652511	Swanwick	GB
+10867461	Shangxinzhuang	CN
+20297692	Santa María Coronango	MX
+11139956	Shazhou Town	CN
+2316430	Scarcliffe	GB
+17070291	Sagarpara	IN
+4523612	Shibchar	BD
+20231884	San Salvador el Seco	MX
+2381488	Südstadt-Bult	DE
+17155186	Sila	TH
+4520960	Shatrovo	RU
+4408949	Sasykoli	RU
+20390084	Sidi Lamine	MA
+7561656	Songyuan	CN
+3968353	Staraya Vichuga	RU
+6664229	Singhanakhon	TH
+2370099	Suvorovskaya	RU
+3472132	Sandégué	CI
+3396741	סקיואן	GB	Skewen
+1025080	סויסטרברג	NL	Soesterberg
+61290036	San Pedro Mártir	MX		קרטרו
+4370822	Sis	IR
+7489455	שארד אנד	GB	Shard End
+2796929	St Osyth	GB
+11099605	Sucheng Town	CN
+6118758	San Francisco Chimalpa	MX
+1400477	Shudayag	RU
+11139797	Shadui	CN
+14058070	Shengli	CN
+28795024	Sanhe	CN		גוויג'ואו
+7508687	Sidi Boulkhalf	MA
+4519638	Shalakusha	RU
+10865293	Sanjiao	CN		שאנשי
+3483494	Sifié	CI
+7567961	South Middleton Township	US
+14092639	Shimen, Tongxiang	CN
+7640600	Sunninghill	GB
+10916089	Shide Town	CN
+10889382	Senglou Town	CN
+6119647	San Rafael	MX		מקסיקו
+13935875	Shouyang Town	CN
+14395345	Shejiang Town	CN
+11139636	Shatu Town, Jinsha	CN
+11129697	Shuicun Town	CN
+2244305	Seaton	GB		הממלכה המאוחדת
+131412536	Socabaya	PE
+653411	Satama-Sokoro	CI
+7508765	Sidi M'Hamed Ben Lahcen	MA
+7568981	South Yardley	GB
+7426953	Satyavedu	IN
+4440203	Staroderevyankovskaya	RU
+2466621	Santo Tomás de los Plátanos	MX
+11129645	Shuikou	CN		גואנגדונג
+7566929	South Croydon	GB
+3968751	Stavrovo	RU
+6118586	San Cristóbal Huichochitlán	MX
+20389573	Sidi El Ghandour	MA
+2733640	Sonatikiri	IN
+11182904	Sukagalih	ID
+3481424	Shannon	CA
+13926793	Suji Town	CN		חביי
+4859980	Shelburne	CA
+3502135	Šumbark	CZ
+3300331	San Andrés Timilpan	MX
+131400060	San Miguel	PE
+7598635	Standish	GB
+7568345	South Rock Island Township	US
+9044411	Sedalia Township	US
+10867235	Shanghua	CN
+3437503	סנט מריס	AU	St Marys
+1188944	Săbăoani	RO
+2387813	Stăuceni	MD
+4512135	Sloboda	UA
+10866176	Sandong	CN
+24009589	Santa Eulària des Riu	ES
+3948919	סנטה אנה	CR	Santa Ana
+7403778	Saldarriaga	MX
+6120286	Santa Catarina Ayotzingo	MX
+12226707	Sāmi‘	YE
+3044227	Studeničani	MK
+4425349	Smyshlyayevka	RU
+11138704	Shendang Town	CN
+107173751	Segovia City	ES
+3955013	Semibratovo	RU
+7660041	Sydney Mines	CA
+14379550	Shijiao Town	CN		גואנגדונג
+3896835	Samarskoye, Rostov Oblast	RU
+12217651	Sidi Hammadi	MA
+7580626	Spring Lake Township	US
+3344065	Saposoa	PE
+2233285	Shanhur	EG
+7623516	Stretton	GB
+20295457	San Sebastián Zinacatepec	MX
+7508634	Sidi Ahmed Ou Amar	MA
+13025392	Sadao	TH
+6802800	Souk Tolba	MA
+2043155	Štrpce Municipality
+10865966	Sanchuan Town	CN
+11139509	Shajing Town	CN
+10929508	Shuangfeng Town, Panzhou	CN
+3976501	סאביאקו	AU	Subiaco
+7398982	Sagamore Hills Township	US
+3418268	Sripurjabdi	NP
+61245388	San Jerónimo Chicahualco	MX
+2536762	Sands End	GB
+4196589	Stanitsa Ivanovskaya	RU
+20287258	San Antonio Acahualco	MX
+14411929	Shima Town	CN		גואנגדונג
+3947358	San Ignacio	SV
+10932068	Shaptul	CN
+3867205	Shaxi Town	CN		יונאן
+2607258	Sudjan	IR
+20147160	San Miguel Octopan	MX
+2228986	Scarborough	AU		אוסטרליה המערבית
+122390305	Santo Tomas	PH
+11175510	Sindang Jaya	ID
+7418965	Sansalé	GN
+7570778	Southfield Township	US
+7491598	Shawswick Township	US
+3965581	South Perth	AU
+20232066	Santa Maria Zacatepec	MX		פואבלה
+4439526	Stantsionno-Oyashinsky	RU
+710042	Sinpi Township	TW
+3493502	Spinaceto	IT
+31854195	Shishan	CN
+7399038	Sagara	TZ
+10924562	Sishilipu	CN
+6118899	San Isidro	ES
+4428233	Solombalsky Territorial Okrug	RU
+7508752	Sidi Laaroussi	MA
+7611488	Sterling Township	US
+2733099	Sobhaganj	IN
+7659610	Sycamore Township	US		אילינוי
+1072767	שאמונג	US	Shamong Township
+10866312	Sanjiang	CN		גואנגדונג
+13752262	Shimenzhai	CN
+879822	Stadtmitte	DE
+20240094	San Francisco Tlalcilalcalpan	MX
+11143850	Sishui Town, Gaozhou	CN
+10867118	Sanlei Town	CN
+20262935	Santa María Xonacatepec	MX
+7489747	Sharipov	TJ
+20248726	San Sebastián del Sur	MX
+3483176	Sidi Ali Bourakba	MA
+19681477	Srednebelaya	RU
+9073296	San Agustín Tlaxiaca	MX
+11129769	Shuitou Town, Xiaxian	CN
+23992326	San Fernando de Henares	ES
+4522808	Shemysheyka	RU
+3945542	Salisbury	AU		אוסטרליה הדרומית
+2364502	Sosnovo	RU
+11075517	Suocheng Town, Raoping	CN
+97663654	סיריוס	RU	Sirius
+10867409	Shangpa Town	CN
+13828523	Suicheng Town	CN		חביי
+782888	Sillenbuch	DE
+6120379	Santa Cruz de las Flores	MX
+14417902	Shihuipu	CN
+7611149	Stepps	GB
+4442122	Stepnoye Ozero	RU
+7401542	Saint Joseph	TT
+747383	Séileu	CI
+13953374	Shimenqiao Town	CN
+146360	Stonebridge	GB
+11186629	Sukawarna	ID
+2544004	Semetey	KG
+10866317	Sanjiang	CN		גוויג'ואו
+7513511	Sijiazhuang Town	CN
+21745886	Sakhipur	BD
+13774450	Shengying Town	CN
+61275136	San Jacinto Amilpas	MX
+4440052	Staroaleyskoye	RU
+20292249	San Juan de las Huertas	MX
+4668620	Sarıxanlı	AZ
+325054	Sâncraiu de Mureș	RO
+7502529	Shotley Bridge	GB
+4440406	Starokozache	UA
+2190456	Stawell	AU
+4444121	Stroitel	RU		מחוז טמבוב
+2391280	Shamda	CN
+10367644	Sange	CD
+2777749	סאמר היל	AU	Summer Hill
+49290226	Silves	PT
+11140232	Shahecheng Town	CN
+10911818	Shuanghua, Wuhua County	CN
+14248109	Sujiayuan Town	CN
+2511164	Selty	RU
+20389839	Sidi Abderrazak	MA
+14094405	Shanshan	CN
+11046520	Shanpen Town	CN
+7508655	Sidi Ameur Al Hadi	MA
+7508743	Sidi Ishaq	MA
+7413490	San Buenaventura	MX		מקסיקו
+7417506	Sandy Township	US
+22932867	Sidi El Makhfi	MA
+20232101	Santiago Miahuatlán	MX
+10866494	Sanjiaji Town	CN
+6126924	Shaw Heights	US
+2080813	Siepraw	PL
+11078523	Salaxi Town	CN
+7403730	Salaverry	PE
+10911775	Shuangjing Town	CN
+61296205	San Jacinto	MX
+3480691	Settecamini	IT
+11140244	Shahezi Town	CN
+14164177	Shihezi Town	CN
+10867031	Sanli Town, Lantian	CN
+3811195	Shortandy	KZ
+7636780	Sultanabad	IN
+61236022	San Pedro Totoltepec	MX
+4428585	Solyanka	RU
+14382260	Shange Town	CN
+14417920	Shigutang	CN
+10956792	Sizhuang Town	CN		שאנשי
+7508659	Sidi Azzouz	MA
+3961069	Simla	IN
+7404821	סליסברי	US	Salisbury Township	פנסילבניה
+20739905	San Isidro Buen Suceso	MX
+20231119	San Francisco Ocotlán	MX
+4516058	צ'ינגירלאו	KZ	Shyngyrlau
+11090531	Shuguang Town, Nayong	CN
+14032424	Sudian Town	CN
+2016855	Southchurch	GB
+4520607	Sharlyk	RU
+17052254	Siroua	MA
+11183012	Sukarasa	ID
+2777835	גבעת שוטרז	GB	Shooter's Hill
+10916506	Sigezhuang Town	CN
+11140264	Shaheqiao Town	CN
+4440457	Starokucherganovka	RU
+4426504	Sovetskoye, Altai Krai	RU
+7419450	Santa Cruz de Rosales	MX
+10927947	Shengfo Town	CN
+3894964	Santa Cruz Zenzontepec	MX
+20240440	Santiago Tilapa	MX
+4429651	Sosnovoborsk	RU		מחוז פנזה
+2657497	Skórzewo, Greater Poland Voivodeship	PL
+4425031	Smolino	RU
+4440508	Staromyshastovskaya	RU
+1026207	Scone	AU
+135700652	Santa Marta, Buenos Aires	AR
+708701	Shanshang District	TW
+3460496	Sabbah	MA
+11143808	Sizhuang Town	CN		חביי
+63940580	Shankara	IN
+10866750	Sanying Town	CN		יונאן
+12217742	Sidi Yahya Bni Zeroual	MA
+14383820	Shiban	CN
+18609543	Südstadt	DE
+4581188	Straume	NO
+7581086	Springfield Township	US		אוהיו
+925454	Saint Marys Township	US
+13755705	Shimen	CN		חביי
+7640772	Sunnybank Hills	AU
+30508	Smirnovo	KZ
+3462423	Saint-Honoré	CA
+713793	Sanwan Township	TW
+10927972	Shengtang Town	CN
+13824227	Shiqiao Town	CN		חביי
+3510555	Séguélon	CI
+4095291	Setabganj Paurashava	BD
+10868242	Shangsuan Town	CN
+14065274	Shentou Town	CN
+3846134	Slezská Ostrava	CZ
+10867205	Shangyuanguan Town	CN
+7532533	סיוואנה	IN	Siwana
+23993226	Salt	ES
+2233493	Sherbakul	RU
+4522900	Shentala	RU
+4145617	Shatura urban settlement	RU
+1015553	Santa Sylvina	AR
+3642609	Saron	ZA
+2797902	Siedlce	PL
+7568722	South Union Township	US
+22014537	São João dos Inhamuns	BR
+16302932	Sayula de Alemán	MX
+11041865	Sucúa	EC
+6119571	San Pedro Tultepec	MX
+2437070	St. Dennis	US
+11099665	Shuguan Town	CN
+3176913	Střešovice	CZ
+10866349	Sanquan Town, Xinjiang	CN
+6119429	San Miguel Totocuitlapilco	MX
+10867521	Shangqiao	CN
+4118554	סאחם אל-ג'ולאן	SY	Saham al-Jawlan
+20247219	Sabancuy	MX
+2564102	Sopište	MK
+23992544	Sant Vicenç dels Horts	ES
+7488384	Shangfang Town	CN
+7488348	Shang'an	CN
+1320941	Sarpi	IN
+7508712	Sidi Dahmane	MA
+14283742	Shalong Town	CN
+4417053	Sergijewsk	RU
+61245386	San Francisco Coaxusco	MX
+6409891	Sardorov Karakhan	TJ
+12216968	Sunbat	EG
+14410887	Shizheng Town	CN
+10867456	Shanghu	CN
+20135969	San Bartolo Cuautlalpan	MX
+7561244	Songcao	CN
+20138322	San Francisco Telixtlahuaca	MX
+1016611	Sant Francesc de Formentera	ES
+3470613	Samango	CI
+7580980	Springfield Lakes	AU
+20288136	San Bartolo del Llano	MX
+5872191	Somoniyon	TJ		ח'תלון
+4418120	Sechenovo	RU
+2475168	Santa Cruz de Mora	VE
+61265710	San José de Gracia	MX		מיצ'ואקאן
+10904715	Shili	CN
+3945376	Salcoatitán	SV
+4407877	Santa Fe de la Laguna	MX
+13190692	San Vicente	EC
+1447731	Smolec	PL
+14131471	Subu Town	CN
+13895410	Shifo	CN
+10904766	Shili Town	CN
+3556823	Santiago	CR
+7592807	סנט קלייר	AU	St Clair
+13982523	Suonan	CN
+7192993	Soit-Sambu	TZ
+10867183	Shangwuzhuang Town	CN
+3949041	Santa Isabel Ishuatán	SV
+7498666	Shirley	GB		אנגליה
+3500298	Strejnicu	RO
+3893536	San José Chiapa	MX
+10867554	Shangjiang Town	CN
+10912349	Shuangjiao Town	CN
+3948939	Santa Catarina Masahuat	SV
+7580824	Springburn	GB
+20231822	San Miguel Xoxtla	MX
+28809844	Shennong	CN		שאאנשי
+13874468	Shifo Town	CN
+3276744	Sovetskaya, Krasnodar Krai	RU
+12217604	Sidi El Aidi	MA
+9072438	Sabana de Parra	VE
+1838932	Springfield	AU
+2677272	Stryszawa	PL
+1015239	San Cosme	AR
+355580	S'Arenal	ES
+3934863	Staroye Shaygovo	RU
+7593365	St Helier	GB
+11072654	Sihe	CN
+985416	Santo Domingo de Guzmán	SV
+25425537	Socoltenango	MX
+4720052	Sabirabad	AZ		Jalilabad District
+20240290	San Pedro Tlaltizapan	MX
+23682533	Santo Tomás	CO
+13822155	Shenxing Town	CN
+7634797	Sugar Creek Township	US		אינדיאנה
+4407944	Santiago Cuautlalpan	MX		מקסיקו
+12217738	Sidi Ouassay	MA
+10925085	Sigeng Town	CN
+730565	Streetly	GB
+10912252	Shuangquan Town, Dali	CN
+3957924	Serpentara	IT
+2412329	סקריסטון	GB	Sacriston
+7589289	St. Joseph Charter Township	US
+20145858	San Marcos	MX		אידלגו
+16432023	Shubarsu	KZ
+13190763	Shushufindi	EC
+4439606	Staraya	RU
+13866320	Shuhe Town	CN
+60805256	Sitalkuchi	IN
+13722890	Sântandrei	RO
+5919464	Scioto Township	US		אוהיו
+10868230	Shangying Town	CN		גואנגדונג
+7515980	Silver Creek Township	US
+7461523	Shahedian	CN
+4845420	Sarman	RU
+12217681	Sidi Abdelkrim	MA
+10911905	Shuangta Town, Jize	CN
+20265289	Santa Bárbara	MX		וראקרוס
+13640153	Shalinskoe	RU
+11079292	Sanshuitou Town	CN
+15277627	Sidi Ali Belkassem	MA
+5842693	Spring Garden Township	US
+31851037	Shanhe	CN		שאנשי
+16719194	Shalushka	RU
+7646816	Surrey Hills	AU
+20262795	San Matías Tlalancaleca	MX
+12217704	Sidi Aayad	MA
+7404823	Salisbury Township	US		פנסילבניה
+4423175	Slantsevskoye urban settlement	RU
+10867259	Shangsi Town	CN
+4025736	Shumsky	RU
+16898142	Săcele	RO
+11113081	Sanju Town	CN
+21573857	San Martín Cuautlalpan	MX
+12217603	Sidi El Abed	MA
+5393765	Santa Rita Tlahuapan	MX
+1931334	Salem Township	US		מישיגן
+4409985	Svarychiv	UA
+7617942	סטוקברידג'	GB	Stockbridge
+11113194	Sang Town	CN
+11059824	Shisu Town	CN
+925714	Saybrook Township	US
+3915278	Sidi Bousber	MA
+10912416	Shuangshipu Town	CN
+20133184	San Andrés Calpan	MX
+386806	Stapenhill	GB
+6407394	Shirud	IR
+20148765	San Pedro de los Baños	MX
+13733428	Shijiuwo Town	CN
+7641592	Sunshine West	AU
+14158221	Supu Town	CN
+10866031	Sansi Town	CN
+10924750	Situn Town	CN
+6859261	Sanmenpo Town	CN
+11113078	Sangshuping Town	CN
+7493450	Sheldon	GB
+937097	San Andrés Mixquic	MX
+7498554	שיירמור	GB	Shiremoor
+10868232	Shangguan Town	CN		גואנגדונג
+23979215	Santa Pola	ES
+20231059	San Buenaventura Nealtican	MX
+7593405	סנט אייבס	AU	St Ives
+7418904	Sanpai	CN
+628903	Snada	MA
+14416393	Shiwang Town	CN
+14126528	Saghan Township	CN
+12217610	Sidi El Mekki	MA
+7545483	סמית'פילד	AU	Smithfield
+11129660	Shuikou Town	CN
+60793877	Sukani	IN
+5817708	Santa María Jalapa del Marqués	MX
+6120540	Santa María Atarasquillo	MX
+13804139	Sujiaying Town	CN
+1896756	Springfield Township	US		אוהיו
+4025706	Shestakovo	RU
+13825300	Shiting Town	CN
+3483237	Sidi Harazem	MA
+7504774	Shuitou, Jiaokou County	CN
+61286017	Salinas Victoria	MX
+126540879	סיטג'ס	ES	Sitges
+10931844	Shah	CN
+20236526	San Pedro Apatlaco	MX
+4447095	Sukhobezvodnoye	RU
+14149722	Shixi Town	CN
+11037662	Sankhavaram	IN
+311862	Shalateen	EG
+7415378	San Vicente Tancuayalab	MX
+9044751	Spencer Creek Township	US
+11140386	Shawa Town	CN
+25454408	Sidi Moussa Ben Ali	MA
+3428573	Sundarbazar	NP
+13988649	Shenpo Town	CN
+7567979	South Morang	AU
+61260452	Santa Rosa	MX		נואבו לאון
+3966132	Spearwood	AU
+9338662	Smith's Wood	GB
+14151178	Suiyang Town	CN
+13971246	Suqiao Town	CN
+3472028	סנדרינגהאם	AU	Sandringham
+10866442	Santan Town	CN
+10923216	Shangzhen	CN
+14261050	Shunzhou Town	CN
+3489009	Sokala-Sobara	CI
+7496752	Shiloh Valley Township	US
+10947707	Songcun Town	CN		שאנשי
+4405501	Sekseuildi	KZ
+2386484	Sarina	AU
+20288201	San Bartolomé Tlaltelulco	MX
+10911880	Shuangcheng Town	CN		גאנסו
+11139826	Shatang	CN
+10867265	Shangtuancheng Town	CN
+640131	Springvale South	AU
+4357893	Sitio de Calahonda	ES
+7653124	Swallownest	GB
+4445077	Subkhankulovo	RU
+3470659	Samatiguila	CI
+3481302	Shambu city	ET
+1092812	Sângeorgiu de Mureș	RO
+7547597	Sneinton	GB
+13796015	Shankou Town	CN
+3398386	Southbourne	GB		מערב סאסקס
+11175419	Situsaeur	ID
+23979400	Sueca	ES
+11044475	Shandan Town	CN
+11139638	Shagetuo	CN
+1896529	South Heidelberg Township	US
+14149066	Shangji Town	CN
+7619236	Stonehouse	GB		סקוטלנד
+20283806	Santiago Juxtlahuaca	MX
+13706300	Shitang Town	CN		שאאנשי
+14167520	Shaojiaqiao Town	CN
+122391556	San Francisco	PH
+14140017	Sarbulaq	CN		שינג'יאנג
+3917859	Sienica	BY
+61241569	San Ignacio Cerro Gordo	MX
+2034312	South West Rocks	AU
+6120532	Santa María Acuitlapilco	MX
+13691618	Shigu Town	CN		שאאנשי
+4675511	Sunnybank	AU
+7593879	St Julians	GB
+20144920	San Lorenzo Cacaotepec	MX
+28779394	Sateng Nok	TH
+7417154	Sandy Bay	AU
+11139938	Shalingzi	CN
+665346	Shenfield	GB
+10866350	Sanquan Town, Fenyang	CN
+11153399	Shenxi Town	CN
+7567805	South Lebanon Township	US
+17019247	Sidi Ahmed Cherif	MA
+2694932	Shenstone	GB
+11130143	Shuiquan Town	CN
+5680232	סבן הילס	AU	Seven Hills
+7414937	San Miguel	EC
+9395918	Śródmieście	PL		לובלין
+7448318	Selfat	MA
+13719227	Shaliuhe Town	CN		חביי
+2670553	Salleri, Solukhumbu	NP
+49289225	Santiago do Cacém	PT
+3420652	Sabbavaram	IN
+7567861	South Londonderry Township	US
+14248305	Shuimo Town	CN
+4440753	Staroyuryevo	RU
+13060084	Surul	IN
+7508605	Sidi Abdallah Al Khayat	MA
+61291492	San José de los Olvera	MX
+7559915	Somerset Township	US
+7490485	Sharston	GB
+13737968	Shimen Town	CN		חביי
+4412457	Severo-Zadonsk	RU
+10911955	Shuangshan Town	CN
+20132593	San Agustín de las Juntas	MX
+14028431	Suohuang Town	CN
+7569165	Southampton Township	US		פנסילבניה
+7653435	Swan Creek Township	US
+10867369	Shangshe Yanzhuang Town	CN
+7622017	Strathalbyn	AU
+38249810	Salar	IN
+20295943	Santa Ana Maya	MX
+20293572	San Mateo Tlaixpan	MX
+7592453	St Ann's	GB
+7530708	Sirwar	IN
+3494248	ספרינגווד	AU	Springwood
+10865690	Santang Town, Zhijin	CN
+10956718	Siqian	CN
+7618427	סטרוק	GB	Stoke
+3976133	סטראוד גרין	GB	Stroud Green
+7508696	Sidi Boutmim	MA
+10956790	Sizhuang Town	CN		חביי
+10901496	Shaomi Town	CN
+20143598	San Juan Cosalá	MX
+11140016	Shaba Town	CN
+11112905	Sangyuan Town	CN
+7414308	San Ignacio Río Muerto	MX
+285377	Shakhan	KZ
+20133170	San Andrés Azumiatla	MX
+28790101	Sanan Rak	TH
+7508724	Sidi Ghanem, Chichaoua Province	MA
+10901495	Shaowo Town	CN
+24014331	San Juan de Aznalfarache	ES
+4791111	Sığırlı	AZ
+7560731	Sonada	IN
+23992324	Sant Feliu de Guíxols	ES
+2506794	Stompwijk	NL
+20136967	San Diego de Alejandría	MX
+20289604	San Gabriel	MX
+13752552	Shitou Town	CN
+4415981	Semyonovsky Municipal Okrug	RU
+4408427	Saratovskaya	RU
+5005835	Swaythling	GB
+7569217	Southbourne	GB		הממלכה המאוחדת
+9044893	St. Peters Township	US
+4412337	Severny Territorial Okrug	RU
+20284304	San Marcos Jilotzingo	MX
+7634516	Suffield Township	US
+7536484	Skoura M'Daz	MA
+7418646	Sankaraguptham	IN
+11143847	Sishui Town	CN
+920433	Saratoga	US
+24265917	Salitre	EC
+20148495	San Pedro Cholula	MX
+10912032	Shuangjie Town	CN
+12183037	Steha	MA
+10689281	Søgne	NO
+122393075	San Antonio	PH
+13728950	Sufang Town	CN		שאאנשי
+3429989	Santhamaguluru	IN
+3317765	San Lorenzo	PE
+61245826	Santo Tomás Chiconautla	MX
+61989334	Shyampur	IN		מערב בנגל
+2087536	Sekong	LA
+13737558	Sujiawa Town	CN
+10928051	Shengshui Town	CN
+20389557	Sidi El Hattab	MA
+5620819	Santa Fe	PA
+20235346	San Pablo Huixtepec	MX
+10956797	Sigou Town	CN
+12454170	Sirivella	IN
+20240749	Santa María Zolotepec	MX
+3080673	Stanwell	GB
+11112897	Sangyuan, Huailai County	CN
+9074708	Sarriguren	ES
+20293733	San Miguel Contla	MX
+3471565	San Mateo	VE		אנסואטגי
+5861701	Sugarcreek Township	US
+7565353	South Abington Township	US
+7594007	St Leonards	GB
+7586398	Srikhanda	IN
+12226755	Sha‘b Yāfi‘	YE
+13744958	Shihe Town	CN
+1373697	Stammheim	DE
+510556	San Rafael	MX		וראקרוס
+3504032	Supe Puerto	PE
+11140447	Shawan	CN
+20264592	Santa Catarina Ayometla	MX
+20389853	Sidi Abdallah	MA
+20243968	San Miguel Vindho	MX
+11036553	Shaopu	CN
+3316189	Sunnyside	US
+13025400	Sikhio	TH
+3344209	Sandia	PE
+7593906	סנט קילדה איסט	AU	St Kilda East
+13894341	Shetang Town	CN
+12226748	Sharqi Himyar	YE
+137635954	San Luis Mextepec	MX
+20389789	Sidi Daoud	MA
+61236088	San Andrés Cuexcontitlán	MX
+6119134	San Juan de Abajo	MX
+3962555	Skoropuskovsky	RU
+7442829	Sebt Saiss	MA
+7580164	Spout Springs	US
+12217613	Sidi M'Hamed Akhdim	MA
+10904723	Shiliyuan Town	CN
+11140341	Shahe Town,  Xixiang County	CN
+7558350	Sollentuna Köping	SE
+4446440	Surakhany	AZ
+10925299	Siying Town	CN
+11139642	Shageta Town	CN
+10912007	Shuanglang Town	CN
+925365	St. Clair Township	US		אוהיו
+11140644	Shatian	CN		גואנגדונג
+61249975	Santa María Huexoculco	MX
+11129768	Shuitou	CN
+7570435	Southern River	AU
+7522524	Sinfin	GB
+14062277	Shennong	CN		שאנשי
+7619642	Stookey Township	US
+10865777	Snahuanmiao Town	CN
+932980	St. Clair Township	US		אוהיו
+20144922	San Lorenzo Chiautzingo	MX
+7659769	Sydenham	AU
+13969262	Shiqiao	CN
+7432662	Schoolcraft Township	US
+7633158	Sucre	EC
+18491944	Santa Lucia	IT
+2171289	Sandusky South	US
+11153545	Shenzhen Town	CN
+20217922	San Juanito de Escobedo	MX
+10865862	Santunying Town	CN
+13925203	Suzhou Town	CN
+2322523	Sentpeter	AT
+6119384	San Mateo Xóloc	MX
+6126568	Seyé	MX
+10925144	Sihe Town	CN
+7420434	Santilya	TZ
+4407379	San Juanito	MX
+11131837	Sidi Borja	MA
+3963091	Snegiri	RU
+7522226	Sindhnur	IN
+1616694	South Bank	GB
+7488376	Shangbei	CN
+3504675	Santa Clara del Mar	AR
+10904717	Shiliting Town	CN		חביי
+20146611	San Mateo Tezoquipan Miraflores	MX
+12226716	زينيتية	YE	Safl Jahrān
+11140359	Shaheyi Town	CN
+10912263	Shuangliu Town, Kaiyang	CN
+61250055	San Marcos Huixtoco	MX
+20231621	San Hipólito Xochiltenango	MX
+1014935	Săcălaz	RO
+7490248	Sharon Township	US		אוהיו
+11078536	Sayingpan Town	CN
+13904615	Suwu Town	CN
+10904648	Shiyuetian Town	CN
+9345914	Stogi	PL
+12215323	Sebt Loudaya	MA
+12217722	Sidi Mohammed Ben Rahal	MA
+20231753	San Marcos Tlacoyalco	MX
+4410531	Svetogorskoye urban settlement	RU
+61253261	Santa Rosa Treinta	MX
+219089	Soleuvre	LU
+20232798	San Miguel Xaltepec	MX
+1013447	Sawankhalok	TH
+4427849	Solnechny
+13719077	Shigezhuang Town	CN		חביי
+3478522	Sendafa	ET
+24015200	Salou	ES
+12217590	Sidi Ahmed Ou Moussa	MA
+9347793	Suchanino	PL
+72025	Sefhare	BW
+7418204	Sanhe	CN		גואנגדונג
+11130415	Shuixiu Town	CN
+11110278	Shizi Town	CN		יונאן
+7433112	Schuylkill Township	US
+1706296	Ștefăneștii de Jos	RO
+31852880	Sanqiao, Daozhen County	CN
+14040771	Shizhe Town	CN
+137592170	Sauces	MX
+11140650	Shatian	CN		גואנגדונג
+20232427	San Juan Tepulco	MX
+61288117	San Salvador Huixcolotla	MX
+4408138	Sapronovo	RU
+3483246	Sidi Lahsen	MA
+1009690	סטבק	NO	Stabekk
+26761871	Simón Bolívar	EC
+14261205	Shilongba Town	CN
+3417529	Siddhara	NP
+108899084	Steiner Ranch	US
+10905032	Sapu Town	CN
+20137366	San Felipe del Progreso	MX
+7442721	Sebastopol	AU
+7650196	Sutton	GB
+2665473	Straszyn	PL
+17629383	San Lorenzo Tlacotepec	MX
+1007275	San Juan de Payara	VE
+3464340	Sainte-Marguerite	FR
+265678	Shepway	GB
+975185	Sourigues	AR
+12831054	Sadovoye	KG
+10912612	Shuanglong Town, Weining	CN
+20390160	Sidi Moussa	MA
+10925403	Simen Town	CN
+7414369	San Jerónimo Acazulco	MX
+27768065	Salto de Agua	MX
+949614	Sadova	RO
+10865924	Sancha Town	CN		גוויג'ואו
+11703712	Segur de Calafell	ES
+3880178	Sinamaica	VE
+7565319	SouthPark	US
+23992278	Sant Andreu de la Barca	ES
+14171060	Shitun Town	CN
+23759434	Seitovka	RU
+60793875	Sannyasikata	IN
+13723348	Sucun Town	CN
+10944715	Sunjiazhuang Town	CN
+10866135	Sanlang Town	CN
+1246545	San Giuseppe	IT
+6272440	סנט לנרדס	AU	St Leonards
+7567431	South Hanover Township	US
+3070692	San Luis de la Loma	MX
+15279385	Sânpetru	RO
+13711105	Sufang Town	CN		שאאנשי
+11129679	Shuikou Town, Liping	CN
+10866019	Sanzhang Town	CN
+1895167	Springfield Township	US		פנסילבניה
+12189204	Sheikh Ziyad	EG
+25605827	Sharora Jamoat	TJ
+19799993	Shobnall	GB
+7559958	Somerville	AU
+7495293	Shermahammadpuram	IN
+7508695	Sidi Boutayeb	MA
+11113051	Sangmu Town	CN
+10868218	Shangxiao	CN
+10867401	Shangchuan Town	CN
+10916016	Shihui Town	CN
+10877220	San Pedro Buenavista	MX
+2378275	Strensall	GB
+137566103	San Mateo Oxtotitlán	MX
+7508692	Sidi Boushab	MA
+641928	Spring Valley Township	US
+14395145	Shikeng Town	CN
+7568093	South Ottawa Township	US
+3947669	San Matías	SV
+7508627	Sidi Abdelmoumen	MA
+11140118	Shaqiao Town	CN
+4407970	Sanchez Magallanes	MX
+11143874	Sidu	CN
+12051556	Severní Předměstí	CZ
+3418745	Sisotiya	NP
+10912230	Shuanghe Town	CN		שאאנשי
+10916044	Shiguan Town	CN
+20235768	Santiago Suchilquitongo	MX
+7567502	South Hornchurch	GB
+2605741	Săvinești	RO
+12217585	Sidi Ahmed El Khadir	MA
+11104634	Songgui Town	CN		יונאן
+10866575	Sanguan	CN
+1605267	St. Martin	AT
+13690174	Shizhu Town	CN
+3421999	Siudi	NP
+7581273	Springwood	AU
+7458067	Seville Grove	AU
+11130120	Shuiquangou Town	CN
+7415085	San Patricio	MX
+10912051	Shuangwang Town	CN
+20297995	Santa Martha	MX
+11140058	Shawen	CN
+7632532	Success	AU
+16155952	Starobachaty	RU
+7568554	South Strabane Township	US
+11104301	Songkan Town	CN
+20235381	San Pedro Tapanatepec	MX
+20240404	Santa María Tonanitla	MX
+13870949	Shimen Town	CN		שאאנשי
+7413471	San Bernardo del Tuyú	AR
+10904450	Shiwuji Town	CN
+61236025	San Felipe Tlalmimilolpan	MX
+20234709	San Clemente de Lima	MX
+49289399	Seia	PT
+7508660	Sidi Badhaj	MA
+14081037	Shikong Town	CN
+23992501	Santa Perpètua de Mogoda	ES
+11140392	Shapu Town	CN
+28164141	Sabang	IN
+4447926	Sylva	RU
+3427868	Santerjhora	NP
+20144243	San Juan Xiutetelco	MX
+4429626	Sosnovka, Cheboksary, Chuvash Republic	RU
+55633496	Sonatikri	IN		מערב בנגל
+10911977	Shuangfengsi Town	CN
+20148830	San Pedro Piedra Gorda	MX
+7540910	Slippery Rock Township	US
+6119173	San Juan Tezompa	MX
+14149138	Shiban Town	CN		גוויג'ואו
+61274066	San Blas Atempa	MX
+11140710	Shaying Town	CN
+12188727	Sgamna	MA
+2710208	Salliqueló	AR
+9044587	Sioux Township	US
+10911887	Shuangpu Town	CN
+7495481	Sherwood	GB
+1862563	סילברדייל	GB	Silverdale
+7580699	Spring Township	US
+3473846	Satama-Sokoura	CI
+4522802	Shemordan	RU
+4437994	Spokoynaya	RU
+20144188	San Juan Tilapa	MX
+7573847	Sparta Township	US
+10883684	Shizi Town	CN		גאנסו
+13870843	Shipo Town	CN
+7599406	Stanley	GB
+7598866	סטנהופ גארדנס	AU	Stanhope Gardens
+110103410	Sídliště Moravské Předměstí	CZ
+20389964	Sidi Ali Labrahla	MA
+3420857	Seethanagaram	IN
+10923178	Shanglin	CN
+16694721	Sarmakovo	RU
+122313	Shortlands	GB
+132861865	Sala Klang	TH
+7432005	סקופילדס	AU	Schofields
+7536479	Skoura Lhadra	MA
+3469639	Salario	IT
+14157198	Shengji	CN
+11104823	Songyan Town, Yuqing	CN
+7403059	Sakot	NP
+14124191	Sairam Town	CN
+11220738	Sidi Ouaaziz	MA
+2176855	Santa Rosa de Calchines	AR
+5675118	Soldier Township	US
+4427604	Soldato-Aleksandrovskoye	RU
+6272546	סאנס סוצ'י	AU	Sans Souci
+20134420	San Antonio del Coyote	MX
+5568559	גלנהייבן	AU	Sydney, New South Wales, Australia
+61247990	Santiago Yancuitlalpan	MX
+7645366	Surampalle	IN
+7430256	Scarborough	AU		קווינסלנד
+16339099	Shamirpet	IN
+6118793	San Francisco de Mostazal	CL
+20145194	San Lucas el Grande	MX
+14275832	Shiyang Town	CN
+14620485	Sychëvka	RU
+120824862	Santo Niño	PH		אזור מנילה רבתי
+5662178	Santiago Alseseca	MX
+10867082	Sanzha Town	CN
+3973796	Stolbovaya	RU
+5577903	Salem Township	US		אילינוי
+61287799	San Andrés Ahuashuatepec	MX
+5185886	Sirur	IN
+10868322	Shangling Town	CN
+4416251	Sennoy Municipal Okrug	RU
+7417788	Sangam	IN
+10924600	Siheyong Town	CN
+12702282	Sagiz	KZ
+978419	San Juan Cerano	MX
+20389699	Sidi Boulaalam	MA
+20144008	San Juan Huactzinco	MX
+1802491	St Lucia	AU
+6118775	San Francisco Zacacalco	MX
+11129763	Shuidun	CN
+1530101	St. Leonhard	AT
+10867178	Shangyi	CN
+7427803	Savalagi	IN
+4408307	Sarala	RU
+13902707	Shizigou Town	CN
+7444011	Secret Harbour	AU
+12217598	Sidi Dahbi	MA
+61246395	San José las Palmas	MX
+12217180	Sawada	EG
+10867289	Shangping Town	CN		גואנגדונג
+11999350	San Nicolás de los Ranchos	MX
+48734828	Sattari	IN
+3473179	Sapli-Sépingo	CI
+17019364	Sidi Aissa Regragui	MA
+7414503	San José de Gracia	MX		חליסקו
+7530793	Sishilichengzi	CN
+4523674	Shiderty	KZ
+20240342	Santa Cruz Cuauhtenco	MX
+715296	שיריה	RO	Șiria
+2671324	Strépy-Bracquegnies	BE
+4418177	Siah Mansur	IR
+253032	Sandwich Township	US
+7538419	Slacks Creek	AU
+3470633	Samanza	CI
+60795613	Saptibari	IN
+7399963	Saidate	MA
+3482331	Shiraro	ET
+48832921	Sachaca	PE
+7423390	Saratoga Township	US
+20231687	San José Miahuatlán	MX
+7559130	Somala	IN
+3472626	Santa Elena de Arenales	VE
+3765333	Siripuram	IN		אנדרה פרדש
+11117055	Sumdo	CN
+20234736	Santa María del Oro	MX		נאיאריט
+11072630	Simaogang Town	CN
+11072597	Siqu Town	CN
+2177492	Sangrumba	NP
+13768245	Suopu Town	CN
+3482296	Shinshicho	ET
+20232052	Santa María Ixtiyucan	MX
+12217609	Sidi Mokhfi	MA
+12561317	Saudakent	KZ
+12217374	Souk Kdim	MA
+5696144	Scott Township	US		אינדיאנה
+334240	St. Peter's Abbey	CA
+97856650	Sai Ma	TH
+2455526	Sipoteni	MD
+20260829	San Ciro de Acosta	MX
+7641541	Sunshine North	AU
+20283978	Santo Domingo de Guzmán	MX
+2195282	Sowerby	GB
+5555266	Summit Township	US		פנסילבניה
+11139871	Shazipo Town	CN
+7568206	סאות' פנרית'	AU	South Penrith
+10866311	Sanjiang	CN		האינאן
+1771043	Slemmestad	NO
+10868199	Shangqin Town	CN
+3973610	Stirling	AU
+7508698	Sidi Bouzid Arragragui	MA
+14139177	Samyüzi Town	CN
+4439493	Stanovoye	RU
+61246392	San Sebastián Chimalpa	MX
+12226745	Sharqī al Khamīsīn	YE
+7487179	Shalersville Township	US
+10911843	Shuanghe Town	CN		גואנגדונג
+11130446	Shuiqing	CN
+7500230	Sholing	GB
+4439796	Staraya Stanitsa	RU		מחוז קרסנודאר
+3472555	Santa	CI		Bafing Region
+10912173	Shuangchi	CN
+11129719	Shuibatang Town	CN
+10866493	Sanjia Town, Gaoping	CN
+7997862	Salem Township	US		אוהיו
+7413422	San Bernardino	MX
+12217679	Sidi Abdelkhaleq	MA
+985753	Sierra Imataca	VE
+7580379	Spring Arbor Township	US
+7581268	Springwell Village	GB
+7424146	Sarjapura	IN
+13822874	Shijing Town	CN		חביי
+10865909	Sanchahe Town	CN		יונאן
+20134842	San Antonio Mihuacán	MX
+16898028	Sebeș	RO
+7494936	Sheridan Township	US
+14415385	Shuntian Town	CN
+7595549	St Thomas	GB
+7634809	Sugar Creek Township	US		אוהיו
+14395091	Shishan Town	CN		גואנגדונג
+4145589	Selyatino Settlement	RU
+61247667	Santiaguito Tlalcilalcalli	MX
+11434227	Shiba	JP
+3845842	San Pablo Huitzo	MX
+13967361	Shibu Town	CN
+13664422	Sarymoldayev	KZ
+10916015	Shigezhuang Town	CN		חביי
+7494200	Shenango Township	US
+20147827	San Nicolás Tolentino	MX
+11140293	Shaheying Town	CN
+14390855	Shigou Town	CN
+20231890	San Sebastián de Aparicio	MX
+4442111	Stepnoe	RU
+13874944	Sehepu Town	CN
+4424933	Smolenskaya	RU
+2858109	Shkurinskaya	RU
+16342058	Sriramnagar	IN
+2282220	Sint Pancras	NL
+7490239	Sharon Township	US		אוהיו
+20231891	San Sebastián Villanueva	MX
+7641406	Sunshine	AU
+10956887	Shoule Town	CN
+11139575	Shabao Town	CN
+7420834	Sanzawa	TZ
+7414154	San Francisco de Asís	MX
+11145772	Sayu Town	CN		גוויג'ואו
+219614	Sodam	IN
+20140693	San Jeronimito	MX
+2449332	San Miguel Panixtlahuaca	MX
+16867021	Smià	MA
+7593036	St Enoder	GB
+3488930	Sohouo	CI
+1099126	Shuqrah	YE
+765811	Sant Jordi de ses Salines	ES
+7592000	St. Thomas Township	US
+14170623	Shazi Town	CN
+11072555	Silao Town	CN
+13754922	Shibao Town	CN
+10947492	Songjiazhuang Town	CN		חביי
+535006	Sominassé	CI
+20272980	Santiago de la Peña	MX
+61236094	San Diego de los Padres Cuexcontitlán	MX
+7449253	Semguet	MA
+20235838	Santos Reyes Nopala	MX
+7618268	Stockton Township	US
+10916579	Sizhu Town	CN
+14060885	Shaogang	CN
+33499647	Supe	PE
+12058050	Sídliště Lužiny	CZ
+16658177	Stary Cherek	RU
+13025272	Si Satchanalai	TH
+426816	Santa María Magdalena Cahuacán	MX
+1874163	San Pedro de Colalao	AR
+7404268	Salempur	NP
+20248637	San Miguel Cuyutlán	MX
+10819689	Shoal Creek Township	US
+48724387	Shone	ET
+11129866	Shuichuan Town	CN
+20390017	Sidi Aissa	MA
+7567400	South Hackney	GB
+60436034	Sekandara	IN
+20292104	San Juan Bautista Valle Nacional	MX
+11152828	Shenjing Town	CN
+4438687	Srednyaya Elyuzan	RU
+61234079	Santiago Cuautlalpan	MX		מקסיקו
+3471503	San José de Aerocuar	VE
+133458085	sa Vileta	ES
+4410379	Svetlogorsk	RU
+14139604	Shiban Town	CN		גוויג'ואו
+20381232	Sebt Ait Rahou	MA
+10947717	Songgui Town	CN		גואנגדונג
+39050362	Shaktipur	IN
+7564040	Sotuta	MX
+28154041	Samudragarh	IN
+14174571	Shangzhong Town	CN
+11115887	Suoshan Town	CN
+3947406	San José	CR
+20240140	San José Guadalupe Otzacatipan	MX
+7508764	Sidi M'Hamed Chelh	MA
+988500	Salt River Township	US
+7440290	Seacombe	GB
+7545533	Smithfield Township	US
+7571180	Southway	GB
+11656342	Seika and Nishikizu District	JP
+4601403	סטנמור	AU	Stanmore
+20240093	San Francisco Soyaniquilpan	MX
+21193857	Selo Babayurt	RU
+20235026	San Andrés Huayápam	MX
+7508739	Sidi Hsaine	MA
+10865671	Sanbu Town, Minle	CN
+12217597	Sidi Haj M'Hamed	MA
+20277095	San Lorenzo Cuauhtenco	MX
+2362786	Suchsdorf	DE
+20147219	San Miguel Tenochtitlán	MX
+23992519	Sant Just Desvern	ES
+7458201	Seward Township	US
+5681195	Sugar Creek Township	US		אילינוי
+7442000	Seaton	AU
+6120499	Santa María la Alta	MX
+12226764	Shihab al-Asfal	YE
+10865921	Sancha Town	CN		גאנסו
+20210562	Santa Teresa	MX		גואנחואטו
+7508604	Sidi Abdallah El Bouchouari	MA
+14414159	Suqu	CN
+7546150	Smoky Hill Township	US
+31923541	Sagunto	ES
+13025385	Sam Phran	TH
+10866325	Sanjiagou Town	CN
+3656788	Sayda-Guba	RU
+12217645	Sidi H'Saine Ou Ali	MA
+4145598	Sofrino urban settlement	RU
+7650209	Sutton-on-Hull	GB
+137715084	San Antonio	PE
+2523879	Salym	RU
+20389544	Sidi El Jazouli	MA
+10911947	Shuangshanzi	CN
+3471616	San Rafael del Piñal	VE
+7508621	Sidi Ahmed Benaissa	MA
+20240390	Santa María la Asunción	MX
+7594013	St Leonards	AU
+14315947	Shuhong Town	CN
+2222332	Scott Township	US		פנסילבניה
+11130654	Shuiche	CN
+7523345	Singareni	IN
+10912166	Shuangjiang Town, Dongyuan	CN
+20296265	Santa Catarina de Tepehuanes	MX
+12219919	Saddina	MA
+3462787	Saint-Loup	FR
+7560750	Sonakhali	IN
+14582744	Shibi	CN
+6119675	San Román de la Llanilla	ES
+137670591	San Pedro	PE
+13575036	Sultan-Yangi-Yurt	RU
+10866800	Sanyao Town	CN
+7617537	Stirchley	GB
+12217620	Sidi Bettache	MA
+14260261	Shigu Town	CN		יונאן
+7581083	Springfield Township	US		אוהיו
+10865799	Sanjia Town	CN
+7493600	Shelfield	GB
+20297777	Santa María Magdalena Ocotitlán	MX
+11138336	Shensuo	CN
+10884104	Shiwangji Town	CN
+10868148	Shanngwan Town	CN
+10867290	Shangping Town	CN		גואנגדונג
+10865698	Sandun	CN
+10912167	Shuangjiang Town, Ceheng	CN
+10883686	Shichuan	CN		גאנסו
+7418216	Sanhe	CN		שאאנשי
+11424852	Sakanoue	JP
+12074730	Sofades	GR
+672417	Saint-Giniez	FR
+20296661	Santa Cruz del Monte	MX
+4443101	Storozhevaya	RU
+10925004	Sifangwu Town	CN
+13904074	Shihuiyao Town	CN
+14151572	Shilian Township, Meitan	CN
+10867222	Shangguan Town, Guanling	CN
+6271864	סיפורת'	AU	Seaforth
+7404220	Salem Township	US		אוהיו
+61989340	Sirakol	IN
+10912159	Shuangjiang Town, Liping	CN
+51006	Siverskoye urban settlement	RU
+6119293	San Marcos Yachihuacaltepec	MX
+20283705	Santiago Acutzilapan	MX
+20131804	Sain Alto	MX
+20262956	Santo Tomás Chautla	MX
+61276295	Santa María Xadani	MX
+23980294	San Javier	ES
+24012691	San Martín de la Vega	ES
+10912294	Shuangwan Town	CN
+20297753	Santa María Jajalpa	MX
+10944714	Sun Jiaxuan	CN
+23979342	Silla	ES
+6171392	Santa Úrsula Zimatepec	MX
+2333413	Stary Zdrój	PL
+3483165	Sidi Ahmed	MA
+20224785	San José Teacalco	MX
+20389512	Sidi Ahmed Essayeh	MA
+23992302	Sant Celoni	ES
+12188202	Sebt Azzinate	MA
+20145211	San Lucas Ojitlán	MX
+60793837	Shikarpur	IN
+12226726	Sayrān al Gharbī	YE
+14262744	Sinanjiang Town	CN
+11145759	Saheqiao Town	CN
+11129682	Shuitai Town	CN
+4439799	Staraya Stanitsa	RU		מחוז רוסטוב
+11104548	Songlin Town	CN
+28164119	Simlapal	IN
+20024651	San Bartolomé Atlatlahuca	MX
+3428407	Simalapani	NP
+61250046	San Gregorio Cuautzingo	MX
+20389914	Sidi Ali El Korati	MA
+20231949	Santa Clara Ocoyucan	MX
+10925368	Sidaohezi Town	CN
+14041377	Setou Town	CN
+7634805	Sugar Creek Township	US		אינדיאנה
+10868262	Shanggu	CN
+14409084	Shatian, Fengshun County	CN
+7403121	Saktigarh	IN
+7586386	Srikakulam	IN
+12295369	Stylida	GR
+267969	Salem Township	US		אוהיו
+4418134	Sescha	RU
+10956962	Shoushan Town	CN
+7508609	Sidi Abdeljalil	MA
+4415941	Semyonovka	RU
+11033476	Seetharamapuram	IN		אנדרה פרדש
+20203766	Santo Tomás Hueyotlipan	MX
+20137409	San Felipe Teotlalcingo	MX
+12159069	Skhidnyi-2, 3	UA
+10865633	Snazhen Town	CN
+17184232	Sant Cristòfol les Fonts	ES
+4524476	Shirochanka	RU
+7580486	ספרינג פארם	AU	Spring Farm
+10822358	Swan Township	US
+16696596	Stremilovskoye rural settlement	RU
+7493587	Shelf	GB
+20293568	San Mateo Texcalyacac	MX
+7530597	Sirpur	IN
+16898419	סיגישוארה	RO	Sighișoara
+7587593	St. Clair Township	US		מישיגן
+2223185	Santa María de Ipire	VE
+20415523	Sfassif	MA
+7508041	Siddapura, Koppala	IN
+7401398	סנט ג'יימס	TT	Saint James
+5402044	Stoney Creek Township	US
+20240433	Santa María Citendeje	MX
+20283764	Santiago de Cuenda	MX
+13967605	Suhe Town	CN
+11129755	Shuitang Town	CN
+10936973	Sabaideng Town	CN
+13912799	Shunhua Town	CN
+4442825	Stalbişçı	RU
+7597101	Stairfoot	GB
+30030891	ספולטו	IT	Spoleto
+13580786	סאות' וינדזור	AU	South Windsor
+11139748	Shaping Town	CN		גואנגדונג
+10944687	Sunyuan Town	CN
+2838653	San Nicolás	MX
+10867279	Shangba Town	CN
+943310	Sidi Addi	MA
+3949438	Santiago de la Frontera	SV
+5904328	San Ildefonso Hueyotlipan	MX
+20276552	Santa Fe	MX
+4429869	Sotnikovskoye	RU
+12056501	Strakonice I	CZ
+10947579	Songqi Town	CN
+10822089	Sugar Loaf Township	US
+11129459	Shuidong Township	CN
+7593203	St George	GB
+7592731	St Budeaux	GB
+61255459	San Nicolás Galeana	MX
+20390177	Sidi Yahya Ou Saad	MA
+61289484	Santa María Magdalena	MX
+9044929	Ste. Genevieve Township	US
+2566728	Sandyford	IE
+7504924	Shulgareh	AF
+3489047	Sokoro	CI
+7594667	St Marychurch	GB
+6119376	San Mateo Huitzilzingo	MX
+20389883	Sidi Allal Lamsadder	MA
+20224326	San Francisco Atexcatzinco	MX
+14414369	Sidu Town	CN		גואנגדונג
+13866989	Shenhe Town	CN
+10865436	Sanshilipu Town	CN
+7581088	Springfield Township	US		אילינוי
+20144948	San Lorenzo Oyamel	MX
+14220534	Siwa Town	EG
+20297794	Santa María Nativitas	MX
+13967959	Shaoyu Town	CN
+5842709	Summit Township	US		מיזורי
+11130090	Shuigou Town, Qianyang	CN
+20390050	Sidi Ghanem, Rhamna Province	MA
+13978450	Suji Town	CN		גאנסו
+10911897	Shuangtashan Town	CN
+61248122	San Bartolo	MX
+60610834	Subarna Behar	IN
+7404706	Saline Township	US		אילינוי
+3434416	Spydeberg	NO
+7419071	Sant Agustí des Vedrà	ES
+20295435	San Sebastián Tutla	MX
+2456818	Seasalter	GB
+7508681	Sidi Boubker	MA
+4145591	Svetlogorsk human settlement	RU
+7567447	South Hedland	AU
+3423980	Santhabommali	IN
+7404223	Salem Township	US		קנזס
+77285651	Sutiava	NI
+63387819	Stöcken	DE
+61245372	San Gaspar Tlahuelilpan	MX
+11140103	Shaliuhe Town	CN		צ'ינגהאי
+11130336	Shuitian Town	CN		יונאן
+20224795	San Lorenzo Axocomanitla	MX
+32188864	אל-סאג'יר	SA	Sajer
+20294708	San Pedro Itzicán	MX
+7560004	Someswaram	IN
+529808	Stonelick Township	US
+20232453	San Gabriel Tetzoyocan	MX
+26205130	San Pedro de los Incas	PE
+7458282	Sewickley Township	US
+49291021	São Pedro do Sul	PT
+1900664	Shrewsbury Township	US
+4519632	Shalazhi	RU
+10947493	Songjiazhuang Town	CN		חביי
+7639289	Sundarpur Choharwa	NP
+12054598	Skvrňany	CZ
+14123124	Shahe Town	CN		שינג'יאנג
+7508767	Sidi M'Hamed Dalil	MA
+3481013	Seydougou	CI
+3947327	San Giuseppe-Santa Chiara	IT
+10866771	Sanjie Town	CN
+313069	Spikkestad	NO
+7589380	St. Joseph Township	US		אילינוי
+4426319	Sovetskaya	RU		מחוז סטברופול
+12561247	Sastobe	KZ
+9073379	San Cristóbal Nexquipáyac	MX
+12070425	Sylvania	AU
+10956758	Siping Town, Danfeng	CN
+6048511	San Jerónimo Ocotitlán	MX
+9044890	St. Michael Township	US
+6120291	Santa Catarina	MX		מורלוס
+7419626	Santa Isabel Ixtapan	MX
+61245823	Santa Cruz Tecámac	MX
+20232146	Soltepec	MX
+4406438	Samar	KZ
+7496748	Shiloh Township	US
+4887482	Staunton Township	US
+7497422	Shiney Row	GB
+7404830	Salisbury Township	US		אוהיו
+7558828	Solon Township	US
+4438573	Sredniye Achaluki	RU
+11140452	Shawan Town	CN
+10865903	Sanchahe Town	CN		גוויג'ואו
+6118998	San José Ixtapa	MX
+20240027	San Andrés Ocotlán	MX
+14141946	Shidong Town	CN		גוויג'ואו
+21748359	Sang-e Chārak	AF
+7595547	סנט תומאס	GB	St Thomas
+13940688	Shichuan	CN		גאנסו
+7571458	Southwick	GB
+10868279	Shangyao Town	CN
+7625868	Strzyża	PL
+20293774	Santa Isabel Xiloxoxtla	MX
+31540229	סבקו	NI	Sébaco
+7639287	Sundarpur, Sarlahi	NP
+20247053	San Isidro Matancillas	MX
+20264212	San Francisco Ixhuatán	MX
+20293701	San Miguel Balderas	MX
+20128105	Sprotbrough	GB
+7418103	Sangrampur, Janakpur	NP
+5794361	San Matías Cuijingo	MX
+3428595	Simariya	NP
+10911965	Shuangxian	CN
+20235096	San Felipe Usila	MX
+6715055	Sukpak	RU
+20143480	San Juan Bautista Cuicatlán	MX
+16339588	סינגופוראם	IN	Singupuram
+7430546	Scartho	GB
+55632491	Sandelerbil	IN
+10904720	Shiliping Town	CN
+20256252	Santa Rosa	MX		מקסיקו
+4448121	Syrskiy Rudnik	RU
+20240217	San Mateo Atarasquillo	MX
+14485455	Syasstroy rural settlement	RU
+7418891	Sanoor	IN
+7414416	San Joaquín	EC
+7505987	Shyampet	IN
+20273058	Soconusco	MX
+7427017	Sauchie	GB
+7462465	Shailer Park	AU
+541703	סן לורנצו	IT	San Lorenzo
+27194589	Soritor	PE
+6119568	San Pedro Tlanixco	MX
+7636438	Sullivan Township	US
+15271457	Suthep	TH
+11130269	Shuiyuan Town	CN
+8273783	Sfântu Ilie	RO
+12458952	Somireddipalle	IN
+1374922	Sedelnikovo	RU
+4519959	Shamkhal-Termen	RU
+13368674	Střekov	CZ
+945458	Salyan	NP
+18786306	San Miguel Zapotitlán	MX
+7408828	Samari	NP
+4439296	Stalskoye	RU
+10866960	Sandaohe Town	CN
+20024658	San Mateo Ixtacalco	MX
+3430303	Shankarpalli	IN
+49290263	Sines	PT
+20135998	San Bartolo Teontepec	MX
+3461841	Saint-Barnabé	FR
+10865925	Sancha Town	CN		גאנסו
+13917322	Shaozhai Town	CN
+20224818	Sanctórum	MX		טלקסקלה
+2719738	Straja	RO
+61439009	Shashpur	IN
+20244009	Santa Ana Hueytlalpan	MX
+6121284	Santiago y Zaraíche	ES
+3472894	Santiago de la Ribera	ES
+978752	Schreventeich	DE
+11947342	Sant Pere i Sant Pau	ES
+31923752	San Lorenzo de El Escorial	ES
+20231578	San Bernabé Temoxtitla	MX
+3420916	Singyahi Maidan	NP
+10905051	Shengping Town	CN
+12672224	Salininkai	LT
+7429129	Sayausi	EC
+133458082	Sant Agustí	ES
+9074332	Santiago Etla	MX
+6116386	Sa Cabaneta	ES
+60784554	Sabra	IN
+7435336	Scoresby	AU
+7445161	Seddon	AU
+10867292	Shangyang Town	CN
+14585644	Shangen Town	CN
+20288122	San Bartolo Cuitareo	MX
+5864917	Servak	IR
+7442827	Sebt Ennabour	MA
+20243946	San Juan Tepa	MX
+49289417	Serpa	PT
+20224843	Santa Justina Ecatepec	MX
+7581095	Springfield Township	US		פנסילבניה
+11095177	Shanshu Town	CN
+20264734	San Pablo Tecalco	MX
+11130668	Shuibian Town, Yingde	CN
+4426658	Sovkhozny, Leninskiy District	RU
+4426524	Sovetskoye urban settlement	RU
+12217474	Si Hsaien Ben Abderrahmane	MA
+11129593	Shuinan	CN
+16899732	San José Xicohténcatl	MX
+6728320	Sosnovskoye Rural Settlement	RU
+20291447	San José el Vidrio	MX
+20240295	San Pedro Zictepec	MX
+16621782	Świerklany	PL
+20294668	San Pedro el Alto	MX
+7640606	Sunniside	GB
+22030524	Sandy Oaks	US
+14173167	Shidong Town	CN		גוויג'ואו
+10883685	Shichuan Town	CN
+20231619	San Gregorio Atzompa	MX
+20235674	Santa Maria Zacatepec	MX		ואחאקה
+7535882	Skirbeck	GB
+65064279	Shantipur	IN
+2780125	Sabana Seca	US
+10866943	Sandaoba Town	CN
+7397585	Sadasivnagar	IN
+9353047	Sławin	PL
+60436747	Sibnagar Laskarpur	IN
+50033383	San Sebastián	MX
+9087903	San Esteban Tizatlan	MX
+6119427	San Miguel Tocuila	MX
+20240158	San Juan Coajomulco	MX
+20295547	San Simón de la Laguna	MX
+7501791	Short Heath	GB
+10865693	Sanyuan Town	CN
+10922412	Shaochong Town	CN
+26791999	Soibugh	IN
+9073451	San Gabriel Cuauhtla	MX
+10924627	Siba Town	CN
+4520998	Shaturtorf	RU
+7508029	Siddaganga Matha	IN
+1607341	Seeberg	DE
+11112908	Sangyuan	CN
+11139723	Shaping Town	CN		גוויג'ואו
+16900742	Stoneleigh-Rodgers Forge, Maryland	US
+6118459	San Bartolomé Coatepec	MX
+14935287	Skye	AU
+4440465	Staroleushkovskaya	RU
+3889178	San Antonino Castillo Velasco	MX
+56349468	Sagisu	JP
+20288277	San Blas	MX		סינלואה
+16628244	San Andrés Ixtlán	MX
+4416666	Serafimovskoye	RU
+9044281	Saline Township	US		מיזורי
+10925069	Sizu Town	CN
+20287322	San Antonio Buenavista	MX
+39050341	Sarulia	IN
+10865972	Sangong Town	CN
+61288511	Santa Ana Nopalucan	MX
+14117874	Sulongkou Town	CN
+20240430	Santiago Casandeje	MX
+11104930	Songming Town	CN
+7525352	Sion Farm	US
+13873201	Shima Town	CN		שאאנשי
+96975192	Shuijing Village	TW
+20289295	San Francisco Pichátaro	MX
+4427792	Solnechnoye	RU
+7489137	Shanyincun	CN
+509836	Sândominic	RO
+11537699	Sakuragaoka	JP
+13859488	Shennan Town	CN
+14033954	Siting Town	CN
+23985076	Sa Pobla	ES
+10866290	Sanjiangkou	CN
+7566896	סאות' קוג'י	AU	South Coogee
+3425015	Syabun	NP
+20147802	San Martín Caltenco	MX
+7580566	Spring Hill	AU
+15278055	Skircoat Green	GB
+13838962	Shiti Town	CN
+20205580	Sarabia	MX
+4528491	Shcheglovo	RU
+20232048	Santa María Coatepec	MX
+61254267	San Marcos de León	MX
+24017276	Seseña	ES
+12056764	Studánka	CZ
+12188712	Sifa	MA
+7402394	Saints	GB
+20261401	San Juan Calmeca	MX
+142338420	סן חודאס	NI	San Judas
+3483209	Sidi Bouzid	MA
+7398600	Safety Bay	AU
+10867364	Shangzhai Town	CN
+7571101	Southville	GB
+60652683	Saorabere Jalpai	IN
+5867341	Sin	IR
+7494003	Shelton	GB
+7593808	St John's	GB
+24014753	Santa Marta de Tormes	ES
+10912639	Shuanglong Town	CN		שאאנשי
+16460119	San Benito	ES
+61287782	San Juan Totolac	MX
+10865905	Sanchahe Town	CN		יונאן
+20228382	Saloya segunda sección	MX
+20148522	San Pedro Abajo	MX
+24728109	Solonovka, Smolensky District, Altai Krai	RU
+10867451	Shanghu Town	CN
+12238451	Shaami-Yurt	RU
+7567515	South Huntingdon Township	US
+137434859	San Luis Huexotla	MX
+20293974	San Miguel Xometla	MX
+12217687	Sidi Abdallah Ou Belaid	MA
+13710632	Shiqiao Town	CN		שאאנשי
+125236856	Şəfəq	AZ
+10868195	Shangshe Town	CN
+61247187	San Juan Tehuixtitlán	MX
+23993245	Santa Coloma de Farners	ES
+7398603	Safety Beach	AU
+7420155	Santhekasalagere	IN
+10866973	Sandao Town	CN
+4410172	Sverdlovskoye urban settlement	RU
+20146811	San Miguel Ameyalco	MX
+120824860	San Roque	PH		אזור מנילה רבתי
+10865643	Sanpo Town	CN
+601233	South Elkhorn Township	US
+6270771	ספטון	AU	Sefton
+21286335	Sant Joan de Palamós	ES
+7619258	Stoneleigh	GB
+21903105	South Grafton	AU
+49278126	San Agustín	PE
+9044376	Saylor Township	US
+76356866	Sahlkamp	DE
+11104600	Songshu Town	CN		גאנסו
+10866040	Sancai,  Hainan	CN
+9333888	Sarisbury	GB
+10865351	Sanyuan Town, Zhenba	CN
+9044724	South Sugar Creek Township	US
+24011759	Socuéllamos	ES
+10889380	Sengnian Town	CN
+3416933	Seethampeta	IN
+1069832	Șag	RO
+13798065	Shijiawan Town	CN
+13694200	Shisha Town	CN
+3471876	Sandougou-Soba	CI
+20273073	Soteapan	MX
+20261912	Santa Rosalía	MX
+20138333	San Francisco Tepeyecac	MX
+3024248	Samus	RU
+7636254	Sulibhavi	IN
+24014330	Sanlúcar la Mayor	ES
+5949443	SalehShahr	IR
+61288358	San Juan Tuxco	MX
+10912129	Shuangqiao Town, Ziyang	CN
+10866893	Sanjiao Town	CN		גואנגדונג
+7418212	Sanhe	CN		גאנסו
+13747599	Shunning Town	CN
+10867452	Shanghu Town, Emin	CN
+7488721	Shankarapeta Kesavapatnam	IN
+7569250	Southcote	GB
+20240241	San Miguel Hila	MX
+60444767	Sahabazpur	IN
+20148037	San Pablo Ahuatempa	MX
+18378275	Shar Project	IN
+20144026	San Juan Ixcaquixtla	MX
+20293661	San Miguel Almaya	MX
+20626876	Suntarsky Nasleg	RU
+14508718	Singlewell or Ifield	GB
+7508874	Sidley	GB
+16020212	Shilovskoye urban settlement	RU
+10866401	Sandu Town	CN
+60437833	Sarbangapur	IN
+61246683	San Nicolás Guadalupe	MX
+11629963	Seiryō	JP
+7404240	Salem Township	US		פנסילבניה
+7403076	Sakrepatna	IN
+61245938	Santa Ana Tlachihualpa	MX
+11140645	Shatian	CN		גואנגדונג
+7404191	Salem Township	US		מישיגן
+137574948	Santa Cruz Atzcapotzaltongo	MX
+4412602	Severomorsk-3	RU
+3462873	Saint-Marcel	FR
+13950475	Shijiba Town	CN
+7418213	Sanhe	CN		צ'ינגהאי
+10866128	Sangengluo Town	CN
+17522948	San Bernardino Chalchihuapan	MX
+10912126	Shuangqiao Town	CN		חביי
+10865889	Sancha Town	CN		גאנסו
+27882623	Sanhe Village	TW
+20289890	San Ildefonso	MX
+61246015	San Francisco Tepeolulco	MX
+20144241	Santa María Malacatepec	MX
+19836299	Shalushka rural settlement	RU
+10911773	Shuangjing	CN
+20231825	San Miguel Zozutla	MX
+20240492	Santa Cruz	MX
+20288570	San Cristóbal	MX
+686966	Simle	NP
+7525837	Sippy Downs	AU
+12056198	Staré Město	CZ		מחוז משנה ליברץ
+7595373	St Peter's	GB
+2279106	Shinile	ET
+137578131	Santiago Miltepec	MX
+7491272	Shawlands	GB
+10971266	S.Rayavaram	IN
+11104824	Songyan Town, Heshun	CN
+7543622	Smallbridge	GB
+10866957	Sandaogou Town	CN
+7596629	Stafford Heights	AU
+1612675	Sant Carles de Peralta	ES
+41721430	Söflingen	DE
+11361304	Shimo-Arata	JP
+7424992	Sasalatti	IN
+2124825	San Isidro	US
+21053651	סן קרלוס	NI	San Carlos
+97292084	Sarat Ubaida	SA
+10944709	Sunjiaba Town	CN
+7403419	Salagunda	IN
+60624858	Sitakundu	IN
+9044398	Scott Township	US		מיזורי
+7567755	South Lake	AU
+10947497	Songjia Town	CN
+19836849	Surkhakhi rural settlement	RU
+10668111	Simonkylä	FI
+11129863	Shuiyuguan Town	CN
+4426530	Sovetskaya	RU		מחוז קרסנודאר
+2233681	Southgate	GB
+7567383	סאות' גרנוויל	AU	South Granville
+12226743	Sharq Mustabā'	YE
+7543702	Smallthorne	GB
+21053615	סיונה	NI	Siuna
+23704866	South Babelsberg	DE
+23992442	Sant Pere de Ribes	ES
+12226704	Sā'ilat Ma‘sakh	YE
+24012531	Santomera	ES
+61246424	Santa Ana Jilotzingo	MX
+12992234	S. Annavaram	IN
+13011435	Sidhantham	IN
+61243622	San Francisco de la Soledad	MX
+7592428	סנט אנדרוז	AU	St Andrews
+14172768	Shuiwei Town	CN
+96974912	Shuyi Village	TW
+14102612	Shinigha	CN
+11044798	Shankou Town, Qingtian	CN
+13966995	Shixia	CN
+24012692	San Agustín del Guadalix	ES
+3471650	San Vittorino	IT
+11130778	Shuiyang	CN
+55633455	Solgohalia	IN
+4427340	Sokolovo-Kundryuchenskiy	RU
+13841097	Shuanghekou Town, Hanyin	CN
+11130353	Shuitian Town	CN		גוויג'ואו
+13863774	Shimen Town, Langao	CN
+61247360	Santa Catarina	MX		מקסיקו
+7653534	Swan View	AU
+13790102	Shiwan Town	CN
+4521367	Shahrinav	TJ
+61288665	San Gregorio Zacapechpan	MX
+61236019	San Miguel Totoltepec	MX
+15217918	Song Phi Nong	TH
+10912617	Shuanglong Town	CN		גאנסו
+96975594	Sanlu Village	TW
+12226744	Sharq Mustabā' al Aqşá	YE
+31851958	Santai Town, Jimusa'er	CN
+14388309	Shizui	CN
+19836867	Sagopshi rural settlement	RU
+7446494	Seharabazar	IN
+10865917	Sancha Town, Wuzhai	CN
+3463200	Saint-Pierre	FR
+4439802	Staraya Sunzha	RU
+60444631	Serpur	IN		מערב בנגל
+10956858	Si'er Town	CN
+10865305	Sancang	CN
+61287896	San José Tetel	MX
+3462685	Saint-Lambert	FR
+4417608	Serzhen'-Yurt	RU
+61287958	San Benito Xaltocan	MX
+14163327	Sarbulaq	CN		שינג'יאנג
+12226714	Sa'awan	YE
+50030167	San Antonio Tlayacapan	MX
+61277596	Santa María Texcalac	MX
+4519603	Shaksha, Ufa	RU
+96974172	Shuangfeng Village	TW
+61271142	Santa Clara de Valladares	MX
+15278937	Spotland	GB
+7619874	Stopsley	GB
+23992453	Sant Sadurní d'Anoia	ES
+14332273	Shitang Town	CN		גואנגדונג
+61292950	San Jerónimo Coyula	MX
+12569873	Sharyn	KZ
+14036368	Shicheng Town	CN		שאנשי
+61233928	San Jerónimo Amanalco	MX
+64433242	Stolac	BA
+61248120	Salitrillo	MX
+7404788	Salisbury North	AU
+11078852	Shoucheng Town	CN
+61287997	San Sebastián Atlahapa	MX
+11139831	Shatang Town, Longde	CN
+24017132	Sedaví	ES
+12226753	Sha'ab	YE
+11140508	Shaxi Town	CN		גואנגדונג
+20235108	San Francisco del Mar	MX
+137635105	San Cristóbal Tecolit	MX
+7417806	Sangam Jagarlamudi	IN
+60795631	Satkhamar	IN
+7406944	סאלווינגטון	GB	Salvington
+61234770	Santa Ana Ixtlahuatzingo	MX
+4528205	Shygyrdan	RU
+60624695	Saranger Abad	IN
+10883695	Shitie Town	CN
+988255	South Fork Township	US
+61234914	San Pedro Arriba	MX
+24190752	South Bunbury	AU
+7568936	South Wigston	GB
+11079286	Sandan Town	CN
+60794435	Satali Tea Garden	IN
+130354333	Somone	SN
+13827495	Shawo Town	CN
+7593813	סנט ג'ונס פארק	AU	St Johns Park
+61246680	San Miguel la Labor	MX
+10866956	Sandonggou Town, Fugu	CN
+9044532	Shoal Township	US
+61246398	San Salvador Tecamachalco	MX
+25624058	Sadiq	IN
+107918530	San Vicente	PH		ריזל
+2311244	Saint-Vaast	BE
+60443076	Singia	IN
+7532992	סיקספילדס	GB	Sixfields
+12226777	Şirwāḩ	YE
+10865295	Sanjiao Town, Liulin	CN
+10911760	Shuangru Town	CN
+10866916	Sanluli Town	CN
+21190404	Sang	GH
+7545357	Smith Township	US
+23992279	Sant Andreu de Llavaneres	ES
+12226728	Shakir	YE
+542884	Saboudougou	CI
+6271749	סאות' הרסטוויל	AU	South Hurstville
+7434023	Scipio Township	US
+3462652	Saint-Julien	FR
+3780971	Son Ferrer	ES
+7416279	Sandhurst	AU
+61277600	San Luis Apizaquito	MX
+3891830	Santo Domingo Ingenio	MX
+61245380	San Lucas Tunco	MX
+7418209	Sanhe, Hezheng County	CN
+61930160	Shyamdhan	IN
+20177741	Sokur	RU
+11308788	Seaside Momochi	JP
+28081251	Santa María Ixtulco	MX
+21194765	Selo Levashi	RU
+3944410	Sacco Pastore	IT
+20547603	San Roque	ES
+12454938	Santhekudlur	IN
+50029049	San Nicolás de los Agustinos	MX
+12217731	Sidi Moussa Lemhaya	MA
+61245923	San Luis Tecuautitlán	MX
+31513084	סנטו תומאס	NI	Santo Tomás
+10868239	Shangying Town	CN		חביי
+11153417	Shen'ao Town	CN
+96973240	Shanming Village	TW
+1754223	Starý Harcov	CZ
+33479561	San Jerónimo de Tunán	PE
+11104607	Songshu Town	CN		גאנסו
+96975289	Shepi Village	TW
+13867318	Shimen Town	CN		שאאנשי
+61233843	Santa María Tulantongo	MX
+15274708	Samse	IN
+55632574	Sarapul	IN
+138234808	Santa Isabel Tepetzala	MX
+12453700	Sankavaram	IN		אנדרה פרדש
+10868182	Shangyanwan Town	CN
+3464171	Sainte-Anne	FR
+61293037	San Agustín Tlaxco	MX
+12188222	Sahel Chamali	MA
+7497062	Simurali	IN
+13795135	Shidonggou Township	CN
+7596594	Stafford	AU
+11129651	shuikou Town, Nanxiong	CN
+12226720	Suwākh	YE
+28498361	Sergokalinsky selsoviet	RU
+10865910	Sanchahe Town	CN		שאאנשי
+10868224	Shangliang Town	CN
+4443128	Storozhevskoye rural settlement	RU
+10912521	Shuangcike Town	CN
+4264536	Sambungmacan	ID
+26817972	Sambag I	PH
+106578033	Staples	US
+3497265	Stará Boleslav	CZ
+12226724	Sayer	YE
+10916499	Siqian Town, Shixing	CN
+10912245	Shuangquan Town	CN
+10820790	St. Johns Township	US
+7568823	סאות' ונטוורת'וויל	AU	South Wentworthville
+10867102	Sanyang Town, Pingli	CN
+4355376	Seleznyovskoye rural settlement	RU
+61294165	Santo Domingo Petapa	MX
+10957039	Shouwangfen Town	CN
+3463016	Saint-Mitre	FR
+10867559	Shangshawo Town	CN
+60817363	Sanko	IN
+3471357	San Antonio del Golfo	VE
+61276521	Santa Cruz Tlaxcala	MX
+13765724	Sidu Town	CN		שאאנשי
+61288561	San Damian Texoloc	MX
+12226723	Sayḩūt	YE
+61296402	Santa Úrsula Chiconquiac	MX
+55633024	Shasan	IN
+11130581	Shuixigou Town	CN
+11139891	Shajiadian Town	CN
+13826498	Shizuiyi Town	CN
+61930135	Singtam Tea Garden	IN
+60610734	Sonadanga	IN
+72922645	Sam Khwai Phueak	TH
+24017274	Sonseca	ES
+61288068	San Bartolomé Matlalohcan	MX
+13010541	Srungavruksham	IN
+17629359	San Francisco Magú	MX
+6119713	San Sebastián Xolalpa	MX
+97178900	Sivakodu	IN
+11110486	Shuzhang Town	CN
+12226700	Sā'ilat Zubayd	YE
+111271147	Sídliště Slezské Předměstí	CZ
+10812366	Samanlı	TR
+60616261	Srinagar	IN		מערב בנגל
+2281894	Suraia	RO
+61245078	San Bartolo Oxtotitlán	MX
+14141148	Shorbulaq	CN
+116789170	Samrah	IQ
+10912554	Shuanglu Town	CN
+73347872	Simen Village	TW
+12342691	Sušice II	CZ
+61272935	San Juan Colorado	MX
+16599730	San Sebastián de la Gomera	ES
+7415715	Sanctuary Point	AU
+60625675	Sadashibpur (M)	IN
+11145747	Saping Town	CN
+60652327	Srirampur	IN		מערב בנגל
+31526959	סומוטיו	NI	Somotillo
+4526621	Sreenagar	BD
+7593360	סנט הלנז	AU	St Helens Park
+23992517	Sant Joan de Vilatorrada	ES
+6118011	Samahil	MX
+61233920	San Miguel Tlaixpan	MX
+10904686	Shixing Village	TW
+13945472	Shimen	CN		גאנסו
+7568615	South Tamworth	AU
+7563682	Sorrento	AU
+10911935	Shuang'an Town	CN
+61249638	San Nicolás Tlazala	MX
+61295289	San Simón de Bravo	MX
+14621112	Stromyn	RU
+115115416	Sahil	TR
+61249786	San Felipe Coamango	MX
+61288548	Santa Cruz Quilehtla	MX
+11113132	Sangxi Town	CN
+4413648	Seletskoye rural settlement	RU
+11085237	Shidong Town	CN		גוויג'ואו
+108907137	Sonterra	US
+108887945	Salida del Sol Estates	US
+16899739	Sanapalli Lanka	IN
+25268912	San Juan Pueblo	HN
+7622134	Strathmore	AU
+12056151	Stará Role	CZ
+23980417	San Pedro del Pinatar	ES
+56400909	Sa Creu Vermella	ES
+12054778	Slezské Předměstí	CZ
+61247354	San Marcos Nepantla	MX
+7639802	Sundon Park	GB
+24949205	Sehakhala	IN
+13648847	Svetly, Bodaybinsky District	RU
+61246427	Santa María Tetitla	MX
+11104506	Songcun Town	CN		שאנשי
+61247261	San Pedro Nexapa	MX
+21194769	Selo Leninaul	RU
+7415949	Sandal Magna	GB
+32135303	San'ai Village	TW
+12047928	Svitavy-předměstí	CZ
+3422216	Sasapur	NP
+11138025	Shenba Town	CN
+39050399	Surangapur	IN
+13010549	Sekuru	IN
+61235166	Santiaguito Cuaxustenco	MX
+6121174	Santiago Tolman	MX
+4443662	Strelka	RU
+60497815	Srikrishnapur	IN
+60626194	Satjalia	IN
+61245093	Santa Cruz Tepexpan manzana cuarta	MX
+10820789	St. James Township	US		מיזורי
+14316223	Shilian Town	CN
+6120066	Sangonera la Seca	ES
+23979264	Sax	ES
+7489159	Shaofu Town	CN
+16696584	Safonovskoe settlement	RU
+9044514	Sherrill Township	US
+60626245	Sitarampur	IN
+61248261	San Cristóbal de los Baños	MX
+107571446	San Isidro II	PH
+21130125	Shephall	GB
+61245529	San Nicolás Peralta	MX
+60437292	Sankarpur	IN		מערב בנגל
+21194284	Selo Dylym	RU
+60499418	Sabalsinghapur	IN
+11139700	Shaba	CN
+16929028	Shehou Village	TW
+13010426	Saligouraram	IN
+9044875	St. James Township	US		מיזורי
+11113160	Sangkog	CN
+51011	Susaninskoye rural settlement	RU
+11054421	Shengshan Town	CN
+9353049	Sławinek	PL
+4414887	Stalsky selsoviet	RU
+61287999	San Lucas Cuauhtelulpan	MX
+50031422	San Pedro Huaquilpan	MX
+10894483	Shuangqiao Town	CN		שינג'יאנג
+24014328	Santiponce	ES
+33481268	Santa Eulalia	PE
+10867302	Shangtang Town, Huangping	CN
+61235292	San Bartolo Tlaxihuicalco	MX
+61249793	San Juan Tuxtepec	MX
+60610548	Saligram	IN
+13949021	Shangde	CN
+61235236	San Lorenzo Tlalmimilolpan	MX
+10911892	Shuangta Town	CN
+55632337	Sahebpur	IN
+24728087	Setovka	RU
+6117414	Salom	VE
+3472652	Santa Isabel	VE
+7442007	Seaton Carew	GB
+7617955	Stockbridge Village	GB
+61276916	San Pedro Mixtepec Distrito 22	MX
+61246346	San Mateo Mozoquilpan	MX
+3000431	Sormiou	FR
+24013331	Sabiñánigo	ES
+60437808	Swaruppur	IN
+63940581	Saltore	IN
+61275166	San Francisco Lachigoló	MX
+13908895	Saishisi	CN
+11140449	Shawan Town, Jingning	CN
+49924730	San Vicente	MX		באחה קליפורניה
+7489948	Sharoe Green	GB
+23985722	Santa Cruz Ayotuxco	MX
+6118924	San Isidro de Níjar	ES
+7653652	Swansea	AU
+61247646	San Mateo Tlalchichilpan	MX
+7494969	Sheriff Hill	GB
+12226721	Sudan	YE
+12454788	Shermohammedpet	IN
+4441108	Staryy Nadym	RU
+17377227	San Luis San Pedro	MX
+34554126	San Jacinto	PE
+7493995	Shelthorpe	GB
+23992542	Sant Vicenç de Castellet	ES
+4425006	Smolenschina	RU
+60625012	Serpur	IN		מערב בנגל
+30759461	South Mackay	AU
+16179400	Songji-myeon	KR
+14048011	Sêraitang	CN
+13984610	Shiyuan	CN
+61291891	San Clemente	MX
+13010448	Srigiripadu	IN
+16696604	Shemëtovo	RU
+4440478	Staromaryevka	RU
+13950402	Shifang	CN
+19736911	Sajerpar Ghoramara	IN
+10923472	Shanfu Town	CN
+11110291	Shizhuang Town	CN		שאנשי
+11110456	Shuping Town	CN		גאנסו
+21195638	Selo Pervomayskoye	RU
+26818002	Sambag II	PH
+7622109	Strathfieldsaye	AU
+4446976	Sukhaya Buyvola	RU
+11047473	Shanmen Town	CN
+7600444	Staple Hill	GB
+9073783	San Ángel Zurumucapio	MX
+61266351	San José de Lourdes	MX
+96975211	Songzhu Village	TW
+10944778	Sunjaci Niru	CN
+4420188	Sinegorsky	RU
+60804343	Salbari	IN		מערב בנגל
+10912340	Shuangxi Town, Chenggu	CN
+28169260	Sona Chura	IN
+23979373	סוייר	ES	Sóller
+61288444	San Luis Tehuiloyocan	MX
+73359060	Shangguan  Village	TW
+12070384	Swarcliffe	GB
+19756267	San Juan Acateno	MX
+24013470	San Juan del Puerto	ES
+7492868	Sheidow Park	AU
+10866434	Sanxi Town, Lechang	CN
+60626341	Sibpur	IN		מערב בנגל
+3946826	San Benedetto	IT
+11143778	Sijiao Town	CN
+19837272	Sarmakovo rural settlement	RU
+96974551	Shuinan Village	TW		ניו טאיפיי
+60626246	Srinagar	IN		מערב בנגל
+61258441	San Pedro Mártir	MX		וראקרוס
+16302902	Santiago Tenango	MX
+10925445	Silong Town	CN
+7404764	Salisbury East	AU
+18007358	San Salvador	ES
+60443351	Sambalpur	IN		מערב בנגל
+3472616	Santa Cruz de Bucaral	VE
+4414723	Selsksoye poseleniye Chasovskye	RU
+10867075	Sanmen Town, Pinglu	CN
+16340917	Settipalle	IN
+32135637	Shuanglian Village	TW
+60497609	Soaluk	IN
+61288354	San Jerónimo Tianguismanalco	MX
+2350846	Stockum	DE
+4445317	Suda	RU
+10865961	Sanchuankou Town	CN
+131561439	סן רפאל דל סור	NI	San Rafael del Sur
+7508587	Sidhmukh	IN
+61233835	Santa Catarina del Monte	MX
+14046355	Sênag Town	CN
+13948705	Suochi	CN
+14075295	Shecheng Town	CN
+61292919	Santa Cruz Tehuixpango	MX
+6031937	Sunbury Village Township	US
+96974913	Shude Village	TW
+3948959	Santa Cornelia	IT
+11360609	Shimo-Ishiki	JP
+123667878	Sərxan, Shamkir	AZ
+11950161	Sompalle	IN
+61235949	San Miguel Mimiapan	MX
+7619621	Stonydelph	GB
+60444798	Sabdulpur	IN
+55726050	Schildow	DE
+11560532	Seiwa	JP
+7493651	Shell Cove	AU
+13776781	Shujiaba Town	CN
+61288124	San Andrés Hueyacatitla	MX
+4414618	Sofinskoe rural settlement	RU
+67151063	Santa Margarida de Montbui-nucli antic	ES
+10867217	Shangguan Town	CN		גאנסו
+7639087	Suncrest	US
+136083806	Santa María	MX
+12226781	Şanmāt	YE
+23993244	Santa Coloma de Cervelló	ES
+6031528	Saulston Township	US
+60626061	Sankizahan	IN
+60444790	Suzapur Mandai	IN
+60652746	Sitalpur	IN
+12226732	Shibām	YE
+3424101	Shivampet	IN
+14197527	Shizhuang Town	CN		שאנשי
+12226766	Shihab al-Alla	YE
+13011409	Siddapuram	IN
+7571033	Southside	AU
+3540807	Songshan	CN
+2434144	San Bartolomé	ES
+32137734	SheXin Village	TW
+60818083	Satgachhia	IN
+16341337	South Valluru	IN
+134706305	Sefwi Wiawso	GH
+17184257	Sant Nicolau	ES
+10866315	Sanjiang, Daozhen County	CN
+2323059	St. Ruprecht	AT
+61247985	San Juan Yautepec	MX
+25565082	Silagam	IN
+11130776	Shuifu Town	CN
+16695030	Saharnaya Golovka	UA
+24942990	Sadikpur	IN
+3478078	Seleh Leha	ET
+12454939	Santhekondapuram	IN
+19916385	Severnoye	RU		מחוז סטברופול
+106448483	South Lakes	US
+115284075	Shimo-yamato	JP
+3491727	Soum	SN
+15274473	Saipeta	IN
+17506193	Solontsovsky Selsovet	RU
+30623736	Siripuram	IN		אנדרה פרדש
+60745471	Sripur	IN		מערב בנגל
+60470946	Sariabad	IN
+125777760	San Sebastián	US
+57743731	Samali	IN
+3948802	Sant'Avendrace-Santa Gilla	IT
+61237959	San Matías Grande	MX
+30887353	Spring Mountain	AU
+7416285	Sandhwan	IN
+50033385	San José de la Loma	MX
+10956693	Sixian Town	CN
+61250139	San Antonio Tenextepec	MX
+32139389	Shunxing Village	TW
+114982351	Surauli Buzurg	IN
+10912194	Shuanghe Town	CN		שאאנשי
+13010690	Srirangapatnam	IN
+12458166	Sultannagaram Gollapalem	IN
+61245423	San Francisco Tenopalco	MX
+10821932	Stranger Township	US
+60443362	Shibnagar	IN
+55633762	Srikrishnanagar	IN
+3477986	Seka Chekorsa	ET
+16341463	Swarna	IN
+32137129	SanZhang Village	TW
+14316976	Shitang Town	CN		ג'ג'יאנג
+126493409	Solsona	ES
+10894480	Shuangle Town	CN
+24012690	San Martín de Valdeiglesias	ES
+60654082	Samsabad	IN
+14123159	Shuangcheng Town	CN		שינג'יאנג
+61277377	San José del Progreso	MX
+13415253	Sandved	NO
+12056947	Střední Předměstí	CZ
+60817487	Sadhanpur	IN
+97238373	Sharaf	TJ
+11083742	Shuangfeng Town	CN
+17070611	Shibalaya	IN
+96974567	Shuihe Village	TW
+96975151	Sancuo Village	TW
+7559946	סומרטון פארק	AU	Somerton Park
+2689815	Sovetsky	RU		רפובליקת קומי
+60437728	Selamatpur	IN
+14283621	Shunbi Town	CN
+11361254	Shimofukumoto-chō	JP
+24012685	Sevilla La Nueva	ES
+7404732	Salisbury	AU		קווינסלנד
+19836436	Selo Terekli-Mekteb	RU
+25268975	Santa Ana	HN
+4404695	Sadovoye	RU
+60610754	Sonatala	IN		מערב בנגל
+60437818	Sripur	IN		מערב בנגל
+11130234	Shuinan Village	TW		Taichung County
+60438094	Sarmastapur	IN
+73356045	Shangfeng Village	TW
+10865294	Sanjiao Town	CN		שאנשי
+61989337	Swangrampur	IN
+60611588	Sekandarpur	IN
+60794159	Samsing Tea Garden	IN
+7636340	Sulkapara	IN
+96975645	Shekou Village	TW
+32138804	Sanzhong Village	TW		טאיפיי
+7545487	Smithfield	AU
+6121378	Santo Ángel	ES
+97023186	Shanjiao Village	TW		Taichung County
+96973807	Shenqiu Village	TW
+11104326	Songta Town	CN
+29025673	Surabhi	IN
+10865893	Sancha Town, Huanglong	CN
+125777756	San Germán	US
+11113191	Sanglang Town	CN
+18659239	Shiyuan Village	TW
+4522992	Shepsinskoe	RU
+11090562	Shuping Town	CN		שאאנשי
+60611507	Silinda	IN
+60794185	Salbari	IN		מערב בנגל
+73363373	Songbo Village	TW
+13010413	Sanampudi	IN
+7586391	Srikantha	IN
+96975237	Songqiang Village	TW
+12455206	Sajjaladinne	IN
+60616676	Shridhar Kati	IN
+60610902	Senpur	IN
+7568666	South Toowoomba	AU
+61940742	Shengli Village	TW		טאינאן
+60626489	Sridhar Nagar	IN
+60437840	Sonatikri	IN		מערב בנגל
+16318057	Satuluru	IN
+12226775	Şadān	YE
+12226774	Şabrān	YE
+130483348	Santa Rosa de Sacco	PE
+73356172	Shangya Village	TW
+10944716	Sunjiagou Town	CN
+19835883	Smidovichskoe urban settlement	RU
+4528498	Shcheglovskoye rural settlement	RU
+142090353	Sarthua	IN
+30637725	Saidnagar	IN
+60610191	Syamnagar	IN
+16340163	Seetharamapuram	IN		אנדרה פרדש
+60478041	Singti	IN
+4441541	Steklyannoraditskoe Rural Settlement	RU
+51017	Syaskelevskoye rural settlement	RU
+9339375	Sollom	GB
+11140362	Shaquan Town	CN
+23992624	Sentmenat	ES
+96975763	Shuimei Village	TW
+120599857	San Gabriel	PH		Cavite
+7567497	South Hobart	AU
+4430957	Spasskoe	RU
+125777758	San Lorenzo	US		פוארטו ריקו
+60654241	Serkhan Chak	IN
+4406500	Sambek	RU
+13010340	Sankavaram	IN		אנדרה פרדש
+130436338	Santa María Tianguistengo	MX
+12226754	Sha'b al-Muraysi	YE
+13948653	Suyuan Town	CN
+12454642	Sreekanthapuram	IN
+137435536	San Diego	MX
+125778073	Sabana Grande	US
+10894486	Shiyu Town	CN
+60616197	Sangrampur	IN		מערב בנגל
+21195424	Selo Novolakskoye	RU
+60616108	Shimla Durgapur	IN
+124962150	סן חואן דל סור	NI	San Juan del Sur
+16627960	Salitral	PE
+21196253	Selo Ulluaya	RU
+31504830	סן חורחה	NI	San Jorge
+60436230	Sites Nagar	IN
+4404028	Savinskoe rural settlement	RU
+12226770	Shizr	YE
+96973297	Shanding Village	TW		גאושיונג
+4403553	Sablinskoye	RU
+55632390	Salipur	IN
+112204284	Soto del Real	ES
+21195808	Samoylovka urban settlement	RU
+60444706	Sadipur	IN		מערב בנגל
+12226730	Shaba'	YE
+32137828	Sheyuan Village	TW
+60616162	Sayestanagar	IN
+11083699	Shuangqu Town	CN
+61288822	San Rafael Ixtapalucan	MX
+96975177	Sanyi Village	TW
+60626202	Sadhupur	IN
+96974621	Shuidui Village	TW
+12454671	Sreedharaghattu	IN
+12457422	Seerpi	IN
+55641594	STKRJ Kampong Rimba	BN
+96975181	Sanguang Village	TW
+10911756	Shuangfeng Town, Baihe	CN
+60624517	Swastayan Gachhi	IN
+60292834	Sarbari	IN
+60615503	Sonakene	IN
+60817181	Sirarai	IN
+60816357	Sinhari	IN
+18400287	Stary Cherek rural settlement	RU
+60794815	Salsalabari	IN
+12226725	Sayrān ash Sharqī	YE
+120769455	Santa Lucia	PH		אזור מנילה רבתי
+20658537	Singapai Rural Settlement	RU
+13010548	Settivaripalle	IN
+114348122	סן איסידרו	NI	San Isidro
+10865283	SanjingTown	CN
+30624592	Subarnapur	IN		מערב בנגל
+11129736	Shuibu Town	CN
+31033230	Strathdale	AU
+60443384	Sultanpur	IN
+142091935	סיירה מאסטרה	NI	Sierra Maestra
+23980256	San Clemente	ES
+32137341	Shuanghe Village	TW
+137709489	Samegua	PE
+60626290	Sapkhali	IN
+60478637	Sabsit	IN
+4414141	Selskoye poseleniye Biorkovskoye	RU
+73359550	Sanzhong Village	TW		Hsinchu County
+60611121	Saguna	IN		מערב בנגל
+61989355	Sangrampur	IN		מערב בנגל
+60626244	Sibkalinagar	IN
+1883377	St Peter the Great	GB
+96975242	Songhe Village	TW
+60794600	Sankos Tea Garden	IN
+60438181	Sahapur	IN		מערב בנגל
+32135945	Sanmin Village	TW		טאיפיי
+7524656	Sinnamon Park	AU
+20658710	Shebalinskoye rural settlement	RU
+32137092	Songyou Village	TW
+4404800	Sadovskoye rural municipal division	RU
+32290660	Schwaig	DE
+60817351	Satinandi	IN
+60424043	Shekhampur	IN
+20855186	Shishegu	GH
+57272248	Sakolé	NE
+60815388	Simulia	IN		מערב בנגל
+16017284	Sonskiy	RU
+4444280	Strugi Krasnyye	RU
+19836846	Starobachatskoye rural settlement	RU
+10912649	Shuanglong Town, Huangling	CN
+23993219	Sallent	ES
+3462385	Saint-Henri	FR
+97026992	Shazi Village	TW
+60818724	Shura	IN
+60615998	Subarnapur	IN		מערב בנגל
+24019173	Sarrià de Ter	ES
+60610608	Sikra	IN
+16338644	Settigunta	IN
+52665033	Sabon Kafi	NE
+32137662	SheZi Village	TW
+4445290	Sughatta	BD
+60444647	Selimpur	IN
+126519783	Sant Fost de Campsentelles	ES
+12226751	Sharmāt	YE
+60804940	Sahebganj	IN
+7404762	Salisbury Downs	AU
+60497348	Shyambazar	IN
+13011886	Somarajupalle	IN
+12226706	Sāqayn	YE
+23898329	Satinskiy Selsoviet	RU
+24012862	Santo Domingo de la Calzada	ES
+60610120	Saguna	IN		מערב בנגל
+60814660	Shyamsundarpur	IN
+60626383	Shibpur	IN
+32135280	Songjiang Village	TW
+96975292	Sancun Village	TW
+11143849	Sishui Town. Pingyuan	CN
+60624797	Sikhar Bali	IN
+97025400	Sangong Village	TW
+13908972	Shimen Town	CN		גאנסו
+137578181	Santiago Tlaxomulco	MX
+60470961	Sitgram	IN
+13010332	Sankarapuram Siddhayi	IN
+17506449	Sukhobuzimsky Selsovet	RU
+6119063	San José de la Vega	ES
+3958342	Settebagni	IT
+23992071	Súria	ES
+15979088	San José Viejo	MX
+60470005	Shitalgaon	IN
+126488464	Santpedor	ES
+10865969	Sangongdi Town	CN
+96978215	Shanghu Village	TW
+7404770	Salisbury Heights	AU
+7440389	Seaford Rise	AU
+122393613	Soro-Soro	PH
+60438349	Sundarpur	IN
+60616548	Sitalia	IN
+7495485	Sherwood	AU
+24014332	Salteras	ES
+11537945	Sakurazaka	JP
+60611586	Subuddipur	IN
+10947495	Songjiagou Town	CN
+60626367	Sibnagar Abad	IN
+7440220	Seabrook	AU
+96977019	Shanglun Village	TW
+7440385	Seaford Meadows	AU
+131148230	Sakae	JP		סאיטאמה
+16346945	Sanikavaram	IN
+97020819	Shulin Village	TW
+60793816	Simulguri	IN
+62664199	Sabon Birni	NE
+60497488	Salepur	IN
+16694573	Sapozhkovskoe settlement	RU
+96974625	Shanjiao Village	TW		ניו טאיפיי
+4442079	Stepnovsky selsoviet	RU
+60794669	Salkumarhat	IN
+60804590	Singimari Bhetaguri	IN
+10502994	Švermov	CZ
+60653744	Sar Berya	IN
+19835973	Starozilovo settlement	RU
+60294078	Satra	IN
+7569258	Southcourt	GB
+10866331	Sanheba	CN
+60470772	Sabdhan	IN
+10956731	Sitai Town	CN
+106936305	Santo Cristo	PH
+60616667	Sahebkhali	IN
+126519782	Sant Feliu de Codines	ES
+97025398	Sanxing Village	TW		מחוז פינגטונג
+32137433	Sanyu Village	TW
+60789131	Sakiyong Khasmahal	IN
+60802512	Sakunibala	IN
+54797434	Soubdou	NE
+60498914	Shripatipur	IN
+10869953	Songling Town	CN
+60424758	Singi	IN
+13010979	Satyavaram	IN
+60615786	Surjyapur	IN
+60497665	Shyampur	IN		מערב בנגל
+60652190	Saluka	IN
+60478168	Sarda	IN
+60478385	Sial Danga	IN
+60624586	Sibnagar	IN		מערב בנגל
+97022306	Shanli Village	TW
+16721211	Shungen rural settlement	RU
+60470440	Sathaur	IN
+60652136	Siddha	IN
+97021636	Shanjia Village	TW		Miaoli County
+60437668	Sundipur	IN
+96975107	Shang'an Village	TW
+23992493	Santa Maria de Palautordera	ES
+60654154	Subdi	IN
+122393268	San Jose	PH
+60794697	Silbarihat	IN
+96974947	Shengping Village	TW
+4522666	Shelkovskaya volost'	RU
+60623087	Sarsuna	IN
+60626240	Suryanagar	IN
+24019233	Son Servera	ES
+13787980	Shamao Town	CN
+126488457	Sant Fruitós de Bages	ES
+60817451	Simdali	IN
+16699298	Sokolovskoye rural settlement	RU
+60818697	Selimabad	IN
+60379535	Shiromanipur	IN
+60438176	Sijgram	IN
+13011617	Suddapalle	IN
+18400329	stanitsa Soldatskaya rural settlement	RU
+21196318	Selo Khamamatyurt	RU
+96975067	Shangshi Village	TW
+48927792	Shanglin Village	TW
+97023103	Sanxing Village	TW		מחוז נאנטו
+60610080	Senpara	IN
+138756520	סנטה רוסה	NI	Santa Rosa
+13924035	Suoyangcheng Town	CN
+15274816	San Isidro	PH		בוהול
+52194338	Souloulou	NE
+60801376	Soulmari	IN
+122687436	Shimo-Meguro 2-chōme	JP
+60652334	Simulia	IN		מערב בנגל
+60616630	Shulkuniabad	IN
+10924719	Siji Town	CN
+10911961	Samca	CN
+64496154	Shanmei Village	TW
+11112970	Sangbi Town	CN
+60435855	Sidhari	IN
+65073384	Santo Rosario–Kanluran	PH
+96975647	Shenan Village	TW		Taichung County
+60443306	Santapur	IN
+73363271	Shangshan Village	TW
+60610064	Sundalpur	IN
+10660768	Saltsjöbaden Town	SE
+60802035	Singijani	IN
+97020335	Shanding Village	TW		Taoyuan
+60436787	Sahadiar	IN
+97023546	Sanping Village	TW
+16928824	Sanlong Village	TW
+60652992	Selmabad	IN
+14109452	Shizui Town	CN
+24014616	Santa Cruz de Bezana	ES
+122393797	Santo Domingo	PH
+60443397	Satmara	IN
+13010901	Santhagudipadu	IN
+60437080	Singar	IN
+96974262	Shuangcheng Village	TW
+130598977	Santa Rita de Siguas	PE
+10669239	Sjuhundra	SE
+28590642	Selo Gimry	RU
+60795125	Sibnathpur	IN
+32137330	Siyu Village	TW
+126453443	Sant Hilari Sacalm	ES
+97027374	Sanmin Village	TW		שינג'ו
+16317684	Survepalle Bit – II	IN
+23992060	Suances	ES
+60454277	Shukdebpur	IN
+28823949	Sulangan	PH
+60626411	Srinarayanpur	IN
+60818545	Satapati	IN
+96975235	Songmao Village	TW
+130293749	Senmaya-chō Senmaya	JP
+60616259	Sadiknagar	IN
+60624525	Shyamnagar	IN
+60610311	Sajapur	IN
+96978188	Siwei Village	TW		Taoyuan
+32136983	Sanli Village	TW
+16341112	Solikiri	IN
+60422028	Sanakpur	IN
+97026723	Sheng'an Village	TW
+60652759	Shridharpur	IN
+60624457	Satbaria	IN
+73363161	Songlin Village	TW
+64358483	Shanjia Village	TW		ניו טאיפיי
+32137560	Shengshan Village	TW
+28943560	Sangat	PH
+96974391	Shalun Village	TW
+60384698	Sarenga	IN		מערב בנגל
+96974884	Shijia Village	TW
+96975238	Songyong Village	TW
+96975233	Song'an Village	TW
+4414095	Selo Kalininaul	RU
+60626467	Sibnagar	IN		מערב בנגל
+60471091	Serpur	IN		מערב בנגל
+60425220	Sahapur	IN		מערב בנגל
+73356171	Side Village	TW
+97021277	Shun'an Village	TW
+116621543	Sipsipin	PH
+31812169	Silangan Malicboy	PH
+96973329	Shennong Village	TW
+130483293	Saño	PE
+97020920	Siyuan Village	TW
+73363348	Shanqi Village	TW
+125777761	Santa Isabel	US
+141353497	San Felipe	NI
+60610131	Sadipur	IN		מערב בנגל
+97020357	Shande Village	TW
+97027251	Siwei Village	TW		ג'ילונג
+64358456	Shuxi Village	TW
+107571448	San Jose	PH		מרכז לוזון
+97021714	Shanxia Village	TW
+97020617	Songwu Village	TW
+60610499	Sibpur	IN		מערב בנגל
+73362587	Shengli Village	TW		Hsinchu County
+120172294	San Vicente de Alcántara	ES
+142391838	Santa María	VE
+28461405	Songculan	PH
+96973513	Shenan Village	TW		גאושיונג
+60478066	Sonatala	IN		מערב בנגל
+96973232	Shunling Village	TW
+97020176	Shanbi Village	TW
+31499357	Salapungan	PH
+60443332	Sahapur	IN		מערב בנגל

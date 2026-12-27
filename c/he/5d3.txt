@@ -1,0 +1,563 @@
+3766	דמשק	SY	Damascus
+1354	דאקה	BD	Dhaka
+1761	דבלין	IE	Dublin
+612	דובאי	AE	Dubai
+1353	דלהי	IN	Delhi
+1877	דונג הוי	VN	Đồng Hới
+3861	דוחה	QA	Doha
+16554	דנוור	US	Denver
+1731	דרזדן	DE	Dresden
+36600	האג	NL	The Hague		דן האך
+36600	האג	NL	The Hague		דן האג
+3718	דקר	SN	Dakar
+9365	דושנבה	TJ	Dushanbe
+16557	דאלאס	US	Dallas	טקסס
+12439	דטרויט	US	Detroit
+1718	דיסלדורף	DE	Düsseldorf	נורדריין-וסטפאליה
+83285	דורס	AL	Durrës
+1960	דאר א-סלאם	TZ	Dar es Salaam
+1295	דורטמונד	DE	Dortmund
+9310	דילי	TL	Dili
+3866	דודומה	TZ	Dodoma
+25282	דננג	VN	Da Nang
+43070	דונצק	UA	Donetsk
+43070	דונצק	UA	Donetsk		דונייצק
+48256	דניפרו	UA	Dnipro
+48256	דניפרו	UA	Dnipro		דנפרופטרובסק
+48256	דניפרו	UA	Dnipro		דנייפרופטרובסק
+39709	דה מוין	US	Des Moines
+5468	דרבן	ZA	Durban
+7003	דיז'ון	FR	Dijon
+11568	דרווין	AU	Darwin
+11568	דרווין	AU	Darwin		דרווין הטריטוריה הצפונית
+2100	דיסבורג	DE	Duisburg
+40811	סוחומי	GE	Sukhumi		דיוסכוריאס
+74881	דאליין	CN	Dalian
+74881	דאליין	CN	Dalian		דלני
+74881	דאליין	CN	Dalian		דאלני
+79880	דברצן	HU	Debrecen
+79880	דברצן	HU	Debrecen		דברצין
+33518	דובר	US	Dover	דלאוור
+2973	דרמשטאדט	DE	Darmstadt
+2973	דרמשטאדט	DE	Darmstadt		דרמשטאט
+2973	דרמשטאדט	DE	Darmstadt		דארמשטאדט
+132830	דואלה	CM	Douala
+132830	דואלה	CM	Douala		דואואלה
+1722	דוברובניק	HR	Dubrovnik
+83387	דיארבקיר	TR	Diyarbakır
+83387	דיארבקיר	TR	Diyarbakır		דיארבקר
+11506	דנפסאר	ID	Denpasar
+59218	דונגגוואן	CN	Dongguan
+25281	דה לאט	VN	Đà Lạt
+20921	טג'אן	KR	Daejeon		דייגאון
+690	דלפט	NL	Delft
+170967	דניזלי	TR	Denizli
+43475	דרבי	GB	Derby
+2766547	דן בוס	NL	's-Hertogenbosch
+80021	דאוגבפילס	LV	Daugavpils
+80021	דאוגבפילס	LV	Daugavpils		דוינסק
+80021	דאוגבפילס	LV	Daugavpils		דבינסק
+80021	דאוגבפילס	LV	Daugavpils		דינעבורג
+80021	דאוגבפילס	LV	Daugavpils		דווינסק
+80021	דאוגבפילס	LV	Daugavpils		דינאבורג
+80021	דאוגבפילס	LV	Daugavpils		דענעבורג
+80021	דאוגבפילס	LV	Daugavpils		דינבורג
+1473	דבו	PH	Davao City
+1473	דבו	PH	Davao City		דאבאו
+199528	דהראדון	IN	Dehradun
+199528	דהראדון	IN	Dehradun		דהרדון
+199528	דהראדון	IN	Dehradun		דהרה דון
+123709	דנדי	GB	Dundee
+131416	דרבנט	RU	Derbent
+131416	דרבנט	RU	Derbent		דרבנד
+131416	דרבנט	RU	Derbent		דורבנט
+173690	ג'ירוקסטרה	AL	Gjirokastër		דירוקסטרה
+160320	דמאם	SA	Dammam
+131233	דרום טאראווה	KI	South Tarawa
+131233	דרום טאראווה	KI	South Tarawa		דרום טרווה
+26421	דורדרכט	NL	Dordrecht
+169997	דרג'ילינג	IN	Darjeeling
+169997	דרג'ילינג	IN	Darjeeling		דארגילינג
+10396	דפוק	ID	Depok
+271911	דיספור	IN	Dispur
+34739	דייטון	US	Dayton	אוהיו
+133073	דנידין	NZ	Dunedin
+133073	דנידין	NZ	Dunedin		דאנידין
+133073	דנידין	NZ	Dunedin		דונדין
+163584	דרי	GB	Derry
+152396	דימונה		Dimona
+183651	טוקט	TR	Tokat		דוקיה
+18569	דאגלס	IM	Douglas
+49229	דרהאם	US	Durham
+485708	דולות'	US	Duluth
+28516	טרנובז'ג	PL	Tarnobrzeg		דזיקוב
+28516	טרנובז'ג	PL	Tarnobrzeg		דזיקאוו
+28516	טרנובז'ג	PL	Tarnobrzeg		דזשיקאוו
+68097	דאבוס	CH	Davos
+68097	דאבוס	CH	Davos		דבוס
+75110	דאנדונג	CN	Dandong
+72877	דאטונג	CN	Datong
+179815	דרהאם	GB	Durham
+179815	דרהאם	GB	Durham		דרם
+112813	דורנגו	MX	Durango
+193486	דירה דאווה	ET	Dire Dawa
+26887	דבנפורט	US	Davenport
+239097	דיר א-זור	SY	Deir ez-Zor
+179224	דובר	GB	Dover
+168668	דובריץ'	BG	Dobrich
+28994	דזון-יי	CN	Zunyi
+198370	דזה-בו	CN	Zibo
+3922	דטמולד	DE	Detmold
+3907	דלמנהורסט	DE	Delmenhorst
+7077	דכאו	DE	Dachau
+490595	דייטונה ביץ'	US	Daytona Beach
+557383	דיר אל-בלח		Deir al-Balah
+33271	דג'ונג נאי	VN	Đồng Nai
+189383	דמיאט	EG	Damietta
+304848	דאצ'ינג	CN	Daqing
+135466	דובנה	RU	Dubna
+186182	דרמסאלה	IN	Dharamshala
+186182	דרמסאלה	IN	Dharamshala		דרמסלה
+76493	דזיארז'ינסק	RU	Dzerzhinsk
+487672	דשוגוז	TM	Daşoguz
+430464	דירבורן	US	Dearborn
+193021	דוק דה קחיאס	BR	Duque de Caxias
+108672	דומברובה גורניצ'ה	PL	Dąbrowa Górnicza
+162880	דג'ואו	CN	Dezhou
+1884	דירן	DE	Düren
+128306	דנטון	US	Denton
+58900	דונקסטר	GB	Doncaster
+425996	דה-יאנג	CN	Deyang
+147187	דזאוג'ואנג	CN	Zaozhuang
+10128	דרום טאנגראנג	ID	South Tangerang
+135285	דימיטרובגראד	RU	Dimitrovgrad
+238217	דרעא	SY	Daraa
+146307	דייצ'ין	CZ	Děčín
+152831	דהוכ	IQ	Duhok
+29015	דזה-גונג	CN	Zigong
+328153	דמנהור	EG	Damanhur
+372414	דונג-יינג	CN	Dongying
+427488	דאג'ואו	CN	Dazhou
+158821	דרוהוביץ'	UA	Drohobych
+63896	דלמונט	CH	Delémont
+102334	דמיטרוב	RU	Dmitrov
+605142	דזפול	IR	Dezful
+135410	דומודדובו	RU	Domodedovo
+169247	דובוי	BA	Doboj
+193890	דרובטה-טורנו סברין	RO	Drobeta-Turnu Severin
+235571	דרחאן	MN	Darkhan
+49198	דאנברי	US	Danbury
+79519	דותן	US	Dothan
+186006	דינגשי	CN	Dingxi
+488946	דאוניי	US	Downey
+79750	דיקייטר	US	Decatur	אלבמה
+3828	דסאו-רוסלאו	DE	Dessau-Roßlau
+187812	דונאויווארוש	HU	Dunaújváros
+370925	דיילי סיטי	US	Daly City
+13122	דנדרמונדה	BE	Dendermonde
+135394	דולגופרודני	RU	Dolgoprudny
+16083	דגנדורף	DE	Deggendorf
+6910	דילמן	DE	Dülmen
+211950	דנפרמליין	GB	Dunfermline
+268915	דהראן	SA	Dhahran
+668546	דיוויס	US	Davis
+572380	דז'יזק	UZ	Jizzakh
+1000852	דז'נאוזן	KZ	Zhanaozen
+1015132	דאנג'ואו	CN	Danzhou
+600680	דאהרייה		Al Dahiriya
+345204	דאח'לה		Dakhla
+493794	דובוק	US	Dubuque
+211866	דרנה	LY	Derna
+651891	דיאדמה	BR	Diadema
+204956	דאנדוק	IE	Dundalk
+53742	דונאוורת	DE	Donauwörth
+207030	דזה-יאנג	CN	Ziyang
+12052	דליטש	DE	Delitzsch
+83062	דונאואשינגן	DE	Donaueschingen
+3939	דינסלאקן	DE	Dinslaken
+651874	דוראדוס	BR	Dourados
+3978	דורמאגן	DE	Dormagen
+506325	דקטור	US	Decatur
+860304	דאלואה	CI	Daloa
+503331	דורצ'סטר	GB	Dorchester
+207223	דרוהדה	IE	Drogheda
+213181	דרלינגטון	GB	Darlington
+3886	דורשטן	DE	Dorsten
+204850	דווה	RO	Deva
+580478	דיקלב	US	DeKalb
+403446	דומא	SY	Douma
+39569	דיליג'ן	AM	Dilijan
+837109	דבלין, קליפורניה	US	Dublin
+386961	דס פליינס	US	Des Plaines
+213832	דאדלי	GB	Dudley
+824100	דלריי ביץ'	US	Delray Beach
+868198	דג'וגו	BJ	Djougou
+135482	דודינקה	RU	Dudinka
+1012665	דורנגו	US	Durango
+932184	דובנו	UA	Dubno
+846586	דנוויל	US	Danville	קליפורניה
+2435966	דורא		Dura, Hebron
+927122	דרום סן פרנסיסקו	US	South San Francisco
+647127	דודג' סיטי	US	Dodge City
+212841	דרמה	GR	Drama
+9913	דימן	NL	Diemen
+7782	דומאי	ID	Dumai
+108247	דינאן	BE	Dinant
+584849	דירפילד ביץ'	US	Deerfield Beach
+755752	דסה	ET	Dessie
+817247	דוורקא	IN	Dwarka
+2667061	דאלית אל-כרמל		Daliyat al-Karmel
+105433	דונצק	RU	Donetsk
+988937	דבלין	US	Dublin
+1261509	דרוסקינינקאי	LT	Druskininkai
+1898798	דלטונה	US	Deltona
+996830	דלטון	US	Dalton
+652035	דמפריס	GB	Dumfries
+985438	דיווי	US	Davie
+1784180	דוראל	US	Doral
+29019	דנדרה	EG	Dendera
+847295	דלמאן	TR	Dalaman
+34779	דאמברטון	GB	Dumbarton
+491743	דינקלסבהיל	DE	Dinkelsbühl
+947404	דמביצה	PL	Dębica
+775868	דליינו	US	Delano
+61658	דיצינגן	DE	Ditzingen
+986183	דלאוור	US	Delaware	אוהיו
+852638	דנה פוינט	US	Dana Point
+706105	דובו	AU	Dubbo
+214938	דיולה	HU	Gyula
+517381	דילנבורג	DE	Dillenburg
+279009	דוד	PA	David
+134786	דדובסק	RU	Dedovsk
+853559	דיקינסון	US	Dickinson
+970792	דל ריו	US	Del Rio
+986200	דיקאטור	US	Decatur
+577334	דנוויל	US	Danville	אילינוי
+534669	דניסון	US	Denison
+612599	דיר אל-אסד		Deir al-Asad
+695920	דאיסן	JP	Daisen
+8194	דויטש איילאו	PL	Iława
+405279	דופניצה	BG	Dupnitsa
+258333	דונאושטאדט	AT	Donaustadt
+927189	דוארט	US	Duarte
+463252	דאמאן	IN	Daman
+14940	דאטלן	DE	Datteln
+855645	דוראסנו	UY	Durazno
+740499	דברה זית	ET	Bishoftu
+612483	דיר חנא		Deir Hanna
+498596	דודרשטאדט	DE	Duderstadt
+50960	דמין	DE	Demmin
+858775	דרטפורד	GB	Dartford
+955523	דמאר	YE	Dhamar
+165736	דוסבורך	NL	Doesburg
+157472	דולינה	UA	Dolyna
+64082	דובנדורף	CH	Dübendorf
+2081307	דהיישה		Dheisheh
+728218	דזאיפו	JP	Dazaifu
+1208436	דאנוודי	US	Dunwoody
+125172	דאגסטנסקיה אוגני	RU	Dagestanskiye Ogni
+134770	דנילוב	RU	Danilov
+720053	דמע'אן	IR	Damghan
+525493	דיבורג	DE	Dieburg
+134740	דאוולקאנובו	RU	Davlekanovo
+15865	דומז'אלה	SI	Domžale
+135559	דיאטקובו	RU	Dyatkovo
+113602	דיקסון	US	Dixon
+377343	דמבולה	LK	Dambulla
+238375	דורוד	IR	Dorud
+7054	דלנגורסק	RU	Dalnegorsk
+285751	דולות', ג'ורג'יה	US	Duluth
+646393	דונאיסקה סטרדה	SK	Dunajská Streda
+985271	דה דאלז	US	The Dalles
+511922	דנוויל	US	Danville	וירג'יניה
+589309	דולני קובין	SK	Dolný Kubín
+778251	דז'רז'וניוב	PL	Dzierżoniów
+1020939	דיגוס	PH	Digos
+8254	דהאראן	NP	Dharan
+481528	דובניקה נאד ואחום	SK	Dubnica nad Váhom
+743587	דיבריאי	TR	Divriği
+16146	דלבריק	DE	Delbrück
+970904	דאפאונג	TG	Durum Town
+3041247	דאנקן	US	Duncan
+1007011	דאונרס גרוב	US	Downers Grove
+981394	דנקנוויל	US	Duncanville
+627230	דיר אל-ע'וסון		Deir al-Ghusun
+264395	דורפן	DE	Dorfen
+743236	דיסט	BE	Diest
+975816	דה קולוני	US	The Colony
+573106	דויטשלנדסברג	AT	Deutschlandsberg
+1758615	דדהאם	US	Dedham
+688654	דובסרי	MD	Dubăsari
+1530295	דיבו	CI	Divo
+1055850	דרי	US	Derry
+705705	דוונפורט	AU	Devonport
+745989	דן לירי	IE	Dún Laoghaire
+689820	דבאר	MK	Debar
+1066487	דנברס	US	Danvers
+134776	דאנקוב	RU	Dankov
+188950	דמרה	TR	Demre
+165613	דריאן	US	Darien
+986068	דומז'ליצה	CZ	Domažlice
+331048	דימיטרובגראד	BG	Dimitrovgrad
+158408	דילינגן	DE	Dillingen
+851838	דלתה	CA	Delta
+504031	דיץ	DE	Diez
+219767	דונייבצי	UA	Dunaivtsi
+497138	דרוובו	PL	Darłowo
+768439	דרוונטה	BA	Derventa
+1075299	דגנהאם	GB	Dagenham
+988923	דנוויל	US	Danville	קנטקי
+910973	דיורבל	SN	Diourbel
+719977	דאראב	IR	Darab
+12212354	דיר דיבוואן		Deir Dibwan
+591822	דולינסקה	UA	Dolynska
+4161769	דינג'אפור	BD	Dinajpur
+1811258	דארתמאות'	US	Dartmouth
+267360	דבלינג	AT	Döbling
+5221933	דאר סלאח		Dar Salah
+1003667	דאלאס	US	Dallas	ג'ורג'יה
+578758	דאריין	US	Darien
+1088760	דובר	US	Dover	ניו ג'רזי
+951804	דיירוט	EG	Dairut
+990927	דובר	US	Dover	אוהיו
+2917375	דווימה		Al-Dawayima
+6474	דונה	DE	Dohna
+986171	דניסון, איווה	US	Denison
+509696	דינקלאגה	DE	Dinklage
+261243	דמניסי	GE	Dmanisi
+979410	דאלאס/יוניברסיטי פארק	US	University Park
+2425651	דונדו	AO	Dundo
+1962715	דליסיאס	MX	Delicias
+983732	דמבלין	PL	Dęblin
+674469	דל מר	US	Del Mar
+41976	דוקום	NL	Dokkum
+1182147	דדדו	US	Dededo
+370495	דהב	EG	Dahab
+79391	דמופוליס	US	Demopolis
+1173023	דאורה	NG	Daura
+5252508	דיר איסתיא		Deir Istiya
+5252511	דיר איבזיע		Deir Ibzi
+620625	דיח'יל	DJ	Dikhil
+525508	דיוסברי	GB	Dewsbury
+72360	דמיטרייב	RU	Dmitriyev
+324971	דומברובה טרנובסקה	PL	Dąbrowa Tarnowska
+2915531	דבורייה		Daburiyya
+754390	דנדלק	US	Dundalk
+200891	דזיארז'ינסק	BY	Dzyarzhynsk
+2890625	דולב		Dolev
+161825	דאון	DE	Daun
+1446993	דהאנגדי	NP	Dhangadhi
+399430	דארובאר	HR	Daruvar
+1588249	דאבו	CI	Dabou
+1033066	דאריא	SY	Darayya
+678980	דימבוקרו	CI	Dimbokro
+157738	דלצ'בו	MK	Delčevo
+372324	דוסון סיטי	CA	Dawson City
+1012921	דבלי	TR	Develi
+5252515	דיר ג'ריר		Deir Jarir
+755632	דלאוור	US	Bear	דלאוור
+2231416	דז'רקנט	KZ	Zharkent
+633789	דומבובאר	HU	Dombóvár
+729447	דובלה	LV	Dobele
+2348734	דיקייטר	US	Decatur	אינדיאנה
+678299	דיקסון	RU	Dikson
+1236465	דולטון	US	Dolton
+578686	דז'ילבריץ	SK	Medzilaborce
+676305	דלה	FR	Delle
+135543	דוחובשינה	RU	Dukhovshchina
+545232	דפנה		Dafna
+1009242	דידקוט	GB	Didcot
+2429627	דוקסברי	US	Duxbury
+748797	דורוג	HU	Dorog
+1002133	דנבאר	GB	Dunbar
+180290	דוביצה	BA	Kozarska Dubica
+3380916	דיר אבו דעיף		Deir Abu Da'if
+1772496	דווילס לייק	US	Devils Lake
+5252501	דיר עמאר		Deir 'Ammar
+972748	דה רידר	US	DeRidder
+1020730	דייטון, טנסי	US	Dayton
+262483	דדווד	US	Deadwood
+141998	דולאר דה אורמו	CA	Dollard-des-Ormeaux
+2609335	דסה-זומה	BJ	Dassa-Zoumé
+372872	דלווינו	AL	Delvinë
+205765	דומברוביץ	UA	Dubrovytsia
+2473572	דריג'את		Drijat
+854940	דבש	HU	Dabas
+27225	דובא	SA	Duba
+158584	דוכוב	CZ	Duchcov
+271564	דושתי	GE	Dusheti
+910985	דינוב	PL	Dynów
+219775	דרז'ניה	UA	Derazhnia
+3240968	ד'ה וילג	US	The Village
+79316	דומאס	US	Dumas
+854933	דונהרסטי	HU	Dunaharaszti
+1458001	דמק	NP	Damak
+58557	דליגסן	DE	Delligsen
+278169	דונאוסטאוף	DE	Donaustauf
+836961	דרזדנקו	PL	Drezdenko
+79248	דיידויל	US	Dadeville
+540333	דורקינג	GB	Dorking
+955474	דוברוש	BY	Dobrush
+1011096	דיל	GB	Deal
+1004605	דרגצ'יט	TR	Dargeçit
+956471	דרוהיצ'ין	BY	Drahichyn
+497373	דארטמות	CA	Dartmouth
+79526	דרדנל	US	Dardanelle
+1019682	דאן	US	Dunn
+1010232	דוילסטאון	US	Doylestown
+727520	דלקית'	GB	Dalkeith
+268656	דוברומיל	UA	Dobromyl
+960518	דיר לדג'	US	Deer Lodge
+3181125	דייטון	US	Dayton	קנטקי
+932648	דידימוטיכו	GR	Didymoteicho
+396482	דוגה רסה	HR	Duga Resa
+899467	דאראבאן	RO	Darabani
+1615161	דורן	NL	Doorn
+428231	דרלינגטון	US	Darlington
+279005	דובשינה	SK	Dobšiná
+888300	דנגריגה	BZ	Dangriga
+17487868	דולורס אידלגו	MX	Dolores Hidalgo
+1007083	דארטמות'	GB	Dartmouth
+289267	דסצ'אנג	CM	Dschang
+123345196	דיר ע'סאנה		Deir Ghassaneh
+1011482	דביר		Dvir
+1516586	דריגס	US	Driggs
+79383	דילינגהאם	US	Dillingham
+905423	דילה	ET	Dila
+967338	דייוויד סיטי	US	David City
+3696182	דיבא אל-פוג'יירה	AE	Dibba Al-Fujairah
+503001	דירוואנגן	DE	Dürrwangen
+995429	דיהרנפורט	PL	Brzeg Dolny
+2665536	דרג'אן	TR	Tercan
+952961	דה סוטו	US	De Soto
+1022769	דנוויל	US	Danville	אינדיאנה
+2367500	דמיטרובסקי	RU	Dmitrovsky District
+2276236	דילון	US	Dillon
+141963	דורואל	CA	Dorval
+1260116	דרויטוויץ'	GB	Droitwich Spa
+755936	דלאוור סיטי	US	Delaware City
+12212638	דנאבה		Dhinnaba
+399261	דוני מיכוליאץ	HR	Donji Miholjac
+1945622	דיביאקה	AL	Divjakë
+889022	דיבנדרה	IR	Divandarreh
+302893	דרהם	GB	Dereham
+1901003	דונדושן	MD	Dondușeni
+1024917	דאון פטריק	GB	Downpatrick
+1932994	דרום ברונסוויק	US	South Brunswick
+892472	דרו	US	Drew
+617987	דהאר	IN	Dhar
+276117	דולחאסקה	RO	Dolhasca
+2364933	דרום סן גבריאל	US	South San Gabriel
+1020477	דקמהרה	ER	Dekemhare
+956621	דויד-הרדוק	BY	Davyd-Haradok
+2358875	דורוגומילובו	RU	Dorogomilovo District
+2721251	דומוני	KM	Domoni
+2058744	דרום אורחובו-בוריסובו	RU	Orekhovo-Borisovo Yuzhnoye District
+1850407	דל נורטה	US	Del Norte
+2366143	דרום מדבדקובו	RU	Yuzhnoye Medvedkovo District
+611982	דנסמויר	US	Dunsmuir
+1263568	דולקה	IN	Dholka
+657290	דוגונדוטצי	NE	Dogondoutchi
+954505	דוברובנה	BY	Dubroŭna
+911301	דונפלדוואר	HU	Dunaföldvár
+1248368	דוליש	GB	Dawlish
+583620	דוואוואניה	HU	Dévaványa
+3428848	דוודהה	NP	Devadaha
+2023476	דנטון	GB	Denton
+2028099	דסטרהאן	US	Destrehan
+985618	דובא	TD	Doba
+3741507	דנילובגרד	ME	Danilovgrad Municipality
+614314	דאנבליין	GB	Dunblane
+406050	דריאנובו	BG	Dryanovo
+405640	דווניה	BG	Devnya
+1015152	דז'יאלושין	PL	Działoszyn
+1963381	דנילובסקי	RU	Danilovsky District
+745088	דוניה סטוביצה	HR	Donja Stubica
+986406	דומברובה ביאלוסטוצקה	PL	Dąbrowa Białostocka
+1130401	דוקיין	US	Duquesne
+1184359	דלאטין	UA	Deliatyn
+375905	דירפילד	US	Deerfield
+781435	דרצ'קה	HU	Derecske
+1233173	דובס פרי	US	Dobbs Ferry
+2418377	דייטון	US	Dighton	מסצ'וסטס
+581790	דנגרוואן	IE	Dungarvan
+2499345	דרונפיל	GB	Dronfield
+1976179	דנקנפילד	GB	Dukinfield
+3452462	דפו	US	Depew
+2625666	דה סמט	US	De Smet
+405341	דווין	BG	Devin
+1019101	דגרפורס	SE	Degerfors
+1264412	דולפור	IN	Dholpur
+16834782	דפנה	TR	Defne
+954618	דוקשיצה	BY	Dokshytsy
+1228928	דוברושקה	CZ	Dobruška
+2216653	דונסקוי	RU	Donskoy District
+1210672	דידסבורי	GB	Didsbury
+372935	דמיאנסק	RU	Demyansk
+1186888	דנבי	GB	Denbigh
+888633	דרגהאן	IR	Dargahan
+819181	דורנבורג-קמבורג	DE	Dornburg-Camburg
+908208	דיבובה	UA	Dubove
+741991	דונגארפור	IN	Dungarpur
+407319	דולובו	BG	Dulovo
+1003279	דובצ'יצה	PL	Dobczyce
+990837	דברזנו	PL	Debrzno
+1159408	דנדנונג	AU	Dandenong
+3411696	דולו	NP	Dullu
+3016777	דנוויל	US	Denville	ניו ג'רזי
+305076	דרוילסדן	GB	Droylsden
+2761728	דארוואד	IN	Dharwad
+525817	דין פונס	AR	Deán Funes
+1001056	דאלבי	AU	Dalby
+2670488	דינמר	UA	Dymer
+3017751	דפטפורד	US	Deptford Township
+407302	דולני צ'יפליק	BG	Dolni chiflik
+3016798	דלראן טאונשיפ	US	Delran Township
+5249966	די ואי	AU	Dee Why
+241396	דמשד	HU	Dömsöd
+1157646	דיר אל-ברשה	EG	Deir el-Bersha
+1012505	דנבוי	IE	Dunboyne
+3621	דויץ	DE	Deutz
+1067464	דברק	ET	Debarq
+285778	דאצ'ט	GB	Datchet
+988761	דנהאם	GB	Denham
+989537	דדוביצ'יי	RU	Dedovichi
+14454194	דוצ'נג	CN	Ducheng Town
+2614267	דהק	IR	Dehaq
+854760	דולהה	UA	Dovhe
+5261124	דיר אבי סעיד	JO	Der Abi Saeed
+1020251	דונון	GB	Dunoon
+3467446	דאלרי	GB	Dalry
+1011478	דרלינגהרסט	AU	Darlinghurst
+2905573	דיפנווין	NL	Diepenveen
+3401722	דיאוואטה	GR	Diavata
+1184149	דלפסהאפן	NL	Delfshaven
+2421009	דונגדי	GB	Donaghadee
+2000489	דומנובקה	UA	Domanivka
+1771468	דקואה	CF	Dekoa
+543032	דבליאצ'ה	RS	Debeljača
+3022297	דנבי דייל	GB	Denby Dale
+5287226	דוקלנדס	AU	Docklands
+5263213	דרי פנסילבניה)	US	Derry Township
+3040050	דרוין	AU	Drouin
+650018	דומבורג	SR	Domburg
+5309255	דראמווין	AU	Drummoyne
+5313549	דולוויץ' היל	AU	Dulwich Hill
+1049706	דרום בריזביין	AU	South Brisbane
+5297180	דונסייד	AU	Doonside
+3634620	דראניקוטה	IN	Dharanikota
+1044083	דומברוויצה	RO	Dumbrăvița
+5242234	דייוויהאלם	GB	Davyhulme
+2540948	דודינגטון, אנגליה	GB	Dodington
+16898193	דז'	RO	Dej
+7757721	דה פונדס	AU	The Ponds
+16898132	דורוחוי	RO	Dorohoi
+5303097	דאונאנד	GB	Downend
+5314775	דנדאס ואלי	AU	Dundas Valley
+3028823	דיולולו	SN	Diouloulou
+5316161	דורל	AU	Dural
+5315441	דנלופ	AU	Dunlop
+5316120	דוראק	AU	Durack
+133698455	דיריאמבה	NI	Diriamba
+31891755	דיריומו	NI	Diriomo
+31569610	דולורס	NI	Dolores

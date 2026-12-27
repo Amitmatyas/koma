@@ -1,0 +1,736 @@
+1794	Франкфурт-на-Майне	DE	Frankfurt
+1794	Франкфурт-на-Майне	DE	Frankfurt		франкфурт ам маин
+1345	Филадельфия	US	Philadelphia	Пенсильвания
+2044	Флоренция	IT	Florence
+3805	Амман	JO	Amman		филадельфия
+9361	Бишкек	KG	Bishkek		фрунзе
+16556	Финикс	US	Phoenix
+3780	Фритаун	SL	Freetown
+1844	Вадуц	LI	Vaduz		фадуц
+17151	Салоники	GR	Thessaloniki		фессалоники
+39709	Де-Мойн	US	Des Moines	Айова	форт де моин
+26600	Фукуока	JP	Fukuoka
+16558	Форт-Уэрт	US	Fort Worth
+16558	Форт-Уэрт	US	Fort Worth		форт ворт
+16558	Форт-Уэрт	US	Fort Worth		форт уорт
+80985	Фес	MA	Fez
+80985	Фес	MA	Fez		фец
+80985	Фес	MA	Fez		фез
+2833	Фрайбург-им-Брайсгау	DE	Freiburg im Breisgau
+68481	Фучжоу	CN	Fuzhou	Фуцзянь
+43301	Фресно	US	Fresno
+43301	Фресно	US	Fresno		фрезно
+459	Пловдив	BG	Plovdiv		филиппополь
+459	Пловдив	BG	Plovdiv		филибе
+28603	Франкфорт	US	Frankfort	Кентукки
+28603	Франкфорт	US	Frankfort	Кентукки	франкфорт кентукки
+173985	Фейсалабад	PK	Faisalabad
+173985	Фейсалабад	PK	Faisalabad		фаисалабад
+13362	Феррара	IT	Ferrara
+13464	Фоджа	IT	Foggia
+165972	Форт-Лодердейл	US	Fort Lauderdale
+165972	Форт-Лодердейл	US	Fort Lauderdale		форт лодердеил флорида
+165972	Форт-Лодердейл	US	Fort Lauderdale		форт лаудердэил
+165972	Форт-Лодердейл	US	Fort Lauderdale		форт лаудердеил
+165972	Форт-Лодердейл	US	Fort Lauderdale		форт лодердэил
+190897	Фиери	AL	Fier
+34412	Фошань	CN	Foshan
+1647	Риека	HR	Rijeka		фиуме
+1647	Риека	HR	Rijeka		флаум
+34126	Фунафути	TV	Funafuti
+81621	Фор-де-Франс	FR	Fort-de-France
+81621	Фор-де-Франс	FR	Fort-de-France		форт рояль
+81621	Фор-де-Франс	FR	Fort-de-France		форт де франс
+122803	Эрзурум	TR	Erzurum		феодосиополь
+132997	Флорианополис	BR	Florianópolis
+25315	Фантхьет	VN	Phan Thiết
+25315	Фантхьет	VN	Phan Thiết		фантхиет
+25315	Фантхьет	VN	Phan Thiết		фантьет
+49268	Форт-Уэйн	US	Fort Wayne
+3798	Фленсбург	DE	Flensburg
+3075	Фюрт	DE	Fürth
+34109	Фарго	US	Fargo
+34109	Фарго	US	Fargo		фарго северная дакота
+13367	Форли	IT	Forlì
+200663	Фаридабад	IN	Faridabad
+82500	Санкт-Пёльтен	AT	St. Pölten		фельтендорф
+79638	Фэрбанкс	US	Fairbanks
+79638	Фэрбанкс	US	Fairbanks		фербэнкс
+79638	Фэрбанкс	US	Fairbanks		фэрбенкс
+79638	Фэрбанкс	US	Fairbanks		фэрбэнкс
+4024	Франкфурт-на-Одере	DE	Frankfurt
+161176	Фукусима	JP	Fukushima
+486329	Фергана	UZ	Fergana
+49220	Фримонт	US	Fremont	Калифорния
+79842	Флагстафф	US	Flagstaff
+36378	Фрибур	CH	Fribourg
+36378	Фрибур	CH	Fribourg		фрибург
+483522	Филлах	AT	Villach
+2138	Фредериктон	CA	Fredericton
+158491	Феодосия		Feodosiia
+3963	Фульда	DE	Fulda
+75026	Фушунь	CN	Fushun
+26509	Фалун	SE	Falun
+26509	Фалун	SE	Falun		фалюн
+179046	Фатехпур-Сикри	IN	Fatehpur Sikri
+52981	Фаэнца	IT	Faenza
+4051	Фридрихсхафен	DE	Friedrichshafen
+146695	Фукуок	VN	Phú Quốc
+360584	Фуян	CN	Fuyang
+490732	Форт-Коллинс	US	Fort Collins
+193190	Фамагуста	CY	Famagusta
+44840	Вильянди	EE	Viljandi		феллин
+271417	Фунабаси	JP	Funabashi
+201618	Фукуи	JP	Fukui
+491128	Фонтана	US	Fontana
+183104	Фельдкирх	AT	Feldkirch
+661038	Фукуяма	JP	Fukuyama
+207998	Фетхие	TR	Fethiye
+6998	Фрайзинг	DE	Freising
+331104	Фейетвилл	US	Fayetteville	Северная Каролина
+490584	Флинт	US	Flint
+219526	Фейетвилл	US	Fayetteville	Арканзас
+3865	Филлинген-Швеннинген	DE	Villingen-Schwenningen
+494723	Фуллертон	US	Fullerton
+44214	Формоса	AR	Formosa
+34750	Фусинь	CN	Fuxin
+79535	Форт-Смит	US	Fort Smith
+68120	Фрауэнфельд	CH	Frauenfeld
+386661	Фудзисава	JP	Fujisawa
+202316	Фос-ду-Игуасу	BR	Foz do Iguaçu
+128269	Фриско	US	Frisco
+1197771	Фусими	JP	Fushimi-ku
+14819	Фрайберг	DE	Freiberg
+323432	Фэрфилд	US	Fairfield	Калифорния
+208818	Футю	JP	Fuchū	Токио
+363391	Фучжоу	CN	Fuzhou	Цзянси
+328613	Фудзи	JP	Fuji
+262684	Фюссен	DE	Füssen
+158893	Фридрихсхайн-Кройцберг	DE	Friedrichshain-Kreuzberg
+48194	Фридек-Мистек	CZ	Frýdek-Místek
+3172	Фемарн	DE	Fehmarn
+6905	Франкенталь	DE	Frankenthal
+472675	Фредерик	US	Frederick	Мэриленд
+506451	Форт-Майерс	US	Fort Myers
+192265	Фокшани	RO	Focșani
+156558	Файзабад	AF	Fayzabad
+504587	Франка	BR	Franca
+459369	Франсвиль	GA	Franceville
+21181	Фредерисия	DK	Fredericia
+571712	Фанчэнган	CN	Fangchenggang
+49194	Фолл-Ривер	US	Fall River
+842411	Файзабад	IN	Faizabad
+849859	Флоренсия	CO	Florencia
+79743	Флоренс	US	Florence	Алабама
+3840	Фельберт	DE	Velbert
+734432	Фудзиэда	JP	Fujieda
+16003	Фюрстенфельдбрук	DE	Fürstenfeldbruck
+3902	Фирзен	DE	Viersen
+82838	Фройденштадт	DE	Freudenstadt
+233733	Ферней-Вольтер	FR	Ferney-Voltaire
+161984	Фастов	UA	Fastiv
+14876	Фёльклинген	DE	Völklingen
+30096	Фредериксберг	DK	Frederiksberg
+2284046	Фишерс	US	Fishers
+821112	Федерал-Уэй	US	Federal Way
+984155	Фолсом	US	Folsom
+16116	Форххайм	DE	Forchheim
+14842	Фалькензе	DE	Falkensee
+5870	Фрайталь	DE	Freital
+516485	Фридберг	DE	Friedberg	Гессен
+54182	Фитчберг	US	Fitchburg
+838769	Фаунтин-Валли	US	Fountain Valley
+496072	Фудзиномия	JP	Fujinomiya
+16096	Фехта	DE	Vechta
+7032	Фильдерштадт	DE	Filderstadt
+744239	Фангареи	NZ	Whangārei
+79252	Финикс-Сити	US	Phenix City
+984264	Франклин	US	Franklin	Теннесси
+623687	Фолкерк	GB	Falkirk
+197386	Фрязино	RU	Fryazino
+54766	Фалькенберг	SE	Falkenberg
+720952	Фирузабад	IR	Firuzabad
+251325	Фёклабрук	AT	Vöcklabruck
+496056	Фарель	DE	Varel
+27452	Фредериксхавн	DK	Frederikshavn
+486551	Ферден	DE	Verden
+734532	Фукая	JP	Fukaya
+988568	Фреймингхем	US	Framingham
+495809	Фудзими	JP	Fujimi	Сайтама
+317813	Фусса	JP	Fussa
+988691	Фостер-Сити	US	Foster City
+82676	Фильине-Вальдарно	IT	Figline Valdarno
+593156	Фарах	AF	Farah
+16064	Фюрстенвальде	DE	Fürstenwalde
+754635	Фэрфилд	US	Fairfield	Коннектикут
+1011538	Фурейдис		Fureidis
+126624	Форт-Мак-Марри	CA	Fort McMurray
+983761	Форт-Додж	US	Fort Dodge
+7022	Фелльбах	DE	Fellbach
+1012695	Фармингтон	US	Farmington	Нью-Мексико
+202272	Флорина	GR	Florina
+572545	Форст	DE	Forst
+821337	Фукурои	JP	Fukuroi
+985584	Фон-дю-Лак	US	Fond du Lac
+375314	Фолкстон	GB	Folkestone
+989919	Фармингтон-Хилс	US	Farmington Hills
+830669	Фоксборо	US	Foxborough
+165422	Франсистаун	BW	Francistown
+590191	Финдли	US	Findlay
+584340	Форт-Пирс	US	Fort Pierce
+547071	Фарнборо	GB	Farnborough	Англия
+503056	Феринихинг	ZA	Vereeniging
+30980	Флайинг-Фиш-Коув	AU	Flying Fish Cove
+30958	Филипсбург	SX	Philipsburg
+873590	Фудзимино	JP	Fujimino
+954855	Фергусон	US	Ferguson
+507194	Фридберг	DE	Friedberg	Бавария
+16055	Фирнхайм	DE	Viernheim
+3355306	Фукутияма	JP	Fukuchiyama
+647508	Фудзиёсида	JP	Fujiyoshida
+6823	Фрехен	DE	Frechen
+375020	Фатса	TR	Fatsa
+842472	Флорида	UY	Florida
+21165	Фальчёпинг	SE	Falköping
+501785	Фэрфакс	US	Fairfax
+10933	Фрёнденберг-на-Руре	DE	Fröndenberg
+492342	Фредериксберг	US	Fredericksburg	Виргиния
+653613	Фримонт	US	Fremont	Небраска
+697548	Фаворитен	AT	Favoriten
+588905	Финстервальде	DE	Finsterwalde
+278312	Фильсхофен-ан-дер-Донау	DE	Vilshofen an der Donau
+721034	Феса	IR	Fasa
+597842	Флоренс	US	Florence	Южная Каролина
+772596	Флугервилл	US	Pflugerville
+61928	Файхинген-на-Энце	DE	Vaihingen an der Enz
+202828	Фрипорт	US	Freeport	Иллинойс
+657199	Франку-да-Роша	BR	Franco da Rocha
+1646103	Франсиску-Морату	BR	Francisco Morato
+596486	Фудзиока	JP	Fujioka
+636684	Флориссант	US	Florissant
+559637	Фризойте	DE	Friesoythe
+845754	Флоренс	US	Florence	Аризона
+1003392	Формоза	BR	Formosa
+264645	Флоридсдорф	AT	Floridsdorf
+478029	Фалмут	GB	Falmouth
+1646968	Феррас-ди-Васконселус	BR	Ferraz de Vasconcelos
+14903	Фёрде	DE	Voerde
+79653	Форт-Пейн	US	Fort Payne
+492503	Фритцлар	DE	Fritzlar
+79502	Фэрхоп	US	Fairhope
+3448655	Форест-Гров	US	Forest Grove
+53907	Флото	DE	Vlotho
+982364	Фарр	US	Pharr
+278352	Фрайлассинг	DE	Freilassing
+4549	Фаррухабад	IN	Farrukhabad
+164488	Фёлькермаркт	AT	Völkermarkt
+483000	Фармингтон	US	Farmington	Юта
+177861	Фэрибо	US	Faribault
+180333	Фоча	BA	Foča
+867573	Фрипорт	BS	Freeport
+1780350	Фаридкот	IN	Faridkot
+3367868	Фулем	GB	Fulham
+2917294	Фассута		Fassuta
+507533	Фельдкирхен	AT	Feldkirchen in Kärnten
+985560	Флоренс	US	Florence	Кентукки
+934308	Фримонт	US	Fremont	Огайо
+627742	Фридрихсдорф	DE	Friedrichsdorf
+829842	Форсса	FI	Forssa
+1018913	Факуа		Faqqua
+973923	Фредериксберг	US	Fredericksburg	Техас
+942254	Франклин	US	Franklin	Массачусетс
+31820343	Фаунтин-Хилс	US	Fountain Hills
+990122	Фада-Нгурма	BF	Fada N’Gourma
+1975464	Фергус-Фолс	US	Fergus Falls
+1816543	Фреснильо	MX	Fresnillo
+989941	Форт-Морган	US	Fort Morgan
+849835	Фрай-Бентос	UY	Fray Bentos
+498023	Фуццу	JP	Futtsu
+2001693	Фэрмонт	US	Fairmont	Западная Виргиния
+197393	Фурманов	RU	Furmanov
+849434	Фуэфуки	JP	Fuefuki
+825700	Фукуцу	JP	Fukutsu
+976183	Флауэр-Маунд	US	Flower Mound
+502418	Фойхтванген	DE	Feuchtwangen
+71166	Флёа	DE	Flöha
+200528	Фреден	DE	Vreden
+985346	Филмор	US	Fillmore
+541161	Филипсбург	DE	Philippsburg
+500107	Форт-Портал	UG	Fort Portal
+983769	Франклин	US	Franklin	Индиана
+985235	Фридли	US	Fridley
+1012894	Финике	TR	Finike
+2004440	Фазенда-Риу-Гранди	BR	Fazenda Rio Grande
+634011	Фудзиидера	JP	Fujiidera
+197383	Фокино	RU	Fokino	Приморский край
+686775	Футю	JP	Fuchū-shi	Хиросима
+782494	Фейетвилл	US	Fayetteville	Джорджия
+55904	Фольянизе	IT	Foglianise
+1003250	Фонтейн	US	Fountain
+985524	Фаллон	US	Fallon
+1018317	Фэрборн	US	Fairborn
+839802	Фултон	US	Fulton	Миссури
+82717	Фуртванген	DE	Furtwangen im Schwarzwald
+1002506	Фэрфилд	US	Fairfield	Огайо
+71104	Франкенберг	DE	Frankenberg	Саксония
+989955	Фандербейлпак	ZA	Vanderbijlpark
+225375	Ферль	DE	Verl
+47062	Фернандо-де-ла-Мора	PY	Fernando de la Mora
+143140	Фрайштадт	AT	Freistadt
+654738	Фурано	JP	Furano
+197385	Фролово	RU	Frolovo
+408744	Фолс-Черч	US	Falls Church
+1986533	Фармингтон	US	Farmington	Миннесота
+1191112	Фрута	US	Fruita
+8711	Фабро	IT	Fabro
+968752	Фармигтон	US	Farmington
+660453	Фойтсберг	AT	Voitsberg
+476497	Френдсвуд	US	Friendswood
+320629	Фюме	FR	Fumay
+569651	Фельмар	DE	Vellmar
+573603	Франкенберг	DE	Frankenberg	Гессен
+1000656	Филикстоу	GB	Felixstowe
+1978857	Форест-Лейк	US	Forest Lake
+509604	Фортуна	US	Fortuna
+817268	Фукагава	JP	Fukagawa
+986316	Форт-Мадисон	US	Fort Madison
+848909	Форт-Уильям	GB	Fort William
+10763	Фробург	DE	Frohburg
+1921294	Фоча	TR	Foça district
+979901	Форт-Стоктон	US	Fort Stockton
+502378	Фрайунг	DE	Freyung
+512293	Фойхт	DE	Feucht
+61840	Фрайберг-на-Неккаре	DE	Freiberg am Neckar
+733744	Филадельфия	PY	Filadelfia
+862740	Флоренс	US	Florence	Орегон
+79403	Форрест-Сити	US	Forrest City
+984368	Форт-Уолтон-Бич	US	Fort Walton Beach
+10946	Фройденберг	DE	Freudenberg	Северный Рейн-Вестфалия
+521018	Фильсбибург	DE	Vilsbiburg
+1523514	Фалмут	US	Falmouth	Массачусетс
+2018193	Франкфорт	US	Frankfort	Индиана
+314922	Флёрюс	BE	Fleurus
+504787	Фольках	DE	Volkach
+579180	Форт-Брагг	US	Fort Bragg
+1142777	Фрунзенский район	RU	Frunzensky District	Санкт-Петербург
+225334	Ферсмольд	DE	Versmold
+2028768	Фьюквей-Варина	US	Fuquay-Varina
+10786	Ферентилло	IT	Ferentillo
+1998331	Форт-Томас	US	Fort Thomas
+654046	Фицджералд	US	Fitzgerald
+2359107	Флоренсио-Варела	AR	Florencio Varela
+985171	Фэрмонт	US	Fairmont	Миннесота
+147633	Фечау	DE	Vetschau/Spreewald
+202726	Франклин	US	Franklin	Нью-Гэмпшир
+661272	Фюрстенфельд	AT	Fürstenfeld
+2855736	Феркеседугу	CI	Ferkessédougou
+1913937	Фэрфилд	US	Fairfield	Айова
+1975746	Фернандина-Бич	US	Fernandina Beach
+622593	Флёрсхайм-ам-Майн	DE	Flörsheim am Main
+650239	Филиппвиль	BE	Philippeville
+756581	Франтишкови-Лазне	CZ	Františkovy Lázně
+585613	Фельтен	DE	Velten
+197382	Фокино	RU	Fokino	Брянская область
+783854	Форт-Худ	US	Fort Hood
+503140	Фоэнштраус	DE	Vohenstrauß
+2561181	Фаридпур	BD	Faridpur	Фаридпур
+2682017	Фэрвью	US	Fairview
+534593	Фёринген	DE	Vöhringen
+502370	Фурт-им-Вальд	DE	Furth im Wald
+79722	Фэрфилд	US	Fairfield	Алабама
+935334	Филадельфия	US	Philadelphia	Миссисипи
+1445183	Франклин	US	Franklin	Висконсин
+201439	Фаниполь	BY	Fanipaĺ
+514636	Фонтейнбло	US	Fountainbleau
+53259	Фьюмичелло	IT	Fiumicello
+247620	Филяково	SK	Fiľakovo
+1994833	Фейжо	BR	Feijó
+1570633	Фичберг	US	Fitchburg
+1088690	Филлипсберг	US	Phillipsburg
+504499	Фрайштадт	DE	Freystadt
+536559	Фаллендар	DE	Vallendar
+1242441	Фрум	GB	Frome
+979126	Форни	US	Forney
+974074	Факатане	NZ	Whakatāne
+46863	Фалькенштайн	DE	Falkenstein	Саксония
+95102	Форминьяна	IT	Formignana
+69780	Фрайенбах	CH	Freienbach
+1017943	Фэрем	GB	Fareham
+69754	Фолькетсвиль	CH	Volketswil
+672717	Фельдбах	AT	Feldbach
+10794	Фикулле	IT	Ficulle
+1452991	Фирозабад	IN	Firozabad
+633500	Фэншань	TW	Fongshan District
+505718	Фюрстенау	DE	Fürstenau
+5948920	Фердис	IR	Fardis
+64147	Фисп	CH	Visp
+656196	Фуэнкарраль — Эль-Пардо	ES	Fuencarral-El Pardo
+720397	Фердоус	IR	Ferdows
+533535	Фолькмарзен	DE	Volkmarsen
+2384761	Франкфорт	US	Frankfort	Иллинойс
+607417	Фредерик	US	Frederick	Колорадо
+743287	Фармингтон	US	Farmington	Коннектикут
+258787	Фихтах	DE	Viechtach
+1012507	Флитвуд	GB	Fleetwood
+499867	Фиссельхёфеде	DE	Visselhövede
+539630	Фрайнсхайм	DE	Freinsheim
+1705361	Фаулер	US	Fowler
+966396	Фестус	US	Festus
+660687	Фельден-ам-Вёртерзе	AT	Velden am Wörther See
+2232317	Форт-Скотт	US	Fort Scott
+938229	Форест	US	Forest
+251778	Фобург-на-Дунае	DE	Vohburg an der Donau
+502780	Форхтенберг	DE	Forchtenberg
+505478	Фогтсбург	DE	Vogtsburg im Kaiserstuhl
+260197	Форт-Валли	US	Fort Valley
+1404724	Фени	BD	Feni
+1279784	Фолбрук	US	Fallbrook
+2160623	Фловуд	US	Flowood
+985596	Фарсала	GR	Farsala
+3261359	Фэрберн	US	Fairburn
+643617	Флорида	CU	Florida
+256810	Фюрстенцелль	DE	Fürstenzell
+2895854	Фких-Бен-Салах	MA	Fkih Ben Saleh
+1408146	Ферри-Пасс	US	Ferry Pass
+311539	Фюрстенберг	DE	Fürstenberg/Havel
+756596	Филиаши	RO	Filiași
+1996181	Физули	AZ	Fuzuli
+973970	Фэрфилд	US	Fairfield	Техас
+1481	Фельсберг	DE	Felsberg
+197356	Фатеж	RU	Fatezh
+986077	Фридлант	CZ	Frýdlant
+996509	Форфар	GB	Forfar
+1323073	Фрипорт	US	Freeport	Нью-Йорк
+1406927	Ферндейл	US	Ferndale	Мичиган
+610514	Ферлах	AT	Ferlach
+570094	Фалькенберг	DE	Falkenberg/Elster
+129980	Филлмор	US	Fillmore
+871601	Фризах	AT	Friesach
+643160	Фарнем	GB	Farnham
+21065	Фридрихштадт	DE	Friedrichstadt
+1010673	Флемингтон	US	Flemington
+3345842	Фаридпур-Садар	BD	Faridpur Sadar Upazila
+41974	Франекер	NL	Franeker
+1430807	Феке	TR	Feke
+959375	Фрипорт	US	Freeport	Техас
+430470	Фатик	SN	Fatick
+226013	Форкс	US	Forks
+504758	Фельбург	DE	Velburg
+1022984	Фарим	GW	Farim
+1811625	Фултон	US	Fulton	Миссисипи
+949709	Фрут-Ков	US	Fruit Cove
+520025	Фридрихрода	DE	Friedrichroda
+981537	Флоресвилл	US	Floresville
+985617	Фагерста	SE	Fagersta
+994756	Флаглер-Бич	US	Flagler Beach
+1913741	Форест-Сити	US	Forest City	Айова
+79370	Фейетт	US	Fayette	Алабама
+497115	Фромборк	PL	Frombork
+367441	Фэрфилд	US	Fairfield	Иллинойс
+666696	Фонтен-л'Эвек	BE	Fontaine-l'Évêque
+508358	Фронт-Ройал	US	Front Royal
+508107	Фильзек	DE	Vilseck
+2152309	Фрунзенский район	BY	Frunzyenski District
+200549	Фелен	DE	Velen
+1000115	Фавершам	GB	Faversham
+387737	Фалфьюрриас	US	Falfurrias
+720478	Фос-ла-Виль	BE	Fosses-la-Ville
+523119	Фолкстон	US	Folkston
+2078085	Фалешты		Fălești
+550828	Фридрихсталь	DE	Friedrichsthal
+503743	Фраммерсбах	DE	Frammersbach
+529853	Фрайбург	DE	Freyburg
+46009	Фридланд	DE	Friedland
+504062	Фишах	DE	Fischach
+847769	Филипстад	SE	Filipstad
+374219	Фростберг	US	Frostburg
+1200999	Фарафенни	GM	Farafenni
+61827	Фройденберг	DE	Freudenberg	Баден-Вюртемберг
+4493336	Фулбария	BD	Fulbaria Upazila
+1000129	Финспонг	SE	Finspång
+50871	Фалькенштайн	DE	Falkenstein/Harz	Саксония-Анхальт
+565523	Фререн	DE	Freren
+2896251	Фокс-Лейк	US	Fox Lake
+713300	Флоранвиль	BE	Florenville
+830652	Фот	HU	Fót
+150217	Финчли	GB	Finchley
+81061	Фельберг	DE	Vellberg
+570394	Флорштадт	DE	Florstadt
+955565	Фэрбери	US	Fairbury
+2425470	Фрейзер	US	Fraser
+668695	Френштат-под-Радгоштем	CZ	Frenštát pod Radhoštěm
+79442	Фармингтон	US	Farmington	Арканзас
+80816	Фуладшехр	IR	Fuladshahr
+289483	Флоренс	US	Florence	Колорадо
+597122	Фуше-Круя	AL	Fushë-Krujë
+1456064	Фрия	GN	Fria
+529719	Френсдорф	DE	Frensdorf
+1369658	Фармингтон	US	Farmington	Мичиган
+588257	Фейетвилл	US	Fayetteville	Теннесси
+350001	Франклин	US	Franklin	Виргиния
+2151629	Фуман	IR	Fuman
+985728	Фукусима-ку	JP	Fukushima-ku
+661519	Фронлайтен	AT	Frohnleiten
+2072887	Флорешты	MD	Florești
+1570350	Форт-Аткинсон	US	Fort Atkinson
+1864767	Филомат	US	Philomath
+2483749	Форест-Парк	US	Forest Park
+27774	Флен	SE	Flen
+994762	Фоли	US	Foley
+1133554	Франклин	US	Franklin	Пенсильвания
+506549	Фридинген-на-Дунае	DE	Fridingen an der Donau
+569604	Фэнъюань	TW	Fengyuan District
+1428848	Флинт	GB	Flint
+1907019	Фрипорт	US	Freeport	Флорида
+83117	Фёренбах	DE	Vöhrenbach
+1004231	Фудзикавагутико	JP	Fujikawaguchiko
+2443731	Флорида-Ридж	US	Florida Ridge
+594276	Фишаменд	AT	Fischamend
+2101663	Фиш-Хоук	US	Fish Hawk
+993774	Форт-Майерс-Бич	US	Fort Myers Beach
+1020010	Флурё	NO	Florø
+582942	Фладунген	DE	Fladungen
+754010	Форт-Вашингтон	US	Fort Washington
+662080	Финкенштайн-ам-Факер-Зе	AT	Finkenstein am Faaker See
+65506	Флавиль	CH	Flawil
+1000232	Фолкон-Хайтс	US	Falcon Heights
+44388	Фгура	MT	Fgura
+960505	Форсайт	US	Forsyth
+71108	Фрауэнштайн	DE	Frauenstein
+532046	Фишен-им-Альгой	DE	Fischen im Allgäu
+1010131	Фридлант-над-Остравици	CZ	Frýdlant nad Ostravicí
+516769	Фая-Ларжо	TD	Faya-Largeau
+698577	Фрастанц	AT	Frastanz
+502992	Флаксланден	DE	Flachslanden
+832807	Флориана	MT	Floriana
+2323206	Фалмут	US	Falmouth	Мэн
+2301375	Форест-Сити	US	Forest City	Флорида
+967406	Фейетт	US	Fayette	Миссури
+755132	Ферндейл	US	Ferndale	Мэриленд
+288109	Фондо	IT	Fondo
+1007407	Форт-Саскачеван	CA	Fort Saskatchewan
+3345751	Факирхат	BD	Fakirhat Upazila
+2293233	Фрутвилл	US	Fruitville
+13058	Фрутильяр	CL	Frutillar
+851048	Фэджет	RO	Făget
+551234	Фельден	DE	Velden	Бавария
+740915	Фульнек	CZ	Fulnek
+1525398	Фарукнагар	IN	Farooqnagar
+4481240	Фаридпур	BD	Faridpur Upazila	Раджшахи
+3069604	Ферндейл	US	Ferndale	Калифорния
+661694	Фёзендорф	AT	Vösendorf
+278250	Фёльс	AT	Völs
+998027	Филёвский Парк	RU	Filyovsky Park District
+1823019	Фэрвью-Шорс	US	Fairview Shores
+425646	Фигиг	MA	Figuig
+734696	Флит	GB	Fleet
+1453617	Фрипорт	US	Freeport	Мэн
+981214	Фаруэлл	US	Farwell
+202007	Фомп	AT	Vomp
+967748	Флашинг	US	Flushing	Мичиган
+974124	Франклин	US	Franklin	Техас
+2321858	Ферейдуншехр	IR	Fereydunshahr
+1963181	Фили-Давыдково	RU	Fili-Davydkovo District
+755026	Форт-Мид	US	Fort Meade
+621483	Фильмар	DE	Villmar
+2300469	Фармингтон	US	Farmington	Мэн
+1997138	Фронтера	MX	Frontera	Коауила
+285655	Форт-Бентон	US	Fort Benton
+1348951	Фудзисаки	JP	Fujisaki
+558589	Фельден	DE	Velden	Бавария
+661811	Форхдорф	AT	Vorchdorf
+1375202	Фармвилл	US	Farmville
+964710	Фындыклы	TR	Fındıklı
+2421737	Фелаверджан	IR	Falavarjan
+2340133	Феризли	TR	Ferizli district
+991627	Флорал-Парк	US	Floral Park
+1192007	Форт-Шевченко	KZ	Fort-Shevchenko
+2325495	Фарсан	IR	Farsan
+138873	Фрейсербург	GB	Fraserburgh
+30042	Флора	PH	Flora
+2076191	Фармингтон	US	Farmington	Нью-Гэмпшир
+923254	Фундуля	RO	Fundulea
+672464	Фельдкирхен-Грац	AT	Feldkirchen bei Graz
+13049	Фрейре	CL	Freire
+2005247	Фейетт	US	Fayette	Миссисипи
+508274	Фриккенхаузен-на-Майне	DE	Frickenhausen am Main
+1397011	Фарнуэрт	GB	Farnworth
+1207159	Фукусаки	JP	Fukusaki
+701312	Файхтен-на-Альце	DE	Feichten
+1403187	Фелипе-Каррильо-Пуэрто	MX	Felipe Carrillo Puerto
+2423750	Ферн-Парк	US	Fern Park
+745657	Фехердьярмат	HU	Fehérgyarmat
+1203107	Фусо	JP	Fusō-chō
+1026069	Фирузкух	IR	Firuzkuh
+840381	Флэтбуш	US	Flatbush
+275904	Флэмынзи	RO	Flămânzi
+2620432	Фриденбург	ZA	Vredenburg
+911642	Физешабонь	HU	Füzesabony
+13062	Футроно	CL	Futrono
+985562	Фада	TD	Fada
+1002823	Фомбони	KM	Fomboni
+602739	Форт Карсон	US	Fort Carson
+430494	Фериман	IR	Fariman
+678884	Фьени	RO	Fieni
+2714615	Феридункенар	IR	Fereydunkenar
+3569718	Фолсбург	US	Fallsburg
+1429333	Флорел-Сити	US	Floral City
+2614253	Фаррохшехр	IR	Farrokh Shahr
+1347642	Фукаура	JP	Fukaura
+2737048	Фармингдейл	US	Farmingdale
+1204145	Фудзими	JP	Fujimi	Нагано
+2568532	Флитвик	GB	Flitwick
+964399	Форт-Леонард-Вуд	US	Fort Leonard Wood
+2422037	Форт-Пирс-Норт	US	Fort Pierce North
+3461541	Фредония	US	Fredonia
+537692	Филтон	GB	Filton
+527536	Франклин	US	Franklin Township	Нью-Джерси
+2443674	Форт-Майерс-Шорс	US	Fort Myers Shores
+1796191	Фредериксверк	DK	Frederiksværk
+141743	Фарнем	CA	Farnham
+2428830	Фасселс-Конер	US	Fussels Corner
+23021	Форт-Сент-Джон	CA	Fort St. John
+368429	Фельшожольца	HU	Felsőzsolca
+252173	Фельдмохинг-Хазенбергль	DE	Feldmoching-Hasenbergl
+1136771	Франкстон, Виктория	AU	Frankston
+673008	Фёкламаркт	AT	Vöcklamarkt
+4166604	Фарискур	EG	Faraskur
+2569221	Формби	GB	Formby
+754794	Форест-Глен	US	Forest Glen
+276128	Фрасин	RO	Frasin
+1077969	Фрихолд	US	Freehold Township
+753603	Фолстон	US	Fallston
+1406936	Ферндаун	GB	Ferndown
+1440541	Фраита	MA	Fraita
+1323063	Фэрпорт	US	Fairport
+1351723	Фудзикава	JP	Fujikawa
+2423782	Форт-Пирс-Саут	US	Fort Pierce South
+3547421	Фоборг	DK	Faaborg
+666831	Флин-Флон	CA	Flin Flon
+597843	Фарана	GN	Faranah
+237650	Фейкенхэм	GB	Fakenham
+2125254	Феверстоун	GB	Featherstone
+2346848	Фейлсуэрт	GB	Failsworth
+1303800	Форсхага	SE	Forshaga
+1010531	Форрес	GB	Forres
+82334	Фили	GB	Filey
+1015949	Финснес	NO	Finnsnes
+1395079	Фамаилья	AR	Famaillá
+1444866	Франкфурт-Вест	DE	Frankfurt-West
+538031	Фронтера-Комалапа	MX	Frontera Comalapa
+1771049	Фейзабад	IR	Feyzabad
+2464851	Фродшем	GB	Frodsham
+2627749	Феррашбенд	IR	Farashband
+3077142	Форекарья	GN	Forécariah
+718412	Фусин	TW	Fuxing Township
+2143690	Ферреньяфе	PE	Ferreñafe
+3708246	Филипстаун	US	Philipstown
+919719	Форт-Эдвард	US	Fort Edward
+1420757	Фишхук	US	Fishhook
+3071111	Фианга	TD	Fianga
+2895759	Финчампстед	GB	Finchampstead
+1656032	Форест-Гейт	GB	Forest Gate
+3120872	Фризенфен	NL	Vriezenveen
+2448297	Фронтера	MX	Frontera	Табаско
+13051	Фрейрина	CL	Freirina
+715654	Фанъюань	TW	Fangyuan Township
+1205781	Фукути	JP	Fukuchi
+3087520	Фреско	CI	Fresco
+7181259	Фелпс	US	Phelps
+5455097	Фишкилл	US	Fishkill
+1375761	Форт-Белвуар	US	Fort Belvoir
+918790	Фёдоровский	RU	Fyodorovsky
+957826	Фаменин	IR	Famenin
+2092179	Финглас	IE	Finglas
+663599	Фарингдон	GB	Faringdon
+1424548	Фримли	GB	Frimley
+1439847	Фумбан	CM	Foumban
+2370892	Фунес	AR	Funes
+2587941	Фарап	TM	Farap
+934180	Форт-Анн	US	Fort Ann
+4493130	Фрунзенский район	RU	Frunzenskiy District, Yaroslavl	Ярославская область
+2652472	Фортин	MX	Fortín de las Flores
+992577	Фейлдинг	NZ	Feilding
+2424368	Фремингтон	GB	Fremington
+2620832	Фирурек	IR	Firuraq
+1004189	Фросен	SE	Frösön
+5483461	Франсиско-Мадеро	MX	Francisco I. Madero	Коауила
+713748	Фэнлинь	TW	Fenglin Township
+13052	Фресия	CL	Fresia
+3505731	Форт-Льюис	US	Fort Lewis
+1234233	Фордингбридж	GB	Fordingbridge
+718425	Фэньюань	TW	Fenyuan Township
+707992	Фули	TW	Fuli Township
+2423455	Феннудж	IR	Fanuj
+1007702	Флоренсия	CU	Florencia
+767962	Файинген	DE	Vaihingen
+395107	Февральск	RU	Fevralsk
+122566	Финсбери-Парк	GB	Finsbury Park
+579610	Филотеи	GR	Filothei
+707843	Фанляо	TW	Fangliao Township
+2158248	Федераль	AR	Federal
+1469378	Фряново	RU	Fryanovo
+10896210	Фэнчэн	CN	Fengcheng Town, Wenshui
+283382	Ферихилл	GB	Ferryhill
+11063324	Фугу	CN	Fugu
+5466574	Футскрей	AU	Footscray
+10498783	Фредрикстад	NO	Fredrikstad
+2537108	Филиатра	GR	Filiatra
+4493122	Фрунзенский район	RU	Frunzensky District	Владимирская область
+2107368	Форбс	AU	Forbes
+993990	Фелддриф	ZA	Velddrif
+3849531	Фонтанка	UA	Fontanka
+3073074	Фиче	ET	Fiche
+2633343	Фешем	IR	Fasham
+5430219	Фэрфилд	AU	Fairfield
+2421225	Фермехин	IR	Farmahin
+2428909	Фрешвотер	GB	Freshwater
+12230247	Файда	IQ	Fayda
+123229	Фарнборо	GB	Farnborough	Англия
+9264038	Фридек	CZ	Frýdek
+2749703	Фоли	GB	Fawley
+2227185	Фелпхэм	GB	Felpham
+943414	Фанрейнсдорп	ZA	Vanrhynsdorp
+1003349	Филлирсдорп	ZA	Villiersdorp
+2420935	Фехредж	IR	Fahraj
+3738824	Фалёнки	RU	Falyonki
+718421	Фаньлу	TW	Fanlu Township
+14110506	Фаньчэн	CN	Fancheng Town
+5430902	Фейрвотер	GB	Fairwater
+4493127	Фрунзенский район	RU	Frunzenskiy rayon, Saratov	Саратовская область
+1413774	Филипьяс	GR	Filippiada
+2472092	Фреклетон	GB	Freckleton
+20262201	Филомено-Мата	MX	Filomeno Mata
+4493123	Фрунзенский район	RU	Frunzensky District	Приморский край
+611065	Фарингтон	GB	Farington
+3700950	Форносово	RU	Fornosovo
+4482976	Ферзиково	RU	Ferzikovo
+694633	Фиктринг	AT	Viktring
+2334717	Фулборн	GB	Fulbourn
+5511310	Физабад	TT	Fyzabad
+5503096	Фрешуотер	AU	Freshwater
+4454196	Фордбридж	GB	Fordbridge
+431822	Фрамптон Коттерелл	GB	Frampton Cotterell
+3189502	Фиштофт	GB	Fishtoft
+19836307	Фурмановское городское поселение	RU	Furmanovskoye urban settlement
+13978361	Фучэн	CN	Fucheng Town
+2424844	Фронтера-Коросаль	MX	Frontera Corozal
+4118513	Фдалате	MA	Fdalate
+4481450	Фатикчхари	BD	Fatikchari
+693269	Флунтерн	CH	Fluntern
+4481391	Фастовецкая	RU	Fastovetskoe
+1418669	Фик	ET	Fiq
+1427991	Флемингтон	AU	Flemington
+5508514	Фулвелл	GB	Fulwell
+5866025	Франсиско-Мадеро	MX	Francisco I. Madero	Наярит
+5478082	Фрамвелгейт-Мур	GB	Framwellgate Moor
+4493002	Фролы	RU	Froly
+5429868	Фейл-Ок	GB	Fair Oak
+5470588	Форсбрук	GB	Forsbrook
+2073890	Фронтера	AR	Frontera
+5491137	Франклин	AU	Franklin
+4492998	Фроловское сельское поселение	RU	Frolovskoe rural settlement
+1392441	Фарланд	DE	Fahrland
+4491961	Форносовское городское поселение	RU	Fornosovskoye urban settlement
+4494189	Фёдоровское городское поселение	RU	Fyodorovskoye urban settlement
+141455539	Франсиско Палависини	NI	Francisco Palavicini

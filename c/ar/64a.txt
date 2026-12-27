@@ -1,0 +1,491 @@
+1953	يريفان	AM	Yerevan
+3692	الرياض	SA	Riyadh		يمامه
+1404	يوترسن	DE	Uetersen
+34647	جوهانسبرغ	ZA	Johannesburg		يوهانسبرغ
+34647	جوهانسبرغ	ZA	Johannesburg		يوهانسبورغ
+38283	يوكوهاما	JP	Yokohama
+3808	ياوندي	CM	Yaoundé
+35484	المدينة المنورة	SA	Medina		يثرب
+37995	يانغون	MM	Yangon
+37995	يانغون	MM	Yangon		يانجون
+25287	غوتنبرغ	SE	Gothenburg		يوتوبوري
+887	يكاترينبورغ	RU	Yekaterinburg
+3768	ياموسوكرو	CI	Yamoussoukro
+6610	ياكوتسك	RU	Yakutsk
+6610	ياكوتسك	RU	Yakutsk		ياقوتسك
+42462	يورك	GB	York
+2423	ياروسلافل	RU	Yaroslavl
+11959	لقنت	ES	Alicante		يكانته
+11959	لقنت	ES	Alicante		يقنت
+11959	لقنت	ES	Alicante		يكنت
+11959	لقنت	ES	Alicante		يكانتي
+7568	يوغياكارتا	ID	Yogyakarta
+3150	ينا	DE	Jena
+3150	ينا	DE	Jena		يينا
+3150	ينا	DE	Jena		ينا المانيا
+40816	بنغازي	LY	Benghazi		يوسيبريدس ليبيا
+40816	بنغازي	LY	Benghazi		ينغازي
+46852	ياش	RO	Iași
+180294	يافا		Jaffa
+182394	يزد	IR	Yazd
+182394	يزد	IR	Yazd		يازد
+134620	يوفاسكولا	FI	Jyväskylä
+128499	يالطا		Yalta
+128499	يالطا		Yalta		يالطه
+6088	ألساندريا	IT	Alessandria		يساندريا
+211243	ينشوان	CN	Yinchuan
+5449	يوشكار-أولا	RU	Yoshkar-Ola
+200030	اللاذقية	SY	Latakia		ياريموتا
+186237	يوينسو	FI	Joensuu
+25415	يونشوبينغ	SE	Jönköping
+171224	يوجين	US	Eugene
+178382	يورمالا	LV	Jūrmala
+210493	يانتاى	CN	Yantai
+7859	يوجنو-ساخالينسك	RU	Yuzhno-Sakhalinsk
+128114	يونكيرس	US	Yonkers
+179830	يلغافا	LV	Jelgava
+57906	يانغتشو	CN	Yangzhou
+122563	يو كلير	US	Eau Claire
+2061	يلونايف	CA	Yellowknife
+25748	يفله	SE	Gävle
+25748	يفله	SE	Gävle		يافل
+25748	يفله	SE	Gävle		يافله
+450625	أليتس	LT	Alytus
+142811	ألينتاون	US	Allentown
+217698	يفانغ	CN	Weifang
+167677	يفنه		Yavne
+71266	ييتشانغ	CN	Yichang
+743218	يونافا	LT	Jonava
+205942	يالوة	TR	Yalova
+79820	يوما	US	Yuma
+151958	يوييانغ	CN	Yueyang
+102728	يبر	BE	Ypres
+183199	يوانينا	GR	Ioannina
+183199	يوانينا	GR	Ioannina		يانينه
+200578	يوكوسوكا، كاناغاوا	JP	Yokosuka
+57866	يانتشنغ	CN	Yancheng
+205526	ياماغاتا، ياماغاتا	JP	Yamagata
+17872	أليس سبرينغز	AU	Alice Springs
+57756	يانيونغانغ	CN	Lianyungang
+427265	ييبن	CN	Yibin
+75150	ينغكو	CN	Yingkou
+207876	ياماغوتشي	JP	Yamaguchi
+266014	يونغتشو	CN	Yongzhou
+138311	إليزابيث	US	Elizabeth
+210292	يوزغاد	TR	Yozgat
+416669	يييانغ	CN	Yiyang
+59209	يانغجيانغ	CN	Yangjiang
+158006	يافورجنو	PL	Jaworzno
+515388	يانان	CN	Yan'an
+73073	يونتشنغ	CN	Yuncheng
+571918	يولين، قوانغشى	CN	Yulin
+167582	يوكنعام		Yokneam Illit
+2282208	يطا		Yatta
+126995	ينان	CN	Weinan
+183111	يهلافا	CZ	Jihlava
+59233	يانفو	CN	Yunfu
+102346	ييليتس	RU	Yelets
+18459	يونغين	KR	Yongin
+496496	يوشى	CN	Yuxi
+26410	يوكايتشي	JP	Yokkaichi
+326956	يوجي	JP	Uji
+363326	ييتشون	CN	Yichun	جيانغشي
+135650	ييلابوغا	RU	Yelabuga
+383129	ياسوج	IR	Yasuj
+488702	يوريكا	US	Eureka	كاليفورنيا
+107106	يزتشمبية ازدرويي	PL	Jastrzębie-Zdrój
+515712	يولين	CN	Yulin
+487958	يوندنج	AT	Leonding
+216820	يونغزتاون	US	Youngstown
+349976	ييتشون	CN	Yichun	هيلونغجيانغ
+186569	يامبل	BG	Yambol
+135787	ييسينتوكي	RU	Yessentuki
+427557	ياان	CN	Ya'an
+490872	ياو	JP	Yao
+499203	ياكيما	US	Yakima
+493518	يوربا ليندا	US	Yorba Linda
+72907	يانغتشوان	CN	Yangquan
+1948533	يهود-مونوسون		Yehud-Monosson
+1686835	يناكييف		Yenakiieve
+320964	يوناغو	JP	Yonago
+135616	ييسك	RU	Yeysk
+191120	يكابيلس	LV	Jēkabpils
+319729	يورايسو	JP	Urayasu
+363076	ينغتان	CN	Yingtan
+169948	يوبا سيتي	US	Yuba City
+63946	يافردون ليه باين	CH	Yverdon-les-Bains
+1000887	يهود		Yehud
+386697	ياماتو، كاناغاوا	JP	Yamato
+175459	يفلاكس	AZ	Yevlakh
+147607	يابلونتس ناد نيسو	CZ	Jablonec nad Nisou
+466027	ينبع	SA	Yanbu
+28287	يستاد	SE	Ystad
+994114	يولا	NG	Yola
+42125	يوسو	KR	Yeosu
+468765	يوبي	JP	Ube
+135572	ييغوريفسك	RU	Yegoryevsk
+846402	يونيون سيتي	US	Union City	كاليفورنيا
+16045	يوليش	DE	Jülich
+1687708	يروحام		Yeruham
+821105	يورك	US	York	بنسيلفانيا
+208293	يارفنبا	FI	Järvenpää
+588834	يونيون سيتي	US	Union City	نيوجيرسي
+33147	ألين	US	Allen
+328651	ياتشيو	JP	Yachiyo	محافظة تشيبا
+734479	ياتسوشيرو	JP	Yatsushiro
+932561	إليريا	US	Elyria
+844852	يويدا	JP	Ueda
+390358	ياغودينا	RS	Jagodina
+39538	يغغنادزور	AM	Yeghegnadzor
+135686	يينيسيسك	RU	Yeniseysk
+948231	أليسو فيجو	US	Aliso Viejo
+1828708	يعبد		Ya'bad
+135657	يليزوفو	RU	Yelizovo
+845857	يواجيما	JP	Uwajima
+54743	ألينغسوس	SE	Alingsås
+496479	يوكوته، أكيتا	JP	Yokote
+285488	اليجان	PH	Iligan
+696783	يايزو	JP	Yaizu
+263107	يودنبورغ	AT	Judenburg
+734378	يونيزاوا، ياماغاتا	JP	Yonezawa
+198824	يورغا	RU	Yurga
+42124	يانغجو	KR	Yangju
+31084	يفير	DE	Jever
+260923	ياواتا	JP	Yawata
+983758	يوكليد	US	Euclid
+102603	أليسك	RU	Aleysk
+1028091	يينغدا	CN	Yingde
+209929	أليكساندريا	RO	Alexandria
+1023923	يانغشون	CN	Yangchun
+602903	يوريهونجو، أكيتا	JP	Yurihonjo
+118213	ياماتوكورياما	JP	Yamatokōriyama
+42123	يانجسان	KR	Yangsan
+638296	ياتشيماتا	JP	Yachimata
+199004	يارتسيفو	RU	Yartsevo
+598567	يوكيبا	US	Yucaipa
+699777	يويهتشينغ	CN	Yueqing
+694313	يوروما، أوكيناوا	JP	Uruma
+280709	يافاتمال	IN	Yavatmal
+695895	يوراسوي، أوكيناوا	JP	Urasoe
+648749	يناغوا	NG	Yenegoa
+429373	يوتسوكيدو	JP	Yotsukaidō-shi
+1021681	يبسيلانتي	US	Ypsilanti
+237253	يرموث الكبرى	GB	Great Yarmouth
+868684	إلينسبورغ	US	Ellensburg
+42134	يوانغ	KR	Uiwang
+765123	يورغير	TR	Yüreğir district
+2468131	يافة الناصرة		Yafa an-Naseriyye
+2640151	يركا		Yarka
+848983	ياسوو	PL	Jasło
+1199067	يونغتشينغ	CN	Yongcheng
+114147	يوسا، أويتا	JP	Usa
+642696	يامسا	FI	Jämsä
+135665	يمنجلنسك	RU	Yemanzhelinsk
+992536	ينيكسا	US	Lenexa
+869032	ياشيو	JP	Yashio
+42126	يونغجو	KR	Yeongju
+981528	أليس	US	Alice
+1013568	يوزنوكراينسك	UA	Pivdennoukrainsk
+198826	يورييف-بولسكي	RU	Yuryev-Polsky
+656603	يتشين	CZ	Jičín
+50257	يوجو	KR	Yeoju
+21185	يورينغ	DK	Hjørring
+198973	ياناول	RU	Yanaul
+1676894	يفنيئيل		Yavne'el
+959885	يونيفرسيتي سيتي	US	University City
+135809	ييفريموف	RU	Yefremov
+486541	يوتربوغ	DE	Jüterbog
+819613	يوزو، توياما	JP	Uozu
+840610	ياماناشي، ياماناشي	JP	Yamanashi
+873546	يوشيكاوا	JP	Yoshikawa
+550110	يوفيل	GB	Yeovil
+862684	يوككا فالي	US	Yucca Valley
+1020077	ياسينوفاتا		Yasynuvata
+368929	يندريخوف هرادتس	CZ	Jindřichův Hradec
+135675	ييمفا	RU	Yemva
+585630	ياناغاوا، فوكوكا	JP	Yanagawa
+946319	إليزابيثتاون	US	Elizabethtown
+851668	يوكوهاشي، فوكوكا	JP	Yukuhashi
+633272	يوزاوا آكيتا	JP	Yuzawa
+986355	يامبيو	SS	Yambio
+79648	يوفولا	US	Eufaula
+954611	يسينيك	CZ	Jeseník
+983832	يازو سيتي	US	Yazoo City
+258429	يائجة	BA	Jajce
+26483	يولس	US	Euless
+850492	يامي، فوكوكا	JP	Yame
+332825	ياتومي، آيتشي	JP	Yatomi
+847569	يوكي	JP	Yūki-shi	إيباراكي
+1018467	إليزابيث سيتي	US	Elizabeth City
+819678	ياناي	JP	Yanai
+42128	يونغتشون	KR	Yeongcheon
+989288	ينكتون	US	Yankton
+1514808	يونيفيرسيتي بليس	US	University Place
+782825	يوكي	JP	Uki	كوماموتو
+259046	ياليفاره	SE	Gällivare
+861214	ياماغا	JP	Yamaga
+2565455	يريكا	US	Yreka
+2073642	يوكون	US	Yukon
+282948	ييدو، هوبى	CN	Yidu
+198977	يارانسك	RU	Yaransk
+838669	ياماتوتاكادا	JP	Yamatotakada
+198820	يوجنورالسك	RU	Yuzhnouralsk
+586687	ياغور		Yagur
+135754	ييرشوف	RU	Yershov
+730938	إليكوت	US	Ellicott City	ماريلند
+2598734	يلدرم	TR	Yıldırım district
+592500	يوشينوغاوا	JP	Yoshinogawa
+851114	ياسوغي، شيمانه	JP	Yasugi
+861262	يوتو	JP	Uto
+1762816	يوربانا	US	Urbana
+643166	أليغودرز	IR	Aligudarz
+198816	يوجنو-سوخوكومسك	RU	Yuzhno-Sukhokumsk
+255416	يوشن	DE	Jüchen
+26019	ين باي	VN	Yên Bái
+695926	يايتا، توتشيغي	JP	Yaita
+105554	ياخروما	RU	Yakhroma
+943374	ألياستاي	MN	Uliastai
+611642	ياسو	JP	Yasu
+929022	يانيتسا	GR	Giannitsa
+877935	يونان، شيمانه	JP	Unnan
+574900	يوركفيل	US	Yorkville
+999453	يونزين	JP	Unzen
+199016	ياسنوغورسك	RU	Yasnogorsk
+850352	يونوما	JP	Uonuma
+548210	أليبوقيوار	IN	Alipurduar
+795403	ألين بارك	US	Allen Park
+1389138	إليزابيثون	US	Elizabethton
+863747	يودا	JP	Uda
+198776	يوغورسك	RU	Yugorsk
+988940	يوستيس	US	Eustis
+198842	يوريوزان	RU	Yuryuzan
+3261692	يونيون سيتي	US	Union City	جورجيا
+1649945	يغوارد	AM	Yeghvard
+979410	يونيفرسيتي بارك	US	University Park	تكساس
+198859	يادرين	RU	Yadrin
+64171	يوزويل	CH	Uzwil
+24846	ياوست	DE	Juist
+1325037	إليعازر		Elazar
+8050256	يتما		Yatma
+1020192	يوتينهاغ	ZA	Uitenhage
+990455	يوفو، أويتا	JP	Yufu
+851030	يوينوهورا، ياماناشي	JP	Uenohara
+964529	أليانس	US	Alliance
+199022	ياسني	RU	Yasny
+198802	يوجا، روسيا	RU	Yuzha
+102364	ييلنيا	RU	Yelnya
+4703350	اليامون		Al-Yamun
+2639602	يسود حمعالا		Yesud HaMa'ala
+640740	إليزي	DZ	Illizi
+1001710	يونيون	US	Union	ميزوري
+2561180	يورو، هندوراس	HN	Yoro
+6052	أليرونا	IT	Allerona
+998604	يونيفيرسيتي هايتس	US	University Heights
+6897577	ياصيد		Yasid
+200603	ياواتاهاما	JP	Yawatahama
+554771	يسن	DE	Jessen
+634130	يوريشينو	JP	Ureshino
+656815	يورك	US	York	نبراسكا
+773311	ياماغاتا غيفو	JP	Yamagata
+198852	يوخنوف	RU	Yukhnov
+637145	يوباري	JP	Yubari
+198990	ياروفويي	RU	Yarovoye
+869014	يابو، هيوغو	JP	Yabu
+865506	يتاجيما	JP	Etajima
+599716	أليكويبا	US	Aliquippa
+991472	يلواج	TR	Yalvaç
+985341	يونيوندايل	US	Uniondale
+1018215	يفرن	LY	Yafran
+1187047	يونيونتاون	US	Uniontown	بنسيلفانيا
+961919	يوريكا	US	Eureka	ميزوري
+1470529	يوبوغون	CI	Yopougon
+510455	يوليسيس	US	Ulysses
+198834	يورييفيتس	RU	Yuryevets
+79214	يوتاو	US	Eutaw
+1914881	يلغن	TR	Ilgın
+1994764	يني شهر	TR	Yenişehir
+70592	يوزين	UA	Uzyn
+979770	يونيفرسال سيتي	US	Universal City
+1652751	ينيشهر	TR	Yenişehir
+1512710	يونيون غاب	US	Union Gap
+530090	ييريشو	DE	Jerichow
+504544	إلينغن	DE	Ellingen
+2890709	يوكنعام موشافا		Yokneam Moshava
+2076202	يورك	US	York	كارولاينا الجنوبية
+952807	إليسفيل	US	Ellisville
+948334	يونيون سيتي	US	Union City	تينيسي
+1510424	يلم	US	Yelm
+575158	يوركا	US	Eureka
+490594	يودوغاوا-كو	JP	Yodogawa-ku
+57903	يوهانغيورغنشتات	DE	Johanngeorgenstadt
+1207083	يالا	TH	Yala
+985297	يرينغتون	US	Yerington
+2734153	يونغسفيل	US	Youngsville
+1076993	ياماشينا-كو	JP	Yamashina-ku
+990999	يسهايم	NO	Jessheim
+2781893	يوونتفيل	US	Yountville
+2627209	اليوسفية	MA	Youssoufia
+172251	يبرود	SY	Yabrud
+2179932	يمرة	TR	Yomra district
+79771	يونيون سبرينغز	US	Union Springs
+2569123	يونيون	US	Union	كنتاكي
+1000900	يافة		Yifat
+985309	يونغتاون	US	Youngtown
+1810731	يونيون	US	Union	كارولاينا الجنوبية
+2372437	يونيون	US	Union	أوهايو
+1153939	يونيس	US	Eunice
+57908	يونشتات	DE	Jöhstadt
+540124	يولي	US	Yulee
+1018285	يوهريتشسفيل	US	Uhrichsville
+1639696	يوركتن	CA	Yorkton
+2577943	الياقوتية	TR	Yakutiye district
+842279	يوتاشينا	JP	Utashinai
+549427	يانوشهالما	HU	Jánoshalma
+4166540	ياصور		Yasur
+777733	يودورا	US	Eudora
+177880	يتاغان	TR	Yatağan district
+3335533	يوكموك	SE	Jokkmokk
+1044377	ياهاتا نيشي-كو	JP	Yahatanishi-ku
+2889900	يوفاليم		Yuvalim
+1027153	يوسفلي	TR	Yusufeli
+1762858	يوفاولا	US	Eufaula
+961604	يوري	JP	Yorii
+2901077	يوناق	TR	Yunak district
+1019575	يوسدال	SE	Ljusdal
+79824	يوريكا سبرينغز	US	Eureka Springs
+1003948	ييلاطاغ	TR	Yayladağı
+135696	ييرمولينو، كالوغا	RU	Yermolino
+532346	يوغاوارا	JP	Yugawara
+1023493	ياريتاغوا	VE	Yaritagua
+1514861	يونيون هيل نوفيلتي هيل	US	Union Hill-Novelty Hill
+639066	يندى	GH	Yendi
+2043354	يوركتاون	US	Yorktown
+1814374	إليجاي	US	Ellijay
+1348748	يواشي	JP	Yoichi
+1658420	يانجير	UZ	Yangiyer
+343776	إليج	TR	İliç
+1027149	ياووزلي	TR	Yavuzeli
+2061386	يارا	CU	Yara
+1719036	يربا بوينا	AR	Yerba Buena
+1807929	يامونا نجر	IN	Yamunanagar
+1026057	يارديملي	AZ	Yardımlı
+994232	يابلانيكا	BA	Jablanica
+1332224	إلينغتون	US	Ellington
+153814	يورو	JP	Yōrō-chō
+1203260	يوكوشيباهيكاري	JP	Yokoshibahikari
+1374628	يوركشاير	US	Yorkshire
+487681	ياكوتات	US	Yakutat
+1203394	ياتشيو	JP	Yachiyo	إيباراكي
+973994	يوميتان، أوكيناوا	JP	Yomitan
+969722	يوتيكا	US	Utica
+79465	يلفيل	US	Yellville
+2398096	يونيفرسيتي بارك	US	University Park	إلينوي
+2528063	يي	MM	Ye
+1354242	ياكومو	JP	Yakumo
+130228	ينيجة	TR	Yenice
+1204468	يامانوتشي	JP	Yamanouchi
+4119097	يسر	DZ	Issers
+1205709	ياهابا	JP	Yahaba
+793907	إليجة	TR	Ilıca
+1206647	يايسه	JP	Yaese
+979371	يواكوم	US	Yoakum
+1154580	يوشيوكا	JP	Yoshioka
+959555	إليندل	US	Ellendale
+1018156	ياليسوس	GR	Ialysos
+1005607	يونغ	UY	Young
+1023790	يامادا	JP	Yamada
+1203259	يوسانو	JP	Yosano
+1203731	يوشينو	JP	Yoshino
+2419893	إليتسفيل	US	Ellettsville
+1202789	يوشيدا	JP	Yoshida
+1205046	يابوكي	JP	Yabuki
+1351158	يونابارو	JP	Yonabaru
+2272663	إليوثيريو - كورديليو	GR	Eleftherio-Kordelio
+1206915	يوشينوغاري	JP	Yoshinogari
+1156136	يازو	JP	Yazu
+1574188	إليز هان		Elez Han
+1347481	يوزا	JP	Yuza
+1898069	يني بازار	TR	Yenipazar
+3448462	يارموث	US	Yarmouth
+1346952	ياوتسو	JP	Yaotsu
+1350724	ياكوشيما	JP	Yakushima
+1559732	يوتنا	SE	Götene
+1348807	يبيتسو	JP	Yūbetsu-chō
+1347748	يامانوبي	JP	Yamanobe
+1156158	يوريهاما	JP	Yurihama
+1102132	يانغامبي	CD	Yangambi
+543313	يوشيمي	JP	Yoshimi
+857895	ياهاتا-هيغاشي-كو	JP	Yahatahigashi-ku
+659728	إلينيكون	GR	Elliniko
+1205163	ياماموتو	JP	Yamamoto
+1155340	ياكاغه	JP	Yakage
+2674064	يغلجة	TR	Yığılca
+1345625	يواسا	JP	Yuasa
+2736169	يونيونتاون	US	Uniontown	أوهايو
+370478	ياماكيتا	JP	Yamakita
+1345277	يوكوزه	JP	Yokoze
+568905	يريم	YE	Yarim
+1350873	يوسوي	JP	Yūsui-chō
+1713519	يونيك		Junik
+1686759	ييميليانوفو، كراسنويارسك	RU	Yemelyanovo
+1184757	ياماتو	JP	Yamato
+1582858	يشيل أووة	TR	Yeşilova
+1204269	يوزاوا	JP	Yuzawa
+2571378	ييرمولاييفو، باسكورتوستان	RU	Yermolayevo
+3608608	يايبان	UZ	Yaypan
+6169765	ينغي رباط	UZ	Yangirabad
+4536706	يكباغ	UZ	Yakkabog
+1004773	ييمتسا	RU	Yemtsa
+1686625	ييلان، فولغوغراد	RU	Yelan
+2744414	يانية	BA	Janja
+3132425	ييرول	SS	Yirol
+1348998	ياماغاتا	JP	Yamagata
+643760	يكسلي	GB	Yaxley
+2533865	إليوت	US	Eliot
+1680875	ييكاتيرينوسلافكا	RU	Yekaterinoslavka
+1858384	يقاكند	TR	Yakakent district
+3708390	إليكوت	US	Ellicott	نيويورك
+1205018	ياماتسوري	JP	Yamatsuri
+2462654	يارم	GB	Yarm
+3469076	يافانك	US	Yaphank
+2418571	إليفثيروبولي	GR	Eleftheroupoli
+1249948	ييسينتوكسكايا، ستافروبول	RU	Yessentukskaya
+279149	يوشيكا	JP	Yoshika
+4177291	ييتكول	RU	Yetkul
+4174801	إليزافيتينسكايا	RU	Yelizavetinskaya
+11066207	يلونغ	CN	Yilong Town
+1000831	ييغورليكسكايا، روستوف	RU	Yegorlykskaya
+944249	يارموث بورت	US	Yarmouth Port
+2407909	يامتشي	IR	Yamchi
+798259	يانغي نشان	UZ	Yangi-Nishon
+695151	يينوتاييفكا	RU	Yenotayevka
+4176508	ييرماكوفسكويي، كراسنويارسك	RU	Ermakovskoe
+1205793	يوشيتومي	JP	Yoshitomi
+1349667	ياهيكو	JP	Yahiko
+14096482	ييشي	CN	Yishi Town
+649852	أليفيري	GR	Aliveri
+585161	يوبتون بي تشستر	GB	Upton-by-Chester
+1203250	يورا	JP	Yura
+2066502	أليروي، سيسينيجا	RU	Alleroy
+3623617	ييكاتيرينوفكا	RU	Yekaterinovka
+3305212	يونغ	AU	Young
+2399354	اليبراقية	TR	Yapraklı
+1056036	يازيكافا	RU	Yazykovo
+4824	ييفيموفسكيي، لينينغراد	RU	Yefimovsky
+1204394	ياماناكاكو	JP	Yamanakako
+14019997	يوتشيوان	CN	Yuquan Town
+2135834	يامبا	AU	Yamba
+11131246	يونغبي	CN	Yongbei Town
+4175207	ييلنيكي، موردوفيجا	RU	Yelniki, Republic of Mordovia
+4176362	يورزوفكا، فولغوغراد	RU	Yerzovka
+1921467	يوتفاس	NL	Jutphaas
+14121769	يانكي	CN	Yanqi Town
+1520611	يتون سكن	GB	Eaton Socon
+23984397	اليشانة	ES	Lucena
+2420862	يزدان شهر	IR	Yazdan Shahr
+10885390	يوغانينغ	CN	Yêgainnyin Town
+8052239	ينغي إمام	IR	Yengi Emam
+2918794	إليزابيث باي	AU	Elizabeth Bay
+14050167	يوغاي	CN	Yugê
+141337779	يل كالڤاريو	NI	El Calvario
+141823595	يوري أوردونييس	NI	Yuri Ordóñez

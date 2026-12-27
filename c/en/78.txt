@@ -1,0 +1,792 @@
+8686	Shanghai	CN			xanghae
+2449	Mogadishu	SO			xamar
+5826	Xi'an	CN
+5826	Xi'an	CN			xi an
+5826	Xi'an	CN			xian city
+5826	Xi'an	CN			xian china
+92161	Changchun	CN			xinjing
+187136	Luoyang	CN		Henan	xijing
+68744	Xiamen	CN
+68744	Xiamen	CN			xia men
+129352	Khankendi	AZ			xankendi
+69060	Xining	CN
+69060	Xining	CN			xining shi
+69060	Xining	CN			xiningfu
+69060	Xining	CN			xining fu
+57719	Xuzhou	CN
+486195	Khiva	UZ			xiva
+221051	Xalapa	MX
+71284	Xiangyang	CN		Hubei
+497341	Xianyang	CN
+58576	Xingtai	CN
+404873	Xinyang	CN
+404362	Xinxiang	CN
+215755	Xiangtan	CN
+404529	Xuchang	CN
+71339	Xiaogan	CN
+360942	Xuancheng	CN
+71373	Xianning	CN
+73119	Xinzhou	CN		Shanxi
+362959	Xinyu	CN
+162890	Xanten	DE
+210296	Xanthi	GR
+318299	Xai-Xai	MZ
+1023920	Xingning	CN
+1915576	Xenia	US
+1015480	Xinji	CN		Hebei
+1018160	Xaçmaz	AZ		Khachmaz District
+29109964	Xiong'an New Area	CN
+1400173	Xojeli	UZ
+271151	Xinyi District	TW
+1012531	Xapuri	BR
+373768	Xinzhuang District	TW
+340192	Xindian District	TW
+1932224	Xico	MX		State of Mexico
+570601	Xizhi District	TW
+1753635	Xiaolan Town	CN
+650208	Xonobod	UZ
+569548	Xitun District	TW
+2076557	Xətai raion	AZ
+781255	Xitang	CN
+605343	Xagħra	MT
+2449120	Xico	MX		Veracruz
+7231046	Xintang Town	CN
+8044756	Xiqiao Town	CN
+715876	Xinwu District	TW
+2996307	Xudat	AZ
+707798	Xiangshan District	TW
+712969	Xincheng Township	TW
+2449144	Xalisco	MX
+708004	Xiulin Township	TW
+2009760	Xingtan Town	CN
+715864	Xihu Township	TW		Changhua County
+713045	Xinfeng Township	TW
+80349557	Xixón City	ES
+8044392	Xiegang Town	CN
+8044604	Xinji, Xinji	CN
+1068140	Xois	EG
+14343624	Xilu Town	CN
+718212	Xingang Township	TW
+712837	Xinpu Township	TW
+11082024	Xincheng Town, Xinxing	CN
+6169338	Xoxocotla	MX
+14283672	Xiangcheng Town	CN
+14090973	Xucun Town	CN
+10879735	Xigang Town	CN
+20232831	Xicotepec de Juárez	MX
+5959412	Xovos	UZ
+8044306	Xiaoxi Town	CN
+8045452	Xylofagou	CY
+569814	Xinshe District	TW
+11081051	Xinheng Town	CN
+708705	Xiaying District	TW
+10876886	Xugezhuang Town	CN
+11082071	Xincheng Town	CN		Zhejiang
+10884226	Xiancheng	CN
+10565916	Xiadong	CN
+4716175	Xinhua Town	CN		Yunnan
+10868565	Xiajiashan	CN
+718205	Xianxi Township	TW
+20264959	Xochitepec	MX
+950717	Xpujil	MX
+14449491	Xichang	CN		Guangdong
+11084547	Xinmatou Town	CN
+14451747	Xixi Town	CN
+11034564	Xiaojie Town	CN		Yunnan
+14415987	Xitou Town	CN		Guangdong
+10884288	Xian'an Town	CN
+20293994	Xonacatlán de Vicencio	MX
+13863923	Xiongzhou Town	CN
+10959102	Xiaocun	CN
+14133319	Xan’ëriq	CN
+8044529	Xing'an, Gaocheng	CN
+11082050	Xindai Town	CN
+11081192	Xinxing Town, Gangu	CN
+10894135	Xīngguó Zhèn	CN
+11082391	Xinzhou Town	CN		Hainan
+14029336	Xiushui Town	CN
+713791	Xikou Township	TW
+10884233	Xiantang Town	CN		Guangdong
+4541621	Xındırıstan	AZ
+10923614	Xizhou Town	CN
+14344818	Xinan Town	CN		Guangdong
+3661524	Xalqobod, Karakalpakstan	UZ
+8044833	Xizhaotong	CN
+13771580	Xisu Town	CN
+11081828	Xinxu Town	CN
+11080992	Xinfeng	CN
+11082951	Xinhang Town	CN
+14097955	Xiedian Town	CN
+10868562	Xiabancheng Town	CN
+8044399	Xiezhuang Town, Zhaoxian	CN
+11082029	Xincheng Town	CN		Shanxi
+2313212	Xilitla	MX
+11081771	Xinshao Town	CN		Yunnan
+13732013	Xuezhen Town	CN
+11082020	Xincheng Town, Yuanqu	CN
+2165472	Xinqiao	CN		Guangdong
+10894427	Xinglong	CN		Hebei
+13894218	Xicheng Town	CN		Hebei
+10894334	Xingjie Town	CN
+11080120	Xikou Town	CN		Shanxi
+13806994	Xixiashu Town	CN
+4267227	Xieji	CN
+11083887	Xinying Town	CN		Hainan
+11082733	Xinjian	CN		Zhejiang
+13929425	Xihuachi	CN
+11081897	Xindong Town	CN
+56814	Xiaoqiao	CN
+14148867	Xiazi Town	CN
+11080989	Xinfeng Town	CN
+11081068	Xincang Town, Pinghu	CN
+10911480	Xiangong Town	CN
+14184959	Xinzhi Town	CN
+14130180	Xiangling	CN
+10959537	Xiaohai Town	CN
+11084315	Xinjie Town	CN		Yunnan
+11080621	Xieqiao	CN
+10960088	Xiaoliang Town	CN
+11082262	Xin'an	CN		Guangdong
+20284103	Xalatlaco	MX
+11082394	Xinzhou	CN		Guizhou
+8044466	Xin'an, Zhengding County	CN
+11083082	Xinmin Town, Binxian	CN
+13783879	Xitushan Town	CN
+14123663	Xayar Town	CN
+14165108	Xueshan Town, Weining	CN
+14184121	Xiongbi Town	CN
+8044407	Xiguan	CN
+11083202	Xinzhou Town	CN		Guangdong
+11083081	Xinmin Town, Lianjiang	CN
+11084533	Xinshao Town	CN		Guangdong
+709034	Xiyu Township	TW
+11083110	Xinjiang, Wengyuan County	CN
+13721464	Xuzhuang Town	CN
+13834603	Xiyan Town	CN		Hebei
+10959337	Xiaolou Town	CN
+11081139	Xinguan Town, Pianguan	CN
+10894271	Xingcun Town	CN
+8044513	Xinchengpu	CN
+3850273	Xochihuehuetlán	MX
+11082202	Xinning Town	CN
+13704427	Xuelu Town	CN
+11084194	Xinzhou	CN		Guizhou
+13901709	Xiwanzi	CN
+11088454	Xingzi Town	CN
+10868569	Xiaqiao Town	CN
+13812092	Xielu Town	CN
+14417825	Xiniu	CN
+11082018	Xincheng	CN		Shanxi
+13729940	Xingcheng Town	CN
+10949881	Xuanhe	CN
+11082030	Xincheng Town	CN		Hebei
+10932187	Xiaqiu Town	CN
+11084321	Xinjie Town	CN		Yunnan
+11081891	Xinpo Town	CN		Guangdong
+10868522	Xiazhuang Town	CN
+10931983	Xiajiaying Town	CN
+14378999	Xilian Town	CN		Guangdong
+11035501	Xiaomazhuang Town	CN
+11081890	Xinpo Town	CN		Hainan
+13858478	Xinxing Town	CN		Hebei
+11083149	Xinhe Town	CN
+14167242	Xujiaba Town	CN
+11082648	Xindianzi Town, Zunhua	CN
+13830267	Xianyu Town	CN
+11084495	Xinbei	CN
+8044632	Xinleitou	CN
+11070790	Xugou Town	CN
+14390517	Xiangang	CN
+11098477	Xinglin Town, Fufeng	CN
+13876867	Xinlizhuang Town	CN
+13892134	Xiheying Town	CN
+14278844	Xi'er Town	CN
+13734044	Xizhuang Town	CN		Shaanxi
+20226935	Xicoténcatl	MX
+10931967	Xiaguanying	CN
+4456726	Xinghua, Fengkai County	CN
+10894291	Xingji	CN
+11084381	Xinzao Town	CN
+4590692	Xırmandalı	AZ
+11082334	Xinsi	CN
+10957890	Xiaomengtong Town	CN
+14247036	Xiangda Town	CN
+31852523	Xiahe Town	CN		Hebei
+11083934	Xinyao Town	CN		Guizhou
+10868444	Xiagui Town	CN
+10959567	Xiaoxiang Town	CN
+14576726	Xixiu	CN
+14055902	Xinghai	CN
+8044516	Xindian Town	CN		Hebei
+4809483	Xaçmaz	AZ		Oghuz District
+8044495	Xinan	CN		Guangdong
+14330010	Xilian Town	CN		Guangdong
+11082028	Xincheng Town, Shahe	CN
+13834782	Xingjianan Town	CN
+11083054	Xinmin	CN
+11084450	Xinpu Town, Jiaoling	CN
+14127081	Xangdi  Town	CN
+11081820	Xinwei Town, Xingning	CN
+13797387	Xingjiawan Town	CN
+10888095	Xiuwen	CN
+11084512	Xinji Town	CN		Hebei
+11083230	Xintian Town	CN		Gansu
+13954151	Xinzhongyi Town	CN
+10894341	Xing Town	CN
+8044578	Xingyi	CN
+13959103	Xingbieying Town	CN
+14280788	Xisa Town	CN
+14407620	Xiyang Town	CN		Guangdong
+10282348	Xingfu Town	CN		Yunnan
+10868548	Xiaqu Town	CN
+11084518	Xinji Town	CN		Shaanxi
+13797613	Xigucheng Town	CN
+10868583	Xiajiang Town	CN
+11082673	Xindian	CN
+10879743	Xijiu	CN
+11081185	Xinxing Town, Sanyuan	CN
+10958404	Xiaojichang  Town	CN
+10932006	Xiazhuang Town, Gucheng	CN
+11073092	Xizhong Town	CN
+11089499	Xiaolin Town	CN
+20224948	Xicohtzinco	MX
+11081209	Xinjuntun Town	CN
+13877763	Xinqiao Town	CN		Hebei
+14418359	Xi'an Town	CN		Guangdong
+10879736	Xiwen Town	CN
+10868498	Xiazhai Town	CN
+11082327	Xinliao	CN
+11081195	Xinxing Town, Qingxian	CN
+8044661	Xinxian Town, Mengcun	CN
+13919988	Xiaowangzhuang Town	CN
+14003555	Xiakou, Fucheng County	CN
+2377051	Xîyê	SY
+10958925	Xiaodian Town, Boye	CN
+11098500	Xinghuacun	CN
+10868609	Xiayang Town, Xuwen	CN
+10894449	Xinglong Town	CN
+8044694	Xinzhaidian	CN
+10894443	Xinglong Town, Jingyang	CN
+11082289	Xinbao Town	CN
+10959790	Xiaobaihu Town	CN
+13925610	Xiaojin Town	CN
+11088372	Xinshui Town	CN
+13897161	Xichuan Town	CN
+23984886	Xàtiva	ES
+10894289	Xingjing, Ningxia	CN
+14278109	Xizhuang Town	CN		Yunnan
+10958502	Xiaoba Town	CN
+11082618	Xinzhuang Town	CN		Gansu
+13938438	Xindian Town	CN		Gansu
+11082356	Xintun Town	CN		Hebei
+11083404	Xintian	CN
+11035294	Xiaoji Town	CN
+11146524	Xiehu Town	CN
+10911488	Xiandi Town	CN
+10868470	Xiabaosi	CN
+10931846	Xiayun Town	CN
+13746372	Xiaoyingzi Town	CN
+11034793	Xiaozhaozhuang Town	CN
+11081910	Xincheng Town	CN		Gansu
+11084304	Xinjiezi Town	CN
+11051299	Xiakou Town	CN		Ningxia
+14197370	Xiaojiazhuang Town	CN
+10959408	Xiaojiang	CN
+10931911	Xiadian Town	CN		Hebei
+10889942	Xambabazar	CN
+11081768	Xinhe	CN
+11084462	Xinzhen Town, Wen'an	CN
+10868504	Xiashan Town	CN
+10958715	Xiaozhaiba Town	CN
+4868576	Xiaqiong Town	CN
+13892748	Xikou	CN
+13705616	Xizhangbu Town	CN
+11082164	Xintian Town	CN		Gansu
+13941510	Xijiang Town	CN		Gansu
+8044449	Xima	CN		Hebei
+13730429	Xigu Town	CN
+14150429	Xiya Town	CN
+3373621	Xibaipo	CN
+13740396	Xiaguanying Town	CN
+10959086	Xiao Zhuzhuang Town	CN
+13795078	Xiwang Town	CN		Hebei
+4710856	Xinhua Town	CN		Guizhou
+14285602	Xintun Town	CN		Yunnan
+10959571	Xiaowan Town	CN
+11084520	Xinji Town	CN		Hebei
+713724	Xihu Township	TW		Miaoli County
+11081189	Xinxing Town	CN		Hainan
+10868666	Xiashe Town	CN
+10958915	Xiaozhuang Town	CN
+11043610	Xilüying Town	CN
+8044804	Xiulin	CN
+27966764	Xiasi	CN
+13772827	Xiangchenggu Town	CN
+10957766	Xiaozuo	CN
+8044822	Xiyangze Town	CN
+14278821	Xiyi Town	CN		Yunnan
+14064766	Xiangshui Town	CN		Ningxia
+10887975	Xin'an Town	CN		Hebei
+13898029	Xibali Town	CN
+8044273	Xiaoli Town	CN
+10949938	Xuanwei Town	CN
+11082634	Xindian Town	CN		Yunnan
+13701121	Xilongmen Town	CN
+10890013	Xianfeng Town	CN
+14033762	Xiadian Town	CN		Shanxi
+13884416	Xicha Town	CN
+28795465	Xinchengzi Town	CN
+11145867	Xima	CN		Guizhou
+14186974	Xiying Town	CN		Shanxi
+10894372	Xinglonggong Town	CN
+13770582	Xin'anzhen Town	CN
+10959688	Xiaowanguozhuang Town	CN
+14100441	Xishe Town	CN		Shanxi
+13840798	Xuanwo Town, Hanyin County	CN
+10958784	Xiaotun Town	CN
+8044514	Xindi	CN
+10944980	Xiaoyi Town, Wenshui	CN
+11083111	Xinchi Town	CN
+13990051	Xiaoqiaotou Town	CN
+14025977	Xiping Town	CN		Shanxi
+14006453	Xiwang Town	CN		Hebei
+10958503	Xiaoba, Ningxia	CN
+13875147	Xicheng Town	CN		Hebei
+13877247	Xiaoguanying Town	CN
+11084489	Xinyang Town	CN
+13689777	Xiuqiu Town	CN
+14278795	Xunjiansi Town	CN
+14036752	Xipu	CN
+10959482	Xiaohe Town	CN		Yunnan
+14278873	Xisan Town	CN
+11081892	Xinpo	CN
+23986918	Xirivella	ES
+13948892	XindianTown	CN
+14175729	Xijiang	CN
+2598093	Xiangjiaba Town	CN
+11081836	Xinxu Town, Yangxi	CN
+10944992	Xiaomu	CN
+11098476	Xinglin Town, Huaxian	CN
+11081837	Xinxu Town, Raoping	CN
+13879631	Xiguoyuan Town	CN
+11082109	Xindun Town	CN
+14178245	Xiantang Town	CN		Guizhou
+11084083	Xinzhu Town	CN
+13874841	Xifoluo Town	CN
+10894445	Xinglong Town, Meitan	CN
+14151519	Xihe	CN
+11084521	Xinji Town	CN		Hebei
+14225461	Xiangshan Town	CN
+14037958	Xijing Town	CN
+13904242	Xiqu	CN
+11082324	Xinzhai Town, Laoting	CN
+96972682	Xinshang Village	TW
+11083349	Xinxian Town	CN
+2164048	Xinqiao Town	CN		Yunnan
+10884326	Xianyuan Town, Xishui	CN
+10959569	Xiaowandong Town	CN
+14051641	Xangdê Town	CN
+10868472	Xiabu Town, Xiaoyi	CN
+10958861	Xiaochuan	CN
+14149043	Xiping Town	CN		Guizhou
+13934834	Xiangnan Town	CN
+10956875	Xunzhai Town	CN
+14099488	Xibeiwan Town	CN
+14032701	Xihuo Town	CN
+4685987	Xinhua, Linze County	CN
+10957990	Xiaonanxinbu Town	CN
+8044507	Xincheng, Xinji	CN
+10923612	Xiquan Town	CN
+10959605	Xiaoman Town	CN
+13967510	Xiyu	CN
+10922313	Xiangshui Town, Panxian	CN
+14266106	Xueshan Town	CN
+10959484	Xiaohe Town	CN		Shaanxi
+13738165	Xiliucun Town	CN
+10894064	Xingren Town, Danzhai	CN
+13903476	Xiying Town	CN		Gansu
+10894044	Xingfeng Town	CN
+10918272	Xiangyang, Ziyang County	CN
+11081827	Xinxu Town, Deqing	CN
+10958713	Xiaozhai Town	CN
+11084597	Xinlong Town	CN
+11059396	Xiangdao Town	CN
+31852056	Xinjian	CN		Guizhou
+11081880	Xinba Town	CN		Gansu
+10945379	Xuekong Town	CN
+14196655	Xixinzhuang Town	CN
+13715914	Xige Town	CN
+13918876	Xihua Town	CN
+17030218	Xiushui Town, Weining	CN
+8045284	Xuting Town	CN
+10911496	Xianhe Town	CN		Shaanxi
+10906030	Xieshui Town	CN
+10958408	Xiaoluzhai Town	CN
+11083296	Xinyuan Town	CN		Qinghai
+11098447	Xingping Town	CN
+61287948	Xaloztoc	MX
+10958756	Xiaosigou Town	CN
+11035254	Xiaochen Town	CN
+13702734	Xiyang Town	CN		Shaanxi
+8044760	Xireg Town	CN
+11084487	Xinyang Town, Qianxian	CN
+11082065	Xinpu Town	CN
+11081557	Xinhua	CN
+14081660	Xi'an Town	CN		Ningxia
+10906024	Xiehe Town	CN		Guizhou
+10958940	Xiaozhanggezhuang Town	CN
+11082615	Xinzhuang Town	CN		Qinghai
+3896519	Xinqiao	CN		Guizhou
+10868526	Xiamiao Town	CN
+13708718	Xianggong Town	CN
+14138909	Xudiyaryuzi Town	CN
+11084595	Xinlongchang Town	CN
+14105098	Ximo Town	CN
+10884311	Xianhe Town	CN		Shaanxi
+14177867	Xingshi	CN
+13922300	Xixiang Town	CN
+13843546	Xishanbei Town	CN
+10894266	Xingwang	CN
+10944981	Xiaoyi Town	CN
+8043497	Xenia Township	US
+11083275	Xingang Town	CN
+14176630	Xiaoqikong Town	CN
+10868776	Xiamaguan Town	CN
+13903574	Xiehe Town	CN		Gansu
+13926978	Xinji Town	CN		Hebei
+11081212	Xinnongcun	CN
+10923572	Xitou Town	CN		Guizhou
+31852053	Xinjing	CN
+11081091	Xinbao'an Town	CN
+6169072	Xaltianguis	MX
+10960383	Xiaocaoba Town	CN
+11082008	Xincheng	CN		Gansu
+11070492	Xujiaping Town	CN
+10918267	Xiangyang	CN		Shanxi
+11082325	Xinzhai Town	CN
+10868571	Xialiang Town	CN		Shaanxi
+10959442	Xiaohekou Town	CN
+11082312	Xinzhai Town, Yinjiang	CN
+14118266	Xuangang Town	CN
+11145842	Xima, Meitan County	CN
+10894356	Xinglong	CN		Gansu
+11051291	Xiakou Town	CN		Shaanxi
+13743921	Xigang	CN
+11082392	Xinzhou Town, Zheng'an	CN
+10868724	Xiache Town	CN
+13903231	Xidi Town	CN		Hebei
+14167698	Xiangba Town	CN
+11083308	Xintan Town	CN
+13789338	Xihuangcunzhen	CN
+11084291	Xinjie Town	CN		Yunnan
+14023552	Xifangcheng Town	CN
+10960428	Xiaoyingpan Town	CN
+13874281	Xizhaochuan Town	CN
+10922312	Xiangshui Town, Hengshan	CN
+14099437	Xuedian Town	CN
+11081677	Xinnan Town	CN
+10894286	Xingquan Town	CN
+11082014	Xincheng Town	CN		Gansu
+8044268	Xiaojue	CN
+11084513	Xinji Town	CN		Gansu
+14162822	Xiongjiachang	CN
+13930803	Xiangle Town	CN
+14372837	Xiangang Town	CN
+14030377	Xiyan Town	CN		Shanxi
+10894494	Xingfu Town	CN		Xinjiang
+13941249	Xizhai Town	CN
+11083080	Xinmin Town, Fugu	CN
+11083757	Xiahe Town	CN		Xinjiang
+11082791	Xinfu Town	CN
+11082800	Xinzheng Town	CN
+10957638	Xiaosanjiang Town	CN
+10958742	Xiaozhai Town, Lantian	CN
+11083937	Xinyao Town	CN		Gansu
+14304057	Xiazhi Town	CN
+13924126	Xihu Town	CN		Gansu
+11098483	Xinghe Town	CN
+13933451	Xigongyi Town	CN
+13791980	Xishu Town	CN
+8044097	Xiahuai	CN
+11082263	Xin'an Town	CN		Yunnan
+13823181	Xizhen	CN
+14181251	Xijiekou Town	CN
+6168428	X-Can	MX
+14414743	Xishan Town	CN		Guangdong
+14054440	Xihedi Town	CN
+13872966	Xianghe Town	CN
+11084442	Xinpu Town, Guanling	CN
+14047132	Xin'anquan Town	CN
+11084287	Xinjie Town	CN		Yunnan
+11084505	Xinji	CN		Gansu
+11082792	Xinbo Town	CN
+11082636	Xindian Town, Pu'an	CN
+11082099	Xintangzhen	CN
+14414952	Xiuduan Town	CN
+13933643	Xiangquan Town	CN		Gansu
+11084255	Xinying Town	CN		Gansu
+10958499	Xiaobazi Town	CN
+14175411	Xishan Town	CN		Guizhou
+10894455	Xinglong Town, Zhenba	CN
+14333146	Xiushui	CN
+13739293	Xisanli Town	CN
+11035983	Xiaolongtan Town	CN
+10922308	Xiangshui Town	CN		Hainan
+13968658	Xigaoshan	CN
+10922298	Xiangshuihe Town	CN
+13768533	Xida Town	CN
+20232862	Xochitlán Todos Santos	MX
+14418524	Xijiang Town	CN		Guangdong
+10868690	Xialiang Town	CN		Shanxi
+11051282	Xiakou Town	CN		Gansu
+13760169	Xiangshui Town	CN		Shaanxi
+14182184	Xipo Town	CN		Shanxi
+10959931	Xiaojing Town	CN
+13768299	Xixu	CN
+11084319	Xinjie Town	CN		Shaanxi
+14274877	Xishelu Town	CN
+11083271	Xingang Town, Dongyuan	CN
+11056300	Xunjian Town, Luonan	CN
+13828281	Xiejiagou Town	CN
+10868440	Xiasi Town, Dushan	CN
+13899616	Xiping Town	CN		Gansu
+14099433	Xidi Town	CN		Xinjiang
+14172486	Xuedong	CN
+10894237	Xingping Township	CN
+20232813	Xaltipan	MX
+13841488	Xiling Town	CN
+14115471	Xunzhen Town	CN
+10923610	Xihe Town	CN		Shaanxi
+13926413	Xuanma Town	CN
+11081146	Xinxing Township, Songyang	CN
+14044424	Xindian Town	CN		Shanxi
+13777795	Xiakouyi Town	CN
+11084565	Xingao Village	TW
+11083089	Xinmin Town	CN
+10949954	Xuanpingbao Township	CN
+14285708	Xiyi Town	CN		Yunnan
+16929018	Xifu Village	TW
+10949855	Xuanhua Town	CN
+13904532	Xuebai Town	CN
+13985605	Xiaozhang Town	CN
+13802993	Xiguocheng Town	CN
+96972684	Xinguang Village	TW		Kaohsiung
+96972681	Xinxia Village	TW
+11082101	Xinyuan Town	CN		Gansu
+10960427	Xiaoying Town	CN
+11034572	Xiaojie Town	CN		Yunnan
+13923747	Xiba	CN
+13917735	Xitun Town	CN
+14044937	Xihai	CN
+10894499	Xinkailing Town	CN
+11070729	Xuwang Town	CN
+10868713	Xiaxihao Town	CN
+14141838	Xishan Town, Xifeng	CN
+14145928	Xigobi Town	CN
+11084425	Xin Village	TW
+13867771	Xiying Town	CN		Shaanxi
+11084218	Xinrong	CN
+10960052	Xiaosheng	CN
+11082593	Xinzhuang Town	CN		Gansu
+14330021	Xihe Town	CN		Guangdong
+14107621	Xizhang Town	CN
+14417449	Xiangping Town	CN
+11051358	Xiamen Town	CN		Qinghai
+11084254	Xinying	CN
+11082948	Xinzhangzi Town	CN
+14175997	Xianchang	CN
+13694122	Xiangquan Town	CN		Shaanxi
+3570490	XX Settembre	IT
+14286441	Xima Town	CN
+11082572	Xinpingbu Town	CN
+96974136	Xisheng Village	TW
+13922683	Xidong Town	CN
+14317971	Xiaomei Town	CN
+14150907	Xianshan Town	CN
+11082605	Xinzhuangzi Town	CN
+11082700	Xinchang Town	CN
+10932205	Xiamen Town	CN		Shanxi
+10868456	Xiaba Town	CN
+11083784	XPCC Hongxing 1st Farm	CN
+16929020	Xitou Village	TW
+14151904	Xingmin Town	CN
+10958838	Xiaoling Town, Zuoshui	CN
+13930151	Xipo Town	CN		Gansu
+11059392	Xiangkou Town	CN
+13923067	Xifeng Town	CN
+10960008	Xiaojihan Town	CN
+10868429	Xiashuang Town	CN
+10868602	Xiaheqing Town	CN
+96974660	Xilin Village	TW
+10894438	Xinglong Town, Pingli	CN
+11081862	Xinchang	CN
+10957671	Xiaozhongdian Town	CN
+11083405	Xintian Town, Longchuan	CN
+14170514	Xingzhong Town	CN
+11082946	Xincun Town	CN
+14143652	Xidagou Town	CN
+13876207	Xikou Town	CN		Shaanxi
+13987623	Xincang	CN
+10868500	Xiasiwan Town	CN
+13929632	Xiaoju	CN
+14187066	Xishe Town	CN		Shanxi
+10868534	Xianianlipu Town	CN
+14587402	Xichang	CN		Hainan
+96974319	Xiangpo Village	TW
+13797561	Xuejiahe Town	CN
+31851981	Xihu Town	CN		Xinjiang
+14034048	Xiying Town	CN		Shanxi
+10957981	Xiaonanhai Town, Nanzheng	CN
+13979769	Xihe Town	CN		Gansu
+11060229	Ximawan Town	CN
+10958004	Xiaochang Town	CN
+96975282	Xinan Village	TW		Taichung
+73345305	Xinhu Village	TW
+10887940	Xinyi Town	CN
+10868484	Xiatai	CN
+14122841	Xinjingzi Town	CN
+13795840	Xuejiamao Town	CN
+32138582	Xikang Village	TW
+11082637	Xindian Town, Yuping	CN
+15938128	Xingwang Village	TW
+11081128	Xinguang Village	TW		Taichung County
+10960464	Xiaosuan Town	CN
+11083787	XPCC Huangtian Farm	CN
+10959504	Xiaoyang Town	CN
+14032194	Xibaitu Town	CN
+11147245	Xonuqay Township	CN
+15915472	Xiangxing Village	TW
+11081064	Xinren Village	TW
+8044099	Xiakou	CN
+32135462	Xinying Village	TW
+11083927	Xinfu Village	TW		Taichung County
+96974394	Xinchun Village	TW
+61287822	Xalacapan	MX
+15916050	Xingren Village	TW
+10932043	Xarag	CN
+14316514	Xiangxi Town	CN
+10868467	Xiabi Village	TW
+63982247	Xixin Village	TW
+11084186	Xinxing Village	TW		Taichung
+10960463	Xiaosuabgou Town	CN
+96973424	Xinzhuang Village	TW		Kaohsiung
+10898877	Xinguan	CN
+13865485	Xihe Town	CN		Shaanxi
+11082506	Xinba Town	CN		Guizhou
+96975990	Xinping Village	TW
+11084148	Xincui Village	TW
+96976024	Xincheng Village	TW
+32136867	XinQi Village	TW
+97027326	Xiaozhong Village	TW
+32136857	Xinhe Village	TW		Taipei
+10957692	Xiaoertai Town	CN
+11084369	Xinluwan Town	CN
+96973989	Ximei Village	TW
+11048632	Xianyuan Town	CN
+13909368	Xidatan Town	CN
+30948544	Xincheng Town, Jiayuguan	CN
+11083786	XPCC Hongxing 4th Farm	CN
+16926607	Xingchang Village	TW		Taipei
+96977819	Xinguang Village	TW		Taoyuan
+73357897	Xinshe Village	TW
+14079262	Xiluo Town	CN
+32135955	Xinju Village	TW
+96975928	Xinzhuang Village	TW		Taichung
+11145855	Ximalin Town	CN
+14038243	Xiwu Town	CN
+61940627	Xiwan Village	TW
+96976089	Xindong Village	TW		Tainan
+97021424	Xinlun Village	TW
+32139174	Xingjia Village	TW
+97020620	Xinfu Village	TW		Taoyuan
+32138381	Xingshan Village	TW
+73358258	Xinguo Village	TW
+96975061	Xidun Village	TW
+32135175	Xingzheng Village	TW
+15934182	Xingde Village	TW
+32138523	Xiuhu Village	TW
+97026999	Xinfeng Village	TW
+73347075	Xinnan Village	TW		New Taipei City
+32136503	Xinlong Village	TW
+97023796	Xinjie Village	TW
+96976857	Xinhe Village	TW		Tainan
+96974340	Xinxing Village	TW		New Taipei City
+63982237	Xinshun Village	TW
+110270175	Xinghua Village	TW
+10959475	Xiaohe Town, Chenggu	CN
+32138438	Xihu Village	TW		Taipei
+32139437	Xing'an Village	TW		Taipei
+137160716	Xingfu Village	TW
+15940232	Xirong Village	TW
+32138342	Xi'an Village	TW		Taipei
+61940615	Xishi Village	TW
+96976086	Xinbei Village	TW
+14120857	Xiyan Town	CN		Shanxi
+14415554	Xichang Town	CN
+97021621	Xinnan Village	TW		Miaoli County
+96975060	Xi'an Village	TW		Taichung County
+10959435	Xiaohe Town, Jingbian	CN
+32135722	Xingming Village	TW
+96977659	Xihu Village	TW		Tainan
+96976023	Xinji Village	TW
+97022241	Xiangyang Village	TW
+110270173	Xingzhong Village	TW
+96975165	Xiangxin Village	TW
+96976088	Xinnan Village	TW		Tainan
+97027428	Xinzhuang Village	TW		Hsinchu City
+97027431	Xianshui Village	TW
+73361423	Xinshi Village	TW
+13824990	Xinjiagou Town	CN
+96974761	Xuntang Village	TW
+97022102	Xiabu Village	TW
+73347883	Xian'an Village	TW
+11084507	Xinjichuan Town	CN
+96974240	XinYi Village	TW		New Taipei City
+32136847	Xin'an Village	TW		Taipei
+96973118	Xingdong Village	TW
+32135155	Xingya Village	TW
+73347084	Xiujing Village	TW
+97022378	Xingang Village	TW
+97020682	Xinrong Village	TW		Taoyuan
+64496131	Xinqiang Village	TW
+96975100	Xiping Village	TW
+96974905	Xinrong Village	TW		Taichung
+14183513	Xueguan Town	CN
+96976853	Xiaoxin Village	TW
+97027318	Xiaoshen Village	TW
+97020276	Xihai Village	TW
+97025270	Xinsheng Village	TW		Pingtung County
+13975187	Xipo	CN
+23984870	Xeraco	ES
+97020360	Xin Lu Village	TW
+96973862	Xizhou Village	TW		New Taipei City
+63982298	Xidong Village	TW
+97027001	Xinfu Village	TW		Keelung
+96974291	Xinsheng Village	TW		New Taipei City
+73356044	Xibao Village	TW
+96974418	Xiufeng Village	TW
+97027549	Xinya Village	TW
+96977748	Xinpu Village	TW
+96974421	Xinchang Village	TW
+73362214	Xinyi Village	TW		Hsinchu County
+96977662	Xixian Village	TW
+96975930	Xindong Village	TW		Taichung County
+97027269	Xingliao Village	TW
+96975091	Xiehe Village	TW
+97021688	Xinglong Village	TW
+97022894	Xide Village	TW
+96975592	Xing'an Village	TW		Taichung
+96973248	Xiazhuang Village	TW
+96972683	Xinzhong Village	TW
+97027593	Xiangshan Village	TW
+96975510	Xiushui Village	TW
+96974538	Xueshi Village	TW
+73347619	Xiuming Village	TW
+63982289	Xiding Village	TW
+96975851	Xiju Village	TW
+96973260	Xizhou Village	TW		Kaohsiung County
+96972714	Xingchang Village	TW		Kaohsiung
+96977211	Xiaodong Village	TW
+73349617	Xincuo Village	TW
+96974484	Xiushan Village	TW
+73358524	Xing'an Village	TW		Hsinchu County

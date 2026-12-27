@@ -1,0 +1,1231 @@
+220	Рим	IT	Rome		вечныи город
+1741	Вена	AT	Vienna
+1741	Вена	AT	Vienna		виндобона
+61	Вашингтон	US	Washington, D.C.	округ Колумбия
+270	Варшава	PL	Warsaw
+1055	Гамбург	DE	Hamburg		вольныи и ганзеискии город гамбург
+33986	Вальпараисо	CL	Valparaíso
+33986	Вальпараисо	CL	Valparaíso		вальпараизо
+216	Вильнюс	LT	Vilnius
+216	Вильнюс	LT	Vilnius		вильна
+216	Вильнюс	LT	Vilnius		вильно
+641	Венеция	IT	Venice
+3820	Бейрут	LB	Beirut		вирит
+23768	Лас-Вегас	US	Las Vegas	Невада	вегас
+5776	Вифлеем		Bethlehem
+24639	Ванкувер	CA	Vancouver
+23661	Веллингтон	NZ	Wellington
+173474	Велико-Тырново	BG	Veliko Tarnovo
+173474	Велико-Тырново	BG	Veliko Tarnovo		великое тырново
+9326	Вьентьян	LA	Vientiane
+3935	Виндхук	NA	Windhoek
+914	Волгоград	RU	Volgograd
+35493	Алма-Ата	KZ	Almaty		верныи
+35493	Алма-Ата	KZ	Almaty		верное
+959	Владивосток	RU	Vladivostok
+959	Владивосток	RU	Vladivostok		владик
+959	Владивосток	RU	Vladivostok		вдк
+1799	Вроцлав	PL	Wrocław
+1844	Вадуц	LI	Vaduz
+1721	Висбаден	DE	Wiesbaden
+23800	Валлетта	MT	Valletta
+23800	Валлетта	MT	Valletta		валетта
+21194	Вунгтау	VN	Vũng Tàu
+21194	Вунгтау	VN	Vũng Tàu		вунгтоу
+79980	Варанаси	IN	Varanasi
+2028	Верона	IT	Verona
+2135	Виннипег	CA	Winnipeg
+41843	Беэр-Шева		Beersheba		вирсавия
+43421	Ричмонд	US	Richmond	Виргиния	вирджиния ричмонд
+3940	Виктория	SC	Victoria
+159610	Влёра	AL	Vlorë
+159610	Влёра	AL	Vlorë		влора
+159610	Влёра	AL	Vlorë		валона
+159610	Влёра	AL	Vlorë		влона
+159610	Влёра	AL	Vlorë		влоре
+134279	Луганск		Luhansk		ворошиловград
+3426	Воронеж	RU	Voronezh
+37806	Порт-Вила	VU	Port Vila		вила
+2235	Великий Новгород	RU	Veliky Novgorod
+5684	Вавилон	IQ	Babylon
+6506	Варна	BG	Varna
+131818	Оран	DZ	Oran		вахран
+3955	Веймар	DE	Weimar
+2999	Вюрцбург	DE	Würzburg
+2107	Вупперталь	DE	Wuppertal
+200016	Вишакхапатнам	IN	Visakhapatnam
+200016	Вишакхапатнам	IN	Visakhapatnam		висахапатнам
+200016	Вишакхапатнам	IN	Visakhapatnam		визаг
+2132	Виктория	CA	Victoria
+2684	Владимир	RU	Vladimir
+2684	Владимир	RU	Vladimir		владимир на клязьме
+2684	Владимир	RU	Vladimir		владимир залесскии
+2684	Владимир	RU	Vladimir		владимир город
+102217	Витебск	BY	Vitebsk
+49259	Верджиния-Бич	US	Virginia Beach
+11909	Вадодара	IN	Vadodara
+6537	Виченца	IT	Vicenza
+173270	Веракрус	MX	Veracruz
+3014	Вольфсбург	DE	Wolfsburg
+157144	Винница	UA	Vinnytsia
+6816	Улан-Удэ	RU	Ulan-Ude		верхнеудинск
+5239	Владикавказ	RU	Vladikavkaz
+1957	Вологда	RU	Vologda
+129352	Ханкенди	AZ	Khankendi		вараракн
+83061	Ван	TR	Van
+83061	Ван	TR	Van		ван город турция
+5206	Ставрополь	RU	Stavropol		ворошиловск
+6285	Варесе	IT	Varese
+6285	Варесе	IT	Varese		варезе
+127623	Вантаа	FI	Vantaa
+5384	Киров	RU	Kirov	Кировская область	вятка
+14657	Выборг	RU	Vyborg
+14657	Выборг	RU	Vyborg		виипури
+93358	Орадя	RO	Oradea		великии варадин
+9125	Винтертур	CH	Winterthur
+25412	Вестерос	SE	Västerås
+200017	Виджаявада	IN	Vijayawada
+3852	Вормс	DE	Worms
+179351	Вестминстер	GB	City of Westminster
+82500	Санкт-Пёльтен	AT	St. Pölten		ваитерн
+82500	Санкт-Пёльтен	AT	St. Pölten		ваитцендорф
+126269	Вулвергемптон	GB	Wolverhampton
+126269	Вулвергемптон	GB	Wolverhampton		вульвергемптон
+132679	Виллемстад	CW	Willemstad
+42635	Вэньчжоу	CN	Wenzhou
+4178	Вецлар	DE	Wetzlar
+49179	Вустер	US	Worcester	Массачусетс
+125080	Вааса	FI	Vaasa
+125080	Вааса	FI	Vaasa		васа
+125080	Вааса	FI	Vaasa		ваза
+187861	Вуллонгонг	AU	Wollongong
+187861	Вуллонгонг	AU	Wollongong		воллонгонг
+54880	Валенсия	VE	Valencia
+582	Вийёрбан	FR	Villeurbanne
+7859	Южно-Сахалинск	RU	Yuzhno-Sakhalinsk		владимировка
+56037	Восточный Берлин	DD	East Berlin
+160687	Вальдивия	CL	Valdivia
+182625	Уинсор	CA	Windsor		виндзор
+7030	Висмар	DE	Wismar
+168376	Витория	BR	Vitória
+1646181	Вустер	GB	Worcester
+6837	Виттенберг	DE	Lutherstadt Wittenberg
+172157	Уинчестер	GB	Winchester		винчестер
+1023574	Враговице	CZ	Vrahovice
+184345	Винья-дель-Мар	CL	Viña del Mar
+26152	Векшё	SE	Växjö
+26152	Векшё	SE	Växjö		ваксше
+104036	Вентспилс	LV	Ventspils
+104036	Вентспилс	LV	Ventspils		виндава
+104036	Вентспилс	LV	Ventspils		виндау
+3639	Вербания	IT	Verbania
+112813	Виктория-де-Дуранго	MX	Durango
+62337	Ванадзор	AM	Vanadzor
+146317	Веспрем	HU	Veszprém
+3857	Вильгельмсхафен	DE	Wilhelmshaven
+181854	Лаппеэнранта	FI	Lappeenranta		вильманстранд
+217698	Вэйфан	CN	Weifang
+131612	Винер-Нойштадт	AT	Wiener Neustadt
+133529	Воркута	RU	Vorkuta
+200036	Волос	GR	Volos
+234053	Ванкувер	US	Vancouver
+178582	Вельс	AT	Wels
+25563103	Варангал	IN	Warangal
+200747	Вакаяма	JP	Wakayama
+183394	Вагаршапат	AM	Vagharshapat
+13625	Вибо-Валентия	IT	Vibo Valentia
+373023	Вэйхай	CN	Weihai
+210886	Вильяэрмоса	MX	Villahermosa
+3764	Виттен	DE	Witten
+44840	Вильянди	EE	Viljandi
+27116	Вайле	DK	Vejle
+376903	Вальедупар	CO	Valledupar
+191759	Вентимилья	IT	Ventimiglia
+191759	Вентимилья	IT	Ventimiglia		вентимилия
+5867	Вуковар	HR	Vukovar
+109374	Вонсан	KP	Wonsan
+110732	Валбжих	PL	Wałbrzych
+5420	Вараждин	HR	Varaždin
+21176	Виборг	DK	Viborg
+495373	Висейлия	US	Visalia
+98995	Волжский	RU	Volzhsky	Волгоградская область
+72248	Витри-сюр-Сен	FR	Vitry-sur-Seine
+12292	Вильярреаль	ES	Vila-real
+490434	Вентура	US	Ventura
+133838	Воткинск	RU	Votkinsk
+749224	Вильявисенсио	CO	Villavicencio
+126995	Вэйнань	CN	Weinan
+106681	Влоцлавек	PL	Włocławek
+154607	Варшавское гетто	PL	Warsaw Ghetto
+133175	Волгодонск	RU	Volgodonsk
+495353	Викторвилл	US	Victorville
+334197	Вила-Велья	BR	Vila Velha
+208445	Вальехо	US	Vallejo
+108037	Валмиера	LV	Valmiera
+68160	Веве	CH	Vevey
+174744	Вилья-Алемана	CL	Villa Alemana
+4011	Везель	DE	Wesel
+33428	Винь	VN	Vinh
+300577	Веллуру	IN	Vellore
+178531	Видин	BG	Vidin
+205271	Выру	EE	Võru
+268729	Вичада	CO	Vichada Department
+4140	Вайблинген	DE	Waiblingen
+464955	Виндзор	GB	Windsor
+102307	Вязьма	RU	Vyazma
+101530	Велюнь	PL	Wieluń
+21168	Варберг	SE	Varberg
+208015	Валево	RS	Valjevo
+22062839	Витория-да-Конкиста	BR	Vitória da Conquista
+580876	Васаи-Вирар	IN	Vasai-Virar
+193905	Валга	EE	Valga
+210007	Влардинген	NL	Vlaardingen
+44013	Вон	CA	Vaughan
+181314	Вавр	BE	Wavre
+202954	Вервье	BE	Verviers
+192269	Васлуй	RO	Vaslui
+4122	Вольфенбюттель	DE	Wolfenbüttel
+15982	Вернигероде	DE	Wernigerode
+15928	Веленье	SI	Velenje
+274290	Ваттрело	FR	Wattrelos
+133825	Воскресенск	RU	Voskresensk
+1305	Вагенинген	NL	Wageningen
+7050	Вайнхайм	DE	Weinheim
+850823	Вакавилл	US	Vacaville
+61909	Вайль-на-Рейне	DE	Weil am Rhein
+33544	Владимир	UA	Volodymyr
+487527	Вольфсберг	AT	Wolfsberg
+189502	Враца	BG	Vratsa
+211645	Вране	RS	Vranje
+42131	Вонджу	KR	Wonju
+276176	Волта-Редонда	BR	Volta Redonda
+157050	Велес	MK	Veles
+111048	Великий Устюг	RU	Veliky Ustyug
+924241	Виста	US	Vista
+221495	Винковци	HR	Vinkovci
+14803	Вайден	DE	Weiden in der Oberpfalz
+15248	Всеволожск	RU	Vsevolozhsk
+133416	Вольск	RU	Volsk
+276534	Вау	SS	Wau
+3619248	Визианагарам	IN	Vizianagaram
+15245	Волхов	RU	Volkhov
+574593	Варри	NG	Warri
+1637471	Видиша	IN	Vidisha
+1840	Венендал	NL	Veenendaal
+22636	Висамбур	FR	Wissembourg
+267894	Вакканай	JP	Wakkanai
+14815	Вайсенфельс	DE	Weißenfels
+44240	Вьедма	AR	Viedma
+732905	Виаман	BR	Viamão
+133075	Видное	RU	Vidnoye
+1010240	Валдоста	US	Valdosta
+34789	Виньлонг	VN	Vĩnh Long
+203892	Висагинас	LT	Visaginas
+318418	Вилворде	BE	Vilvoorde
+331141	Велика-Горица	HR	Velika Gorica
+497731	Вираншехир	TR	Viranşehir
+2769	Варендорф	DE	Warendorf
+209329	Вршац	RS	Vršac
+134181	Вышний Волочёк	RU	Vyshny Volochyok
+214575	Вандом	FR	Vendôme
+493787	Виксберг	US	Vicksburg
+133037	Верхняя Пышма	RU	Verkhnyaya Pyshma
+204547	Варегем	BE	Waregem
+837129	Вудленд	US	Woodland
+518985	Варамин	IR	Varamin
+328077	Верту	FR	Vertou
+850031	Вида	BJ	Ouidah
+133293	Волжск	RU	Volzhsk
+429687	Верхний Вестсайд	US	Upper West Side
+207408	Вац	HU	Vác
+22874	Вислох	DE	Wiesloch
+472621	Величка	PL	Wieliczka
+102152	Волоколамск	RU	Volokolamsk
+201722	Верия	GR	Veria
+82741	Винненден	DE	Winnenden
+3562943	Волноваха	UA	Volnovakha
+784496	Виктория	US	Victoria	Техас
+322126	Валкеакоски	FI	Valkeakoski
+193229	Високо	BA	Visoko
+30994	Валли	AI	The Valley
+500260	Водзислав-Слёнски	PL	Wodzisław Śląski
+968	Варбург	DE	Warburg
+68305	Ветцикон	CH	Wetzikon
+9974	Весп	NL	Weesp
+253639	Вёргль	AT	Wörgl
+4171	Виллих	DE	Willich
+1004257	Вышгород	UA	Vyshhorod
+132972	Вельск	RU	Velsk
+4356	Ведель	DE	Wedel
+63922	Вернье	CH	Vernier
+672949	Вейхерово	PL	Wejherowo
+862672	Вудбери	US	Woodbury	Миннесота
+983884	Варзеа-Гранди	BR	Várzea Grande
+153881	Вайнленд	US	Vineland
+22872	Вальдорф	DE	Walldorf
+752334	Виноградов	UA	Vynohradiv
+44500	Вайсенбург	DE	Weißenburg in Bayern
+455587	Верхний Ист-Сайд	US	Upper East Side
+79957	Василла	US	Wasilla
+36082	Вьетчи	VN	Việt Trì
+524250	Вэньлин	CN	Wenling
+132947	Валдай	RU	Valday
+505601	Вассенар	NL	Wassenaar
+505147	Вайль-дер-Штадт	DE	Weil der Stadt
+266168	Вировитица	HR	Virovitica
+134163	Выкса	RU	Vyksa
+133102	Вичуга	RU	Vichuga
+54764	Вестервик	SE	Västervik
+212856	Вадовице	PL	Wadowice
+165015	Ванген-им-Алльгой	DE	Wangen im Allgäu
+683525	Варкаус	FI	Varkaus
+503160	Вольфратсхаузен	DE	Wolfratshausen
+997421	Васильков	UA	Vasylkiv
+525686	Вердер	DE	Werder
+61912	Вертхайм	DE	Wertheim
+1018584	Вилья-Нуэва	GT	Villa Nueva
+11120	Верль	DE	Werl
+54759	Венерсборг	SE	Vänersborg
+14901	Вюрзелен	DE	Würselen
+64077	Виль	CH	Wil
+9875	Велдховен	NL	Veldhoven
+559514	Виттлих	DE	Wittlich
+10936	Верне	DE	Werne
+44498	Вайсвассер	DE	Weißwasser
+989567	Вустер	US	Wooster	Огайо
+520369	Вальсроде	DE	Walsrode
+27576	Веттинген	CH	Wettingen
+239266	Вишеград	BA	Višegrad
+997541	Вараш	UA	Varash
+505433	Вальдсхут-Тинген	DE	Waldshut-Tiengen
+572427	Вайнгартен	DE	Weingarten
+54174	Вуберн	US	Woburn
+868888	Валпарейзо	US	Valparaiso
+509353	Виттмунд	DE	Wittmund
+82911	Вайнштадт	DE	Weinstadt
+658058	Вако	JP	Wakō-shi
+427385	Вайдхофен-ан-дер-Ибс	AT	Waidhofen an der Ybbs
+1024731	Вальядолид	MX	Valladolid
+10923	Винтерберг	DE	Winterberg
+11119	Варштайн	DE	Warstein
+739491	Волковыск	BY	Vawkavysk
+615451	Вознесенск	UA	Voznesensk
+1104773	Волчанск	UA	Vovchansk
+134296	Вязники	RU	Vyazniki
+1022953	Вайоминг	US	Wyoming
+492360	Вестерстеде	DE	Westerstede
+259617	Вассербург-на-Инне	DE	Wasserburg am Inn
+79695	Вестейвия-Хилс	US	Vestavia Hills
+541956	Виттенберге	DE	Wittenberge
+983480	Валпараизу-ди-Гояс	BR	Valparaíso de Goiás
+267329	Внутренний Город	AT	Innere Stadt
+10784	Вурцен	DE	Wurzen
+54276	Вунсокет	US	Woonsocket
+2158	Валенсия	PH	Valencia
+1584	Вайнсберг	DE	Weinsberg
+133093	Вилючинск	RU	Vilyuchinsk
+983511	Валиньюс	BR	Valinhos
+573599	Вайльбург	DE	Weilburg
+14827	Вунсторф	DE	Wunstorf
+492543	Вольгаст	DE	Wolgast
+942083	Воторантин	BR	Votorantim
+752348	Виктория	MT	Rabat
+535674	Вайльхайм	DE	Weilheim in Oberbayern
+14956	Весселинг	DE	Wesseling
+132957	Валуйки	RU	Valuyki
+504457	Вагхойзель	DE	Waghäusel
+207589	Валь-д'Изер	FR	Val-d'Isère
+513417	Всетин	CZ	Vsetín
+726751	Варадеро	CU	Varadero
+39542	Варденис	AM	Vardenis
+250733	Ва	GH	Wa
+133045	Верхняя Салда	RU	Verkhnyaya Salda
+983524	Варжинья	BR	Varginha
+285140	Вайтерштадт	DE	Weiterstadt
+826048	Ваддинксвен	NL	Waddinxveen
+282458	Вальдкрайбург	DE	Waldkraiburg
+991162	Вудсток	US	Woodstock	Иллинойс
+69718	Веденсвиль	CH	Wädenswil
+518791	Веравал	IN	Veraval
+1026613	Вазирабад	PK	Wazirabad
+495778	Вунзидель	DE	Wunsiedel
+204860	Вегберг	DE	Wegberg
+1633	Вандсбек	DE	Wandsbek
+204151	Вудбридж	US	Woodbridge Township	Нью-Джерси
+79696	Ван-Бьюрен	US	Van Buren
+482828	Вернал	US	Vernal
+133089	Вилюйск	RU	Vilyuysk
+69374	Валлизеллен	CH	Wallisellen
+11343	Веттер	DE	Wetter	Северный Рейн-Вестфалия
+63979	Версуа	CH	Versoix
+634231	Виммербю	SE	Vimmerby
+848324	Ворсхотен	NL	Voorschoten
+11045	Випперфюрт	DE	Wipperfürth
+2797172	Вудсток	US	Woodstock	Джорджия
+134302	Вятские Поляны	RU	Vyatskiye Polyany
+501626	Вильдесгаузен	DE	Wildeshausen
+705867	Варрнамбул	AU	Warrnambool
+747987	Вейл	US	Vail	Колорадо
+1010367	Валера	VE	Valera
+997440	Вишнёвое	UA	Vyshneve
+1012546	Веспазиану	BR	Vespasiano
+20077	Вердау	DE	Werdau
+201019	Вильяррика	CL	Villarrica
+7959265	Вади ас-Салька		Wadi as-Salqa
+4346	Варен	DE	Waren
+673010	Вараби	JP	Warabi
+323774	Валка	LV	Valka
+985685	Витория-ди-Санту-Антан	BR	Vitória de Santo Antão
+842005	Вранов-над-Топлёу	SK	Vranov nad Topľou
+375651	Валашске-Мезиржичи	CZ	Valašské Meziříčí
+750689	Веди	AM	Vedi
+265682	Вадстена	SE	Vadstena
+505447	Вальдкирх	DE	Waldkirch
+504533	Венер	DE	Weener
+773853	Венис	US	Venice	Калифорния
+161575	Вальтроп	DE	Waltrop
+730791	Ваджир	KE	Wajir
+133299	Вуктыл	RU	Vuktyl
+54771	Вернаму	SE	Värnamo
+548097	Вишеград	HU	Visegrád
+1001721	Вест-Фарго	US	West Fargo
+405114	Велинград	BG	Velingrad
+585857	Винсенс	US	Vincennes
+207851	Влиланд	NL	Vlieland
+992652	Веллингтон	US	Wellington	Флорида
+529164	Вадерн	DE	Wadern
+969026	Виро-Бич	US	Vero Beach
+989284	Вермиллион	US	Vermillion
+1759112	Варзеа-Паулиста	BR	Várzea Paulista
+1762847	Вудберн	US	Woodburn
+11043	Виль	DE	Wiehl
+161729	Вюльфрат	DE	Wülfrath
+243616	Велики-Преслав	BG	Veliki Preslav
+49743	Визе	BE	Visé
+889536	Вилково	UA	Vylkove
+7507	Вермельскирхен	DE	Wermelskirchen
+823896	Вадзима	JP	Wajima
+954569	Вишков	CZ	Vyškov
+80037	Валдиз	US	Valdez
+219907	Выборгский район	RU	Vyborgsky District
+506707	Вёрне	BE	Veurne
+105392	Вытегра	RU	Vytegra
+204919	Вассенберг	DE	Wassenberg
+133033	Верхний Уфалей	RU	Verkhny Ufaley
+81860	Вендлинген-на-Неккаре	DE	Wendlingen am Neckar
+219762	Волочиск	UA	Volochysk
+506743	Вальтерсхаузен	DE	Waltershausen
+288685	Вильяррика	PY	Villarrica
+1407484	Валли-Сити	US	Valley City
+935744	Валч	PL	Wałcz
+133052	Верхотурье	RU	Verkhoturye
+979546	Вернон	US	Vernon	Техас
+503285	Вальдюрн	DE	Walldürn
+132977	Верещагино	RU	Vereshchagino
+505961	Вальдкирхен	DE	Waldkirchen
+1756745	Вилла-Мерседес	AR	Villa Mercedes
+323593	Витри-ан-Артуа	FR	Vitry-en-Artois
+564827	Витценхаузен	DE	Witzenhausen
+639520	Волунтари	RO	Voluntari
+5575	Вердоль	DE	Werdohl
+268001	Виден	AT	Wieden
+8248	Вильсдруф	DE	Wilsdruff
+133291	Волгореченск	RU	Volgorechensk
+2173029	Вудуард	US	Woodward
+519677	Вайсенхорн	DE	Weißenhorn
+11040	Вальдбрёль	DE	Waldbröl
+52902	Вжесня	PL	Września
+1006232	Вулидж	GB	Woolwich
+986681	Верджиния	US	Virginia
+637246	Ваипаху	US	Waipahu
+910997	Вышкув	PL	Wyszków
+159572	Витшток	DE	Wittstock/Dosse
+930149	Воломин	PL	Wołomin
+1025649	Вустер	ZA	Worcester
+645022	Вонгровец	PL	Wągrowiec
+456495	Виртон	BE	Virton
+133099	Вихоревка	RU	Vikhorevka
+57325	Венис	US	Venice	Флорида
+594697	Вашингтон	US	Washington	Пенсильвания
+594249	Вайандот	US	Wyandotte
+61835	Вайкерсхайм	DE	Weikersheim
+1018025	Вахдат	TJ	Vahdat	Районы республиканского подчинения
+836965	Владыславово	PL	Władysławowo
+524808	Вестерворт	NL	Westervoort
+2087831	Ваилуку	US	Wailuku
+751076	Влодава	PL	Włodawa
+511216	Врбас	RS	Vrbas
+1370292	Вашингтон-Хайтс	US	Washington Heights
+82346	Вернау	DE	Wernau
+10052	Вианен	NL	Vianen
+515637	Вальденбух	DE	Waldenbuch
+80678	Вайльхайм-ан-дер-Тек	DE	Weilheim an der Teck
+611013	Ветланда	SE	Vetlanda
+1027105	Вудбери	US	Woodbury	Нью-Джерси
+542533	Вальдброн	DE	Waldbronn
+875641	Вайц	AT	Weiz
+83339	Волчанск	RU	Volchansk
+133029	Верхний Тагил	RU	Verkhny Tagil
+15238	Волосово	RU	Volosovo
+181632	Вилейка	BY	Vileyka
+502930	Вертинген	DE	Wertingen
+1012164	Ван-Уэрт	US	Van Wert
+986378	Вудинвилл	US	Woodinville
+539592	Вольфхаген	DE	Wolfhagen
+761885	Вашингтон	US	Washington	Миссури
+133061	Весьегонск	RU	Vesyegonsk
+20050793	Вади аль-Фара		Wadi al-Far'a
+984177	Вудсайд	US	Woodside
+1375929	Вудбридж	US	Woodbridge	Виргиния
+985671	Вернон	CA	Vernon
+48285	Вилья-Карлос-Пас	AR	Carlos Paz
+600671	Вильява	ES	Villava/Atarrabia
+690417	Веринг	AT	Währing
+318532	Вервик	BE	Wervik
+68244	Волен	CH	Wohlen
+10055	Вауденберг	NL	Woudenberg
+774784	Винчестер	US	Winchester
+588598	Врицен	DE	Wriezen
+324912	Вомбжезьно	PL	Wąbrzeźno
+2086353	Везиркёпрю	TR	Vezirköprü
+522165	Вёрт-на-Рейне	DE	Wörth am Rhein
+502855	Вернойхен	DE	Werneuchen
+502758	Вемдинг	DE	Wemding
+769446	Ван-Найс	US	Van Nuys
+596609	Вишеу-де-Сус	RO	Vișeu de Sus
+552390	Виттинген	DE	Wittingen
+476669	Вандейлия	US	Vandalia	Огайо
+257561	Висла	PL	Wisła
+558612	Вехтерсбах	DE	Wächtersbach
+712272	Васильевка	UA	Vasylivka
+192681	Вирак	PH	Virac
+653467	Вьё-Конде	FR	Vieux-Condé
+750427	Водице	HR	Vodice
+953156	Венгрув	PL	Węgrów
+575546	Вуд-Дейл	US	Wood Dale
+511989	Висмор	DE	Wiesmoor
+264503	Вильдберг	DE	Wildberg
+755681	Варпалота	HU	Várpalota
+1069687	Восточный Гарлем	US	East Harlem
+133049	Верхняя Тура	RU	Verkhnyaya Tura
+577225	Вольногорск	UA	Vilnohirsk
+132960	Велиж	RU	Velizh
+664445	Вознесеновка	UA	Voznesenivka
+497565	Валькур	BE	Walcourt
+527922	Вер	DE	Wehr
+134169	Высоковск	RU	Vysokovsk
+2009757	Вудленд Парк	US	Woodland Park
+1992815	Ваднес-Хайтс	US	Vadnais Heights
+241889	Вальдзассен	DE	Waldsassen
+711474	Варем	BE	Waremme
+3476571	Валли-Стрим	US	Valley Stream
+1251249	Вихари	PK	Vehari
+76995	Вёрт-на-Майне	DE	Wörth am Main
+1011003	Вани	GE	Vani
+134206	Вяземский	RU	Vyazemsky
+503213	Вальдмюнхен	DE	Waldmünchen
+133071	Ветлуга	RU	Vetluga
+1853445	Вилья-де-Альварес	MX	Villa de Álvarez
+133010	Верхнеуральск	RU	Verkhneuralsk
+502762	Вассертрюдинген	DE	Wassertrüdingen
+577674	Вандейлия	US	Vandalia	Иллинойс
+2299018	Вашим	IN	Washim
+852272	Вилкавишкис	LT	Vilkaviškis
+994287	Велика-Кладуша	BA	Velika Kladuša
+1405893	Врилисия	GR	Vrilissia
+271143	Вэньшань	TW	Wenshan District
+1999182	Вашингтон	US	Washington	Индиана
+1924472	Валрико	US	Valrico
+522236	Вендельштайн	DE	Wendelstein
+1026008	Вашингтон	US	Washington	Северная Каролина
+1253628	Вайк	AM	Vayk
+1012951	Варкала	IN	Varkala
+82141	Вайбштадт	DE	Waibstadt
+540107	Вальдек	DE	Waldeck
+82421	Вельцхайм	DE	Welzheim
+660935	Ваттенс	AT	Wattens
+32750	Вертер	DE	Werther
+73817	Винсхотен	NL	Winschoten
+132974	Венёв	RU	Venyov
+220622	Василеостровский район	RU	Vasileostrovsky District
+158275	Варнсдорф	CZ	Varnsdorf
+25135	Вангероге	DE	Wangerooge
+1191330	Вавуния	LK	Vavuniya
+2203766	Вашингтон-Корт-Хаус	US	Washington Court House
+989456	Вашингтон	US	Washington	Айова
+502441	Виндсбах	DE	Windsbach
+36114	Витхань	VN	Vị Thanh
+1944021	Вилла Парк	US	Villa Park
+852528	Вад-Медани	SD	Wad Madani
+502642	Виндишешенбах	DE	Windischeschenbach
+141731	Викториавилл	CA	Victoriaville
+36063	Вечеш	HU	Vecsés
+1018448	Вашингтон	GB	Washington
+584446	Валье-Гран-Рей	ES	Valle Gran Rey
+566233	Вильдау	DE	Wildau
+506780	Вольфах	DE	Wolfach
+54358	Валлентула	SE	Vallentuna
+999916	Високе-Мито	CZ	Vysoké Mýto
+627885	Весо	CG	Ouésso
+2374047	Вест-Колумбия	US	West Columbia
+438	Врхника	SI	Vrhnika
+697083	Вольфурт	AT	Wolfurt
+132981	Верея	RU	Vereya	Московская область
+539564	Вервик-Сюд	FR	Wervicq-Sud
+2014975	Вилла-Рика	US	Villa Rica
+713225	Вольнянск	UA	Vilniansk
+71154	Вальдхайм	DE	Waldheim
+133816	Ворсма	RU	Vorsma
+928405	Виница	MK	Vinica
+537491	Вестербург	DE	Westerburg
+1001109	Ваксхольм	SE	Vaxholm
+1014704	Вайдор	US	Vidor
+830300	Валпово	HR	Valpovo
+133310	Володарск	RU	Volodarsk
+241866	Виллебадессен	DE	Willebadessen
+835843	Варена	LT	Varėna
+639428	Верхнеднепровск	UA	Verkhnodniprovsk
+149118	Вижница	UA	Vyzhnytsia
+754781	Врбовец	HR	Vrbovec
+1020997	Вади-эс-Сир	JO	Wadi Al-Seer
+509580	Виллинген	DE	Willingen
+81760	Виттихенау	DE	Wittichenau
+2038025	Виктория	US	Victoria	Миннесота
+502591	Вольфрамс-Эшенбах	DE	Wolframs-Eschenbach
+960109	Версейлс	US	Versailles
+200978	Вальенар	CL	Vallenar
+506651	Виттенбург	DE	Wittenburg
+669547	Виринген	NL	Wieringen
+543978	Вёрштадт	DE	Wörrstadt
+1003693	Винита	US	Vinita
+997412	Винники	UA	Vynnyky
+200876	Воложин	BY	Valozhyn
+68258	Вайнфельден	CH	Weinfelden
+2525523	Вилья-Мария	AR	Villa María
+491958	Вольнцах	DE	Wolnzach
+923525	Вилья-дель-Росарио	CO	Villa del Rosario
+1000101	Влашим	CZ	Vlašim
+1757523	Винсент	US	Vincent
+740865	Вади-Хальфа	SD	Wadi Halfa
+502610	Вайсмайн	DE	Weismain
+519751	Вайда	DE	Weida
+751153	Венгожево	PL	Węgorzewo
+1961905	Веллингтон	US	Wellington	Канзас
+1026021	Викториас	PH	Victorias
+852363	Вольштын	PL	Wolsztyn
+598058	Веттер	DE	Wetter	Гессен
+653962	Вольмирштедт	DE	Wolmirstedt
+1393804	Виктория-Фоллс	ZW	Victoria Falls
+141937	Валь-д'Ор	CA	Val-d'Or
+47338	Вальсольда	IT	Valsolda
+2570726	Ваднагар	IN	Vadnagar
+938820	Виррат	FI	Virrat
+488592	Вёрт-на-Дунае	DE	Wörth an der Donau
+26364	Виссен	DE	Wissen
+276857	Варка	PL	Warka
+1002926	Виенна	US	Vienna	Виргиния
+612516	Высоке Татры	SK	Vysoké Tatry
+1613421	Валенсия-де-Алькантара	ES	Valencia de Alcántara
+572607	Вельцов	DE	Welzow
+1309443	Валинда	US	Valinda
+1004578	Варто	TR	Varto
+809821	Ворбург	NL	Voorburg
+1889146	Венадо-Туэрто	AR	Venado Tuerto
+536506	Вальштедт	DE	Wahlstedt
+683555	Вирон	GR	Vyronas
+1914040	Винтон	US	Vinton	Айова
+978780	Васко-да-Гама	IN	Vasco da Gama
+820244	Верфей	FR	Verfeil
+20771	Вик-ауф-Фёр	DE	Wyk auf Föhr
+43983	Врангель	US	Wrangell
+52900	Вронки	PL	Wronki
+2695904	Вайделия	US	Vidalia
+482435	Вайнъярд	US	Vineyard
+1642364	Вудсток	CA	Woodstock
+660060	Вайдхофен-ан-дер-Тайя	AT	Waidhofen an der Thaya
+515933	Вайсенштадт	DE	Bad Weißenstadt
+541616	Вайсентурм	DE	Weißenthurm
+2354462	Вахрушево	UA	Bokovo-Khrustalne
+141711	Водрёй-Дорион	CA	Vaudreuil-Dorion
+271134	Ваньхуа	TW	Wanhua District
+1002035	Вьяча	BO	Viacha
+1008595	Врхлаби	CZ	Vrchlabí
+592497	Вэлений-де-Мунте	RO	Vălenii de Munte
+526691	Вернек	DE	Werneck
+1308292	Валье-де-ла-Паскуа	VE	Valle de la Pascua
+717938	Всхова	PL	Wschowa
+506560	Вильстер	DE	Wilster
+591794	Ворожба	UA	Vorozhba	Сумская область
+396683	Воднян	HR	Vodnjan
+1538358	Воркингтон	GB	Workington
+752111	Вудсток	GB	Woodstock
+973385	Варнес	BO	Warnes
+20088	Вилькау-Хаслау	DE	Wilkau-Haßlau
+1012868	Вулканешты	MD	Vulcănești
+628295	Вирё-Молен	FR	Vireux-Molhain
+1075889	Вакаба-ку	JP	Wakaba-ku
+20087	Вильденфельс	DE	Wildenfels
+327930	Виго-ди-Фасса	IT	Vigo di Fassa
+749045	Виенна	US	Vienna	Западная Виргиния
+533860	Выхино-Жулебино	RU	Vykhino-Zhulebino District
+1947455	Вакфыкебир	TR	Vakfıkebir
+20085	Вальденбург	DE	Waldenburg	Саксония
+81756	Вильтен	DE	Wilthen
+983726	Волув	PL	Wołów
+537453	Вайлер-Зиммерберг	DE	Weiler-Simmerberg
+673655	Верльте	DE	Werlte
+700397	Волькерсдорф-им-Вайнфиртель	AT	Wolkersdorf im Weinviertel
+50897	Вахенхайм	DE	Wachenheim
+995147	Верховцево	UA	Verkhivtseve
+703158	Вельке-Мезиржичи	CZ	Velké Meziříčí
+505972	Вальдерсхоф	DE	Waldershof
+611784	Влощова	PL	Włoszczowa
+935847	Виитасаари	FI	Viitasaari
+782147	Вальтице	CZ	Valtice
+81753	Вайсенберг	DE	Weißenberg
+861805	Внуково	RU	Vnukovo
+1432	Ванфрид	DE	Wanfried
+335580	Высоке-Мазовецке	PL	Wysokie Mazowieckie
+950050	Ветаскивин	CA	Wetaskiwin
+502574	Валленфельс	DE	Wallenfels
+518460	Вессельбурен	DE	Wesselburen
+213916	Вергина	GR	Vergina
+431553	Вильясон	BO	Villazón
+530378	Вегшайд	DE	Wegscheid
+1906290	Василькув	PL	Wasilków
+608293	Вудсток	US	Woodstock	Нью-Йорк
+568778	Викарабад	IN	Vikarabad
+719838	Венкатагири	IN	Venkatagiri
+166186	Вашингтон	US	Washington	Джорджия
+541454	Вильхермсдорф	DE	Wilhermsdorf
+2563513	Ванапарти	IN	Wanaparthi
+583115	Винтон	US	Winton	Калифорния
+69972	Вильнёв	CH	Villeneuve
+700769	Ванцлебен-Бёрде	DE	Wanzleben-Börde
+259811	Вагинг-ам-Зе	DE	Waging am See
+1772819	Вардха	IN	Wardha
+507721	Вальденбург	DE	Waldenburg	Баден-Вюртемберг
+579020	Вулф-Пойнт	US	Wolf Point
+843039	Верешедьхаз	HU	Veresegyház
+503128	Вайшенфельд	DE	Waischenfeld
+276145	Викову-де-Сус	RO	Vicovu de Sus
+1104747	Валки	UA	Valky
+665268	Вильгельмсбург	AT	Wilhelmsburg
+504567	Вайзендорф	DE	Weisendorf
+105198	Весели-над-Моравоу	CZ	Veselí nad Moravou
+252061	Валя-луй-Михай	RO	Valea lui Mihai
+2463887	Виро-Бич-Саут	US	Vero Beach South
+912378	Великие Мосты	UA	Velyki Mosty
+546530	Вазунген	DE	Wasungen
+589403	Викальваро	ES	Vicálvaro
+979761	Веллингтон	US	Wellington	Техас
+961248	Валентайн	US	Valentine
+607420	Вудбери	US	Woodbury	Коннектикут
+2119444	Вах	PK	Wah
+502408	Виддерн	DE	Widdern
+1441219	Вальверде-дель-Фресно	ES	Valverde del Fresno
+542642	Виргес	DE	Wirges
+2465110	Ворух	TJ	Vorukh
+913413	Висконсин Деллс	US	Wisconsin Dells
+1522576	Венделл	US	Wendell
+570294	Вайскирхен	DE	Weiskirchen
+553724	Вернберг-Кёблиц	DE	Wernberg-Köblitz
+550512	Вайтнау	DE	Weitnau
+985640	Войковице	PL	Wojkowice
+2861838	Вэлли-Сентер	US	Valley Center
+518559	Ветка	BY	Vetka
+536377	Виггенсбах	DE	Wiggensbach
+552671	Вальдмор	DE	Waldmohr
+2566502	Винуконда	IN	Vinukonda
+1018006	Витез	BA	Vitez
+1528854	Вернон	US	Vernon	Коннектикут
+15250	Высоцк	RU	Vysotsk
+666602	Винер-Нойдорф	AT	Wiener Neudorf
+533087	Вишнупур	IN	Bishnupur
+160758	Визенталь	DE	Wiesenttal
+1505272	Вашон	US	Vashon
+200999	Виктория	CL	Victoria
+652896	Вора	AL	Vorë
+3315977	Вильде	AR	Wilde
+1188560	Виннеба	GH	Winneba
+911600	Вашарошнамень	HU	Vásárosnamény
+850969	Виктория	RO	Victoria
+80854	Визенштейг	DE	Wiesensteig
+1087483	Верона	US	Verona	Нью-Джерси
+1205296	Ватари	JP	Watari
+1180693	Виньялес	CU	Viñales
+356898	Винзонс	PH	Vinzons
+2366730	Восточное Дегунино	RU	Vostochnoye Degunino District
+641218	Виделе	RO	Videle
+551584	Валлерсдорф	DE	Wallersdorf
+623420	Вайльмюнстер	DE	Weilmünster
+832340	Врнячка-Баня	RS	Vrnjačka Banja
+976246	Ван-Хорн	US	Van Horn
+1131743	Вакабайяши	JP	Wakabayashi-ku
+988588	Выжиск	PL	Wyrzysk
+871451	Вильхеринг	AT	Wilhering
+1017965	Вареш	BA	Vareš
+302654	Валсад	IN	Valsad
+953957	Вантедж	GB	Wantage
+327704	Ваттаро	IT	Vattaro
+2280502	Вилья-Гобернадор-Гальвес	AR	Villa Gobernador Gálvez
+529194	Вольфштайн	DE	Wolfstein
+954610	Верхнедвинск	BY	Vyerkhnyadzvinsk
+1629837	Вильянуэва-де-ла-Вера	ES	Villanueva de la Vera
+515763	Вайдхаус	DE	Waidhaus
+2140078	Виллас	US	Villas
+27998	Вестерланд	DE	Westerland
+551142	Вартенберг	DE	Wartenberg
+500641	Вабкент	UZ	Vabkent
+816564	Вильяреал	PH	Villareal
+492224	Ваттеншайд	DE	Wattenscheid
+2367430	Войковский район	RU	Voykovsky District
+324907	Верушув	PL	Wieruszów
+1234797	Вестбери	GB	Westbury
+923574	Ворхаут	NL	Voorhout
+79443	Вернон	US	Vernon	Алабама
+1318641	Ваимеа	US	Waimea
+3458928	Вейл	US	Vale	Орегон
+1021350	Вудбридж	GB	Woodbridge
+1787536	Вау-и-Дейес	AL	Vau i Dejës
+939617	Вест-Хэм	GB	West Ham
+674516	Вильдон	AT	Wildon
+2717308	Варзакан	IR	Varzaqan
+732088	Вила-Бела-да-Сантисима-Триндади	BR	Vila Bela da Santíssima Trindade
+2584195	Вилья-Конститусьон	AR	Villa Constitución
+1026685	Веллингтон	GB	Wellington	Сомерсет
+178876	Ванино	RU	Vanino
+1013919	Вимперк	CZ	Vimperk
+372378	Вула	GR	Voula
+783749	Вале	GE	Vale
+404958	Выршец	BG	Varshets
+311849	Варнемюнде	DE	Warnemünde
+855066	Весто	HU	Vésztő
+2668941	Вудмер	US	Woodmere
+1375409	Вудсток	US	Woodstock	Виргиния
+142014	Варен	CA	Varennes
+2294729	Ваихее-Ваиеху	US	Waihee-Waiehu
+171333	Выхма	EE	Võhma
+11174	Виннезель	FR	Winnezeele
+326962	Вараждинске-Топлице	HR	Varaždinske Toplice
+935846	Влэхица	RO	Vlăhița
+2608258	Вордингборг	DK	Vordingborg
+247123	Виль-Мари	CA	Ville-Marie
+1906323	Вольбром	PL	Wolbrom
+2305757	Вулкотт	US	Wolcott
+119936	Виндермер	GB	Windermere
+1801709	Весола	PL	Wesoła
+2037758	Верховина	UA	Verkhovyna
+703029	Веттин-Лёбейюн	DE	Wettin-Löbejün
+686319	Вестоутон	GB	Westhoughton
+1065977	Веленце	HU	Velence
+1017988	Власеница	BA	Vlasenica
+2334867	Вудли	GB	Woodley
+1014504	Вилья-Монтес	BO	Villamontes
+612646	Весели-над-Лужници	CZ	Veselí nad Lužnicí
+685369	Вик	IS	Vík í Mýrdal
+1575979	Вратимов	CZ	Vratimov
+146747	Воксхолл	GB	Vauxhall
+1008983	Водняни	CZ	Vodňany
+178538	Воргорда	SE	Vårgårda
+1962136	Валье-де-Сантьяго	MX	Valle de Santiago
+1643896	Вилькун	CL	Vilcún
+1019402	Винклер	CA	Winkler
+2502583	Ваиколоа-Виллидж	US	Waikoloa Village
+988612	Велень	PL	Wieleń
+693460	Вагна	AT	Wagna
+5124156	Вилья-Мадеро	AR	Ciudad Madero
+1376732	Винтон	US	Vinton	Виргиния
+589968	Венген	CH	Wengen BE
+991574	Вилья-Хесель	AR	Villa Gesell
+398436	Вргорац	HR	Vrgorac
+893220	Ванский муниципалитет	GE	Vani Municipality
+64853	Визенданген	CH	Wiesendangen
+1641781	Витков	CZ	Vítkov
+3274462	Верх-Исетский район	RU	Verch-Isetski district
+757298	Воскопоя	AL	Moscopole
+601652	Вулфборо	US	Wolfeboro
+996067	Ваммала	FI	Vammala
+14238455	Вихига	KE	Vihiga
+1898698	Веллингтон	GB	Wellington	Телфорд и Рекин
+125924	Винто	BO	Vinto
+1905080	Виктория	AR	Victoria
+629776	Вынжу-Маре	RO	Vânju Mare
+1748687	Ваи	IN	Wai
+2297707	Вильягуай	AR	Villaguay
+12712267	Вавуа	CI	Vavoua
+6163801	Виррей-Дель-Пино	AR	Virrey del Pino
+662985	Винограды	CZ	Vinohrady
+1122800	Витково	PL	Witkowo
+158429	Велька-Битеш	CZ	Velká Bíteš
+2034431	Ворзель	UA	Vorzel
+930344	Ванака	NZ	Wānaka
+1349039	Вакаса	JP	Wakasa
+1073929	Вурхиз	US	Voorhees Township
+858184	Вакаматцу	JP	Wakamatsu-ku
+1005384	Волчин	PL	Wołczyn
+988636	Витница	PL	Witnica
+2917260	Висенте-Лопес	AR	Vicente López
+3784748	Восточный Хельсинки	FI	East Helsinki
+1013305	Веллинге	SE	Vellinge
+3724048	Вилья-Доминико	AR	Villa Domínico
+2064329	Вахш	TJ	Vakhsh
+1249732	Видяево	RU	Vidyayevo
+2315750	Ваилуа-Хомстед	US	Wailuā Homesteads
+991829	Венцборк	PL	Więcbork
+2276572	Вилья-Аделина	AR	Villa Adelina
+3849155	Валье-Эрмосо	MX	Valle Hermoso
+2129610	Валентин-Альсина	AR	Valentín Alsina
+2096359	Вомбвелл	GB	Wombwell
+3709158	Вестал	US	Vestal
+1155902	Вакуя	JP	Wakuya
+1242850	Вервуд	GB	Verwood
+374013	Вилья-Долорес	AR	Villa Dolores
+1898540	Вудбридж	US	Woodbridge	Коннектикут
+1009953	Власиха	RU	Vlasikha, Moscow Oblast	Московская область
+570582	Ваньли	TW	Wanli District
+241910	Великий Березный	UA	Velykyi Bereznyi
+2032287	Воргашор	RU	Vorgashor
+3476807	Валли-Фолс	US	Valley Falls
+1026673	Вентнор	GB	Ventnor
+1076317	Воловец	UA	Volovets
+2636186	Варденик	AM	Vardenik
+860303	Витина		Viti Municipality
+2446178	Вудсток	US	Woodstock	Коннектикут
+2677793	Вашингтон	US	Washington Township	Нью-Джерси
+1203708	Ватарай	JP	Watarai
+218954	Вухемар	MG	Vohemar
+4827	Вырица	RU	Vyritsa
+1757774	Вивенхо	GB	Wivenhoe
+1018298	Вычегодский	RU	Vychegodsky
+3657833	Вучитрн		Vushtrri Municipality
+2000833	Великая Писаревка	UA	Velyka Pysarivka
+2619331	Володарка	UA	Volodarka
+2991562	Вильянуэва	MX	Villanueva
+1051025	Вышково	UA	Vyshkovo
+1156120	Ваке	JP	Wake
+1134726	Восточный-Йорк	US	East York
+1026923	Великодолинское	UA	Velykodolynske
+888856	Вейс	IR	Veys
+2315179	Вирум	DK	Virum
+1093414	Великий Бычков	UA	Velykyi Bychkiv
+2613914	Верзене	IR	Varzaneh
+2284109	Выльгорт	RU	Vylgort
+1812807	Вестгейт он Си	GB	Westgate-on-Sea
+2277252	Вари	GR	Vari
+1011863	Викеке	TL	Viqueque
+2651632	Вальпараисо	MX	Valparaíso
+2046814	Великая Дымерка	UA	Velyka Dymerka
+4125372	Воронеж	UA	Voronizh
+961072	Винкфилд	GB	Winkfield
+4106309	Великая Новосёлка	UA	Velyka Novosilka
+1010803	Волоконовка	RU	Volokonovka, Volokonovsky District, Belgorod Oblast
+2651613	Вильягран	MX	Villagrán
+2535530	Вуауа	TZ	Vwawa
+1011406	Васильковка	UA	Vasylkivka
+4243320	Ваилеа	US	Wailea
+406805	Вознесенье	RU	Voznesenye
+2640810	Вурнары	RU	Vurnary
+925686	Вопнафьордюр	IS	Vopnafjörður
+2010740	Великая Лепетиха	UA	Velyka Lepetykha
+10391466	Вилья-Лусурьяга	AR	Villa Luzuriaga
+708815	Ваньдань	TW	Wandan Township
+2637584	Вёшенская	RU	Vyoshenskaya
+2130145	Вердалсёра	NO	Verdalsøra
+1526948	Верхневилюйск	RU	Verkhnevilyuysk
+1017096	Вилья-Рехина	AR	Villa Regina
+1015741	Васильево	RU	Vasilyevo
+660786	Визинга	RU	Vizinga
+2391347	Виньковцы	UA	Vinkivtsi
+153518	Варссевелд	NL	Varsseveld
+569760	Вайпу	TW	Waipu District
+1204291	Ваноути	JP	Wanouchi
+986757	Верхний Баскунчак	RU	Verkhniy Baskunchak
+2610782	Вахдаттийе	IR	Vahdatiyeh
+1786152	Вальбо	SE	Valbo
+1997201	Врадиевка	UA	Vradiivka
+5762368	Винсес	EC	Vinces
+147317	Ванавара	RU	Vanavara
+1276220	Вегревилл	CA	Vegreville
+1009565	Великая Александровка	UA	Velyka Oleksandrivka
+4123145	Волжский район	RU	Volzhskiy rayon, Saratov
+2470394	Вороново	BY	Voranava
+2590658	Вранска-Баня	RS	Vranjska Banja
+4007176	Вахруши	RU	Vakhrushi
+2044976	Верхние Серги	RU	Verkhniye Sergi
+4103928	Варна	RU	Varna
+993797	Выселки	RU	Vyselki, Krasnodar Krai
+1205996	Вадомари	JP	Wadomari
+4105094	Васта	EG	al-Wasta
+666611	Верхняя Синячиха	RU	Verkhnyaya Sinyachikha
+4129291	Высокий	UA	Vysokyi
+4105370	Вахитовский район	RU	Waxitof City District
+1615554	Ворден	NL	Vorden
+2715598	Воссеваген	NO	Vossevangen
+1013424	Вилья-Хенераль-Бельграно	AR	Villa General Belgrano
+580728	Вршовице	CZ	Vršovice
+3724044	Вилья-де-Майо	AR	Villa de Mayo
+1354919	Ваки	JP	Waki
+4108232	Верх-Нейвинский	RU	Verkh-Neyvinsky
+2064567	Весёлое	UA	Vesele
+2549280	Варгаши	RU	Vargashi
+80812	Вернамхваст	IR	Varnamkhast
+1121968	Верин Геташен	AM	Verin Getashen
+2592907	Волчиха	RU	Volchikha, Altai Krai
+2048321	Варде	DK	Varde
+3792503	Верхнеяркеево	RU	Verkhneyarkeyevo
+3623606	Вишневогорск	RU	Vishnyovogorsk
+2473575	Вороновица	UA	Voronovytsya
+2993501	Вапнярка	UA	Vapniarka
+1002453	Вестхил	GB	Westhill
+2652157	Великая Михайловка	UA	Velyka Mykhailivka
+9093772	Вилья-Эльвира	AR	Villa Elvira
+2628133	Выгоничи	RU	Vygonichi
+1967547	Вейделевка	RU	Veydelevka
+2980929	Вильяфлорес	MX	Villaflores
+1965583	Витязево	RU	Vityazevo
+1771573	Вест-Энд	BS	West End, Grand Bahama
+1054851	Верхний Авзян		Verhni Avzyan
+1184727	Вайнмор	US	Wyndmoor
+4123740	Володарский	RU	Volodarskiy
+954956	Вау	PG	Wau
+4126009	Ворошиловский район	RU	Voroshilovskiy District, Volgograd
+830916	Великая Добронь	UA	Velyka Dobron
+2740491	Воган	TG	Vogan
+1025145	Верхние Киги	RU	Verkhniye Kigi
+2565789	Ветлужский	RU	Vetluzhsky, Kostroma Oblast	Костромская область
+907440	Великие Лучки		Velyki Luchky
+1519568	Вуттон	GB	Wootton
+984079	Влётен	NL	Vleuten
+988366	Верхнеднепровский	RU	Verkhnedneprovskiy
+3322237	Венло	NL	Venlo
+14187351	Вэйфэнь	CN	Weifen Town
+2376457	Вожега	RU	Vozhega
+123292	Верхний Норвуд	GB	Upper Norwood
+3708365	Верона	US	Verona	Нью-Йорк
+1866703	Виллидж-Парк	US	Village Park
+10943772	Вэйюань	CN	Weiyuan Town	Юньнань
+2090469	Воротынск	RU	Vorotynsk
+28607	Вешкайма	RU	Veshkaima
+500410	Водный	RU	Vodny
+4123745	Володарский район	RU	Volodarsky district
+705952	Вратиславице	CZ	Vratislavice nad Nisou
+2010779	Верхний Рогачик	UA	Verkhnii Rohachyk
+1645444	Войенс	DK	Vojens
+2312386	Вулсли	ZA	Wolseley, Western Cape
+2528648	Вест-Энд	GB	West End
+4009656	Венгерово	RU	Vengerovo
+4124568	Вольно-Надеждинское	RU	Volno-Nadezhdinskoe
+2227457	Вигтон	GB	Wigton
+4109156	Верховье	RU	Verkhovye
+708086	Ваньлуань	TW	Wanluan Township
+176749	Виллингили	MV	Villingili
+20249350	Вилья-Идальго	MX	Villa Hidalgo	Халиско
+2452608	Веселиново	UA	Veselynove
+1492862	Висенте-Герреро	MX	Algodones	Нижняя Калифорния
+3015373	Вашингтон-Тауншип	US	Washington Township
+1974370	Варениковская	RU	Varenikovskaya
+1959972	Вильковице	PL	Wilkowice
+10943769	Вэйюань	CN	Weiyuan	Цинхай
+2076095	Верхние Татышлы	RU	Verkhniye Tatyshly
+4129255	Высокая Гора	RU	Vysokaja Gora
+4105491	Вача	RU	Vacha, Nizhny Novgorod Oblast
+2578477	Власовка	UA	Vlasivka
+2782104	Высочаны	CZ	Vysočany
+4129388	Высокогорный	RU	Vysokogorny
+4113084	Владимиро-Александровское	RU	Vladimiro-Aleksandrovskoe
+1860823	Винджерворф	GB	Wingerworth
+4109002	Верхняя Хава	RU	Verkhnyaya Khava
+4108368	Верхнее Дуброво	RU	Verkhneye Dubrovo, Sverdlovsk Oblast
+1615421	Вармонд	NL	Warmond
+707754	Ваньжун	TW	Wanrong Township
+4102783	Валенте-Диас	MX	Valente Díaz
+4108244	Верх-Тула	RU	Verkh-Tula
+2215499	Воротынец	RU	Vorotynets
+1983269	Влеймен	NL	Vlijmen
+4016497	Восточный	RU	Vostochny, Kirov Oblast
+587916	Великие Комяты	UA	Veliki Komiati
+4111606	Винницкие Хутора	UA	Vinnits'ki Khutori
+4307215	Всеволожское городское поселение	RU	Vsevolozhskoye urban settlement
+4103112	Вальтьеррилья	MX	Valtierrilla
+1610331	Вестхэм	GB	Westham
+2511120	Вавож	RU	Vavozh
+4115948	Выпасное	UA	Vypasne
+4106497	Великий Дальник	UA	Velykyi Dalnyk
+4103315	Вандам	AZ	Vandam
+1968927	Вохтога	RU	Vokhtoga
+4108700	Верхний Мамон	RU	Verkhny Mamon
+588718	Вудмэнси	GB	Woodmansey
+1218503	Вул	GB	Wool
+1657333	Вилья-Бертет	AR	Villa Berthet
+4123472	Волковское	RU	Volkovskoye Municipal Okrug
+27767560	Венустиано-Карранса	MX	Venustiano Carranza	Чьяпас
+3266276	Выездное	RU	Vyezdnoye
+2341553	Вормер	NL	Wormer
+3908549	Владимирский округ	RU	Vladimirsky Municipal Okrug
+61744774	Вилья-Комальтитлан	MX	Villa Comaltitlán
+12015675	Возжаевка	RU	Vozzhayevka
+4113438	Власиха	RU	Vlasikha (selo), Altai Krai	Алтайский край
+3484355	Верхняя Инта	RU	Verkhnyaya Inta
+4105050	Васищево	UA	Vasyshcheve
+1997282	Висенте-Герреро	MX	Vicente Guerrero	Чиуауа
+2584824	Винзили	RU	Vinzili
+4108564	Верхние Ачалуки	RU	Verkhniye Achaluki
+2740404	Вуборн	GB	Wooburn
+1400464	Войвож	RU	Voyvozh
+2265789	Вудвилл	GB	Woodville
+13202146	Вашгирд	TJ	Vashgird
+2909553	Вершино-Дарасунский	RU	Vershino-Darasunsky
+2430700	Вилья-Окампо	AR	Villa Ocampo
+6934180	Вилья-Унион	MX	Villa Unión
+882560	Верстен	DE	Wersten
+2665950	Вулсингтон	GB	Woolsington
+20249327	Вилья-Корона	MX	Villa Corona
+4104856	Васильевский	RU	Vasilyevsky Municipal Okrug
+4114836	Вознесенская	RU	Voznesenskaya	Краснодарский край
+5770794	Вилья-Корсо	MX	Villa Corzo
+1911414	Вирджиния Уотер	GB	Virginia Water
+20230192	Вилья-Хуарес	MX	Villa Juárez	Сонора
+4111441	Виля	RU	Vilya
+4111401	Вилья-Куаутемок	MX	Villa Cuauhtémoc
+777248	Велишев	PL	Wieliszew
+4120406	Волжский	RU	Volzhsky	Самарская область
+4105199	Васюринская	RU	Vasyurinskaya
+4106268	Великая Знаменка	UA	Velyka Znamianka
+3739717	Воскресенское	RU	Voskresenskoye
+4113136	Владимировка	UA	Volodymyrivka
+3422606	Вирагхаттам	IN	Veeraghattam
+2918297	Вуллара	AU	Woollahra
+4009883	Верх-Чебула	RU	Verkh-Chebula
+4105443	Вахтан	RU	Vakhtan
+4009878	Вербилки	RU	Verbilki
+2091603	Великий Кучуров	UA	Velykyi Kuchuriv
+4114895	Вознесенское	RU	Voznesenskoye, Voznesensky District, Nizhny Novgorod Oblast
+2559273	Виспер-Уолк	US	Whisper Walk
+80820	Везван	IR	Vazvan
+3849480	Вилья-де-Сарагоса	MX	Villa de Zaragoza
+4126640	Восточный район	RU	Leninsky District
+1963689	Воковице	CZ	Vokovice
+9368101	Ваителе	WS	Vaitele
+4102275	Вад	RU	Vad
+4015043	Витимский	RU	Vitimsky
+4106411	Великие Копани	UA	Velyki Kopani
+7961956	Валикале	CD	Walikale
+12231617	Весёлоярск	RU	Vesyoloyarsk
+4129290	Высокий	RU	Vysoky	Ханты-Мансийский автономный округ — Югра
+2353204	Вест-Кингсдаун	GB	West Kingsdown
+2592016	Вест-Мурс	GB	West Moors
+1282527	Венадо	MX	Venado
+721245	Верхнее Водяное	UA	Verkhnye Vodyane
+949458	Вест-Монктон	GB	West Monkton
+3915403	Вилино		Viline
+7930873	Вилланова	US	Villanova
+4110010	Ветлужский	RU	Vetluzhsky, Nizhny Novgorod Oblast	Нижегородская область
+805747	Весёлый	RU	Vesyoly
+2299082	Вилнис	NL	Wilnis
+117818004	Валье-де-лос-Молинос	MX	Valle de los Molinos
+3015239	Верхнебаканский	RU	Verhnebakanskiy
+27554181	Варавино-Фактория	RU	Varavino-Faktoria
+4128866	Выдрино	RU	Vydrino
+8033947	Вулстон	GB	Woolston	Саутгемптон
+4020987	Ворсброу	GB	Worsbrough
+20247924	Вилья-Пурификасьон	MX	Villa Purificación
+2916383	Воклюз	AU	Vaucluse
+4011429	Видим	RU	Vidim
+7930355	Вилья-Идальго	MX	Villa Hidalgo	Наярит
+2104626	Вохоуп	AU	Wauchope
+4126992	Врангель	RU	Vrangel
+4108631	Верхний Ат-Урях	RU	Verkhny At-Uryakh
+4111112	Викулово	RU	Vikulovo
+13636198	Воля	RU	Volya
+4108373	Верхнее Казанище	RU	Verkhneye Kazanishche
+4125319	Ворожба	UA	Vorozhba	Сумская область
+3927487	Вариссуо	FI	Varissuo
+2333239	Ведия	AR	Vedia
+1965757	Воронежская	RU	Voronezhskaya
+2956781	Вепш	PL	Wieprz
+5329137	Восточный Перт	AU	East Perth
+4114819	Вознесенка	UA	Voznesenka
+674286	Верингтон	GB	Werrington
+4114220	Водяное	UA	Vodiane
+3920203	Высокий	RU	Vysoky, Murmansk Oblast	Мурманская область
+2775129	Вулстон	GB	Woolston	Уоррингтон
+1965748	Весёлое	RU	Vesyoloye
+733581	Витковице	CZ	Vítkovice
+3558261	Врондадос	GR	Vrontados
+4106638	Великовечное	RU	Velikovechnoye
+2193830	Викен	SE	Viken
+15978662	Верхняя Балкария	RU	Verkhnyaya Balkaria
+4102840	Валерик	RU	Valerik
+3133563	Волково	MK	Volkovo
+4126701	Восход		Voskhod
+4113244	Владимирская	RU	Vladimirskaya
+1013035	Велеславин	CZ	Veleslavín
+7988627	Вестфилд	GB	Westfield
+4129584	Высоцкое	RU	Vysotskoye
+3553845	Валье-де-Гуанапе	VE	Valle de Guanape
+4016069	Вольгинский	RU	Volginsky
+4114698	Воздвиженка	RU	Vozdvizhenka
+4124302	Волчно-Бурлинское	RU	Volchno-Burlinskoye
+7911085	Валентин-Гомес-Фариас	MX	Valentín Gómez Farías
+4016284	Волошка	RU	Voloshka
+589587	Васильково	RU	Vasilkovo
+8024538	Виндзор	AU	Windsor	Виктория
+20211236	Вилья-Лисенсьядо-Хесус-Теран	MX	Villa Licenciado Jesús Terán
+20211235	Вилья-Хуарес	MX	Villa Juárez	Агуаскальентес
+12231811	Винсады	RU	Vinsady
+4108405	Верхнезейск	RU	Verkhnezeysk
+2749348	Введенский округ	RU	Vvedensky Municipal Okrug
+4130261	Вязовая	RU	Vyazovaya
+2886601	Висенте-Герреро	MX	Vicente Guerrero	Табаско
+25182764	Валур	IN	Walur
+20948943	Вейли-Парк	GB	Valley Park
+1722296	Вилтен	AT	Wilten
+7920661	Венустиано-Карранса	MX	Venustiano Carranza	Нижняя Калифорния
+2604028	Викову-де-Жос	RO	Vicovu de Jos
+2834176	Вилья-Авила-Камачо	MX	Villa Ávila Camacho
+3554588	Ванье	CA	Vanier
+50732	Вырицкое городское поселение	RU	Vyritskoye urban settlement
+4114835	Вознесенская	RU	Voznesenskaya	Ингушетия
+19614314	Воронок	RU	Voronok
+4105194	Васюринское сельское поселение	RU	Vasyurinskoe
+4108711	Верхний Наур	RU	Lakkha Nëvre
+2891751	Вальдорес	ES	Valldoreix
+3237506	Валенса	PT	Valença
+4106862	Величаевское	RU	Velichayevskoye
+7958550	Ваалан	YE	Wa'alan
+7914763	Вангара	IN	Vangara
+24728249	Вознесенка	RU	Voznesenka
+20293406	Вистас-дель-Магуэй	MX	Vistas del Maguey
+4160336	Вахдат	TJ	Vahdat	Районы республиканского подчинения
+4851462	Восточный Балларат	AU	Ballarat East
+24070712	Введенское	RU	Vvedenskoye
+4107792	Верея	RU	Vereya	Московская область
+137766088	Вилья Реконсилиасьон	NI	Villa Reconciliación
+137766105	Вилья Венесуэла	NI	Villa Venezuela
+877856	Вёльфниц	AT	Wölfnitz
+12231558	Верхнерусское	RU	Verkhnerusskoe
+8024534	Виндзор	AU	Windsor	Квинсленд
+4111262	Виллозское городское поселение	RU	Villozskoye rural settlement
+19836334	Волосовское городское поселение	RU	Volosovskoye urban settlement
+8040287	Вайоминг	AU	Wyoming
+50702	Веревское сельское поселение	RU	Verevskoye rural settlement
+3661505	Водник	UZ	Vodnik
+4108428	Верхнекигинский сельсовет	RU	Verkhnekiginsky selsoviet
+4108715	Верхний Нойбер	RU	Verkhny Noyber
+24199657	Весенний	RU	Vesennii
+49840016	Вейнте-де-Новьембре	MX	Veinte de Noviembre
+4125305	Воровсколесская	RU	Voroskolesskaya
+4108300	Верхнеавзянский сельсовет	RU	Verkhneavzyansky selsoviet
+2705079	Вайлека	FJ	Vaileka
+19648683	Верзилово	RU	Verzilovo
+4114721	Воздвиженское	RU	Vozdvizhenskoye
+137659671	Васпан	NI	Waspam
+50729	Войсковицкое сельское поселение	RU	Voyskovitskoye rural settlement
+24208422	Веденское сельское поселение	RU	Vedensky District
+21053624	Васлала	NI	Waslala
+2790466	Вавожское сельское поселение	RU	Vavozhskoye
+138868272	Вилья Либертад	NI	Villa Libertad
+16765057	Вильц	LU	Wiltz
+23897816	Верхневилюйский наслег	RU	Verkhnevilyuysky Rural Okrug
+137424181	Вилья Револусьон	NI	Villa Revolución

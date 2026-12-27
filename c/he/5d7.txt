@@ -1,0 +1,202 @@
+1963	ח'רטום	SD	Khartoum
+42308	חרקיב	UA	Kharkiv
+42308	חרקיב	UA	Kharkiv		חארקוב
+42308	חרקיב	UA	Kharkiv		חארקיב
+42308	חרקיב	UA	Kharkiv		חרקוב
+41621	חיפה		Haifa
+41183	חלב	SY	Aleppo
+41183	חלב	SY	Aleppo		חאלב
+41183	חלב	SY	Aleppo		חלב עיר
+42956	חרבין	CN	Harbin
+42956	חרבין	CN	Harbin		חארבין
+168225	חברון		Hebron
+168225	חברון		Hebron		חברן
+4454	חברובסק	RU	Khabarovsk
+156732	חרסון	UA	Kherson
+156732	חרסון	UA	Kherson		חערסאן
+185684	חפיי	CN	Hefei
+131301	חומס	SY	Homs
+749	חרונינגן	NL	Groningen
+192213	חולון		Holon
+129352	חאן קנדי	AZ	Khankendi
+129352	חאן קנדי	AZ	Khankendi		חאנקנדי
+5384	קירוב	RU	Kirov	מחוז קירוב	חלינוב
+535534	חוחחוט	CN	Hohhot
+309348	ח'אן יונס		Khan Yunis
+173545	חמה	SY	Hama
+173545	חמה	SY	Hama		חמת רבה
+173545	חמה	SY	Hama		חמת צובא
+173545	חמה	SY	Hama		חמאת
+156717	חמלניצקי	UA	Khmelnytskyi
+471886	חדרה		Hadera
+6329	חנטי-מנסיסק	RU	Khanty-Mansiysk
+373808	ח'וג'נד	TJ	Khujand
+373808	ח'וג'נד	TJ	Khujand		חוגאנד
+59173	חוויג'ואו	CN	Huizhou
+486195	חיווה	UZ	Khiva
+221051	חלפה	MX	Xalapa
+197582	חימקי	RU	Khimki
+502212	ח'ורמאבאד	IR	Khorramabad
+144663	חנג-יאנג	CN	Hengyang
+360178	חוואינאן	CN	Huainan
+160483	כיוס	GR	Chios		חיוס
+147756	חסוויורט	RU	Khasavyurt
+104302	חוז'וב	PL	Chorzów
+71355	חואנגגאנג	CN	Huanggang
+332753	חדזה	CN	Heze
+182299	חאניה	GR	Chania
+71204	חואנגשה	CN	Huangshi
+349983	חייחה	CN	Heihe
+59205	חה-יו'אן	CN	Heyuan
+243846	חילה	IQ	Hillah
+360268	חוואיביי	CN	Huaibei
+58724	חנגשווי	CN	Hengshui
+42664	חוג'ואו	CN	Huzhou
+416922	חוואיחווה	CN	Huaihua
+571033	חולונבויר	CN	Hulunbuir
+75379	חולודאו	CN	Huludao
+234184	חלם	PL	Chełm
+186254	חאסקובו	BG	Haskovo
+675568	חאיל	SA	Ha'il
+572089	חצ'ה	CN	Hechi
+199547	חרן	TR	Harran
+349982	חגאנג	CN	Hegang
+2574933	חלחול		Halhul
+404301	חבי	CN	Hebi
+572014	חג'ואו	CN	Hezhou
+771345	חלואן	EG	Helwan
+458396	ח'וראמשהר	IR	Khorramshahr
+146356	חומוטוב	CZ	Chomutov
+193719	חב	CZ	Cheb
+180470	חואנגשאן	CN	Huangshan
+467501	חורוג	TJ	Khorugh
+759381	ח'מיס מושייט	SA	Khamis Mushait
+605105	חוי	IR	Khoy
+81220	חוס	NL	Goes
+386682	ח'וסת	AF	Khost
+311266	ח'ובאר	SA	Khobar
+622841	ח'ארדיה	DZ	Ghardaia
+146469	חוסט	UA	Khust
+2891177	חריש		Harish
+713310	חוואליין	TW	Hualien City
+605544	חלבג'ה	IQ	Halabja
+1638374	חורה		Hura
+161962	חלמנו	PL	Chełmno
+642109	חירדאלאן	AZ	Khyrdalan
+62677	חרחורין	MN	Karakorum
+932901	חאשורי	GE	Khashuri
+720001	ח'ומיינישהר	IR	Khomeyni Shahr
+1011310	חמילניק	UA	Khmilnyk
+45883	חוטין	UA	Khotyn
+1649570	ח'נשלה	DZ	Khenchela
+1814882	ח'וזאעה		Khuza'a, Khan Yunis
+1740527	חמבט	IN	Khambhat
+2588837	חצור הגלילית		Hatzor HaGlilit
+731256	חובד	MN	Khovd
+197609	חולמסק	RU	Kholmsk
+27400	חפר אל-באטין	SA	Hafar Al-Batin
+778941	חנרל אסקובדו	MX	General Escobedo
+720750	ח'ומיין	IR	Khomein
+2898928	חווארה		Huwara
+2655024	חורפיש		Hurfeish
+986070	חרודים	CZ	Chrudim
+990115	חניפרה	MA	Khenifra
+764279	ח'ור פכאן	AE	Khor Fakkan
+5948939	חוסאן		Husan
+2088687	חמד	BH	Hamad Town
+197410	חאראבאלי	RU	Kharabali
+426646	ח'סב	OM	Khasab
+390162	חוש	RO	Huși
+2777697	חשמונאים		Hashmonaim
+4119467	חארס		Haris
+2224587	חוסה ס. פס	AR	José C. Paz
+197473	חרובסק	RU	Kharovsk
+146984	חרוסביק	NL	Groesbeek
+219664	ח'בב	SY	Khabab
+2910942	חיספין		Haspin
+197573	חילוק	RU	Khilok
+603516	ח'אן שייח'ון	SY	Khan Shaykhun
+406239	חארמאנלי	BG	Harmanli
+1011011	חוני	GE	Khoni
+2916639	חולדה		Hulda
+944368	חדית'ה	IQ	Haditha
+51434	חודזיז	PL	Chodzież
+1020277	חונין	AR	Junín
+52506	חנרל רוקה	AR	General Roca
+2191437	חג'יקאבול	AZ	Hajigabul
+2920470	חרות		Herut
+269530	חורול	UA	Khorol
+6400582	ח'ראס		Kharas
+301427	חצב		Hatzav
+27125	ח'ייבר	SA	Khaybar
+756957	חצן כיפא	TR	Hasankeyf
+2777981	חיננית		Hinanit
+622764	חמארה	AL	Himarë
+73570	חאלין	NL	Geleen
+2916763	חגור		Hagor
+750220	חואדין	RO	Huedin
+6401747	ח'רבת אבו פלאח		Khirbet Abu Falah
+6401738	ח'רבת א-סימיא		Khirbat al-Simia
+197595	חולם	RU	Kholm
+734966	חמ״ד		Hemed
+2903557	חג'ה		Hajjah
+955588	חויניקי	BY	Khoiniki
+5637733	חאדג'יה	NG	Hadejia
+1710837	חוצ'יטאן דה סרגוסה	MX	Juchitán de Zaragoza
+748068	חרשובה	RO	Hârșova
+770233	חטא	AE	Hatta
+992397	חיידרי	GR	Chaidari
+1141853	חנצ'שט	MD	Hîncești
+2777447	חוסן		Hosen
+630277	חורושבו-מנבניקי	RU	Khoroshyovo-Mnyovniki District
+862100	חמובניקי	RU	Khamovniki District
+2573456	חגואיי גראנדה	CU	Jagüey Grande
+2626866	חוברינו	RU	Khovrino District
+1004283	חנקין	IQ	Khanaqin
+1025664	חיטהורן	NL	Giethoorn
+997404	חודורוב	UA	Khodoriv
+917434	חאוחה	PE	Jauja
+2777329	חנתון		Hanaton
+239989	חיסריה	BG	Hisarya
+58349	חנרל פיקו	AR	General Pico
+149178	חורוסטקוב	UA	Khorostkiv
+2395313	חינליג	AZ	Khinalig
+851042	חרלאו	RO	Hârlău
+1013858	חלומץ נאד צ'ידילנאו	CZ	Chlumec nad Cidlinou
+899461	חורזו	RO	Horezu
+97446756	חתה		Hatta, Hebron
+1648551	חאנדווה	IN	Khandwa
+12227160	ח'רבת עסלה		Isla
+2677190	חסקומוס	AR	Chascomús
+2366712	חורושיובסקי ראיון	RU	Khoroshyovsky District
+2282743	חלפן דה סרה	MX	Jalpan de Serra
+1989822	חובי	GE	Khobi
+918830	חטנגה	RU	Khatanga
+641158	חוראז'דיוביצה	CZ	Horažďovice
+771907	חארם	SY	Harem
+1067697	חארפ	RU	Kharp
+2718227	ח'נסאר	IR	Khvansar
+4165655	חיניא	EG	Hihya
+888959	חונדאב	IR	Khondab
+1501621	חנרל גואמס	AR	General Güemes
+568624	חואן חוסה קסטלי	AR	Juan José Castelli
+657514	חואן לקאסה	UY	Juan Lacaze
+24011941	חרס דה לה פרונטרה	ES	Jerez de la Frontera
+1185978	חמנאקו	JP	Hamanaka
+862686	ח'ארג	IR	Kharg
+3110195	חומרה	ET	Humera
+2993479	חורושיב	UA	Khoroshiv
+1967078	חרניהיבקה	UA	Chernihivka
+2630628	חוטימסק	BY	Chocimsk
+1968861	חולמסקאיה	RU	Kholmskaya
+5653413	חלנקיה	IQ	Haqlaniyah
+16898315	חונדוארה	RO	Hunedoara
+1501295	חנאדנדל	ZA	Genadendal
+3128788	חווזיאן	ET	Hawzen
+4723711	חוחאן	EC	Alfredo Baquerizo Moreno
+16892062	חלבון	SY	Halboun
+4494640	חאזר	RU	Khazar
+15227178	חות'	YE	Huth
+31811532	חלאפה	NI	Jalapa
+142338689	חורחה דימיטרוב	NI	Jorge Dimitrov
+137423869	חאורחינו אנדרדה	NI	Georgino Andrade

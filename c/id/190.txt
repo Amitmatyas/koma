@@ -1,0 +1,232 @@
+4634558	DO		30 de Mayo
+223422	BR	אנאפוליס	Anápolis	أنابوليس	Анаполис
+9918	NL	אנקהאוזן	Enkhuizen	إنكهاوزن	Энкхёйзен
+261822	DE	אבנברג	Abenberg	آبنبرغ	Абенберг
+79806	US	אבוויל	Abbeville	أبيفيل	Аббевилл
+1190590	US	אנסינו	Encino	إنسينو	Энсино
+2111166	US	אוורגרין	Evergreen		Эвергрин
+2339006	GB	ארמת'ורפ	Armthorpe	أرمثورب	Армторп
+10686	GB	בלפסט	Belfast	بلفاست	Белфаст
+154814	IR	בנדר עבאס	Bandar Abbas	بندر عباس	Бендер-Аббас
+207294	BY	בוברויסק	Babruysk	بابرويسك	Бобруйск
+178878	HU	בקשצ'בה	Békéscsaba	بيكيسكسابا	Бекешчаба
+158910	UA	בוריספיל	Boryspil	بوريسبيل	Борисполь
+505534	DE	ביהל	Bühl	بول	Бюль
+522430	DE	באד פיילנבאך	Bad Feilnbach	باد فآيلنبآخ	Бад-Файльнбах
+885694	US	בלו ארת'	Blue Earth	بلو إيرث	Блу-Эрт
+399038	HR	בלישצ'ה	Belišće		Белишче
+2332350	NO	ברינה	Bryne	برينه	Брюне
+2923454	AU	ברדברי	Bradbury
+4942526	AU	בוניריג הייטס	Bonnyrigg Heights
+610238	GB	ג'ילינגהאם	Gillingham	جيلينغهام	Джиллингем
+2713022	US	ג'קסון	Jackson		Джэксон
+2372542	US	גנט	Ghent	غينت	Гент
+372414	CN	דונג-יינג	Dongying	دونغ ينغ	Дунъин
+102334	RU	דמיטרוב	Dmitrov	دميتروف	Дмитров
+2348734	US	דיקייטר	Decatur	ديكاتور	Декейтер
+889022	IR	דיבנדרה	Divandarreh	ديواندره	Дивандере
+68286	CH	הורגן	Horgen	هورغن	Хорген
+982462	US	הילסבורו	Hillsboro	هيلزبورو	Хилсборо
+1992894	US	הופקינס	Hopkins	هوبكنز	Хопкинс
+971198	DE	העיר העתיקה של מינכן	Altstadt-Lehel		Альтштадт-Леэль
+786622	UA	הושץ'	Hoshcha	هوشتشا	Гоща
+323774	LV	וואלקה	Valka	فالكا	Валка
+1989822	GE	חובי	Khobi		Хоби
+492478	US	טרה האוט	Terre Haute	تير هوت	Терре-Хот
+755134	US	טראמבל	Trumbull		Трамбулл
+249022	AU	טרארלגון	Traralgon	ترارالغون	Траралгон
+985534	PL	יוזפוב	Józefów		Юзефув
+911550	HU	יאנושומוריה	Jánossomorja		Яношшоморя
+2586558	PK	כותלי	Kotli		Котли
+970174	US	לורנסוויל	Lawrenceville	لورينسفيل	Лоренсвилл
+829886	TZ	לינדי	Lindi	ليندي	Линди
+1726	DE	מינכן	Munich	ميونخ	Мюнхен
+720318	IR	מאכו	Maku	ماكو	Маку
+2349502	US	מינאולה	Mineola	مينيولا	Минеола
+986302	US	מונטווידאו	Montevideo	مونتيفيديو	Монтевидео
+118974	AU	מזרח ברונסויק	Brunswick East	برانزويك الشرقية
+57278	AU	ניוקאסל	Newcastle	نيوكاسل	Ньюкасл
+847550	JP	ניקהו	Nikaho	نيكاهو، أكيتا	Никахо
+930238	SE	ניברו	Nybro	نيبرو	Нюбру
+1343166	AU	נמבור	Nambour		Намбор
+2448062		סילואן	Silwan	سلوان	Сильван
+534206	FR	סן-ז'רווה-לה-בן	Saint-Gervais-les-Bains		Сен-Жерве-ле-Бен
+368574	SE	ספלה	Säffle		Сеффле
+31504830	NI	סן חורחה	San Jorge	سان خورخي	Сан-Хорхе
+34750	CN	פושין	Fuxin	فوشين	Фусинь
+3774	CL	צ'ייאן	Chillán	تشيلان	Чильян
+208318	NG	קדונה	Kaduna	كادونا	Кадуна
+5603262	EG	קנטרה	Al-Qantarah Gharb	القنطرة غرب	Эль-Кантара
+1207486	US	רוזוויל	Roseville	روزفيل	Розвилл
+241598	US		Alamo	ألامو	Аламо
+5196734	AR		Abasto
+4663230	MA		Abadou	أبادو
+2821566	GB		Aberaman		Эбираман
+3606974	IR		Ahmadabad	احمد أباد
+18396350	KZ		Aqzhal		Акжал
+4803006	SA		As Sudayrah, Makkah	السديرة
+12225470	YE		Al-Za'ala	عزلة الزعلاء
+127692734	TG		Attitogon
+200894	DE		Baesweiler	بايسفايلر	Бесвайлер
+850366	JP		Bungo-ōno-shi	بونغو-أونو، أويتا	Бунгооно
+105150	RU		Biryuch	بيريوخ	Бирюч
+627390	PH		Buenavista
+4100798	BD		Bhaluka Upazila		Бхалука
+691646	TR		Bahçe		Бахче
+2230206	US		Bridgeport	بريدجبورت	Бриджпорт
+94910	MR		Bir Moghrein	بئر أم قرين	Бир-Могрейн
+4931006	MA		Bni Mansour	بني منصور
+4968126	GB		Brimington		Бримингтон
+4853694	TH		Ban Pong
+12226238	YE		Bani Saif as-Safl	عزلة بني سيف السافل
+10433726	SE		Botkyrka Rural Municipality
+60436670	IN		Bara Bil Raghunathpur
+29027006	IN		Balgona
+11059134	CN		Balasu Town
+96977854	TW		Beipu Village
+80062	US		Clinton	كلينتون	Клинтон
+712894	TW		Cianjhen District		Цяньчжэнь
+9685950	BR		Campo Belo District
+4518846	RU		Chorny Yar		Чёрный Яр
+14056382	CN		Chengguan Town
+6394302	TJ		Chorteppa		Чортеппа
+9189566	PL		Chełm
+10744766	US		Central Township
+130238	MU		Cap Malheureux
+18460606	IT		Colombiera-Molicciara
+135358	RU		Dmitrovsk	دميتروفسك	Дмитровск
+1268670	US		Dyersburg	دييرسبورغ	Дайерсберг
+2427326	US		Douglas	دوغلاس
+6000830	EG		Daraw	دراو	Дарау
+5254590	US		Delta Charter Township	بلدة دلتا تشارتر
+1157822	SE		Dalby		Дальбю
+10869438	CN		Dongting Town
+10871230	CN		Dongfeng Town, Longxian
+60610494	IN		Dhananjoypur
+60616638	IN		Durgapur Baylani
+60626366	IN		Debnagar
+5328574	US		East Hempfield Township
+24913086	CI		Gbolouville
+20282302	MX		Galaxia Bonito Jalisco		Галахия-Бонито-Халиско
+10913214	CN		Gucheng Town, Xiangfen
+2567870	CN		Guangfu Town, Jiaoling
+126519742	ES		Garriga, la
+3452350	US		Huntington Station	هونتينغتون ستاشن
+616126	GB		Hook		Хук
+4495294	IQ		Hamam al-Alil	حمام العليل	Хаммам-эль-Алиль
+11142078	CN		Hedi Town, Wenxi
+11150526	CN		Haizi Town
+10921406	CN		Hejiazhuang Town
+1203390	JP		Ibaraki	إيباراكي	Ибараки
+13903806	CN		Jinta Town
+10924222	CN		Jialing
+819646	JP		Katano	كاتانو	Катано
+933566	GR		Kaisariani	قيصرياني	Кесариани
+3708350	US		Kirkwood	كيركوود
+339134	US		Kennedy Township
+3246782	RU		Krasnogorskoye, Altai Krai		Красногорское
+6441918	JO		Kufr Rakeb	كفر راكب
+12994750	IN		Koduru		Кодуру
+24729022	RU		Kornilovo		Корнилово
+10928574	CN		Kengsu Town
+6353598	AU		Kallaroo
+155582	PH		Lanuza
+314046	PH		Lawaan
+2204862	AR		Las Heras		Лас-Эрас
+10878398	CN		Leping Town
+3214270	MA		Laaounate	العونات
+11105982	CN		Linjiatun Town
+11064254	CN		Langtian Town
+13763518	CN		Longting Town, Yangxian
+11181502	CN		Longhu Town
+6480574	AU		Lalor Park
+6680254	GB		Lordswood		Лордсвуд
+13360574	LK		Matara	ماتارا	Матара
+995006	US		Miami Lakes	ميامي ليكس	Майами-Лейкс
+990910	US		Mount Dora	مونت دورا	Маунт-Дора
+1153982	JP		Minami-ku		Минами
+3809214	TH		Map Ta Phut
+2874302	US		Montrose-Ghent
+6734014	SY		Mahin	مهين	Махин
+4541886	AZ		Mehdiabad		Мехдиабад
+2439358	GB		Martlesham		Мартлсшем
+6841534	US		Middle Paxton Township
+10901182	CN		Mengban Town
+4275134	RU		Mayskoe		Майское
+12227006	YE		Mawza‘	عزلة موزع
+3327422	ET		Mudula
+35722686	TZ		Mahanje
+315582	PH		New Bataan
+698046	TW		North District
+1856446	NL		Nieuwenhagen		Ньювенхаген
+14373822	CN		Niujiang Town
+11793598	CZ		Nové Město
+30624446	IN		Nokari
+60805310	IN		Nagar Lalbazar
+245438	DE		Overath	أوفرات	Оверат
+493246	PH		Oas
+54462	PH		Orani
+3509182	NG		Okigwe
+999614	PL		Olsztynek	أولسزتاينك	Ольштынек
+3316670	US		Oak Park
+3350206	GB		Old Oak Common
+55628478	UG		Palorinya Refugee Settlement
+1503678	US		Picnic Point-North Lynnwood
+9064894	MX		Purépero de Echáiz
+5131710	GB		Paulton
+2817214	RU		Platnirovskaya		Платнировская
+10928830	CN		Pingshang Town
+20297150	MX		Profesor Carlos Hank González
+7122622	AU		Pacific Pines
+12045758	CZ		Pod Bezručovým vrchem
+60615358	IN		Purba Polta
+96973246	TW		Pingding Village
+13759678	CN		Qingshu Town
+1099966	NZ		Rolleston		Роллстон
+2648766	GB		Radcliffe-on-Trent		Радклиф-он-Трент
+4401854	RU		Ryzdvyany		Рыздвяный
+11104446	IN		Rangampeta
+109043390	VE		Río Claro
+32138174	TW		Ronghua Village
+126488510	ES		Roda de Ter
+86206	EE		Saue		Сауэ
+1004734	US		Springboro	سبرينغبورو
+528062	DE		Staufen im Breisgau	شتاوفن إم برايسغاو	Штауфен-им-Брайсгау
+316350	PH		San Remigio
+1641918	US		Shiloh	شيلو
+3423934	BD		Sadarpur Upazila		Садарпур
+49342	PH		Santa Teresita
+4523710	KZ		Shieli		Шиели
+7494590	BD		Sher-e-Bangla Nagar	شير بنكالة نغر
+81086	NL		Sas van Gent	ساس فان خنت	Сас-ван-Гент
+20293310	MX		San Martín Azcatepec
+325054	RO		Sâncraiu de Mureș
+10904766	CN		Shili Town
+4145598	RU		Sofrino urban settlement		Городское поселение Софрино
+11044798	CN		Shankou Town, Qingtian
+61246398	MX		San Salvador Tecamachalco
+55632574	IN		Sarapul
+73359550	TW		Sanzhong Village
+32137662	TW		SheZi Village
+60294078	IN		Satra
+1761214	US		Tinley Park	تينلي بارك	Тинли-Парк
+1018302	US		Tallmadge	تلمادغ
+426942	US		Troutdale	تراوتدل	Траутдейл
+4460478	BD		Tongibari Upazila		Тонгибари
+3513790	MA		Tafetachte	تفتاشت
+21716670	GB		Tilehurst
+6026686	US		Township 3-Odell
+14414782	CN		Tianyuan Town
+460222	IN		Ulhasnagar	أولهاسنغر	Улхаснагар
+196798	RU		Udomlya	أودومليا	Удомля
+133310	RU		Volodarsk	فولودارسك	Володарск
+661694	AT		Vösendorf	فوسندورف	Фёзендорф
+142014	CA		Varennes	فارين	Варен
+3786686	AR		Villa Udaondo
+2462654	GB		Yarm	يارم	Ярм
+14449598	CN		Yuhu Town
+708030	TW		Yenpu Township
+8002494	TR		Yenikent
+718014	TW		Zuoying District		Цзоин
+16652734	RU		Zavodskoy District		Заводской район
+80830	IR		Zibashahr	زيبا شهر	Зибашехр

@@ -1,0 +1,1320 @@
+1741	Vienna	AT
+1741	Vienna	AT			vienna austria
+33986	Valparaíso	CL
+33986	Valparaíso	CL			valparaiso chile
+216	Vilnius	LT
+216	Vilnius	LT			vilna
+216	Vilnius	LT			vilnia
+216	Vilnius	LT			vilno
+216	Vilnius	LT			vilnyus
+216	Vilnius	LT			vilne
+641	Venice	IT
+641	Venice	IT			venexia
+641	Venice	IT			venetia
+641	Venice	IT			venice italy
+340	Montreal	CA			ville de montreal
+8652	Miami	US		Florida	vice city
+16556	Phoenix	US			valley of the sun
+24639	Vancouver	CA
+24639	Vancouver	CA			vancouver british columbia
+24639	Vancouver	CA			vancouver bc
+173474	Veliko Tarnovo	BG
+9326	Vientiane	LA
+9326	Vientiane	LA			viangchan
+9326	Vientiane	LA			vientane
+9326	Vientiane	LA			vien can
+9326	Vientiane	LA			vieng can
+9326	Vientiane	LA			viang chan
+914	Volgograd	RU
+35493	Almaty	KZ			vernoe
+35493	Almaty	KZ			verny
+35493	Almaty	KZ			vernyy
+959	Vladivostok	RU
+959	Vladivostok	RU			vladyvostok
+1844	Vaduz	LI
+1844	Vaduz	LI			vaduz liechtenstein
+23800	Valletta	MT
+2145	Quebec City	CA			ville de quebec
+21194	Vũng Tàu	VN
+21194	Vũng Tàu	VN			vung tau city
+79980	Varanasi	IN
+2028	Verona	IT
+3940	Victoria	SC
+3940	Victoria	SC			victoria seychelles
+11568	Darwin	AU			van diemens land
+159610	Vlorë	AL
+159610	Vlorë	AL			vlora
+3426	Voronezh	RU
+3426	Voronezh	RU			voronezh russia
+3426	Voronezh	RU			voronezh voronezh oblast
+2235	Veliky Novgorod	RU
+2235	Veliky Novgorod	RU			velikiy novgorod
+6506	Varna	BG
+200016	Visakhapatnam	IN
+2132	Victoria	CA
+2132	Victoria	CA			victoria british columbia
+2132	Victoria	CA			victoria bc
+2132	Victoria	CA			victoria canada
+2132	Victoria	CA			victoria b c
+2132	Victoria	CA			victoria british columbia canada
+2132	Victoria	CA			victoria bc canada
+2684	Vladimir	RU
+2684	Vladimir	RU			vladimir russia
+2684	Vladimir	RU			vladimir upon klyazma
+102217	Vitebsk	BY
+102217	Vitebsk	BY			vitsyebsk
+102217	Vitebsk	BY			vicebska
+102217	Vitebsk	BY			vitebskas
+102217	Vitebsk	BY			vicebsk
+49259	Virginia Beach	US
+49259	Virginia Beach	US			virginia beach virginia
+49259	Virginia Beach	US			virginia beach va
+49259	Virginia Beach	US			va beach
+11909	Vadodara	IN
+11909	Vadodara	IN			vadpadrak
+11909	Vadodara	IN			vatpatrak
+6537	Vicenza	IT
+2790	Udine	IT			videm
+173270	Veracruz	MX
+173270	Veracruz	MX			veracruz city
+157144	Vinnytsia	UA
+157144	Vinnytsia	UA			vinnytsya
+157144	Vinnytsia	UA			vinnitsa
+157144	Vinnytsia	UA			vinnycja
+157144	Vinnytsia	UA			vinica
+157144	Vinnytsia	UA			vinnica
+157144	Vinnytsia	UA			vinnytsa
+6816	Ulan-Ude	RU			verkhneudinsk
+6816	Ulan-Ude	RU			verkheoudinsk
+5239	Vladikavkaz	RU
+1957	Vologda	RU
+129352	Khankendi	AZ			vararakn
+83061	Van	TR
+83061	Van	TR			van turkey
+5206	Stavropol	RU			voroshilovsk
+6285	Varese	IT
+127623	Vantaa	FI
+127623	Vantaa	FI			vanda
+5384	Kirov	RU		Kirov Oblast	vyatka
+14657	Vyborg	RU
+14657	Vyborg	RU			viipuri
+14657	Vyborg	RU			viborg
+93358	Oradea	RO			veliki varadin
+93358	Oradea	RO			velky varadin
+93358	Oradea	RO			varat
+25412	Västerås	SE
+200017	Vijayawada	IN
+125080	Vaasa	FI
+125080	Vaasa	FI			vasa
+160927	Blois	FR			ville de blois
+35045	Potosí	BO			villa imperial de potosi
+54880	Valencia	VE
+582	Villeurbanne	FR
+7859	Yuzhno-Sakhalinsk	RU			vladimirovka
+160687	Valdivia	CL
+168376	Vitória	BR
+483522	Villach	AT
+1023574	Vrahovice	CZ
+184345	Viña del Mar	CL
+26152	Växjö	SE
+104036	Ventspils	LV
+104036	Ventspils	LV			vanta
+3639	Verbania	IT
+62337	Vanadzor	AM
+146317	Veszprém	HU
+146317	Veszprém	HU			vesprim
+181854	Lappeenranta	FI			villmanstrand
+133529	Vorkuta	RU
+200036	Volos	GR
+234053	Vancouver	US
+183394	Vagharshapat	AM
+183394	Vagharshapat	AM			valarsapat
+13625	Vibo Valentia	IT
+210886	Villahermosa	MX
+44840	Viljandi	EE
+27116	Vejle	DK
+376903	Valledupar	CO
+191759	Ventimiglia	IT
+5867	Vukovar	HR
+208609	Vorsha	BY
+5420	Varaždin	HR
+21176	Viborg	DK
+495373	Visalia	US
+98995	Volzhsky	RU		Volgograd Oblast
+72248	Vitry-sur-Seine	FR
+12292	Vila-real	ES
+490434	Ventura	US
+3865	Villingen-Schwenningen	DE
+133838	Votkinsk	RU
+749224	Villavicencio	CO
+3636023	Vijayapura	IN
+101825	Velikiye Luki	RU
+133175	Volgodonsk	RU
+495353	Victorville	US
+334197	Vila Velha	BR
+208445	Vallejo	US
+108037	Valmiera	LV
+68160	Vevey	CH
+174744	Villa Alemana	CL
+33428	Vinh	VN
+300577	Vellore	IN
+178531	Vidin	BG
+205271	Võru	EE
+268729	Vichada Department	CO
+688281	Vrindavan	IN
+102307	Vyazma	RU
+21168	Varberg	SE
+208015	Valjevo	RS
+22062839	Vitória da Conquista	BR
+580876	Vasai-Virar	IN
+193905	Valga	EE
+210007	Vlaardingen	NL
+44013	Vaughan	CA
+202954	Verviers	BE
+192269	Vaslui	RO
+15928	Velenje	SI
+133825	Voskresensk	RU
+850823	Vacaville	US
+33544	Volodymyr	UA
+189502	Vratsa	BG
+211645	Vranje	RS
+276176	Volta Redonda	BR
+157050	Veles	MK
+111048	Veliky Ustyug	RU
+924241	Vista	US
+221495	Vinkovci	HR
+15248	Vsevolozhsk	RU
+133416	Volsk	RU
+3619248	Vizianagaram	IN
+15245	Volkhov	RU
+3840	Velbert	DE
+1637471	Vidisha	IN
+1840	Veenendaal	NL
+44240	Viedma	AR
+732905	Viamão	BR
+3902	Viersen	DE
+133075	Vidnoye	RU
+1010240	Valdosta	US
+34789	Vĩnh Long	VN
+203892	Visaginas	LT
+318418	Vilvoorde	BE
+331141	Velika Gorica	HR
+14876	Völklingen	DE
+497731	Viranşehir	TR
+209329	Vršac	RS
+134181	Vyshny Volochyok	RU
+214575	Vendôme	FR
+493787	Vicksburg	US
+133037	Verkhnyaya Pyshma	RU
+518985	Varamin	IR
+328077	Vertou	FR
+133293	Volzhsk	RU
+16096	Vechta	DE
+207408	Vác	HU
+102152	Volokolamsk	RU
+201722	Veria	GR
+3562943	Volnovakha	UA
+784496	Victoria	US		Texas
+322126	Valkeakoski	FI
+193229	Visoko	BA
+1004257	Vyshhorod	UA
+132972	Velsk	RU
+251325	Vöcklabruck	AT
+63922	Vernier	CH
+496056	Varel	DE
+486551	Verden	DE
+983884	Várzea Grande	BR
+153881	Vineland	US
+752334	Vynohradiv	UA
+36082	Việt Trì	VN
+132947	Valday	RU
+266168	Virovitica	HR
+134163	Vyksa	RU
+133102	Vichuga	RU
+54764	Västervik	SE
+683525	Varkaus	FI
+997421	Vasylkiv	UA
+1018584	Villa Nueva	GT
+54759	Vänersborg	SE
+9875	Veldhoven	NL
+503056	Vereeniging	ZA
+16055	Viernheim	DE
+239266	Višegrad	BA
+997541	Varash	UA
+868888	Valparaiso	US
+1024731	Valladolid	MX
+278312	Vilshofen an der Donau	DE
+739491	Vawkavysk	BY
+615451	Voznesensk	UA
+1104773	Vovchansk	UA
+134296	Vyazniki	RU
+61928	Vaihingen an der Enz	DE
+79695	Vestavia Hills	US
+983480	Valparaíso de Goiás	BR
+2158	Valencia	PH		Bukidnon
+133093	Vilyuchinsk	RU
+983511	Valinhos	BR
+14903	Voerde	DE
+942083	Votorantim	BR
+132957	Valuyki	RU
+207589	Val-d'Isère	FR
+53907	Vlotho	DE
+513417	Vsetín	CZ
+726751	Varadero	CU
+164488	Völkermarkt	AT
+39542	Vardenis	AM
+133045	Verkhnyaya Salda	RU
+983524	Varginha	BR
+518791	Veraval	IN
+79696	Van Buren	US		Arkansas
+482828	Vernal	US
+133089	Vilyuysk	RU
+63979	Versoix	CH
+634231	Vimmerby	SE
+848324	Voorschoten	NL
+134302	Vyatskiye Polyany	RU
+747987	Vail	US		Colorado
+1010367	Valera	VE
+997440	Vyshneve	UA
+1012546	Vespasiano	BR
+201019	Villarrica	CL
+323774	Valka	LV
+985685	Vitória de Santo Antão	BR
+842005	Vranov nad Topľou	SK
+200528	Vreden	DE
+375651	Valašské Meziříčí	CZ
+750689	Vedi	AM
+265682	Vadstena	SE
+773853	Venice	US		California
+133299	Vuktyl	RU
+54771	Värnamo	SE
+548097	Visegrád	HU
+405114	Velingrad	BG
+585857	Vincennes	US
+207851	Vlieland	NL
+969026	Vero Beach	US
+989284	Vermillion	US
+1759112	Várzea Paulista	BR
+243616	Veliki Preslav	BG
+49743	Visé	BE
+889536	Vylkove	UA
+954569	Vyškov	CZ
+80037	Valdez	US
+2416423	Vuhledar	UA
+219907	Vyborgsky District	RU
+506707	Veurne	BE
+105392	Vytegra	RU
+2304294	Viana	AO
+133033	Verkhny Ufaley	RU
+989955	Vanderbijlpark	ZA
+225375	Verl	DE
+219762	Volochysk	UA
+288685	Villarrica	PY
+1407484	Valley City	US
+133052	Verkhoturye	RU
+979546	Vernon	US		Texas
+132977	Vereshchagino	RU
+1756745	Villa Mercedes	AR
+660453	Voitsberg	AT
+323593	Vitry-en-Artois	FR
+569651	Vellmar	DE
+639520	Voluntari	RO
+133291	Volgorechensk	RU
+986681	Virginia	US
+456495	Virton	BE
+133099	Vikhorevka	RU
+57325	Venice	US		Florida
+1018025	Vahdat	TJ		Districts under Central Government Jurisdiction
+511216	Vrbas	RS
+521018	Vilsbiburg	DE
+10052	Vianen	NL
+611013	Vetlanda	SE
+504787	Volkach	DE
+83339	Volchansk	RU
+133029	Verkhny Tagil	RU
+15238	Volosovo	RU
+181632	Vileyka	BY
+1012164	Van Wert	US
+225334	Versmold	DE
+147633	Vetschau/Spreewald	DE
+2363616	Victoria	MY
+133061	Vesyegonsk	RU
+985671	Vernon	CA
+600671	Villava/Atarrabia	ES
+2086353	Vezirköprü	TR
+769446	Van Nuys	US
+596609	Vișeu de Sus	RO
+476669	Vandalia	US		Ohio
+585613	Velten	DE
+712272	Vasylivka	UA
+503140	Vohenstrauß	DE
+192681	Virac	PH
+653467	Vieux-Condé	FR
+750427	Vodice	HR
+534593	Vöhringen	DE
+755681	Várpalota	HU
+133049	Verkhnyaya Tura	RU
+577225	Vilnohirsk	UA
+132960	Velizh	RU
+664445	Voznesenivka	UA
+134169	Vysokovsk	RU
+1992815	Vadnais Heights	US
+3476571	Valley Stream	US
+1251249	Vehari	PK
+1011003	Vani	GE
+134206	Vyazemsky	RU
+133071	Vetluga	RU
+536559	Vallendar	DE
+1853445	Villa de Álvarez	MX
+133010	Verkhneuralsk	RU
+577674	Vandalia	US		Illinois
+852272	Vilkaviškis	LT
+994287	Velika Kladuša	BA
+1405893	Vrilissia	GR
+1924472	Valrico	US
+919536	Villaverde	ES
+69754	Volketswil	CH
+1253628	Vayk	AM
+1012951	Varkala	IN
+64147	Visp	CH
+1084640	Ventnor City	US
+132974	Venyov	RU
+220622	Vasileostrovsky District	RU
+158275	Varnsdorf	CZ
+533535	Volkmarsen	DE
+79239	Valley	US
+1191330	Vavuniya	LK
+258787	Viechtach	DE
+499867	Visselhövede	DE
+36114	Vị Thanh	VN
+1944021	Villa Park	US		California
+141731	Victoriaville	CA
+36063	Vecsés	HU
+584446	Valle Gran Rey	ES
+1012615	Vang Vieng	LA
+54358	Vallentuna	SE
+999916	Vysoké Mýto	CZ
+438	Vrhnika	SI
+660687	Velden am Wörther See	AT
+132981	Vereya	RU		Moscow Oblast
+251778	Vohburg an der Donau	DE
+505478	Vogtsburg im Kaiserstuhl	DE
+2014975	Villa Rica	US
+713225	Vilniansk	UA
+133816	Vorsma	RU
+928405	Vinica	MK
+1001109	Vaxholm	SE
+1014704	Vidor	US
+830300	Valpovo	HR
+133310	Volodarsk	RU
+835843	Varėna	LT
+639428	Verkhnodniprovsk	UA
+149118	Vyzhnytsia	UA
+754781	Vrbovec	HR
+2372709	Vermilion	US
+2038025	Victoria	US		Minnesota
+960109	Versailles	US
+200978	Vallenar	CL
+1003693	Vinita	US
+1973428	Vernon Hills	US
+997412	Vynnyky	UA
+200876	Valozhyn	BY
+2525523	Villa María	AR
+923525	Villa del Rosario	CO
+1000101	Vlašim	CZ
+1757523	Vincent	US
+1026021	Victorias	PH
+504758	Velburg	DE
+1393804	Victoria Falls	ZW
+141937	Val-d'Or	CA
+47338	Valsolda	IT
+2570726	Vadnagar	IN
+938820	Virrat	FI
+174266	Villa Canales	GT
+1002926	Vienna	US		Virginia
+612516	Vysoké Tatry	SK
+1613421	Valencia de Alcántara	ES
+1309443	Valinda	US
+1004578	Varto	TR
+809821	Voorburg	NL
+1889146	Venado Tuerto	AR
+683555	Vyronas	GR
+1914040	Vinton	US		Iowa
+978780	Vasco da Gama	IN
+820244	Verfeil	FR
+2695904	Vidalia	US
+508107	Vilseck	DE
+200549	Velen	DE
+482435	Vineyard	US		Utah
+1947988	Villa de Vallecas	ES
+141711	Vaudreuil-Dorion	CA
+1002035	Viacha	BO
+1008595	Vrchlabí	CZ
+592497	Vălenii de Munte	RO
+2252655	Vineyard	US		California
+1308292	Valle de la Pascua	VE
+591794	Vorozhba	UA		Sumy Oblast
+396683	Vodnjan	HR
+1012868	Vulcănești	MD
+628295	Vireux-Molhain	FR
+81061	Vellberg	DE
+327930	Vigo di Fassa	IT
+43157	Villasis	PH
+749045	Vienna	US		West Virginia
+533860	Vykhino-Zhulebino District	RU
+1947455	Vakfıkebir	TR
+2355683	Valley Center	US		Kansas
+995147	Verkhivtseve	UA
+703158	Velké Meziříčí	CZ
+935847	Viitasaari	FI
+782147	Valtice	CZ
+967203	Valley Park	US
+861805	Vnukovo	RU
+195140	Valencia	PH		Negros Oriental
+213916	Vergina	GR
+431553	Villazón	BO
+568778	Vikarabad	IN
+69760	Villars-sur-Glâne	CH
+719838	Venkatagiri	IN		Andhra Pradesh
+2293763	Veneta	US
+56493	Victoria	PH		Central Luzon
+69972	Villeneuve	CH
+2295807	Valle Vista	US
+83117	Vöhrenbach	DE
+843039	Veresegyház	HU
+276145	Vicovu de Sus	RO
+1104747	Valky	UA
+105198	Veselí nad Moravou	CZ
+252061	Valea lui Mihai	RO
+2463887	Vero Beach South	US
+912378	Velyki Mosty	UA
+75953	Victoria	PH
+3180201	Villa Hills	US
+1025478	Vuhlehirsk	UA
+1569520	Verona	US		Wisconsin
+589403	Vicálvaro	ES
+961248	Valentine	US
+1863204	Villa Park	US		Illinois
+195937	Villanueva	PH
+1441219	Valverde del Fresno	ES
+2465110	Vorukh	TJ
+2334447	Vine Grove	US
+2861838	Valley Center	US		California
+107618	Victoria	PH		Oriental Mindoro
+518559	Vetka	BY
+1860785	Villa Tunari	BO
+627349	Veruela	PH
+2566502	Vinukonda	IN
+1018006	Vitez	BA
+1528854	Vernon	US		Connecticut
+15250	Vysotsk	RU
+1505272	Vashon	US
+200999	Victoria	CL
+652896	Vorë	AL
+551234	Velden	DE		Bavaria
+911600	Vásárosnamény	HU
+850969	Victoria	RO
+1087483	Verona	US		New Jersey
+1180693	Viñales	CU
+2619346	Ville Platte	US
+356898	Vinzons	PH
+2366730	Vostochnoye Degunino District	RU
+641218	Videle	RO
+832340	Vrnjačka Banja	RS
+976246	Van Horn	US
+1560792	Vail	US		Arizona
+213463	Villaba	PH
+661694	Vösendorf	AT
+261383	View Park−Windsor Hills	US
+195164	Vallehermoso	PH
+278250	Völs	AT
+1657303	Villa Ángela	AR
+1017965	Vareš	BA
+302654	Valsad	IN
+39694	Vintar	PH
+327704	Vattaro	IT
+2280502	Villa Gobernador Gálvez	AR
+954610	Vyerkhnyadzvinsk	BY
+1629837	Villanueva de la Vera	ES
+195569	Valladolid	PH
+2140078	Villas	US		Florida
+406046	Valencia	PH		Central Visayas
+500641	Vabkent	UZ
+2721732	Villa de Cura	VE
+816564	Villareal	PH
+202007	Vomp	AT
+2367430	Voykovsky District	RU
+923574	Voorhout	NL
+79443	Vernon	US		Alabama
+3458928	Vale	US
+1787536	Vau i Dejës	AL
+621483	Villmar	DE
+1368346	Vinings	US
+558589	Velden	DE		Bavaria
+661811	Vorchdorf	AT
+2717308	Varzaqan	IR
+732088	Vila Bela da Santíssima Trindade	BR
+2584195	Villa Constitución	AR
+178876	Vanino	RU
+1013919	Vimperk	CZ
+372378	Voula	GR
+783749	Vale	GE
+404958	Varshets	BG
+855066	Vésztő	HU
+142014	Varennes	CA
+171333	Võhma	EE
+492862	Valderrama	PH
+326962	Varaždinske Toplice	HR
+935846	Vlăhița	RO
+1544751	Västerhaninge	SE
+2734093	Verde Village	US
+1890841	Valencia West	US
+2608258	Vordingborg	DK
+247123	Ville-Marie	CA
+3708619	Victor	US
+639077	Villisca	US
+2037758	Verkhovyna	UA
+192670	Viga	PH
+1065977	Velence	HU
+1017988	Vlasenica	BA
+1014504	Villamontes	BO
+612646	Veselí nad Lužnicí	CZ
+685369	Vík í Mýrdal	IS
+1575979	Vratimov	CZ
+2620432	Vredenburg	ZA
+735765	Vallegrande	BO
+146747	Vauxhall	GB		England
+1008983	Vodňany	CZ
+178538	Vårgårda	SE
+1962136	Valle de Santiago	MX
+1643896	Vilcún	CL
+132432	Vincenzo A. Sagun	PH
+1376732	Vinton	US		Virginia
+991574	Villa Gesell	AR
+398436	Vrgorac	HR
+893220	Vani Municipality	GE
+26823312	Vitarte	PE
+51496	Villaverde	PH
+1641781	Vítkov	CZ
+3274462	Verch-Isetski district	RU
+996067	Vammala	FI
+2793707	Vandenberg Village	US
+14238455	Vihiga	KE
+125924	Vinto	BO
+1905080	Victoria	AR
+629776	Vânju Mare	RO
+2297707	Villaguay	AR
+12712267	Vavoua	CI
+6163801	Virrey del Pino	AR
+1506556	Villa Yapacaní	BO
+662985	Vinohrady	CZ
+16425426	Vladimirescu	RO
+1085227	Villas	US		New Jersey
+158429	Velká Bíteš	CZ
+2034431	Vorzel	UA
+2563456	Vetapalem	IN		Andhra Pradesh
+2727089	Village of Oak Creek	US
+2102240	Volo	US
+673008	Vöcklamarkt	AT
+1073929	Voorhees Township	US
+537690	Vámospércs	HU
+2917260	Vicente López	AR
+1013305	Vellinge	SE
+3708399	Van Buren	US		New York
+3724048	Villa Domínico	AR
+2064329	Vakhsh	TJ
+175283	Victoria	PH		Northern Samar
+2527509	Villa Fiorito	AR
+1249732	Vidyayevo	RU
+2276572	Villa Adelina	AR
+3849155	Valle Hermoso	MX
+2129610	Valentín Alsina	AR
+3709158	Vestal	US
+1242850	Verwood	GB
+374013	Villa Dolores	AR
+1009953	Vlasikha, Moscow Oblast	RU
+241910	Velykyi Bereznyi	UA
+2032287	Vorgashor	RU
+3476807	Valley Falls	US		Rhode Island
+1026673	Ventnor	GB
+1076317	Volovets	UA
+2636186	Vardenik	AM
+860303	Viti Municipality
+3722972	Villa Tesei	AR
+4022726	Vila Sônia District	BR
+218954	Vohemar	MG
+4827	Vyritsa	RU
+1018298	Vychegodsky	RU
+7929987	Vila Jacuí District	BR
+2884409	Viera West	US
+3657833	Vushtrri Municipality
+2000833	Velyka Pysarivka	UA
+2619331	Volodarka	UA
+2991562	Villanueva	MX
+1051025	Vyshkovo	UA
+339905	Vaggeryd	SE
+1026923	Velykodolynske	UA
+7929997	Vila Medeiros District	BR
+888856	Veys	IR
+2315179	Virum	DK
+1093414	Velykyi Bychkiv	UA
+31925679	Valladolid city	ES
+5410028	Villa del Rosario	VE
+2613914	Varzaneh	IR
+10390600	Vila Andrade District	BR
+2284109	Vylgort	RU
+7929979	Vila Curuçá District	BR
+2598122	Village St. George	US
+3120872	Vriezenveen	NL
+2277252	Vari	GR
+48785	Val-des-Sources	CA
+1011863	Viqueque	TL
+970946	Vernon Township	US		Illinois
+1088430	Vernon	US		New Jersey
+2651632	Valparaíso	MX
+3460291	Viola	US
+10390943	Vila Maria District	BR
+2046814	Velyka Dymerka	UA
+931224	Ventanas	EC
+1878888	Valley Falls	US		South Carolina
+2491691	Violet	US
+4125372	Voronizh	UA
+7929996	Vila Mariana	BR
+29191	Villaviciosa	PH
+4106309	Velyka Novosilka	UA
+3460245	Valley Cottage	US
+1010803	Volokonovka, Volokonovsky District, Belgorod Oblast	RU
+4358559	Vahidieh	IR
+10390966	Vila Matilde District	BR
+2651613	Villagrán	MX
+2535530	Vwawa	TZ
+1011406	Vasylkivka	UA
+6161852	Viera East	US
+7922041	Vernon	US		New York
+406805	Voznesenye	RU
+7913183	Van Buren Charter Township	US
+2640810	Vurnary	RU
+925686	Vopnafjörður	IS
+2010740	Velyka Lepetykha	UA
+10390812	Vila Formosa District	BR
+10391466	Villa Luzuriaga	AR
+2688290	Valvettithurai	LK
+10390252	Vicente Guerrero	MX		Durango
+2637584	Vyoshenskaya	RU
+1460634	Vialikaja Bierastavica	BY
+2207723	Vancleave	US
+2130145	Verdalsøra	NO
+3418817	Vuyyuru	IN
+1526948	Verkhnevilyuysk	RU
+1017096	Villa Regina	AR
+10391152	Vila Prudente District	BR
+1015741	Vasilyevo	RU
+660786	Vizinga	RU
+2391347	Vinkivtsi	UA
+23990454	Vigo City	ES
+3476950	Verdigris	US
+153518	Varsseveld	NL
+986757	Verkhniy Baskunchak	RU
+2610782	Vahdatiyeh	IR
+1786152	Valbo	SE
+1997201	Vradiivka	UA
+5762368	Vinces	EC
+147317	Vanavara	RU
+1276220	Vegreville	CA
+1009565	Velyka Oleksandrivka	UA
+4123145	Volzhskiy rayon, Saratov	RU
+2470394	Voranava	BY
+2590658	Vranjska Banja	RS
+4007176	Vakhrushi	RU
+2044976	Verkhniye Sergi	RU
+4103928	Varna	RU
+993797	Vyselki, Krasnodar Krai	RU
+666611	Verkhnyaya Sinyachikha	RU
+4129291	Vysokyi	UA
+1615554	Vorden	NL
+2715598	Vossevangen	NO
+1013424	Villa General Belgrano	AR
+580728	Vršovice	CZ
+3724044	Villa de Mayo	AR
+4108232	Verkh-Neyvinsky	RU
+2064567	Vesele	UA
+2549280	Vargashi	RU
+80812	Varnamkhast	IR
+1121968	Verin Getashen	AM
+2592907	Volchikha, Altai Krai	RU
+3344843	Virú	PE
+5351224	Velasco Ibarra	EC
+2048321	Varde	DK
+3792503	Verkhneyarkeyevo	RU
+3623606	Vishnyovogorsk	RU
+2473575	Voronovytsya	UA
+2993501	Vapniarka	UA
+767962	Vaihingen	DE
+7933291	Violet Township	US
+2652157	Velyka Mykhailivka	UA
+9093772	Villa Elvira	AR
+2628133	Vygonichi	RU
+1967547	Veydelevka	RU
+2980929	Villaflores	MX
+1965583	Vityazevo	RU
+1054851	Verhni Avzyan
+2046416	Vijayapuri North	IN
+7919496	Vempalle	IN		Andhra Pradesh
+4123740	Volodarskiy	RU
+1187502	Village Green-Green Ridge	US
+4126009	Voroshilovskiy District, Volgograd	RU
+830916	Velyka Dobron	UA
+2740491	Vogan	TG
+1025145	Verkhniye Kigi	RU
+2565789	Vetluzhsky, Kostroma Oblast	RU
+907440	Velyki Luchky
+1024122	Villa del Campo	MX
+7929984	Vila Guilherme District	BR
+1886494	Vernon	US		Wisconsin
+984079	Vleuten	NL
+3786686	Villa Udaondo	AR
+116475046	Víctor Rosales	MX
+988366	Verkhnedneprovskiy	RU
+3322237	Venlo	NL
+2376457	Vozhega	RU
+3708365	Verona	US		New York
+1889496	Valburg	NL
+4145500	Voskresensk urban settlement	RU
+314456	Vohwinkel	DE
+1866703	Village Park	US
+2090469	Vorotynsk	RU
+2038677	Velešta	MK
+28607	Veshkaima	RU
+500410	Vodny	RU
+4123745	Volodarsky district	RU
+993990	Velddrif	ZA
+6162091	Villa Celina	AR
+20235447	Valle de Lincoln	MX
+59066208	Vemulawada	IN
+705952	Vratislavice nad Nisou	CZ
+2010779	Verkhnii Rohachyk	UA
+1645444	Vojens	DK
+2484356	View Royal	CA
+1825588	Vrčin	RS
+915149	Vahrenwald-List	DE
+4009656	Vengerovo	RU
+23992018	Vilanova i la Geltrú	ES
+4124568	Volno-Nadezhdinskoe	RU
+11352221	Vladislav Varnenchik	BG
+4109156	Verkhovye	RU
+2415341	Valashahr	IR
+176749	Villingili	MV
+2393687	Višnjevac, Osijek	HR
+24012669	Valdemoro	ES
+20249350	Villa Hidalgo	MX		Jalisco
+1193840	Vi	SE
+2452608	Veselynove	UA
+1974370	Varenikovskaya	RU
+1504247	Veradale	US
+7918873	Veldurthi	IN
+2007115	Veberöd	SE
+2076095	Verkhniye Tatyshly	RU
+4129255	Vysokaja Gora	RU
+4105491	Vacha, Nizhny Novgorod Oblast	RU
+2578477	Vlasivka	UA
+2782104	Vysočany	CZ
+2212702	Vacamonte	PA
+20292949	Villas de la Hacienda	MX
+4129388	Vysokogorny	RU
+4113084	Vladimiro-Aleksandrovskoe	RU
+943414	Vanrhynsdorp	ZA
+4109002	Verkhnyaya Khava	RU
+3708598	Vienna	US		New York
+4108368	Verkhneye Dubrovo, Sverdlovsk Oblast	RU
+1003349	Villiersdorp	ZA
+4102783	Valente Díaz	MX
+4108244	Verkh-Tula	RU
+2215499	Vorotynets	RU
+501788	Vries	NL
+1983269	Vlijmen	NL
+4016497	Vostochny, Kirov Oblast	RU
+587916	Veliki Komiati	UA
+4111606	Vinnits'ki Khutori	UA
+4307215	Vsevolozhskoye urban settlement	RU
+4103112	Valtierrilla	MX
+16346542	Venkatagirikota	IN
+4145495	Vidnoe settlement	RU
+20250569	Villa de Acala	MX
+3411640	Valmikipuram	IN
+2511120	Vavozh	RU
+20291126	Vista Hermosa de Negrete	MX
+4115948	Vypasne	UA
+4106497	Velykyi Dalnyk	UA
+10390910	Vila Leopoldina District	BR
+4103315	Vandam	AZ
+6162203	Villa Jiménez	MX
+1968927	Vokhtoga	RU
+4108700	Verkhny Mamon	RU
+9093922	Villa Unión	MX		Sinaloa
+20236396	Villa de Zaachila	MX
+1657333	Villa Berthet	AR
+3553397	Val Melaina	IT
+7910637	Valencia	EC
+7165343	Vasavi Penugonda	IN
+4123472	Volkovskoye Municipal Okrug	RU
+7917612	Vazhayur	IN
+27767560	Venustiano Carranza	MX		Chiapas
+3266276	Vyezdnoye	RU
+3908549	Vladimirsky Municipal Okrug	RU
+61744774	Villa Comaltitlán	MX
+7918207	Veeravasaram	IN
+10836586	Vaugine Township	US
+3563202	Vouéboufla	CI
+12015675	Vozzhayevka	RU
+4113438	Vlasikha (selo), Altai Krai	RU
+3484355	Verkhnyaya Inta	RU
+3420604	Vissannapet	IN
+4105050	Vasyshcheve	UA
+1997282	Vicente Guerrero	MX		Chihuahua
+2584824	Vinzili	RU
+4108564	Verkhniye Achaluki	RU
+3415096	Vinjamur	IN
+1400464	Voyvozh	RU
+13202146	Vashgird	TJ
+2909553	Vershino-Darasunsky	RU
+3311389	Villa de Reyes	MX
+2430700	Villa Ocampo	AR
+7915437	Varandarappilly	IN
+931160	Valu lui Traian	RO
+6934180	Villa Unión	MX		Coahuila
+7918910	Velugodu	IN
+694633	Viktring	AT
+20249327	Villa Corona	MX
+4104856	Vasilyevsky Municipal Okrug	RU
+4114836	Voznesenskaya	RU		Krasnodar Krai
+1615213	Velden	NL
+3420564	Vontimitta	IN
+5770794	Villa Corzo	MX
+106869611	Vic	ES
+1911414	Virginia Water	GB
+16207454	Velbert-Mitte	DE
+23991991	Vilafranca del Penedès	ES
+20230192	Villa Juárez	MX		Sonora
+24012567	Vélez-Málaga	ES
+126540850	Viladecans	ES
+20246893	Venceremos	MX
+3708730	Volney	US
+4111441	Vilya	RU
+4334474	Vilshany	UA
+4111401	Villa Cuauhtémoc	MX
+4120406	Volzhsky	RU		Samara Oblast
+4105199	Vasyurinskaya	RU
+4106268	Velyka Znamianka	UA
+3739717	Voskresenskoye	RU
+3182475	Varoška Rijeka	BA
+4113136	Volodymyrivka	UA
+3422606	Veeraghattam	IN
+125298467	Vikarabad municipality	IN
+4009883	Verkh-Chebula	RU
+4105443	Vakhtan	RU
+4009878	Verbilki	RU
+2091603	Velykyi Kuchuriv	UA
+7925156	Vicente Guerrero	MX		Baja California
+4114895	Voznesenskoye, Voznesensky District, Nizhny Novgorod Oblast	RU
+80820	Vazvan	IR
+3849480	Villa de Zaragoza	MX
+7931629	Vincennes Township	US
+23978603	Valdepeñas	ES
+1963689	Vokovice	CZ
+9368101	Vaitele	WS
+4102275	Vad	RU
+4015043	Vitimsky	RU
+4106411	Velyki Kopani	UA
+20246025	Villa Alberto Andrés Alvarado Arámburo	MX
+61257146	Valle del Roble	MX
+2521872	Vicaria	IT
+12231617	Vesyoloyarsk	RU
+4129290	Vysoky	RU
+7915384	Varadaiahpalem	IN
+1282527	Venado	MX
+7911880	Valle de Banderas	MX
+20240669	Veintidós de Febrero	MX
+721245	Verkhnye Vodyane	UA
+20224934	Villa de El Carmen Tequexquitla	MX
+23977930	Villena	ES
+10716581	Volda	NO
+2913903	Villa Unión	MX		Durango
+12087395	Valea Adâncă	RO
+6161157	Vicente Guerrero	MX		Oaxaca
+3915403	Viline
+7930873	Villanova	US
+7928810	Viewpark	GB
+29045241	Villa del Carbón	MX
+20273994	Villa San Martín	MX
+7922254	Vernon Township	US		Indiana
+20292953	Villas de la Laguna	MX
+136086811	Valle de Santa María	MX
+7926964	Victoria Point	AU
+4110010	Vetluzhsky, Nizhny Novgorod Oblast	RU
+7908969	Vakarai	LK
+7913213	Van Buren Township	US		Indiana
+805747	Vesyoly	RU
+20148948	Villa de Etla	MX
+13009336	Vavveru	IN
+7918034	Vedurupaka	IN
+117818004	Valle de los Molinos	MX
+3015239	Verhnebakanskiy	RU
+10391458	Villa Guerrero	MX
+27554181	Varavino-Faktoria	RU
+4128866	Vydrino	RU
+3430108	Vemuru	IN
+20247924	Villa Purificación	MX
+7928351	Vienna Township	US		Michigan
+2916383	Vaucluse	AU
+4011429	Vidim	RU
+7930355	Villa Hidalgo	MX		Nayarit
+7944571	Vícam	MX
+3553367	Val-David	CA
+24255046	Villa Lobos	GT
+20249297	Valle Dorado Inn	MX
+4126992	Vrangel	RU
+23991860	Valls	ES
+11994151	Východní Předměstí	CZ
+4108631	Verkhny At-Uryakh	RU
+4111112	Vikulovo	RU
+13636198	Volya	RU
+4145499	Volokolamsk settlement	RU
+9093903	Villa Sarmiento	AR
+4108373	Verkhneye Kazanishche	RU
+4125319	Vorozhba	UA		Sumy Oblast
+4007315	Val Cannuta	IT
+3927487	Varissuo	FI
+2333239	Vedia	AR
+1965757	Voronezhskaya	RU
+20292696	Villa Luvianos	MX
+7916151	Varsity Lakes	AU
+4114819	Voznesenka	UA
+4114220	Vodiane	UA
+24009437	Villanueva de la Serena	ES
+842347	Villa Vaca Guzmán	BO
+3426184	Vatsavai	IN
+3920203	Vysoky, Murmansk Oblast	RU
+97354172	Vahrenwald	DE
+23990528	Vinaròs	ES
+4008210	Vallerano Castel di Leva	IT
+9045569	Valle Township	US
+3420715	Vajrakarur	IN
+1965748	Vesyoloye	RU
+12352823	Villa Morelos	MX
+733581	Vítkovice	CZ
+20292716	Villa Madero	MX
+4007524	Valaya Danda	NP
+2537535	Valea Lupului	RO
+3370762	Västanfors	SE
+16902571	Vatluru	IN
+3418855	Vidapanakal	IN
+7918138	Veeraballe	IN
+3558261	Vrontados	GR
+4106638	Velikovechnoye	RU
+23991995	Vilagarcía	ES
+10713978	Vennesla	NO
+7921770	Vermont South	AU
+2193830	Viken	SE
+1656034	Villa Río Bermejito	AR
+13010214	Velpuru	IN
+120172702	Vall d'Uixó	ES
+15978662	Verkhnyaya Balkaria	RU
+4102840	Valerik	RU
+7919323	Velpur	IN
+20292722	Villa Mariano Matamoros	MX
+6160972	Vicente Camalote	MX
+23978009	Villajoyosa	ES
+7912232	Valley Township	US
+24012648	Villaviciosa de Odón	ES
+3133563	Volkovo	MK
+4011294	Victoria Park	AU
+4126701	Voskhod
+7921664	Vermont	AU
+4113244	Vladimirskaya	RU
+20286210	Villa de Tamazulápam del Progreso	MX
+24008440	Villarrobledo	ES
+1013035	Veleslavín	CZ
+135700224	Villa Lamadrid, Buenos Aires	AR
+20235480	Villas de Alcalá	MX
+7928355	Vienna Township	US		Indiana
+4129584	Vysotskoye	RU
+3553845	Valle de Guanape	VE
+1791090	Villa Crespo y San Andrés	UY
+4016069	Volginsky	RU
+7930501	Villa Sola de Vega	MX
+16902616	Vemagiri	IN
+7914334	Vandalia Township	US
+7916982	Vassérédou	GN
+4114698	Vozdvizhenka	RU
+20240688	Villa del Rey	MX
+4124302	Volchno-Burlinskoye	RU
+2350672	Vestby	NO
+7911085	Valentín Gómez Farías	MX
+4016284	Voloshka	RU
+589587	Vasilkovo	RU
+24947324	Velivennu	IN
+2255875	Vange	GB
+20211236	Villa Licenciado Jesús Terán	MX
+136084908	Valle de Santa Elena	MX
+2137484	Varsenare	BE
+7930977	Villawood	AU
+20211235	Villa Juárez	MX		Aguascalientes
+12231811	Vinsady	RU
+4108405	Verkhnezeysk	RU
+7908965	Vakadu	IN
+16898311	Vulcan	RO
+2749348	Vvedensky Municipal Okrug	RU
+4130261	Vyazovaya	RU
+2886601	Vicente Guerrero	MX		Tabasco
+136063571	Villas del Arco	MX
+24951368	Vadlamudi	IN
+7918086	Veenavanka	IN
+23992366	Vilassar de Mar	ES
+4374416	Volodarskogo	RU
+3507391	Výškovice	CZ
+20948943	Valley Park	GB
+12087498	Valea Mare-Podgoria	RO
+20273870	Vega de Alatorre	MX
+13009270	Varni	IN
+536982	Vernon Township	US		Pennsylvania
+125777768	Vega Baja	US
+7920661	Venustiano Carranza	MX		Baja California
+16255663	Valaparla	IN
+679924	Vișeu de Jos	RO
+1195081	Volovăț	RO
+7918732	Vejendla	IN
+23991984	Vila-seca	ES
+2604028	Vicovu de Jos	RO
+20222613	Villa García	MX
+2834176	Villa Ávila Camacho	MX
+3554588	Vanier	CA
+50732	Vyritskoye urban settlement	RU
+4114835	Voznesenskaya	RU		Ingushetia
+24012654	Villanueva de la Cañada	ES
+19614314	Voronok	RU
+20273840	Valle Alto	MX
+4105194	Vasyurinskoe	RU
+151651	Vennhausen	DE
+7920299	Ventrapragada	IN
+9045613	Van Buren Township	US		Missouri
+2720010	Voitinel	RO
+2891751	Valldoreix	ES
+3237506	Valença	PT
+3416830	Valigonda	IN
+3472984	Vauxhall	US
+4106862	Velichayevskoye	RU
+3849454	Villa de Arista	MX
+7914763	Vangara	IN
+24728249	Voznesenka	RU
+20293406	Vistas del Maguey	MX
+20232721	Venustiano Carranza	MX		Puebla
+11105446	Vidavalur	IN
+13009965	Vetlapalem	IN
+4160336	Vahdat	TJ		Districts under Central Government Jurisdiction
+24012653	Villanueva del Pardillo	ES
+7928784	Viewbank	AU
+28407244	Veeravaram	IN		Andhra Pradesh
+20222612	Villa de Cos	MX
+7917452	Vauxhall	GB		Liverpool
+24070712	Vvedenskoye	RU
+133994028	Villas de la Estancia	MX
+49137826	Vila Assunção	BR
+20743396	Villa Alta	MX
+16902581	Velangi	IN
+4107792	Vereya	RU		Moscow Oblast
+137766088	Villa Reconciliación	NI
+24009441	Villafranca de los Barros	ES
+3555037	Vauban	FR
+137766105	Villa Venezuela	NI
+136089387	Valle del Norte	MX
+24013462	Valverde del Camino	ES
+20132574	Venustiano Carranza	MX		Coahuila
+24011922	Villamartín	ES
+16898548	Vatra Dornei	RO
+49900723	Viguera	MX
+7929619	Vikruthamala	IN
+25203617	Vijayapuri South	IN
+11900804	Veikkola	FI
+24012663	Velilla de San Antonio	ES
+49136532	Vila Guiomar	BR
+7922322	Vero Lake Estates	US
+7918324	Vegayammapeta	IN
+12453221	Veeravalli	IN
+16345662	Vanapalle	IN
+12231558	Verkhnerusskoe	RU
+23990468	Vilanova del Camí	ES
+7918179	Veeranna Palem	IN
+4111262	Villozskoye rural settlement	RU
+13009579	Vipparla	IN
+7924981	Vicars Cross	GB
+16345525	Valluru	IN
+19836334	Volosovskoye urban settlement	RU
+16345401	Varini	IN
+50702	Verevskoye rural settlement	RU
+49901219	Villa de Arriaga	MX
+3661505	Vodnik	UZ
+56413254	Vejprty	CZ
+13010181	Vemuladeevi	IN
+21194017	Verkhnekazanishchensky selsoviet	RU
+24938393	Venigandla	IN
+6162345	Villa Progreso	MX
+24011745	Villarrubia de los Ojos	ES
+120172112	Vera	ES
+24017254	Villacañas	ES
+8311553	Vltava	CZ
+4108428	Verkhnekiginsky selsoviet	RU
+2841958	Vilafortuny	ES
+13667522	Village Sultan	RU
+24013221	Villacarrillo	ES
+13010120	Vempalle	IN		Andhra Pradesh
+3422659	Vangoor	IN
+23898749	Vilyuysk Urban Settlement	RU
+20743617	Vadsar	IN
+11949548	Vyškov-Předměstí	CZ
+18463228	Vado Centro	IT
+49901095	Villa Azueta	MX
+76356842	Vahrenheide	DE
+16346882	Vemulapudi	IN
+16313189	Vemulapalle @ Seetayyapalem	IN
+12453319	Vedurupavuluru	IN
+2526004	Villacher Vorstadt	AT
+12452210	Valasa	IN
+4012831	Villaggio Giuliano	IT
+16313831	Velampalem	IN
+24011686	Villanueva de Córdoba	ES
+16345125	Vadisaleru	IN
+7919491	Vempa	IN
+7918776	Velagaleru	IN
+16310770	Vellaturu	IN
+55475455	Vivalla	SE
+7911725	Valiveru	IN
+11871469	Valdické Předměstí	CZ
+7933644	Virapapur	IN
+12453476	Velpanur	IN
+12453351	Velvadam	IN
+12452088	Vanavolu	IN
+13009306	Vallabhapuram	IN
+24014322	Valencina de la Concepción	ES
+12452035	Vanukuru	IN
+13009658	Vissakoderu	IN
+24013219	Villanueva del Arzobispo	ES
+11705105	Villa Minetti	AR
+4108715	Verkhny Noyber	RU
+24011924	Vejer de la Frontera	ES
+16345814	Vinjam	IN
+49848277	Villa Aldama	MX
+24017115	Vilamarxant	ES
+24199657	Vesennii	RU
+7919492	Vempadu	IN
+584048	Vallerano	IT
+4007544	Valco San Paolo	IT
+13009119	Vaddadi	IN
+24015558	Villaverde del Río	ES
+97763124	Vinnhorst	DE
+24012834	Villamediana de Iregua	ES
+13010062	Velugubanda	IN
+19836875	Verkhniye Achaluki rural settlement	RU
+49840016	Veinte de Noviembre	MX
+1790772	Versbach	DE
+4125305	Voroskolesskaya	RU
+13009144	Vadlapudi	IN
+24907036	Vegur	IN
+20546545	Vilalba	ES
+4145493	Verbilki urban settlement	RU
+4108300	Verkhneavzyansky selsoviet	RU
+16696546	Vyalkovskoye rural settlement	RU
+2705079	Vaileka	FJ
+19648683	Verzilovo	RU
+4114721	Vozdvizhenskoye	RU
+49278395	Vice	PE
+12453083	Viswanadhapalle	IN
+16313462	Vemulavada	IN
+16346813	Vedireswaram	IN
+16310746	Vellatur	IN
+12453480	Velpumadugu	IN
+23978075	Villa del Río	ES
+11101428	Vallur	IN		Andhra Pradesh
+126519700	Vilassar de Dalt	ES
+20600502	Villanueva del Ariscal	ES
+24949779	Vadali	IN
+16345636	Vadapalem	IN
+12453314	Vengalammacheruvu	IN
+24011040	Villanueva de la Torre	ES
+2158458	Villa Parque Santa Ana	AR
+13009820	Venkatadri Palem	IN
+28172859	Vellala Cheruvu	IN
+4145494	Vereya urban settlement	RU
+12453446	Vemugodu	IN
+97332683	Vanne Chintalapudi	IN
+12992398	Vommangi	IN
+24012650	Villarejo de Salvanés	ES
+11900949	Vimperk II	CZ
+12452051	Vaddamanu	IN
+12453208	Veerapanenigudem	IN
+125777767	Vega Alta	US
+12452161	Varkur	IN
+13009391	Vadapalle	IN
+49292252	Vaterstetten	DE
+24930893	Vanamaladinne	IN
+16345857	Vinduru	IN
+13010213	Velupuru	IN
+10716492	Vivsta	SE
+13010090	Vella	IN
+13009589	Viravada	IN
+11925732	Vodňany II	CZ
+15691380	Voppicherla	IN
+50729	Voyskovitskoye rural settlement	RU
+15690808	Voolapalle	IN
+6162354	Villa Quinteros	AR
+6162831	Villaobispo de las Regueras	ES
+24208422	Vedensky District	RU
+24012236	Venta de Baños	ES
+16346537	Venkatagiri	IN		Andhra Pradesh
+16345496	Valla Palle	IN
+33512716	Végueta	PE
+23977874	Viator	ES
+4414190	Vereiskoe	RU
+16346278	Vagaruru	IN
+2790466	Vavozhskoye	RU
+138868272	Villa Libertad	NI
+16346513	Venkata Krishnarayapuram	IN
+16346607	Venkatapuram	IN		Telangana
+23897816	Verkhnevilyuysky Rural Okrug	RU
+10717936	Västerhaninge Municipality	SE
+7912257	Valley View	AU
+13009701	Veerabhadra Puram	IN
+6162473	Villa de Valverde	ES
+16345531	Vallur	IN		Andhra Pradesh
+1590305	Völkermarkter Vorstadt	AT
+4414205	Volkovskoye	RU
+16346310	Veeranamala	IN
+4012889	Villanova	IT
+24012659	Villa del Prado	ES
+13010105	Vellamilli	IN
+13009834	Venkatapuram	IN		Andhra Pradesh
+13010170	Vemavaram	IN
+137424181	Villa Revolución	NI
+7910917	Valentine	AU
+24009300	Vélez-Rubio	ES
+16346769	Venturu	IN
+136322572	Villas de San Martín	MX
+24012670	Valdemorillo	ES
+13009721	Veeravaram	IN		Andhra Pradesh
+13010253	Vongimalla	IN
+13009244	Varigonda	IN
+16311687	Vegeswarapuram	IN
+16318119	Vankayalapadu	IN
+13010179	Vemula Kota	IN
+138605470	Villas la Piedad	MX
+25561964	Venkatayapalem	IN
+16311417	Vegavaram	IN
+13010134	Vetapalem	IN		Andhra Pradesh
+13010045	Veligallu	IN
+18654730	Villa Libertad	PH
+13009600	Vilasa	IN
+56413451	Vrbno pod Pradědem	CZ
+24013081	Valencia de Don Juan	ES
+13010136	Vedangi	IN
+18400209	Verkhnyaya Balkariya rural settlement	RU
+13009925	Vengamvaripalle	IN
+96782139	Villazzano	IT

@@ -1,0 +1,1270 @@
+585	Осло	NO	Oslo
+1930	Оттава	CA	Ottawa
+4035	Озаску	BR	Osasco
+35765	Осака	JP	Osaka
+1874	Одесса	UA	Odesa
+3777	Уагадугу	BF	Ouagadougou
+34863	Оклахома-Сити	US	Oklahoma City
+34863	Оклахома-Сити	US	Oklahoma City		oklahoma city oklahoma
+34217	Оксфорд	GB	Oxford
+898	Омск	RU	Omsk
+49233	Орландо	US	Orlando
+17042	Окленд	US	Oakland
+43199	Омаха	US	Omaha
+131818	Оран	DZ	Oran
+47048	Оулу	FI	Oulu
+6548	Орлеан	FR	Orléans
+8385	Острава	CZ	Ostrava
+42735	Олимпия	US	Olympia
+25331	Оденсе	DK	Odense
+5337	Оренбург	RU	Orenburg
+3042	Оффенбах-ам-Майн	DE	Offenbach am Main
+2916	Оснабрюк	DE	Osnabrück
+47282	Ош	KG	Osh
+2838	Оберхаузен	DE	Oberhausen
+25732	Эребру	SE	Örebro
+2936	Ольденбург	DE	Oldenburg	Нижняя Саксония
+3118	Орёл	RU	Oryol
+93358	Орадя	RO	Oradea
+81137	Оломоуц	CZ	Olomouc
+131429	Оахака	MX	Oaxaca City
+92212	Ополе	PL	Opole
+200078	Окаяма	JP	Okayama
+82765	Ольштын	PL	Olsztyn
+1640	Осиек	HR	Osijek
+131243	Ораньестад	AW	Oranjestad
+180921	Омдурман	SD	Omdurman
+193802	Уджда	MA	Oujda
+1223508	Охрид	MK	Ohrid
+181379	Османие	TR	Osmaniye
+162548	Усть-Каменогорск	KZ	Oskemen
+28301	Олинда	BR	Olinda
+487439	Уральск	KZ	Oral
+199609	Оита	JP	Ōita-shi
+26515	Эстерсунд	SE	Östersund
+12996	Остенде	BE	Ostend
+202907	Оцу	JP	Ōtsu-shi
+184539	Орду	TR	Ordu
+209338	Окснард	US	Oxnard
+7342	Освенцим	PL	Oświęcim
+47166	Орск	RU	Orsk
+488924	Ошенсайд	US	Oceanside	Калифорния
+500481	Оверленд-Парк	US	Overland Park
+950347	Ор-Йехуда		Or Yehuda
+167632	Офаким		Ofakim
+488134	Онтэрио	US	Ontario
+156080	Опава	CZ	Opava
+35246	Оруро	BO	Oruro
+211867	Ошава	CA	Oshawa
+242783	Окадзаки	JP	Okazaki
+175742	Одинцово	RU	Odintsovo
+175651	Обнинск	RU	Obninsk
+1814658	Ор-Акива		Or Akiva
+176636	Орехово-Зуево	RU	Orekhovo-Zuyevo
+4044	Оффенбург	DE	Offenburg
+593022	Олейте	US	Olathe
+570937	Ордос	CN	Ordos City
+852238	Онича	NG	Onitsha
+868203	Ошогбо	NG	Osogbo
+491350	Ориндж	US	Orange	Калифорния
+267258	Одавара	JP	Odawara
+128361	Одесса	US	Odessa	Техас
+242108	Отару	JP	Otaru
+177149	Обихиро	JP	Obihiro
+202628	Олдем	GB	Oldham
+505208	Уарзазат	MA	Ouarzazate
+51059	Осорно	CL	Osorno
+176325	Октябрьский	RU	Oktyabrsky	Башкортостан
+386179	Ота	JP	Ōta-shi
+14808	Ораниенбург	DE	Oranienburg
+331397	Ок-Парк	US	Oak Park	Иллинойс
+583619	Оверри	NG	Owerri
+328615	Окинава	JP	Okinawa
+494295	Оуэнсборо	US	Owensboro
+52895	Острув-Велькопольски	PL	Ostrów Wielkopolski
+52468	Орем	US	Orem
+237683	Оме	JP	Ōme
+156734	Александрия	UA	Oleksandriia
+28327	Эрншёльдсвик	SE	Örnsköldsvik
+1013471	Ахтырка	UA	Okhtyrka
+52471	Огден	US	Ogden
+9888	Ути	IN	Ooty
+500366	Огбомошо	NG	Ogbomosho
+266230	Оберстдорф	DE	Oberstdorf
+236058	Орли	FR	Orly
+68129	Ольтен	CH	Olten
+936741	Ошкош	US	Oshkosh
+374511	Ояма	JP	Oyama	Тотиги
+12992	Ауденарде	BE	Oudenaarde
+852469	Уаргла	DZ	Ouargla
+461287	Остроленка	PL	Ostrołęka
+696694	Ономити	JP	Onomichi
+384926	Огаки	JP	Ōgaki-shi
+424984	Оквилл	CA	Oakville
+730929	Островец-Свентокшиский	PL	Ostrowiec Świętokrzyski
+263837	Озамис	PH	Ozamiz
+731915	Огре	LV	Ogre
+850031	Вида	BJ	Ouidah
+42129	Осан	KR	Osan
+48809	Ок-Ридж	US	Oak Ridge	Теннесси
+386052	Осю	JP	Oshu
+950912	Окли	US	Oakley	Калифорния
+765887	Узген	KG	Özgön
+959924	О’Фаллон	US	O'Fallon	Миссури
+569904	Уахигуя	BF	Ouahigouya
+918195	Окала	US	Ocala
+850972	Оровилл	US	Oroville
+850072	Очаков	UA	Ochakiv
+983822	Оксфорд	US	Oxford	Миссисипи
+580973	Ориндж	AU	Orange
+2028267	Оранит		Oranit
+1023703	Ойо	NG	Oyo
+317145	Озургети	GE	Ozurgeti
+986429	Алмалык	UZ	Olmaliq
+849596	Орегон-Сити	US	Oregon City
+176592	Онега	RU	Onega
+56759	Олонгапо	PH	Olongapo
+384809	Обу	JP	Ōbu-shi
+176761	Осташков	RU	Ostashkov
+10016	Олдензал	NL	Oldenzaal
+1968636	Омер		Omer
+1920249	Онголе	IN	Ongole
+176773	Остров	RU	Ostrov
+1014782	Ормок	PH	Ormoc
+635045	Онджива	AO	Ondjiva
+385762	Онодзё	JP	Ōnojō-shi
+899751	Оструда	PL	Ostróda
+2017187	Окене	NG	Okene
+983886	Оем	GA	Oyem
+329996	Одате	JP	Odate
+94747	Угстгест	NL	Oegstgeest
+385623	Омута	JP	Ōmuta-shi
+385892	Осаки	JP	Osaki	Мияги
+10898	Ольпе	DE	Olpe
+734366	Оябэ	JP	Oyabe
+7044	Оберурзель	DE	Oberursel
+223353	Опатия	HR	Opatija
+41773	Обама	JP	Obama
+993904	Орисаба	MX	Orizaba
+968211	Окара	PK	Okara
+12056	Ошац	DE	Oschatz
+206464	Оринда	US	Orinda
+80073	Опелайка	US	Opelika
+293558	Озд	HU	Ózd
+297060	Улгий	MN	Ölgii
+14916	Остфильдерн	DE	Ostfildern
+867475	Olive Branch	US
+211600	Очамчира	GE	Ochamchire
+985167	Ормонд-Бич	US	Ormond Beach
+423258	Орхей	MD	Orhei
+654268	Оскарсхамн	SE	Oskarshamn
+385461	Омихатиман	JP	Ōmihachiman-shi
+853566	Оттамуа	US	Ottumwa
+764943	Олькуш	PL	Olkusz
+177782	Оха	RU	Okha
+16138	Ор-Эркеншвик	DE	Oer-Erkenschwick
+853577	Оватонна	US	Owatonna
+138229	Олесница	PL	Oleśnica
+385591	Омура	JP	Ōmura-shi
+140671	Острог	UA	Ostroh
+1788128	Ово	NG	Owo
+1813449	Овидо	US	Oviedo
+83206	Оберндорф-на-Неккаре	DE	Oberndorf am Neckar
+1011303	Обухов	UA	Obukhiv
+570333	Окегава	JP	Okegawa
+906717	Ояпоки	BR	Oiapoque
+984607	Окдейл	US	Oakdale	Калифорния
+397600	Омиш	HR	Omiš
+745059	Отвоцк	PL	Otwock
+982388	Ориндж	US	Orange	Техас
+576209	Оттава	US	Ottawa	Иллинойс
+694893	Овариасахи	JP	Owariasahi
+177737	Острогожск	RU	Ostrogozhsk
+294783	Эринген	DE	Öhringen
+129361	Ойстер-Бей	US	Oyster Bay
+553907	Старый Гоа	IN	Old Goa
+2752	Эльде	DE	Oelde
+16141	Остерхольц-Шармбек	DE	Osterholz-Scharmbeck
+27039	Овруч	UA	Ovruch
+384934	Офунато	JP	Ofunato
+990977	Ок-Харбор	US	Oak Harbor
+837420	Охай	US	Ojai
+181673	Охтруп	DE	Ochtrup
+924049	Олава	PL	Oława
+985605	Ориньюс	BR	Ourinhos
+178486	Ольхинг	DE	Olching
+386322	Отавара	JP	Ōtawara-shi
+2993461	Старый Каир	EG	Old Cairo
+9951	Остзан	NL	Oostzaan
+1769542	Ошен-Спрингс	US	Ocean Springs
+993149	Очиваронго	NA	Otjiwarongo
+175617	Облучье	RU	Obluchye
+207105	Алёшки	UA	Oleshky
+838672	Окая	JP	Okaya
+2155347	Окои	US	Ocoee
+986523	Оро-Валли	US	Oro Valley
+176753	Осинники	RU	Osinniki
+1017583	Осуиго	US	Oswego	Нью-Йорк
+176364	Оленегорск	RU	Olenegorsk
+985183	Окленд-Парк	US	Oakland Park
+176348	Олёкминск	RU	Olyokminsk
+569628	Обертсхаузен	DE	Obertshausen
+860179	Обок	DJ	Obock
+510513	Ома	GB	Omagh
+51060	Овалье	CL	Ovalle
+503156	Остерхофен	DE	Osterhofen
+990940	Оксфорд	US	Oxford	Огайо
+245438	Оверат	DE	Overath
+145906	Опочка	RU	Opochka
+329642	Оттиньи-Лувен-ла-Нёв	BE	Ottignies-Louvain-la-Neuve
+525392	Ошерслебен	DE	Oschersleben
+79358	Оксфорд	US	Oxford	Алабама
+1154039	Опелусас	US	Opelousas
+1853310	Ондо	NG	Ondo
+985622	Ошакати	NA	Oshakati
+683248	Огори	JP	Ogori
+293927	Одемиш	TR	Ödemiş district
+327727	Остероде-ам-Харц	DE	Osterode am Harz
+1020901	Обуаси	GH	Obuasi
+1913965	Оттава	US	Ottawa	Канзас
+242757	Эрлингхаузен	DE	Oerlinghausen
+79212	Озарк	US	Ozark	Алабама
+2677698	Овассо	US	Owasso
+577960	О’Фаллон	US	O'Fallon	Иллинойс
+384796	Ода	JP	Ōda-shi
+714650	Обреновац	RS	Obrenovac	Белград
+847554	Овасэ	JP	Owase
+984370	Оскалуса	US	Oskaloosa
+841352	Острув-Мазовецка	PL	Ostrów Mazowiecka
+850380	Омаэдзаки	JP	Omaezaki
+1007947	Ок-Лон	US	Oak Lawn
+504849	Оксенфурт	DE	Ochsenfurt
+1017603	Ошен-Сити	US	Ocean City	Нью-Джерси
+15323	Отрадное	RU	Otradnoye	Ленинградская область
+633935	Ога	JP	Oga
+911717	Оно	JP	Ono	Хиого
+176264	Озёры	RU	Ozyory
+177770	Отрадный	RU	Otradny
+265945	Оттакринг	AT	Ottakring
+994271	Опочно	PL	Opoczno
+988384	Оберлин	US	Oberlin
+737188	Олтеница	RO	Oltenița
+1003711	Ок-Крик	US	Oak Creek
+201631	Орчха	IN	Orchha
+628460	Озоркув	PL	Ozorków
+991015	Окмалги	US	Okmulgee
+385864	Осакасаяма	JP	Osakasayama
+68220	Офтринген	CH	Oftringen
+386655	Одзу	JP	Ōzu-shi	Эхиме
+819174	Одзия	JP	Ojiya
+986185	Окдейл	US	Oakdale	Миннесота
+10921	Ольсберг	DE	Olsberg
+177829	Очёр	RU	Ochyor
+386026	Орлова	CZ	Orlová
+578535	Oak Forest, Illinois, United States	US	Oak Forest
+1023140	Османгази	TR	Osmangazi
+577167	Обидус	BR	Óbidos
+877227	Оги	JP	Ogi
+1639059	Ontario	US		Орегон
+386250	Отаке	JP	Ōtake-shi
+386508	Оцуки	JP	Ōtsuki-shi
+57933	Ольбернхау	DE	Olbernhau
+496435	Ольденбург	DE	Oldenburg in Holstein	Шлезвиг-Гольштейн
+79359	Онеонта	US	Oneonta	Алабама
+385684	Оно	JP	Ōno-shi	Фукуи
+2597135	Офра		Ofra
+175727	Обь	RU	Ob
+79603	Орандж-Бич	US	Orange Beach
+430584	Омитама	JP	Omitama
+968766	Озарк	US	Ozark	Миссури
+1027163	Ок-Парк	US	Oak Park	Мичиган
+522526	Охзенхаузен	DE	Ochsenhausen
+504751	Оберасбах	DE	Oberasbach
+390796	Орошхаза	HU	Orosháza
+951049	Оудсхурн	ZA	Oudtshoorn
+49583	Олонец	RU	Olonets
+385248	Окава	JP	Ōkawa-shi
+72656	Обоянь	RU	Oboyan
+27846	Укселёсунд	SE	Oxelösund
+571737	Эстрих-Винкель	DE	Oestrich-Winkel
+939701	Ориматтила	FI	Orimattila
+727421	Отопени	RO	Otopeni
+547619	Остервик	DE	Osterwieck
+671259	Оберварт	AT	Oberwart
+10870	Отриколи	IT	Otricoli
+71141	Эдеран	DE	Oederan
+64224	Опфикон	CH	Opfikon
+176395	Омутнинск	RU	Omutninsk
+630963	Олеан	US	Olean
+518690	Оппенхайм	DE	Oppenheim
+1013520	Орленд-Парк	US	Orland Park
+2276157	Оринджберг	US	Orangeburg
+14937	Ольфен	DE	Olfen
+1012836	Орхангази	TR	Orhangazi
+1203251	Оамисирасато	JP	Oamishirasato
+69682	Остермундиген	CH	Ostermundigen
+569633	Обер-Рамштадт	DE	Ober-Ramstadt
+307726	Озалп	TR	Özalp district
+1009221	Озуэстри	GB	Oswestry
+397372	Огулин	HR	Ogulin
+990850	Отсиго	US	Otsego
+597491	Окаханджа	NA	Okahandja
+1000030	Ориндж-Сити	US	Orange City	Айова
+506811	Одиенне	CI	Odienné
+503030	Обернбург-на-Майне	DE	Obernburg am Main
+935702	Обан	GB	Oban
+2238005	Молодогвардейск	UA	Otamanivka
+684406	Огденсберг	US	Ogdensburg
+785565	Опа-Лока	US	Opa-locka
+176738	Оса	RU	Osa
+556312	Эттинген	DE	Oettingen in Bayern
+46845	Эльсниц	DE	Oelsnitz	Саксония
+1067897	Орокьета	PH	Oroquieta
+502714	Ордруф	DE	Ohrdruf
+915429	Олту	TR	Oltu
+307399	Эстринген	DE	Östringen
+687905	Ошен-Сити	US	Ocean City	Мэриленд
+1019805	Онеонта	US	Oneonta	Нью-Йорк
+130470	Одунпазары	TR	Odunpazarı
+155818	городской округ Октябрьск	RU	Oktyabrsk
+521397	Оберкохен	DE	Oberkochen
+1009095	Отроковице	CZ	Otrokovice
+541381	Оберкирх	DE	Oberkirch
+615294	Oregon	US		Огайо
+217610	Ораньестад	NL	Oranjestad
+562147	Отвайлер	DE	Ottweiler
+489215	Оберхоф	DE	Oberhof
+83845	Orange Cove	US
+385375	Омати	JP	Ōmachi-shi	Нагано
+109494	Одда	NO	Odda Municipality
+1001942	Окем	GB	Oakham
+2011919	Оришимина	BR	Oriximiná
+1201732	Овандо	CG	Owando
+127637	Оберштауфен	DE	Oberstaufen
+57929	Oelsnitz, Erzgebirge	DE
+986196	Ориндж-Сити	US	Orange City	Флорида
+795623	Ауд-Бейерланд	NL	Oud-Beijerland
+2373358	Ориллия	CA	Orillia
+754766	Ориндж	US	Orange	Коннектикут
+1510263	Отелло	US	Othello
+750243	Оршова	RO	Orșova
+542545	Обердердинген	DE	Oberderdingen
+176337	Окуловка	RU	Okulovka (town), Novgorod Oblast
+988069	Оф	TR	Of
+57926	Обервизенталь	DE	Oberwiesenthal
+2679379	Орленд	US	Orland	Калифорния
+2016874	Oildale	US
+663854	Огаллала	US	Ogallala
+988116	Ортаджа	TR	Ortaca
+1923761	Осуиго	US	Oswego	Иллинойс
+971628	Олдсмар	US	Oldsmar
+846342	Обанадзава	JP	Obanazawa
+1000839	Ордубад	AZ	Ordubad
+1380694	Онайда	US	Oneida
+2015456	Оффа	NG	Offa
+941948	Они	GE	Oni
+1014135	Османчик	TR	Osmancık
+962314	Оверленд	US	Overland
+515036	Оттерсберг	DE	Ottersberg
+339347	Отепя	EE	Otepää
+1089070	Олд-Бридж	US	Old Bridge Township
+627885	Весо	CG	Ouésso
+952374	Оутокумпу	FI	Outokumpu
+1913383	Осеола	US	Osceola	Айова
+953081	Оривеси	FI	Orivesi
+1030019	Ojo de Agua	MX
+575122	Олни	US	Olney	Иллинойс
+264999	Ортенбург	DE	Ortenburg
+275199	Oton	PH
+532455	Оттобойрен	DE	Ottobeuren
+636069	Ороно	US	Orono	Миннесота
+959807	Oakville	US		Миссури
+985459	Оулайнен	FI	Oulainen
+602426	Уаззан	MA	Ouazzane
+219200	Ора		Ora
+522356	Оссининг	US	Ossining
+514493	Оттерндорф	DE	Otterndorf
+720699	Ошневие	IR	Oshnavieh
+1004149	Олаваррия	AR	Olavarría
+177805	Оханск	RU	Okhansk
+1636815	Orcutt	US
+935692	Orrville	US
+648799	Охотск	RU	Okhotsk
+950436	Олецко	PL	Olecko
+1569538	Оналаска	US	Onalaska
+80031	Осеола	US	Osceola	Арканзас
+754434	Олни	US	Olney	Мэриленд
+2028231	Оранджвейл	US	Orangevale
+1001207	Ожеше	PL	Orzesze
+80049	Озарк	US	Ozark	Арканзас
+257823	Оберфихтах	DE	Oberviechtach
+79713	Opp	US
+668316	Эбисфельде-Веферлинген	DE	Oebisfelde-Weferlingen
+1087121	Ориндж	US	Orange	Нью-Джерси
+529154	Остербуркен	DE	Osterburken
+493246	Oas	PH
+2307592	Овоссо	US	Owosso
+54463	Orion	PH
+54462	Orani	PH
+54599	Obando	PH
+1376287	Oakton	US
+175795	Озёрск	RU	Ozyorsk
+7082573	Okrika	NG
+1903323	Oelwein	US
+1184941	Ойл-Сити	US	Oil City
+755623	Owings Mills	US
+1020794	Отавало	EC	Otavalo
+719776	Омидийе	IR	Omidiyeh
+968312	Ок-Ридж	US	Oak Ridge	Флорида
+1019815	Остёр	UA	Oster
+837062	Олите	ES	Olite/Erriberri
+2233872	Ontario	US		Огайо
+55377	Обера	AR	Oberá
+668327	Обервезель	DE	Oberwesel
+1515932	Orting	US
+168088	Орлов	RU	Orlov
+843028	Орослань	HU	Oroszlány
+837152	Окна-Муреш	RO	Ocna Mureș
+1916839	Ок-Гров	US	Oak Grove
+882964	Ориндж-Уолк	BZ	Orange Walk Town
+2022826	Оксфорд	US	Oxford	Северная Каролина
+587146	Окичоби	US	Okeechobee
+503409	Оберкотцау	DE	Oberkotzau
+596043	Овидиу	RO	Ovidiu
+913143	Олевск	UA	Olevsk
+985280	Орофино	US	Orofino
+2360436	Отрадное	RU	Otradnoye District	Москва
+249715	Олайне	LV	Olaine
+987487	Остров	CZ	Ostrov
+510761	Озургетский муниципалитет	GE	Ozurgeti Municipality
+255524	Оберндорф-Зальцбург	AT	Oberndorf bei Salzburg
+2482999	Orchard Park	US
+1023481	Осилла	US	Ocilla
+1509671	Омак	US	Omak
+383085	Оравица	RO	Oravița
+423697	Ocean Shores	US
+504010	Остербург	DE	Osterburg
+639212	Оборники	PL	Oborniki
+123977	Орпингтон	GB	Orpington
+570427	Обернкирхен	DE	Obernkirchen
+1020609	Олд-Сейбрук	US	Old Saybrook
+534579	Остайм-фор-дер-Рён	DE	Ostheim vor der Rhön
+2889568	Отниэль		Otniel
+632266	Оттерберг	DE	Otterberg
+513923	Обергюнцбург	DE	Obergünzburg
+1009977	Олмстед-Фолс	US	Olmsted Falls
+385311	Окума	JP	Okuma
+769537	Ахангаран	UZ	Okhangaron
+399109	Оточац	HR	Otočac
+753584	Одентон	US	Odenton
+986187	Осейдж	US	Osage
+955191	О’Нил	US	O'Neill
+268431	Обернцелль	DE	Obernzell
+2735558	Oakwood	US
+822230	Олимпик-Вэлли	US	Olympic Valley
+651736	Оверпелт	BE	Overpelt
+51147	Окономовок	US	Oconomowoc
+1724990	Уэд-Зем	MA	Oued Zem
+2008489	Oakdale	US		Луизиана
+20084	Оберлунгвиц	DE	Oberlungwitz
+1784165	Онава	US	Onawa
+717404	Олесно	PL	Olesno
+367316	Ориндж-Парк	US	Orange Park
+2704188	Останкинский район	RU	Ostankinsky District
+1642029	Олд-Таун	US	Old Town
+2103743	Оджас	US	Ojus
+642192	Остшешув	PL	Ostrzeszów
+3032300	Окема	US	Okemah
+165167	Остриц	DE	Ostritz
+576244	Орегон	US	Oregon
+314154	Oras	PH
+655880	Остхофен	DE	Osthofen
+2427398	Оксфорд	US	Oxford	Массачусетс
+2920178	Olesh
+208878	Ocampo	PH
+3509182	Okigwe	NG
+1017735	Оуэн-Саунд	CA	Owen Sound
+385080	Оидзуми	JP	Ōizumi-machi
+22010	Оттанж	FR	Ottange
+2549668	Oak Grove	US		Кентукки
+1945882	Александровск	UA	Oleksandrivsk
+174632	Odiongan	PH
+195870	Opol	PH
+572242	Орнбау	DE	Ornbau
+1511988	Оканоган	US	Okanogan
+156126	Omar	PH
+3452069	Ошенсайд	US	Oceanside	Нью-Йорк
+252982	Оберпуллендорф	AT	Oberpullendorf
+785945	Улад-Теима	MA	Oulad Teima
+965914	Olivette	US
+75537	Оцелул-Рошу	RO	Oțelu Roșu
+1978751	Oak Park	US		Калифорния
+935348	Орса	SE	Orsa
+622509	Ортенберг	DE	Ortenberg
+385023	Оисо	JP	Ōiso-machi
+835128	Ауденбюрг	BE	Oudenburg
+916382	Ольянтайтамбо	PE	Ollantaytambo
+285202	Ок-Хилл	US	Oak Hill
+1906256	Ополе-Любельске	PL	Opole Lubelskie
+1277335	Орон	NG	Oron
+16960466	Оникишубат	TR	Onikişubat
+69724	Обервиль	CH	Oberwil
+1349124	Оирасе	JP	Oirase
+261976	Оджаци	RS	Odžaci
+2031037	Ортонвилл	US	Ortonville
+949185	Orchards	US
+755661	Ошен-Вью	US	Ocean View
+2023773	Ондангва	NA	Ondangwa
+5478122	Ум-эль-Буахи		Oum El Bouaghi
+1951592	Околона	US	Okolona
+2613788	Овендо	GA	Owendo
+1011020	Орания	ZA	Orania
+316230	Oslob	PH
+960445	Odessa	US
+1102546	Уме	CI	Oumé
+1759458	Оксфорд	US	Oxford	Коннектикут
+1024089	Опуво	NA	Opuwo
+1133661	Ouèssè	BJ
+2019996	Olivehurst	US
+275694	Опатув	PL	Opatów
+16258125	Ortahisar	TR
+1210613	Отофуке	JP	Otofuke
+4782	Оамару	NZ	Oamaru
+719770	Оску	IR	Osku
+2470087	Оринджвилл	CA	Orangeville
+1857563	Олдбери	GB	Oldbury
+629805	Окотлан	MX	Ocotlán
+510617	Акташ	UZ	Oqtosh
+1086511	Ocean Acres	US
+955607	Ord	US
+694755	Ораниенбаум-Вёрлиц	DE	Oranienbaum-Wörlitz
+735986	Олимпия-Хайтс	US	Olympia Heights
+705188	Onsong County	KP
+1143233	Ольвия	UA	Olbia
+995431	Улуфстрём	SE	Olofström
+1931400	Окли	US	Oakley	Канзас
+935037	Огава	JP	Ogawa
+1020958	Ормскерк	GB	Ormskirk
+388977	Олд-Орчард-Бич	US	Old Orchard Beach
+3882702	Ongata Rongai	KE
+651801	Opglabbeek	BE
+997147	Орлинс	US	Orleans
+572503	Ортранд	DE	Ortrand
+602783	Очо-Риос	JM	Ocho Rios
+2105979	Oak Hills	US		Орегон
+1777770	Ошакан	AM	Oshakan
+396518	Озаль	HR	Ozalj
+992228	Орестиас	GR	Orestiada
+2736049	Ороно	US	Orono	Мэн
+743752	Одобешти	RO	Odobești
+2689324	Оринджтаун	US	Orangetown
+703001	Оберхарц-ам-Броккен	DE	Oberharz am Brocken
+131926	Olutanga	PH
+2058744	Орехово-Борисово Южное	RU	Orekhovo-Borisovo Yuzhnoye District
+1980190	Олд-Лайм	US	Old Lyme
+2683072	Oak Grove	US		Орегон
+2349565	Oakland	US		Теннесси
+1346392	Одзи	JP	Ōji-chō
+177723	Островной	RU	Ostrovnoy
+1902266	Ожарув-Мазовецкий	PL	Ożarów Mazowiecki
+1022230	Огузели	TR	Oğuzeli district
+1203226	Охару	JP	Ōharu-chō
+999614	Ольштынек	PL	Olsztynek
+1018329	Одры	CZ	Odry
+1948420	Орханели	TR	Orhaneli district
+993697	Окница	MD	Ocnița
+1025617	Обо	CF	Obo
+2564010	Old Malda	IN
+3301639	Orosi	US
+1025330	Орнета	PL	Orneta
+2008503	Oakhurst	US
+935479	Ок-Брук	US	Oak Brook
+1349185	Оараи	JP	Ōarai-machi
+1962775	Орехово-Борисово Северное	RU	Orekhovo-Borisovo Severnoye District
+1963371	Очаково-Матвеевское	RU	Ochakovo-Matveyevskoye District
+754466	Overlea	US
+736759	Османели	TR	Osmaneli
+1704346	Оучо	NA	Outjo
+936101	Оборники-Слёнске	PL	Oborniki Śląskie
+2913712	Охинага	MX	Ojinaga Municipality	Чиуауа
+1155682	Огавара	JP	Ogawara
+1017630	Огуз	AZ	Oghuz
+2467732	Oatfield	US
+2025710	Oak Island	US
+994167	Оджак	BA	Odžak
+535300	Ohain	FR
+567827	Озимек	PL	Ozimek
+126365	Орославье	HR	Oroslavje
+2429119	Орло-Виста	US	Orlo Vista
+1870758	Okemos	US
+202889	Опаленица	PL	Opalenica
+1962988	Обручевский район	RU	Obruchevsky District
+1203960	Огути	JP	Oguchi
+2416514	Ориндж	US	Orange	Массачусетс
+7094369	Onna	NG
+756573	Ocean Pines	US
+2307186	Ормонд-Бай-Те-Си	US	Ormond-By-The-Sea
+1971351	Ojinaga	MX
+2274820	Ореокастрон	GR	Oraiokastro
+1786102	Овидиополь	UA	Ovidiopol
+281625	Оча	HU	Ócsa
+1758215	Оутапи	NA	Outapi
+1788889	Оссетт	GB	Ossett
+2055230	Orland Hills	US
+656774	Ора	JP	Ōra-machi
+2149988	Одесса	US	Odessa	Флорида
+936062	Oregon	US		Висконсин
+1633565	Ойсхара	RU	Oyskhara
+726418	Ояма	JP	Oyama	Сидзуока
+1156406	Одзу	JP	Ozu	Кумамото
+2416594	Orchard Mesa	US
+386411	Оцути	JP	Ōtsuchi-chō
+1290728	Онсала	SE	Onsala
+989833	Ожиш	PL	Orzysz
+1202616	Ои	JP	Ōi-machi	Канагава
+658902	Отли	GB	Otley
+2418436	Оук-Блаффс	US	Oak Bluffs
+2189348	Окстед	GB	Oxted
+1826669	Oceano	US
+27768283	Окосокоаутла-де-Эспиноса	MX	Ocozocoautla de Espinosa
+4336067	Орджоникидзевский район	RU	Ordzonikidsevski district	Свердловская область
+644699	Ondokuzmayıs	TR
+450287	Оямадзаки	JP	Ōyamazaki-chō
+2656174	Ум-Хаджер	TD	Oum Hadjer
+5638611	Овиго	US	Owego
+2026881	Ogden	US		Северная Каролина
+1363726	Okotoks	CA
+755417	Oakville	US		Коннектикут
+2322698	Оспри	US	Osprey
+53543	Окосинго	MX	Ocosingo
+1025898	Ола	RU	Ola
+1404518	Ораньемунд	NA	Oranjemund
+1348977	Обусе	JP	Obuse
+1005442	Отмухув	PL	Otmuchów
+2024352	Oak Ridge	US		Северная Каролина
+2102898	Ошен-Сити	US	Ocean City	Флорида
+1204505	Одай	JP	Ōdai-chō
+2182554	Ocotepeque	HN
+1247828	Оттери-Сент-Мэри	GB	Ottery St Mary
+1203308	Оно	JP	Ōno-chō	Гифу
+1206102	Окагаки	JP	Okagaki
+956596	Oak Grove	US		Миссури
+18129033	Osmani Nagar Upazila	BD
+4333156	Октябрьский район	RU	Oktyabrsky City District	Новосибирская область
+2671843	Oroville East	US
+4333163	Октябрьский район	RU	Oktyabrsky District	Башкортостан
+1447540	Олива	PL	Oliwa
+1011185	Онагава	JP	Onagawa
+3305075	Old Royal Capital Cetinje	ME
+18562	Онкан	IM	Onchan
+4243347	Ocean Pointe	US
+254178	Обергизинг-Фасангартен	DE	Obergiesing-Fasangarten
+1346191	Отаки	JP	Ōtaki-machi
+2991571	Ометепек	MX	Ometepec
+263497	Оундл	GB	Oundle
+3448417	Oakland	US		Мэн
+1876120	Oak View	US
+1234883	Оукхэмптон	GB	Okehampton
+3708556	Onondaga	US
+629510	Оёдо	JP	Ōyodo-chō
+963947	Оваджык	TR	Ovacık
+3926930	Орджоникидзевский район	RU	Ordzhonikidzevsky City District	Пермский край
+2580628	Оринджтри	US	Orangetree
+4336065	Орджоникидзевский район	RU	Ordzhonikidzevsky District	Башкортостан
+754358	Oxon Hill-Glassmanor	US
+2307131	Oak Grove	US		Южная Каролина
+545788	Oakbrook	US
+2454052	Олни	GB	Olney
+26511	Усбю	SE	Osby
+1345311	Огано	JP	Ogano
+841557	Онгуэдива	NA	Ongwediva
+179504	Омерли	TR	Ömerli
+1347678	Овани	JP	Owani
+5548050	Orland Township	US
+3888021	Оксон-Хилл	US	Oxon Hill
+1208839	Одзора	JP	Ozora
+745567	Одолянув	PL	Odolanów
+3135328	Уалидия	MA	Oualidia
+384981	Ои	JP	Ōi-chō	Фукуи
+1202976	Онна	JP	Onna
+1852542	Одолена-Вода	CZ	Odolena Voda
+1982306	Orta	TR
+425778	Одби	GB	Oadby
+3308155	Ontario	US		Нью-Йорк
+2738739	Olavanna Grama Panchayat	IN
+1354333	Осямамбе	JP	Oshamambe
+1156216	Окуидзумо	JP	Okuizumo
+1205039	Окиносима	JP	Okinoshima
+7111281	Ourika	MA
+3302129	Уанголодугу	CI	Ouangolodougou
+1205554	Онга	JP	Onga
+1114050	Ostiense	IT
+37900995	Октябрьский район	RU	Oktyabrsky City District, Tomsk	Томская область
+1682542	Oberzent	DE
+2482396	Октябрьский район	RU	Oktyabrski district	Свердловская область
+1896161	Омаруру	NA	Omaruru
+4333162	Октябрьский район	RU	Oktyabrsky District	Бурятия
+2326559	Obetz	US
+3357955	Ogden	US		Нью-Йорк
+7086182	Oleh	NG
+3462188	Oakdale	US		Нью-Йорк
+1513089	Otis Orchards-East Farms	US
+931439	Осаки	JP	Ōsaki-chō	Кагосима
+7084289	Old Jamestown	US
+4333153	Октябрьский район	RU	Oktyabr'skiy Rayon	Удмуртия
+4333154	Октябрьский район	RU	Oktyabrsky District	Кировская область
+1014139	Old Bridge	US
+385252	Оки	JP	Ōki-machi
+1071613	Őrbottyán	HU
+3099183	Oued Laou	MA
+17013158	Ouad Essafa	MA
+4333159	Октябрьский район	RU	Oktyabrsky City District	Самарская область
+21414421	Овьедо	ES	Oviedo City
+4329866	Obrenovac City Municipality	RS
+4336061	Орджоникидзевский район	RU	Ordzhonikidzevsky District	Челябинская область
+648466	Ондзюку	JP	Onjuku
+783333	Огосе	JP	Ogose
+4333134	Октябрьский округ	RU	Oktyabrsky Okrug	Иркутская область
+951185	Ордынское	RU	Ordynskoye
+4333147	Октябрьский район	RU	Oktyabrsky City District	Алтайский край
+297922	Эркелъюнга	SE	Örkelljunga
+4333111	Октябрьский административный округ	RU	Oktyabrsky Administrative Okrug
+377816	Оэ	JP	Oe
+15043594	Ozubulu	NG
+25745	Октябрьский	RU	Oktyabrsky	Архангельская область
+1205663	Осакикамидзима	JP	Ōsakikamijima
+925736	Оддер	DK	Odder
+2199354	Ошкуцкаб	MX	Oxkutzcab
+4333155	Октябрьский район	RU	Oktyabrsky District	Красноярский край
+282729	Аудеркерк-ан-де-Амстел	NL	Ouderkerk aan de Amstel
+263111	Онгудай	RU	Onguday
+4333133	Октябрьский район	RU	Oktyabrsky District	Рязанская область
+1205991	Оно	JP	Ono	Фукусима
+3557156	Oak Hills	US		Калифорния
+1204974	Осато	JP	Osato
+141623	Otterburn Park	CA
+3509575	Ostrava-Jih	CZ
+7073678	Oak Park Township	US
+4333166	Октябрьский район	RU	Oktyabrsky District	Пензенская область
+2885976	Ocean Township	US
+2573236	Орловка	KG	Orlovka
+7102810	Orion Township	US
+4333158	Октябрьский район	RU	Oktyabrsky District	Саратовская область
+385598	Онан	JP	Ōnan
+1570912	Okauchee Lake	US
+986585	Октябрьский	RU	Oktyabrsky
+37900904	Октябрьский Район	RU	Oktyabrsky District	Тамбовская область
+984521	Олд-Гринуич	US	Old Greenwich
+14640	Олур	TR	Olur
+893287	Онский муниципалитет	GE	Oni Municipality
+7073392	Oachira	IN
+2129267	Osøyro	NO
+3358266	Ouled Tayeb	MA
+2701706	Ауденбос	NL	Oudenbosch
+1244168	Онохой	RU	Onokhoy
+5557928	Oswego Township	US
+1205556	Отама	JP	Ōtama-mura
+3476979	Олд-Бетпейдж	US	Old Bethpage
+957841	Orchard Homes	US
+3310766	Охуэлос-де-Халиско	MX	Ojuelos de Jalisco
+730663	Ortaköy	TR
+1010105	Отрадная	RU	Otradnaya
+1185397	Орленд	US	Oreland	Пенсильвания
+3358344	Oupoyo	CI
+3349819	Ogoudou	CI
+246632	Oswaldtwistle	GB
+3885912	Оричи	RU	Orichi
+31508510	Old Kaabakan	PH
+1204507	Осима	JP	Ōshima-machi
+7080311	Огваши-Уку	NG	Ogwashi-Uku
+4504356	Oktyabrsky District	RU
+1586535	Озёрное	UA	Ozerne	Житомирская область
+1026389	Оранмор	IE	Oranmore
+3056421	Otuzco	PE
+1348944	Осино	JP	Oshino
+2183778	Оукенгейтс	GB	Oakengates
+1003579	Обозерский	RU	Obozersky
+5790906	Old Fig Garden	US
+1347263	Оисида	JP	Oishida
+1005584	Омутия	NA	Omuthiya
+17080695	Октябрьский округ	RU	Oktyabrsky District	Мурманская область
+3087932	Oulmes	MA
+13025345	Om Noi	TH
+1020333	Опошня	UA	Opishnia
+7099739	Orange Township	US
+4329229	Обилич		Obiliq Municipality
+7110418	Oulad Nacer	MA
+868484	Озёрный	RU	Ozyorny, Tver Oblast
+25454421	Ouahat Sidi Brahim	MA
+7099663	Orange Lake	US
+24012306	Оренсе	ES	Ourense
+957555	Урагахио	CI	Ouragahio
+3658289	Oborishte District	BG
+1347411	Огуни	JP	Oguni	Ямагата
+2694139	Odoorn	NL
+928816	Одихем	GB	Odiham
+4333148	Октябрьский район	RU	Oktyabrsky District	Владимирская область
+1013965	Отави	NA	Otavi
+101085474	Otokuni	JP
+2671072	Özvatan district	TR
+2651905	Окуйтуко	MX	Ocuituco
+4333160	Октябрьский район	RU	Oktyabrsky District	Ставропольский край
+2529554	Олд-Виндсор	GB	Old Windsor
+170647	Oodi	BW
+1786696	Окны	UA	Okny
+32362115	Октябрьский район	RU	Oktyabrsky District	Оренбургская область
+3350079	Okrouyo	CI
+3358834	Ouyably-Gnondrou	CI
+7103757	Oroklini	CY
+200984	Оксовский	RU	Oksovsky
+4336063	Орджоникидзевский район	RU	Ordzhonikidzevsky District	Кемеровская область
+2045432	Оршанка	RU	Orshanka
+2013238	Обухово	RU	Obukhovo, Noginsky District, Moscow Oblast
+20239466	Ozumba de Alzate	MX
+3882808	Опарино	RU	Oparino
+25463413	Oulad Azzouz	MA		Nouaceur Province
+7110434	Oulad Zmam	MA
+925078	Oxford Township	US		Огайо
+543895	Орхοменοс	GR	Orchomenus
+1867326	Оллертон	GB	Ollerton
+1455478	Old Trafford	GB
+1186189	O'Hara Township	US
+20289645	Ocoyoacac	MX
+771267	Old Harbour	JM
+2624804	Ошторинан	IR	Oshtorinan
+7106657	Oshtemo Township	US
+1749630	Окленд-Чартер-Тауншип	US	Oakland Charter Township
+27768301	Осчук	MX	Oxchuc
+4333130	Октябрьский округ	RU	Oktyabrsky Territorial Okrug	Архангельская область
+1206025	Омати	JP	Omachi	Сага
+16242828	Otumba de Gómez Farías	MX
+1205739	Оти	JP	Ochi
+5260823	Охокальенте	MX	Ojocaliente	Сакатекас
+17013247	Oulad Settout	MA
+7110407	Oulad Hcine	MA		Касабланка — Сеттат
+2738927	Остворне	NL	Oostvoorne
+1999866	Александровка	UA	Oleksandrivka	Кировоградская область
+2031171	Орловский	RU	Orlovsky
+7110424	Oulad Sbaita	MA
+7081003	Ohio Township	US		Индиана
+6419349	Чимтеппа	TJ	Oqkurgan
+3032495	Олст	NL	Olst
+1014523	Оксапампа	PE	Oxapampa
+991692	Олдс	CA	Olds
+598009	Обуховка	UA	Obukhivka
+649948	Огуни	JP	Oguni	Кумамото
+7110220	Ouassou	GN
+7110422	Oulad Rahmoune	MA
+7110404	Oulad H'Cine	MA		Sidi Slimane Province
+17013245	Oulad Ghanem	MA
+315138	Opladen	DE
+3143004	Ouani	KM
+1502605	Oakville Township	US
+1974304	Ovacık	TR
+2633021	Оттеруп	DK	Otterup
+1999562	Олинала	MX	Olinalá
+2096106	Oude Pekela	NL
+3460719	Олд-Колуи	GB	Old Colwyn
+3358330	Ounagha	MA
+1204681	Охира	JP	Ohira
+49287657	Oliveira de Azeméis	PT
+7081929	Okemesi	NG
+4332202	Озинки	RU	Ozinki
+2319907	Аудеркерк-ан-ден-Эйссел	NL	Ouderkerk aan den IJssel
+2043200	Oğuzlar	TR
+2358977	Октябрьское	RU	Oktyabrskoye	Северная Осетия
+1996942	Одоев	RU	Odoev
+3358160	Oulad Frej	MA
+3357926	Ouaninou	CI
+4333966	Оловянная	RU	Olovyannaya
+25454422	Oulad Hassoune	MA
+15264695	Ouaoula	MA
+7071793	O'Fallon Township	US		Иллинойс
+4335648	Оранжереи	RU	Oranzherei
+386472	Ото	JP	Ōtō-machi
+3357934	Ouaouizeght	MA
+840234	Олешник	UA	Oleshnik
+3358172	Oulad Yaich	MA
+7110428	Oulad Si Bouhya	MA
+3316670	Oak Park	US		Индиана
+1400425	Объячево	RU	Obyachevo
+3392792	Olivereta	ES
+3358170	Oulad M Barek	MA
+4161723	Александрийское	UA	Oleksandriiske
+7107316	Osolo Township	US
+3358176	Oulad Zbair	MA
+3352531	Ondéfidouo	CI
+3358143	Ouirgane	MA
+2949966	Октябрьский	RU	Oktyabrsky, Perm Krai	Пермский край
+3056224	Окли	GB	Oakley
+3881413	Октябрьский	RU	Oktyabrsky, Oktyabrsky District, Volgograd Oblast	Волгоградская область
+992077	Окакарара	NA	Okakarara
+1018792	Оастепек	MX	Oaxtepec
+7115274	Oxford Charter Township	US
+3132654	Оното	VE	Onoto
+12181179	Oulad Dahou	MA
+7079440	Officer	AU
+12181242	Oulad Aissa, El Jadida	MA
+4333230	Октябрьское	RU	Oktyabrskoye	Челябинская область
+17013211	Ouisselsate	MA
+464050	Очимбингве	NA	Otjimbingwe
+6048758	Окуильцапотлан	MX	Ocuiltzapotlán
+4803089	Олдленд	GB	Oldland
+7076006	Ocean Grove	AU
+2023564	Омутинское	RU	Omutinskoye
+7076284	Oceola Township	US
+3881426	Ольховка	RU	Olkhovka
+641272	Отыния	UA	Ottynia
+13664406	Ойтал	KZ	Oital
+7110388	Oulad Bourahmoune	MA
+2369027	Oulad Slama	MA
+7088442	Olmsted Township	US
+2236190	Oquirrh	US
+3881412	Октябрьский	RU	Oktyabrsky	Белгородская область
+3646490	Очхамури	GE	Ochkhamuri
+3358154	Oulad Amrane	MA
+1022752	Opa-locka North	US
+49287655	Olhão	PT
+953871	Ōpōtiki	NZ
+3656111	Александровка	UA	Oleksandrivka	Николаевская область
+7110279	Oued Jdida	MA
+4329332	Обливская	RU	Oblivskaya
+896850	Дюссельдорф-Оберкассель	DE	Oberkassel
+139753471	Owu-Isin	NG
+3269993	Osowa	PL
+125314503	Odi	NG
+7110420	Oulad Ouchih	MA
+3358491	Ourtzagh	MA
+2515214	Ödåkra	SE
+9043019	O'Fallon Township	US		Миссури
+2137632	Остерли	GB	Osterley
+1268124	O Milladoiro	ES
+22934475	Ouargui	MA
+4335837	Орда	RU	Orda, Perm Krai
+7076094	Ошен	US	Ocean Township
+1654926	Олуконда	NA	Olukonda
+27768280	Окотепек	MX	Ocotepec
+7110282	Oued Malha	MA
+2305561	Олд-Кэттон	GB	Old Catton
+17013164	Ouaklim	MA
+11104016	Owk	IN
+26780991	Odlabari	IN
+3356845	Orunia-Św. Wojciech-Lipce	PL
+61285325	Ocotlán de Morelos	MX
+290946	Орнонтовице	PL	Ornontowice
+3661563	Акмангит	UZ	Oqmang‘it
+3358844	Ouéllé	CI
+20270867	Oluta	MX
+1231708	Олд-Бесинг	GB	Old Basing
+12181202	Oulad Salmane	MA
+3886929	Ostia Nord	IT
+4333050	Октябрьский	RU	Oktyabrsky, Vaninsky District, Khabarovsk Krai	Хабаровский край
+4334054	Олымский	RU	Olymsky
+4337293	Орьенталь	MX	Oriental
+23982250	Ontinyent	ES
+7110433	Oulad Zarrad	MA
+3155423	Осек	PL	Osiek
+16183941	Okcheon-eup	KR
+768591	Уссуйе	SN	Oussouye
+7073690	Oak Ridge	US		Нью-Джерси
+23994114	Olot	ES
+3881411	Октябрьский	RU	Oktyabrsky, Chunsky District, Irkutsk Oblast	Иркутская область
+7090635	Omor	NG
+7074499	Oatley	AU
+2792911	Old Malden	GB
+3558234	Ovrya	GR
+4994918	Ostia Antica	IT
+7110389	Oulad Aissa	MA
+7115185	Oxenford	AU
+4339047	Островское	RU	Ostrovskoe
+4332333	Озёрное	UA	Ozerne	Одесская область
+720865	Omerkhan Daira	IN
+252511	Oulad Said	MA
+7110527	Ounnana	MA
+956049	Oulad Youssef	MA
+24008496	Orihuela	ES
+10896642	Outshore Town	CN
+3351530	Olodio	CI
+7085164	Old Swan	GB
+4332646	Оконджа	GA	Okondja
+10919852	Odanlik Town	CN
+3350642	Оливер	CA	Oliver
+3886930	Ostia Sud	IT
+2368935	Oulad Ben Hammadi	MA
+12181219	Oulad Abdoune	MA
+7110423	Oulad Said L'Oued	MA
+7110410	Oulad Imloul	MA
+7110417	Oulad Mtaa	MA
+7110403	Oulad Gnaou	MA
+4339057	Островцы	RU	Ostrovtsy
+6051640	Opopeo	MX
+2269707	Opal Cliffs	US
+3887961	Oak Hill	US
+7109267	Ottawa Township	US		Иллинойс
+7110427	Oulad Sghir	MA
+7110409	Oulad Khallouf	MA
+48774348	Онайена	NA	Onayena
+10728780	Ørsta	NO
+61288078	Ocotlán	MX
+25454423	Oulad Dlim	MA
+12181214	Ouled Cebbah	MA
+3349783	Oghlwapo	CI
+25463412	Oulad Zyan	MA
+7110406	Oulad Hamdane	MA
+12181248	Oulad Fares	MA
+63146955	Orunia Górna-Gdańsk Południe	PL
+27783444	Окампо	MX	Ocampo
+4330829	Овсянка	RU	Ovsyanka
+23982245	Onda	ES
+3357723	Ottavia	IT
+4332647	Оконешниково	RU	Okoneshnikovo
+85790277	Odumase dynasty	GH
+1987584	Орсетт	GB	Orsett
+1772270	Ohio Township	US		Пенсильвания
+2375906	Онрюсрифир	ZA	Onrusrivier
+16898296	Odorheiu Secuiesc	RO
+20023078	Ортон-Лонгевил	GB	Orton Longueville
+12047926	Opava-Předměstí	CZ
+17013241	Oulad Mkoudou	MA
+7110475	Oulton Broad	GB
+7110421	Oulad Nouel	MA
+7090803	Omupo	NG
+7110400	Oulad Freiha	MA
+2017643	Октябрьский	RU	Oktyabrsky	Рязанская область
+7110432	Oulad Yahya Louta	MA
+13640241	Октябрьское	RU	Oktyabrskoe	Оренбургская область
+7074270	Oakwood	GB
+7110392	Oulad Chbana	MA
+7109273	Ottawa Township	US		Огайо
+16860494	Oulad Chrif	MA
+20023080	Ортон-Уотервиль	GB	Orton Waterville
+49277976	Оке-Ихо	NG	Okeho
+3418528	Okharpauwa	NP
+927268	Oudorp	NL
+17013226	Oulad Daoud	MA
+7099444	Oran Park	AU
+7110396	Oulad El Garne	MA
+16015711	Октябрьский	RU	Oktyabrsky, Amur Oblast	Амурская область
+13124606	Oljoro No. 5	TZ
+3357325	Ospino	VE
+3357931	Ouaoumana	MA
+49277987	Òmù-Àrán	NG
+20270938	Oteapan	MX
+16898107	Onești	RO
+7100932	Ordsall	GB		Ноттингемшир
+7076535	Окбрук	GB	Ockbrook
+7110229	Ouazguita	MA
+49287660	Oliveira do Bairro	PT
+949188	Осельско	PL	Osielsko
+4331482	Одесское	RU	Odesskoye
+12250843	Oudka	MA
+7110394	Oulad Cherki	MA
+12250433	Oued Jemaa	MA
+7088467	Olney Township	US
+11433925	Ōtsuka	JP
+7110419	Oulad Moumna	MA
+16896279	Oulad Ayyad	MA
+7110376	Oulad Aamer	MA
+1751192	Oxford Township	US		Пенсильвания
+14620441	Отрадное	RU	Otradnoye, Novousmansky District, Voronezh Oblast	Воронежская область
+7110429	Oulad Sidi Ali Ben Youssef	MA
+7113174	Ouzioua	MA
+7095082	Ontwa Township	US
+15728749	Oituz	RO
+7110431	Oulad Yaacoub	MA
+7111321	Ourémai	GN
+23994097	Olesa de Montserrat	ES
+3643583	Oyster Bay	AU
+2368792	Oued El Makhazine	MA
+4469981	Уил	KZ	Oiyl
+7103798	Oronoko Charter Township	US
+7110405	Oulad Hassoune Hamri	MA
+16542465	Ouarkhokh	SN
+2188915	Orkanger/Fannrem	NO
+12181187	Ouled Zidane	MA
+7110412	Oulad M'Hamed	MA
+20392319	Oulad Yahia Lagraire	MA
+7110426	Oulad Sbih	MA
+8214642	Обигарм	TJ	Obigarm
+7110169	Oualili	MA
+1691320	Октябрьский	RU	Oktyabrsky	Камчатский край
+12829047	Октябрь	KG	Oktyabr'
+5617246	Огузхан	TM	Oguzhan
+7113342	Ovenden	GB
+2017063	Окахао	NA	Okahao
+7110386	Oulad Bouali Loued	MA
+7110416	Oulad Msabbel	MA
+7115771	Oxton	GB
+3349025	Ocumare de la Costa	VE
+7100935	Ordsall	GB		Великобритания
+7089908	Omatjette	NA
+12195309	Outabouabane	MA
+49287661	Oliveira do Hospital	PT
+7110379	Oulad Aarrad	MA
+2743684	Oltrefersina	IT
+7110519	Ouneine	MA
+1730884	Обертюркхайм	DE	Obertürkheim
+12250443	Oued Naanaa	MA
+20243904	Orizatlán	MX
+12205834	Ouardana	MA
+7110390	Oulad Boussaken	MA
+7103375	Ormeau	AU
+4337815	Осинское городское поселение	RU	Osinskoye urban settlement
+12181274	Oulad Mimoun	MA
+20391836	Outerbat	MA
+7087215	Olive Township	US		Огайо
+14162148	Oymak Town	CN
+145711	Oval	GB
+17013263	Oum Rabia	MA
+7115681	Oxley	GB
+3350206	Old Oak Common	GB
+7103393	Ormesby	GB
+924823	Ohio Township	US		Огайо
+7093941	Onipenta	IN
+55526462	Oliva	ES
+7995088	Otter Creek Township	US
+12181223	Oulad Azzouz	MA		Бени-Меллаль — Хенифра
+3880611	Оболенск	RU	Obolensk, Moscow Oblast
+9043095	Oliver Township	US
+3430117	Odela	IN
+3356822	Ortíz	VE
+16898317	Orăștie	RO
+7104067	Орелл	GB	Orrell
+3355871	Oress-Krobou	CI
+7073874	Oakfield Township	US
+3886914	Osteria del Curato	IT
+10878206	Özen Township	CN
+7106443	Oscoda Township	US
+14935266	Ormond	AU
+7083431	Old Bar	AU
+7074118	Oakleigh South	AU
+4339576	Отказное	RU	Otkaznoe
+60816802	Orgram	IN
+7109079	Otsego Township	US
+12181165	Oulad Boughadi	MA
+7074078	Oaklands	GB
+99521297	Olua I Refugee Settlement	UG
+7101409	Oregon Township	US
+11100668	Obuladevaracheruvu	IN
+4334122	Ольгинская	RU	Olginskaya	Ростовская область
+106725954	On Top of the World	US
+24011331	Ogíjares	ES
+10919839	Oghusaq	CN
+2033305	Oshikuku	NA
+10613533	Outwood	GB
+7107277	Osnaburg Township	US
+27728016	Oulad Ghziyel	MA
+6051610	Опичен	MX	Opichén
+7084548	Old Moat	GB
+49358785	Offutt AFB	US
+7088768	Olton	GB
+24014346	Osuna	ES
+16710586	Успенское	KZ	Ospen
+6049463	Охокальенте	MX	Ojocaliente	Агуаскальентес
+4333060	Октябрьский	RU	Oktyabrsky	Удмуртия
+7087217	Olive Township	US		Мичиган
+7106728	Osiedle Paderewskiego-Muchowiec	PL
+12181255	Oulad Fennane	MA
+7076056	Ocean Reef	AU
+7076068	Ocean Shores	AU
+20542588	O Barco de Valdeorras	ES
+13645869	Орикти	KZ	Orikti
+7073652	Oak Park	AU
+18002762	Орел-Изумруд	RU	Oriol-Izumrud
+24090031	Ориёнский джамоат	TJ	Oriyon jamoat
+7081838	Okatie	US
+117864588	Ozasa	JP
+11285966	Ouizeght	MA
+7110387	Oulad Bouali Nouaja	MA
+764263	Oatlands	GB
+9061486	Oststadt	DE
+20257738	Oasis	MX
+4329236	Обильное	RU	Obilnoye
+23982213	Ocaña	ES
+2291322	Ostende	AR
+13648886	Отенай	KZ	Otenai
+31812715	Olingan	PH
+20224469	Otatitlán	MX
+4145561	Городское поселение Ожерелье	RU	Ozherelye human settlement
+7107154	Osmaston	GB
+4333103	Октябрьский	RU	Oktyabrsky	Ульяновская область
+19521541	Оверятское городское поселение	RU	Overyata municipality
+12181218	Oulad Amer	MA
+7074491	Oatlands	AU
+16022470	Отрадное	RU	Otradnoe	Московская область
+50006413	Ocotito	MX
+22931756	Oued Naam	MA
+7101720	Orford	GB
+3358161	Oulad Ghadbane	MA
+7084619	Старый Ниго	GH	Old Ningo
+12181229	Oulad Ali Toualaa	MA
+7115613	Oxhey	GB
+7074107	Oakleigh	AU
+108883759	Owaynat	IQ
+9043153	Osage Township	US
+7114408	Owen Brown	US
+16682947	Олонецкое городское поселение	RU	Olonetskoye urban settlement
+2776771	Oliveros	AR
+135104997	Okija	NG
+24014347	Olivares	ES
+97940644	Oberricklingen	DE
+37903169	Опалиха	RU	Opalikha
+7115680	Oxley	AU
+7079627	Offington	GB
+27536113	Ouaouizaght	MA
+28683369	Odo	JP
+2689166	Ольгинская	RU	Olginskaya	Краснодарский край
+28689106	Ōhiraki	JP
+3353011	Oost-, West- en Middelbeers	NL
+7085687	Oldland Common	GB
+28164122	Onda	IN
+7073910	Oakhurst	AU
+305183	Old Harlow	GB
+61273810	Once de Febrero primera sección	MX
+10728034	Österhaninge Municipality	SE
+23982243	Olvera	ES
+4328794	О'Коннор	AU	O'Connor
+24008497	Onil	ES
+7100973	Ore	GB
+120170977	Olivenza	ES
+20084902	Онгудайское сельское поселение	RU	Ongudayskoye rural settlement
+15264353	Ormsgill	GB
+4333221	Октябрьское	RU	Oktyabrskoe	Ставропольский край
+37899991	Обшаровка	RU	Obsharovka
+2022842	Olympisches Dorf	AT
+7073458	Oak Flats	AU
+141823596	Оронтес Сентено	NI	Orontes Centeno
+7074111	Oakleigh East	AU
+28842146	Ocana	PH
+11815463	Osiedle Hansenów w Warszawie	PL
+24008498	Ondara	ES
+3348088	Obispos	VE
+4333069	Октябрьский	RU	Oktyabrsky	Костромская область
+131848627	Ōnuma	JP
+7101524	Orellana	PE
+13467158	Odai	JP
+7103405	Ormiston	AU
+60997550	Ōtemon	JP
+24011328	Otura	ES
+32200530	Oberhaching	DE
+60819240	Onari	IN
+14558548	Орловское сельское поселение	RU	Orlovskoye rural settlement
+6030708	Old Fields Township	US
+4330745	Овощи	RU	Ovoshchi
+11463877	Ono	JP
+17017677	Old Heath	GB
+24017309	Olías del Rey	ES
+2014938	Oedeme	DE
+10728182	Österåker Municipality	SE
+2009793	Oberhaunstadt	DE
+12992428	Obanapalle	IN
+23982242	Olula del Río	ES
+27557971	Oyotún	PE
+7083834	Old Dean	GB
+120726460	Old Zañiga	PH
+56417398	Осек	CZ	Osek
+4339999	Отрадо-Ольгинское сельское поселение	RU	Otrado-Olginskoye
+60443294	Okhra Chandpara	IN
+6582007	Osmaniye	TR
+122687512	Ookayama 1-chome	JP
+142338313	Оскар Турсиос	NI	Óscar Turcios

@@ -1,0 +1,3217 @@
+84	Лондон	GB	London
+65	Лос-Анджелес	US	Los Angeles
+597	Лиссабон	PT	Lisbon
+2868	Лима	PE	Lima
+8673	Лагос	NG	Lagos
+437	Любляна	SI	Ljubljana
+23768	Лас-Вегас	US	Las Vegas	Невада
+456	Лион	FR	Lyon
+3897	Луанда	AO	Luanda
+24826	Ливерпуль	GB	Liverpool
+36036	Львов	UA	Lviv
+3881	Лусака	ZM	Lusaka
+3792	Ломе	TG	Lomé
+2079	Лейпциг	DE	Leipzig
+1842	Люксембург	LU	Luxembourg
+196163	Лобез	PL	Łobez
+3825	Либревиль	GA	Libreville
+11739	Лахор	PK	Lahore
+3876	Лилонгве	MW	Lilongwe
+1491	Ла-Пас	BO	La Paz
+648	Лилль	FR	Lille
+580	Лодзь	PL	Łódź
+33405	Литл-Рок	US	Little Rock
+5869	Лхаса	CN	Lhasa
+41329	Линц	AT	Linz
+47916	Лакхнау	IN	Lucknow
+39121	Лидс	GB	Leeds
+807	Лозанна	CH	Lausanne
+2843	Любек	DE	Lübeck
+28260	Линкольн	US	Lincoln	Небраска
+134279	Луганск		Luhansk
+3992	Льеж	BE	Liège
+37333	Люблин	PL	Lublin
+42810	Гавр	FR	Le Havre
+28237	Лансинг	US	Lansing
+6761	Ливорно	IT	Livorno
+83065	Лестер	GB	Leicester
+43668	Луисвилл	US	Louisville	Кентукки
+43668	Луисвилл	US	Louisville	Кентукки	louisville kentucky
+16739	Лонг-Бич	US	Long Beach	Калифорния
+183584	Ланьчжоу	CN	Lanzhou
+4191	Люцерн	CH	Lucerne
+7024	Лугано	CH	Lugano
+47837	Эль-Аюн	MA	Laayoune
+187136	Лоян	CN	Luoyang
+13373	Лукка	IT	Lucca
+43631	Лейден	NL	Leiden
+45656	Лимож	FR	Limoges
+3476	Л’Акуила	IT	L'Aquila
+130514	Луксор	EG	Luxor
+3490	Липецк	RU	Lipetsk
+49241	Лексингтон	US	Lexington	Кентукки
+14467	Ла-Серена	CL	La Serena
+1476	Ле-Ман	FR	Le Mans
+13386	Лечче	IT	Lecce
+25390	Леуварден	NL	Leeuwarden
+82185	Ла-Рошель	FR	La Rochelle
+13410	Латина	IT	Latina
+200123	Лудхияна	IN	Ludhiana
+2167	Лунд	SE	Lund
+2910	Людвигсхафен-ам-Райн	DE	Ludwigshafen
+2938	Леверкузен	DE	Leverkusen
+25413	Линчёпинг	SE	Linköping
+44059	Ла-Плата	AR	La Plata
+7550	Луцк	UA	Lutsk
+207540	Лод		Lod
+28911	Лахти	FI	Lahti
+200030	Латакия	SY	Latakia
+101418	Лобамба	SZ	Lobamba
+189128	Леон-де-лос-Альдама	MX	León
+15470	Оспиталет	ES	L'Hospitalet de Llobregat
+187593	Лубумбаши	CD	Lubumbashi
+185632	Лимасол	CY	Limassol
+133315	Лимерик	IE	Limerick
+92561	Лондон	CA	London
+118958	Лёвен	BE	Leuven
+167668	Лиепая	LV	Liepāja
+178405	Лариса	GR	Larissa
+146351	Либерец	CZ	Liberec
+171882	Ларнака	CY	Larnaca
+49273	Лаббок	US	Lubbock
+190165	Луангпхабанг	LA	Luang Prabang
+180057	Линкольн	GB	Lincoln
+26268	Лулео	SE	Luleå
+16868	Ларедо	US	Laredo
+622	Людвигсбург	DE	Ludwigsburg
+203889	Лутон	GB	Luton
+3920	Люнебург	DE	Lüneburg
+6837	Виттенберг	DE	Lutherstadt Wittenberg
+3974	Ландсхут	DE	Landshut
+38968	Лючжоу	CN	Liuzhou
+49162	Лоуэлл	US	Lowell	Массачусетс
+68124	Ла-Шо-де-Фон	CH	La Chaux-de-Fonds
+181854	Лаппеэнранта	FI	Lappeenranta
+373346	Линьи	CN	Linyi
+205914	Лицзян	CN	Lijiang
+33264	Лас-Крусес	US	Las Cruces
+25923	Лонгйир	NO	Longyearbyen
+77433	Леганес	ES	Leganés
+169160	Лежа	AL	Lezhë
+141810	Лаваль	CA	Laval
+122044	Лубанго	AO	Lubango
+6647	Лалитпур	NP	Lalitpur
+228811	Ленкорань	AZ	Lankaran
+373564	Ляочэн	CN	Liaocheng
+214215	Ла-Пас	MX	La Paz
+58710	Ланфан	CN	Langfang
+57756	Ляньюньган	CN	Lianyungang
+106274	Легница	PL	Legnica
+68862	Лунъянь	CN	Longyan
+322	Лланвайр Пуллгвингилл	GB	Llanfairpwllgwyngyll
+141358	Люберцы	RU	Lyubertsy
+360702	Луань	CN	Lu'an
+192387	Лондрина	BR	Londrina
+44236	Ла-Риоха	AR	La Rioja
+205905	Ланкастер	GB	Lancaster
+425492	Лучжоу	CN	Luzhou
+75203	Ляоян	CN	Liaoyang
+462804	Лейквуд	US	Lakewood	Колорадо
+223914	Лобиту	AO	Lobito
+230818	Лех	IN	Leh
+33280	Лисичанск	UA	Lysychansk
+16910	Лос-Анхелес	CL	Los Ángeles
+426868	Лэшань	CN	Leshan
+11935	Локарно	CH	Locarno
+485918	Люпаньшуй	CN	Liupanshui
+73156	Линьфэнь	CN	Linfen
+139398	Лонгёй	CA	Longueuil
+493840	Лоренс	US	Lawrence	Канзас
+128891	Лафейетт	US	Lafayette	Луизиана
+485294	Леобен	AT	Leoben
+494711	Ланкастер	US	Lancaster	Калифорния
+58294	Лишуй	CN	Lishui
+215633	Ломжа	PL	Łomża
+192606	Лесковац	RS	Leskovac
+3822	Люнен	DE	Lünen
+696605	Ларкана	PK	Larkana
+416988	Лоуди	CN	Loudi
+138901	Ливермор	US	Livermore
+3893	Люденшайд	DE	Lüdenscheid
+68972	Листаль	CH	Liestal
+320514	Ланкастер	US	Lancaster	Пенсильвания
+487958	Леондинг	AT	Leonding
+231554	Ла-Сьота	FR	La Ciotat
+476800	Лашкаргах	AF	Lashkar Gah
+404599	Лохэ	CN	Luohe
+153969	Линдау	DE	Lindau
+211572	Ла-Лувьер	BE	La Louvière
+7052	Ландау	DE	Landau in der Pfalz
+73186	Люйлян	CN	Lüliang
+92311	Ляоюань	CN	Liaoyuan
+339527	Лонсестон	AU	Launceston
+237512	Любин	PL	Lubin
+124110	Лорето	IT	Loreto
+695631	Лос-Текес	VE	Los Teques
+6855	Лёррах	DE	Lörrach
+572140	Лайбинь	CN	Laibin
+207371	Личфилд	GB	Lichfield
+503336	Лотон	US	Lawton
+52892	Лешно	PL	Leszno
+189328	Ловеч	BG	Lovech
+496837	Линьцан	CN	Lincang
+16026	Лимбург-на-Лане	DE	Limburg an der Lahn
+618643	Луэна	AO	Luena
+639452	Лейкленд	US	Lakeland
+241475	Лида	BY	Lida
+838757	Лейквуд	US	Lakewood	Калифорния
+18780	Ликаси	CD	Likasi
+494299	Ландсберг-ам-Лех	DE	Landsberg am Lech
+1866604	Ливингстон	ZM	Livingstone
+214913	Летисия	CO	Leticia
+519810	Луннань	CN	Longnan
+327515	Ларами	US	Laramie
+139208	Леви	CA	Lévis
+79435	Лейк-Хавасу-Сити	US	Lake Havasu City
+329609	Лихтенберг	DE	Lichtenberg
+192980	Ламия	GR	Lamia
+609698	Лорейн	US	Lorain
+49163	Лоренс	US	Lawrence	Массачусетс
+936780	Ла-Кросс	US	La Crosse
+1828035	Лисберн	GB	Lisburn
+852645	Лонгвью	US	Longview	Техас
+994085	Локоджа	NG	Lokoja
+7010	Леонберг	DE	Leonberg
+26495	Льюисвилл	US	Lewisville	Техас
+752460	Лос-Мочис	MX	Los Mochis
+272040	Липтовски-Микулаш	SK	Liptovský Mikuláš
+15984	Лер	DE	Leer
+747509	Лос-Гатос	US	Los Gatos
+115527	Лас-Тунас	CU	Las Tunas
+214777	Лохья	FI	Lohja
+49188	Линн	US	Lynn	Массачусетс
+336250	Лиенц	AT	Lienz
+8854	Лас-Пиньяс	PH	Las Piñas
+612250	Лаэ	PG	Lae
+3943	Липпштадт	DE	Lippstadt
+4185	Линген	DE	Lingen
+944697	Лоха	EC	Loja
+752671	Лейк-Форест	US	Lake Forest	Калифорния
+12460	Лир	BE	Lier
+841241	Лимейра	BR	Limeira
+54352	Ландскруна	SE	Landskrona
+488315	Лустенау	AT	Lustenau
+1622565	Ланус	AR	Lanús
+953583	Литлтон	US	Littleton	Колорадо
+864106	Лейк-Чарльз	US	Lake Charles
+501170	Льюистон	US	Lewiston	Мэн
+61394	Латур	IN	Latur
+242478	Левоча	SK	Levoča
+988283	Лонгмонт	US	Longmont
+13648	Ле-Тампон	FR	Le Tampon
+270887	Летбридж	CA	Lethbridge
+638187	Лафейетт	US	Lafayette	Индиана
+574903	Лапу-Лапу	PH	Lapu-Lapu
+853552	Ливония	US	Livonia	Мичиган
+852647	Лодай	US	Lodi
+873405	Ла-Гуайра	VE	La Guaira
+4158	Лангенхаген	DE	Langenhagen
+1908566	Лагуна-Бич	US	Laguna Beach
+850929	Ла-Меса	US	La Mesa
+157622	Лиски	RU	Liski
+190138	Лефкас	GR	Lefkada
+212680	Люшня	AL	Lushnjë
+14484	Лас-Кондес	CL	Las Condes
+214670	Люлебургаз	TR	Lüleburgaz
+157666	Лобня	RU	Lobnya
+948086	Лагуна-Нигел	US	Laguna Niguel
+157482	Ленинск-Кузнецкий	RU	Leninsk-Kuznetsky
+157458	городское поселение Лениногорск	RU	Leninogorsk
+15322	Луга	RU	Luga
+192700	Лейк-Плэсид	US	Lake Placid
+777171	Шаньнань	CN	Lhoka
+844012	Линчберг	US	Lynchburg	Виргиния
+728965	Лученец	SK	Lučenec
+14817	Лемго	DE	Lemgo
+332730	Лиссе	NL	Lisse
+30620	Лимон	CR	Limón
+318637	Лос-Аламос	US	Los Alamos
+517569	Ла-Мирада	US	La Mirada
+929667	Лексингтон	US	Lexington	Массачусетс
+482657	Логан	US	Logan	Юта
+876195	Ловленд	US	Loveland	Колорадо
+7039	Лар	DE	Lahr/Schwarzwald
+506693	Левице	SK	Levice
+849619	Линвуд	US	Lynwood	Калифорния
+837113	Лома-Линда	US	Loma Linda
+505539	Льюистон	US	Lewiston	Айдахо
+16985	Лабинск	RU	Labinsk
+1025345	Луфэн	CN	Lufeng
+1023721	Лафиа	NG	Lafia
+33421	Лонгсюен	VN	Long Xuyên
+1001267	Лодерхилл	US	Lauderhill
+667650	Лишинга	MZ	Lichinga
+762009	Лажис	BR	Lages
+864124	Лос-Альтос	US	Los Altos
+16911	Лота	CL	Lota
+570990	Лейквуд	US	Lakewood	Огайо
+4048	Лангенфельд	DE	Langenfeld
+932577	Ларго	US	Largo
+1010595	Лихай	US	Lehi
+730944	Легьоново	PL	Legionowo
+524939	Лорш	DE	Lorsch
+157771	Лысьва	RU	Lysva
+948102	Лейк-Элсинор	US	Lake Elsinore
+12910	Локерен	BE	Lokeren
+606775	Лараш	MA	Larache
+983974	Лайма	US	Lima
+1015681	Лоуэр-Хатт	NZ	Lower Hutt
+948071	Ла Хабра	US	La Habra
+54349	Лидингё	SE	Lidingö	Стокгольм
+852704	Ломпок	US	Lompoc
+959502	Лис-Саммит	US	Lee's Summit
+856662	Лаутока	FJ	Lautoka
+983614	Ла-Кинта	US	La Quinta
+52474	Лейтон	US	Layton
+269517	Лубны	UA	Lubny
+956017	Лузиания	BR	Luziânia
+272799	Ламу	KE	Lamu
+1022980	Лодин	CN	Luoding
+848287	Ливингстон	GB	Livingston
+5784	Лхоксёмаве	ID	Lhokseumawe
+157493	Ленск	RU	Lensk
+83225	Ладенбург	DE	Ladenburg
+157566	Лесосибирск	RU	Lesosibirsk
+14932	Ланген	DE	Langen	Гессен
+40508	Ла-Романа	DO	La Romana
+985347	Ла-Верн	US	La Verne
+946497	Луке	PY	Luque
+157576	Ливны	RU	Livny
+284803	Лафейетт	US	Lafayette	Калифорния
+497148	Лемборк	PL	Lębork
+64093	Ле-Локль	CH	Le Locle
+852607	Линвуд	US	Lynnwood	штат Вашингтон
+889630	Лозовая	UA	Lozova
+384403	Литомержице	CZ	Litoměřice
+54185	Леминстер	US	Leominster
+2234641	Лиман	UA	Lyman
+982639	Лиг-Сити	US	League City
+14905	Лайнфельден-Эхтердинген	DE	Leinfelden-Echterdingen
+925908	Лакия		Lakiya
+157779	Лыткарино	RU	Lytkarino
+983805	Лейк-Осуэго	US	Lake Oswego
+5781	Лангса	ID	Langsa
+975590	Лафкин	US	Lufkin
+379338	Латакунга	EC	Latacunga
+854109	Луаншья	ZM	Luanshya
+475724	Ла-Пуэнт	US	La Puente
+1023910	Ляньчжоу	CN	Lianzhou
+985356	Лондейл	US	Lawndale
+159325	Людериц	NA	Lüderitz
+1025448	Лэйян	CN	Leiyang
+1589806	Лехавим		Lehavim
+213485	Леруик	GB	Lerwick
+504334	Лауф-ан-дер-Пегниц	DE	Lauf an der Pegnitz
+39738	Лаоаг	PH	Laoag
+259120	Леопольдштадт	AT	Leopoldstadt
+1015699	Лира	UG	Lira
+874197	Ламбарене	GA	Lambaréné
+970086	Лейси	US	Lacey
+648489	Лозница	RS	Loznica
+574314	Лаупхайм	DE	Laupheim
+572921	Лауинген	DE	Lauingen
+1088792	Лейквуд	US	Lakewood	Нью-Джерси
+905164	Лауру-ди-Фрейтас	BR	Lauro de Freitas
+147895	Люббенау	DE	Lübbenau/Spreewald
+1755402	Линьярис	BR	Linhares
+210698	Ливадиа	GR	Livadeia
+40209	Лонг-Бич	US	Long Beach	Нью-Йорк
+14934	Людингхаузен	DE	Lüdinghausen
+157523	Лесной	RU	Lesnoy	Свердловская область
+1077109	Локпорт	US	Lockport	Нью-Йорк
+681819	Ла-Шапель-сюр-Эрдр	FR	La Chapelle-sur-Erdre
+1020384	Лабе	GN	Labé
+194366	Ломмел	BE	Lommel
+546635	Ройал-Лемингтон-Спа	GB	Leamington Spa
+1011181	Ла-Каньяда-Флинтридж	US	La Cañada Flintridge
+538953	Ла-Вега	DO	La Vega
+983791	Лейквуд	US	Lakewood	штат Вашингтон
+29988	Лидчёпинг	SE	Lidköping
+590932	Лос-Банос	US	Los Banos
+569040	Лахиджан	IR	Lahijan
+64065	Ланси	CH	Lancy
+7057	Лерте	DE	Lehrte
+1762867	Левенуэрт	US	Leavenworth	Канзас
+995231	Лонг-Бранч	US	Long Branch
+9795	Ландграф	NL	Landgraaf
+182805	Люббекке	DE	Lübbecke
+14856	Латцен	DE	Laatzen
+992536	Ленекса	US	Lenexa
+33373	Лаокай	VN	Lào Cai
+371640	Лайян	CN	Laiyang
+14953	Лаге	DE	Lage	Северный Рейн-Вестфалия
+984786	Ле-Ке	HT	Les Cayes
+574146	Луккенвальде	DE	Luckenwalde
+476688	Лебедин	UA	Lebedyn
+1725	Липа	PH	Lipa
+889542	Люботин	UA	Liubotyn
+983801	Лонгвью	US	Longview	штат Вашингтон
+1016139	Лебанон	US	Lebanon	Пенсильвания
+1020083	Ладыжин	UA	Ladyzhyn
+970174	Лоренсвилл	US	Lawrenceville
+983776	Лейквилл	US	Lakeville
+966492	Линкольн	US	Lincoln	Калифорния
+829886	Линди	TZ	Lindi
+755275	Лорел	US	Laurel	Мэриленд
+157757	Луховицы	RU	Lukhovitsy
+14863	Лёне	DE	Löhne
+157478	Лесозаводск	RU	Lesozavodsk
+984162	Ломита	US	Lomita
+947069	Ле-Ламантен	FR	Le Lamentin
+537323	Лафборо	GB	Loughborough
+384244	Лукув	PL	Łuków
+198650	Лодев	FR	Lodève
+986940	Лемор	US	Lemoore
+862679	Лагуна-Хилс	US	Laguna Hills
+986007	Лоустофт	GB	Lowestoft
+519552	Ландштрассе	AT	Landstraße
+840668	Ла-Холья	US	La Jolla
+9945	Ларен	NL	Laren
+192146	Либердади	BR	Liberdade District
+676171	Лас-Вегас	US	Las Vegas	Нью-Мексико
+237254	Лом	BG	Lom
+659860	Лайбниц	AT	Leibnitz
+8129	Лубуклингау	ID	Lubuk Linggau
+539645	Лойткирх	DE	Leutkirch im Allgäu
+748513	Ловийса	FI	Loviisa
+518446	Лайнефельде-Ворбис	DE	Leinefelde-Worbis
+16099	Лампертхайм	DE	Lampertheim
+1000817	Лейдердорп	NL	Leiderdorp
+575355	Лейк-Форест	US	Lake Forest	Иллинойс
+860689	Ла-Асунсьон	VE	La Asunción
+1004712	Линден	US	Linden	Нью-Джерси
+492380	Лауэнбург	DE	Lauenburg/Elbe
+244709	Ла-Тюрби	FR	La Turbie
+593529	Ла-Грейндж	US	LaGrange	Джорджия
+156602	Лабытнанги	RU	Labytnangi
+984358	Лейк-Уэрт-Бич	US	Lake Worth Beach
+642057	Ломас-де-Самора	AR	Lomas de Zamora
+1806779	Лоренс	US	Lawrence	Индиана
+574170	Людвигсфельде	DE	Ludwigsfelde
+1012089	Лисберг	US	Leesburg	Виргиния
+41077	Лавена-Понте-Треза	IT	Lavena Ponte Tresa
+986776	Лебанон	US	Lebanon	Огайо
+47052	Ламбаре	PY	Lambaré
+1209397	Лашо	MM	Lashio
+509536	Ландау-на-Изаре	DE	Landau an der Isar
+934987	Лорел	US	Laurel	Миссисипи
+722732	Литомишль	CZ	Litomyšl
+1520670	Лебанон	US	Lebanon	Теннесси
+948206	Лемон-Гров	US	Lemon Grove
+1012444	Ла-Хунта	US	La Junta
+584815	Люббен	DE	Lübben
+615470	Лас-Пьедрас	UY	Las Piedras
+23007	Лаймен	DE	Leimen
+848393	Лудвика	SE	Ludvika
+9019841	Лафейетт	US	Lafayette	Колорадо
+959398	Либерти	US	Liberty	Миссури
+559520	Лангенау	DE	Langenau
+1645049	Ла-Гранд	US	La Grande
+157841	Людиново	RU	Lyudinovo
+388575	Лердам	NL	Leerdam
+986005	Ланкастер	US	Lancaster	Огайо
+157590	Ликино-Дулёво	RU	Likino-Dulyovo
+1642036	Lincoln Park	US
+986862	Лейтроп	US	Lathrop
+283885	Любартув	PL	Lubartów
+160405	Лихтенфельс	DE	Lichtenfels
+50973	Любонь	PL	Luboń
+18768	Лячи	AL	Laç
+224172	Леонесса	IT	Leonessa
+156768	Лёбау	DE	Löbau
+993523	Лебанон	US	Lebanon	Нью-Гэмпшир
+181370	Лексингтон	US	Lexington	Северная Каролина
+721029	Лар	IR	Lar
+589247	Лауххаммер	DE	Lauchhammer
+181609	Ленгерих	DE	Lengerich
+2018808	Ла-Порт	US	La Porte	Индиана
+569639	Ланштайн	DE	Lahnstein
+12449	Ломар	DE	Lohmar
+16903	Лос-Андес	CL	Los Andes
+982054	Лиандер	US	Leander
+843993	Ловленд	US	Loveland	Огайо
+1507935	Лейк-Стивенс	US	Lake Stevens
+1075847	Логанспорт	US	Logansport
+614145	Лежайск	PL	Leżajsk
+915420	Лоймаа	FI	Loimaa
+371532	Лисала	CD	Lisala
+157850	Лянтор	RU	Lyantor
+345331	Ланьцут	PL	Łańcut
+1012971	Лахаина	US	Lahaina
+504774	Лор-на-Майне	DE	Lohr am Main
+515438	Лайхинген	DE	Laichingen
+1638425	Лаврас	BR	Lavras
+522530	Локхарт	US	Lockhart	Техас
+1380568	Лакавонна	US	Lackawanna
+30351	Ла-Тринидад	PH	La Trinidad
+20076	Лимбах-Оберфрона	DE	Limbach-Oberfrohna
+157790	Льгов	RU	Lgov
+922352	Лебанон	US	Lebanon	Индиана
+505191	Лойна	DE	Leuna
+990125	Лланелли	GB	Llanelli
+286702	Ледвилл	US	Leadville
+157395	городской округ Лангепас	RU	Langepas
+568563	Линкольн	US	Lincoln	Иллинойс
+157723	Лосино-Петровский	RU	Losino-Petrovsky
+41978	Лингайен	PH	Lingayen
+539288	Луккау	DE	Luckau
+1947796	Ливуд	US	Leawood
+746073	Ливно	BA	Livno
+246884	Льюис	GB	Lewes
+324964	Лиманова	PL	Limanowa
+245495	Лайхлинген	DE	Leichlingen
+539693	Лоне	DE	Lohne
+115723	Любань	PL	Lubań
+157447	Лебедянь	RU	Lebedyan
+632282	Лих	DE	Lich
+948059	Лос Аламитос	US	Los Alamitos
+156119	Людвигслюст	DE	Ludwigslust
+819314	Лимбе	CM	Limbe
+156614	Лагань	RU	Lagan
+200122	Линних	DE	Linnich
+995707	Лодвар	KE	Lodwar
+960225	Лихай-Эйкрс	US	Lehigh Acres
+935886	Лусаил	QA	Lusail
+960253	Ливингстон	US	Livingston	Монтана
+984595	Ларкспер	US	Larkspur
+152906	Лакинск	RU	Lakinsk
+384433	Ленчна	PL	Łęczna
+983826	Лагуна-Вудс	US	Laguna Woods
+660183	Ландек	AT	Landeck
+970608	Левелленд	US	Levelland
+741134	Линден	GY	Linden
+979944	Литл-Элм	US	Little Elm
+628260	Лангельсхайм	DE	Langelsheim
+993431	Лакония	US	Laconia
+1003630	Либерал	US	Liberal
+6023	Лапуа	FI	Lapua
+990138	Ла-Грейндж	US	La Grange	Кентукки
+625833	Лисберг	US	Leesburg	Флорида
+868677	Лос-Альтос-Хиллс	US	Los Altos Hills
+558593	Лебах	DE	Lebach
+1960647	Лейкпорт	US	Lakeport
+517174	Лютцен	DE	Lützen
+316056	Liloan	PH		Центральные Висайи
+1018540	Лит	GB	Leith
+994944	Лодердейл-Лейкс	US	Lauderdale Lakes
+698520	Лицен	AT	Liezen
+595175	Ла-Палма	US	La Palma
+1929511	Лонавала	IN	Lonavala
+157660	Лихославль	RU	Likhoslavl
+994478	Луисвилл	US	Louisville	Колорадо
+876557	Люганвиль	VU	Luganville
+954894	Лебанон	US	Lebanon	Миссури
+751123	Лидзбарк-Варминьский	PL	Lidzbark Warmiński
+1012610	Лампанг	TH	Lampang
+570073	Ле-Марс	US	Le Mars
+2230	Лангенценн	DE	Langenzenn
+1025773	La Vergne	US
+525720	Лауффен-на-Неккаре	DE	Lauffen am Neckar
+852929	Ла-Ринконада	PE	La Rinconada
+985238	Люблинец	PL	Lubliniec
+601477	Лонг-Бич	US	Long Beach	Миссисипи
+608752	Лиекса	FI	Lieksa
+2288052	Лагарту	BR	Lagarto
+404610	Ломбард	US	Lombard
+64011	Лаутербруннен	CH	Lauterbrunnen
+157510	Лермонтов	RU	Lermontov
+1647959	Лейк-Уэйлс	US	Lake Wales
+2029674	Ламбертон	US	Lumberton
+325727	Ленчица	PL	Łęczyca
+21804	Ла-Ванзено	FR	La Wantzenau
+1507840	Lynden	US
+15275	Лодейное Поле	RU	Lodeynoye Pole
+69726	Лангенталь	CH	Langenthal
+2087890	Лейк-Стейшен	US	Lake Station
+157764	Лысково	RU	Lyskovo
+1117969	Ларанжал-ду-Жари	BR	Laranjal do Jari
+976739	Ланкастер	US	Lancaster	Техас
+622569	Лаутербах	DE	Lauterbach
+1903165	Литл-Фолс	US	Little Falls
+10893	Леннештадт	DE	Lennestadt
+559561	Лёнинген	DE	Löningen
+103118	Лари	IT	Lari
+278900	Лизинг	AT	Liesing
+504354	Лайпхайм	DE	Leipheim
+2278155	Lone Tree	US
+970422	Ламиса	US	Lamesa
+582880	Леми	BR	Leme
+1701	Лигао	PH	Ligao
+69512	Лис	CH	Lyss
+22435	Лотербур	FR	Lauterbourg
+959456	Ла-Виста	US	La Vista
+1714	Ламитан	PH	Lamitan
+55705	Лубао	PH	Lubao
+22950	Ландштуль	DE	Landstuhl
+544744	Линденберг-им-Альгой	DE	Lindenberg im Allgäu
+744491	Юнгбю	SE	Ljungby
+575596	Локпорт	US	Lockport	Иллинойс
+32870	Леер	FR	Leers
+18772	Либражди	AL	Librazhd
+1992863	Лайно-Лейкс	US	Lino Lakes
+165768	Лобаце	BW	Lobatse
+616877	Лоуни	CZ	Louny
+984167	Lindsay	US
+219058	Локоса	BJ	Lokossa
+156648	Лаишево	RU	Layış
+994475	Ламар	US	Lamar	Колорадо
+985179	Лейк-Сити	US	Lake City	Флорида
+79869	Leeds	US
+375582	Лабин	HR	Labin
+35001	Лисмор	AU	Lismore
+1018501	Lahad Datu	MY
+544737	Лангензельбольд	DE	Langenselbold
+578137	Loves Park	US
+989484	Лэйк-Мэри	US	Lake Mary
+986871	Livingston	US
+625061	Лоллар	DE	Lollar
+1065521	Лоренсберг	US	Lawrenceburg	Кентукки
+69793	Los Baños	PH
+202736	Литлфилд	US	Littlefield
+994786	Lynn Haven	US
+774405	Ла-Чоррера	PA	La Chorrera
+1998390	Лебанон	US	Lebanon	Орегон
+2028342	Ленор	US	Lenoir
+6540045	Liangjiang New Area	CN
+590133	Ла-Виктория	VE	La Victoria
+2153666	Лонгвуд	US	Longwood
+1904873	Лоринберг	US	Laurinburg
+69433	Ленцбург	CH	Lenzburg
+39793	Ландсберг	DE	Landsberg
+959410	Лексингтон	US	Lexington	Небраска
+501761	Лексингтон	US	Lexington	Виргиния
+276858	Лендзины	PL	Lędziny
+974145	Ла-Грейндж	US	La Grange	Техас
+952497	Леттеркенни	IE	Letterkenny
+968621	Ла-Грейндж	US	La Grange	Иллинойс
+985294	Ловингтон	US	Lovington
+988751	Lincoln City	US
+157832	Любим	RU	Lyubim
+1013648	Letopolis	EG
+57057	Лузиана	IT	Lusiana
+959944	Лес Кортс	ES	Les Corts
+990112	Литтлхэмптон	GB	Littlehampton
+503050	Лахольм	SE	Laholm
+345293	Лазиска-Гурне	PL	Łaziska Górne
+970829	Ла-Порт	US	La Porte	Техас
+69721	Ла-Тур-де-Пе	CH	La Tour-de-Peilz
+994730	Липлян		Lipjan	Косовский округ
+1494067	Ла-Банда	AR	La Banda
+705643	Люхов	DE	Lüchow
+19801	Летчуэрт	GB	Letchworth Garden City
+988275	Лерум	SE	Lerum
+574249	Лорх	DE	Lorch
+242810	Люгде	DE	Lügde
+1023953	Лайл	US	Lisle
+594843	Линьцзян	CN	Linjiang
+549516	Лос-Лунас	US	Los Lunas
+970581	Lake Jackson	US
+166684	Лимбажи	LV	Limbaži
+992094	Ландер	US	Lander
+974468	Любомль	UA	Liuboml
+1001456	Лондон	US	London	Огайо
+14494	Линарес	CL	Linares
+201066	Лауфен	DE	Laufen
+61717	Лауда-Кёнигсхофен	DE	Lauda-Königshofen
+34381	Лузия	IT	Lusia
+768628	Лорел	US	Laurel	Монтана
+10823	Луньяно-ин-Теверина	IT	Lugnano in Teverina
+589460	Ливингстон	US	Livingston	Нью-Джерси
+324922	Липно	PL	Lipno
+1785340	Ласаро-Карденас	MX	Lázaro Cárdenas	Мичоакан
+986082	Литвинов	CZ	Litvínov
+521981	Лайнгартен	DE	Leingarten
+744259	Лудза	LV	Ludza
+981297	Либерти	US	Liberty	Техас
+923393	Лентварис	LT	Lentvaris
+2375799	Ленд-о-Лейкс	US	Land O' Lakes
+667790	Лессин	BE	Lessines
+6479958	Lakshmipur Sadar Upazila	BD
+625743	Линден	DE	Linden
+79437	Литчфилд Парк	US	Litchfield Park
+383850	Литовел	CZ	Litovel
+1962295	Лагос-де-Морено	MX	Lagos de Moreno
+588881	Лихуэ	US	Līhuʻe
+2415989	Лутугино		Lutuhyne
+15890	Лендава	SI	Lendava
+143269	Ла Хабра Хайтс	US	La Habra Heights
+71133	Лайсниг	DE	Leisnig
+539801	Лауфенбург	DE	Laufenburg
+2668483	Lansing	US		Иллинойс
+389945	Лёйтерсхаузен	DE	Leutershausen
+1926987	Литл-Канада	US	Little Canada
+146334	Луза	RU	Luza
+794954	Latina	ES
+2509463	Лапид		Lapid
+579556	Ламбаса	FJ	Labasa
+390125	Линц-на-Рейне	DE	Linz am Rhein
+667862	Лёз-ан-Эно	BE	Leuze-en-Hainaut
+916956	Liberty Lake	US
+286925	Ла-Плата	US	La Plata
+981474	Лампасас	US	Lampasas
+324897	Ласк	PL	Łask
+983893	Люкселе	SE	Lycksele
+2372606	Линдхерст	US	Lyndhurst	Огайо
+2472594	Лоренсберг	US	Lawrenceburg	Теннесси
+931022	Любачув	PL	Lubaczów
+79402	Лоуэлл	US	Lowell	Арканзас
+935686	Ларн	GB	Larne
+959471	Льюистаун	US	Lewistown	Монтана
+572172	Ламар	US	Lamar	Миссури
+23116	Ладушкин	RU	Ladushkin
+2304585	Лондондерри	US	Londonderry
+1927010	Лейк-Элмо	US	Lake Elmo
+1382617	Лефортово	RU	Lefortovo District
+1157701	La Chapelle-Saint-Mesmin	FR
+157439	Лахденпохья	RU	Lakhdenpokhya
+577923	Ла-Салл	US	LaSalle
+2529127	Лафейетт	US	LaFayette	Джорджия
+1187817	Лок-Хейвен	US	Lock Haven
+996441	Lansing	US		Канзас
+1007057	Louisville	US		Огайо
+178785	La Presa	US
+721125	Ленгеруд	IR	Langarud
+2155397	Лайв-Ок	US	Live Oak
+1911450	Литчфилд	US	Litchfield	Миннесота
+356708	Labo	PH
+20081	Лихтенштайн	DE	Lichtenstein
+81740	Лаута	DE	Lauta
+2161723	Лудингтон	US	Ludington
+373707	Лудуш	RO	Luduș
+527610	Лёффинген	DE	Löffingen
+3061911	Лондон	US	London	Кентукки
+3219865	Лаврион	GR	Lavrio
+2097325	Лилберн	US	Lilburn
+2355638	Льюисберг	US	Lewisburg	Теннесси
+731091	Лексингтон	US	Lexington	Южная Каролина
+935545	Лелидорп	SR	Lelydorp
+661283	Ла-ан-дер-Тайя	AT	Laa an der Thaya
+985674	Ллойдминстер	CA	Lloydminster
+79492	Лафейетт	US	LaFayette	Алабама
+974112	Lakeway	US
+1992911	Лантана	US	Lantana
+972057	Леди-Лейк	US	Lady Lake
+80124	Лонок	US	Lonoke
+79263	Ланетт	US	Lanett
+755403	Литчфилд	US	Litchfield	Коннектикут
+25129	Лангеог	DE	Langeoog
+216045	Локерби	GB	Lockerbie
+1814972	Луверн	US	Luverne	Миннесота
+2835325	Loomis	US
+1192713	Livingston	GT
+213740	Локса	EE	Loksa
+40952	Лентьяи	IT	Lentiai
+970625	La Marque	US
+1974763	Lyndon	US		Кентукки
+2278204	Лоренс	US	Laurens	Южная Каролина
+1017971	Лойко	MM	Loikaw
+2499052	Lakeside	US		Калифорния
+14466	Ла-Рейна	CL	La Reina
+976199	Ливингстон	US	Livingston	Техас
+746488	Lake in the Hills	US
+985548	Луба	GQ	Luba
+146372	Лукоянов	RU	Lukoyanov
+987188	Любава	PL	Lubawa
+847118	Липаны	SK	Lipany
+1551721	Lennox	US
+1374531	Lake Ridge	US
+756103	Льюис	US	Lewes
+956132	Лунинец	BY	Luninyets
+1806807	Латкрабанг	TH	Lat Krabang
+1111226	Lake Zurich	US
+954132	Лепель	BY	Liepieĺ
+14469	Ла-Уньон	CL	La Unión
+14477	Лампа	CL	Lampa
+959786	Лейк-Сент-Луис	US	Lake St. Louis
+1006137	Лоджа	CD	Lodja
+1590654	Loganville	US
+1004066	Логан	US	Logan	Огайо
+1419137	Ла-Сальветат-Сен-Жиль	FR	La Salvetat-Saint-Gilles
+493095	Libon	PH
+3452134	Левиттаун	US	Levittown	Нью-Йорк
+1165105	Ле-Сориньер	FR	Les Sorinières
+15279	Любань	RU	Lyuban
+157613	Липки	RU	Lipki
+1514977	Lake Forest Park	US
+1012828	Лидже	TR	Lice
+1826180	Линденфельс	DE	Lindenfels
+981467	Live Oak	US		Техас
+103935	Lopez	PH
+656562	Lindesberg	SE
+274907	Lambunao	PH
+200968	Логойск	BY	Lahojsk
+59311	Lemery	PH
+183483	Лихтенау	DE	Lichtenau
+1000883	Лачын	AZ	Lachin
+1589523	Lemont	US
+631087	Леях	PK	Layyah
+345243	Лапы	PL	Łapy
+1975591	Лейквью	US	Lakeview
+966449	Лексингтон	US	Lexington	Миссури
+994800	Lighthouse Point	US
+103941	Lucban	PH
+1963340	Лутц	US	Lutz
+1249783	Лодхран	PK	Lodhran
+1375895	Лортон	US	Lorton
+2028761	Лиленд	US	Leland
+3348360	Lalmonirhat Sadar Upazila	BD
+2283725	Ла-Пас	HN	La Paz
+2073632	Louisville	US		Миссисипи
+173898	Lake Sebu	PH
+1026789	Лоренсберг	US	Lawrenceburg	Индиана
+2464071	Лейксайд	US	Lakeside
+261705	Лакирхен	AT	Laakirchen
+1016911	Линлитгоу	GB	Linlithgow
+269512	Лохвица	UA	Lokhvytsia
+506739	Лимбур	BE	Limbourg
+2463958	Лейк-Магдалин	US	Lake Magdalene
+338528	Липтовски-Градок	SK	Liptovský Hrádok
+4253431	Лалпур	BD	Lalpur Upazila
+567010	Лаубах	DE	Laubach
+54459	Limay	PH
+157469	Ленинск	RU	Leninsk
+530721	Ла Клюза	FR	La Clusaz
+559033	Любц	DE	Lübz
+721447	Ла-Белл	US	LaBelle
+314653	Lupon	PH
+159974	Ла Рош-ан-Арден	BE	La Roche-en-Ardenne
+79588	Lincoln	US
+1374440	Linton Hall	US
+571778	Лойн	DE	Leun
+173460	Lebak	PH
+576691	Личфилд	US	Litchfield
+522474	Лёвенштайн	DE	Löwenstein
+2279189	LaPlace	US
+82382	Лангенбург	DE	Langenburg
+389882	Ле Гран Борнан	FR	Le Grand-Bornand
+2008989	Лапир	US	Lapeer
+8734	Ломмач	DE	Lommatzsch
+1023048	Линчберг	US	Lynchburg	Теннесси
+57921	Лёсниц	DE	Lößnitz
+839811	Ладлоу	GB	Ludlow
+570238	Лучжоу	TW	Luzhou District
+986636	Лейк-Сити	US	Lake City	Миннесота
+2079113	Lamont	US
+2166789	Lakeland	US
+396474	Лудбрег	HR	Ludbreg
+1186522	Lower Burrell	US
+807901	Лайтила	FI	Laitila
+659931	Лонгийон	FR	Longuyon
+315468	Laak	PH
+2443522	Лежер-Сити	US	Leisure City
+1757473	Литэм Сент-Эннс	GB	Lytham St Annes
+82230	Лейк-Дженива	US	Lake Geneva
+981436	Lumberton	US		Техас
+943502	Ланден	BE	Landen
+491550	Лапперсдорф	DE	Lappersdorf
+249175	Лахдж	YE	Lahij
+1811669	Ландовер	US	Landover
+1026657	Лапсеки	TR	Lapseki
+574207	Лаухгайм	DE	Lauchheim
+173449	Lambayong	PH
+26362	Лебус		Lebus
+200991	Любань	BY	Lyuban
+572048	Лёц	DE	Loitz
+2029779	Линкольнтон	US	Lincolnton
+2588021	Ли	GB	Leigh	Уиган
+997549	Липовец	UA	Lypovets
+59312	Lian	PH
+2420477	Ла-Уньон	SV	La Unión
+253681	Live Oak	US		Калифорния
+2074473	Le Claire	US
+629401	Лейк-Парк	US	Lake Park
+1787181	Либертивилл	US	Libertyville
+660793	Луангнамтха	LA	Lūang Namthā
+956922	Ланчхути		Lanchkhuti
+1363891	Лопбури	TH	Lopburi
+6479771	Laksam Upazila	BD
+148349	Ламбет	GB	Lambeth
+973018	Ллано	US	Llano
+1856972	Лаи	TD	Laï
+2153988	Lake Alfred	US
+1631182	Лосар-де-ла-Вера	ES	Losar de la Vera
+274215	Lala	PH
+3346777	Lohagara Upazila	BD		Читтагонг
+1798748	La Crescenta-Montrose	US
+957370	Либби	US	Libby
+565635	Лаге	DE	Laage	Мекленбург-Передняя Померания
+1012355	Lebanon	US		Кентукки
+3216911	Lancaster	US
+57924	Лугау	DE	Lugau
+274987	Леон	PH	Leon
+1183907	Левиттаун	US	Levittown	Пенсильвания
+668861	Ле-Рёлс	BE	Le Rœulx
+28733	La Paz	PH		Центральный Лусон
+174940	Laoang	PH
+2276252	Ланкастер	US	Lancaster	Южная Каролина
+1934289	Лонг-Прери	US	Long Prairie
+2358179	La Grange Park	US
+2302488	Лонгмедоу	US	Longmeadow
+482609	Линдон	US	Lindon
+923243	Лэнгли	CA	Langley
+1164809	Lecelles	FR
+357198	Lantapan	PH
+512667	Ланген	DE	Langen	Нижняя Саксония
+514215	Linda	US
+163024	Людвигсштадт	DE	Ludwigsstadt
+193618	Лансьё	FR	Lancieux
+964678	Лисберг	US	Leesburg	Джорджия
+2302452	Ладлоу	US	Ludlow
+651248	Луэбо	CD	Luebo
+849156	Ливаны	LV	Līvāni
+504740	Лабё	DE	Laboe
+1857424	Lyons	US		Иллинойс
+1207513	Ледук	CA	Leduc
+1008352	Лакси	TH	Lak Si
+173468	Lutayan	PH
+867485	Leland	US
+1017108	Лието	FI	Lieto
+1003260	Лександ	SE	Leksand
+955498	Ladue	US
+3346823	Lalmohan Upazila	BD
+672511	Лангенлойс	AT	Langenlois
+2438347	Лейтчфилд	US	Leitchfield
+221840	Лютенбург	DE	Lütjenburg
+79851	Луверн	US	Luverne	Алабама
+349503	Лакатамия	CY	Lakatamia
+1017976	Лукавац	BA	Lukavac
+2889963	Lehavot Haviva
+345339	Леба	PL	Łeba
+2238814	Lenoir City	US
+2090598	Лерик	AZ	Lerik
+1987894	Лас-Анимас	US	Las Animas
+1018859	Лиса-над-Лабем	CZ	Lysá nad Labem
+570112	Линькоу	TW	Linkou District
+999094	Латпхрао	TH	Lat Phrao
+475585	Лука	MT	Luqa
+591788	Лановцы	UA	Lanivtsi
+1816735	Линкольн	US	Lincoln	Род-Айленд
+843025	Лайошмиже	HU	Lajosmizse
+982854	Leon Valley	US
+1913327	Лосице	PL	Łosice
+3713	Ла-Калера	CL	La Calera
+195397	La Castellana	PH
+2025535	Lincolnwood	US
+1018133	Лимингтон	GB	Lymington
+1963431	Люблино	RU	Lyublino District
+517396	Lochearn	US
+315190	Libungan	PH
+854965	Ленти	HU	Lenti
+16908	Лос-Вилос	CL	Los Vilos
+803199	Lobo	PH
+1911184	Ле-Сентер	US	Le Center
+1961857	Лексингтон	US	Lexington	Теннесси
+1021080	Липник-над-Бечвоу	CZ	Lipník nad Bečvou
+17377	Лу	IT	Lu
+49320	Lal-lo	PH
+208792	Lagonoy	PH
+740660	Ламерд	IR	Lamerd
+79589	Ливингстон	US	Livingston	Алабама
+2070717	Лик	GB	Leek
+1002124	Ланарк	GB	Lanark
+699781	Лаутерах	AT	Lauterach
+871536	Лилиенфельд	AT	Lilienfeld
+2721225	Locust Grove	US
+713367	Luzhu District	TW
+574356	Ламшпринге	DE	Lamspringe
+1850556	Лутраки	GR	Loutraki
+69714	Le Grand-Saconnex	CH
+1018231	Лордсберг	US	Lordsburg
+1023561	Ле-От-Ривьер	FR	Les Hautes-Rivières
+59308	Laurel	PH
+1004411	Ла-Кресент	US	La Crescent
+156071	Luuk	PH
+3130627	Лития-Спрингс	US	Lithia Springs
+2323830	Lovejoy	US
+2336904	Линденхерст	US	Lindenhurst
+1184736	Льюистаун	US	Lewistown	Пенсильвания
+756598	Липова	RO	Lipova
+405224	Лун	PH	Loon
+995369	Ломма	SE	Lomma
+357226	Libona	PH
+635901	Лихен	DE	Lychen
+1025813	Левенуэрт	US	Leavenworth	штат Вашингтон
+2805787	Линтон	US	Linton
+14463	Ла-Лигуа	CL	La Ligua
+396595	Липик	HR	Lipik
+991413	Линарес	MX	Linares
+1000033	Ланшкроун	CZ	Lanškroun
+1377361	Ливонде	MW	Liwonde
+701693	Луган	TW	Lukang Township
+524395	Лангквайд	DE	Langquaid
+430009	Linwood	US
+748348	Lisbon	US		Северная Дакота
+1822220	Льюисвилл	US	Lewisville	Северная Каролина
+981523	Los Fresnos	US
+2150323	Lochbuie	US
+149111	Любско	PL	Lubsko
+1798895	La Libertad	EC
+1789805	Литгоу	AU	Lithgow
+1966409	Lake Los Angeles	US
+802107	Lantawan	PH
+1817441	Лос-Гуайос	VE	Los Guayos
+652027	Ловлок	US	Lovelock
+79209	Lineville	US
+1376144	Laurel	US
+713346	Лунтань	TW	Longtan
+55556	Laur	PH
+1828275	Лум	CM	Loum
+55559	Lupao	PH
+966350	Лекльяа	MA	Lqliâa
+981800	Lake Dallas	US
+1822215	Lucedale	US
+1878794	Lynbrook	US
+980163	Lucas	US
+979424	Lake Arrowhead	US
+2498602	Lakeland Village	US
+287590	Лонсестон	GB	Launceston
+1759360	La Oroya	PE
+993809	Лонгбоут-Ки	US	Longboat Key
+753918	Langley Park	US
+69824	Lumban	PH
+2569138	Leyland	GB
+132184	Labangan	PH
+55558	Llanera	PH
+132535	Labason	PH
+611086	Леско	PL	Lesko
+2367455	Лианозово	RU	Lianozovo District
+2429021	Локхарт	US	Lockhart	Флорида
+2462645	Лейтон-Баззард	GB	Leighton Buzzard
+2677927	Либертад	AR	Libertad	провинция Буэнос-Айрес
+1165125	Les Touches	FR
+650951	Лео	BF	Léo
+627120	Loreto	PH		Карага
+1020758	Лорето	MX	Loreto
+6537297	Луишем	GB	Lewisham
+6540133	Liaobu Town	CN
+30419	Lagawe	PH
+1019575	Юсдаль	SE	Ljusdal
+708103	Линъя	TW	Lingya District
+521265	Ленцкирх	DE	Lenzkirch
+273895	Lumba-Bayabao	PH
+274937	Leganes	PH
+3313468	Ladera Ranch	US
+2380601	Ланчхутский муниципалитет	GE	Lanchkhuti Municipality
+194983	La Libertad	PH		Восточный Негрос
+597346	Лиелварде	LV	Lielvārde
+49321	Lasam	PH
+132553	Liloy	PH
+982431	Линден	US	Linden	Техас
+155598	Lingig	PH
+1911261	Леон	US	Leon
+46869	Ленгенфельд	DE	Lengenfeld
+951779	Линфилд	US	Lynnfield
+41965	Laoac	PH
+888694	Лордеган	IR	Lordegan
+2022508	Ла-Уньон	CO	La Unión
+25247514	Lekki	NG
+626786	Libacao	PH
+2707626	Лас-Эрас	AR	Las Heras	Мендоса
+956607	Ляховичи	BY	Liachavičy
+1135068	La Longueville	FR
+2671195	Lindenhurst	US
+2421989	Лейкленд-Хайлендс	US	Lakeland Highlands
+2112883	LaFollette	US
+195755	Laguindingan	PH
+994999	Лодердейл-бай-те-Си	US	Lauderdale-by-the-Sea
+550424	Леминстер	GB	Leominster
+756566	Lake Shore	US		Мэриленд
+3241048	Limete	CD
+142092	La Prairie	CA
+41942	Labrador	PH
+3346656	Lama Upazila	BD
+174987	Las Navas	PH
+219382	Львувек-Шлёнски	PL	Lwówek Śląski
+3840692	Луненберг	US	Lunenburg
+524732	Линдхерст	US	Lyndhurst	Нью-Джерси
+8787204	Латехар	IN	Latehar
+2367516	Лосиноостровский район	RU	Losinoostrovsky District
+663035	Линкольн	US	Lincoln	Массачусетс
+575524	Лейкон	US	Lacon
+2384470	Лисбон	US	Lisbon
+933480	Лугачовице	CZ	Luhačovice
+956966	Лагодехи	GE	Lagodekhi
+657052	Лисаковск	KZ	Lisakov
+326949	Лепоглава	HR	Lepoglava
+141769	Ла-Тюк	CA	La Tuque
+1226641	La Grigonnais	FR
+801777	Luna	PH		Кордильерский административный регион
+156055	Lugus	PH
+631720	Ла-Ферия	US	La Feria
+155221	Languyan	PH
+126051	Ledyard	US
+1906235	Ломянки	PL	Łomianki
+6484563	Ландхи	PK	Landhi Town
+6667942	Lohagara Upazila	BD		Нарайл
+2453090	Leesville	US
+2584592	Ladera Heights	US
+256477	Ларчмонт	US	Larchmont
+1017098	Лоспалос	TL	Lospalos
+2378015	Ленгер	KZ	Lenger
+155590	Lianga	PH
+575644	Лос-Гвахарес		Los Guájares
+1025958	Лаем-Чабанг	TH	Laem Chabang
+79428	Lipscomb	US
+141754	Л'Ассомпсьон	CA	L'Assomption
+79351	Лейк-Вилидж	US	Lake Village
+543975	Лоуэлл	US	Lowell	Индиана
+2004602	Лейквуд-Парк	US	Lakewood Park
+375497	Лихула	EE	Lihula
+208835	Lupi	PH
+576115	Льюистаун	US	Lewistown	Иллинойс
+1368969	Лейтонстоун	GB	Leytonstone
+373971	Логтон	GB	Loughton
+492479	Laua-an	PH
+1010158	Летоград	CZ	Letohrad
+652866	Lago Vista	US
+963897	Lemay	US
+491811	Лабер	DE	Laaber
+627529	Las Nieves	PH
+594154	Laughlin	US
+602574	Люсечиль	SE	Lysekil
+1626288	Лонг-Итон	GB	Long Eaton
+1374806	Lincolnia	US
+79247	Линден	US	Linden	Алабама
+1962023	Лос-Рейес-Акакильпан	MX	Los Reyes Acaquilpan
+541590	Ли-он-Си	GB	Leigh-on-Sea
+652710	Летовице	CZ	Letovice
+30421	Lamut	PH
+384598	Luling	US		Луизиана
+2561304	Ла-Эсперанса	HN	La Esperanza
+1932507	Loudon	US		Теннесси
+943862	Lexington	US
+537044	Людсвигсфорштадт-Изарфорштадт	DE	Ludwigsvorstadt-Isarvorstadt
+2837374	Лейк-Сити	US	Lake City	Южная Каролина
+675616	Лангенцерсдорф	AT	Langenzersdorf
+1165210	La Chevallerais	FR
+706261	Лодун	TW	Luodong Township
+1016169	Ларгс	GB	Largs
+634572	La Riviera	US
+768086	Ламбаеке	PE	Lambayeque
+600706	Libertador General San Martín	AR
+55557	Licab	PH
+195740	Lagonglong	PH
+1702713	Лерган	GB	Lurgan
+132540	Leon B. Postigo	PH
+1616233	Лейдсендам	NL	Leidschendam
+2663236	Лоралай	PK	Loralai
+2019908	Лискерд	GB	Liskeard
+4267514	Лохаджанг	BD	Lohajang Upazila
+627107	La Paz	PH		Карага
+14480	Лас-Кабрас	CL	Las Cabras
+973047	Luling	US		Техас
+2291889	Lafayette	US		Теннесси
+941140	Лагодехский муниципалитет	GE	Lagodekhi Municipality
+2199004	Леова	MD	Leova
+173665	Liloan	PH		Южный Лейте
+81644	Live Oak	US		Калифорния
+2440276	Ла-Пас	AR	La Paz
+274961	Lemery	PH		Западные Висайи
+425638	Лорел	US	Laurel	Флорида
+1000069	Ловосице	CZ	Lovosice
+1099959	Лола	GN	Lola
+111506	Linapacan	PH
+174332	Lazi	PH
+731584	Логан	US	Logan	Айова
+991998	Либёнж	PL	Libiąż
+997833	Ла-Пас	UY	La Paz
+1002817	Ллангефни	GB	Llangefni
+1503763	Lakeland North	US
+2211304	Лейк-Батлер	US	Lake Butler
+2752423	Логатец	SI	Logatec
+2044762	Ленинский район	BY	Lyeninski District
+14457	Ла-Крус	CL	La Cruz
+982648	Lacy Lakeview	US
+196173	Lopez Jaena	PH
+650694	Lexington Park	US
+1002115	Лимавади	GB	Limavady
+175008	Lavezares	PH
+3229301	Лемба	CD	Lemba
+2671290	Lincolnshire	US
+195780	Lugait	PH
+3916792	Las Cumbres	PA
+132215	Lapuyan	PH
+3267776	Lusambo	CD
+16901	Лонгави	CL	Longaví
+1332668	Лишу	CN	Lishu District
+405585	Луковит	BG	Lukovit
+1347092	Леканто	US	Lecanto
+1989579	Lake Villa	US
+997614	Лупане	ZW	Lupane District
+6465359	Ла-Таблада	AR	La Tablada
+2433090	Литлтон	US	Littleton	Массачусетс
+8199	Либштадт	DE	Liebstadt
+3723035	Los Polvorines	AR
+2427213	Ланкастер	US	Lancaster	Массачусетс
+2530296	Ломас-де-Мирадор	AR	Lomas del Mirador
+948594	Lindale	US
+753659	Largo	US
+2076362	Ленокс	US	Lenox
+314070	Llorente	PH
+693381	Ла-Кьяка	AR	La Quiaca
+776118	Литохоро	GR	Litochoro
+107476	Лубанг	PH	Lubang
+962282	Линн	US	Linn	Миссури
+3847143	Лас-Чоапас	MX	Las Choapas
+840968	Ловендегем	BE	Lovendegem
+981635	La Homa	US
+2136587	Ладсон	US	Ladson
+753673	Линтикам	US	Linthicum
+502632	Лемвиг	DK	Lemvig
+2234325	Ла-Пальма	CU	La Palma
+115788	Langford	CA
+987797	Лейкслип	IE	Leixlip
+5969560	Lake Stickney	US
+1968733	Лестер	US	Leicester
+314345	Libjo	PH
+274230	Linamon	PH
+405171	Loay	PH
+2366787	Левобережный	RU	Levoberezhny District
+1800874	Lake Bluff	US
+142250	Лашют	CA	Lachute
+600928	Lynwood	US
+665868	Louvain-la-Neuve	BE
+1211214	Лампхун	TH	Lamphun
+6485661	Langadu Upazila	BD
+1022729	Лейрвик	NO	Leirvik
+1554129	Лаут	GB	Louth
+29020	Lagangilang	PH
+276119	Литени	RO	Liteni
+756345	Lake Arbor	US
+3458288	Los Osos	US
+426353	Лассан	DE	Lassan
+132200	Lakewood	PH
+2566566	Лимингтон	CA	Leamington
+16902	Лонкимай	CL	Lonquimay
+670019	Ленцинг	AT	Lenzing an der Ager
+2279679	Ладик	TR	Ladik
+162982	Леобендорф	AT	Leobendorf
+16909	Лос-Аламос	CL	Los Álamos
+1185021	Льюисберг	US	Lewisburg	Пенсильвания
+2339121	Long Grove	US
+598784	Лей	TH	Loei
+912204	Лехлиу-Гарэ	RO	Lehliu Gară
+405610	Левски	BG	Levski
+1374974	Lake Barcroft	US
+1084758	Lake Mohawk	US
+985068	Льюистон	US	Lewiston	Нью-Йорк
+2012479	Lecong Town	CN
+492516	Libertad	PH		Западные Висайи
+1087494	Little Falls	US
+1025286	Лалитпур	IN	Lalitpur
+714606	Лазаревац	RS	Lazarevac
+273928	Lumbayanague	PH
+16900	Лонкоче	CL	Loncoche
+569700	Лунцзин	TW	Longjing District
+273915	Lumbatan	PH
+911517	Létavértes	HU
+1024885	Лландриндод-Уэлс	GB	Llandrindod Wells
+345316	Лазы	PL	Łazy
+174317	Larena	PH
+1816741	Лели-Ресорт	US	Lely Resort
+1020039	Лучегорск	RU	Luchegorsk
+2059063	Ломоносовский район	RU	Lomonosovsky District
+1376974	Lakeside	US		Виргиния
+23188658	Лакота	CI	Lakota
+213144	La Paz	PH		Восточные Висайи
+1570186	Лейк-Милс	US	Lake Mills
+3708766	Lysander	US
+961154	Lake Monticello	US
+995889	Лёндек-Здруй	PL	Lądek-Zdrój
+4258377	Ленинский район	RU	Leninsky City District	Новосибирская область
+2620952	Larkfield-Wikiup	US
+1831094	Ле Воклен	FR	Le Vauclin
+2269545	Лапово	RS	Lapovo
+2429065	Лейк-Лорейн	US	Lake Lorraine
+626746	Lezo	PH
+173655	Libagon	PH
+3301334	Little Chute	US
+1626213	Литлтон	US	Littleton	Нью-Гэмпшир
+2671213	Лихтенбург	ZA	Lichtenburg
+1929162	Lansing	US		Нью-Йорк
+259258	Леопольдсдорф	AT	Leopoldsdorf
+28124	La Paz	PH		Кордильерский административный регион
+2536837	Lakeville	US
+3308783	Lāʻie	US
+1893056	Lyons Township	US
+405141	Лила	PH	Lila
+985961	Loga	NE
+195767	Libertad	PH		Северный Минданао
+174607	Looc	PH
+3459304	Lake Ronkonkoma	US
+1530699	Lekhnath	NP
+2377936	Локмур-Уотеруэй-Эстейтс	US	Lochmoor Waterway Estates
+6509379	Lealman	US
+665330	Ледбери	GB	Ledbury
+2115226	Лития	SI	Litija
+49375	Luna	PH		Долина Кагаян
+649510	Лонгчампс	AR	Longchamps
+6487717	Lanzhou New Area	CN
+173678	Limasawa	PH
+373626	Ladysmith	CA
+1025872	Лиозно	BY	Liozna
+3134346	Ла-Грита	VE	La Grita
+3008146	Lake San Marcos	US
+1088716	Лёринци	HU	Lőrinci
+1799019	Ла-Пьедад	MX	La Piedad de Cabadas
+519788	Ленинградская	RU	Leningradskaya
+6558845	Lishui Town	CN
+2750829	Leyton	GB
+2157385	Little River	US
+141590	L'Ile-Perrot	CA
+155582	Lanuza	PH
+16906	Лос-Муэрмос	CL	Los Muermos
+509098	Либох	AT	Lieboch
+2578608	Лакки-Марват	PK	Lakki Marwat
+260171	Lundazi	ZM
+2003486	Либень	CZ	Libeň
+141403	Lavaltrie	CA
+175031	Lope de Vega	PH
+1810766	Лезерхед	GB	Leatherhead
+4258382	Ленинский район	RU	Leninsky District	Саратовская область
+3708595	Le Ray	US
+142020	Лак-Мегантик	CA	Lac-Mégantic
+1018016	Любушки	BA	Ljubuški
+2427080	Ли	US	Lee
+314046	Lawaan	PH
+1005403	Любавка	PL	Lubawka
+708234	Линъюань	TW	Linyuan District
+2330789	Ллантрисант	GB	Llantrisant
+264172	Левин-Бжеский	PL	Lewin Brzeski
+1086199	Laurence Harbor	US
+1271807	Laguna	US
+737929	Loudon	US		Нью-Гэмпшир
+2192165	Lemoore Station	US
+2632774	Лаледжин	IR	Lalejin
+82354	Лебединовка	KG	Lebedinovka
+406869	Лясковец	BG	Lyaskovets
+405367	Любимец	BG	Lyubimets
+1508433	Lake Morton-Berrydale	US
+1809413	Лугман	US	Loughman
+1870561	Лос-Паласьос	CU	Los Palacios
+2431181	Летичев	UA	Letychiv
+1024896	Лу	GB	Looe
+2320197	Lacombe	US
+2505825	Lakemoor	US
+2317128	Lyman	US
+6559008	Lisle Township	US
+767147	Лабрадор-Сити	CA	Labrador City
+314356	Loreto	PH		Карага
+180085	Лейкс	US	Lakes
+3227602	Liverpool	AU
+2155868	Las Flores	US
+1084100	Линкрофт	US	Lincroft
+3953362	Ленинский район	RU	Leninski district	Свердловская область
+2671684	Лиман	AZ	Liman
+4559392	Longjiang Town	CN		Гуандун
+57911	Лаутер	DE	Lauter
+2114221	Lincoln Village	US
+4252909	Лазаревский внутригородской район	RU	Lazarevsky City District
+276336	Ливада	RO	Livada
+1933179	Los Ranchos de Albuquerque	US
+585002	Лали	IR	Lali
+2027140	Локбатан	AZ	Lokbatan
+1782665	Ломмедален	NO	Lommedalen
+707897	Лучжу	TW	Luzhu District
+4258376	Ленинский район	RU	Leninsky City District	Нижегородская область
+2566415	Левасан	IR	Lavasan
+1442569	Лейк-Гров	US	Lake Grove
+1754190	Lowshan	IR
+3695697	Lalamusa	PK
+998181	Лимм	GB	Lymm
+1962619	Лас-Маргаритас	MX	Las Margaritas
+16036965	Lipjan Municipality
+2640240	Леваканд	TJ	Levakant
+679586	Лере	TD	Léré
+2879328	Лоуэр-Мерион	US	Lower Merion Township
+144091	Леммер	NL	Lemmer
+1005464	Лидзбарк	PL	Lidzbark
+2630625	Ликак	IR	Likak
+6704302	Лунга-Лунга	KE	Lunga Lunga
+2570615	Lucas Valley-Marinwood	US
+35858	Lubuagan	PH
+909325	Ла-Манга	ES	La Manga
+10877056	Lin'an Town	CN
+427693	LaGrange	US
+6474281	Lajeado District	BR
+4258369	Ленинский район	RU	Leninsky City District, Kirov	Кировская область
+2342620	Липско	PL	Lipsko
+2304567	Litchfield	US
+1982686	Lugoff	US
+2029247	Lake Wildwood	US
+684984	Лихтенворде	NL	Lichtenvoorde
+142113	Ла Мальбе	CA	La Malbaie
+5045	Лахас	CU	Lajas
+3622137	Luancheng	CN
+537124	Lake Barrington	US
+2490294	Lonneker	NL
+2749346	Lake Wylie	US
+1508272	Lake Shore	US		штат Вашингтон
+3745117	Лиллехаммер	NO	Lillehammer
+2347528	Ллантвит-Мэйджр	GB	Llantwit Major
+3241566	Lingwala	CD
+1817770	Ленинградский район	RU	Leningradsky Administrative District
+2709543	Latimer	US
+6537998	Leyden Township	US
+345389	Лохув	PL	Łochów
+1012013	Лоссимут	GB	Lossiemouth
+1303768	Lomnice nad Popelkou	CZ
+888376	Ленде	IR	Landeh
+4258390	Ленинский район	RU	Leninsky District	Челябинская область
+1182346	Linglestown	US
+994533	Лусдуинен	NL	Loosduinen
+142218	L'Ancienne-Lorette	CA
+1244613	Лландаф	GB	Llandaff
+6504659	Lawrence Township	US		Нью-Джерси
+2374909	Локоть	RU	Lokot	Брянская область
+981557	Lakehills	US
+2024816	Lake Norman of Catawba	US
+6541521	Либерти	US	Liberty	Нью-Йорк
+10871520	Liangying Town	CN
+174962	Lapinig	PH
+2718041	Landvetter	SE
+720023	Лаагри	EE	Laagri
+960561	Lockwood	US
+2520086	Лабулайе	AR	Laboulaye
+2446284	Лебанон	US	Lebanon	Коннектикут
+2703146	Lake Montezuma	US
+1632220	Лусеа	JM	Lucea
+2026812	Long View	US
+1801144	Lakeshore	CA
+123741	Лаймхаус	GB	Limehouse
+2690763	Landen	US
+1743833	Лаком	CA	Lacombe
+5286603	Lalbagh Thana	BD
+1326264	Лаутер-Бернсбах	DE	Lauter-Bernsbach
+107465	Лоок	PH	Looc
+23984578	Las Palmas de Gran Canaria	ES
+2539377	Larose	US
+2333774	Латтеруорт	GB	Lutterworth
+1074483	Lacey Township	US
+5861888	Le Roy	US
+1012019	Ларкхол	GB	Larkhall
+1810829	Lebanon	US		Мэн
+4258334	Ленинский административный округ	RU	Leninsky Administrative Okrug
+31508452	Ligawasan	PH
+29048	Луба	PH	Luba
+5972693	Lemon Hill	US
+3068247	Lewisboro	US
+6504658	Lawrence Township	US		Индиана
+7999541	Lower Paxton Township	US
+2012391	Ла-Крус-де-Элота	MX	La Cruz
+3113061	Леандро-Н.Алем	AR	Leandro N. Alem
+4258368	Ленинский район	RU	Leninský district	Удмуртия
+1014661	Лулес	AR	Lules
+540012	Лидни	GB	Lydney
+946959	Ликиса	TL	Liquiçá
+565175	Луция	SI	Lucija
+1997485	Литлпорт	GB	Littleport
+455163	Ламин	GM	Lamin, Western Division, Gambia
+592609	Лечерия	VE	Lechería
+142162	Lorraine	CA
+4258355	Ленинский район	RU	Leninsky City District	Алтайский край
+14414218	Laolong Town	CN
+4258393	Ленинский район	RU	Leninsky Rayon, Cheboksary	Чувашия
+3461701	Lake Carmel	US
+4258371	Ленинский район	RU	Leninsky District	Дагестан
+3721987	Llavallol	AR
+32362078	Ленинский район	RU	Leninsky District	Оренбургская область
+6709776	Лайонс	US	Lyons
+2712890	Лас-Таблас	PA	Las Tablas
+3471112	Лазаревац	RS	Lazarevac City Municipality	Белград
+6465543	La Troncal	EC
+141410	Louiseville	CA
+2625119	Лоухи	RU	Loukhi
+20244479	Ла-Барка	MX	La Barca
+365146	Ла-Калера	AR	La Calera
+2607484	Лельчицы	BY	Lyelchytsy
+1866731	Любашёвка	UA	Liubashivka
+4256736	Левобережный район	RU	Levoberezhny District
+48294	Ла-Фальда	AR	La Falda
+273906	Lumbaca-Unayan	PH
+656234	Лиллерёд	DK	Lillerød
+14478	Ланко	CL	Lanco
+2350184	Lepakshi	IN
+4258352	Ленинский район	RU	Leninsky District	Астраханская область
+1020014	Лансинг	GB	Lancing
+769578	Линстед	JM	Linstead
+29029	Lagayan	PH
+2735073	Lakes of the Four Seasons	US
+3217703	Laoudi-Ba	CI
+6462342	La Esperanza	PE
+26958	Лайла	SA	Layla
+1073839	Lower Township	US
+992162	Los Reyes de Salgado	MX
+3472572	Lake Mohegan	US
+754456	Lutherville-Timonium	US
+1800656	Лагич	AZ	Lahıc
+3217563	Лэнхем	US	Lanham
+1753374	Левендвиль	IR	Lavandevil
+4258366	Leninskij District	RU
+10318414	Limão District	BR
+4258341	Ленинский округ	RU	Leninsky Okrug	Иркутская область
+2919888	Ллойд	US	Lloyd
+755882	Lanham-Seabrook	US
+1796281	Линдоме	SE	Lindome
+6488033	Laouamra	MA
+6039167	Leesylvania	US
+132532	La Libertad	PH		Полуостров Замбоанга
+16670751	Ленинский район	RU	Leninsky City District, Vladivostok	Приморский край
+2204862	Лас-Эрас	AR	Las Heras	Санта-Крус
+1614939	Leidschenveen-Ypenburg	NL
+974669	Lantana	US
+130616458	Lira City	UG
+1073845	Little Egg Harbor Township	US
+1639689	Лид	GB	Lydd
+1629398	Lukulu	ZM
+1753994	Lasht-e Nesha	IR
+117746	Lower Makefield Township	US
+2195020	Lambertville	US
+604520	Livonia	US
+1185361	Lower Allen	US
+3708367	Lenox	US
+4892	Лесогорский	RU	Lesogorsky
+141933	Ла-Сар	CA	La Sarre
+14344373	Lugang Town	CN
+1826775	Линёво	RU	Linyovo, Novosibirsk Oblast	Новосибирская область
+1609815	Longton	GB
+888783	Латифи	IR	Latifi
+14451492	Longjiang Town	CN		Гуандун
+3348987	Lakshmichhari Upazila	BD
+925425	Liberty Township	US		Огайо
+2643058	Лангадас	GR	Lagkadas
+3477068	Lakeview	US
+599866	Лев Толстой	RU	Lev Tolstoy
+4258386	Ленинский район	RU	Leninsky District	Ульяновская область
+14281723	Ляньчэн	CN	Liancheng Town
+30891259	Ленинский район	RU	Leninsky District
+2494413	Лоев	BY	Loyew
+1821910	Левин	NZ	Levin
+10878398	Leping Town	CN
+6665778	Lockport Township	US
+4258370	Ленинский район	RU	Leninsky raion, Krasnoyarsk	Красноярский край
+2599219	Lake Murray of Richland	US
+28794595	Lincheng	CN
+23046290	Ленинский район	RU	Leninsky District	Ставропольский край
+3477005	Lawrence	US		Нью-Йорк
+3233968	Лингере	SN	Linguère
+4258356	Ленинский район	RU	Leninsky District	Владимирская область
+4258378	Ленинский район	RU	Leninskyi Raion	Ростовская область
+4258358	Ленинский район	RU	Leninsky District	Воронежская область
+946150	Либертад	UY	Libertad
+1190605	Ленокс-Хилл	US	Lenox Hill
+1015437	Лалапаша	TR	Lalapaşa
+4258387	Ленинский район	RU	Leninsky District	Башкортостан
+1187162	Lionville	US
+956225	Локомотивный	RU	Lokomotivny
+81223838	L'Épiphanie	CA
+1388877	Lyndon	US		Вермонт
+2617195	Лапуи	IR	Lapui
+3475397	Lansdowne	US		Виргиния
+27769377	Lerma de Villada	MX
+2636159	Личк	AM	Lichk
+6553951	Lingshan	CN
+3458247	Lucerne Valley	US
+6693580	Lower Macungie Township	US
+142246	Lac-Brome	CA
+14344493	Longtian Town	CN
+44072	Лешуконское	RU	Leshukonskoye
+129369	La Democracia	GT
+2523409	La Maná	EC
+14344729	Lianxia Town	CN
+3835082	Литтлборо	GB	Littleborough
+1810605	Laurel Bay	US
+6476833	Lake Mathews	US
+11105906	Lintou	CN
+14379622	Liangdong Town	CN
+2329916	Лейк-Уэрт-Корридор	US	Lake Worth Corridor
+756500	Lansdowne-Baltimore Highlands	US
+5969581	Lake of the Woods	US
+1614099	Laak	NL
+996772	Лальск	RU	Lalsk
+2519667	Leiston	GB
+14418173	Lianzhou Town	CN
+6472108	Laghnadra	MA
+2279903	Лейхгардт	AU	Leichhardt
+10877082	Linshui	CN
+6540107	Lianzhou	CN		Хэбэй
+3429727	Lapa District	BR
+31917806	Logroño	ES
+26703	Лами	FJ	Lami
+754708	Linganore-Bartonsville	US
+3886494	Lansdowne	US		Мэриленд
+18803101	Licenciado Benito Juárez	MX
+1896737	Liberty Township	US		Огайо
+11180840	Longxian	CN
+9041241	Lee Township	US
+6542225	Libertyville Township	US
+1013691	Ласкано	UY	Lascano
+713798	Люцзяо	TW	Lioujiao Township
+3043002	Лидкомб	AU	Lidcombe
+6524431	Leola	US
+2284798	Ларвик	NO	Larvik
+4258383	Ленинский район	RU	Leninsky District	Смоленская область
+708734	Люин	TW	Liouying District
+708080	Lieyu Township	TW
+1817784	Ленинкент	RU	Leninkent
+48941175	Leninsky City District	RU
+3924191	Ленинский район	RU	Leninsky City District	Пермский край
+6673703	Longdu	CN
+32362114	Ленинский район	RU	Leninsky District	Оренбургская область
+2736142	Ljungsbro	SE
+1612874	Laindon	GB
+2464174	Лентехский муниципалитет	GE	Lentekhi Municipality
+279489	Либертад	AR	Libertad Department	Чако
+4253423	Лалмонирхат	BD	Lalmonirhat
+893173	Ла-Палома	UY	La Paloma
+24236454	Lafey	KE
+2991558	Лампасос-де-Наранхо	MX	Lampazos de Naranjo
+5971776	Laurel Hill	US
+17068750	Ленинский округ	RU	Leninsky District	Мурманская область
+6647845	Litherland	GB
+23995893	León	ES
+2532150	Ликоврисис	GR	Lykovrysi
+534542	Loudoun Valley Estates	US
+6478126	Lake Township	US		Огайо
+10895569	Lengkeng Town	CN
+1186226	Линкольн	NZ	Lincoln
+1169828	Lalla Mimouna	MA
+1295219	Lashibi	GH
+10877170	Linmingguan Town	CN
+6705768	Лютервилл	US	Lutherville
+3237716	Либенж	CD	Libenge
+712911	Лугу	TW	Lugu Township
+11181284	Longcun, Wuhua County	CN
+56884279	Линеттхольм	DK	Lynetteholmen
+1389537	Ларберт	GB	Larbert
+614871	Labuništa	MK
+49977782	Лас-Росас	MX	Las Rosas
+9041313	Liberty Township	US		Миссури
+1510245	Lea Hill	US
+11181893	Longjing Town	CN		Гуандун
+3218244	Лас Техериас	VE	Las Tejerías
+6478319	Lake Villa Township	US
+1894278	Lower Southampton Township	US
+28667608	Leninsky District	RU
+17072520	Las Guacamayas	MX
+17406615	Linganore	US
+2628283	Лотошино	RU	Lotoshino
+1826001	Linden-Limmer	DE
+2400875	Loftus	GB
+6488479	Laqsir	MA
+6487019	Lanhe Town	CN		Гуандун
+4258380	Ленинский район	RU	Leninsky City District	Самарская область
+2652121	Лиманское	UA	Lymanske
+6482766	Lamzoudia	MA
+1995031	Лос-Орнос	AR	Los Hornos
+3406126	Ллатвит-Фардр	GB	Llantwit Fardre
+6488514	Lara	AU
+11172997	Lubei Town	CN
+710242	Луньбэй	TW	Lunbei Township
+3366058	Лондон-Колни	GB	London Colney
+1010527	Лонгридж	GB	Longridge
+6492291	Las Lomitas	AR
+20148875	Лас-Пинтас	MX	Las Pintas
+2314410	Lake Fenton	US
+11109777	Liulin Town, Liulin	CN
+13694174	Liantang	CN
+5397603	Лоуэр-Провиденс	US	Lower Providence Township
+4344568	Лимановка	UA	Lymanivka
+3497283	Летняны	CZ	Letňany
+14453519	Lihu Town	CN
+3260207	Loudaya	MA
+486577	Леннеп	DE	Lennep
+11181860	Longmen Town, Leizhou	CN
+374100	Лиман	RU	Liman
+6479434	Lakewood Ranch	US
+6694003	Lowes Island	US
+3216519	Лейлстон	GB	Laleston
+708248	Лиган	TW	Ligang Township
+2473421	Литин	UA	Lityn
+4268087	Луговой	KZ	Lugovoi
+1072761	Lumberton	US		Нью-Джерси
+917366	Любинский	RU	Lyubinsky
+708723	Люцзя	TW	Lioujia District
+956807	Литон	AU	Leeton
+3214270	Laaounate	MA
+2332804	Lakes by the Bay	US
+3277213	Ладожская	RU	Ladozhskaya
+672948	Leven	GB
+13858221	Liwu Town	CN
+11146189	Luomen Town	CN
+755886	Londontowne	US
+12226949	Lab‘ūs	YE
+518660	Лас-Росас	AR	Las Rosas
+11181004	Longping Town	CN		Гуйчжоу
+4269906	Луховка	RU	Lukhovka
+93485	Лусдрихт	NL	Loosdrecht
+1879003	Лысянка	UA	Lysianka
+13025389	Lat Luang	TH
+708227	Люцю	TW	Liouciou Township
+14449180	Linpan Town	CN
+3217554	Languibonou	CI
+3835992	Лохгелли	GB	Lochgelly
+14409479	Liuhuang, Fengshun County	CN
+640989	Лежнево	RU	Lezhnevo
+1826326	Линдсдаль	SE	Lindsdal
+6480291	Лалгола	IN	Lalgola
+20283292	Lomas del Sur	MX
+1888385	Lake Hallie	US
+14430761	Linxi Town	CN		Гуандун
+61284200	Loma Bonita	MX
+1020987	Лейкс-Энтранс	AU	Lakes Entrance
+2625808	Лоиянгалани	KE	Loiyangalani
+6466609	Laatatra	MA
+715873	Луцао	TW	Lucao Township
+6472090	Laghdira	MA
+14874652	Ladner	CA
+11050276	Lingmen Town	CN
+3830184	Ленинское	RU	Leninskoe	Кировская область
+14588102	Laocheng	CN
+712915	Луе	TW	Luye
+4266344	Ломоносовский округ	RU	Lomonosovsky Territorial Okrug
+14262216	Ляньчжу	CN	Lianzhu Town
+13844560	Lingshan Town	CN
+11181442	Лунцюань	CN	Longquan Town
+2048354	Лепосавич		Leposavić Municipality
+31853288	Liantang Town	CN
+14454914	Luoping Town	CN
+2151221	Linslade	GB
+5980300	Los Reyes Acozac	MX
+2639317	Любешов	UA	Liubeshiv
+6502566	Лавентиль	TT	Laventille
+1088100	Leisure Village West-Pine Lake Park	US
+11181037	Longtang	CN		Гуандун
+4254088	Ланчин	UA	Lanchyn
+3626200	La Entrada	HN
+4821	Лебяжье	RU	Lebyazhye	Ленинградская область
+20246292	Лас-Пинтитас	MX	Las Pintitas
+2233977	Ленсдаун	IN	Lansdowne
+13836431	Laiyuan Town	CN
+9018883	La Reja	AR
+14454848	Luojing	CN
+10877159	Linquan Town	CN		Шаньси
+23085466	Lappeenranta central locality	FI
+2665449	Лэнгли	GB	Langley
+4990691	Лонг-Эштон	GB	Long Ashton
+1966011	Любохна	RU	Lyubokhna
+11181069	Longtou	CN
+6549276	Limerick Township	US
+6661593	Лланхаран	GB	Llanharan
+170669	Лерала	BW	Lerala
+926587	Лас-Парехас	AR	Las Parejas
+2614980	Лаверсток и Форд	GB	Laverstock
+10878397	Лэпин	CN	Leping Town, Xiyang
+3270350	Лелума	GN	Lélouma
+14390118	Lubu Town	CN
+14411816	Luogang Town	CN		Гуандун
+10878363	Leshouzhen	CN
+10877214	Linzhang Town	CN
+6709677	Lyon Township	US
+11181702	Longwo Town	CN
+1016895	Лас-Лахас	AR	Las Lajas
+1073957	Long Hill Township	US
+10878325	Leyuan Town	CN		Гуандун
+708098	Лайи	TW	Laiyi Township
+3835533	Liversedge	GB
+10893329	Liuheng Town	CN
+3919901	Лесной	BY	Liasny
+709970	Линьнэй	TW	Linnei Township
+11181207	Лунчуань	CN	Longchuan Town	Юньнань
+1822185	Lewis and Clark Township	US
+11181507	Longhu	CN
+6521427	Lemont Township	US
+6543229	Lichengdao Town	CN
+6674593	Longzhou	CN
+3257600	Lobakuya	CI
+708239	Линьбянь	TW	Linbian Township
+13795485	Longyao Town	CN
+4258392	Ленинский район	RU	Leninsky District, Yaroslavl	Ярославская область
+1862874	Lienden	NL
+4270803	Лысые Горы	RU	Lysye Gory, Saratov Oblast
+16587384	La Concordia	EC
+1643515	Lemay Township	US
+1800166	Lafayette Township	US		Миссури
+6542125	Liberty Township	US		Огайо
+682989	Люзино	PL	Luzino
+14384851	Liangguang Town	CN
+14413967	Lantang Town	CN
+27769368	Ла-Тринитария	MX	La Trinitaria
+6472109	Laghnimyine	MA
+10897363	Liujiaxia	CN
+6647464	Longtang	CN		Хайнань
+11173102	Лушар	CN	Lushar Town
+1840699	Лёддечёпинге	SE	Löddeköpinge
+7996193	Lincoln Township	US		Индиана
+6661267	Лландиби	GB	Llandybie
+3238159	Lido di Ostia Ponente	IT
+5978696	Long Branch	US
+48728963	Lohai Malhar	IN
+6534878	Левангер	NO	Levanger
+3213480	Ла-Вела-де-Коро	VE	La Vela de Coro
+3656124	Любимовка	UA	Liubymivka
+11106033	Linchen Town	CN
+3393007	La Saïdia	ES
+28790202	Lat Sawai	TH
+1018255	Lake Lucerne	US
+3241437	Линдсей	CA	Lindsay
+14194054	Lujiang Town	CN
+14344797	Lianshang Town	CN
+3079106	Лодыговице	PL	Łodygowice
+1014353	Ladyville	BZ
+6482705	Lamrabih	MA
+6548615	Lilydale	AU
+643318	Ludgershall	GB
+24012545	Lorca	ES
+13751445	Liushouying Town	CN
+6271966	Lakemba	AU
+2407825	Лейлан	IR	Leylan
+1885153	Ledgeview	US
+2630835	Лею	VC	Layou
+3258079	Logoualé	CI
+11181430	Longquan Town, Huguan	CN
+13025394	Lam Sam Kaeo	TH
+924648	Lemon Township	US
+3260216	Loudima	CG
+6553955	Lingshou Town	CN
+20394656	Lehri	MA
+20129255	La Orilla	MX
+1851955	Little Ilford	GB
+10893392	Liuzu Town	CN
+3143983	Lekkerkerk	NL
+507283	Липница-Велька	PL	Lipnica Wielka
+4254994	Латная	RU	Latnaya
+6466536	Laagagcha	MA
+3334968	Luokan Town	CN
+589112	Lee	US
+257326	Ла Игера	BO	La Higuera
+1190680	Ла-Канделария	AR	La Candelaria
+4272620	Лямбирь	RU	Lyambir
+4256248	Леваши	RU	Levashi
+5968571	Laaouama	MA
+1805451	Langwarrin	AU
+1020954	Lomas de Solymar	UY
+17649321	La Magdalena Atlicpac	MX
+2338011	Лонг-Саттон	GB	Long Sutton
+20221899	Loreto	MX
+10878293	Leye Town	CN
+6693775	Lower Salford Township	US
+20234833	Los Pilares	MX
+6483271	Lancaster Township	US		Пенсильвания
+712920	Люгуй	TW	Liouguei District
+3267593	Lunghezza	IT
+3830923	Лесной	RU	Lesnoy	Кировская область
+1817435	Lend	AT
+2323070	Lemmon Valley–Golden Valley	US
+4256746	Левокумское	RU	Levokumskoye
+3139869	Lamas	PE
+3259338	Lopou	CI
+10910133	Lulong Town	CN
+11181156	Луншань	CN	Longshan
+11141020	Lilin Town	CN
+3821027	La Palma	SV
+6476191	Lake Holiday	US
+10897662	Liucun	CN		Шаньси
+986066	Leagrave	GB
+2459374	Лозен	BG	Lozen
+1767620	Леонгата	AU	Leongatha
+131412530	La Libertad	PE
+6481811	Lamharza Essahel	MA
+3241616	Linko	GN
+2868593	Литл-Миссенден	GB	Little Missenden
+2543845	Лонгтон	GB	Longton
+3908546	Литейный округ	RU	Liteyny Municipal Okrug
+15243156	Luvungi	CD
+11181158	Longshan Town	CN		Юньнань
+3830924	Лесной Городок	RU	Lesnoy Gorodok
+11120153	Louguan Town	CN
+10878415	Лэчан	CN	Lechang Town
+6653027	Littleover	GB
+10877043	Lincheng Town, Lincheng	CN
+628181	Libonik	AL
+3421873	Lalbandi	NP
+6558608	Lisbon	US		Висконсин
+11181613	Longtan Town	CN
+13858386	Liushi Town	CN
+549002	Lagunillas	VE		Мерида
+3836534	Lombardía	MX
+6693294	Lower Allen Township	US
+6482043	Lamkansa	MA
+3397990	Llanishen	GB
+10898302	Liguo	CN
+2594237	Литтлмор	GB	Littlemore
+4259190	Лепсы	KZ	Lepsi
+1924402	Lissewege	BE
+11178719	Libu Town	CN
+3951482	Лаитури	GE	Laituri
+279568	Лепси	KZ	Lepsy
+14411780	Luofu Town	CN
+3238158	Lido di Ostia Levante	IT
+3219728	Lauzoua	CI
+4160807	Дзержинский	UA	Lyubymivka
+10893489	Liusu	CN
+6472051	Lagfifat	MA
+11113709	Lianghua Town	CN
+3218435	Lataha	CI
+2379047	Leštane	RS
+6556312	Липхук	GB	Liphook
+13702879	Lingqian Town	CN
+9020046	Lagunillas	VE		Сулия
+20293446	La Providencia Siglo XXI	MX
+6526314	Leoni Township	US
+5970510	Las Lagunas	ES
+553125	Lamjaara	MA
+20224581	La Magdalena Tlaltelulco	MX
+2472496	Лагуна-Пайва	AR	Laguna Paiva
+14706769	Latham	US
+14248877	Laodian Town	CN		Юньнань
+3830185	Ленинское	RU	Leninskoye	Еврейская автономная область
+20293708	Ла-Ресолана	MX	La Resolana
+11109763	Liulin Town, Fengxiang	CN
+13811562	Lianzhuang Town	CN
+6504669	Lawrence Township	US		Огайо
+11109528	Liuyuan	CN
+11147763	Liuqu Town	CN
+993309	Latrobe	AU
+3915288	Литл-Чалфонт	GB	Little Chalfont
+12193191	Lmechrek	MA
+11181488	Longgang Town, Qinshui	CN
+14454500	Liantan Town	CN
+14380819	Leigao Town	CN
+11181101	Longjiadian Town	CN
+14185475	Laochang Town	CN		Юньнань
+10897835	Liutiangezhuang Town	CN
+14164593	Lushan Town	CN		Гуйчжоу
+13796147	Lianzi Town	CN
+5971974	Layhill	US
+2030541	Lea Bridge	GB
+2916164	Маленькая Венеция	GB	Little Venice
+11181142	Longshan Town, Fogang	CN
+11180984	Longchang Town	CN		Юньнань
+14342227	Lianzhou	CN		Гуандун
+6501459	Lauria Nandangarh	IN
+14346969	Lubao Town	CN
+11180863	Longxing Town	CN		Шаньси
+6029765	Lancaster City Township	US
+24011939	La Línea de la Concepción	ES
+11181034	Longtang Town, Xuwen	CN
+20270218	Lomas de Río Medio Cuatro	MX
+11764361	Lutyně	CZ
+11095278	Liqingu Town	CN
+11181861	Longmen Town, Hancheng	CN
+6550526	Lincoln Charter Township	US
+10877065	Linping Town	CN
+14330165	Lishi	CN
+11178738	Lishao Town	CN
+11109774	Liulin	CN		Шэньси
+6543560	Licun	CN
+10877495	Ligang Town	CN		Гуандун
+9004530	List	DE
+13735649	Luofu	CN
+1894738	Logan Township	US		Пенсильвания
+930009	Lane Cove	AU
+6512849	Ли	GB	Lee	Луишем
+1409548	Линёво	RU	Linyovo	Волгоградская область
+11180982	Longchang Town	CN		Гуйчжоу
+14585572	Liji Town	CN
+1252935	Lindö	SE
+14329767	Liangkou Town	CN
+3016666	Lopatcong Township	US
+6503746	Lawrence	US		Висконсин
+10897659	Liulizhuang Town	CN
+6686011	Loudonville	US
+636137	Лозовик	RS	Lozovik
+6659942	Lixi	CN
+6693510	Lower Gwynedd Township	US
+1055066	Ломовка	RU	Lomovka
+6480572	Lalor	AU
+10877226	Linxi Town	CN		Хэбэй
+643104	Линвуд	GB	Linwood
+1027964	Luz	VE
+10897946	Liuying Town	CN		Хэбэй
+13871675	Liuzao Town	CN
+13813666	Laoguanzhai Town	CN
+985587	Lee-on-the-Solent	GB
+13993539	Liuchu Town	CN
+2415455	Little Cottonwood Creek Valley	US
+6693640	Lower Moreland Township	US
+10897913	Liuhulan Town	CN
+13942510	Luguan Town	CN
+6466560	Laamria	MA
+13644933	Лангеннек	GB	Llangennech
+11181655	Longwangmiao Town	CN		Хэбэй
+11178697	Lihou Town	CN
+11146096	Luozehe Town	CN
+2007922	Ла-Конкордия	MX	La Concordia
+20137211	La Tijera	MX
+5964910	La Pradera	MX		Керетаро
+24012694	Las Rozas de Madrid	ES
+11180943	Longkou Town, Heshan	CN
+11077560	Lanlongkou Town	CN
+11181321	Longmu Town	CN
+23995225	Lloret de Mar	ES
+14417976	Lianjiangkou	CN
+6647291	Лисвери	GB	Liswerry
+6650377	Литл-Халтон	GB	Little Hulton
+985181	Лаудар	YE	Lawdar
+1159853	Lumina	RO
+11181516	Longwan Town	CN
+20290874	La Huacana	MX
+5648464	La Cañada	MX
+4126640	Восточный район	RU	Leninsky District
+6706382	Luxettipet	IN
+6526896	Leopold	AU
+13924650	Laojunmiao Town	CN
+5438826	Limestone Township	US		Иллинойс
+6478134	Lake Township	US		Огайо
+11181256	Longgui	CN
+13840616	Laohetou Town	CN
+20262455	Libres	MX
+10878428	Lemin Town, Suixi	CN
+3401123	Llandudno Junction	GB
+3270389	Ленинаул	RU	Leninaul
+20394228	Lamrasla	MA
+6466608	Laatamna	MA		Kelaat Sraghna Province
+11113853	Liangjiacun	CN
+3258813	Lolobo	CI
+954368	Лидиэйт	GB	Lydiate
+4312038	Надтеречное	RU	Lakha Nëvre
+3228987	Лир	SS	Leer
+6473471	Lahsasna	MA
+14455369	Lianzhou, Luoding	CN
+5558382	Lake Township	US		Огайо
+14344458	Leiling	CN
+11109954	Liuhu	CN
+13774289	Laodaosi Town	CN
+4259690	Лесной	RU	Lesnoy	Рязанская область
+1011156	Loanhead	GB
+20128947	Lomas de San Agustín	MX
+14259770	Luobu Town	CN
+5484811	Laguna Blanca	AR
+11096769	Liwang	CN
+13645179	Loudi	CN
+13941629	Lüjing Town	CN		Ганьсу
+20245566	La Nueva Esperanza II	MX
+708120	Линьло	TW	Linluo Township
+3830927	Лесогорск	RU	Lesogorsk
+2681239	Лисс	GB	Liss
+6492494	Las Varas	MX
+6693736	Lower Pottsgrove Township	US
+6661651	Лланон	GB	Llannon
+6467609	Labrikiyne	MA
+13878343	Laoyazhuang Town	CN
+11178807	Liminju Town	CN
+20269183	Los Pinos	MX
+6523193	Lenox Township	US
+11181108	Longwei Town	CN
+14389474	Lianmai Town	CN
+4256098	Лебяжье	RU	Lebyazhye, Lebyazhyevsky District, Kurgan Oblast	Курганская область
+10871376	Liangyi Town	CN
+11109940	Liuquan Town, Gu'an	CN
+6350743	Лекони	GA	Lekoni
+14387884	Lianhua Town	CN		Гуандун
+20055496	Lower Earley	GB
+8000453	Little Rock Township	US
+6694262	Loxford	GB
+3835039	Little Lever	GB
+14099556	Liyuan Town	CN		Шаньси
+3830926	Лесной	RU	Lesnoy	Московская область
+2660919	Линдфилд	GB	Lindfield
+13731882	Laomiao Town	CN		Шэньси
+11181784	Longjie Town, Weining	CN
+1939072	Лейк	GB	Lake
+11180927	Longhua, Jing County	CN
+14103157	Luntai Town	CN
+6689625	Loulja	MA
+10893707	Lanshi Town	CN
+16919546	Lázaro Cárdenas	MX
+11181056	Longtoushan Town	CN		Юньнань
+24014345	Los Palacios y Villafranca	ES
+13969098	Liugezhuang Town	CN
+14414755	Longjie Town	CN		Гуандун
+10943839	Лофань	CN	Loufan Town
+20394346	Lamaachate	MA
+6661277	Лланеди	GB	Llanedi
+10877124	Linjiang Town, Zijin	CN
+6460894	LaSalle Township	US
+11109767	Liulin Town, Chenggu	CN
+10878362	Lejiawan	CN
+14194552	Lingquan Town	CN
+3334757	Лысогорская	RU	Lysogorskaya
+11105554	Linfeng Town	CN
+61246387	Lomas de San Sebastián	MX
+11113723	Liangzhao Town	CN
+20413865	Lkheng	MA
+14139962	Lucaogou Town	CN
+13924928	Lianzhen Town	CN
+20286222	Los Ruiseñores	MX
+31811730	Lackland AFB	US
+14343810	Laozhou Town	CN
+20245080	Ла-Уэрта	MX	La Huerta
+13833351	Luozhuang Town	CN
+13937062	Lianfeng Town	CN		Ганьсу
+4265521	Лозоватка	UA	Lozuvatka
+1799331	Laanoussar	MA
+4267267	Лососина	RU	Lososina
+20135352	Лос-Фресерос	MX	Los Freseros
+3791229	Lantic	PH
+6552459	Линдфилд	AU	Lindfield
+9041149	Lake St. Louis Township	US
+16898584	Lugoj	RO
+11181440	Longquan Town, Shenchi	CN
+11181291	Longshu Town	CN
+11181677	Longtian	CN
+20395439	Lounasda	MA
+20141092	Las Amapolas	MX
+10898071	Liuji Town, Fuping	CN
+14413195	Luoxi Town	CN
+11181425	Лунчуань	CN	Longquan Town, Danzhai	Гуйчжоу
+10878336	Lecheng Town	CN
+6402937	Лохур	TJ	Lohur
+14432614	Lianrao Town	CN
+4268302	Лужское городское поселение	RU	Luzhskoye urban settlement
+6540083	Lemjin Town	CN
+11181443	Longquan Town, Xixian	CN
+3836649	Longbenton	GB
+12118822	Lunca Cetățuii	RO
+11114436	Liangji Town	CN
+20139089	La Trinidad	MX
+2900170	La Peñita de Jaltemba	MX
+11181437	Longquan Town	CN
+2361945	Lavington	AU
+11181312	Longlou	CN
+11181920	Longgao Town	CN
+11180929	Lonhhua Town, Longmen	CN
+1834730	Limbricht	NL
+23984397	Lucena	ES
+1879211	Ленггассе-Фельсенау	CH	Länggasse-Felsenau
+10883358	Liangjiadian Town	CN
+4251764	Ла-Хунта	MX	La Junta
+20419206	Lakhoualqa	MA
+6481078	Lambarkiyine	MA
+106725967	Liberty Triangle	US
+3499826	Lyžbice	CZ
+6512776	Leduc County	CA
+13725009	Lujing Town	CN		Шэньси
+11113925	Liangshan Town, Nanzheng	CN
+2067858	Лагуна-Ларга	AR	Laguna Larga
+11048695	Ланьи	CN	Lanyi
+27536146	Labkhati	MA
+10918413	Lutian Town	CN
+11181656	Longwangli Town	CN
+10918298	Lügongbao Town	CN
+954602	Loviguié	CI
+11151843	Laodian Town	CN		Шэньси
+20413069	Laghoualem	MA
+10877075	Linjing Town	CN		Шаньси
+1229951	Л'Эстак	FR	L'Estaque
+10918498	Lindian Town	CN
+6542064	Liberty Township	US		Огайо
+6476155	Lake Hiawatha	US
+11181148	Longshan Town	CN		Ганьсу
+23984607	Lebrija	ES
+10871441	Liangshui	CN
+1648683	Los Ralos	AR
+11180910	Longhua Town, Baixiang	CN
+6481808	Lamhadi	MA
+1131028	La Storta	IT
+6795806	Лабранг	CN	Labrang
+9041223	Lebanon Township	US		Миссури
+10918354	Luzhai Town, Linxi	CN
+4269478	Лунино	RU	Lunino, Penza Oblast
+11181239	Longguang Town	CN		Гуйчжоу
+225041	Ламбертс-Бей	ZA	Lambert's Bay
+12061144	Leumeah	AU
+6672856	Long Lake Township	US
+14000849	Liuzimiao Town	CN
+11096167	Lijiatuan Town	CN
+10878365	Leju Town	CN
+11149219	Langdi Town	CN
+6481809	Lamhara	MA
+10878306	Laoting Town	CN
+10893242	Liufeng Town	CN
+10893646	Lengger Town	CN
+5795966	Ласаро-Карденас	MX	Lázaro Cárdenas	Чиуауа
+13029805	Лошница	BY	Lošnica
+3206993	La Cala del Moral	ES
+14412749	Lian'an Town	CN
+6694467	Loyalsock Township	US
+11181066	Longtou Town, Chenggu	CN
+11095889	Litianmu Town	CN
+14120752	Longhua Town	CN
+11181380	Longhe Town	CN		Хайнань
+10316445	Лас-Варильяс	AR	Las Varillas
+11181729	Longsheng Town, Kaiping	CN
+13757864	Laojun Town	CN
+13721033	Leizhuang Town	CN
+11151854	Laishui Town	CN
+20416906	Loued Lakhdar	MA
+14188849	Luju Town	CN
+14415453	Lankou Town	CN
+13717363	Laozhuangzi Town	CN
+5393050	Лаприда	AR	Laprida
+28409402	Longshui Village	TW
+14187511	Luoshui Town	CN
+55387	Ла-Эсперанса	AR	La Esperanza
+608246	Lower Swatara Township	US
+20244719	Ла-Кучилья	MX	La Cuchilla
+37856074	Ленинский Район	RU	Leninsky District
+10878390	Leping	CN
+2967298	Лензи	GB	Lenzie
+6558683	Liscard	GB
+10897194	Liuchang Town	CN		Юньнань
+14586494	Leiming Town	CN
+13199701	Lebak Gede	ID
+14391869	Liangjing	CN
+11181111	Longju Town	CN
+5487260	Lindenwood Township	US
+11113923	Liangshan Town	CN
+11173095	Luqiao Town, Sanyuan	CN
+2146872	Latchford	GB
+2278387	Las Toscas	AR
+13897066	Lianhua Town	CN		Ганьсу
+20418786	Lahdar	MA
+6668614	Lokapur	IN
+136322904	Los Héroes Chalco	MX
+14029603	Lujiacun	CN
+12494268	Ledeng	ID
+27533450	Laamamra	MA
+14378733	Lingbei Town	CN		Гуандун
+23984625	Lepe	ES
+6479579	Lakhnafif	MA
+11147826	Liuhe Town	CN		Хэбэй
+8272809	Lilyfield	AU
+11181363	Longchi Town, Pucheng	CN
+122391570	Langkiwa	PH
+13857972	Langjiazhuang Town	CN
+11096137	Lijiashan Town	CN
+12190035	Laajajra	MA
+22941041	Лерма	MX	Lerma
+14151925	Longxing Town	CN		Гуйчжоу
+10897316	Liusong Town	CN
+7997016	Lodi Township	US
+11105982	Linjiatun Town	CN
+6488478	Laqraqra	MA
+17007740	Lamrija	MA
+3220085	Laâtamna	MA		Беркан
+13637861	Леньки	RU	Lenki
+12237396	Lalla Aaziza	MA
+13829260	Liucun	CN		Хэбэй
+11106716	Lingao Town	CN
+27194506	La Unión	PE
+11064254	Langtian Town	CN
+11181616	Longtan Town, Jiexi	CN
+6670472	London Grove Township	US
+11050246	Lingbei town	CN		Гуандун
+11120073	Louxia Town	CN
+20246181	Los Ángeles	MX
+11102370	Lakkireddipalle	IN
+2043294	Longguan	CN
+11172995	Lükchün	CN
+13957736	Liugusi Town	CN
+104586088	Lake Hopatcong	US
+10897960	Liujie	CN
+6548772	Lima, Buenos Aires	AR
+4145533	Городское поселение Луховицы	RU	Lukhovitsy urban settlement
+1886274	Lafayette	US		Висконсин
+3906454	Лиговка-Ямская	RU	Ligovka-Yamskaya Municipal Okrug
+30965326	Ланьюй	TW	Lanyu Township
+11181005	Longping Town	CN		Гуандун
+20138713	Ла-Вента	MX	La Venta
+10561843	Lillesand	NO
+1808050	Laurensberg	DE
+12237283	Louadaine	MA
+11115719	Liyuantun Town	CN
+14370576	Luokeng Town	CN		Гуандун
+4264725	Лобва	RU	Lobva
+61295308	Los Reyes de Juárez	MX
+2128497	Ли	GB	Lea	Великобритания
+513127	Lafayette Township	US		Огайо
+11145922	Luodang Town	CN
+11180987	Longchang Town, Zhenfeng	CN
+8652407	Лейтон	GB	Leighton
+11105810	Lintan Town	CN
+3015345	Logan Township	US		Нью-Джерси
+5970814	Las Ventanas	CL
+4258726	Леона-Викарио	MX	Leona Vicario
+135907986	Luhuan	MO
+4266644	Лопатино	RU	Lopatino
+11109820	Liushuquan Town	CN
+137684962	La Banda	PE
+3272851	Liboi	KE
+11181556	Longgun Town	CN
+7997800	Liberty Township	US		Огайо
+20285556	La Alameda	MX
+11106985	Linxi Town, Yutian	CN
+13943779	Luotang	CN
+11181549	Longxi Town, Yuqing	CN
+11109791	Liuzhi Town	CN
+14143935	Liwo	CN
+13704973	Lingyuan Town	CN
+11098226	Lizhaozhuang Town	CN
+10897149	Liubali Town	CN
+1009675	Locharbriggs	GB
+14158300	Linquan Town	CN		Гуйчжоу
+10900667	Lijiao Town	CN
+4414413	Сельское поселение Любучанское	RU	Lyubuchanskoye rural settlement
+6481810	Lamharra	MA
+11145972	Luoyu	CN
+11178710	Lizui Town	CN
+6650352	Little Horton	GB
+11180985	Longchang Town, Nanyong	CN
+10897437	Liuchuan Town	CN
+6547551	Lilancheng	CN
+6693783	Lower Saucon Township	US
+11076972	Laskuy	CN
+13731776	Liugu Town	CN
+11050169	Lingkou Town	CN
+11110635	Liyuan Town	CN		Хэбэй
+14389610	Luodong Town	CN
+11180973	Longhe Town	CN		Гуйчжоу
+27588741	Lusenda Camp	CD
+6471952	Lagdadra	MA
+13763518	Longting Town, Yangxian	CN
+11181177	Longgang Town, Kaiyang	CN
+10561368	Lidingö town	SE
+6542104	Liberty Township	US		Индиана
+6467890	Lac Ste. Anne County	CA
+6462978	La Guardia	VE
+20142489	Los Torrentes	MX
+14189553	Liujiahui Town	CN
+6518907	Lehman Township	US
+4145530	Городское поселение Лесной городок	RU	Lesnoy Gorodok urban settlement
+9041298	Lewis Township	US
+10943830	Loucun Town	CN
+14120708	Lizhai Town	CN
+3258879	Lomokankro	CI
+5390305	Liberty Township	US		Миссури
+13881749	Liancheng Town	CN
+13730841	Leiya Town	CN
+4256095	Лебяжье	RU	Lebyazhye, Barnaul, Altai Krai	Алтайский край
+84499835	Либуш	CZ	Libuš
+1659639	Little Suamico	US
+733108	Lennox Head	AU
+13761394	Laozhuang Town	CN
+20285655	Los Parques	MX
+14054732	Ligang Town	CN		Нинся-Хуэйский автономный район
+6479188	Laketon Township	US
+14053874	Liyi Town	CN
+5788775	Long Creek Township	US
+3214287	Labaro	IT
+11181007	Longping Town	CN		Гуйчжоу
+20149007	Las Plazas	MX
+6694209	Лоутон	GB	Lowton
+14144590	Langdai Town	CN
+6707742	Lye	GB
+6470814	Ladywell	GB
+14094458	Lianfu Town	CN
+13752130	Laomiao Town	CN		Шэньси
+20394308	Lamsabih	MA
+146283	Longlands	GB
+11109827	Liushu Town, Xixiang	CN
+6504649	Lawrence Township	US		Пенсильвания
+11146125	Luobin Town	CN
+14373674	Liangxi Town	CN
+14250044	Lianfeng Town	CN		Юньнань
+1822978	Libertad de Cojedes	VE
+6533301	Lethbridge County	CA
+6468780	Lacombe County	CA
+6681893	Los Altos	AR
+11095366	Lijun	CN
+11114135	Lianggezhuang Town	CN
+10871495	Liangdu Town	CN
+11181853	Longmen Town	CN		Хайнань
+10878451	Lehong Town	CN
+10895613	Lengquan Town	CN
+31851654	Linhe, Lingwu	CN
+13950944	Lichuan Town	CN		Ганьсу
+1894055	Lower Heidelberg Township	US
+13885451	Lianda Town	CN
+11113669	Liang'erzhuang Town	CN
+20234582	Ladrillera	MX
+11178804	Limushan	CN
+50007615	Ла-Аурора	MX	La Aurora
+3015934	Lebanon Township	US		Нью-Джерси
+10878461	Leyu Town	CN
+14382976	Luokeng Town	CN		Гуандун
+11109838	Liuliang Town	CN
+1215790	Лайнхэм	GB	Lyneham
+6487005	Langyashan Town	CN
+14142415	Liuguang Town	CN
+10893343	Liugou Town	CN
+11181242	Longdian Town	CN
+14019127	Luowenzao Town	CN
+10893185	Liuba Town	CN		Ганьсу
+11147863	Liudu Town	CN
+61291306	La Negreta	MX
+10943832	Louzhangzi Town	CN
+6485375	Lane Cove North	AU
+14590854	Longguang Town	CN		Хайнань
+11096753	Liqizhuang Town	CN
+14149706	Liaoyuan Town	CN
+10897354	Liujiayuan Town	CN
+6647439	Litchfield Beach	US
+11090300	Liangmatai Town	CN
+6542059	Liberty Township	US		Огайо
+13129606	Лландейнолен	GB	Llanddeiniolen
+10893705	Lantian	CN
+11113874	Liangjiaying Town	CN
+20139133	Лос-Оливос	MX	Los Olivos
+24017036	Laguna de Duero	ES
+14054016	Liangtian, Ningxia	CN
+7996327	Laketown Township	US
+20239766	La Lira	MX
+14391490	Luzhou Town	CN
+11180925	Longhua Town, Boluo	CN
+6466617	Laattaouia Ech-Chaybia	MA
+6467584	Labrador	AU
+10893513	Liuma	CN
+13921581	Leida Town	CN
+6029779	Lansing Charter Township	US
+7996245	Lawrenceburg Township	US
+10877164	Linjing Town	CN		Ганьсу
+6485624	Lang Suan	TH
+6554853	Linthorpe	GB
+11181347	Longjiang	CN
+10878313	Leyuan Town	CN		Гуйчжоу
+10918404	Luhe Town	CN		Шэньси
+2438271	Las Palmas	AR
+16302184	La Ruana	MX
+20145291	Las Jarretaderas	MX
+6658608	Liverpool Township	US
+11096915	Licao Town	CN
+11146280	Luoxiang Town	CN
+11181868	Longyang Town, Pucheng	CN
+14285429	Laojunshan Town	CN
+13916432	Libao Town	CN
+14369276	Лахта-Ольгино	RU	Lakhta-Olgino Municipal Okrug
+11181086	Long'an Town	CN
+14171782	Lushan Town, Kaili	CN
+13897274	Longcheng Town	CN
+11181669	Longfu Town	CN
+13736849	Liqu	CN
+14344935	Lianhua Town	CN		Гуандун
+3211790	La Pomme	FR
+14389582	Liandu	CN
+6508303	Leacock Township	US
+10893522	Liulong	CN
+20288120	La Constitución Totoltepec	MX
+13730646	Luojiatun	CN
+20237717	La Loma Uno	MX
+11180996	Longba Town	CN		Юньнань
+11146284	Luolong, Daozhen County	CN
+6518826	Lehigh Township	US
+1878272	Luwingu	ZM
+10878431	Lezhi Town	CN
+11181552	Longxi Town	CN
+11106012	Linzhai	CN
+1894172	Longswamp Township	US
+11181502	Longhu Town	CN
+11181038	Longtang Town	CN
+14389333	Lanzhong Town	CN
+11105980	Linjiaping Town	CN
+15242173	Лебамба	GA	Lebamba
+4252581	Ладовская Балка	RU	Ladovskaya Balka
+28804801	Liangtian	CN
+20133831	La Esmeralda	MX
+10871458	Lianghe Town	CN		Юньнань
+10897850	Liushigang Town	CN
+8580865	L'Entregu	ES
+11110649	Lijiazhuang Town	CN
+11147789	Liushui	CN
+10893303	Liuquhe Town	CN
+6472089	Laghdir	MA
+13969700	Litan Town	CN
+5979155	Loreto	AR
+3821108	La Reina	SV
+60625663	Lakshmipur	IN		Западная Бенгалия
+11105609	Linkou	CN
+14165924	Luozhou Town	CN
+11181316	Longwu Town	CN
+11181282	Longpeng Town	CN
+10910092	Luhe Town	CN		Ганьсу
+15979075	Las Veredas	MX
+3827917	Лаурентина	IT	Laurentino
+6693694	Лоуэр-Оксфорд	US	Lower Oxford Township
+6686241	Лаутон	GB	Loughton
+11105579	Linnancang Town	CN
+4254253	Лапландия	RU	Laplandiya
+20238702	La Concepción de los Baños	MX
+17007734	Lakhzazra	MA
+3830177	Ленинский	RU	Leninskiy
+11181895	Long'e Town	CN
+6519181	Лестер-Форест-Ист	GB	Leicester Forest East
+14150619	Longxing, Daozhen County	CN
+11181147	Longshan Town, Anlong	CN
+20855081	Lamashegu	GH
+5963018	La Corredoria	ES
+11181349	Longjiang Town, Longmen	CN
+5963961	La Joya	MX		Морелос
+4262850	Липовцы	RU	Lipovtsy
+14485444	Лодейнопольское городское поселение	RU	Lodeynopolskoye urban settlement
+11181851	Longmen Town	CN		Ганьсу
+16317920	Losarigutlapadu	IN
+957694	Liești	RO
+10897208	Liutaizhuang Town	CN
+6484919	Landore	GB
+3220768	Le Camas	FR
+685300	Леондарион	GR	Leontari
+3827489	Latino	IT
+6487176	Lankalakoderu	IN
+11178731	Li'an Town	CN
+20726082	Lalla Takarkoust	MA
+4263929	Литовко	RU	Litovko
+11180978	Longchangying	CN
+14415289	Luohu Town	CN
+10895596	Lengshuixi Town	CN
+3344864	Llata	PE
+6553761	Lingampet	IN
+6669022	Lolobo	CI		Валле-дю-Бандама
+11181626	Longtan Town, Longmen	CN
+6661746	Llansamlet	GB
+13864806	Laoxian Town	CN
+10895839	Liangshuijing Town, Sinan	CN
+20234726	Loma la Paz	MX
+6473439	Lahouaza	MA
+14125910	Lengger	CN
+6519792	Leighton Township	US
+975671	Лозова	MD	Lozova
+11756736	Ligota, Silesian Voivodeship	PL
+5962158	La Barriada Nova	ES
+16898309	Lupeni	RO
+11181311	Longqiao Town	CN
+11115832	Lishu	CN
+9041089	Lafayette Township	US		Индиана
+2652265	Little Bookham	GB
+11181474	Longhai Town	CN
+3209887	La Joliette	FR
+3398450	Llanedeyrn	GB
+11173014	Lushi Town	CN
+61307942	Laguna de Santa Rita	MX
+11181097	Longgong Town	CN
+10895605	Lengshui Town, Baihe	CN
+13891547	Luyang Town	CN
+11109755	Liulin Town, Neiqiu	CN
+3206691	La Blancarde	FR
+6683990	Lost Creek Township	US
+14279933	Laomeng Town	CN
+1279233	Дюссельдорф-Лиренфельд	DE	Lierenfeld
+2880694	La Alberca	ES
+10897250	Liujiaping Town	CN
+13959662	Laofa	CN
+14935473	Little Mountain	AU
+11146113	Lop Town	CN
+14395306	Longwen Town	CN
+9041570	Linn Township	US
+11109559	Liucheng Town, Dongyuan	CN
+11181254	Longkaikou Town	CN
+20238611	La Cabecera	MX
+6553788	Lingasamudram	IN
+279773	Ливадия	RU	Livadiya, Primorsky Krai
+4265978	Локоть	RU	Lokot, Loktevsky District, Altai Krai	Алтайский край
+4894248	Les Roquetes del Garraf	ES
+13890415	Laojunpo Town	CN
+28737771	Lam Ta Sao	TH
+11051401	Luanzhuang Town	CN
+61265528	La Mira	MX
+11181681	Longtian Town, Longmen	CN
+2690169	Lyngdal	NO
+10784048	Lake Prairie Township	US
+11181275	Longchang Town	CN		Гуйчжоу
+13934495	Longshan Town	CN		Ганьсу
+6706584	Luzerne Township	US
+20135979	La Selva	MX
+278243	LaGrange Township	US
+6543492	Licking Township	US
+11181786	Longjie Town	CN		Юньнань
+6486375	Langney	GB
+14246912	Lameng Town	CN
+1049539	Хунлююань	CN	Liuyuan Town
+20270224	Lomas Verdes	MX
+6546593	Лайтуотер	GB	Lightwater
+11181891	Longxumen Town	CN
+6675340	Looking Glass Township	US
+11114439	Liangji Town, Wuqiao	CN
+6647539	Litembo	TZ
+14332066	Luoba Town	CN		Гуандун
+11076931	Lashi Zhen	CN
+6467020	Labhpur	IN
+3206321	La Azulita	VE
+13755894	Longfang Town	CN
+6693908	Lower Windsor Township	US
+6553743	Lingal	IN
+3207032	La Capelette	FR
+15928177	Lianshui Town	CN
+20131841	La Pila	MX
+4264651	Лобаново	RU	Lobanovo
+6506752	Le Claire Township	US
+49957265	La Ribera	MX
+6665690	Lockleaze	GB
+14177458	Luokun Town	CN
+20246444	La Estancia	MX
+2720289	Лас-Тонинас	AR	Las Toninas
+24011298	La Zubia	ES
+251158	Loukoléla	CG
+14454064	Lidong Town	CN		Гуандун
+6474315	Lajing Town	CN
+24012536	Las Torres de Cotillas	ES
+1909460	Ливония	US	Livonia Township	Миннесота
+11096127	Lijiabu Town	CN
+12237945	Lagfaf	MA
+14315443	Lakou Town	CN
+20276416	Los Cedros	MX
+6704968	Lurnea	AU
+24014358	Lora del Río	ES
+11096336	Lidian Town	CN
+10878477	Leli Town, Rongjiang	CN
+14415229	Lishi Town	CN
+61249699	Las Vigas de Ramírez	MX
+2972832	Les Cinq-Avenues	FR
+13731342	Luanyang Town	CN
+24017180	L'Eliana	ES
+13937281	Luyuan Town	CN
+2991293	Лак-ла-Биш	CA	Lac La Biche County
+6549353	Limestone Township	US		Иллинойс
+3427300	Lampantar	NP
+11066215	Longdao Town	CN
+2234432	Łochowo, Kuyavian-Pomeranian Voivodeship	PL
+3464841	Latamandau	NP
+20143446	Luis Moya	MX
+97020345	Leshan Village	TW
+3264696	Лубуту	CD	Lubutu
+14075937	Liaoyang Town	CN
+1800652	Lahuachaca	BO
+6693654	Lower Nazareth Township	US
+11180981	Longchang Town, Kaili	CN
+6699746	Lugarno	AU
+10871501	Liangwan Town	CN
+23984668	Llucmajor	ES
+6486274	Langley Mill	GB
+13931191	Liangping Town	CN
+10895845	Liangshuihe Town	CN
+6658727	Livesey	GB
+6668932	Lolkisale	TZ
+61249908	La Candelaria Tlapala	MX
+10893685	Lanyang Town	CN
+11181172	Longgang Town, Fengshun	CN
+11181287	Longlin Town	CN
+14282208	Lida Town	CN
+11149483	Liyuan Town	CN		Гуандун
+24012533	La Unión	ES
+20246456	La Llave	MX
+12450855	Lakshmipuram	IN
+10893319	Liutong	CN
+6710291	Lysterfield	AU
+11109799	Liushu Town	CN
+14277312	Laochang Town	CN		Юньнань
+10893512	Liushun Town	CN
+61259673	La Luz Francisco I. Madero	MX
+96972618	Longzi Village	TW
+124370	Lindisfarne	AU
+10878380	Leshan Town	CN
+5964963	La Puerta	VE
+14454171	Lezhu	CN
+11098263	Liyang Town	CN
+11092327	Langdong Town	CN		Гуйчжоу
+20293692	La Reforma	MX
+16361669	Librazhd-Qendër	AL
+10871352	Liangting Town	CN
+11180986	Longchang Town, Zhijin	CN
+11113841	Liangjiadun Town	CN
+6547546	Lilambo	TZ
+11173052	Lutun Town	CN
+4251679	Ла-Вентоса	MX	La Ventosa
+6663163	Lo Miranda	CL
+110969476	Lehara	IN
+4108711	Верхний Наур	RU	Lakkha Nëvre
+27534254	Laaouinate	MA
+764818	Малое Исаково	RU	Lauth
+11930326	La Canyada	ES
+61295186	La Resurrección	MX
+984723	Las Toscas	UY
+3209413	La Giustiniana	IT
+11173153	Lugong Town	CN
+6462030	La Cresta	US		Калифорния
+10883340	Liangyan	CN
+11109621	Liuchuan	CN
+10897235	Liuguoju Town	CN
+23984691	Loja	ES
+6709754	Lyons	US		Нью-Джерси
+2091225	Lake Albert	AU
+13645283	Lucheng	CN
+14411375	Lanfang Town	CN
+6489608	Larkin Charter Township	US
+7997086	Lowell Township	US
+14454516	Lidong Town	CN		Гуандун
+50011079	Las Juntas	MX
+13899902	Lixin Town	CN
+13905933	Luanping Town	CN
+6521157	Lemington	GB
+10897360	Liujiazhaizi Town	CN
+6692861	Low Fell	GB
+13871113	Luoyuan Town	CN
+24865994	Laketown	JP
+8000593	Lawrence Township	US		Иллинойс
+13920388	Liangyi	CN
+14180697	Luomian Town	CN
+6708388	Lynbrook	AU
+6469241	Ladabhir	NP
+14223122	Loutulim	IN
+1877700	Лузино	RU	Luzino
+13934375	Longyang Town	CN
+11095262	Li'erbu Town	CN
+6472726	Lagtang	PH
+13789633	Luluo Town	CN
+23984648	Llíria	ES
+6546758	Ligonier Township	US
+3360606	L'Hospitalet de l'Infant	ES
+23992301	la Ràpita	ES
+6549080	Limbury	GB
+2340735	Loppem	BE
+18615966	Linden-Nord	DE
+13637274	Лесниково	RU	Lesnikovo
+14170589	Luohan Town, Pu'an	CN
+6509420	Leamore	GB
+3226673	Le Rouet	FR
+20207583	La Calera	MX
+13934590	Longchuan Town	CN
+3418572	Laukahi	NP
+20128638	Lomas de Altavista	MX
+3472621	Los Taques	VE
+10893481	Liudaohe Town	CN
+4259443	Лесколово	RU	Leskolovo
+108166869	Lake Norman of Iredell	US
+4260186	Летняя Ставка	RU	Letnyaya Stavka
+11753356	Lazce	CZ
+27538761	Lagnadiz	MA
+6546265	Lightcliffe	GB
+60626140	Lot-126	IN
+3820854	La Florida y Luisiana	AR
+10918313	Lühe Town	CN		Юньнань
+24014401	La Algaba	ES
+11181778	Longjie Town	CN		Юньнань
+11181650	Longwangmiao Town	CN		Хэбэй
+11175062	Luwo Town	CN
+113628535	Llugones	ES
+6527803	Leppington	AU
+11147972	Liuchang Town	CN		Гуйчжоу
+10923489	Laba Town	CN
+20283636	Los Arcos	MX
+11180944	Longtai	CN
+13025263	Lom Raet	TH
+4272664	Лянгасово	RU	Lyangasovo
+11109969	Liuxi Town	CN
+5970460	Las Guevaras	VE
+6672748	Long Jetty	AU
+111207060	Lake Tapps	US
+2693443	Лготка	CZ	Lhotka
+24011758	La Solana	ES
+14020236	Lujiawan Town	CN
+13913058	Liaoquan Town	CN
+13906614	Lanqi Town	CN
+6516319	Leeming	AU
+6551110	Lincoln Township	US		Канзас
+13909517	Lianziyu Town	CN
+14178130	Lushan Town	CN		Гуйчжоу
+11109801	Liushukou Town	CN
+14145608	Laoshawan Town	CN
+12033770	Lobzy	CZ
+131324705	Las Nazarenas	PE
+13789553	Laogaochuan Town	CN
+6693637	Lower Morden	GB
+2696635	Lexden	GB
+14189647	Lüzhi Town	CN
+11180951	Longyin	CN
+31810120	Ла-Пас-Сентро	NI	La Paz Centro
+20294418	Ла-Вента-дель-Астильеро	MX	La Venta del Astillero
+11181103	Longjia Town	CN
+11095440	Liyuan Town	CN		Шаньси
+73355494	Luchang Village	TW
+61995109	Longxue Village	TW
+4271122	Львовское	RU	Lvovskoye
+27194504	Las Lomas	PE
+50029815	Ла-Рибера	MX	La Ribera
+7234850	Луковская	RU	Lukovskaya
+24017144	La Pobla de Vallbona	ES
+10878408	Lewang Town	CN
+20234844	Los Rehiletes	MX
+15980695	Lom Sak	TH
+24014389	Las Cabezas de San Juan	ES
+136326854	La Pocatière	CA
+6672525	Long Ditton	GB
+14057340	Lichuan Town	CN		Шаньси
+11181404	Longquansi Town	CN
+11173065	Lubuge Town	CN
+4252327	Лаганское городское муниципальное образование	RU	Laganskoye urban municipal division
+11109907	Liuhe Town	CN		Ганьсу
+1908114	Линвуд	US	Linwood Township	Миннесота
+6746200	L'Altet	ES
+9041316	Liberty Township	US		Миссури
+14176458	Luping Town	CN
+24013277	La Carolina	ES
+6466551	Laakarta	MA
+20238842	La Joya	MX		штат Мехико
+13904833	Lanqiying Town	CN
+13699930	Liufengguan Town	CN
+20239735	La Fuente	MX
+6478848	Lakelands	AU
+1879601	Löbervorstadt	DE
+20239058	Las Huertas	MX
+10893247	Liugong Town	CN
+13913738	Luocheng Town	CN
+1309282	Lichtenbroich	DE
+11181679	Longtian Town, Cengong	CN
+1810056	Le Pharo	FR
+6483273	Lancaster Township	US		Индиана
+5489516	Liberty Township	US		Индиана
+10910865	Lishan Town	CN
+11762558	Longwell Green	GB
+6665797	Locks Heath	GB
+11180821	Longjing Town	CN		Гуйчжоу
+20230667	La Trinidad Chautenco	MX
+116331540	Linsansaran	GN
+20216167	La Libertad	MX
+16316641	Lakshmaneswaram	IN
+10878330	Letuyi	CN
+6468717	Lackawaxen Township	US
+6667138	Logan Reserve	AU
+11048652	Lantou Town	CN
+1246763	La Consulta	AR
+14045727	Lingkongshan Town	CN
+10893377	Liupanshan	CN
+11092333	Langxi Town	CN
+6553737	Lingadahalli	IN
+11181387	Longquan	CN
+11173072	Luzhang Town	CN
+60444787	Lakshmipur	IN		Западная Бенгалия
+1879042	Lány	CZ
+32135925	Longtian Village	TW
+14388106	Luogang Town	CN		Гуандун
+60654223	Lakhi	IN
+11146076	Luohe Town	CN
+12226952	Lahab	YE
+10871481	Lianghekou Town, Xixiang	CN
+3220709	Le Cabot	FR
+2967718	Les Chutes-Lavie	FR
+6498270	Laukat	NP
+1316769	Ludenberg	DE
+6486023	Langford	AU
+6504738	Lawrence Weston	GB
+11113895	Lianshan Town	CN
+14286802	Laowo Town	CN
+6480574	Lalor Park	AU
+96972726	Lantian Village	TW
+13842148	Lianggang Town	CN
+11110055	Liuzan Town	CN
+24012530	Los Alcázares	ES
+60790018	Lahugaon	IN
+11181706	Longyangxia	CN
+11180897	Longfeng Town, Jiexiu	CN
+14175798	Langde Town	CN
+24882934	Lam	IN
+13913851	Luotuocheng Town	CN
+132861372	Lubwe	ZM
+14190916	Liuying Town	CN		Шаньси
+10897256	Liubao Town	CN
+4259251	Лермонтовка	RU	Lermontovka
+20018122	Los Realejos	ES
+11110659	Lichuan	CN
+12450854	Laxmapuram	IN
+11181155	Longshan Town, Majiang	CN
+61293079	La Magdalena Tetela Morelos	MX
+60794343	Lankapara Tea Garden	IN
+9041596	Little Prairie Township	US
+4374439	ЛМС	RU	LMS
+24014336	La Rinconada	ES
+1879740	Дюссельдорф-Лёрик	DE	Lörick
+97027426	Longshan Village	TW		Синьчжу
+3233056	Les Grands Carmes	FR
+16316504	Lakkavaram	IN		Андхра-Прадеш
+11178714	Liping Town	CN		Ганьсу
+18615961	Linden-Mitte	DE
+11149264	Langdong Town	CN		Гуйчжоу
+10893184	Liuba Town	CN		Ганьсу
+6558562	Lisarow	AU
+10871492	Lianghe Town	CN		Шэньси
+6705340	Lusungo	TZ
+5964723	La Paz	VE
+13903113	Luanhe Town	CN
+10893621	Lanzhouwan Town	CN
+14172553	Liangshang Town	CN
+23992628	La Seu d'Urgell	ES
+61242611	Los Gavilanes	MX
+6704665	Lupata	TZ
+6665087	Лочи	GB	Lochee
+24017225	L'Alcúdia	ES
+3821144	La Rustica	IT
+12050363	Liberec XIV-Ruprechtice	CZ
+956531	Lincoln Township	US		Миссури
+10878312	Lejian Town	CN
+96974210	Liting Village	TW
+10871466	Lianghekou	CN
+9041785	Lovell Township	US
+23999667	La Bisbal d'Empordà	ES
+11173047	Lujiagou Town	CN
+27194503	Los Órganos	PE
+6471584	Lafayette Township	US		Индиана
+6515403	Lisleby	NO
+6498079	Laughery Township	US
+28901442	Lahyayda	MA
+3207703	La Conception	FR
+10871164	Ludila Town	CN
+4256743	Левокумка	RU	Levokumka
+6652935	Littledown	GB
+10877232	Lin Town	CN
+13982171	Luojiaji	CN
+60470011	Lakhipur	IN
+11096138	Lijiacha Town	CN
+11181813	Long Town	CN
+3231241	Les Caillols	FR
+10871448	Liangjiang Town, Lechang	CN
+16926525	LiNong Village	TW
+113628049	La Pola Llaviana	ES
+126519748	la Llagosta	ES
+6505701	Layton	GB
+14714979	Long Hill	US
+9041305	Lexington Township	US
+96974174	Longfeng Village	TW
+61244220	La Purísima	MX
+122391591	Loma	PH
+24014338	La Puebla del Río	ES
+3231386	Les Chartreux	FR
+113665723	La Boquilla	CO
+138413566	Lomas de Angelópolis	MX
+10893433	Liujie Town	CN
+15243199	Lynfield	NZ
+24012900	Lardero	ES
+67150494	l'Eixample	ES
+17075166	La Pampa	PE
+61289835	La Valla	MX
+13896774	Longdong Township	CN
+4261919	Линда	RU	Linda
+24014340	La Puebla de Cazalla	ES
+3224502	Le Merlan	FR
+14485867	Лесколовское сельское поселение	RU	Leskolovskoye rural settlement
+11048650	Lancheng Town	CN
+3213414	La Valbarelle	FR
+3209198	La Fourragère	FR
+3257791	Lodi	FR
+12451373	Lingareddypalem	IN
+14286580	Longba Town	CN		Юньнань
+10871395	Liangling Town	CN
+109043698	Los Millanes	VE
+16317229	Lingamguntla Agraharam	IN
+11077094	Lasêwa	CN
+67151156	la Florida	ES
+6708651	Lyndhurst	AU
+12992193	Lingana Boinacherla	IN
+12663535	Likiškiai	LT
+125828154	La Legua	PE
+19836949	Ленинское сельское поселение	RU	Leninskoye Rural Settlement
+12033131	Letná	CZ
+6488788	Larches	GB
+61243504	La Punta	MX
+124134699	La Cresta	US		Калифорния
+4263418	Листвянский	RU	Listvyanskiy
+16671092	Лечинкай	RU	Lechinkay
+6683509	Loscoe	GB
+6667278	Loganlea	AU
+11109859	Liumaowan Town	CN
+13978673	Lianlu	CN
+23996098	Laredo	ES
+13008799	Lingamparthi	IN
+11096118	Lijiadi Town	CN
+60436741	Lakshminathpur	IN
+10893240	Liutun Town	CN
+23996010	l'Escala	ES
+6684517	Lostock Hall	GB
+18615959	Linden-Süd	DE
+27194615	Lagunas	PE
+13929488	Laocheng Town	CN
+4271355	Любанское городское поселение	RU	Lyubanskoye urban settlement
+61242642	La Unión del Cuatro	MX
+6531286	Lesmurdie	AU
+3213835	La Villette	FR
+10893425	Liuzuo Town	CN
+14099301	Laoqitai Town	CN
+59834181	Lakshminarsupeta	IN
+3235217	Le Chapitre	FR
+61245884	La Magdalena	MX
+11146247	Luoyang	CN
+108132525	La Pola	ES
+32136435	Longyuan Village	TW
+592566	Ла-Кала-де-Михас	ES	La Cala de Mijas
+24013209	La Bañeza	ES
+11096171	Lijiaying Town	CN
+3211774	La Pointe-Rouge	FR
+16316508	Lakkavaram	IN		Андхра-Прадеш
+3557926	La Vieille-Chapelle	FR
+11174997	Luliao Village	TW
+14064218	Liancai Town	CN
+10878450	Lesuhe Town	CN
+11109776	Liulin	CN		Ганьсу
+24011919	L'Alcora	ES
+60438023	Loknathpur	IN
+13008635	Lakshmipolavaram	IN
+6480606	Lalta	TZ
+5964610	La Palma	ES
+16928771	Lide Village	TW
+13830149	Laojundian Town	CN
+13970944	Luoba Town	CN		Ганьсу
+61995085	Longpu Village	TW		Новый Тайбэй
+96975926	Longquan Village	TW		Тайчжун
+63940587	Lagda	IN
+122442117	Lungwa
+10895829	Liangzhouhu Town	CN
+1817660	Lengfeld	DE
+127509390	l'Eixample Industrial	ES
+13972782	Leiba Town	CN
+13740966	Leichi Town	CN
+61272883	La Curva	MX
+6680254	Лордсвуд	GB	Lordswood
+60616517	Laukhali Patharghata	IN
+60470942	Lakshmania	IN
+25277513	La Jutosa	HN
+12451051	Laddagiri	IN
+10901324	Luxoi	CN
+13864244	Linhe	CN
+3213080	La Tendida	VE
+134986873	Los Abedules	MX
+61291828	La Griega	MX
+13681681	Lanqiao Town	CN
+9020506	Лас-Нориас-де-Даса	ES	Las Norias
+61244223	La Fortuna	MX
+113970235	La Toscana	VE
+11147978	Liushun	CN
+14315039	Laozhu She Ethnic Town	CN
+11181052	Longtoushan Town	CN		Хэбэй
+6485146	Landsdale	AU
+63940586	Lapara	IN
+61291762	Los Encinos	MX
+32137620	Lanya Village	TW
+12033687	Litomyšlské Předměstí	CZ
+11181394	Longquanguan Town	CN
+10871533	Liangjianfang Town	CN
+11181837	Longmensuo Town	CN
+60788799	Lebong & Mineral Spring Tea Garden	IN
+32136374	Lixiao Village	TW
+6492268	Las Lajas	AR
+12450893	Laxmipuram	IN		Андхра-Прадеш
+11753415	Leasowe	GB
+13741231	Luozishan Town	CN
+3230970	Les Baumettes	FR
+96974673	Lilin Village	TW		Новый Тайбэй
+10871485	Lianghe Town	CN		Шэньси
+24012731	Loeches	ES
+61995112	Long'en Village	TW
+134453180	La Fuensanta-Villa Inés	ES
+31811690	Ла Консепсьон	NI	La Concepción
+13946240	Longxing Town	CN		Ганьсу
+61264058	La Cantera	MX
+4262323	Линхэм	AU	Lyneham
+85782671	Lungni	GH
+6509389	Leam Lane Estate	GB
+14333483	Lanhe Town	CN		Гуандун
+60652852	Lakshya	IN
+94146233	La Punta	CL
+61241621	La Palmilla	MX
+3213845	La Virgen del Camino	ES
+6488698	Laraquete	CL
+18615968	Limmer	DE
+3235839	Les Trois-Lucs	FR
+16670204	Лахденпохское городское поселение	RU	Lakhdenpokhskoye urban settlemen
+16672763	Любимовка		Lyubymivka
+60436811	Lochanpur	IN
+32136404	Long'an Village	TW
+60794241	Luksan Tea Garden	IN
+126519760	Llinars del Vallès	ES
+6468314	Lache	GB
+12033762	Lobeček	CZ
+24009467	Los Santos de Maimona	ES
+10898372	Limin Town	CN
+57271293	Laba	NE
+61280609	Las Haciendas	MX
+13773575	Luojiaba Town	CN
+32138719	Lekang Village	TW
+13792021	Leilongwan Town	CN
+24817409	Lipník nad Bečvou I-Město	CZ
+32137232	Liping Village	TW
+11178713	Liba Town	CN
+27194507	La Matanza	PE
+24017147	L'Olleria	ES
+60804977	Lauchapra	IN
+11096130	Lijiata Town	CN
+61272926	Lomitas	MX
+13747125	Liandaowan Town	CN
+13949725	Linjiang	CN
+22827906	La Almunia de Doña Godina	ES
+140317668	La Pradera	MX		Веракрус
+16317072	Laveru	IN
+113628554	Luanco	ES
+97027389	Lvshui Village	TW
+10883355	Liangjiatai	CN
+60789562	Longview Tea Garden	IN
+11180622	Longfu Village	TW
+73349646	Liucuo Village	TW
+11120094	Louziying Town	CN
+60478395	Laskarpur	IN		Западная Бенгалия
+24190991	Lightsview	AU
+14331945	Luokeng Town	CN		Гуандун
+12033686	Litomyšl-Město	CZ
+6665693	Lockleys	AU
+96977861	Longshou Village	TW
+3226288	Le Redon	FR
+114347825	Ла-Тринидад	NI	La Trinidad
+60626086	Lebukhali	IN
+32136466	LongSheng Village	TW
+23995170	Llagostera	ES
+31811898	Linabo	PH
+60437771	Lal Nagar	IN
+60793905	Lishriver Tea Garden	IN
+5977696	Llano de Brujas	ES
+14187856	Luoyukou Town	CN
+24012544	Lorquí	ES
+60626203	Lahiripur	IN
+124672442	Les Vegues	ES
+120172290	La Mojonera	ES
+13976890	Lianhua Town	CN		Ганьсу
+4256068	Лебяженское городское поселение	RU	Lebyazhenskoye urban settlement
+6667265	Loganholme	AU
+60435825	Laskarpur	IN		Западная Бенгалия
+13008711	Lakhanapuram	IN
+113941007	La Paragua	VE
+3211316	La Panouse	FR
+56299501	Лас-Прадерас	NI	Las Praderas
+17040532	Lixian Village	TW
+32136484	Longtu Village	TW
+60802051	Lotapota	IN
+96975564	Lufeng Village	TW
+24019637	Lloseta	ES
+14117273	Laoying Town	CN
+6522224	Lenah Valley	AU
+24011519	Las Pedroñeras	ES
+11178715	Liping Town	CN		Шэньси
+6708521	Lyncombe	GB
+32137031	Liuhe Village	TW		Тайбэй
+60610613	Lakshmigachha	IN
+108470371	Liantan Village	TW
+14164760	Lihua Town	CN
+23993446	La Puebla de Alfindén	ES
+97940511	Ledeburg	DE
+24019113	L'Alfàs del Pi	ES
+10893272	Liuhudi Town	CN
+32137694	Lanxing Village	TW
+5980214	Los Planes de Renderos	SV
+66987623	la Romànica	ES
+16316765	Laxmidevipeta @ Nuvvalarevu	IN
+64496124	Laoye Village	TW
+136312314	Los Álamos	MX
+11109925	Liuquan Town	CN
+6667232	Logan Village	AU
+28854952	Logon	PH
+15950200	Liren Village	TW
+3213155	La Timone	FR
+6477013	Lake Munmorah	AU
+96977880	Longchang Village	TW
+61940965	Longtan Village	TW
+73356038	Liubao Village	TW
+32138756	Lishan Village	TW
+5979664	Los Dolores de Beniaján	ES
+100958879	Las Marinas	ES
+96975680	Lilin Village	TW		Тайчжун
+96975577	Liulu Village	TW
+6503551	Lawaan II	PH
+32135685	Linjiang Village	TW
+32135065	Lixing Village	TW
+60795186	Lakshmipara Tea Garden	IN
+113839247	Las Claritas	VE
+15913231	Laoteng Village	TW
+56299498	Ла-Далия	NI	La Dalia
+113523266	Libis, Binangonan	PH
+6503721	Lawnton	AU
+32136456	Longpo Village	TW
+137454400	Leyes de Reforma	MX
+10877091	Linjiangpu	CN
+96977787	Longgang Village	TW
+96974552	Loucuo Village	TW
+137330817	Los Héroes San Pablo	MX
+56414452	Ledeč nad Sázavou	CZ
+137438092	La Magdalena Panoaya	MX
+24017238	Los Yébenes	ES
+11181468	Longzhou Town	CN
+60444372	Lakshmighat	IN
+61940456	Liuhe Village	TW		Тайнань
+126519775	la Roca del Vallès	ES
+126596617	les Borges Blanques	ES
+13008659	Laxmipuram	IN		Андхра-Прадеш
+125777734	Luquillo	US
+23985057	La Nucia	ES
+13008540	Lankalagannavaram	IN
+73345551	Liancheng Village	TW
+13684509	Luoyu Town	CN
+13012232	Lebur Bit - II	IN
+19837202	Сельское поселение Лечинкай	RU	Lechinkay rural settlement
+5969665	La Madrid	AR
+60380919	Lakshmisagar	IN
+23985038	La Matanza de Acentejo	ES
+32135528	Laoshi Village	TW
+32136366	Liyuan Village	TW
+13988230	Luzê	CN
+28925499	Langtad	PH
+120173168	Las Navas del Marqués	ES
+3839031	Lucrezia Romana	IT
+48927789	Longxing Village	TW
+32136414	Longquan Village	TW		Тайбэй
+31811968	Lucap	PH
+140268836	Lokosso	CI
+10871469	Lianghekou Town, Chishui	CN
+137591919	Las Misiones	MX
+60437801	Lochanmati Dangapara	IN
+24012546	Librilla	ES
+96977829	Longxiang Village	TW
+96973287	Liuqiu Village	TW
+96974186	Liji Village	TW
+56414941	Luby	CZ
+60789997	Liusipukuri	IN
+24017224	L'Alcúdia de Crespins	ES
+10898355	Liqiao Town	CN
+96975012	Laicuo Village	TW
+97022238	Lunping Village	TW		уезд Чжанхуа
+23995832	La Selva del Camp	ES
+24014387	La Campana	ES
+120169911	Los Villares	ES
+16317899	Loddaputti	IN
+24009364	Los Montesinos	ES
+96975922	Longjin Village	TW
+96978087	Longci Village	TW
+96977955	Longdong Village	TW
+96973964	Liufu Village	TW
+31811883	Liminangcong	PH
+96974183	Litai Village	TW
+96974658	Linkou Village	TW
+126540855	l'Arboç	ES
+96974553	Lujiang Village	TW
+120171283	La Sénia	ES
+97020797	Lunping Village	TW		Таоюань
+105722948	La Muela	ES
+96975303	Lian Village	TW
+96977217	Longshan Village	TW		Тайнань
+73357917	Lianxing Village	TW
+97023576	Liuzhong Village	TW
+61940381	Longpu Village	TW		Тайнань
+97020524	Luguang Village	TW
+63982296	Lixiang Village	TW
+125777732	Las Piedras	US
+125777730	Lares	US
+31811848	Libato	PH
+96975013	Lai Village	TW

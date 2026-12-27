@@ -1,0 +1,19 @@
+393	Щецин	PL	Szczecin
+6066	Кемерово	RU	Kemerovo		щегловск
+6066	Кемерово	RU	Kemerovo		щегловское
+198369	Щёлково	RU	Shchyolkovo
+198364	Щёкино	RU	Shchekino
+848999	Щецинек	PL	Szczecinek
+953181	Щитно	PL	Szczytno
+2030552	Щучинск	KZ	Shchuchinsk
+146013	Щигры	RU	Shchigry
+997522	Щёлкино		Shcholkine
+198400	Щучье	RU	Shchuchye
+431779	Щучин	BY	Shchuchyn
+581609	Щирк	PL	Szczyrk
+1000438	Щавница	PL	Szczawnica
+1001231	Щавно-Здруй	PL	Szczawno-Zdrój
+598088	Щукино	RU	Shchukino District
+1020441	Щирец	UA	Shchyrets
+4528491	Щеглово	RU	Shcheglovo
+4528498	Щегловское сельское поселение	RU	Shcheglovskoye rural settlement

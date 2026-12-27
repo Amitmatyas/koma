@@ -1,0 +1,251 @@
+41183	SY	חלב	Aleppo	حلب	Алеппо
+1013471	UA	אוחטירקה	Okhtyrka	أوختيركا	Ахтырка
+645855	IR	אסתארא	Astara	آستارا	Астара
+994271	PL	אופוצ'נו	Opoczno		Опочно
+589279	US	אובורנדייל	Auburndale	أوبورندال	Оберндейл
+640223	PL	ארנסוואלדה	Choszczno		Хощно
+2860767	GB	ארדוויק	Ardwick
+2281695	MA	אופראן	Ifrane Atlas-Saghir	إفران الأطلس الصغير
+214495	AF	באמיאן	Bamyan	باميان	Бамиан
+913887	US	ברידג'טון	Bridgeton	بريدجتون	Бриджтон
+244959	BE	בארלה הרטוג	Baarle-Hertog	بارِلة-هِرتُوخ	Барле-Хертог
+831455	KI	בתיו	Betio		Бетио
+2922719	CA	באומנויל	Bowmanville		Боумэнвилль
+255455	IN	ג'אמו	Jammu	جمون	Джамму
+927455	US	גלנווד ספרינגס	Glenwood Springs	غلينوود سبرينغز	Гленвуд-Спрингс
+460767	SK	גלנטה	Galanta	غالنتا	Галанта
+3776991	US	גרוטון	Groton	غروتون	Гротон
+491743	DE	דינקלסבהיל	Dinkelsbühl	دينكلسبول	Динкельсбюль
+3041247	US	דאנקן	Duncan	دنكان	Дункан
+504031	DE	דיץ	Diez	ديتس	Диц
+208863	JP	האצ'יוג'י	Hachiōji-shi	هاتشيؤوجي	Хатиодзи
+698591	AT	הוהנמס	Hohenems	هوونامس	Хоэнэмс
+1001183	SE	הדמורה	Hedemora	هيديمورا	Хедемура
+3098591	US	הנרייטה	Henrietta	هنريتا	Генриетта
+25563103	IN	וורנגל	Warangal	ورنجل	Варангал
+14815	DE	וייסנפלס	Weißenfels	فايسنفلس	Вайсенфельс
+36063	HU	וצ'ש	Vecsés		Вечеш
+2365407	US	ווטרפולד	Waterford	بلدة ووترفورد	Уотерфорд
+1025503	GB	וית'רנסי	Withernsea		Уитернси
+109535	NL	זוטפן	Zutphen	زوتفن	Зютфен
+139743	RU	זלנודולסק	Zelenodolsk	زيلينودولسك	Зеленодольск
+83167	DE	זולץ על הנקר	Sulz am Neckar	زولتس آم نكا	Зульц-на-Неккаре
+406239	BG	חארמאנלי	Harmanli	الخرمانية	Харманли
+44255	AR	טוקומאן	San Miguel de Tucumán	سان ميغيل دي توكومان	Сан-Мигель-де-Тукуман
+81631	AL	טפלנה	Tepelena	تيبلين	Тепелена
+135647	SK	טורצ'יאנסקה טפליצה	Turčianske Teplice	تورتشينسكي تيبليتسي	Турчьянске Теплице
+667103		כפר מצר	Kafr Misr	كفر مصر، بيسان	Кафр-Миср
+23007	DE	ליימן	Leimen	لايمن	Лаймен
+2367455	RU	ליאנוזובו	Lianozovo District		Лианозово
+2279903	AU	לייכהרדט	Leichhardt		Лейхгардт
+1006303	BD	מיימנשינג	Mymensingh	ميمينسينغ	Маймансингх
+2037471		מחנה רפיח	Rafah Camp	مخيم رفح
+954079	US	מספיקווה	Massapequa	ماسابيكوا	Массапекуа
+540895	TD	מונגו	Mongo	مونقو	Монго
+24010463	ES	מדינה דה פומר	Medina de Pomar
+5343	RU	סרנסק	Saransk	سارانسك	Саранск
+51679	US	סאיפאן	Saipan	سايبان	Сайпан
+5087	IN	סיליגורי	Siliguri	سيليجري	Силигури
+18655	GB	סטוקפורט	Stockport	ستوكبورت	Стокпорт
+1000927	UA	סוקאל	Sokal	سوكال	Сокаль
+955359	BY	סבייטלהורסק	Svyetlahorsk		Светлогорск
+946143	GE	סיר'נאר'י	Sighnaghi		Сигнахи
+220383	HR	סטארי גראד	Stari Grad		Стариград
+2344927	TR	סינדירגי	Sındırgı	صندرغي	Сындыргы
+3545567	PH	סנטה קרוז	Santa Cruz	سانتا كروز	Санта-Крус
+131561439	NI	סן רפאל דל סור	San Rafael del Sur	سان رافاييل ديل سور	Сан-Рафаэль-дель-Сур
+1113311	PK	פשאוור	Peshawar	بيشاور	Пешавар
+30687	CR	פונטרנס	Puntarenas	بونتاريناس	Пунтаренас
+989919	US	פרמינגטון הילס	Farmington Hills	فارمنغتون هيلز	Фармингтон-Хилс
+1022943	US	פוטסדאם	Potsdam		Потсдам
+1444575	TT	צ'אגואנאס	Chaguanas	تشاغواناس	Чагуанас
+7903	MA	קזבלנקה	Casablanca	الدار البيضاء	Касабланка
+155615	RU	קרסנוזנאמנסק	Krasnoznamensk	كراسنوزنامنسك	Краснознаменск
+61663	DE	קורנטל-מינצ'ינגן	Korntal-Münchingen	كورنتال-مونشينغن	Корнталь-Мюнхинген
+550623	DE	קנצינגן	Kenzingen	كنتسينغن	Кенцинген
+310751	EG	קוסייר	El-Quseir	القصير	Эль-Кусейр
+629471	HU	קישקונמאישה	Kiskunmajsa		Кишкунмайша
+3551	MA	רבאט	Rabat	الرباط	Рабат
+997343	UA	רווה-רוסקה	Rava-Ruska		Рава-Русская
+2166239	US	רוטרדם	Rotterdam	روتردام
+2063327	AU	רומא	Roma	روما	Рома
+843999	US	שוני	Shawnee	شوني	Шони
+2402271		תל צפית	Tell es-Safi	تل الصافي
+491999	NL		Andijk		Андейк
+588767	IN		Aroor
+1914591	US		Avoca	أفوكا
+27359	SA		Al Majma'ah	المجمعة	Эль-Маджмаа
+2152159	US		Ahuimanu
+4056543	KZ		Aqadyr		Агадырь
+2858719	CI		Appimandoum
+12225759	YE		Al Qarāshīyah	عزلة القراشية
+4667103	AU		Aberglasslyn
+12914399	IN		Alwala
+816095	US		Belmont	بلمونت	Белмонт
+2922207	CI		Boundiali		Бундьяли
+570079	TW		Bali District
+139231	CA		Baie-Saint-Paul	بيه سان بول
+3635167	US		Barre
+4979423	US		Bruno Township
+4943583	US		Boon Township
+28125151	DE		Badenstedt
+4093919	RU		Borisovichi		Борисовичи
+28173279	IN		Brenti Bat Pora
+29026015	IN		Barshul
+121879007	IN		Bhanwat
+116621535	PH		Bayugo
+2182879	US		Coto de Caza	كوتو دي كازا
+5154015	BI		Commune of Kayanza
+3807	CL		Coelemu	كويليميو	Коэлему
+3344351	PE		Cajabamba
+5158879	US		Concord Township
+10929375	CN		Chengguan Town
+2565855	MD		Congaz		Конгаз
+5122271	GN		Cisséla
+14414559	CN		Chetian Town
+5123039	AU		City Beach
+2143455	TR		Dörtdivan
+20138719	MX		Degollado		Дегольядо
+11110367	CN		Dongchuan Town	دوغتشوان	Дунчуань
+2626271	IR		Dibaj	ديباج
+3041503	ET		Durame		Дурэме
+5320159	TM		Dänew		Дянев
+10936287	CN		Dahe
+10869727	CN		Dongnan Town
+10936543	CN		Dawan Town
+15704799	IN		Dharmavaram
+13000159	IN		Doddanapudi
+666335	BE		Erquelinnes		Эркелин
+5325279	US		Eagle Township
+11072991	CN		Enhe Town
+25283295	HN		El Pino
+1816543	MX		Fresnillo	فريسنيلو	Фреснильо
+575199	US		Fairview Heights	فيرفيو هايتس
+201439	BY		Fanipaĺ		Фаниполь
+5432031	US		Fall Creek Township
+10498783	NO		Fredrikstad		Фредрикстад
+933599	US		Fairfield Township
+1011935	TR		Gürün	كورون	Гюрюн
+3501791	US		Greenfield	غرينفيلد
+1525215	IN		Gajapathinagaram		Гаджапатинагарам
+13922015	CN		Gangou Town
+10999263	IN		Golugonda
+429279	US		Green Township
+12424927	IN		Gownivaripalli
+12582367	KR		Gasan-myeon
+61989343	IN		Ghola Noapara
+1633759	GB		Hucknall		Хакнелл
+378591	HU		Halásztelek		Халастелек
+3738335	NO		Hamar	هامر
+14059487	CN		Hexi Town
+11778271	CZ		Havířov - Město
+5759711	AU		Highton
+13688543	CN		Hongshi town
+12059871	GB		Henleaze
+899551	RO		Ianca		Янка
+681695	GB		Illogan	إيلغن	Иллоган
+3115487	AR		Jardín América
+11078111	CN		Jieguanting Town
+20386271	MA		Jemaat Moul Blad	جمعة مول اابلاد
+13699551	CN		Jiufang Town
+61994719	TW		Jieshou Village
+96977375	TW		Jiannan Village
+143839	RU		Kamenka	كامينكا	Каменка
+1860831	BJ		Karimama	كاريماما	Каримама
+817375	BE		Kruishoutem		Крёйсхаутем
+719071	IR		Khan Bebin	خان ببين
+6434783	CN		Koutou
+1993183	GE		Kizilajlo		Кизил-Аджло
+6385375	IN		Kekkera
+12994015	IN		Kesanakurru
+11643103	JP		Kōrimoto
+388575	NL		Leerdam	ليردام	Лердам
+49375	PH		Luna
+3924191	RU		Leninsky City District		Ленинский район
+3258079	CI		Logoualé
+11178719	CN		Libu Town
+13702879	CN		Lingqian Town
+23984607	ES		Lebrija
+10878431	CN		Lezhi Town
+10895839	CN		Liangshuijing Town, Sinan
+6473439	MA		Lahouaza	لحوازة
+20207583	MX		La Calera
+32138719	TW		Lekang Village
+126519775	ES		la Roca del Vallès
+990431	JP		Miyawaka	مياواكا، فوكوكا	Миявака
+1904351	US		Marengo	مارينغو	Маренго
+1898719	US		Myrtle Grove		Миртл-Гров
+3134431	VE		Michelena
+666079	NA		Maltahöhe		Мальтахёэ
+14250207	CN		Makou Town
+25247967	IN		Manirampur
+13005535	IN		Mannanur
+1913823	US		North Branch	نورث برانش	Норт-Бранч
+83679	SE		Nora	نورا، السويد.	Нора
+583647	GR		Nea Anchialos	نيا أنخيالوس	Неа Агхиалοс
+10907871	CN		Nanzhang Town
+6963167	IN		Nandalur
+60794591	IN		New Lands Tea Garden
+9951	NL		Oostzaan	أوستزان	Остзан
+3155423	PL		Osiek		Осек
+3355871	CI		Oress-Krobou
+1626079	BO		Portachuelo
+3388639	IT		Pinciano
+7200735	US		Plains Township
+23982303	ES		Padul
+60616415	IN		Patharghata
+32228831	DE		Poing
+945375	TR		Reyhanlı	الريحانية	Рейханлы
+13279	HR		Rab	راب	Раб
+627167	PH		Rosario
+300511	IT		Revò		Рево
+60804319	IN		Rampur
+60789215	IN		Rango Forest
+60616671	IN		Ramapur
+953567	US		Sonora	سونورا	Сонора
+20148959	MX		San Pedro Zacachimalpa
+2180831	US		Sweetwater	سويتواتر
+642783	US		St. Marys	ساينت ماريس	Сент-Мэрис
+2536927	US		Seekonk	سيكنك
+7433951	US		Scio Township	بلدة سكيو
+61275615	MX		Santa Lucía del Camino
+10866399	CN		Sanqu Town
+12226783	YE		Şayf	عزلة صيف
+652511	GB		Swanwick		Суонвик
+6119647	MX		San Rafael
+7413471	AR		San Bernardo del Tuyú		Сан-Бернардо-дель-Тую
+13912799	CN		Shunhua Town
+7501791	GB		Short Heath
+4442079	RU		Stepnovsky selsoviet		Степновский сельсовет
+282335	BR		Teixeira de Freitas	تيكسيرا دي فريتاس	Тейшейра-ди-Фрейтас
+2777567			Tamra, Jezreel Valley
+14416607	CN		Tanshui
+1001951	BO		Torotoro
+10922975	CN		Tangzitou Town
+24011487	ES		Tarancón
+11112671	CN		Tongyu Town, Tongguan
+27194591	PE		Tabalosos
+26631135	RU		Turtas		Туртас
+15703007	IN		Tirumaladevipeta
+726751	CU		Varadero	فاراديرو	Варадеро
+7913183	US		Van Buren Charter Township	بلدة فان بيورين تشارتر
+1282527	MX		Venado		Венадо
+13009119	IN		Vaddadi
+82911	DE		Weinstadt	وينشتات	Вайнштадт
+552671	DE		Waldmohr		Вальдмор
+1131743	JP		Wakabayashi-ku	واكاباياشي-كو	Вакабайяши
+584671	NZ		Waiuku
+10900959	CN		Wude Town
+1502687	US		West Lake Sammamish
+11092447	CN		Wanghong Town
+11084255	CN		Xinying Town
+10949855	CN		Xuanhua Town
+110270175	TW		Xinghua Village
+14145759	CN		Yushe
+3344095	PE		Yanahuanca
+96974047	TW		Yuxi Village
+2652127	UA		Zakharivka		Захарьевка
+14286559	CN		Zhangfeng Town
+13881055	CN		Zhaochuan Town
+11075807	CN		Zhaba
+4182751	RU		Zabrody		Заброды

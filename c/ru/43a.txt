@@ -1,0 +1,3456 @@
+235	Монако	MC	Monaco		княжество монако
+1899	Киев	UA	Kyiv
+656	Санкт-Петербург	RU	Saint Petersburg		культурная столица россии
+85	Каир	EG	Cairo
+8684	Сеул	KR	Seoul		кэидзе
+43387	Эдирне	TR	Edirne		капыкуле
+4361	Куритиба	BR	Curitiba
+34600	Киото	JP	Kyoto
+34600	Киото	JP	Kyoto		киото киото
+34600	Киото	JP	Kyoto		кето
+1748	Копенгаген	DK	Copenhagen
+585	Осло	NO	Oslo		кристиания
+5838	Кабул	AF	Kabul
+5838	Кабул	AF	Kabul		кабура
+5838	Кабул	AF	Kabul		кубха
+5465	Кейптаун	ZA	Cape Town	Западно-Капская провинция
+1865	Куала-Лумпур	MY	Kuala Lumpur
+3646	Краснодар	RU	Krasnodar
+3838	Киншаса	CD	Kinshasa
+1770	Таллин	EE	Tallinn		колывань
+8660	Карачи	PK	Karachi
+1533	Каракас	VE	Caracas
+1880	Консепсьон	CL	Concepción
+1348	Калькутта	IN	Kolkata
+3114	Канберра	AU	Canberra
+2316	Курув	PL	Kurów
+3037	Катманду	NP	Kathmandu
+21197	Кишинёв	MD	Chișinău
+21197	Кишинёв	MD	Chișinău		кишинэу
+16572	Гуанчжоу	CN	Guangzhou		кантон
+365	Кёльн	DE	Cologne
+3894	Кампала	UG	Kampala
+31487	Краков	PL	Kraków
+2900	Кито	EC	Quito
+1874	Одесса	UA	Odesa		качибеи
+38283	Иокогама	JP	Yokohama		канагава иокохама
+38283	Иокогама	JP	Yokohama		канагава иокогама
+35178	Эль-Кувейт	KW	Kuwait City		кувеит
+36036	Львов	UA	Lviv		культурная столица украины
+3859	Кигали	RW	Kigali
+3733	Конакри	GN	Conakry
+3889	Мапуту	MZ	Maputo		кам фумо
+900	Казань	RU	Kazan
+16567	Колумбус	US	Columbus	Огайо
+1959	Коньсковоля	PL	Końskowola
+7903	Касабланка	MA	Casablanca
+34692	Кингстон	JM	Kingston
+34692	Кингстон	JM	Kingston		кингстон ямаика
+10690	Кардифф	GB	Cardiff
+1829	Калининград	RU	Kaliningrad
+1829	Калининград	RU	Kaliningrad		кенигсберг
+1829	Калининград	RU	Kaliningrad		королевец
+1829	Калининград	RU	Kaliningrad		калининградскии городскои округ
+588	Катовице	PL	Katowice
+588	Катовице	PL	Katowice		катовицы
+588	Катовице	PL	Katowice		каттовиц
+35381	Коломбо	LK	Colombo
+36312	Калгари	CA	Calgary
+891	Нижний Новгород	RU	Nizhny Novgorod		карман россии
+2145	Квебек	CA	Quebec City
+48256	Днепр	UA	Dnipro		красноднепровск
+4115712	Каунас	LT	Kaunas
+4115712	Каунас	LT	Kaunas		ковно
+4115712	Каунас	LT	Kaunas		ковна
+894	Самара	RU	Samara		куибышев
+48320	Кобе	JP	Kobe
+48320	Кобе	JP	Kobe		кобэ хего
+48320	Кобе	JP	Kobe		кобэ
+48320	Кобе	JP	Kobe		кобе хего
+350	Кембридж	GB	Cambridge
+79980	Варанаси	IN	Varanasi		каши
+1707	Киль	DE	Kiel
+1707	Киль	DE	Kiel		киль город
+37320	Кливленд	US	Cleveland	Огайо
+1903	Катания	IT	Catania
+1040	Карлсруэ	DE	Karlsruhe
+1040	Карлсруэ	DE	Karlsruhe		карлсруе
+79990	Крайстчерч	NZ	Christchurch
+79990	Крайстчерч	NZ	Christchurch		краисчерч
+182852	Куньмин	CN	Kunming
+919	Красноярск	RU	Krasnoyarsk
+919	Красноярск	RU	Krasnoyarsk		кызылъяр
+51103	Кали	CO	Cali
+41819	Канзас-Сити	US	Kansas City
+79857	Конья	TR	Konya	Конья
+66568	Канпур	IN	Kanpur
+48338	Кайсери	TR	Kayseri
+48338	Кайсери	TR	Kayseri		кесария каппадокииская
+48338	Кайсери	TR	Kayseri		каппадокииская кесария
+48338	Кайсери	TR	Kayseri		кесарея каппадокииская
+38453	Колумбия	US	Columbia	Южная Каролина
+776965	Клайпеда	LT	Klaipėda
+657461	Картахена	CO	Cartagena
+39984	Канны	FR	Cannes
+100188	Клуж-Напока	RO	Cluj-Napoca
+100188	Клуж-Напока	RO	Cluj-Napoca		колошвар
+100188	Клуж-Напока	RO	Cluj-Napoca		клюж напока
+100188	Клуж-Напока	RO	Cluj-Napoca		коложвар
+162279	Куопио	FI	Kuopio
+41963	Шри-Джаяварденепура-Котте	LK	Sri Jayawardenepura Kotte		котте
+2795	Хемниц	DE	Chemnitz		карл маркс штадт
+42168	Клермон-Ферран	FR	Clermont-Ferrand
+205047	Иракский Курдистан	IQ	Kurdistan Region of Iraq		курдистан
+205047	Иракский Курдистан	IQ	Kurdistan Region of Iraq		курдскии автономныи регион
+43595	Котону	BJ	Cotonou
+5582862	Куско	PE	Cusco
+40881	Карсон-Сити	US	Carson City
+40881	Карсон-Сити	US	Carson City		карсон сити невада
+44210	Кордова	AR	Córdoba
+28249	Конкорд	US	Concord	Нью-Гэмпшир
+1800	Кочин	IN	Kochi
+1800	Кочин	IN	Kochi		коччи
+164234	Кавасаки	JP	Kawasaki	Канагава
+164234	Кавасаки	JP	Kawasaki	Канагава	канагава кавасаки
+164234	Кавасаки	JP	Kawasaki	Канагава	кавасаки канагава
+49258	Колорадо-Спрингс	US	Colorado Springs
+170573	Кум	IR	Qom
+41699	Кастри	LC	Castries
+41699	Кастри	LC	Castries		кастрис
+132830	Дуала	CM	Douala		камерун
+132830	Дуала	CM	Douala		камерунштадт
+2865	Кассель	DE	Kassel
+45604	Кандагар	AF	Kandahar
+45604	Кандагар	AF	Kandahar		кандахар
+44401	Кайенна	FR	Cayenne
+44401	Кайенна	FR	Cayenne		каиена
+1308	Комо	IT	Como
+36647	Корк	IE	Cork
+1475	Кесон-Сити	PH	Quezon City
+41185	Кан	FR	Caen
+8969	Канкун	MX	Cancún
+6454	Кале	FR	Calais
+182059	Кумаси	GH	Kumasi
+41753	Клагенфурт-ам-Вёртерзе	AT	Klagenfurt am Wörthersee
+3159	Курск	RU	Kursk
+3104	Кобленц	DE	Koblenz
+2288	Тверь	RU	Tver		калинин
+41283	Кванджу	KR	Gwangju
+79808	Констанца	RO	Constanța
+25262	Камау	VN	Cà Mau
+484706	Караганда	KZ	Karaganda
+484706	Караганда	KZ	Karaganda		караганды
+25409	Кошице	SK	Košice
+25409	Кошице	SK	Košice		кашша
+25409	Кошице	SK	Košice		кашшо
+25409	Кошице	SK	Košice		кошицы
+25409	Кошице	SK	Košice		кашау
+6225	Ковентри	GB	Coventry
+6231	Кремона	IT	Cremona
+41474	Кингстаун	VC	Kingstown
+172415	Кутаиси	GE	Kutaisi
+2837	Калуга	RU	Kaluga
+182984	Кано	NG	Kano
+36529	Кередж	IR	Karaj
+36529	Кередж	IR	Karaj		карадж
+131290	Гянджа	AZ	Ganja		кировобад
+131290	Гянджа	AZ	Ganja		кировабад
+157137	Кривой Рог	UA	Kryvyi Rih
+157137	Кривой Рог	UA	Kryvyi Rih		кривои рог украина
+157137	Кривой Рог	UA	Kryvyi Rih		кривои рог днепропетровская область
+6066	Кемерово	RU	Kemerovo
+116341	Корча	AL	Korçë
+3883	Катандзаро	IT	Catanzaro
+170521	Кашгар	CN	Kashgar
+170521	Кашгар	CN	Kashgar		кашгария
+5384	Киров	RU	Kirov	Кировская область
+2805	Крефельд	DE	Krefeld
+9885	Коимбатур	IN	Coimbatore
+9885	Коимбатур	IN	Coimbatore		коимбатор
+9885	Коимбатур	IN	Coimbatore		коямпуттур
+9885	Коимбатур	IN	Coimbatore		коваи
+188806	Китакюсю	JP	Kitakyūshū
+216075	Кантхо	VN	Cần Thơ
+199909	Кербела	IQ	Karbala
+199909	Кербела	IQ	Karbala		карбала
+83965	Коджаэли	TR	Kocaeli Province
+83965	Коджаэли	TR	Kocaeli Province		коджаели
+49111	Кембридж	US	Cambridge
+49111	Кембридж	US	Cambridge		кеимбридж
+49111	Кембридж	US	Cambridge		кембридж массачусетс
+2592	Кострома	RU	Kostroma
+173121	Сантьяго-де-Керетаро	MX	Querétaro		керетаро
+199500	Гюмри	AM	Gyumri		кумаири
+199889	Кумамото	JP	Kumamoto
+3214	Котбус	DE	Cottbus
+81551	Конья	TR	Konya Province
+49242	Корпус-Кристи	US	Corpus Christi
+15674	Кагосима	JP	Kagoshima
+158292	Кропивницкий	UA	Kropyvnytskyi
+158292	Кропивницкий	UA	Kropyvnytskyi		кировоград
+158292	Кропивницкий	UA	Kropyvnytskyi		кирово
+5449	Йошкар-Ола	RU	Yoshkar-Ola		краснококшаиск
+187346	Константина	DZ	Constantine
+191130	Канадзава	JP	Kanazawa	Исикава
+185458	Кветта	PK	Quetta
+28729	Кожикоде	IN	Kozhikode
+28729	Кожикоде	IN	Kozhikode		каликат
+28729	Кожикоде	IN	Kozhikode		каликут
+168929	Кампу-Гранди	BR	Campo Grande
+168929	Кампу-Гранди	BR	Campo Grande		кампу гранде
+170762	Куяба	BR	Cuiabá
+170762	Куяба	BR	Cuiabá		куиаба
+180078	Керманшах	IR	Kermanshah
+168057	Крайова	RO	Craiova
+134703	Кахраманмараш	TR	Kahramanmaraş
+134703	Кахраманмараш	TR	Kahramanmaraş		кахраманмарас
+171617	Кампинас	BR	Campinas
+35135	Каталан	BR	Catalão
+29303	Кентербери	GB	Canterbury
+128147	Кингстон-апон-Халл	GB	Kingston upon Hull
+6049	Кызыл	RU	Kyzyl
+3834	Констанц	DE	Constance
+171810	Аланья	TR	Alanya		калонорос
+171357	Кечкемет	HU	Kecskemét
+384544	Карловы Вары	CZ	Karlovy Vary
+384544	Карловы Вары	CZ	Karlovy Vary		карлсбад
+5968	Кунео	IT	Cuneo
+183124	Кочабамба	BO	Cochabamba
+183124	Кочабамба	BO	Cochabamba		кочавамба
+157065	Керчь		Kerch
+157065	Керчь		Kerch		керич
+93910	Новокузнецк	RU	Novokuznetsk		кузнецкии острог
+152436	Кфар-Сава		Kfar Saba
+13372	Каррара	IT	Carrara
+102317	Кельце	PL	Kielce
+102317	Кельце	PL	Kielce		кельцы
+208471	Кайфэн	CN	Kaifeng
+171714	Керман	IR	Kerman
+188894	Кютахья	TR	Kütahya
+137271	Кота-Кинабалу	MY	Kota Kinabalu
+127063	Карс	TR	Kars
+6681	Кротоне	IT	Crotone
+283368	Эр-Ракка	SY	Raqqa		каллиник
+167394	Крагуевац	RS	Kragujevac
+220445	Кучинг	MY	Kuching
+203197	Канди	LK	Kandy
+1906	Казерта	IT	Caserta
+3758	Кайзерслаутерн	DE	Kaiserslautern
+25457	Карлстад	SE	Karlstad
+25457	Карлстад	SE	Karlstad		карльстад
+103011	Коринф	GR	Corinth
+103011	Коринф	GR	Corinth		кοринѳοс
+171882	Ларнака	CY	Larnaca		китии
+171882	Ларнака	CY	Larnaca		китион
+13379	Курган	RU	Kurgan
+13379	Курган	RU	Kurgan		курган город
+216847	Кукута	CO	Cúcuta
+133026	Коломна	RU	Kolomna	Московская область
+125905	Кимберли	ZA	Kimberley
+108155	Кундуз	AF	Kunduz
+108155	Кундуз	AF	Kunduz		кундуз город
+15092	Кастельон-де-ла-Плана	ES	Castellón de la Plana
+105037	Кальяо	PE	Callao
+37672	Кампора-Сан-Джованни	IT	Campora San Giovanni
+69007	Кур	CH	Chur
+154801	Комсомольск-на-Амуре	RU	Komsomolsk-on-Amur
+154801	Комсомольск-на-Амуре	RU	Komsomolsk-on-Amur		кна
+154801	Комсомольск-на-Амуре	RU	Komsomolsk-on-Amur		комса
+146723	Кисангани	CD	Kisangani
+54886	Куэнка	EC	Cuenca
+211760	Кульякан	MX	Culiacán
+156724	Кременчуг	UA	Kremenchuk
+156724	Кременчуг	UA	Kremenchuk		крюков посад
+156724	Кременчуг	UA	Kremenchuk		кременчуг город
+181578	Казвин	IR	Qazvin
+14155	Купанг	ID	Kupang
+26345	Кальмар	SE	Kalmar
+330531	Кота	IN	Kota
+40626	Таклобан	PH	Tacloban		канкабаток
+204245	Куэрнавака	MX	Cuernavaca
+189133	Кэрнс	AU	Cairns
+569766	Шахрисабз	UZ	Shahrisabz		кеш
+192541	Ктесифон	IQ	Ctesiphon
+12995	Кортрейк	BE	Kortrijk
+41970	Пятигорск	RU	Pyatigorsk		константиногорск
+115329	Камагуэй	CU	Camagüey
+25789	Карлскруна	SE	Karlskrona
+25789	Карлскруна	SE	Karlskrona		карлскрона
+25789	Карлскруна	SE	Karlskrona		карлскроны
+192155	Котка	FI	Kotka
+158491	Феодосия		Feodosiia		каффа
+158491	Феодосия		Feodosiia		кафа
+239870	Колумбус	US	Columbus	Джорджия
+152406	Кирьят-Гат		Kiryat Gat
+46135	Кретей	FR	Créteil
+489890	Коканд	UZ	Qoʻqon
+62337	Ванадзор	AM	Vanadzor		кировакан
+62337	Ванадзор	AM	Vanadzor		караклиса
+62337	Ванадзор	AM	Vanadzor		караклис
+33345	Евпатория		Yevpatoriya		кезлев
+33345	Евпатория		Yevpatoriya		керкинитида
+189471	Купертино	US	Cupertino
+243325	Кхулна	BD	Khulna
+163852	Коупавогюр	IS	Kópavogur
+163852	Коупавогюр	IS	Kópavogur		копавогур
+163852	Коупавогюр	IS	Kópavogur		копавогюр
+163852	Коупавогюр	IS	Kópavogur		коупавогур
+720937	Каэмшехр	IR	Qaem Shahr
+152418	Кармиэль		Karmiel
+262579	Караман	TR	Karaman
+459360	Кабинда	AO	Cabinda
+205327	Кананга	CD	Kananga
+180139	Градец-Кралове	CZ	Hradec Králové		кениггрец
+180139	Градец-Кралове	CZ	Hradec Králové		кениггрэц
+3868	Копьяпо	CL	Copiapó
+200267	Камакура	JP	Kamakura
+327413	Кирьят-Шмона		Kiryat Shmona
+3994	Кемптен	DE	Kempten
+321475	Коллам	IN	Kollam
+184163	Колчестер	GB	Colchester
+319242	Кесария Палестинская		Caesarea Maritima
+491123	Кызылорда	KZ	Kyzylorda
+207324	Каттак	IN	Cuttack
+234056	Кохима	IN	Kohima
+210197	Кукес	AL	Kukës
+33613	Краматорск	UA	Kramatorsk
+155569	Красногорск	RU	Krasnogorsk
+1015	Копер	SI	Koper
+202973	Кингстон	CA	Kingston
+651131	Кота-Бару	MY	Kota Bharu
+153676	Кисловодск	RU	Kislovodsk
+62868	Кошалин	PL	Koszalin
+1478	Калоокан	PH	Caloocan
+41158	Кортина-д’Ампеццо	IT	Cortina d'Ampezzo
+200251	Коти	JP	Kōchi-shi
+152602	Кирьят-Ата		Kiryat Ata
+193965	Каменец-Подольский	UA	Kamianets-Podilskyi
+488990	Костанай	KZ	Kostanay
+214485	Кисуму	KE	Kisumu
+80004	Коронел-Фабрисиану	BR	Coronel Fabriciano
+6737	Кастелламмаре-ди-Стабия	IT	Castellammare di Stabia
+44211	Корриентес	AR	Corrientes
+152501	Кирьят-Оно		Kiryat Ono
+184998	Капошвар	HU	Kaposvár
+192896	Карлайл	GB	Carlisle
+40623	Кведлинбург	DE	Quedlinburg
+194452	Каракол	KG	Karakol
+3810	Койайке	CL	Coyhaique
+200166	Китченер	CA	Kitchener
+14821	Кобург	DE	Coburg
+208005	Кыршехир	TR	Kırşehir
+174002	Коломб	FR	Colombes
+208318	Кадуна	NG	Kaduna
+328941	Кларксвилл	US	Clarksville	Теннесси
+462161	Кеноша	US	Kenosha
+152567	Кирьят-Моцкин		Kiryat Motzkin
+485186	Ки-Уэст	US	Key West
+485186	Ки-Уэст	US	Key West		кеи вест
+4197	Куксхафен	DE	Cuxhaven
+3617	Карловац	HR	Karlovac
+155915	Кастамону	TR	Kastamonu
+478207	Кенитра	MA	Kenitra
+155993	Кладно	CZ	Kladno
+240475	Кашан	IR	Kashan
+52842	Калиш	PL	Kalisz
+206881	Килис	TR	Kilis
+623159	Калькилия		Qalqilya
+189697	Карабюк	TR	Karabük
+152374	Кирьят-Бялик		Kiryat Bialik
+110017	Кашиас-ду-Сул	BR	Caxias do Sul
+1021	Крань	SI	Kranj
+156719	Каменское	UA	Kamyanske
+201932	Кофу	JP	Kofu
+188179	Курессааре	EE	Kuressaare
+188179	Курессааре	EE	Kuressaare		кингисепп
+188082	Чески-Крумлов	CZ	Český Krumlov		круммау
+188082	Чески-Крумлов	CZ	Český Krumlov		крумлов
+334577	Кесальтенанго	GT	Quetzaltenango
+36576	Кьензянг	VN	Kiên Giang
+42061	Коян	KR	Goyang
+27119	Коллинг	DK	Kolding
+817578	Куантан	MY	Kuantan
+491099	Карлсбад	US	Carlsbad	Калифорния
+210470	Катерини	GR	Katerini
+206891	Кырыккале	TR	Kırıkkale
+494707	Корона	US	Corona
+932886	Кадыкёй	TR	Kadıköy
+83232	Кируна	SE	Kiruna
+170693	Кеблавик	IS	Keflavík
+644008	Карши	UZ	Qarshi
+501543	Кирьят-Малахи		Kiryat Malachi
+33396	Куангнинь	VN	Quảng Ninh
+155309	Королёв	RU	Korolyov
+152387	Кирьят-Ям		Kiryat Yam
+206903	Кыркларели	TR	Kırklareli
+145507	Каспийск	RU	Kaspiysk
+204382	Коувола	FI	Kouvola
+59670	Колумбия	US	Columbia	Миссури
+61320	Колима	MX	Colima
+856003	Кланг	MY	Klang
+244146	Клируотер	US	Clearwater
+239580	Китве-Нкана	ZM	Kitwe
+487522	Клостернойбург	AT	Klosterneuburg
+462789	Кейп-Корал	US	Cape Coral
+319743	Касива	JP	Kashiwa
+320934	Куруме	JP	Kurume
+487119	Комптон	US	Compton
+319740	Кавагоэ	JP	Kawagoe	Сайтама
+15270	Кингисеппское городское поселение	RU	Kingisepp	Ленинградская область
+467487	Курасики	JP	Kurashiki
+264206	Корияма	JP	Kōriyama
+54452	Куманово	MK	Kumanovo
+223177	Каспер	US	Casper
+205119	Кахамарка	PE	Cajamarca
+232226	Келоуна	CA	Kelowna
+31583	Капан	AM	Kapan
+490643	Кокшетау		Kokshetau
+387136	Кавагути	JP	Kawaguchi
+155975	Кутна-Гора	CZ	Kutná Hora
+211952	Кушадасы	TR	Kuşadası
+206317	Кралево	RS	Kraljevo
+42097	Кёнджу	KR	Gyeongju
+12825018	Колон	PA	Colón City
+3635276	Карнул	IN	Kurnool
+59018	Какинада	IN	Kakinada
+212332	Канчипурам	IN	Kanchipuram
+152659	Кафр-Касем		Kafr Qasim
+178168	Косовска-Митровица		Mitrovica	Косово и Метохия
+26101	Касугаи	JP	Kasugai
+168152	Калансуа		Qalansawe
+207891	Коккола	FI	Kokkola
+223439	Куре	JP	Kure
+102445	Ковров	RU	Kovrov
+490441	Конкорд	US	Concord	Калифорния
+144170	Камышин	RU	Kamyshin
+1645	Кагаян-де-Оро	PH	Cagayan de Oro
+167155	Каламазу	US	Kalamazoo
+1134454	Коро	VE	Coro
+145810	Кизляр	RU	Kizlyar	Дагестан
+201442	Крушевац	RS	Kruševac
+658240	Карамай	CN	Karamay
+497952	Косигая	JP	Koshigaya
+49143	Куинси	US	Quincy	Массачусетс
+110011	Колобжег	PL	Kołobrzeg
+162083	Конотоп	UA	Konotop
+105444	Каменск-Уральский	RU	Kamensk-Uralsky
+193180	Каяани	FI	Kajaani
+178948	Кхаджурахо	IN	Khajuraho
+155455	Котлас	RU	Kotlas
+201391	Кохтла-Ярве	EE	Kohtla-Järve
+14805	Кауфбойрен	DE	Kaufbeuren
+949746	Кокс-Базар	BD	Cox's Bazar
+271917	Кусиро	JP	Kushiro
+376023	Касукабе	JP	Kasukabe
+56064	Колония-дель-Сакраменто	UY	Colonia del Sacramento
+486341	Куфштайн	AT	Kufstein
+167895	Каламата	GR	Kalamata
+26937	Кристианстад	SE	Kristianstad
+844091	Калабар	NG	Calabar
+244509	Кигома	TZ	Kigoma
+52193	Коломыя	UA	Kolomyia
+494690	Карсон	US	Carson
+193016	Кампина-Гранди	BR	Campina Grande
+846502	Куала-Тренгану	MY	Kuala Terengganu
+499196	Коста-Меса	US	Costa Mesa
+191793	Карвина	CZ	Karviná
+336661	Кена	EG	Qena
+271333	Контажен	BR	Contagem
+194325	Каноас	BR	Canoas
+42056	Каннын	KR	Gangneung
+499681	Кёр-д’Ален	US	Coeur d'Alene
+221921	Комодоро-Ривадавия	AR	Comodoro Rivadavia
+2640074	Кфар-Йона		Kfar Yona
+145457	Касимов	RU	Kasimov
+1615560	Кесария		Caesarea
+213278	Кодайра	JP	Kodaira
+155974	Кунгур	RU	Kungur
+138367	Камден	US	Camden	Нью-Джерси
+180176	Козани	GR	Kozani
+131266	Кремс-ан-дер-Донау	AT	Krems
+206760	Кирения	CY	Kyrenia
+15379	Кендари	ID	Kendari
+187352	Кавала	GR	Kavala
+319476	Кумана	VE	Cumaná
+689868	Кампус-дус-Гойтаказис	BR	Campos dos Goytacazes
+208403	Комотини	GR	Komotini
+491239	Кантон	US	Canton	Огайо
+128228	Киллин	US	Killeen
+208764	Катвейк	NL	Katwijk
+581999	Кальян-Домбивли	IN	Kalyan-Dombivli
+3871	Кокимбо	CL	Coquimbo
+153698	Клин	RU	Klin
+271404	Колвези	CD	Kolwezi
+686813	Кассала	SD	Kassala
+205832	Керкира	GR	Corfu
+221283	Кейп-Кост	GH	Cape Coast
+505557	Корал-Спрингс	US	Coral Springs
+128261	Карролтон	US	Carrollton	Техас
+852665	Кэри	US	Cary
+216902	Кабве	ZM	Kabwe
+156704	Ковель	UA	Kovel
+622830	Каруару	BR	Caruaru
+205681	Каскавел	BR	Cascavel
+493378	Калвер-Сити	US	Culver City
+30651	Кадапа	IN	Kadapa
+132043	Куляб	TJ	Kulob
+42082	Кимхэ	KR	Gimhae
+695511	Колледж-Стейшен	US	College Station
+506398	Клермонт	US	Claremont	Калифорния
+48472	Кёнеургенч	TM	Köneürgenç
+844008	Кент	US	Kent	штат Вашингтон
+64058	Кёниц	CH	Köniz
+52845	Конин	PL	Konin
+164197	Кослада	ES	Coslada
+146453	Калуш	UA	Kalush
+34205	Коберн-Таун	GB	Cockburn Town
+487921	Кальв	DE	Calw
+242874	Коганеи	JP	Koganei
+844908	Кроли	GB	Crawley
+155148	Копейск	RU	Kopeysk
+153380	Кинешма	RU	Kineshma
+735138	Кедайняй	LT	Kėdainiai
+6842	Клеве	DE	Kleve
+109092	Килкенни	IE	Kilkenny
+750569	Какогава	JP	Kakogawa
+192926	Казанлык	BG	Kazanlak
+34993	Курмайёр	IT	Courmayeur
+5640	Копривница	HR	Koprivnica
+534409	Кэрэн	ER	Keren
+79733	Кингмен	US	Kingman
+695565	Каунсил-Блафс	US	Council Bluffs
+693929	Кызылтепе	TR	Kızıltepe
+303794	Кловис	US	Clovis	Калифорния
+270787	Кисмайо	SO	Kismayo
+158904	Коростень	UA	Korosten
+144345	Канск	RU	Kansk
+203619	Кеми	FI	Kemi
+41106	Кумагая	JP	Kumagaya
+844033	Кенневик	US	Kennewick
+216835	Кап-Аитьен	HT	Cap-Haïtien
+473209	Камлупс	CA	Kamloops
+43981	Кетчикан	US	Ketchikan
+16048	Крайльсхайм	DE	Crailsheim
+3685	Калама	CL	Calama
+162890	Ксантен	DE	Xanten
+270225	Кинду	CD	Kindu
+1796771	Кётен	DE	Köthen
+158239	Кромержиж	CZ	Kroměříž
+720403	Кашмер	IR	Kashmar
+889555	Купянск	UA	Kupiansk
+2633158	Кафр-Кана		Kafr Kanna
+171080	Котор	ME	Kotor
+216853	Камайоре	IT	Camaiore
+210796	Комарно	SK	Komárno
+155281	Кулдига	LV	Kuldīga
+265555	Китами	JP	Kitami
+49197	Кранстон	US	Cranston
+740456	Кисивада	JP	Kishiwada
+42073	Куми	KR	Gumi
+212561	Кэлэраши	RO	Călărași
+318306	Келимане	MZ	Quelimane
+261887	Киквит	CD	Kikwit
+241122	Комрат	MD	Comrat
+496319	Касихара	JP	Kashihara
+629088	Калабасас	US	Calabasas
+985627	Корого	CI	Korhogo
+623049	Капфенберг	AT	Kapfenberg
+496472	Кувана	JP	Kuwana
+194164	Круя	AL	Krujë
+838782	Ковина	US	Covina
+846040	Камарильо	US	Camarillo
+271215	Корумба	BR	Corumbá
+42080	Кимпхо	KR	Gimpo
+1006296	Комилла	BD	Cumilla
+317834	Кокубундзи	JP	Kokubunji
+53870	Корильяно-Калабро	IT	Corigliano Calabro
+189305	Кюстендил	BG	Kyustendil
+15979	Кель	DE	Kehl
+389537	Комаки	JP	Komaki
+79853	Конуэй	US	Conway	Арканзас
+826068	Кросно	PL	Krosno
+937487	Кацина	NG	Katsina
+3898	Кастроп-Рауксель	DE	Castrop-Rauxel
+3873	Коронель	CL	Coronel
+335427	Кисарадзу	JP	Kisarazu
+941870	Колумбус	US	Columbus	Индиана
+816420	Кибдо	CO	Quibdó
+489825	Канге	KP	Kanggye
+612773	Красный Луч	UA	Khrustalnyi
+42057	Кодже	KR	Geoje
+176891	Карапикуиба	BR	Carapicuíba
+643215	Кокуитлам	CA	Coquitlam
+155947	Кузнецк	RU	Kuznetsk
+217047	Кемер	TR	Kemer
+735025	Кабу-Фриу	BR	Cabo Frio
+726993	Котабато-Сити	PH	Cotabato City
+222267	Каньякумари	IN	Kanniyakumari
+42075	Кунпхо	KR	Gunpo
+989283	Касур	PK	Kasur
+828782	Кильмес	AR	Quilmes
+144017	Каменск-Шахтинский	RU	Kamensk-Shakhtinsky
+7938	Кириши	RU	Kirishi
+138833	Ком-Омбо	EG	Kom Ombo
+825673	Кушинагар	IN	Kushinagar
+155968	Кумертау	RU	Kumertau
+691685	Керколди	GB	Kirkcaldy
+207999	Куусамо	FI	Kuusamo
+42069	Кванджу	KR	Gwangju	Кёнгидо
+331584	Кралендейк	NL	Kralendijk
+537853	Кармел	US	Carmel	Индиана
+1020776	Кабо-Сан-Лукас	MX	Cabo San Lucas
+46702	Кавая	AL	Kavajë
+679169	Комаягуа	HN	Comayagua
+738275	Карацу	JP	Karatsu
+36081	Куинён	VN	Quy Nhon
+748474	Корваллис	US	Corvallis
+210296	Ксанти	GR	Xanthi
+427559	Корал-Гейблс	US	Coral Gables
+734860	Капелле-ан-ден-Эйссел	NL	Capelle aan den IJssel
+389515	Кария	JP	Kariya
+605483	Кендзежин-Козле	PL	Kędzierzyn-Koźle
+3959	Керпен	DE	Kerpen
+16039783	Каримнагар	IN	Karimnagar
+634022	Кирю	JP	Kiryū
+3744	Кастро	CL	Castro
+753034	Калексико	US	Calexico
+165243	Константиновка	UA	Kostiantynivka	Донецкая область
+502023	Коацакоалькос	MX	Coatzacoalcos
+614890	Каннаудж	IN	Kannauj
+157598	Кульмбах	DE	Kulmbach
+874317	Канкан	GN	Kankan
+1721086	Кафр-Кара		Kafr Qara
+913209	Кокомо	US	Kokomo
+264665	Кицбюэль	AT	Kitzbühel
+192875	Кырджали	BG	Kardzhali
+817233	Каукая	BR	Caucaia
+3191660	Кабинда	CD	Kabinda
+213555	Корте	FR	Corte
+747599	Ковингтон	US	Covington	Кентукки
+1439157	Крисиума	BR	Criciúma
+936768	Керкленд	US	Kirkland
+669305	Котия	BR	Cotia
+260282	Конро	US	Conroe
+847677	Каолак	SN	Kaolack
+386677	Кусацу	JP	Kusatsu	Сига
+10014	Кампен	NL	Kampen
+14914	Косфельд	DE	Coesfeld
+852577	Карлсбад	US	Carlsbad	Нью-Мексико
+1136204	Камасари	BR	Camaçari
+1736959	Кацрин		Katzrin
+153715	Клинцы	RU	Klintsy
+578518	Катидрал-Сити	US	Cathedral City
+876526	Кхонкэн	TH	Khon Kaen
+460697	Кудугу	BF	Koudougou
+202565	Кутанс	FR	Coutances
+1030184	Конкорд	US	Concord	Северная Каролина
+7028	Камен	DE	Kamen
+145638	Кашира	RU	Kashira
+63905	Кройцлинген	CH	Kreuzlingen
+153663	Киселёвск	RU	Kiselyovsk
+926426	Козан	TR	Kozan
+1743479	Кирьят-Тивон		Kiryat Tiv'on
+583894	Киссимми	US	Kissimmee
+156337	Кяхта	RU	Kyakhta
+214344	Кочани	MK	Kočani
+849116	Кременец	UA	Kremenets
+846044	Карни	US	Kearney	Небраска
+16013	Кёнигс-Вустерхаузен	DE	Königs Wusterhausen
+328176	Кафр-эш-Шейх	EG	Kafr el-Sheikh
+985648	Колумбус	US	Columbus	Миссисипи
+470369	Колин	CZ	Kolín
+868660	Кингстон	US	Kingston	Нью-Йорк
+16978	Крымск	RU	Krymsk
+2652222	Кусейфе		Kuseife
+330007	Кунитати	JP	Kunitachi
+79889	Каса-Гранде	US	Casa Grande
+16973	Кропоткин	RU	Kropotkin
+42074	Кунсан	KR	Gunsan
+605160	Камза	AL	Kamëz
+716127	Кэчхон	KP	Kaechon
+154630	Когалым	RU	Kogalym
+155893	Кстово	RU	Kstovo
+849592	Колдуэлл	US	Caldwell	Айдахо
+634698	Кенема	SL	Kenema
+823988	Какегава	JP	Kakegawa
+124377	Кэнэри-Уорф	GB	Canary Wharf
+94800	Каландия		Kalandia
+467471	Касима	JP	Kashima	Ибараки
+926688	Коломбу	BR	Colombo
+79985	Кадьяк	US	Kodiak
+866294	Кейп-Джирардо	US	Cape Girardeau
+279951	Куддалор	IN	Cuddalore
+144264	Кандалакша	RU	Kandalaksha
+575750	Куинси	US	Quincy	Иллинойс
+732801	Калемие	CD	Kalemie
+153565	Кирово-Чепецк	RU	Kirovo-Chepetsk
+12988	Кнокке-Хейст	BE	Knokke-Heist
+2915534	Кфар-Манда		Kafr Manda
+846606	Колтон	US	Colton
+155331	Корсаков	RU	Korsakov
+641491	Какамигахара	JP	Kakamigahara
+81722	Каменц	DE	Kamenz
+145799	Кизилюрт	RU	Kizilyurt
+309355	Кикинда	RS	Kikinda
+247003	Кирьят-Арба		Kiryat Arba
+54732	Карлскуга	SE	Karlskoga
+841222	Кариасика	BR	Cariacica
+1028279	Кеймбридж	CA	Cambridge
+836836	Кога	JP	Koga	Ибараки
+158053	Краснодон	UA	Sorokyne
+146509	Кшешовице	PL	Krzeszowice
+16059	Клоппенбург	DE	Cloppenburg
+144234	Канаш	RU	Kanash
+172581	Катни	IN	Katni
+14866	Кирххайм-унтер-Текк	DE	Kirchheim unter Teck
+30963	Кингстон	AU	Kingston
+390792	Канума	JP	Kanuma
+11443	Кедири	ID	Kediri
+609350	Каваниси	JP	Kawanishi	Хиого
+55595	Кабанатуан	PH	Cabanatuan
+989492	Кордова	MX	Córdoba
+501090	Кастро-Урдьялес	ES	Castro Urdiales
+578351	Канкаки	US	Kankakee
+13030	Курико	CL	Curicó
+21184	Кёге	DK	Køge
+42066	Кванмён	KR	Gwangmyeong
+146435	Кимры	RU	Kimry
+216900	Керава	FI	Kerava
+1018884	Кабул		Kabul
+855724	Кампонгтям	KH	Kampong Cham
+154682	Козьмодемьянск	RU	Kozmodemyansk
+86536	Комаэ	JP	Komae
+986207	Карфур	HT	Carrefour
+208514	Книн	HR	Knin
+531958	Кайахога-Фолс	US	Cuyahoga Falls
+206954	Кастория	GR	Kastoria
+221189	Крапина	HR	Krapina
+478518	Калитея	GR	Kallithea
+319397	Кентшин	PL	Kętrzyn
+600893	Касама	ZM	Kasama
+995152	Каховка	UA	Kakhovka
+202160	Кутно	PL	Kutno
+523240	Конкорд	US	Concord	Массачусетс
+948219	Коачелла	US	Coachella
+156320	Кыштым	RU	Kyshtym
+921155	Кангар	MY	Kangar
+62677	Каракорум	MN	Karakorum
+79484	Калмен	US	Cullman
+387365	Камагая	JP	Kamagaya
+816699	Кулемборг	NL	Culemborg
+155349	Коряжма	RU	Koryazhma
+990145	Кларксдейл	US	Clarksdale
+155936	Кудымкар	RU	Kudymkar
+254428	Клифтон	US	Clifton	Нью-Джерси
+155767	Краснотурьинск	RU	Krasnoturyinsk
+646898	Комацу	JP	Komatsu
+243526	Кевелар	DE	Kevelaer
+989949	Кент	US	Kent	Огайо
+329754	Киёсе	JP	Kiyose
+155437	Котельнич	RU	Kotelnich
+333661	Кахокия	US	Cahokia
+925340	Канев	UA	Kaniv
+208329	Керкуолл	GB	Kirkwall
+994457	Касл-Рок	US	Castle Rock
+328975	Кобулети	GE	Kobuleti
+144969	Карабулак	RU	Karabulak
+496080	Кадома	JP	Kadoma
+15883	Камник	SI	Kamnik
+727181	Колар	IN	Kolar
+155624	Краснокаменск	RU	Krasnokamensk	Забайкальский край
+734541	Коносу	JP	Kōnosu-shi
+42059	Кёнсан	KR	Gyeongsan
+735563	Каарина	FI	Kaarina
+69364	Каруж	CH	Carouge
+235746	Кесеннума	JP	Kesennuma
+721060	Казерун	IR	Kazerun7kj
+189361	Клаксвуйк		Klaksvík
+569634	Кронберг	DE	Kronberg im Taunus
+637928	Кимицу	JP	Kimitsu
+503469	Кагул	MD	Cahul
+209698	Колхапур	IN	Kolhapur
+866307	Кеттеринг	US	Kettering
+817954	Кубатан	BR	Cubatão
+155108	Кондопога	RU	Kondopoga
+42071	Кури	KR	Guri
+12444	Кёнигсвинтер	DE	Königswinter
+47535	Куки	JP	Kuki
+214212	Кардица	GR	Kardítsa
+327977	Кежмарок	SK	Kežmarok
+714873	Кимчхэк	KP	Kimchaek
+1021220	Кечиорен	TR	Keçiören district
+155632	Краснокамск	RU	Krasnokamsk
+153609	Кировск	RU	Kirovsk	Мурманская область
+8693	Косвиг	DE	Coswig	Саксония
+858352	Кирисима	JP	Kirishima
+1003240	Каньйон-Сити	US	Cañon City
+1195983	Кохат	PK	Kohat
+375432	Кяхта	TR	Kâhta
+985559	Кловис	US	Clovis	Нью-Мексико
+248922	Кливленд-Хайтс	US	Cleveland Heights
+14895	Камп-Линтфорт	DE	Kamp-Lintfort
+587715	Кости	SD	Kosti
+781354	Капуртхала	IN	Kapurthala
+648810	Кру	GB	Crewe
+155615	Краснознаменск	RU	Krasnoznamensk	Московская область
+269447	Китцинген	DE	Kitzingen
+27161	Кёрфез	TR	Körfez
+819578	Каноя	JP	Kanoya
+68165	Клотен	CH	Kloten
+2670398	Кадима-Цоран		Tzoran-Kadima
+492778	Киффа	MR	Kiffa
+329503	Калгурли	AU	Kalgoorlie
+42078	Кимчхон	KR	Gimcheon
+935504	Коронель-Овьедо	PY	Coronel Oviedo
+502407	Киёсу	JP	Kiyosu
+646858	Камеяма	JP	Kameyama
+2632879	Кафр-Ясиф		Kafr Yasif
+284604	Клодзко	PL	Kłodzko
+1637538	Кабу-ди-Санту-Агостинью	BR	Cabo de Santo Agostinho
+986415	Коулун-Сити	CN	Kowloon City District
+2350295	Кременная	UA	Kreminna
+817278	Китахиросима	JP	Kitahiroshima	Хоккайдо
+939602	Корсикана	US	Corsicana
+2640159	Кирьят-Экрон		Kiryat Ekron
+933380	Колатина	BR	Colatina
+613602	Куинстаун	NZ	Queenstown
+527268	Кагуас	US	Caguas
+853175	Калиспелл	US	Kalispell
+956745	Кашито	AO	Caxito
+14929	Кемпен	DE	Kempen
+526335	Кестхей	HU	Keszthely
+494305	Кельхайм	DE	Kelheim
+72380	Курчатов	RU	Kurchatov
+42062	Конджу	KR	Gongju
+994452	Коммерс-Сити	US	Commerce City
+633996	Камеока	JP	Kameoka
+326582	Квидзын	PL	Kwidzyn
+767364	Кин	US	Keene
+604283	Кофс-Харбор	AU	Coffs Harbour
+955992	Кобрин	BY	Kobryn
+1315249	Кентау	KZ	Kentau
+1186956	Кфар-Тавор		Kfar Tavor
+819572	Каватинагано	JP	Kawachinagano
+754868	Камберленд	US	Cumberland	Мэриленд
+25096	Кабуайо-Сити	PH	Cabuyao
+820496	Конан	JP	Kōnan-shi	Айти
+157341	Кингс-Линн	GB	King's Lynn
+491603	Китеэ	FI	Kitee
+860729	Кара	TG	Kara
+577511	Карбондейл	US	Carbondale
+500877	Калимпонг	IN	Kalimpong
+161987	Красноперекопск		Yany Kapu
+723588	Кабимас	VE	Cabimas
+47084	Касуга	JP	Kasuga
+52578	Конкордия	AR	Concordia
+27455	Кунгэльв	SE	Kungälv
+668676	Колледж-Парк	US	College Park	Мэриленд
+207275	Кейла	EE	Keila
+42067	Кванъян	KR	Gwangyang
+845666	Канди	BJ	Kandi
+991464	Кеннер	US	Kenner
+16102	Корнвестхайм	DE	Kornwestheim
+241814	Кингспорт	US	Kingsport
+576562	Килмарнок	GB	Kilmarnock
+956690	Корнуолл	CA	Cornwall
+288781	Кенсингтон	GB	Kensington
+54758	Катринехольм	SE	Katrineholm
+1001316	Кеннесо	US	Kennesaw
+984534	Кун-Рапидс	US	Coon Rapids
+1321216	Куаутитлан-Искальи	MX	Cuautitlán Izcalli
+1921496	Кхаммам	IN	Khammam
+1816833	Конаев	KZ	Qonayev
+494537	Кронах	DE	Kronach
+534957	Клиберн	US	Cleburne
+1740527	Кхамбхат	IN	Khambhat
+145583	Качканар	RU	Kachkanar
+155955	Куйбышев	RU	Kuybyshev
+406358	Кофоридуа	GH	Koforidua
+676421	Клинтон	US	Clinton	Айова
+494621	Книттельфельд	AT	Knittelfeld
+525007	Кервилл	US	Kerrville
+507854	Карлштадт	DE	Karlstadt am Main
+1788115	Кретинга	LT	Kretinga
+155405	Котельники	RU	Kotelniki
+145073	Карачаевск	RU	Karachayevsk
+509355	Кёнигсбрунн	DE	Königsbrunn
+54769	Карлсхамн	SE	Karlshamn
+527748	Корор	PW	Koror
+983498	Карагуататуба	BR	Caraguatatuba
+154661	Козельск	RU	Kozelsk
+916603	Коди	US	Cody
+155785	Красноуфимск	RU	Krasnoufimsk
+496412	Куроиси	JP	Kuroishi
+1852070	Карролтон	US	Carrollton	Джорджия
+1482	Кавит-сити	PH	Cavite City
+7088	Карст	DE	Kaarst
+740974	Куликоро	ML	Koulikoro
+581179	Камина	CD	Kamina
+146468	Кинель	RU	Kinel
+504590	Клаусталь-Целлерфельд	DE	Clausthal-Zellerfeld
+33994	Куангнгай	VN	Quảng Ngãi
+428829	Карнарвон	GB	Caernarfon
+1004438	Каш	TR	Kaş
+2916342	Карней-Шомрон		Karnei Shomron
+215832	Кристинехамн	SE	Kristinehamn
+2570492	Кфар-Хабад		Kfar Chabad
+963572	Керквуд	US	Kirkwood
+156837	Костшин-над-Одрой	PL	Kostrzyn nad Odrą
+695917	Китаками	JP	Kitakami
+313640	Куч-Бихар	IN	Cooch Behar
+209423	Киркенес	NO	Kirkenes
+257859	Кам	DE	Cham
+976999	Каньон	US	Canyon
+126470821	Кохав-Яир-Цур-Игаль		Kokhav Ya'ir-Tzur Yig'al
+154704	Кола	RU	Kola
+335769	Кафр-эд-Даввар	EG	Kafr el-Dawwar
+397905	Колумбия	US	Columbia	Мэриленд
+828753	Коронадо	US	Coronado
+329790	Камаиси	JP	Kamaishi
+68953	Камархати	IN	Kamarhati
+766464	Кая	BF	Kaya
+268916	Коттидж-Гров	US	Cottage Grove	Миннесота
+69216	Кюснахт	CH	Küsnacht
+120103	Кага	JP	Kaga
+816728	Кётанабе	JP	Kyōtanabe-shi
+153434	Киржач	RU	Kirzhach
+625458	Кармел	US	Carmel-by-the-Sea	Калифорния
+625154	Комаром	HU	Komárom
+158088	Кавадарци	MK	Kavadarci
+145115	Карачев	RU	Karachev
+953506	Кадахи	US	Cudahy
+500147	Корбах	DE	Korbach
+2213391	Кройдон	GB	Croydon
+652856	Калафат	RO	Calafat
+14128	Кота-Бима	ID	Bima
+156284	Кушва	RU	Kushva
+155379	Костомукша	RU	Kostomuksha
+2389508	Кфар-Шмарьягу		Kfar Shmaryahu
+588482	Карпинтерия	US	Carpinteria
+4789666	Каннур	IN	Kannur
+970495	Кингсвилл	US	Kingsville
+329775	Кишкунхалаш	HU	Kiskunhalas
+851680	Кадзо	JP	Kazo
+2576600	Кфар-Кама		Kfar Kama
+739449	Кримпен-ан-ден-Эйссел	NL	Krimpen aan den IJssel
+841316	Кудамацу	JP	Kudamatsu
+34995	Кобиха	BO	Cobija
+155066	Кярдла	EE	Kärdla
+6419813	Клауккала	FI	Klaukkala
+737468	Каламарья	GR	Kalamaria
+56110	Кильпуэ	CL	Quilpué
+2366487	Кирьят-Йеарим		Kiryat Ye'arim
+28374	Кунгсбакка	SE	Kungsbacka
+932391	Колумбус	US	Columbus	Небраска
+1992093	Коринт	US	Corinth
+16982	Курганинск	RU	Kurganinsk
+155541	Красноармейск	RU	Krasnoarmeysk	Московская область
+840962	Консепсьон	PY	Concepción
+153787	Ковылкино	RU	Kovylkino
+994925	Корби	GB	Corby
+14571	Кринс	CH	Kriens
+154747	Кольчугино	RU	Kolchugino
+853805	Кани	JP	Kani
+908972	Кайдзука	JP	Kaizuka
+858357	Катори	JP	Katori
+155095	Конаково	RU	Konakovo
+369383	Казатин	UA	Koziatyn
+913266	Кус-Бей	US	Coos Bay
+5999	Кройцталь	DE	Kreuztal
+10762	Кольдиц	DE	Colditz
+852653	Коко-Бич	US	Cocoa Beach
+316841	Карлово	BG	Karlovo
+155276	Коркино	RU	Korkino
+846146	Кламат-Фолс	US	Klamath Falls
+776648	Карни	US	Kearny	Нью-Джерси
+633983	Касивадзаки	JP	Kashiwazaki
+988906	Коконат-Крик	US	Coconut Creek
+503185	Конц	DE	Konz
+1006338	Кришнанагар	IN	Krishnanagar
+16971	Кореновск	RU	Korenovsk
+145406	Карпинск	RU	Karpinsk
+16042	Коршенбройх	DE	Korschenbroich
+696643	Касиба	JP	Kashiba
+841309	Кайнан	JP	Kainan
+984581	Кастаньял	BR	Castanhal
+302912	Какамега	KE	Kakamega
+266071	Красная Поляна	RU	Krasnaya Polyana	Краснодарский край
+2670720	Каршияка	TR	Karşıyaka district
+957934	Краун-Пойнт	US	Crown Point
+143775	Калязин	RU	Kalyazin
+107624	Калапан	PH	Calapan
+2915542	Кфар-Врадим		Kfar Vradim
+211703	Карлоу	IE	Carlow
+753864	Куробэ	JP	Kurobe
+841342	Канелонес	UY	Canelones
+985304	Коньерс	US	Conyers
+1515177	Куна	US	Kuna
+642006	Кураёси	JP	Kurayoshi
+876549	Кампот	KH	Kampot
+917540	Коммерс	US	Commerce	Калифорния
+542154	Коронадаль	PH	Koronadal
+983683	Катандува	BR	Catanduva
+847584	Кока	JP	Kōka-shi
+723811	Капьята	PY	Capiatá
+243554	Калькар	DE	Kalkar
+496506	Китаката	JP	Kitakata
+623382	Килларни	IE	Killarney
+79422	Кенай	US	Kenai
+995413	Кпалиме	TG	Kpalimé
+983723	Красник	PL	Kraśnik
+145261	Каргополь	RU	Kargopol
+208287	Кауниайнен	FI	Kauniainen
+2029146	Каннаполис	US	Kannapolis
+845851	Касама	JP	Kasama
+376246	Клирлейк	US	Clearlake
+494786	Канхвадо	KR	Ganghwa Island
+597594	Китанагоя	JP	Kitanagoya
+396579	Каштела	HR	Kaštela
+498219	Квакенбрюк	DE	Quakenbrück
+939959	Куаутла	MX	Cuautla de Morelos
+15273	Кировск	RU	Kirovsk	Ленинградская область
+144209	Камышлов	RU	Kamyshlov
+30617	Картаго	CR	Cartago
+986629	Крофордсвилл	US	Crawfordsville
+599333	Кибия		Qibya
+570057	Карбен	DE	Karben
+261892	Кратьэх	KH	Kratié
+840595	Камису	JP	Kamisu
+325882	Кохав-Яаков		Kokhav Ya'akov
+697002	Кинокава	JP	Kinokawa
+570312	Консельейру-Лафаети	BR	Conselheiro Lafaiete
+1761143	Камаражиби	BR	Camaragibe
+873583	Касивара	JP	Kashiwara
+20070	Криммичау	DE	Crimmitschau
+153684	Климовск	RU	Klimovsk
+941136	Крузейру-ду-Сул	BR	Cruzeiro do Sul
+577478	Кристал Лэйк	US	Crystal Lake
+145476	Касли	RU	Kasli
+962118	Кливленд	US	Cleveland	Теннесси
+145735	Кизел	RU	Kizel
+52853	Коло	PL	Koło
+577309	Каи	JP	Kai
+478038	Кишкунфеледьхаза	HU	Kiskunfélegyháza
+2207351	Кантон	US	Canton	Джорджия
+1986600	Катлер-Бей	US	Cutler Bay
+153490	Киров	RU	Kirov	Калужская область
+158079	Кичево	MK	Kičevo
+214347	Килкис	GR	Kilkis
+155963	Кулебаки	RU	Kulebaki
+274193	Кап-д’Ай	FR	Cap-d'Ail
+42064	Квачхон	KR	Gwacheon
+523000	Китале	KE	Kitale
+583137	Кидапаван	PH	Kidapawan
+913487	Коркоран	US	Corcoran
+957697	Кашуэйринья	BR	Cachoeirinha
+531446	Клермонт	US	Clermont	Флорида
+982554	Коппелл	US	Coppell
+985299	Куин-Крик	US	Queen Creek
+1507709	Камас	US	Camas
+145717	Кемь	RU	Kem
+1805206	Камета	BR	Cametá
+5675279	Колумбия	US	Columbia	Теннесси
+502749	Кохем	DE	Cochem
+850515	Косай	JP	Kosai
+849439	Копршивнице	CZ	Kopřivnice
+659841	Корнойбург	AT	Korneuburg
+155829	Красный Сулин	RU	Krasny Sulin
+861270	Канъондзи	JP	Kan'onji
+166866	Кресент-Сити	US	Crescent City
+659823	Конуэй	US	Conway	Южная Каролина
+988926	Купер-Сити	US	Cooper City
+986322	Кангасала	FI	Kangasala
+990352	Кидзугава	JP	Kizugawa
+626537	Комин	FR	Comines
+868654	Келсо	US	Kelso
+939758	Калайоки	FI	Kalajoki
+819646	Катано	JP	Katano
+864100	Катима-Мулило	NA	Katima Mulilo
+1012975	Кахулуи	US	Kahului
+2013225	Кодо	BR	Codó
+639667	Келькхайм	DE	Kelkheim
+2160189	Кдумим		Kedumim
+469189	Курихара	JP	Kurihara
+39578	Корми	MT	Qormi
+492390	Кальтенкирхен	DE	Kaltenkirchen
+1012688	Кортез	US	Cortez
+932346	Картерсвилл	US	Cartersville
+396536	Кутина	HR	Kutina
+997107	Кашиас	BR	Caxias
+996616	Камбернолд	GB	Cumbernauld
+253445	Кольбермор	DE	Kolbermoor
+155912	Кувандык	RU	Kuvandyk
+79423	Кабот	US	Cabot
+1789604	Крнов	CZ	Krnov
+1002090	Кильякольо	BO	Quillacollo
+518204	Кверфурт	DE	Querfurt
+997121	Криби	CM	Kribi
+155902	Кубинка	RU	Kubinka
+160884	Китмансхуп	NA	Keetmanshoop
+145621	Кашин	RU	Kashin
+577862	Кальюмет-Сити	US	Calumet City
+68111	Кьяссо	CH	Chiasso
+1000353	Краби	TH	Krabi
+1871106	Клайв	US	Clive
+935454	Коптос	EG	Qift
+1020122	Калиновка	UA	Kalynivka	Винницкая область
+239121	Канчанабури	TH	Kanchanaburi
+219110	Каменна-Гура	PL	Kamienna Góra
+217057	Клонмел	IE	Clonmel
+155597	Краснозаводск	RU	Krasnozavodsk
+1004897	Крату	BR	Crato
+39596	Кёнигслуттер-ам-Эльм	DE	Königslutter am Elm
+626721	Калибо	PH	Kalibo
+155774	Красноуральск	RU	Krasnouralsk
+1020700	Кастро-Валли	US	Castro Valley
+770187	Каминояма	JP	Kaminoyama
+773225	Кеведо	EC	Quevedo
+496499	Кадзуно	JP	Kazuno
+5992	Каухайоки	FI	Kauhajoki
+966460	Керксвилл	US	Kirksville
+857285	Китамото	JP	Kitamoto
+1362669	Кентвуд	US	Kentwood
+1009199	Килифи	KE	Kilifi
+997047	Кумба	CM	Kumba
+1022996	Калхун	US	Calhoun
+143839	Каменка	RU	Kamenka	Пензенская область
+61663	Корнталь-Мюнхинген	DE	Korntal-Münchingen
+317217	Касарагод	IN	Kasaragod
+214942	Казинцбарцика	HU	Kazincbarcika
+569661	Кёнигштайн	DE	Königstein im Taunus	Гессен
+1800756	Кеймадус	BR	Queimados
+129421	Калифорнийский университет в Девисе	US	University of California, Davis
+2597901	Катхуа	IN	Kathua
+2279529	Конак	TR	Konak
+46866	Клингенталь	DE	Klingenthal
+646780	Катагами	JP	Katagami
+387211	Камогава	JP	Kamogawa
+951495	Кешан	TR	Keşan
+145426	Карталы	RU	Kartaly
+144123	Камызяк	RU	Kamyzyak
+513897	Кётанго	JP	Kyōtango-shi
+1026376	Кампу-Ларгу	BR	Campo Largo
+79810	Коцебу	US	Kotzebue
+276860	Кнурув	PL	Knurów
+155515	Кохма	RU	Kokhma
+577336	Калбайог	PH	Calbayog
+847543	Кацуяма	JP	Katsuyama
+221203	Какорток	GL	Qaqortoq
+7705	Коммунар	RU	Kommunar	Ленинградская область
+15886	Кршко	SI	Krško
+844417	Каменный город	TZ	Stone Town
+201557	Кярки	AZ	Karki
+153549	Кировград	RU	Kirovgrad
+2456192	Куквилл	US	Cookeville
+725826	Кумла	SE	Kumla
+399083	Квекве	ZW	Kwekwe
+1026445	Кабанкалан	PH	Kabankalan
+984613	Кеттеринг	GB	Kettering
+986526	Касерис	BR	Cáceres
+143614	Калачинск	RU	Kalachinsk
+154725	Колпашево	RU	Kolpashevo
+732125	Калифорния Сити	US	California City
+726565	Кикугава	JP	Kikugawa
+1380739	Кортленд	US	Cortland
+985822	Капири-Мпоши	ZM	Kapiri Mposhi
+102435	Калач-на-Дону	RU	Kalach-na-Donu
+1762871	Кайзер	US	Keizer
+1015752	Канибадам	TJ	Konibodom
+733093	Ков	IE	Cóbh
+919017	Куна-Яла	PA	Guna Yala
+925424	Крайстчерч	GB	Christchurch
+26485	Келлер	US	Keller
+144844	Карабаш	RU	Karabash
+79364	Клантон	US	Clanton
+504803	Крумбах	DE	Krumbach
+986387	Карденас	CU	Cárdenas
+56108	Кильота	CL	Quillota
+765793	Кучан	IR	Quchan
+2046869	Клэрмор	US	Claremore
+249454	Кеймбридж	US	Cambridge	Огайо
+966819	Кира	UG	Kira Town
+602976	Клатови	CZ	Klatovy
+516623	Квикборн	DE	Quickborn
+148985	Костополь	UA	Kostopil
+146419	Кимовск	RU	Kimovsk
+2915658	Кафр-Бара		Kafr Bara
+381560	Кадома	ZW	Kadoma
+2086257	Кантон	US	Canton	Мичиган
+986168	Коко	US	Cocoa
+1006282	Кодунгаллур	IN	Kodungallur
+768356	Кога	JP	Koga	Фукуока
+823493	Комацусима	JP	Komatsushima
+42077	Кимдже	KR	Gimje
+336724	Кальюб	EG	Qalyub
+80067	Кулидж	US	Coolidge
+2361035	Кендалл	US	Kendall
+755862	Кеймбридж	US	Cambridge	Мэриленд
+153749	Ковдор	RU	Kovdor
+990168	Китли	GB	Keighley
+948168	Клейтон	US	Clayton	Калифорния
+838657	Коморо	JP	Komoro
+135959	Каакупе	PY	Caacupé
+1998325	Кантон	US	Canton	Миссисипи
+550623	Кенцинген	DE	Kenzingen
+494533	Конде-сюр-л’Эско	FR	Condé-sur-l'Escaut
+2890184	Кисра-Смеа		Kisra-Sumei
+1823331	Касселберри	US	Casselberry
+1773340	Камбе	BR	Cambé
+155088	Красныстав	PL	Krasnystaw
+1070175	Кумра	TD	Koumra
+859290	Клоке	US	Cloquet
+149190	Коростышев	UA	Korostyshiv
+1012824	Кадирли	TR	Kadirli
+857194	Конан	JP	Konan	Сига
+863739	Касаока	JP	Kasaoka
+935784	Косцежина	PL	Kościerzyna
+277669	Кайл	US	Kyle
+50178	Кауаян	PH	Cauayan
+144057	Камень-на-Оби	RU	Kamen-na-Obi
+1193960	Ковингтон	US	Covington	Джорджия
+155560	Красновишерск	RU	Krasnovishersk
+431845	Кусон	KP	Kusong
+2015760	Кара-Балта	KG	Kara-Balta
+2153124	Крествью	US	Crestview
+477171	Козлук	TR	Kozluk
+326771	Кувен	BE	Couvin
+1940361	Коллиервилл	US	Collierville
+732549	Киокак	US	Keokuk
+754725	Карей	RO	Carei
+1913878	Коралвилл	US	Coralville
+744704	Кемиярви	FI	Kemijärvi
+985833	Клактон-он-Си	GB	Clacton-on-Sea
+612541	Крив-Кер	US	Creve Coeur
+1692	Кабадбаран	PH	Cabadbaran
+155426	Котельниково	RU	Kotelnikovo
+1978865	Коламбия-Хайтс	US	Columbia Heights
+465545	Коксейде	BE	Koksijde
+981796	Кейти	US	Katy
+532408	Коннерсвилл	US	Connersville
+153392	Киреевск	RU	Kireyevsk
+325164	Каес	ML	Kayes
+729304	Картидж	US	Carthage	Миссури
+992665	Каннок	GB	Cannock
+838654	Китаибараки	JP	Kitaibaraki City
+653545	Китаакита	JP	Kitaakita
+155553	Красноармейск	RU	Krasnoarmeysk	Саратовская область
+79926	Кларксвилл	US	Clarksville	Арканзас
+974745	Коньиц	BA	Konjic
+1729385	Каримгандж	IN	Sribhumi
+145012	Карасук	RU	Karasuk
+1003060	Келуш	PT	Queluz
+749189	Конарак	IN	Konark
+772817	Касумигаура	JP	Kasumigaura
+1629873	Кфар-Адумим		Kfar Adumim
+2915770	Каабия-Табаш-Хаджаджра		Ka'abiyye-Tabbash-Hajajre
+153511	Карупано	VE	Carúpano
+79446	Камден	US	Camden	Арканзас
+516567	Каппельн	DE	Kappeln
+966922	Клейтон	US	Clayton	Миссури
+380146	Курон-Веноста	IT	Graun im Vinschgau
+52889	Косьцян	PL	Kościan
+156209	Куртамыш	RU	Kurtamysh
+588640	Кенмор	US	Kenmore
+2444930	Колуса	US	Colusa
+1014125	Кемальпаша	TR	Kemalpaşa
+1626913	Крукстон	US	Crookston
+695911	Кудзи	JP	Kuji
+844056	Кайдзу	JP	Kaizu
+749196	Каслбар	IE	Castlebar
+635547	Кельстербах	DE	Kelsterbach
+696418	Кацуура	JP	Katsuura
+79463	Коттонвуд	US	Cottonwood
+144097	Камешково	RU	Kameshkovo
+143557	Калач	RU	Kalach
+1260929	Камоке	PK	Kamoke
+697662	Куссери	CM	Kousséri
+1643630	Кельбаджар	AZ	Kalbajar
+838684	Комагане	JP	Komagane
+659672	Кацураги	JP	Katsuragi
+148890	Киверцы	UA	Kivertsi
+498895	Колашин	ME	Kolašin	Колашин
+1020688	Кадис	PH	Cadiz
+6354	Кастель-Вискардо	IT	Castel Viscardo
+6424266	Кобар		Kobar
+867349	Константынув-Лодзинский	PL	Konstantynów Łódzki
+5718	Крижевцы	HR	Križevci
+2291811	Кфар-Эцион		Kfar Etzion
+130539	Караджабей	TR	Karacabey
+1012940	Кырыкхан	TR	Kırıkhan
+15264	Каменногорск	RU	Kamennogorsk
+819672	Кумано	JP	Kumano	Миэ
+851155	Касай	JP	Kasai
+83442	Куллу	IN	Kullu
+145567	Катайск	RU	Kataysk
+1519069	Кетчум	US	Ketchum
+1007719	Кисии	KE	Kisii
+522025	Кадольцбург	DE	Cadolzburg
+222472	Кливленд	US	Cleveland	Миссисипи
+844062	Киддерминстер	GB	Kidderminster
+1002525	Кюрпип	MU	Curepipe
+991020	Кошоктон	US	Coshocton
+846335	Кахоку	JP	Kahoku	Исикава
+994575	Кендал	GB	Kendal
+200763	Кирххаймболанден	DE	Kirchheimbolanden
+153412	Киренск	RU	Kirensk
+951659	Клэрмонт	US	Claremont
+155923	Кувшиново	RU	Kuvshinovo
+216119	Кивиыли	EE	Kiviõli
+532459	Кайлуа	US	Kailua
+2725457	Катия-Ла-Мар	VE	Catia La Mar
+742854	Кеуруу	FI	Keuruu
+248723	Косю	JP	Koshu
+1020709	Катбалоган	PH	Catbalogan
+985263	Коалинга	US	Coalinga
+195144	Карол-Стрим	US	Carol Stream
+121943	Крест-Хилл	US	Crest Hill
+2351757	Кадри	IN	Kadiri
+219766	Корсунь-Шевченковский	UA	Korsun-Shevchenkivskyi
+779614	Кингсберг	US	Kingsburg
+911709	Кикути	JP	Kikuchi
+868777	Коннеот	US	Conneaut
+754776	Кремница	SK	Kremnica
+1010228	Карлайл	US	Carlisle	Пенсильвания
+996804	Коффивилл	US	Coffeyville
+1723411	Комсар	GN	Kamsar
+696425	Какуда	JP	Kakuda
+1267403	Калининский район	RU	Kalininsky District	Санкт-Петербург
+2048581	Кинстон	US	Kinston
+983745	Камп-Верде	US	Camp Verde
+948360	Кристал	US	Crystal
+667103	Кафр-Миср		Kafr Misr
+727464	Консепсьон-дель-Уругвай	AR	Concepción del Uruguay
+2210265	Кордил	US	Cordele
+2430914	Кемальшехр	IR	Kamalshahr
+2087855	Кейро	US	Cairo	Джорджия
+873558	Коси	JP	Kōshi-shi
+679249	Калоча	HU	Kalocsa
+143813	Камбарка	RU	Kambarka
+545177	Кюнцельзау	DE	Künzelsau
+1484530	Канеохе	US	Kaneohe
+388435	Колледж-Парк	US	College Park	Джорджия
+569684	Кирхгайн	DE	Kirchhain
+990392	Кандзаки	JP	Kanzaki
+5569	Кирспе	DE	Kierspe
+877689	Ками	JP	Kami	Коти
+1010199	Кларксберг	US	Clarksburg
+1001991	Карабанчель	ES	Carabanchel
+174886	Катарман	PH	Catarman
+2777753	Кфар-ха-Ораним		Kfar HaOranim
+2235501	Кролевец	UA	Krolevets
+578396	Крива-Паланка	MK	Kriva Palanka
+973998	Килгор	US	Kilgore
+155122	Кондрово	RU	Kondrovo
+156066	Куровское	RU	Kurovskoye
+376901	Кама	JP	Kama
+656378	Каньон-Лейк	US	Canyon Lake
+325919	Кфар-Тапуах		Kfar Tapuach
+30934	Консепсьон	PH	Concepcion
+1984097	Клемсон	US	Clemson
+18774	Кучова	AL	Kuçovë
+6009	Каухава	FI	Kauhava
+984538	Кротошин	PL	Krotoszyn
+957089	Клир-Лейк	US	Clear Lake
+2204078	Кальба	AE	Kalba
+248378	Качаник	XK	Kaçanik
+576395	Корнинг	US	Corning	Нью-Йорк
+532803	Калау	DE	Calau
+835835	Кармартен	GB	Carmarthen
+3841	Колина	CL	Colina
+155133	Константиновск	RU	Konstantinovsk
+2496758	Кировское		Khrestivka
+745062	Крестон	US	Creston
+13289	Корчула	HR	Korčula
+156261	Куса	RU	Kusa
+684494	Касима	JP	Kashima	Сага
+1903180	Карролл	US	Carroll
+850359	Кицуки	JP	Kitsuki
+79472	Клей	US	Clay	Алабама
+6016	Курикка	FI	Kurikka
+61661	Кандерн	DE	Kandern
+6321	Кальви-делл-Умбрия	IT	Calvi dell'Umbria
+2633179	Каср-аль-Сир		Qasr al-Sir
+315851	Каркар	PH	Carcar
+145552	Катав-Ивановск	RU	Katav-Ivanovsk
+2550281	Клинтон	US	Clinton Township	Мичиган
+422197	Каттакурган	UZ	Kattakurgan
+79322	Ключборк	PL	Kluczbork
+842844	Каджаран	AM	Qajaran
+155489	Котовск	RU	Kotovsk
+986894	Кэпитола	US	Capitola
+2347569	Кызыл-Кыя	KG	Kyzyl-Kiya
+153655	Кирсанов	RU	Kirsanov
+154785	Комсомольск	RU	Komsomolsk	Ивановская область
+861283	Кобаяси	JP	Kobayashi
+2321706	Кингстон-апон-Темс	GB	Kingston upon Thames
+2916541	Кохав-ха-Шахар		Kokhav HaShahar
+1004659	Курталан	TR	Kurtalan
+2997606	Корнинг	US	Corning	Калифорния
+974075	Колливилл	US	Colleyville
+774973	Кэмпбелсвилл	US	Campbellsville
+1961680	Комитан-де-Домингес	MX	Comitán de Domínguez
+2121478	Каскелен	KZ	Kaskelen
+213178	Кунда	EE	Kunda
+1657994	Кунград	UZ	Kungrad
+2005284	Канби	US	Canby
+665761	Комин-Варнетон	BE	Comines-Warneton
+857293	Камо	JP	Kamo
+157034	Крушево	MK	Kruševo
+877164	Като	JP	Katō-shi
+530309	Карккила	FI	Karkkila
+376854	Караташ	TR	Karataş
+956954	Каспи	GE	Kaspi
+1101382	Калмунай	LK	Kalmunai
+143697	Калининск	RU	Kalininsk
+143722	Калтан	RU	Kaltan
+33116	Камрань	VN	Cam Ranh
+578989	Кевани	US	Kewanee
+1000461	Камень-Каширский	UA	Kamin-Kashyrskyi
+374636	Кеннетт	US	Kennett
+155745	Краснослободск	RU	Krasnoslobodsk	Мордовия
+913420	Кирьяс-Джоэль	US	Kiryas Joel
+990985	Калпепер	US	Culpeper
+1268163	Кульсары	KZ	Kulsary
+1030194	Кампана	AR	Campana
+1658752	Каган	UZ	Kagan
+983598	Калистога	US	Calistoga
+221214	Куджир	RO	Cugir
+1107962	Колдуотер	US	Coldwater
+720604	Кангавар	IR	Kangavar
+2010938	Колумбия-Сити	US	Columbia City
+2005238	Косцюшко	US	Kosciusko
+1099274	Клейтон	US	Clayton	Северная Каролина
+253851	Кодаиканал	IN	Kodaikanal
+613813	Кёсег	HU	Kőszeg
+1897952	Куштия	BD	Kushtia
+1005786	Казенга	AO	Cazenga
+982482	Куэро	US	Cuero
+565620	Кюлунгсборн	DE	Kühlungsborn
+502745	Кройссен	DE	Creußen
+1020096	Красилов	UA	Krasyliv
+2088176	Каргил	IN	Kargil
+1011016	Кварели	GE	Kvareli
+156046	Курильск	RU	Kurilsk
+430207	Комло	HU	Komló
+1026771	Кихеи	US	Kihei
+638592	Краслава	LV	Krāslava
+765594	Корве	IR	Qorveh
+1210015	Кага-Бандоро	CF	Kaga-Bandoro
+1822776	Корнелиус	US	Cornelius	Орегон
+1108185	Колрейн	GB	Coleraine
+2443471	Кендейл-Лейкс	US	Kendale Lakes
+505160	Кириц	DE	Kyritz
+1650594	Ки-Бискейн	US	Key Biscayne
+130069	Канаб	US	Kanab
+219745	Кировский район	RU	Kirovsky District, Saint Petersburg	Санкт-Петербург
+928609	Кловердейл	US	Cloverdale
+1363104	Канандейгуа	US	Canandaigua
+1007028	Коттидж-Гров	US	Cottage Grove	Орегон
+1650450	Котати	US	Cotati
+939771	Кухмо	FI	Kuhmo
+720059	Кухдешт	IR	Kuhdasht
+384755	Каварта-Лейкс	CA	Kawartha Lakes
+542606	Крайхталь	DE	Kraichtal
+990201	Кагызман	TR	Kağızman
+688557	Кран-Монтана	CH	Crans-Montana
+981520	Камерон	US	Cameron	Техас
+516578	Кисуцке Нове Место	SK	Kysucké Nové Mesto
+406227	Карнобат	BG	Karnobat
+877209	Конан	JP	Kōnan-shi	Коти
+772563	Каракараи	BR	Caracaraí
+22470	Кирн	DE	Kirn
+205956	Кандон	PH	Candon
+1018723	Котбридж	GB	Coatbridge
+1816589	Кус	EG	Qus
+1022973	Кроули	US	Crowley
+2028004	Корнелиус	US	Cornelius	Северная Каролина
+628311	Китти-Хоук	US	Kitty Hawk
+550434	Кёфлах	AT	Köflach
+22937	Кузель	DE	Kusel
+502934	Клингенберг-на-Майне	DE	Klingenberg am Main
+659042	Коридалос	GR	Korydallos
+186056	Кенге	CD	Kenge
+996502	Клайдбанк	GB	Clydebank
+1014171	Ковингтон	US	Covington	Луизиана
+1321824	Камигё	JP	Kamigyō-ku
+380987	Кокель	FR	Coquelles
+2915463	Кидар		Kedar
+1022512	Каронга	MW	Karonga
+516262	Кемнат	DE	Kemnath
+985966	Крус-Алта	BR	Cruz Alta
+2464084	Кантри-Клаб	US	Country Club
+873572	Кунисаки	JP	Kunisaki
+1000191	Кеймбридж	US	Cambridge	Миннесота
+154648	Кодинск	RU	Kodinsk
+2153623	Куссита	US	Cusseta
+1358965	Кёхоку	JP	Kōhoku-ku
+1004471	Кумлуджа	TR	Kumluca
+578911	Кантон	US	Canton	Иллинойс
+1031051	Камфа	VN	Cẩm Phả
+659887	Коттаям	IN	Kottayam
+133819	Карабаново	RU	Karabanovo
+1947441	Кагарлык	UA	Kaharlyk
+501789	Колониал-Хайтс	US	Colonial Heights
+1380598	Кохос	US	Cohoes
+539726	Кастеллаун	DE	Kastellaun
+147955	Куаутемок	MX	Cuauhtémoc	Чиуауа
+505176	Кальбе	DE	Calbe	Саксония-Анхальт
+2248693	Карамюрсель	TR	Karamürsel district
+3753	Каньете	CL	Cañete
+155990	Купино	RU	Kupino
+756273	Карцаг	HU	Karcag
+655006	Клинтон	US	Clinton	Миссури
+1023693	Караикуди	IN	Karaikudi
+990569	Канкаанпяа	FI	Kankaanpää
+575306	Кейро	US	Cairo	Иллинойс
+2415374	Красногоровка	UA	Krasnohorivka
+691583	Клифтон	US	Clifton	Аризона
+877232	Камиамакуса	JP	Kamiamakusa
+42060	Керён	KR	Gyeryong
+658230	Кельме	LT	Kelmė
+978199	Кристал-Сити	US	Crystal City
+1025149	Кадиллак	US	Cadillac
+149181	Корюковка	UA	Koriukivka
+155797	Красный Кут	RU	Krasny Kut
+1067432	Креспен	FR	Crespin
+1376400	Крисченсберг	US	Christiansburg
+15846	Котамобагу	ID	Kotamobagu
+845800	Кусима	JP	Kushima
+640355	Картузы	PL	Kartuzy
+2495402	Кфар-Виткин		Kfar Vitkin
+606385	Куинбеян	AU	Queanbeyan
+1011890	Колда	SN	Kolda
+755075	Кейтонсвилл	US	Catonsville
+1003686	Камминг	US	Cumming
+606126	Карпач	PL	Karpacz
+953221	Кобылка	PL	Kobyłka
+161887	Камень-Поморски	PL	Kamień Pomorski
+389860	Кальваря-Зебжидовская	PL	Kalwaria Zebrzydowska
+153636	Кирс	RU	Kirs
+1207746	Кита-ку	JP	Kita-ku	Осака
+2346469	Калимеса	US	Calimesa
+155732	Краснослободск	RU	Krasnoslobodsk	Волгоградская область
+954914	Кричев	BY	Krychaw
+155365	Костерёво	RU	Kosteryovo
+475816	Кавалер-сюр-Мер	FR	Cavalaire-sur-Mer
+1026185	Калабосо	VE	Calabozo
+270124	Красносельский район	RU	Krasnoselsky District	Санкт-Петербург
+532613	Кирхен	DE	Kirchen
+932039	Кертленд	US	Kirtland
+954130	Кудова-Здруй	PL	Kudowa-Zdrój
+281481	Кантон	US	Canton	Техас
+1133193	Котсвилл	US	Coatesville
+2474638	Кету	BJ	Kétou
+80565	Книтлинген	DE	Knittlingen
+517260	Кёнигсберг-ин-Байерн	DE	Königsberg in Bayern
+1016933	Ковентри	US	Coventry	Род-Айленд
+985614	Куламуту	GA	Koulamoutou
+1048147	Кампонгчнанг	KH	Kampong Chhnang
+770309	Куа	VE	Cúa
+646850	Кишкёрёш	HU	Kiskőrös
+2238988	Котхагудем	IN	Kothagudem
+769709	Кифисья	GR	Kifisia
+990153	Кумбран	GB	Cwmbrân
+575129	Карлинвилл	US	Carlinville
+22957	Кандель	DE	Kandel
+1001552	Керацини	GR	Keratsini
+1119991	Коппал	IN	Koppal
+1143712	Канагава	JP	Kanagawa-ku
+963038	Какань	BA	Kakanj
+1004462	Коркутели	TR	Korkuteli
+991454	Кокиль	US	Coquille
+779188	Кубер-Педи	AU	Coober Pedy
+534792	Кемберг	DE	Kemberg
+982603	Колдуэлл	US	Caldwell	Техас
+2429670	Кантон	US	Canton	Массачусетс
+835856	Куршенай	LT	Kuršėnai
+81739	Кёнигсбрюк	DE	Königsbrück
+756667	Крупина	SK	Krupina
+674311	Кишварда	HU	Kisvárda
+996730	Керичо	KE	Kericho
+931656	Кларинда	US	Clarinda
+756590	Комэнешти	RO	Comănești
+521702	Карно	CF	Carnot
+53503	Кардинале	IT	Cardinale
+138548	Кейп-Мей	US	Cape May
+3240325	Кендалвилл	US	Kendallville
+47036	Креспано-дель-Граппа	IT	Crespano del Grappa
+1028151	Кросвилл	US	Crossville
+627970	Каилуа-Кона	US	Kailua-Kona
+659642	Кристийнанкаупунки	FI	Kristinestad
+614855	Кайшядорис	LT	Kaišiadorys
+3345695	Керанигандж	BD	Keraniganj Upazila
+1107567	Кула		Qula
+976223	Кампонгтхом	KH	Kampong Thom
+613003	Канасин	MX	Kanasín
+61617	Креглинген	DE	Creglingen
+157461	Косов	UA	Kosiv
+339918	Кауферинг	DE	Kaufering
+370034	Кармей-Цур		Karmei Tzur
+1022290	Кафуэ	ZM	Kafue
+1020681	Кришнагири	IN	Krishnagiri
+2028144	Кернерсвилл	US	Kernersville
+1142579	Красногвардейский район	RU	Krasnogvardeysky District
+987496	Кралупи-над-Влтавой	CZ	Kralupy nad Vltavou
+155229	Кораблино	RU	Korablino
+269538	Кобеляки	UA	Kobeliaky
+2360005	Кларксвилл	US	Clarksville	Индиана
+145187	Каргат	RU	Kargat
+2443542	Кендалл-Уэст	US	Kendall West
+909119	Кайрфилли	GB	Caerphilly
+754721	Корабия	RO	Corabia
+79607	Кордова	US	Cordova	Аляска
+153453	Кириллов	RU	Kirillov
+2470953	Клосон	US	Clawson
+1326302	Колпинский район	RU	Kolpinsky District
+983729	Крапковице	PL	Krapkowice
+1026436	Кадиан	IN	Qadian
+50877	Клётце	DE	Klötze
+259497	Крыница-Здруй	PL	Krynica-Zdrój
+13274	Крк	HR	Krk
+1004085	Крейгавон	GB	Craigavon
+975843	Кофмен	US	Kaufman
+776499	Коньске	PL	Końskie
+956246	Куинси	US	Quincy	Флорида
+2422689	Киркинтиллох	GB	Kirkintilloch
+780330	Карборо	US	Carrboro
+530197	Косвиг	DE	Coswig	Саксония-Анхальт
+576149	Колумбия	US	Columbia	Иллинойс
+2088474	Канчрапара	IN	Kanchrapara
+155836	Красный Холм	RU	Krasny Kholm
+79645	Кроссетт	US	Crossett
+786124	Косово-Поле		Kosovo Polje	Косово и Метохия
+60013	Короча	RU	Korocha
+837157	Ковасна	RO	Covasna
+1144372	Камден	US	Camden	Южная Каролина
+976381	Картаж	US	Carthage
+1517030	Киртипур	NP	Kirtipur
+503352	Кройт	DE	Kreuth
+424659	Каледон	CA	Caledon
+1375645	Кахконг	KH	Koh Kong
+1790832	Куала-Кангсар	MY	Kuala Kangsar
+1020354	Каррикфергус	GB	Carrickfergus
+617032	Кибуе	RW	Kibuye
+957355	Кирни	US	Kearney
+755090	Клинтон	US	Clinton	Мэриленд
+124919	Киурувеси	FI	Kiuruvesi
+155470	Котово	RU	Kotovo
+26396	Калайи-Нау	AF	Qala e Naw
+985656	Ковары	PL	Kowary
+1026291	Кант	KG	Kant
+79539	Колумбиана	US	Columbiana	Алабама
+222420	Комболча	ET	Kombolcha
+378782	Клинтон	US	Clinton	Оклахома
+771781	Карпенисион	GR	Karpenisi
+640493	Кемпно	PL	Kępno
+2578786	Картепе	TR	Kartepe
+940330	Каламбака	GR	Kalabaka
+741400	Камберли	GB	Camberley
+405120	Каварна	BG	Kavarna
+937344	Калинковичи	BY	Kalinkavichy
+515943	Келлингхузен	DE	Kellinghusen
+117605	Крипл-Крик	US	Cripple Creek
+1143667	Камберленд	US	Cumberland	Род-Айленд
+575118	Клинтон	US	Clinton	Иллинойс
+2920307	Кфар-Хесс		Kfar Hess
+507741	Кирхенламиц	DE	Kirchenlamitz
+2657702	Котри	PK	Kotri
+720028	Кайен	IR	Qaen
+1105423	Кокоди	CI	Cocody
+518505	Куппенхайм	DE	Kuppenheim
+3860	Конкон	CL	Concón
+2400043	Касерос	AR	Caseros
+1742139	Кингс-Маунтин	US	Kings Mountain
+158274	Кадань	CZ	Kadaň
+148947	Кросно-Оджаньске	PL	Krosno Odrzańskie
+154669	Козловка	RU	Kozlovka
+1931279	Колби	US	Colby
+998858	Колумбиана	US	Columbiana	Огайо
+155606	Краснознаменск	RU	Krasnoznamensk	Калининградская область
+513823	Кюпс	DE	Küps
+6346798	Кахама	TZ	Kahama
+629471	Кишкунмайша	HU	Kiskunmajsa
+2138686	Кавали	IN	Kavali
+1012874	Карасу	TR	Karasu
+2339223	Кабри		Kabri
+403929	Колюшки	PL	Koluszki
+985687	Констанцин-Езёрна	PL	Konstancin-Jeziorna
+1774403	Камборн	GB	Camborne
+748315	Кароэби	BR	Caroebe
+1914623	Крэско	US	Cresco
+979808	Кагуа	VE	Cagua
+1020330	Каменка-Бугская	UA	Kamianka-Buzka
+527467	Колуин-Бей	GB	Colwyn Bay
+83661	Кулгам-Техсил	IN	Kulgam
+1637478	Куараи	BR	Quaraí
+1020663	Кызылджахамам	TR	Kızılcahamam district
+2357934	Керки	TM	Kerki
+946227	Кермит	US	Kermit
+1153908	Канадзава	JP	Kanazawa-ku	Канагава
+399425	Кастав	HR	Kastav
+2464051	Корал-Террас	US	Coral Terrace
+158268	Клаштерец-над-Огржи	CZ	Klášterec nad Ohří
+974733	Куана	US	Quanah
+2904390	Кафр-Бирим		Kafr Bir'im
+830411	Кёрменд	HU	Körmend
+13520833	Каменка	UA	Kamianka	Черкасская область
+66815	Клейтон	US	Clayton	Алабама
+975782	Колумбус	US	Columbus	Техас
+1022149	Кандыра	TR	Kandıra district
+270402	Курортный район	RU	Kurortny District
+2392212	Кфар-Менахем		Kfar Menahem
+1007904	Кушинг	US	Cushing
+588697	Кидрон		Kidron
+533294	Караисалы	TR	Karaisalı district
+4246039	Кулаура	BD	Kulaura Upazila
+670079	Кливдон	GB	Clevedon
+678525	Кьеврешен	FR	Quiévrechain
+996048	Колледж	US	College
+12958961	Кочевье	SI	Kočevje
+956614	Каменец	BY	Kamieniec
+39933	Кадреццате	IT	Cadrezzate
+1949085	Купвара	IN	Kupwara
+1030509	Кэмпбелл-Ривер	CA	Campbell River
+755130	Клинтон	US	Clinton	Коннектикут
+817218	Карур	IN	Karur
+982334	Карризо-Спрингс	US	Carrizo Springs
+1783599	Коньяалты	TR	Konyaaltı
+1112702	Колумбайн	US	Columbine
+1153968	Конан	JP	Kōnan-ku	Канагава
+200937	Клецк	BY	Klyetsk
+2087489	Котуи	DO	Cotuí
+3129405	Калемьо	MM	Kalay
+823062	Каркеран	FR	Carqueiranne
+773227	Кенты	PL	Kęty
+720616	Камьяран	IR	Kamyaran
+982574	Крейн	US	Crane
+1026633	Калета-Оливия	AR	Caleta Olivia
+593629	Крупка	CZ	Krupka
+2920122	Кфар-Сиркин		Kfar Sirkin
+979151	Коммерс	US	Commerce	Техас
+990305	Каракочан	TR	Karakoçan
+2890199	Кфар-ха-Нагид		Kfar HaNagid
+2607431	Кестель	TR	Kestel district
+629912	Кастельмору	FR	Castelmaurou
+2573437	Кентрон	AM	Kentron District
+858120	Каагуасу	PY	Caaguazú District
+1125738	Конглтон	GB	Congleton
+1013504	Кармел	US	Carmel	Нью-Йорк
+324934	Клобуцк	PL	Kłobuck
+1017477	Кортни	CA	Courtenay
+1101367	Клифтон	US	Clifton	Колорадо
+603249	Климовичи	BY	Klimavičy
+4208371	Казипур	BD	Kazipur Upazila
+587094	Креммен	DE	Kremmen
+2889616	Кфар-Иехошуа		Kfar Yehoshua
+975928	Крокетт	US	Crockett
+521078	Кирксеон	DE	Kirchseeon
+539839	Клетгау	DE	Klettgau
+2573596	Камалия	PK	Kamalia
+2890846	Кфар-Иехезкель		Kfar Yehezkel
+760594	Каменка-Днепровская	UA	Kamianka-Dniprovska
+5247279	Капаклы	TR	Kapaklı
+546485	Кастлфорд	GB	Castleford
+649200	Колумбия-Фолс	US	Columbia Falls
+688620	Кирхдорф-ан-дер-Кремс	AT	Kirchdorf an der Krems
+1012064	Каруидзава	JP	Karuizawa
+3345300	Капасия	BD	Kapasia Upazila
+609840	Каракуль	UZ	Qorako‘l
+10768	Кичер	DE	Kitzscher
+842018	Кромпахи	SK	Krompachy
+1845955	Куаутитлан	MX	Cuautitlán
+1614791	Кольно	PL	Kolno
+1004265	Комарно	UA	Komarno
+1081284	Кипуши	CD	Kipushi
+3345899	Кишоргандж-Садар	BD	Kishoreganj Sadar Upazila
+783255	Капувар	HU	Kapuvár
+616404	Киньямел	GW	Quinhamel
+657744	Кэушень	MD	Căușeni
+3347172	Калиакайр	BD	Kaliakair Upazila	Газипур
+1341194	Катре-Борне	MU	Quatre Bornes
+2305839	Каянза	BI	Kayanza
+507258	Кипфенберг	DE	Kipfenberg
+179259	Кроуборо	GB	Crowborough
+2601326	Колвилл	US	Colville	штат Вашингтон
+170730	Канье	BW	Kanye
+388767	Карлайл	US	Carlisle	Айова
+536567	Калаундра	AU	Caloundra
+2463935	Кистон	US	Keystone
+511908	Ковингтон	US	Covington	Виргиния
+1851063	Кюрдамир	AZ	Kurdamir
+574889	Кармай	US	Carmi
+155102	Кунцево	RU	Kuntsevo District
+53070	Кабаррогис	PH	Cabarroguis
+611297	Короново	PL	Koronowo
+579711	Картидж	US	Carthage	Иллинойс
+3749	Каукенес	CL	Cauquenes
+518419	Кённерн	DE	Könnern
+507051	Краньска-Гора	SI	Municipality of Kranjska Gora
+997381	Копычинцы	UA	Kopychyntsi
+536312	Кабальито	AR	Caballito
+10321288	Киш	IR	Kish
+1948452	Кыркагач	TR	Kırkağaç
+321107	Катынь	RU	Katyn
+2450872	Каирана	IN	Kairana
+548653	Кларион	US	Clarion
+587765	Клиторпс	GB	Cleethorpes
+1003954	Кованджылар	TR	Kovancılar
+374095	Коларово	SK	Kolárovo
+1012360	Катуса	US	Catoosa
+156056	Курлово	RU	Kurlovo
+3345323	Кахалу	BD	Kahaloo Upazila
+15554012	Касулу	TZ	Kasulu
+991409	Кобулетский муниципалитет	GE	Kobuleti Municipality
+991602	Канлаон	PH	Canlaon
+2430250	Кларкстаун	US	Clarkstown
+4210017	Калихати	BD	Kalihati Upazila
+1890228	Ковингтон	US	Covington	Теннесси
+820024	Купишкис	LT	Kupiškis
+154711	Кологрив	RU	Kologriv
+149151	Кицмань	UA	Kitsman
+956909	Камерон	US	Cameron	Миссури
+1014130	Калулуши	ZM	Kalulushi
+972917	Котулла	US	Cotulla
+514165	Колониа	FM	Kolonia
+2019171	Ковингтон	US	Covington	Индиана
+357152	Кибаве	PH	Kibawe
+990651	Козенице	PL	Kozienice
+609892	Касансай		Kosonsoy
+1913996	Конкордия	US	Concordia
+958049	Крит	US	Crete
+862332	Кенган	IR	Bandar Kangan
+106063	Клоринда	AR	Clorinda
+2915737	Кфар-Неттер		Kfar Netter
+1994665	Кеннебанк	US	Kennebunk
+519663	Кёшинг	DE	Kösching
+775610	Камроуз	CA	Camrose
+2407253	Кокран	US	Cochran
+968158	Кат-Банк	US	Cut Bank
+695227	Киндберг	AT	Kindberg
+255736	Каннон-Фолс	US	Cannon Falls
+1914606	Клей-Сентер	US	Clay Center
+1850973	Каратау	KZ	Karatau
+53852	Казоле-Брузио	IT	Casole Bruzio
+1946865	Карвер	US	Carver
+1003953	Кангал	TR	Kangal
+2198691	Кассон	US	Kasson
+586498	Кедугу	SN	Kédougou
+244388	Кавалласка	IT	Cavallasca
+2564921	Камаредди	IN	Kamareddy
+426209	Клинтон	US	Clinton	Массачусетс
+568212	Кос	GR	Kos
+986409	Кокемяки	FI	Kokemäki
+1007046	Кентон	US	Kenton
+888344	Кешм	IR	Qeshm
+1003919	Келькит	TR	Kelkit
+583450	Кецин	DE	Ketzin/Havel
+426922	Кузольр	FR	Cousolre
+143481	Кадников	RU	Kadnikov
+952886	Каратерсвилл	US	Caruthersville
+1026010	Канал-Уинчестер	US	Canal Winchester
+278967	Крайбург-на-Инне	DE	Kraiburg
+505166	Кайсхайм	DE	Kaisheim
+985464	Кехра	EE	Kehra
+982585	Колорадо-Сити	US	Colorado City	Техас
+539604	Кранихфельд	DE	Kranichfeld
+405157	Козлодуй	BG	Kozloduy
+1025799	Кариба	ZW	Kariba
+2778044	Кфар-Билу		Kfar Bilu
+3276918	Куинт-Уэст	CA	Quinte West
+1996108	Кавальер	US	Cavalier
+155532	Красавино	RU	Krasavino
+974201	Колмен	US	Coleman
+2313597	Кадынханы	TR	Kadınhanı district
+1800737	Капишаба	BR	Capixaba
+1509984	Колфакс	US	Colfax
+2464065	Кантри-Уолк	US	Country Walk
+539554	Кёлледа	DE	Kölleda
+774098	Казимеж-Дольны	PL	Kazimierz Dolny
+575429	Карлайл	US	Carlyle	Иллинойс
+970397	Канейдиан	US	Canadian
+18151	Куаренья	IT	Quaregna
+1260951	Кот-Адду	PK	Kot Addu
+1004621	Карачобан	TR	Karaçoban
+79478	Корнинг	US	Corning	Арканзас
+984927	Каннус	FI	Kannus
+2581527	Калат	PK	Kalat
+3345680	Кендуа	BD	Kendua Upazila
+2872512	Камилла	US	Camilla
+5029	Колон	CU	Colón
+1074968	Каман	TR	Kaman
+1207964	Кита	JP	Kita-ku
+2281103	Кенилуэрт	GB	Kenilworth
+658046	Капаа	US	Kapaʻa
+305349	Клинтон	US	Clinton	Северная Каролина
+195258	Калатрава	PH	Calatrava
+315882	Кармен	PH	Carmen	Центральные Висайи
+603146	Карлос-Мануэль-де-Сепедес	CU	Carlos Manuel de Céspedes
+1025487	Кальмиусское	UA	Kalmiuske
+17980	Кэтрин	AU	Katherine
+1345604	Каминокава	JP	Kaminokawa
+991515	Канмор	CA	Canmore
+1001239	Калеты	PL	Kalety
+979382	Кларендон	US	Clarendon	Техас
+997398	Корец	UA	Korets
+241239	Кармен	PH	Carmen	провинция Бохоль
+83681	Каликс	SE	Kalix
+1013549	Кантон	US	Canton	Южная Дакота
+1345954	Кота	JP	Kota
+1025634	Курсеонг	IN	Kurseong
+555626	Коппенбрюгге	DE	Coppenbrügge
+1017691	Колд-Лейк	CA	Cold Lake
+122788	Коньково	RU	Konkovo District
+27163	Кладово	RS	Kladovo
+913399	Кумбаконам	IN	Kudanthaiyan
+4217375	Катиади	BD	Katiadi Upazila
+146659	Клапем	GB	Clapham
+166717	Крушвица	PL	Kruszwica
+614401	Кхунти	IN	Khunti
+260614	Карано	IT	Carano
+998951	Колорадо-Сити	US	Colorado City	Аризона
+1274263	Кукмор	RU	Kukmor
+3618115	Кобарид	SI	Kobarid
+504686	Клайнвалльштадт	DE	Kleinwallstadt
+1204099	Комоно	JP	Komono
+2272953	Кулим	MY	Kulim
+580868	Кремсмюнстер	AT	Kremsmünster
+6783	Кёнигштайн	DE	Königstein	Саксония
+993714	Кенора	CA	Kenora
+981859	Кларксвилл	US	Clarksville	Техас
+104587	Кыйов	CZ	Kyjov
+945473	Казлу-Руда	LT	Kazlų Rūda
+314593	Карага	PH	Caraga
+20079	Кирхберг	DE	Kirchberg
+208296	Кромер	GB	Cromer
+136618	Ки-Ларго	US	Key Largo
+111427	Кулион	PH	Culion
+2360885	Кузьминки	RU	Kuzminki District
+279106	Котагири	IN	Kotagiri
+3345706	Калай	BD	Kalai Upazila
+2366877	Коптево	RU	Koptevo District
+917865	Килдэр	IE	Kildare
+587996	Каус	GB	Cowes
+1977737	Кратово	MK	Kratovo
+931612	Кон-э-Ромен	FR	Cosnes-et-Romain
+3345250	Каримгандж	BD	Karimganj Upazila	Дакка
+650660	Кувасай	UZ	Quvasoy
+218393	Карловка	UA	Karlivka
+991797	Кольбушова	PL	Kolbuszowa
+976759	Кунц	US	Kountze
+61711	Кюльсхайм	DE	Külsheim
+3892	Куранилауэ	CL	Curanilahue
+955205	Конрад	US	Conrad
+933566	Кесариани	GR	Kaisariani
+4210144	Калмаканда	BD	Kalmakanda Upazila
+973112	Киттери	US	Kittery
+518992	Кэлан	RO	Călan
+69037	Коллонж-Бельрив	CH	Collonge-Bellerive
+1023640	Кник-Фэрвью	US	Knik-Fairview
+79387	Камден	US	Camden	Алабама
+636133	Катценельнбоген	DE	Katzenelnbogen
+855478	Кита-ку	JP	Kita-ku	Окаяма
+474850	Крылатское	RU	Krylatskoye District
+3347798	Калигандж	BD	Kaliganj Upazila
+1126267	Коннелсвилл	US	Connellsville
+200950	Копыль	BY	Kapyĺ
+612696	Калис	US	Calais
+1921284	Корган	TR	Korgan
+1986523	Корнинг	US	Corning	Айова
+1107717	Колчестер	US	Colchester	Коннектикут
+1023513	Курахово		Kurakhove
+1065481	Кле-Элум	US	Cle Elum
+829385	Комблу	FR	Combloux
+1014367	Калараш	MD	Călărași
+550808	Кала	DE	Kahla
+850992	Костешти	RO	Costești
+1042291	Кокуракита	JP	Kokurakita-ku
+18651998	Кокдала	CN	Kokdala
+6356058	Камаркханда	BD	Kamarkhanda Upazila
+851037	Комарник	RO	Comarnic
+2564821	Кандукур	IN	Kandukur
+279130	Крисиумал	BR	Crissiumal
+575272	Карролтон	US	Carrollton	Иллинойс
+2312679	Кальвильо	MX	Calvillo
+1012635	Каласин	TH	Kalasin
+4244555	Кудрово	RU	Kudrovo
+1104455	Коатепек	MX	Coatepec
+1023290	Кара-Суу	KG	Kara-Suu
+371354	Кастелар	AR	Castelar
+720643	Кордкуй	IR	Kordkuy
+1794350	Курчалой	RU	Kurchaloy
+2565407	Кохутепеке	SV	Cojutepeque
+244193	Каньо	IT	Cagno
+1926675	Каледония	US	Caledonia
+992087	Кеммерер	US	Kemmerer
+372482	Кальтеннордхайм	DE	Kaltennordheim
+1790512	Кралув-Двур	CZ	Králův Dvůr
+153734	Княгинино	RU	Knyaginino
+490185	Калльмюнц	DE	Kallmünz
+2021260	Каменка	MD	Camenca
+851056	Кристуру-Секуеск	RO	Cristuru Secuiesc
+163352	Конгуси	BF	Kongoussi
+1823735	Канакер-Зейтун	AM	Kanaker-Zeytun
+402839	Кромвель	US	Cromwell
+195492	Кибаха	TZ	Kibaha
+1133095	Клэртон	US	Clairton
+1044689	Карора	VE	Carora
+1000046	Куржим	CZ	Kuřim
+1513976	Купвилл	US	Coupeville
+888418	Кевар	IR	Kavar
+867152	Кува	UZ	Quva
+671522	Костинброд	BG	Kostinbrod
+755958	Клеймонт	US	Claymont
+522914	Крестлайн	US	Crestline
+189392	Карнак	EG	Karnak
+1203992	Каниэ	JP	Kanie
+955561	Кулп	TR	Kulp
+3459193	Коммак	US	Commack
+993688	Кёйджегиз	TR	Köyceğiz
+81421	Кёнигсфельд	DE	Königsfeld im Schwarzwald
+3742	Касабланка	CL	Casablanca
+3345811	Калкини	BD	Kalkini Upazila
+1134019	Кийота	JP	Kiyota-ku
+1518087	Каспский муниципалитет	GE	Kaspi Municipality
+139588	Кот-Сен-Люк	CA	Côte Saint-Luc
+593256	Курукшетра	IN	Kurukshetra
+2008189	Корба	IN	Korba
+776887	Курунегала	LK	Kurunegala
+1221976	Комодору	BR	Comodoro
+1806310	Коронел-Сапукая	BR	Coronel Sapucaia
+504132	Кольмберг	DE	Colmberg
+3110254	Каполей	US	Kapolei
+80062	Клинтон	US	Clinton	Арканзас
+1179637	Козлу	TR	Kozlu
+1903373	Коридон	US	Corydon
+843018	Кунсентмиклош	HU	Kunszentmiklós
+1100440	Клеммонс	US	Clemmons
+987296	Колма	US	Colma
+56533	Кабанган	PH	Cabangan
+722982	Касан	UZ	Koson
+1987828	Карели	GE	Kareli
+674175	Камбове	CD	Kambove
+3885	Куракави	CL	Curacaví
+959254	Колстрип	US	Colstrip
+858201	Кокурам-ин Ами	JP	Kokuraminami-ku
+130074	Касл-Дейл	US	Castle Dale
+587152	Касонго	CD	Kasongo
+3345149	Коталипара	BD	Kotalipara Upazila
+2235664	Коввур	IN	Kovvur
+2029051	Килл-Девил-Хиллз	US	Kill Devil Hills
+1007418	Коберг	CA	Cobourg
+2004588	Капанема	BR	Capanema
+960258	Конохана-ку	JP	Konohana-ku
+909281	Красно-над-Кисуцоу	SK	Krásno nad Kysucou
+180758	Котор-Варош	BA	Kotor Varoš
+955013	Костюковичи	BY	Kastsyukovichy
+504673	Казендорф	DE	Kasendorf
+116524	Купела	BF	Koupéla
+79704	Клайо	US	Clio
+1017358	Кавиенг	PG	Kavieng
+375371	Кэлимэнешть	RO	Călimănești
+6667	Кербер	FR	Cerbère
+850982	Куртич	RO	Curtici
+3696367	Кхариян	PK	Kharian
+56114	Кинтеро	CL	Quintero
+135667	Кралёвски Хлмец	SK	Kráľovský Chlmec
+1012122	Карол-Сити	US	Carol City
+3345239	Кашиани	BD	Kashiani Upazila
+508670	Кишинеу-Криш	RO	Chișineu-Criș
+1347195	Куматори	JP	Kumatori
+684627	Клей	US	Clay	Нью-Йорк
+1235307	Калн	GB	Calne
+856309	Канижа	RS	Kanjiža
+580968	Кабударе	VE	Cabudare
+512073	Киштарча	HU	Kistarcsa
+379160	Кунсентмартон	HU	Kunszentmárton
+967071	Каледжик	TR	Kalecik
+2080364	Консетт	GB	Consett
+3693997	Коронель-Суарес	AR	Coronel Suárez
+8139321	Касре-Ширин	IR	Qasr-e Shirin
+1034417	Кейп-Элизабет	US	Cape Elizabeth
+145669	Кедровый	RU	Kedrovy	Томская область
+3345189	Кхетлал	BD	Khetlal Upazila
+3847	Кольтауко	CL	Coltauco
+1107673	Колькапируа	BO	Colcapirhua
+1283513	Кумасси	CI	Koumassi
+1002807	Кашеу	GW	Cacheu
+2960445	Кампхэнгпхет	TH	Kamphaeng Phet
+2374438	Кандыагаш	KZ	Kandyagash
+1860831	Каримама	BJ	Karimama
+645351	Крамфорс	SE	Kramfors
+855187	Кымпени	RO	Câmpeni
+69245	Колоньи	CH	Cologny
+978718	Колчестер	US	Colchester	Вермонт
+2409805	Катиола	CI	Katiola
+855008	Кецель	HU	Kecel
+1346830	Корё	JP	Kōryō-chō
+1023333	Караязы	TR	Karayazı
+169127	Китила	RO	Chitila
+726538	Кабесуэла-дель-Валье	ES	Cabezuela del Valle
+79307	Кейв-Спрингс	US	Cave Springs
+854977	Керекедьхаза	HU	Kerekegyháza
+3345260	Кулиарчар	BD	Kuliarchar Upazila
+954808	Каплице	CZ	Kaplice
+1008765	Клитеро	GB	Clitheroe
+12832	Кабугао	PH	Cabugao
+2626343	Красносельский район	RU	Krasnoselsky District	Москва
+427769	Кишбер	HU	Kisbér
+2600941	Клейтон	US	Clayton	Джорджия
+2469070	Керби	GB	Kirkby
+289328	Кайбарьен	CU	Caibarién
+1127452	Консоласьон-дель-Сур	CU	Consolación del Sur
+2354222	Краун-Хайтс	US	Crown Heights
+1009261	Карлеон	GB	Caerleon
+3843	Кольипульи	CL	Collipulli
+255581	Кухль	AT	Kuchl
+64831	Кула	TR	Kula
+536114	Карлетонвилл	ZA	Carletonville
+975882	Куитмен	US	Quitman
+1135270	Корралес	US	Corrales
+1204741	Кумано	JP	Kumano	Хиросима
+2546427	Кларксвилл	US	Clarkesville	Джорджия
+155853	Кремёнки	RU	Kremyonki
+2112791	Конарек	IR	Konarak
+1203533	Каннами	JP	Kannami
+868423	Комалькалько	MX	Comalcalco
+1133690	Клирфилд	US	Clearfield
+587055	Крюково	RU	Kryukovo District
+200960	Крупки	BY	Krupki
+855529	Киштелек	HU	Kistelek
+2352160	Кедабек	AZ	Gadabay
+2092522	Кеннет-Сити	US	Kenneth City
+1000823	Кемалие	TR	Kemaliye
+617647	Комендадор	DO	Comendador
+700550	Кальсдорф-Грац	AT	Kalsdorf bei Graz
+587868	Куппам	IN	Kuppam
+1632497	Каньямеро	ES	Cañamero
+918787	Крэмлингтон	GB	Cramlington
+94593	Коджаали	TR	Kocaali
+911634	Кишуйсалаш	HU	Kisújszállás
+170715	Касане	BW	Kasane
+1648551	Кхандва	IN	Khandwa
+1949385	Кайтхал	IN	Kaithal
+1347353	Кайта	JP	Kaita
+668815	Кьеврен	BE	Quiévrain
+1023304	Карлыова	TR	Karlıova
+57121	Криссье	CH	Crissier
+49062	Калаян	PH	Calayan
+405731	Кнежа	BG	Knezha
+862556	Келейбер	IR	Kaleybar
+2329622	Курмук	SD	Kurmuk
+1247835	Кингсвуд	GB	Kingswood
+1204596	Куттян	JP	Kutchan
+917848	Келс	IE	Kells
+275810	Кажвана	RO	Cajvana
+165486	Кемпстон	GB	Kempston
+988747	Кэннон-Бич	US	Cannon Beach
+1026256	Камири	BO	Camiri
+483276	Колвилл	US	Coalville	Юта
+2471469	Кабало	CD	Kabalo
+6431416	Коранги	PK	Korangi Town
+79249	Кордова	US	Cordova	Алабама
+872664	Корейский квартал	US	Koreatown
+3695624	Кандхот	PK	Kandhkot
+1035471	Карас	PE	Caraz
+1781868	Коноша	RU	Konosha
+1309107	Каррата	AU	Karratha
+995656	Каристοс	GR	Karystos
+1043575	Кармело	UY	Carmelo
+505242	Купферберг	DE	Kupferberg
+681531	Коттингбрун	AT	Kottingbrunn
+671402	Криглах	AT	Krieglach
+627434	Кармен	PH	Carmen	Карага
+2738467	Кальяндург	IN	Kalyanadurgam
+691761	Кейншем	GB	Keynsham
+685398	Карачухур	AZ	Qaraçuxur
+979959	Клод	US	Claude
+1756009	Карабулак	KZ	Qarabulaq	Туркестанская область
+1517180	Каскейд	US	Cascade
+1013827	Килвиннинг	GB	Kilwinning
+1204302	Камиити	JP	Kamiichi
+2029553	Кинг	US	King
+862549	Карех-Зия-од-Дин	IR	Qarah Zia od Din
+1979185	Куинси	US	Quincy	Калифорния
+988663	Клодава	PL	Kłodawa
+1024656	Кил	SE	Kil
+3878	Кунко	CL	Cunco
+3708	Кальдера	CL	Caldera
+2876630	Кротон-он-Хадсон	US	Croton-on-Hudson
+882907	Коросаль	BZ	Corozal
+1554994	Кара-Куль	KG	Karaköl
+51408	Курник	PL	Kórnik
+167239	Кортлендт	US	Cortlandt
+955589	Колвиль	GB	Coalville
+940433	Кабиши	BR	Cabixi
+737375	Кемин	KG	Kemin
+3736	Карауэ	CL	Carahue
+991950	Карчев	PL	Karczew
+1345287	Камисато	JP	Kamisato
+2450147	Кентфилд	US	Kentfield
+5026722	Камиллус	US	Camillus
+3295716	Колсвилл	US	Colesville
+933645	Кунхедьеш	HU	Kunhegyes
+79527	Кларендон	US	Clarendon	Арканзас
+3240418	Каннелтон	US	Cannelton
+303478	Краварже	CZ	Kravaře
+1206141	Касуя	JP	Kasuya
+1120927	Книвста	SE	Knivsta
+175197	Куновице	CZ	Kunovice
+3345743	Качуа	BD	Kachua Upazila
+1789499	Кварельский муниципалитет	GE	Qvareli Municipality
+2224040	Кочкор-Ата	KG	Kochkor-Ata
+1028261	Кеймбридж	NZ	Cambridge
+612117	Кидсгроув	GB	Kidsgrove
+1343733	Кусимото	JP	Kushimoto
+782190	Кака	TM	Kaka
+1000029	Краслице	CZ	Kraslice
+241684	Кокермаут	GB	Cockermouth
+1020595	Ковентри	US	Coventry	Коннектикут
+1542741	Киломбу Палмарис	BR	Palmares
+1632006	Кунгсенген	SE	Kungsängen
+1756629	Карельский муниципалитет	GE	Kareli Municipality
+684152	Карузи	BI	Karuzi
+667652	Кинкала	CG	Kinkala
+711739	Кита-ку	JP	Kita-ku	Ниигата
+1027843	Корогве	TZ	Korogwe
+2159855	Кехнудж	IR	Kahnuj
+609368	Кургантепа	UZ	Ķürgontepa
+142117	Киркленд	CA	Kirkland
+3880	Куракаутин	CL	Curacautín
+52591	Колон	AR	Colón	Энтре-Риос
+142107	Ковансвиль	CA	Cowansville
+2640808	Кирундо	BI	Kirundo
+921285	Калифорнски	US	Kalifornsky
+1023324	Кёпрюкёй	TR	Köprüköy
+559793	Каймито	CU	Caimito
+1024703	Капелле	NL	Kapelle
+2670586	Коропион	GR	Koropi
+3691	Кальбуко	CL	Calbuco
+1206876	Канда	JP	Kanda
+14204826	Каеп	KH	Krong Kep
+731232	Куруса	GN	Kouroussa
+3850	Комбарбала	CL	Combarbalá
+817375	Крёйсхаутем	BE	Kruishoutem
+1735290	Касумкент	RU	Kasumkent
+1123806	Консепсьон	AR	Concepción
+941032	Козармишлень	HU	Kozármisleny
+2516686	Кадыкчан	RU	Kadykchan
+524984	Каэди	MR	Kaédi
+771826	Ковачица	RS	Kovačica
+2087488	Каматерон	GR	Kamatero
+146696	Кеннингтон	GB	Kennington	Ламбет
+1963145	Котловка	RU	Kotlovka District
+1741385	Киллингли	US	Killingly
+970536	Кутраль-Ко	AR	Cutral Có
+1089271	Кейп-Мей-Корт-Хаус	US	Cape May Court House
+2026969	Коцюбинское	UA	Kotsiubynske
+1044392	Каролина-Бич	US	Carolina Beach
+656758	Коста-Маркис	BR	Costa Marques
+1129639	Кукстаун	GB	Cookstown
+1347734	Кахоку	JP	Kahoku	Ямагата
+3804	Кодегуа	CL	Codegua
+50145	Кесон	PH	Quezon
+2875992	Кишоргандж	BD	Kishoreganj
+888955	Кир	IR	Qir
+6403718	Кайамари	PK	Kiamari Town
+2574398	Кларендон-Хилс	US	Clarendon Hills
+2364886	Курусу-Куатия	AR	Goya
+1406641	Казимежа-Велька	PL	Kazimierza Wielka
+1351649	Китадзима	JP	Kitajima
+955153	Кличев	BY	Klichaw
+2411306	Котиха-де-ла-Пас	MX	Cotija de la Paz
+1203551	Касамацу	JP	Kasamatsu
+52850	Костшин	PL	Kostrzyn
+992776	Кибунго	RW	Kibungo
+921577	Камбар	PK	Qambar
+3807	Коэлему	CL	Coelemu
+2506989	Калайя	NP	Kalaiya
+1530148	Катумба	AU	Katoomba
+1357008	Курияма	JP	Kuriyama
+663095	Коршем	GB	Corsham
+1113251	Комала	MX	Comala
+4818249	Карадагский район	AZ	Garadagh region
+1179834	Кавак	TR	Kavak
+662868	Кангра	IN	Kangra
+204957	Калуннборг	DK	Kalundborg
+1513681	Камия	US	Kamiah
+2305508	Канан	JP	Kanan
+711744	Конан-ку	JP	Kōnan-ku
+2602007	Кува	TT	Couva
+2624781	Карахруд	IR	Karahrud
+1021748	Квибор	VE	Quíbor
+2843528	Клайполе	AR	Claypole, Buenos Aires
+861898	Кейдар	IR	Qeydar
+1028196	Камбрия	US	Cambria
+1996975	Кейтерхэм	GB	Caterham
+1025501	Кафаяте	AR	Cafayate
+2349480	Каджиадо	KE	Kajiado
+2614246	Кехдериджан	IR	Qahderijan
+407249	Куклен	BG	Kuklen
+722938	Китаб	UZ	Kitab
+1347240	Кавамата	JP	Kawamata
+602145	Кэтлин	US	Kathleen
+1110973	Кунунарра	AU	Kununurra
+1911993	Кедский муниципалитет	GE	Keda Municipality
+2637427	Каргалык	CN	Yecheng
+985374	Кундара	GN	Koundara
+767177	Курчатов	KZ	Kurchatov
+2097797	Касильда	AR	Casilda
+1018531	Каркамыш	TR	Karkamış district
+3002001	Крейг	US	Craig
+1778824	Кёй-Санджак	IQ	Koy Sanjaq
+1154058	Кесальтепеке	SV	Quezaltepeque
+2447988	Кепсут	TR	Kepsut district
+446870	Кёльн-Кальк	DE	Kalk
+1280049	Катана	SY	Qatana
+1203970	Кавадзима	JP	Kawajima
+1471408	Кета	GH	Keta
+992920	Конты-Вроцлавске	PL	Kąty Wrocławskie
+1358949	Кусацу	JP	Kusatsu	Гумма
+1023265	Кебан	TR	Keban
+4214245	Карасунский округ	RU	Karasunsky District
+406822	Кричим	BG	Krichim
+933355	Каньюэлас	AR	Cañuelas
+3710663	Киндерхук	US	Kinderhook
+2223843	Коммерс	US	Commerce Township	Мичиган
+1105429	Коко-Уэст	US	Cocoa West
+3088094	Конголо	CD	Kongolo
+1205184	Кори	JP	Koori
+1728892	Караджасу	TR	Karacasu
+1012395	Карнусти	GB	Carnoustie
+4250489	Кхалиаджури	BD	Khaliajuri Upazila
+1023301	Кемах	TR	Kemah
+3288991	Катскилл	US	Catskill
+2463831	Колсдон	GB	Coulsdon
+20221358	Катемако	MX	Catemaco
+527318	Калат	AF	Qalat
+991363	Корнер-Брук	CA	Corner Brook
+1008991	Коетин	CZ	Kojetín
+1203559	Каммаки	JP	Kanmaki
+1203490	Кумияма	JP	Kumiyama
+3414040	Куинсбери	US	Queensbury
+1018505	Камбесланг	GB	Cambuslang
+1345551	Кавагоэ	JP	Kawagoe	Миэ
+2625521	Кетапанг	ID	Ketapang
+1204518	Китахиросима	JP	Kitahiroshima	Хиросима
+988593	Карлино	PL	Karlino
+1236657	Калевала	RU	Kalevala
+3836	Кольбун	CL	Colbún
+142101	Кожухув	PL	Kożuchów
+114774	Колывань	RU	Kolyvan	Новосибирская область
+1203523	Канра	JP	Kanra
+1206602	Кияма	JP	Kiyama
+955115	Кировск	BY	Kirawsk
+2639152	Кебудрахенг	IR	Kabudarahang
+1357226	Камифурано	JP	Kamifurano
+3296036	Кенсингтон	US	Kensington
+278613	Клёси	AL	Klos
+1203880	Каваи	JP	Kawai
+1203791	Кихоку	JP	Kihoku	Миэ
+1028175	Камбурн	GB	Cambourne
+1015322	Кумлу	TR	Kumlu district
+1002706	Каневская	RU	Kanevskaya
+1023277	Коджакёй	TR	Kocaköy district
+2355674	Кербен	KG	Kerben
+1350770	Кимоцуки	JP	Kimotsuki
+1138239	Каура	AU	Cowra
+1051957	Каямбе	EC	Cayambe
+954186	Кемпбелтаун	AU	Campbelltown
+2637921	Кахалуу	US	Kahaluu
+1997497	Кальпулальпан	MX	Calpulalpan
+2121778	Карасу	UZ	Qorasuv
+1023272	Каракоюнлу	TR	Karakoyunlu
+1156423	Кикуё	JP	Kikuyō-machi
+1961674	Кидлингтон	GB	Kidlington
+1021294	Кшиж-Велькопольский	PL	Krzyż Wielkopolski
+1010149	Каражал	KZ	Karazhal
+958899	Крума	AL	Krumë
+1018369	Корривертон	GY	Corriverton
+1004520	Козаклы	TR	Kozaklı
+124129	Клеркенвелл	GB	Clerkenwell
+2367699	Красногвардейское		Qurman
+2428972	Комби-Сеттлмент	US	Combee Settlement
+4209624	Калининский район	RU	Kalininsky District	Башкортостан
+2462636	Картертон	GB	Carterton
+3728	Калье-Ларга	CL	Calle Larga
+1139440	Кредитон	GB	Crediton
+1155233	Ками	JP	Kami	Хиого
+1350786	Кунитоми	JP	Kunitomi
+2614223	Келишад-и-Судерджан	IR	Kelishad va Sudarjan
+1205414	Ками	JP	Kami	Мияги
+48290	Коскин	AR	Cosquín
+26772254	Кристиансанн	NO	Kristiansand
+1202613	Кайсей	JP	Kaisei
+1124139	Конкордия	MX	Concordia
+747798	Коулфорд	GB	Coleford
+999384	Кетш	PL	Kietrz
+3817549	Кут-Абдалла	IR	Kut-e Abdollah
+1346882	Камитонда	JP	Kamitonda
+1003267	Конецполь	PL	Koniecpol
+615088	Кайнарджа	TR	Kaynarca
+407257	Костенец	BG	Kostenets
+2919593	Кантаура	VE	Cantaura
+1202775	Кудзюкури	JP	Kujūkuri-machi
+668275	Калломптон	GB	Cullompton
+4209622	Калининский район	RU	Kalininsky City District	Новосибирская область
+60875	Кёк-Джангак	KG	Kökjanggak
+1347536	Кисо	JP	Kiso
+406545	Кубрат	BG	Kubrat
+1205431	Кагамииси	JP	Kagamiishi
+916706	Коченёво	RU	Kochenёvo
+1004516	Кечиборлу	TR	Keçiborlu
+1645575	Костелец-над-Орлици	CZ	Kostelec nad Orlicí
+1349146	Каваниси	JP	Kawanishi	Ямагата
+4229577	Коминтерновский район	RU	Kominternovsky District
+544320	Китгум	UG	Kitgum
+1394252	Космоноси	CZ	Kosmonosy
+1753407	Кияшахр	IR	Kiashahr
+2450850	Кехризек	IR	Kahrizak
+3816813	Красноармейский район	RU	Krasnoarmeysky District
+1271483	Котохира	JP	Kotohira
+1155179	Камигори	JP	Kamigori
+1737652	Кдине	CZ	Kdyně
+4212067	Канавинский район	RU	Kanavinsky City District
+2951735	Кировский район	RU	Kirovski district	Свердловская область
+4221683	Кировский район	RU	Kirovsky City District	Самарская область
+1006076	Кущёвская	RU	Kushchyovskaya
+1383599	Климово	RU	Klimovo
+374203	Керепеш	HU	Kerepes
+1752301	Казарман	KG	Kazarman
+1026180	Кашипур	IN	Kashipur
+1011819	Кадугли	SD	Kaduqli
+2281643	Калпи	IN	Kalpi
+1203696	Китагата	JP	Kitagata
+2564832	Кануру	IN	Kanuru
+2338679	Каливия-Торику	GR	Kalyvia Thorikou
+1205722	Канегасаки	JP	Kanegasaki
+130251748	Коммунарка	RU	Kommunarka District	Москва
+1968268	Кегалле	LK	Kegalle
+1002766	Кольцово	RU	Koltsovo, Novosibirsk Oblast
+3831514	Кировский район	RU	Kirovsky District	Пермский край
+1203236	Кётамба	JP	Kyōtanba-chō
+9017250	Кармана	UZ	Karmana
+3197216	Кинтамбо	CD	Kintambo
+2008768	Каллови	US	Cullowhee
+1963403	Капотня	RU	Kapotnya District
+1958270	Котельва	UA	Kotelva
+150214	Килбёрн	GB	Kilburn
+679745	Козмин-Велькопольски	PL	Koźmin Wielkopolski
+4902	Красный Бор	RU	Krasny Bor
+971555	Каньяда-де-Гомес	AR	Cañada de Gómez
+862767	Каки	IR	Kaki
+3435496	Канал об Сочи	SI	Municipality of Kanal ob Soči
+305029	Кэтфорд	GB	Catford
+3505487	Кесгрейв	GB	Kesgrave
+1234905	Крюкерн	GB	Crewkerne
+1205612	Куними	JP	Kunimi
+2109119	Купервик	NO	Kopervik
+2304507	Кингстон	US	Kingston	Нью-Гэмпшир
+2330283	Катсёвел	NL	Kaatsheuvel
+603136	Канделария	CU	Candelaria
+1290928	Кайкара-дель-Ориноко	VE	Caicara del Orinoco
+1010328	Килсайт	GB	Kilsyth
+155548	Кармен	PH	Carmen	Карага
+4221684	Кировский район	RU	Kirovsky City District	Новосибирская область
+2617059	Каемийе	IR	Qaemiyeh
+16657044	Казыбекбийский район	KZ	Kazybek Bi District
+1016873	Крус-дель-Эхе	AR	Cruz del Eje
+2067514	Квеснел	CA	Quesnel
+1010263	Кауденбит	GB	Cowdenbeath
+1204853	Котоура	JP	Kotoura
+1190869	Катио	GW	Catió
+798021	Камаши	UZ	Kamashi
+4221637	Кировский административный округ	RU	Kirovsky Administrative Okrug
+25425552	Кортасар	MX	Cortazar
+2502626	Кабадюз	TR	Kabadüz district
+2630517	Круглое	BY	Kruhlaje
+654945	Келсо	GB	Kelso
+4225908	Ковшаровка	UA	Kivsharivka
+1028011	Камана	PE	Camaná
+1205469	Кадена	JP	Kadena
+997029	Криулень	MD	Criuleni
+932057	Кос Коб	US	Cos Cob
+1139983	Криково	MD	Cricova
+3625184	Куилапан-де-Герреро	MX	Cuilápam de Guerrero
+927794	Кишангарх	IN	Kishangarh
+1358885	Кисидугу	GN	Kissidougou
+1010287	Каджок	SS	Kuajok
+642008	Кодру	MD	Codru
+1346757	Камикава	JP	Kamikawa	Сайтама
+1669868	Козелец	UA	Kozelets
+1728980	Карапюрчек	TR	Karapürçek district
+777884	Каледон	ZA	Caledon
+9461	Кхедбрахма	IN	Khedbrahma
+3317346	Кутум	SD	Kutum
+3312424	Катакаос	PE	Catacaos
+2374484	Коулн	GB	Colne
+1323405	Капсабет	KE	Kapsabet
+2123580	Кивикан	CU	Quivicán
+1009509	Колак	AU	Colac
+1206042	Кавасаки	JP	Kawasaki	Фукуока
+5028588	Кемптон-Хиллс	US	Campton Hills
+4699596	Кейро	US	Cairo	Нью-Йорк
+2231406	Кхонса	IN	Khonsa
+1833112	Крауторн	GB	Crowthorne
+3449107	Кингс-Пойнт	US	Kings Point	Нью-Йорк
+669235	Куркино	RU	Kurkino District	Москва
+9104969	Кепанджен	ID	Kepanjen
+2011646	Краснополье	UA	Krasnopillia
+888437	Кадерабад	IR	Qaderabad
+3864	Контульмо	CL	Contulmo
+1023145	Коюльхисар	TR	Koyulhisar
+1888763	Кодок	SS	Kodok
+4221686	Кировский район	RU	Kirovsky rayon	Башкортостан
+1018739	Клиппан	SE	Klippan
+2651278	Комонфорт	MX	Comonfort
+20276636	Коюла	MX	Coyula
+1740762	Кайэма	AU	Kiama
+3657448	Косовска-Митровица		Mitrovica Municipality	Косовско-Митровицкий округ
+4209630	Калининский район	RU	Kalininsky Rayon, Cheboksary	Чувашия
+3303233	Колашин	ME	Kolašin Municipality
+1203117	Кихо	JP	Kihō-chō
+639666	Крифф	GB	Crieff
+163479	Кордай	KZ	Korday
+1999604	Кастаньос	MX	Castaños
+4221678	Кировский район	RU	Kirovsky City District	Татарстан
+3193663	Касангулу	CD	Kasangulu
+2007905	Камден	US	Camden	Мэн
+1351626	Куросио	JP	Kuroshio
+4209626	Калининский район	RU	Kalininsky district	Челябинская область
+4249035	Курчатовский район	RU	Kurchatovsky District
+1206086	Кумедзима	JP	Kumejima
+3926489	Кибрай	UZ	Qibray
+5179975	Коксаки	US	Coxsackie
+2045500	Колингтон	GB	Callington
+2736106	Кросс-Лейнс	US	Cross Lanes
+2289933	Каракол	BR	Caracol
+1203304	Кавати	JP	Kawachi
+1350072	Камиита	JP	Kamiita
+1740472	Кхаграчхари	BD	Khagrachari
+1095159	Кишкунлацхаза	HU	Kiskunlacháza
+174544	Калатрава	PH	Calatrava	Ромблон
+2239	Конгенс-Люнгбю	DK	Kongens Lyngby
+1020918	Кайеркан	RU	Kayerkan
+1351015	Кихоку	JP	Kihoku	Эхиме
+6346193	Кафр-Набаль	SY	Kafr Nabl
+610600	Квинстаун	ZA	Queenstown
+763770	Косовска-Каменица		Kamenica, Kosovo
+1026779	Каслгар	CA	Castlegar
+905575	Куйтун	RU	Kuytun
+2586202	Кристал-Лейк	US	Crystal Lake
+2586558	Котли	PK	Kotli
+2733536	Кронулла	AU	Cronulla
+2473777	Келес	TR	Keles district
+769879	Келес	UZ	Keles
+964194	Каваминами	JP	Kawaminami
+1025808	Каркаралинск	KZ	Karkaraly
+629799	Курате	JP	Kurate
+70339	Коломбье	CH	Colombier
+5181698	Крейджиберн	AU	Craigieburn
+3008796	Кинополь	EG	Cynopolis
+1012047	Купар	GB	Cupar
+1205839	Кадогава	JP	Kadogawa
+1155215	Камикава	JP	Kamikawa	Хиого
+4238866	Краснооктябрьский район	RU	Krasnooktyabrsky District
+2534936	Кильябамба	PE	Quillabamba
+1156219	Кибитюо	JP	Kibi-chūō Chō
+5181916	Кренберри Тауншип	US	Cranberry Township
+959866	Каинды	KG	Kayyngdy
+13025	Курареуэ	CL	Curarrehue
+1351145	Китанакагусуку	JP	Kitanakagusuku
+2734822	Конисбро	GB	Conisbrough
+605972	Кингарой	AU	Kingaroy
+942749	Клетня	RU	Kletnya
+3395452	Коннас-Квей	GB	Connah's Quay
+940962	Каа-Хем	RU	Kaa-Khem
+368681	Королёво	UA	Korolevo
+2125846	Коттидж-Гров	US	Cottage Grove	Висконсин
+1351134	Кумакоген	JP	Kumakogen
+1266558	Кронштадтский район	RU	Kronshtadtsky District
+1155346	Кагамино	JP	Kagamino
+2553931	Клей-Кросс	GB	Clay Cross
+1753380	Кучесфехан	IR	Kuchesfahan
+41992	Кунгсёр	SE	Kungsör
+1203943	Кисосаки	JP	Kisosaki
+1027193	Кулунджак	TR	Kuluncak
+5033871	Кантон	US	Canton	Нью-Йорк
+20809750	Кагешвари-Манохара	NP	Kageshwari-Manohara
+722585	Калдикот	GB	Caldicot
+994419	Карои	ZW	Karoi
+1203580	Кёнан	JP	Kyonan
+13635419	Кёйк	NL	Cuijk
+774099	Кингсбридж	GB	Kingsbridge
+784698	Каватана	JP	Kawatana
+47002	Карлтон	AU	Carlton
+1669077	Краснообск	RU	Krasnoobsk
+1025873	Кайманера	CU	Caimanera
+1350738	Кин	JP	Kin
+1125953	Калининец	RU	Kalininets
+5165600	Контра-Коста-Сентр	US	Contra Costa Centre
+3710260	Казеновия	US	Cazenovia
+913820	Кабултур	AU	Caboolture
+1206263	Кейсен	JP	Keisen
+906827	Карымское	RU	Karymskoye
+1185949	Керайкри	NZ	Kerikeri
+1740681	Кхорихас	NA	Khorixas
+4221685	Кировский район	RU	Kirovskiy rayon, Saratov	Саратовская область
+2630120	Крестцы	RU	Kresttsy
+2626751	Кировское	UA	Islyam Terek
+591613	Красноусольский	RU	Krasnousolsky
+913181	Кулунда	RU	Kulunda
+3250597	Кодад	IN	Kodad
+1025869	Кореличи	BY	Kareličy
+1354747	Кора	JP	Kōra-chō
+1010019	Камнок	GB	Cumnock
+1786728	Красноильск	UA	Krasnoilsk
+2620904	Комиджан	IR	Komijan
+1018945	Капоэта	SS	Kapoeta
+3608545	Кумкурган	UZ	Kumkurghon
+1797313	Кюртюн	TR	Kürtün
+257417	Каитаиа	NZ	Kaitāia
+913909	Косцелиско	PL	Kościelisko
+2212083	Кимберли	US	Kimberly
+1022447	Клекхитон	GB	Cleckheaton
+1522979	Кранфилд	GB	Cranfield
+1374564	Квантико	US	Marine Corps Base Quantico
+2349614	Кочкорка	KG	Kochkor
+1011603	Кирримьюр	GB	Kirriemuir
+1129877	Куперс-Таун	BS	Coopers Town
+20254830	Какаоатан	MX	Cacahoatán
+1738337	Кельменцы	UA	Kelmentsi
+2625858	Калъат-Диза	IQ	Qaladiza
+996703	Клонакилти	IE	Clonakilty
+933194	Куэнкаме	MX	Cuencamé
+912723	Кош-Агач	RU	Kosh-Agach
+2121436	Карабулак	KZ	Karabulak	Жетысуская область
+1205954	Кайё	JP	Kaiyō-chō
+1792879	Кеннинг Таун	GB	Canning Town
+1023262	Кигы	TR	Kiğı
+1740795	Кибехо	RW	Kibeho
+1025933	Кадуй	RU	Kaduy
+677656	Клитор-Мур	GB	Cleator Moor
+2579936	Карак	PK	Karak
+2637747	Красная Гора	RU	Krasnaya Gora
+1108196	Коулсхил	GB	Coleshill
+4213537	Карабудахкент	RU	Karabudakhkent
+1354884	Кимино	JP	Kimino
+4702665	Карма	IQ	Al-Karmah
+1232016	Касесе	UG	Kasese
+1011669	Кело	TD	Kélo
+1017369	Кокопо	PG	Kokopo
+1367170	Камимине	JP	Kamimine
+1014443	Караманлы	TR	Karamanlı
+1020576	Капилья-дель-Монте	AR	Capilla del Monte
+2329044	Кадамжай	KG	Kadamjay
+2160826	Кранбрук	GB	Cranbrook
+1135979	Косала	MX	Cosalá
+1743513	Киркхем	GB	Kirkham
+2915712	Куджи	AU	Coogee
+4221671	Кировский район	RU	Kirovsky City District	Астраханская область
+4247318	Кунцево	SU	Kuntsevo
+4230244	Комсомольский район	RU	Komsomolsky City District	Самарская область
+1003328	Карасбург	NA	Karasburg
+506848	Косамалоапан	MX	Cosamaloapan
+1206640	Кикай	JP	Kikai
+1636203	Кансанши	ZM	Kansanshi
+1102790	Куто	CI	Kouto
+2938844	Карипито	VE	Caripito
+72216	Кью	AU	Kew
+578024	Карнфорт	GB	Carnforth
+494231	Кокиматлан	MX	Coquimatlán
+301488	Курагино	RU	Kuragino
+1026705	Кипарисия	GR	Kyparissia
+206189	Кореиз		Koreiz
+2673715	Камалапурам	IN	Kamalapuram
+1557559	Казалинск	KZ	Kazaly
+1018257	Комокс	CA	Comox
+14220105	Калпития	LK	Kalpitiya
+1475951	Козова	UA	Kozova
+867044	Караулбазар	UZ	Karaulbazar
+1003286	Коттингхем	GB	Cottingham
+20133103	Компостела	MX	Compostela
+9174369	Красково	RU	Kraskovo
+2300996	Кавершам	GB	Caversham
+378194	Кочубеевское	RU	Kochubeyevskoye
+4214673	Каргалы	KZ	Qarğalı
+888412	Котбабад	IR	Qotbabad
+2391279	Крыжополь	UA	Kryzhopil
+2043130	Качаник		Kaçanik Municipality
+2374413	Кенесары	KZ	Kenesary
+2245536	Кхед	IN	Khed
+1004157	Карпогоры	RU	Karpogory
+1184816	Кусу	JP	Kusu
+1000127	Кулой	RU	Kuloy
+1347231	Кавакита	JP	Kawakita
+3812867	Кантемировка	RU	Kantemirovka
+2989362	Кез	RU	Kez
+20241676	Кокула	MX	Cocula
+1027176	Кале	TR	Kale
+4232869	Коренево	RU	Korenevo
+1205337	Кавасаки	JP	Kawasaki	Мияги
+4230243	Комсомольский район	RU	Komsomoslky Rayon	Татарстан
+2428075	Кабо	CF	Kabo
+722945	Кызылтепа	UZ	Kyzyltepa
+4221670	Кировский район	RU	Kirovsky District	Волгоградская область
+1203748	Кавабе	JP	Kawabe
+1027634	Капускейсинг	CA	Kapuskasing
+1998779	Калькини	MX	Calkiní
+4245609	Куйбышевский район	RU	Kuybyshevsky City District	Самарская область
+2448303	Косолапа	MX	Cosolapa
+860157	Клина		Klina Municipality
+1482869	Куруджашиле	TR	Kurucaşile
+608363	Комаричи	RU	Komarichi
+116787	Комбер	GB	Comber
+2241122	Кхурда	IN	Khordha
+2283155	Карджат	IN	Karjat
+1206156	Кинко	JP	Kinko
+348737	Канидинар	IR	Kani Dinar
+1354347	Кёва	JP	Kyowa
+2063957	Кузанлы	AZ	Quzanlı
+767798	Квинсферри	GB	South Queensferry
+1129726	Кума	AU	Cooma
+1203861	Кавадзу	JP	Kawazu
+3708897	Кент	US	Kent	Нью-Йорк
+1967349	Кузьмоловский	RU	Kuzmolovsky
+2010759	Каланчак	UA	Kalanchak
+3663629	Катриель	AR	Catriel
+2681944	Кранли	GB	Cranleigh
+1493180	Короп	UA	Korop
+2625218	Калейе-Туль	IR	Qaleh Tall
+2626972	Калат	IR	Kalat
+3643167	Кёйлсрифир	ZA	Kuils River
+717437	Коуху	TW	Kouhu Township
+81020	Кехриз-Сенг	IR	Kahriz Sang
+4238441	Красноглинский район	RU	Krasnoglinsky City District
+1946320	Красный Яр	RU	Krasnyy Yar	Астраханская область
+1350804	Камидзима	JP	Kamijima
+2670983	Куршунлу	TR	Kurşunlu
+4243466	Кубадаг	TM	Gubadag
+1215945	Кингстейнтон	GB	Kingsteignton
+19807	Кингс-Лэнгли	GB	Kings Langley
+2626746	Кача		Kacha
+9176109	Коюка-де-Каталан	MX	Coyuca de Catalán
+2043136	Косовска-Каменица		Kamenica Municipality	Косово и Метохия
+2153507	Кингс-Кросс	GB	Kings Cross
+12115849	Купянск-Узловой	UA	Kupiansk-Vuzlovyi
+2088319	Кабра	IE	Cabra
+5180109	Коюка-де-Бенитес	MX	Coyuca de Benítez
+7265828	Каха	EG	Qaha
+1348181	Карибиб	NA	Karibib
+1022781	Клаверак	US	Claverack
+3792498	Кушнаренково	RU	Kushnarenkovo
+967001	Кесркенд	IR	Qasr-e Qand
+3243751	Клейтон-ле-Вудс	GB	Clayton-le-Woods
+4221682	Кировский район	RU	Kirovsky District	Ростовская область
+9666	Кроксли-Грин	GB	Croxley Green
+1020789	Креэль	MX	Creel
+4221676	Кировский район	RU	Kirovsky District	Красноярский край
+972924	Курумай	JP	Karumai
+743420	Кранидион	GR	Kranidi
+3492582	Кинкардин	CA	Kincardine
+2330631	Каримпур	IN	Karimpur
+3710522	Куйбышевский район	RU	Kuybyshevsky District	Кемеровская область
+29969	Кертеминне	DK	Kerteminde
+4165658	Кафр-Сакр	EG	Kafr Saqr
+1206934	Кохоку	JP	Kōhoku-machi
+146364	Кентон	GB	Kenton
+4012331	Керия	CN	Keriya
+2614211	Кушк	IR	Kushk
+146676	Крейфорд	GB	Crayford
+1045948	Картертон	NZ	Carterton
+1784816	Корсёр	DK	Korsør
+498462	Калехгандж	IR	Qaleh Ganj
+1129607	Кукэм	GB	Cookham
+159573	Козы	PL	Kozy
+1786707	Красногорский	RU	Krasnogorsky, Chelyabinsk Oblast	Челябинская область
+2437207	Кухсар	IR	Kuhsar
+1153721	Кодзаки	JP	Kōzaki-machi
+3710140	Корнуолл	US	Cornwall
+1013339	Каиапои	NZ	Kaiapoi
+2633975	Керенд-э-Герб	IR	Kerend-e Gharb
+2483897	Казрети	GE	Kazreti
+427584	Корма	BY	Karma
+11295161	Кальма	SD	Kalma IDP Camp
+919091	Краснозёрское	RU	Krasnozërskoye
+2012586	Качуг	RU	Kachug
+3199300	Кунаири	CI	Kounahiri
+260317	Каслмейн	AU	Castlemaine
+1529716	Катчалл	IN	Katchall Island
+992866	Куатро-Сьенегас-де-Карранса	MX	Cuatro Ciénegas de Carranza
+4238800	Краснокутск	UA	Krasnokutsk
+2472971	Красное	UA	Krasne
+1528709	Кармиргюх	AM	Karmirgyugh
+1007289	Кошехабль	RU	Koshekhabl
+4213297	Капустин Яр	RU	Kapustin Yar
+2464975	Кимберли	GB	Kimberley
+4220289	Кижинга	RU	Kizhinga
+547166	Касл-Донингтон	GB	Castle Donington
+1016743	Килбирни	GB	Kilbirnie
+2420710	Колон	AR	Colón	провинция Буэнос-Айрес
+3287283	Карлос-Касарес	AR	Carlos Casares
+2201571	Костесси	GB	Costessey
+1184672	Коконоэ	JP	Kokonoe
+986224	Красная Яруга	RU	Krasnaya Yaruga
+1184749	Коса	JP	Kōsa-machi
+888217	Конартехте	IR	Konartakhteh
+573632	Кавара	JP	Kawara
+647356	Кобург	AU	Coburg
+3152568	Киркбартон	GB	Kirkburton
+2020627	Кведжли	GB	Quedgeley
+1723841	Кугеси	RU	Kugesi
+728638	Котгрейв	GB	Cotgrave
+2361686	Килламарш	GB	Killamarsh
+1184801	Касима	JP	Kashima	Кумамото
+3357981	Кларксон	US	Clarkson
+2376216	Клифтон	GB	Clifton
+932221	Квасилов	UA	Kvasyliv
+369488	Корве-йе-Дарджазин	IR	Qorveh-e Darjazin
+4236886	Кочубей	RU	Kochubey
+2022870	Кушугум	UA	Kushuhum
+1771099	Кариз	IR	Kariz, Razavi Khorasan
+2651369	Куэрамаро	MX	Cuerámaro
+2511087	Кизнер	RU	Kizner
+1007247	Качоры	PL	Kaczory
+1107295	Кохимар	CU	Cojímar
+1737217	Каваклыдере	TR	Kavaklıdere
+4247181	Кундуакан	MX	Cunduacán
+2416601	Кухбонан	IR	Kuhbanan
+147120	Кенсал-Грин	GB	Kensal Green
+953667	Кастильос	UY	Castillos
+1964409	Каменномостский	RU	Kamennomostsky
+3740308	Каменск	RU	Kamensk
+4218840	Кеген	KZ	Kegen
+992586	Коронель-Принглес	AR	Coronel Pringles
+760744	Комсомольский	RU	Komsomolsky, Republic of Mordovia	Мордовия
+2375652	Купчинь	MD	Cupcini
+1205166	Кудзумаки	JP	Kuzumaki
+6426291	Коилкунтла	IN	Koilkuntla
+4208478	Казыгурт	KZ	Qazyqurt
+3259788	Курмангазы	KZ	Kurmangazy
+6346221	Кафр-Зайта	SY	Kafr Zita
+3263949	Кофрадия	HN	Cofradía
+2630603	Краснополье	BY	Krasnapollie
+5607284	Кафр-Шукр	EG	Tesfa - Kafr Shokr
+2633334	Келарабад	IR	Kelarabad
+4245237	Кузоватово	RU	Kuzovatovo
+2511335	Куженер	RU	Kuzhener
+1255678	Красное-на-Волге	RU	Krasnoye-na-Volge
+2453477	Кривое Озеро	UA	Kryve Ozero
+4250916	Кырен	RU	Kyren
+4222611	Кичменгский Городок	RU	Kichmengsky Gorodok
+2082499	Калиновка	UA	Kalynivka	Киевская область
+1004200	Красноборск	RU	Krasnoborsk
+1206635	Котаке	JP	Kotake
+1849093	Кивраг	AZ	Givrag
+4239474	Красный Ключ	RU	Krasny Klyuch
+1670617	Кокошкино	RU	Kokoshkino
+4222772	Клавдиево-Тарасово	UA	Klavdiievo-Tarasove
+5191888	Куаутемок	MX	Cuauhtémoc	Колима
+2027801	Красногвардейское	RU	Krasnogvardeyskoye	Адыгея
+54884	Кариаманга	EC	Cariamanga
+4247115	Кунашак	RU	Kunashak
+4120862	Кобу	AZ	Qobu
+2054709	Курулей	SO	Qoryoley
+1764389	Кесф	IR	Khusf
+2503992	Колайленд	GB	Coalisland
+4248965	Курумкан	RU	Kurumkan
+4238883	Краснопавловка	UA	Krasnopavlivka
+1719561	Кабанск	RU	Kabansk
+2428213	Кембе	CF	Kembé
+2916106	Кенсингтон	AU	Kensington	Новый Южный Уэльс
+2620893	Кунани	IR	Kunani
+2540012	Кингс-Хилл	GB	Kings Hill
+1735501	Касюмбалеза	CD	Kasumbalesa
+3277082	Крыловская	RU	Krylovskaya	Краснодарский край
+985769	Корф-Маллен	GB	Corfe Mullen
+2651371	Кильмезь	RU	Kilmez
+3462814	Калининская	RU	Kalininskaya, Krasnodar Krai
+3816832	Краснозатонский	RU	Krasnozatonsky
+1966891	Каргасок	RU	Kargasok
+1154656	Канделария-де-ла-Фронтера	SV	Candelaria de la Frontera
+3138067	Кингснорф	GB	Kingsnorth
+60654	Кипчак	TM	Gypjak
+1014394	Канаваке	CA	Kahnawake
+6685692	Канони	UG	Kanoni
+632020	Клейн	IE	Clane
+777475	Клейгейт	GB	Claygate
+174248	Кобылисы	CZ	Kobylisy
+2222239	Касах		Kasakh
+3792537	Кармаскалы	RU	Karmaskaly
+5130161	Клейтон	AU	Clayton
+1204025	Каванехон	JP	Kawanehon
+2269522	Килкок	IE	Kilcock
+1206598	Коге	JP	Kōge-machi
+392314	Кадошкино	RU	Kadoshkino
+998406	Камские Поляны	RU	Kamskiye Polyany
+3024256	Кожевниково	RU	Kozhevnikovo
+2714384	Кератея	GR	Keratea
+21597769	Каламакион	GR	Alimos
+2565855	Конгаз	MD	Congaz
+1711565	Куруш	RU	Kurush	Дагестан
+1011809	Казанка	UA	Kazanka
+3816849	Кратово	RU	Kratovo
+1709319	Кантунилькин	MX	Kantunilkín
+1729312	Каргаполье	RU	Kargapolye
+2736123	Карлтон	GB	Carlton
+3395964	Куфалия	GR	Koufalia
+1737281	Кавалерово	RU	Kavalerovo
+3199299	Кун-Фао	CI	Koun-Fao
+3199252	Куибли	CI	Kouibly
+2313618	Кодсол	GB	Codsall
+988103	Кахута	PK	Kahuta
+3192625	Канель	SN	Kanel
+1786758	Красные Баррикады	RU	Krasnyye Barrikady
+1966183	Красногорский	RU	Krasnogorsky, Mari El Republic	Марий Эл
+3353547	Колосси	CY	Kolossi
+2717202	Колотлан	MX	Colotlán
+2019999	Кандры	RU	Kandry
+1019436	Кашхатау	RU	Kashkhatau
+4233137	Коркмаскала	RU	Korkmaskala
+751077	Консепсьон	BO	Concepción
+955328	Краснобродский	RU	Krasnobrodsky
+1025657	Клануильям	ZA	Clanwilliam
+3660783	Караузяк	UZ	Qorao‘zak
+4121884	Кубодиён	TJ	Qabodiyon
+1013257	Кокензи и Порт-Сетон	GB	Cockenzie and Port Seton
+280123	Кишн	YE	Qishn
+24502	Крауч-Энд	GB	Crouch End
+4227025	Козулька	RU	Kozulka
+6413404	Кинсторп	GB	Kingsthorpe
+4249662	Кутулик	RU	Kutulik
+4211310	Каменоломни	RU	Kamenolomni
+4214353	Каратузское	RU	Karatuzskoye
+4228741	Колтуши	RU	Koltushi
+2388595	Култук	RU	Kultuk
+1967395	Каменка	UA	Kamianka	Запорожская область
+2620860	Кингс-Пойнт	US	Kings Point	Флорида
+2076861	Калъат-Сикар	IQ	Qalat Sukkar
+1722925	Камень-Рыболов	RU	Kamen-Rybolov
+170870	Казунгула	BW	Kazungula
+3894888	Курская	RU	Kurskaya
+6454057	Койтендаг	TM	Köýtendag
+868618	Крч	CZ	Krč
+19835747	Коркинское городское поселение	RU	Korkinskoe urban settlement
+1004270	Кинель-Черкассы	RU	Kinel-Cherkassy
+2346743	Каддингтон	GB	Cuddington
+5043625	Кармен-де-Ареко	AR	Carmen de Areco
+2562575	Киппакс	GB	Kippax
+4239312	Красные Баки	RU	Krasnye Baki
+4219835	Кетово	RU	Ketovo
+6410537	Киндамба	CG	Kindamba
+3137040	Карсун	RU	Karsun
+27769953	Копайнала	MX	Copainalá
+4118025	Кафр-Саад	EG	Kafr Saad
+20146893	Коатлинчан	MX	San Miguel Coatlinchán
+2403918	Коширже	CZ	Košíře
+81234	Каркеванд	IR	Karkevand
+3792510	Караидель	RU	Karaidel
+4238908	Красноперекопский район	RU	Krasnoperekopsky District
+137254	Кромы	RU	Kromy
+1347444	Канеяма	JP	Kaneyama
+3185775	Кулхудуффуши	MV	Kulhudhuffushi
+5192880	Калчеф	GB	Culcheth
+664774	Колочава	UA	Kolochava
+2022906	Камышаны	UA	Komyshany
+60855670	Кабкабия	SD	Kebkabiya
+2723837	Косио	MX	Cosío
+1004180	Каменка	RU	Kamenka	Архангельская область
+2595446	Кутамундра	AU	Cootamundra
+5035372	Капилья-де-Гуадалупе	MX	Capilla de Guadalupe
+4210939	Каменка	RU	Kamenka	Воронежская область
+1064706	Краснохолмский	RU	Krasnokholmsky
+3430290	Кайкалуру	IN	Kaikalur
+1010156	Келти	GB	Kelty
+2087641	Кларенвилл	CA	Clarenville
+6501893	Копище	BY	Kopišča
+540674	Карапачай	AR	Carapachay
+10923366	Каракаш	CN	Karakash
+2650937	Кикнур	RU	Kiknur
+2145476	Капилья-дель-Сеньор	AR	Capilla del Señor
+3246782	Красногорское	RU	Krasnogorskoye, Altai Krai
+4231389	Константиновка	RU	Konstantinovka
+4218839	Кегичевка	UA	Kehychivka
+84109	Килкил	GB	Kilkeel
+3655945	Кировский	RU	Kirovsky, Primorsky Krai
+76996	Клундерт	NL	Klundert
+4238862	Краснооктябрьский	RU	Krasnooktyabrsky
+5140553	Коэдфранц	GB	Coedffranc
+2934642	Каматагуа	VE	Camatagua
+4221569	Кирово	UA	Pivnichne
+519687	Кингсбери	GB	Kingsbury
+2626650	Кицканы	MD	Chițcani
+1784473	Кормиловка	RU	Kormilovka
+1771078	Кондор	IR	Kondor
+911248	Колония-Николич	UY	General Líber Seregni
+3816807	Красная Поляна	RU	Krasnaya Polyana, Vyatskopolyansky District, Kirov Oblast	Кировская область
+629427	Кайстер-он-Си	GB	Caister-on-Sea
+1931613	Кайнтон	AU	Kyneton
+4250562	Кшенский	RU	Kshensky
+2045277	Киргиз-Мияки	RU	Kirgiz-Miyaki
+4206600	Кабардинка	RU	Kabardinka
+3460944	Корчина	PL	Korczyna
+2609993	Карлос Техедор	AR	Carlos Tejedor
+2475716	Калвертон	GB	Calverton
+2634658	Кузнечное	RU	Kuznechnoye
+3334753	Курсавка	RU	Kursavka
+3815136	Киевский	RU	Kiyevsky
+2506113	Карлтон-Колвиль	GB	Carlton Colville
+247843	Кардона	UY	Cardona
+2633584	Кара-Агадж	IR	Qarah Aghaj
+1961027	Кулотино	RU	Kulotino
+5731263	Котур		Qatur
+3817751	Кыштовка	RU	Kyshtovka
+2097405	Кантир	EG	Qantir
+2049676	Коппул	GB	Coppull
+4206986	Кавказская	RU	Kavkazskaya
+985928	Киунга	PG	Kiunga
+54117	Каруэ	AR	Carhué
+4243331	Кула	US	Kula
+773219	Калининаул	RU	Kalininaul
+3277197	Казанская	RU	Kazanskaya, Krasnodar Krai
+4215261	Карло-Марксово	UA	Sofiivka
+2380850	Куасси-Датекро	CI	Kouassi-Datèkro
+4209942	Калины	UA	Kalini
+1743699	Кизема	RU	Kizema
+5168291	Копала	MX	Copala
+1010935	Кантышево	RU	Kantyshevo
+6390913	Кеннингтон	GB	Kennington	Великобритания
+985063	Коморники	PL	Komorniki
+1734942	Кашикиши	ZM	Kashikishi
+954528	Кадворф	GB	Cudworth
+4220336	Кизильское	RU	Kizilskoye
+6373634	Карумаллур	IN	Karumallur Grama Panchayat
+962170	Команданте-Луис-Пьедрабуэна	AR	Comandante Luis Piedrabuena
+2924106	Камнор	GB	Cumnor
+187320	Клейнмонд	ZA	Kleinmond
+3193525	Карнауховка	UA	Karnaukhivka
+4249062	Куршаб	KG	Kurshab
+4209579	Калинино	RU	Kalinino	Краснодарский край
+607019	Кумёны	RU	Kumëny
+6434016	Коттапета	IN	Kothapeta
+3005483	Кройдон	AU	Croydon
+2090239	Клишковцы	UA	Klishkivtsi
+2583165	Кубей	UA	Kubei
+4221690	Кировский район	RU	Kirovsky District	Ярославская область
+1612902	Каунтесторп	GB	Countesthorpe
+2391367	Калинополь	UA	Kalynopil
+3198992	Коро	CI	Koro
+2061387	Кокс-Грин	GB	Cox Green
+2638544	Копчак	MD	Copceac
+4230573	Кондратово	RU	Kondratovo
+6354782	Калвакурти	IN	Kalwakurthy
+2918802	Кампердаун	AU	Camperdown
+1969503	Комсомольское	RU	Komsomolskoye	Чувашия
+610285	Колни-Хиф	GB	Colney Heath
+4231409	Константиновка	UA	Kostiantynivka	Запорожская область
+4237070	Кошки	RU	Koshki
+1205734	Кунохе	JP	Kunohe
+4230853	Конкаль	MX	Conkal
+657126	Когара	AU	Kogarah
+4225760	Ковернино	RU	Kovernino
+5024796	Кам	GB	Cam
+1046498	Курчум	KZ	Kurshim
+750931	Кушница	UA	Kushnitsia
+2398355	Карридафф	GB	Carryduff
+690151	Клаусдорф	DE	Klausdorf
+2471775	Клауне	GB	Clowne
+1845556	Кейнскросс	GB	Cainscross
+3867357	Касас-Грандес	MX	Casas Grandes
+3462820	Красногвардейское	RU	Krasnogvardeyskoe	Ставропольский край
+15934709	Кандага	TZ	Kandaga, Uvinza
+2257374	Кампо-Ларго	AR	Campo Largo
+3816791	Крапивинский	RU	Krapivinsky
+4234900	Косиха	RU	Kosikha
+5189761	Крусесита	AR	Crucecita
+4239122	Краснотуранск	RU	Krasnoturansk
+1752218	Карабалык	KZ	Karabalyk
+4242406	Крутинка	RU	Krutinka
+6449106	Куеда	RU	Kuyeda
+28056717	Канделария	MX	Candelaria
+3816805	Красная Горбатка	RU	Krasnaya Gorbatka
+4228907	Колышлей	RU	Kolyshley
+775082	Ключи	RU	Klyuchi, Klyuchevsky District, Altai Krai
+3198143	Кобо	ET	Kobo
+2566363	Карригтохилл	IE	Carrigtwohill
+499823	Кожва	RU	Kozhva
+2975618	Кларинес	VE	Clarines
+5600202	Кутур	EG	Qutur
+6501996	Коломна	RU	Kolomna Municipal Okrug	Санкт-Петербург
+4217549	Катар-Юрт	RU	Katyr-Yurt
+3661518	Канлыкуль	UZ	Qanliko‘l
+13359779	Като-Ахаия	GR	Kato Achaia
+4187759	Камчик	UA	Kamchіk
+4378019	Колберн	GB	Colburn
+3428285	Канкипаду	IN	Kankipadu
+3400478	Крия-Вриси	GR	Krya Vrysi
+3896832	Кулешовка	RU	Kuleshovka
+4238184	Красненькая речка	RU	Krasnenkaya Rechka Municipal Okrug
+5142966	Коулхилл	GB	Colehill
+4251363	Кяхулай	RU	Kyakhulay
+4239645	Красный Чикой	RU	Krasny Chikoy
+4228693	Колпна	RU	Kolpna
+2661930	Кунратице	CZ	Kunratice
+4776329	Касл-Бромвич	GB	Castle Bromwich
+4224885	Княжичи	UA	Kniazhychi
+2428906	Кинвер	GB	Kinver
+4216074	Карсакпай	KZ	Karsakpay
+2443359	Костешты	MD	Costești
+4228181	Колодищи	BY	Kalodziščy
+1035409	Карапегуа	PY	Carapeguá
+1868076	Кингскерсвел	GB	Kingskerswell
+3192173	Кальфу	CM	Kalfou
+2481568	Коронель-Доррего	AR	Coronel Dorrego
+4218377	Каякент	RU	Kayakent
+1772378	Куанго	CF	Kouango
+131918183	Краснопахорский район	RU	Krasnopakhorsky District
+4227481	Кокуй	RU	Kokuy
+985860	Ксаверув	PL	Ksawerów
+6426495	Коджо-Арык	KG	Kojo-Aryk
+4229407	Комаровский	RU	Komarovsky, Orenburg Oblast
+952969	Карабаглар	AZ	Garabaghlar
+1743368	Кирхроде-Бемероде-Вюльфероде	DE	Kirchrode-Bemerode-Wülferode
+3246516	Капитан-Сармьенто	AR	Capitán Sarmiento, Buenos Aires
+4239650	Красный Яр		Krasny Yar, Volgograd Oblast
+3192084	Калаит	TD	Kalait
+5197219	Кумавон	GB	Cwmavon
+599929	Кралово Поле	CZ	Královo Pole
+4239174	Краснощёково	RU	Krasnoshchyokovo, Altai Krai
+1976678	Красносельский	RU	Krasnoselsky, Krasnodar Krai
+904559	Колывань	RU	Kolyvan, Altai Krai	Алтайский край
+1770500	Комчен	MX	Komchén
+1015056	Калабо	ZM	Kalabo
+2446345	Красносельский	BY	Krasnasyelski
+4616971	Кёчаскер	AZ	Köçəsgər
+4357648	Кухпайе	IR	Kuhpayeh
+1743108	Кирхафельд-Шоссхальде	CH	Kirchenfeld-Schosshalde
+13642269	Караоткель	KZ	Karaotkel
+1999838	Каменец	UA	Kamianets
+16661769	Каратоғ	TJ	Qaratogh
+30505	Кишкенеколь	KZ	Kishkenekol
+1135200	Крионерион	GR	Kryoneri
+4247043	Кумылженская	RU	Kumylzhenskaya
+1993183	Кизил-Аджло	GE	Kizilajlo
+4240742	Криводановка	RU	Krivodanovka
+652070	Криглстоун	GB	Crigglestone
+3566606	Камык	CZ	Kamýk
+4386146	Кулангатт	AU	Coolangatta
+3404679	Крамлин	GB	Crumlin
+968765	Каравели	PE	Caravelí
+3024232	Колосовка	RU	Kolosovka
+2610848	Кверналанн	NO	Kvernaland
+5049691	Кастелли	AR	Castelli
+2596958	Костюковка	BY	Kasciukoŭka
+4213664	Карагай	RU	Karagay
+5043870	Карнеги	AU	Carnegie
+16669506	Кызылтобе	KZ	Kyzyltobe
+4224917	Князе-Волконское	RU	Knyaze-Volkonskoe
+28500042	Кирдими	TD	Kirdimi
+1109698	Коллингвуд	AU	Collingwood
+4238792	Краснокумское	RU	Krasnokumskoye
+2608078	Кенсингтон	AU	Kensington	Виктория
+2788523	Клапмютс	ZA	Klapmuts
+4218902	Кедровый	RU	Kedrovy, Yemelyanovsky District, Krasnoyarsk Krai	Красноярский край
+4026908	Кюрдаханы	AZ	Kürdəxanı
+5026748	Камило-Понсе-Энрикес	EC	Camilo Ponce Enríquez
+2135515	Карауылкелды	KZ	Qarauylkeldy
+990061	Кала-Мильо	ES	Cala Millor
+4241399	Криховцы	UA	Krykhivtsi
+5195620	Кушк	AF	Kushk
+2740386	Крофтон	GB	Crofton
+4208884	Какальчен	MX	Cacalchén
+2090278	Каменка	UA	Kamianka	Черновицкая область
+4238773	Краснокаменск	RU	Krasnokamensk	Красноярский край
+609302	Кэдисхэд	GB	Cadishead
+4241677	Кропачёво	RU	Kropachyovo
+993103	Клавер	ZA	Klawer
+3817618	Квиток	RU	Kvitok
+4238469	Красногорск	UZ	Krasnogorsk
+5187462	Кройсикелиог	GB	Croesyceiliog
+4227701	Коленковцы	UA	Kolinkivtsi
+4242325	Крусита	EC	Crucita Parish
+20275048	Кампестре-лас-Паломас	MX	Campestre las Palomas
+2392547	Кожушна	MD	Cojușna
+4222275	Кисляковская	RU	Kislyakovskaya
+4221197	Киргили	UZ	Kirgili
+4240884	Кривошеино	RU	Krivosheino
+4237170	Кошурниково	RU	Koshurnikovo
+4234969	Космач	UA	Kosmach
+4209183	Калбатау	KZ	Kalbatau
+6392205	Киблаи	TJ	Kiblai
+4214294	Карата	RU	Karata
+3141273	Кобюр	PL	Kobiór
+2937166	Капачо Вьехо	VE	Capacho Viejo
+3926338	Кехджаверестан	IR	Qahjavarestan
+4220358	Кизляр	RU	Kizlyar	Северная Осетия
+4210918	Каменка	RU	Kamenka	Ленинградская область
+3765326	Каллур	IN	Kalluru
+4239659	Красный Яр	RU	Krasnyy Yar	Самарская область
+3195173	Кожомкул	KG	Kojomkul
+4240970	Кривянская	RU	Krivyanskaya
+2196849	Карлтон-ин-Линдрик	GB	Carlton in Lindrick
+991636	Корнево	RU	Kornevo
+3391409	Кагальницкая	RU	Kagalnitskaya
+15918891	Коксаек	KZ	Koksayek
+11107542	Коллипара	IN	Kollipara
+12110632	Клинчени	RO	Clinceni
+3399883	Кефн-Мауэр	GB	Cefn Mawr
+4209071	Калароа	BD	Kalaroa
+1033731	Кентербери	AU	Canterbury
+4251251	Кюр	AZ	Kür
+18786979	Куюки	RU	Köyek
+4239654	Красный Яр	RU	Krasnyy Yar	Омская область
+3556648	Кремасти	GR	Kremasti
+6402090	Кхокса	BD	Khoksa
+4214831	Кардоникское сельское поселение	RU	Kardonikskaya	Ставропольский край
+20222195	Коютла	MX	Coyutla
+4210483	Кальдеритас	MX	Calderitas
+3816582	Константиновский	RU	Konstantinovsky
+4230523	Кондопожское городское поселение	RU	Kondopozhskoye urban settlement
+5170560	Коринга	IN	Koringa
+3817449	Куркино	RU	Kurkino, Tula Oblast	Тульская область
+2309186	Кросценко-Выжне	PL	Krościenko Wyżne
+3199101	Костек	RU	Kostek
+12576893	Кумжота	KZ	Kumzhota
+13646472	Коктал	KZ	Koktal
+4227390	Кокорит	MX	Cócorit
+4248987	Куруш	RU	Kurush	Дагестан
+3814094	Каз	RU	Kaz
+18385079	Карнейдж	TT	Carenage
+4245596	Куйбышево	RU	Kuybyshevo
+4233466	Коробейниково	RU	Korobeynikovo
+7299510	Кендала	KZ	Kendala
+20254984	Кесерия	MX	Quesería
+4231056	Коноково	RU	Konokovo
+15629541	Катху	TH	Kathu
+4140315	Караери	AZ	Qarayeri
+6367905	Карагайлы	KZ	Karagayly
+6403500	Калаи-Сурх	TJ	Kalai Surkh
+12568918	Кантаги	KZ	Khantaghy
+4992153	Карабёрк	AZ	Qarabörk
+4228742	Колтушское городское поселение	RU	Koltushskoe urban settlement
+3198386	Кокомиан	CI	Kokomian
+17279980	Капула	MX	Capula
+4189879	Каранг Тингьги	ID	Karang Tinggi
+137669853	Керкичи	TM	Kerkiçi
+6404600	Кадиоб	TJ	Qadiob
+4218073	Кашары	RU	Kashary
+12994750	Кодуру	IN	Koduru
+1898300	Кредит-Ривер	US	Credit River
+4221739	Кировское городское поселение	RU	Kirovskoye urban settlement
+5136817	Клидач	GB	Clydach
+19691564	Кенже	RU	Kenzhe
+15732427	Карасу	KZ	Karasu
+3413545	Кодангал	IN	Kodangal
+4212175	Кананикольское	RU	Kananikolskoye
+24016460	Калатаюд	ES	Calatayud
+3509657	Кыйе	CZ	Kyje
+4208150	Казацкое	UA	Kozatske
+3563131	Кацикас	GR	Katsikas
+4246432	Култаево	RU	Kultayevo
+3276743	Калниболотская	RU	Kalnibolotskaya
+13642092	Красный Яр	KZ	Krasny Yar, Akmola Region
+3428202	Карамчеду	IN	Karamchedu
+5197228	Кумбач	GB	Cwmbach
+20133261	Консепсьон-де-Буэнос-Айрес	MX	Concepción de Buenos Aires
+11739322	Кингсхарст	GB	Kingshurst
+4211874	Камышеватская	RU	Kamyshevatskaya
+13643750	Каргалинское	KZ	Qargali
+3816323	Комсомольск	RU	Komsomolsk, Kemerovo Oblast	Кемеровская область
+4507719	Каракемер	KZ	Qarakemer
+5188069	Кросленд-Мур	GB	Crosland Moor
+63139227	Кирхроде	DE	Bemerode	Нижняя Саксония
+1638235	Кейлор	AU	Keilor
+4217799	Кахун	RU	Kakhun
+1776535	Кэтшил	GB	Catshill
+1784052	Копьёво	RU	Kopyovo, Kopyovsky Settlement Council, Ordzhonikidzevsky District, Republic of Khakassia
+10355792	Калайи-Заль	AF	Qalʻah-ye Zāl
+7273176	Кызылагадж	AZ	Qızılağac
+14135466	Коштаг	CN	Koxtag
+13125694	Кинмел-Бэй	GB	Kinmel Bay
+3679103	Клермонт	AU	Claremont
+4224531	Клявлино	RU	Klyavlino
+4207085	Кагальник	RU	Kagalnik
+4221940	Киря	RU	Kirya
+13640267	Казанское	RU	Kazanskoye, Kazansky District, Tyumen Oblast
+4231463	Константиновское	RU	Konstantinovskoye
+4230264	Комсомольское	RU	Komsomolskoye	Дагестан
+4233015	Коржи	UA	Korzhi
+5054518	Колфилд-Саут	AU	Caulfield South
+5128608	Клэттербридж	GB	Clatterbridge
+5032320	Канфорд-Хиф	GB	Canford Heath
+24729022	Корнилово	RU	Kornilovo
+4353510	Кальхелль	SE	Kallhäll
+4505840	Караой	KZ	Qaraoy
+16898097	Кымпулунг	RO	Câmpulung
+2742118	Кронверкское	RU	Kronverkskoye Municipal Okrug
+4250241	Кушмурун	KZ	Kusmuryn
+4235803	Косчагил	KZ	Koschagyl
+13621531	Кафыр-Кумух	RU	Kafyr-Kumukh
+5478261	Кинчиль	MX	Kinchil
+4242825	Крыловская	RU	Krylovskaya	Краснодарский край
+15874	Курумоч	RU	Kurumoch
+5266894	Кинг-Сити	CA	King City
+4251407	Кёнделен	RU	Kyondelen
+5054509	Колфилд	AU	Caulfield
+4209885	Калиновская	RU	Kalinovskaya
+43223518	Каура	TD	Kaoura
+12701475	Коксай	KZ	Koksai
+6436225	Красне	PL	Krasne
+4238171	Красне Бржезно	CZ	Krásné Březno
+4228484	Колоринес	MX	Colorines
+16662036	Карнак	KZ	Qarnaq
+5199169	Кувартфа	GB	Cyfarthfa
+7259991	Каменногорское городское поселение	RU	Kamennogorskoye urban settlement
+4241989	Круглолесское	RU	Kruglolesskoye
+4222196	Кисловка	RU	Kislovka
+15982272	Келли	SY	Killi
+12551169	Колкент	KZ	Kolkent
+4221766	Кирпильская	RU	Kirpilskaya
+4248151	Курджиново	RU	Kurdzhinovo
+4230208	Комсомольский	RU	Komsomolsky	Калмыкия
+4219120	Келлеровка	KZ	Kellerovka
+19835961	Кусинское городское поселение	RU	Kusa urban settlement
+2389705	Кивикко	FI	Kivikko
+18398789	Кивдинский	RU	Kivdinsky
+20149487	Кампо-Реаль	MX	Campo Real
+5139595	Кокертон	GB	Cockerton
+4220251	Киевское	RU	Kievskoye
+18755634	Камбилеевское	RU	Kambileevskoe
+13667170	Карагач	RU	Karagach
+4242873	Крым	RU	Krym
+4213531	Карабихское сельское поселение	RU	Karabihskoe rural settlement
+4414848	Каякентский сельсовет	RU	Kayakentsky selsoviet
+31553134	Коринто	NI	Corinto
+5049510	Кэссоп-кам-Куорингтон	GB	Cassop-cum-Quarrington
+6392025	Кентхёрст	AU	Kenthurst
+3699256	Каллеркоатс	GB	Cullercoats
+4242877	Крымгиреевское	RU	Krymgireevskoye
+5050617	Кастлтон	GB	Castleton
+6348100	Кансай	TJ	Kaindisoy
+12865604	Каралети	GE	Karaleti
+3426326	Кхаджури Чанха	NP	Khajuri Chanha
+4212408	Канеловская	RU	Kanelovskaya
+16657667	Каменномостское	RU	Kamennomostskoe
+3489935	Кбелы	CZ	Kbely
+4206533	Кабанбай		Qabanbai
+1525001	Кёктокай	CN	Koktokay
+4245628	Куйвозовское сельское поселение	RU	Kuyvozovskoye rural settlement
+1627555	Кебри-Беях	ET	Kebri Beyah
+115213925	Кукио	MX	Cuquío
+20241820	Куицео	MX	Cuitzeo
+1021922	Калькфельд	NA	Kalkfeld
+4208338	Казинка	RU	Kazinka, Gryazinsky District, Lipetsk Oblast	Липецкая область
+4244303	Кугульта	RU	Kugulta
+4209914	Калиновское	RU	Kalinovskoye
+20224559	Куаутемок	MX	Cuauhtémoc	Тамаулипас
+4231441	Константиновская	RU	Konstantinovskaya
+4244655	Кудряшовский	RU	Kudryashovskiy
+4208497	Казьминское	RU	Kazminskoye
+13647349	Кызылкайрат	KZ	Qyzylqairat
+4245909	Кукуштан	RU	Kukushtan
+5176086	Колби-Ньюхэм	GB	Coulby Newham
+16661447	Кабыланбек	KZ	Kabylanbek
+4215036	Каримгандж	BD	Karimganj	Кишоргандж
+4237067	Кошкельды	RU	Koshkeldy
+19901045	Кош-Агачское сельское поселение	RU	Kosh-Agachskoye rural settlement
+2418595	Крус-Альта	AR	Cruz Alta
+19837004	Кондратовское сельское поселение	RU	Kondratovskoe rural settlement
+19836276	Климовское городское поселение	RU	Klimovskoye Urban Settlement
+13663476	Колодезный	RU	Kolodezny
+31530163	Камоапа	NI	Camoapa
+14935459	Кьюарра-Бич	AU	Kewarra Beach
+16433850	Коксу	KZ	Koksu
+4227424	Кокрек	RU	Kokrek
+4239155	Краснохолм	RU	Krasnokholm
+4246029	Кулары	RU	Kulary
+14507247	Кемское городское поселение	RU	Kemskoye urban settlement
+13645841	Корам	KZ	Qoram
+4245522	Кузьмоловское городское поселение	RU	Kuzmolovskoye urban settlement
+16661859	Карашик	KZ	Qarashiq
+16657159	Какпак	KZ	Qaqpaq
+4221603	Кировская	RU	Kirovskaya
+4229843	Коммунар	RU	Kommunar	Красноярский край
+4228728	Колтубановский	RU	Koltubanovskiy
+16016904	Красногорский	RU	Krasnogorskiy	Кемеровская область
+4220121	Киевка	RU	Kievka
+16664433	Кожакорган	KZ	Qojaqorgan
+137727276	Карадепе	TM	Garadepe
+4227445	Коксовый	RU	Koksovy
+16669443	Кызылжарма	KZ	Kyzylzharma
+4218825	Кевсала	RU	Kevsala
+19386797	Кумылженское сельское поселение	RU	Kumylzhenskoe rural settlement
+12241875	Киба	SA	Qiba
+4239183	Красноярка	RU	Krasnoyarka
+12032116	Килешовице	CZ	Kylešovice
+4224819	Княжая Байгора	RU	Knyazhaya Baygora
+18780637	Кобылки	RU	Kobylki
+13642211	Кабанбай батыра	KZ	Kabanbai Batyr
+5184032	Крейго	GB	Creigiau
+4207254	Кади-Юрт	RU	Kadi-Yurt
+16661800	Каратобе	KZ	Qaratobe
+16669441	Кызылжар	KZ	Qyzylzhar
+13662911	Красная Звезда	KZ	Qyzyl Zhuldyz
+4233692	Коровяковка	RU	Korovyakovka
+14935456	Кангару-Пойнт	AU	Kangaroo Point
+3890085	Каясула	RU	Kayasula
+4222705	Кишпек	RU	Kishpek
+15507021	Карон	TH	Karon
+4209590	Калинино	RU	Kalinino	Красноярский край
+65282490	Косли	IN	Kosli
+4208865	Кака-Шура	RU	Kaka-Shura
+4209376	Каликино	RU	Kalikino
+4231470	Константиновское сельское поселение	RU	Konstantinovskoe Selskoe Poselenie
+12107471	КРЭС	UA	KRES
+13663013	Кумшагал	KZ	Qumshagal
+12108760	Карнаватка	UA	Karnavatka
+4244465	Кудиново	RU	Kudinovo
+19837003	Кукуштанское сельское поселение	RU	Kukushtan rural settlement
+4247053	Кумыш	RU	Kumysh
+4243451	Куба	RU	Kuba
+16661531	Карабастау	KZ	Qarabastau
+4240818	Кривополянье	RU	Krivopolyanye
+4211155	Каменнобродская	RU	Kammennobrodskaya
+4239215	Красноярская	RU	Krasnoyarskaya
+14220126	Камала	TH	Kamala
+11109165	Кэцю	CN	Koqu Town
+19359311	Карагайское сельское поселение	RU	Karagayskoye rural settlement
+6622081	Кашбелен	TR	Kaşbelen
+4239059	Красносельское сельское поселение	RU	Krasnoselskoye rural settlement
+20924292	Каменка	RU	Kamenka	Новосибирская область
+4207244	Каджером	RU	Kadzherom
+4224084	Клопицкое сельское поселение	RU	Klopitskoye rural settlement
+18782466	Кротовка	RU	Krotovka
+4230261	Комсомольское	RU	Komsomolskoe	Чечня
+3201171	Кеве	TG	Kévé
+134997110	Колинас-де-Тонала	MX	Colinas de Tonalá
+16661576	Караваевское сельское поселение	RU	Karavaevskoe
+18408696	Кабанское сельское поселение	RU	Kabanskoye rural settlement
+19836295	Комаричское городское поселение	RU	Komarichskoe Urban Settlement
+4208256	Казгулак	RU	Kazgulak
+19837564	Кижингинский сомон	RU	Rural settlement Kizhinginsky somon
+16021456	Кингисеппский	RU	Kingiseppsky
+4249061	Куршава	RU	Kurshava
+14488162	Курджиновское сельское поселение	RU	Kurdzhinovskoye rural settlement
+16014624	Кумак	RU	Kumak
+1794724	Кутузовское сельское поселение	RU	Kutuzovskoye rural settlement
+31811680	Кукра-Хилл	NI	Kukra Hill
+4243589	Кубенское сельское поселение	RU	Kubenskoe
+131625963	Касба-аль-Джанна	DZ	Kasbate El Djena
+4208330	Казинка	RU	Kazinka	Ставропольский край
+4209988	Калитинское сельское поселение	RU	Kalitinskoye rural settlement
+4221028	Кипенское сельское поселение	RU	Kipenskoye rural settlement
+50933	Кобринское сельское поселение	RU	Kobrinskoye rural settlement
+4222372	Китаевское	RU	Kitayevskoye
+4218907	Кежма	RU	Kezhma
+19836759	Кундравинское сельское поселение	RU	Kundravinskoye rural settlement
+20055363	Кыренское сельское поселение	RU	Rural settlement Kyrenskoye
+24939096	Кадошкинское городское поселение	RU	Kardoshinskoye urban settlement
+14558303	Курбское сельское поселение	RU	Kurbski rural settlement
+4238276	Красноармейское	RU	Krasnoarmeyskoye
+31537369	Катарина	NI	Catarina
+4238309	Красноборское городское поселение	RU	Krasnoborskoye urban  settlement
+16703961	Куйбышевское сельское поселение	RU	Kuibysheve
+4247055	Кумышское сельское поселение	RU	Kumyshskoye rural settlement
+116145579	Килали	NI	Quilalí
+142338560	Кампо де Атеррисахе	NI	Campo de Aterrizaje
+142091927	Камило Ортега	NI	Camilo Ortega

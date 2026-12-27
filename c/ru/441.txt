@@ -1,0 +1,3148 @@
+334	Сингапур	SG	Singapore
+60	Нью-Йорк	US	New York City		столица мира
+8646	Гонконг	CN	Hong Kong		сянган
+406	Стамбул	TR	Istanbul
+2841	Богота	CO	Bogotá		санта фе де богота
+2887	Сантьяго	CL	Santiago
+656	Санкт-Петербург	RU	Saint Petersburg
+656	Санкт-Петербург	RU	Saint Petersburg		спб
+656	Санкт-Петербург	RU	Saint Petersburg		северная столица россии
+1754	Стокгольм	SE	Stockholm
+3130	Сидней	AU	Sydney
+3130	Сидней	AU	Sydney		сидни
+1854	Хошимин	VN	Ho Chi Minh City		саигон
+8684	Сеул	KR	Seoul
+174	Сан-Паулу	BR	São Paulo
+174	Сан-Паулу	BR	São Paulo		сан паулу город
+3630	Джакарта	ID	Jakarta		сунда келапа
+62	Сан-Франциско	US	San Francisco
+62	Сан-Франциско	US	San Francisco		сан франциско калифорния
+1761	Дублин	IE	Dublin	Ленстер	столица ирландии
+1055	Гамбург	DE	Hamburg		свободныи и ганзеискии город гамбург
+472	София	BG	Sofia
+472	София	BG	Sofia		средец
+1533	Каракас	VE	Caracas		сантьяго де леон де каракас
+11194	Сараево	BA	Sarajevo
+1335	Монтевидео	UY	Montevideo		сан фелипе и сантьяго де монтевидео
+1563	Гавана	CU	Havana		сьюдад де ла гавана
+1563	Гавана	CU	Havana		столица кубы
+384	Скопье	MK	Skopje
+384	Скопье	MK	Skopje		скопле
+5083	Сиэтл	US	Seattle
+5083	Сиэтл	US	Seattle		сиетл
+23436	Эдинбург	GB	Edinburgh		столица шотландии
+6602	Страсбург	FR	Strasbourg
+3921	Хараре	ZW	Harare		солсбери
+2471	Сана	YE	Sanaa
+2471	Сана	YE	Sanaa		санаа
+9365	Душанбе	TJ	Dushanbe		сталинабад
+1874	Одесса	UA	Odesa		столица юмора
+39420	Сочи	RU	Sochi
+35997	Измир	TR	İzmir		смирна
+18013	Сакраменто	US	Sacramento
+37951	Саппоро	JP	Sapporo
+37951	Саппоро	JP	Sapporo		саппоро хоккаидо
+16552	Сан-Диего	US	San Diego	Калифорния
+16552	Сан-Диего	US	San Diego	Калифорния	сан диего калифорния
+16552	Сан-Диего	US	San Diego	Калифорния	сан диего город
+883	Новосибирск	RU	Novosibirsk		сибирскии чикаго
+883	Новосибирск	RU	Novosibirsk		столица сибири
+5826	Сиань	CN	Xi'an
+914	Волгоград	RU	Volgograd		сталинград
+34820	Санто-Доминго	DO	Santo Domingo
+34820	Санто-Доминго	DO	Santo Domingo		сьюдад трухильо
+588	Катовице	PL	Katowice		сталиногруд
+975	Сан-Антонио	US	San Antonio
+16553	Сан-Хосе	US	San Jose
+16553	Сан-Хосе	US	San Jose		сан хозе
+17151	Салоники	GR	Thessaloniki
+17151	Салоники	GR	Thessaloniki		селаник
+17151	Салоники	GR	Thessaloniki		солунь
+17151	Салоники	GR	Thessaloniki		солун
+887	Екатеринбург	RU	Yekaterinburg		свердловск
+887	Екатеринбург	RU	Yekaterinburg		столица урала
+23337	Солт-Лейк-Сити	US	Salt Lake City
+3818	Малабо	GQ	Malabo		санта исабель
+43070	Донецк	UA	Donetsk		сталино
+43070	Донецк	UA	Donetsk		сталин
+7525	Севастополь	UA	Sevastopol
+891	Нижний Новгород	RU	Nizhny Novgorod		столица поволжья
+5332	Саратов	RU	Saratov
+48256	Днепр	UA	Dnipro		сичеслав
+2907	Сукре	BO	Sucre
+5753	Самарканд	UZ	Samarkand
+5823	Сеута	ES	Ceuta
+3070	Сан-Хосе	CR	San José
+3110	Сан-Сальвадор	SV	San Salvador
+36947	Салвадор	BR	Salvador
+36947	Салвадор	BR	Salvador		салвадор ди баия
+36947	Салвадор	BR	Salvador		сальвадор
+36947	Салвадор	BR	Salvador		сан салвадор да баия ди тодуш уш сантуш
+894	Самара	RU	Samara
+38022	Сент-Луис	US	St. Louis
+38022	Сент-Луис	US	St. Louis		сен луис
+38022	Сент-Луис	US	St. Louis		сан луи
+11462	Сурабая	ID	Surabaya
+28848	Сент-Пол	US	Saint Paul
+38807	Сува	FJ	Suva
+126084	Акко		Acre		сен жан дакр
+28515	Спрингфилд	US	Springfield	Иллинойс
+28515	Спрингфилд	US	Springfield	Иллинойс	спрингфильд город в соединенных штатах
+3932	Сан-Томе	ST	São Tomé
+38555	Санта-Фе	US	Santa Fe	Нью-Мексико
+1724	Саарбрюккен	DE	Saarbrücken
+43509	Гуаякиль	EC	Guayaquil		сантьяго де гуаякиль
+40811	Сухуми	GE	Sukhumi
+40811	Сухуми	GE	Sukhumi		себастополис
+40811	Сухуми	GE	Sukhumi		сухум кале
+4629	Сурат	IN	Surat
+46747	Сендай	JP	Sendai
+46747	Сендай	JP	Sendai		сэндаи
+134279	Луганск		Luhansk		святоград
+5196	Грозный	RU	Grozny		столица чечни
+92161	Чанчунь	CN	Changchun		синьцзин
+19566	Симферополь	UA	Simferopol
+2337	Смоленск	RU	Smolensk
+42622	Сучжоу	CN	Suzhou	Цзянсу
+6506	Варна	BG	Varna		сталин
+36262	Сент-Джонс	AG	St. John's
+42716	Сент-Этьен	FR	Saint-Étienne
+2751	Сиена	IT	Siena
+43919	Сейлем	US	Salem	Орегон
+43919	Сейлем	US	Salem	Орегон	салем
+79848	Саутгемптон	GB	Southampton
+79848	Саутгемптон	GB	Southampton		саут гемптон
+79848	Саутгемптон	GB	Southampton		саутхемптон
+41211	Сан-Хуан	US	San Juan	Пуэрто-Рико
+976	Томск	RU	Tomsk		сибирские афины
+1848	Сан-Марино	SM	San Marino
+41547	Сент-Джорджес	GD	St. George's
+41547	Сент-Джорджес	GD	St. George's		сент джоржес
+5627	Ульяновск	RU	Ulyanovsk		синбирск
+5627	Ульяновск	RU	Ulyanovsk		симбирск
+13670	Сиракузы	IT	Syracuse
+13670	Сиракузы	IT	Syracuse		сиракуза
+114257	Эльбасан	AL	Elbasan		скампа
+114257	Эльбасан	AL	Elbasan		скампис
+1663	Сплит	HR	Split
+1663	Сплит	HR	Split		спалато
+1663	Сплит	HR	Split		спалатро
+134635	Сайтама	JP	Saitama
+134635	Сайтама	JP	Saitama		саитама саитама
+81581	Сегед	HU	Szeged
+2746	Рязань	RU	Ryazan		страна березового ситца
+2746	Рязань	RU	Ryazan		столица поочья
+147402	Сапопан	MX	Zapopan
+170688	Санта-Крус-де-ла-Сьерра	BO	Santa Cruz de la Sierra
+170688	Санта-Крус-де-ла-Сьерра	BO	Santa Cruz de la Sierra		санта крус де ла сиерра
+132572	Тирасполь	MD	Tiraspol		столица приднестровья
+1083	Салерно	IT	Salerno
+170115	Сринагар	IN	Srinagar
+5343	Саранск	RU	Saransk
+68744	Сямынь	CN	Xiamen
+23157	Сомерсет	GB	Somerset
+29888	Асуан	EG	Aswan		суан
+29888	Асуан	EG	Aswan		сиена
+29888	Асуан	EG	Aswan		свенэ
+29888	Асуан	EG	Aswan		сун
+13629	Сассари	IT	Sassari
+160450	Самсун	TR	Samsun
+160450	Самсун	TR	Samsun		самсун город
+160450	Самсун	TR	Samsun		самсун турция
+129352	Ханкенди	AZ	Khankendi		степанакерт
+1341	Тольятти	RU	Tolyatti		ставрополь на волге
+1341	Тольятти	RU	Tolyatti		ставрополь
+11025	Семаранг	ID	Semarang
+83324	Сибиу	RO	Sibiu
+69060	Синин	CN	Xining
+23051	Суонси	GB	Swansea
+26590	Сьюдад-Хуарес	MX	Ciudad Juárez
+26590	Сьюдад-Хуарес	MX	Ciudad Juárez		сиудад хуарес
+5206	Ставрополь	RU	Stavropol
+82070	Сур	LB	Tyre
+82070	Сур	LB	Tyre		сур город
+47045	Сен-Дени	FR	Saint-Denis
+79863	Цхинвали	GE	Tskhinvali		сталинир
+79863	Цхинвали	GE	Tskhinvali		сталинири
+140075	Голд-Кост	AU	Gold Coast		серферс парадаис
+49244	Санта-Ана	US	Santa Ana
+47164	Санта-Моника	US	Santa Monica
+156726	Ивано-Франковск		Ivano-Frankivsk		станиславов
+156726	Ивано-Франковск		Ivano-Frankivsk		станислав
+3977	Элиста	RU	Elista		степнои
+134514	Суэц	EG	Suez
+156711	Ужгород	UA	Uzhhorod		столица карпатскои руси
+49236	Сент-Питерсберг	US	St. Petersburg
+81882	Сантус	BR	Santos
+81882	Сантус	BR	Santos		сантос
+173121	Сантьяго-де-Керетаро	MX	Querétaro
+159288	Санта-Барбара	US	Santa Barbara
+28441	Сан-Луис	BR	São Luís
+156752	Сумы	UA	Sumy
+1467	Себу	PH	Cebu City
+174691	Сидзуока	JP	Shizuoka
+174691	Сидзуока	JP	Shizuoka		сидзуока сидзуока
+20714	Сувон	KR	Suwon
+117040	Сантьяго-де-Куба	CU	Santiago de Cuba
+2143	Сыктывкар	RU	Syktyvkar
+83786	Шимла	IN	Shimla	Химачал-Прадеш	симла
+131335	Су-Фолс	US	Sioux Falls
+10566	Саскатун	CA	Saskatoon
+37792	Синт-Трёйден	BE	Sint-Truiden
+37792	Синт-Трёйден	BE	Sint-Truiden		синт труиден
+37792	Синт-Трёйден	BE	Sint-Truiden		сент труиден
+37792	Синт-Трёйден	BE	Sint-Truiden		сент трюиден
+37792	Синт-Трёйден	BE	Sint-Truiden		сен трон
+15684	Сеговия	ES	Segovia
+107401	Сивас	TR	Sivas
+107401	Сивас	TR	Sivas		севастия
+107401	Сивас	TR	Sivas		себастия
+179833	Сумгаит	AZ	Sumgait
+179833	Сумгаит	AZ	Sumgait		сумгаиыт
+2082	Сент-Джонс	CA	St. John's
+128069	Сиракьюс	US	Syracuse	Нью-Йорк
+130212	Секешфехервар	HU	Székesfehérvár
+82500	Санкт-Пёльтен	AT	St. Pölten
+13320	Савона	IT	Savona
+147089	Маниса	TR	Manisa		сипил
+163490	Сайда	LB	Sidon
+163490	Сайда	LB	Sidon		сидон
+170047	Самарра	IQ	Samarra
+25607	Санкт-Галлен	CH	St. Gallen
+187805	Спокан	US	Spokane
+83813	Саванна	US	Savannah	Джорджия
+131638	Шкодер	AL	Shkodër		скадар
+131638	Шкодер	AL	Shkodër		скутари
+486168	Сан-Бернардино	US	San Bernardino
+486168	Сан-Бернардино	US	San Bernardino		сан бернардино калифорния
+105060	Сосновец	PL	Sosnowiec
+105060	Сосновец	PL	Sosnowiec		сосновице
+134902	Сток-он-Трент	GB	Stoke-on-Trent
+49158	Спрингфилд	US	Springfield	Массачусетс
+93910	Новокузнецк	RU	Novokuznetsk		сталинск
+209016	Санта-Марта	CO	Santa Marta
+204271	Сан-Луис-Потоси	MX	San Luis Potosí
+36307	Сальта	AR	Salta
+49240	Стоктон	US	Stockton
+49240	Стоктон	US	Stockton		стоктон калифорния
+486329	Фергана	UZ	Fergana		скобелев
+57719	Сюйчжоу	CN	Xuzhou
+49221	Скотсдейл	US	Scottsdale
+68136	Сьон	CH	Sion
+54898	Сан-Кристобаль-де-ла-Лагуна	ES	San Cristóbal de La Laguna
+42007	Сомбатхей	HU	Szombathely
+191204	Сулеймания	IQ	Sulaymaniyah
+53077	Сальтильо	MX	Saltillo
+44255	Сан-Мигель-де-Тукуман	AR	San Miguel de Tucumán
+175323	Адапазары	TR	Adapazarı		сакарья
+123196	Сдерот		Sderot
+12258	Сабадель	ES	Sabadell
+6329	Ханты-Мансийск	RU	Khanty-Mansiysk		самаровскии ям
+6329	Ханты-Мансийск	RU	Khanty-Mansiysk		самарово
+11711	Сиемреап	KH	Siem Reap
+108223	Белиз	BZ	Belize City		столица белиза
+152027	Сен-Назер	FR	Saint-Nazaire
+160642	Солсбери	GB	Salisbury
+188304	Сандерленд	GB	Sunderland
+188304	Сандерленд	GB	Sunderland		сити оф сандерленд
+61944	Семей	KZ	Semey
+44244	Санта-Фе	AR	Santa Fe
+4065	Штральзунд	DE	Stralsund		стральзунд
+170415	Стара-Загора	BG	Stara Zagora
+486439	Сидар-Рапидс	US	Cedar Rapids
+486439	Сидар-Рапидс	US	Cedar Rapids		сидар рэпидз
+168843	Сари	IR	Sari
+193428	Сакаи	JP	Sakai	Осака
+159260	Санта-Клара	US	Santa Clara
+4803	Суракарта	ID	Surakarta
+183002	Сургут	RU	Surgut
+599416	Синоп	TR	Sinop
+237847	Солапур	IN	Solapur
+41599	Свиноуйсьце	PL	Świnoujście
+41599	Свиноуйсьце	PL	Świnoujście		свиноустье
+41599	Свиноуйсьце	PL	Świnoujście		свиноуисце
+41599	Свиноуйсьце	PL	Świnoujście		свинемюнде
+209779	Сагамихара	JP	Sagamihara
+466046	Сале	MA	Salé
+271395	Скрантон	US	Scranton
+181276	Сольнок	HU	Szolnok
+5326	Черкесск	RU	Cherkessk		станица баталпашинская
+5326	Черкесск	RU	Cherkessk		сулимов
+272093	Сенендедж	IR	Sanandaj
+466221	Силхет	BD	Sylhet
+135615	Спрингфилд	US	Springfield	Миссури
+49169	Стамфорд	US	Stamford
+49169	Стамфорд	US	Stamford		стэмфорд
+162022	Мехелен	BE	Mechelen		сеньория малин
+162022	Мехелен	BE	Mechelen		сеньория мехелен
+192235	Сьюдад-дель-Эсте	PY	Ciudad del Este
+51679	Сайпан	US	Saipan
+486877	Саут-Бенд	US	South Bend	Индиана
+14499	Самаринда	ID	Samarinda
+25923	Лонгйир	NO	Longyearbyen		столица шпицбергена
+319804	Санья	CN	Sanya
+185084	Сиирт	TR	Siirt
+15758	Анапа	RU	Anapa		синдика
+274584	Сан-Педро-Сула	HN	San Pedro Sula
+488125	Салинас	US	Salinas
+61301	Сан-Франсиско-де-Кампече	MX	Campeche
+170287	Суботица	RS	Subotica
+196489	Стерлитамак	RU	Sterlitamak
+68965	Золотурн	CH	Solothurn		солотурн
+348972	Секкез	IR	Saqqez
+643883	Сиалкот	PK	Sialkot
+19344	Сан-Педро-де-ла-Пас	CL	San Pedro de la Paz
+160483	Хиос	GR	Chios		сакыз
+26476	Сундсвалль	SE	Sundsvall
+200942	Суиндон	GB	Swindon
+71284	Сянъян	CN	Xiangyang
+217426	Соуэто	ZA	Soweto
+497341	Сяньян	CN	Xianyang
+33581	Славянск	UA	Sloviansk
+191652	Санту-Андре	BR	Santo André
+6494	Салехард	RU	Salekhard
+58576	Синтай	CN	Xingtai
+44253	Сантьяго-дель-Эстеро	AR	Santiago del Estero
+9863	Салем	IN	Salem
+184403	Сан-Бернарду-ду-Кампу	BR	São Bernardo do Campo
+196486	Старый Оскол	RU	Stary Oskol
+42108	Соннам	KR	Seongnam
+211590	Санта-Клара	CU	Santa Clara
+244004	Сетиф	DZ	Sétif
+44241	Сан-Хуан	AR	San Juan
+45197	Свентохловице	PL	Świętochłowice
+156882	Самос	GR	Samos
+404873	Синьян	CN	Xinyang
+190005	Сьенфуэгос	CU	Cienfuegos
+491132	Санта-Кларита	US	Santa Clarita
+190499	Северодвинск	RU	Severodvinsk
+203308	Симоносеки	JP	Shimonoseki
+212991	Санта-Роза	US	Santa Rosa	Калифорния
+185332	Сату-Маре	RO	Satu Mare
+162413	Сирт	LY	Sirte
+54140	Сейлем	US	Salem	Массачусетс
+242895	Сахаранпур	IN	Saharanpur
+189288	Стратфорд-апон-Эйвон	GB	Stratford-upon-Avon
+189288	Стратфорд-апон-Эйвон	GB	Stratford-upon-Avon		стратфорд он эивон
+189288	Стратфорд-апон-Эйвон	GB	Stratford-upon-Avon		стратфорд на эивоне
+273779	Сен-Луи	SN	Saint-Louis
+147738	Сент-Хелиер	JE	Saint Helier
+147738	Сент-Хелиер	JE	Saint Helier		сент хельер
+147738	Сент-Хелиер	JE	Saint Helier		столица джерси
+147738	Сент-Хелиер	JE	Saint Helier		сен элье
+178385	Сливен	BG	Sliven
+404362	Синьсян	CN	Xinxiang
+182923	Стерлинг	GB	Stirling
+46400	Сучава	RO	Suceava
+188901	Сорокаба	BR	Sorocaba
+10126	Серанг	ID	Serang
+208459	Саннивейл	US	Sunnyvale
+26906	Сьюдад-Боливар	VE	Ciudad Bolívar
+83114	Сан-Гонсалу	BR	São Gonçalo
+92689	Сопот	PL	Sopot
+193722	Сергиев Посад	RU	Sergiyev Posad
+203995	Саутенд-он-Си	GB	Southend-on-Sea
+6157	Сейняйоки	FI	Seinäjoki
+215755	Сянтань	CN	Xiangtan
+193443	Салават	RU	Salavat
+191642	Сан-Жозе-дус-Кампус	BR	São José dos Campos
+404529	Сюйчан	CN	Xuchang
+335506	Сальто	UY	Salto
+390583	Сарри	CA	Surrey
+15757	Суздаль	RU	Suzdal
+20929	Седжон	KR	Sejong
+194067	Серпухов	RU	Serpukhov
+105048	Слупск	PL	Słupsk
+360643	Сучжоу	CN	Suzhou	Аньхой
+209766	Сага	JP	Saga
+193821	Сомюр	FR	Saumur
+12245	Порт-Стэнли	FK	Stanley		стэнли
+5087	Силигури	IN	Siliguri
+56134	Саламанка	CL	Salamanca
+26518	Сёдертелье	SE	Södertälje
+139242	Сакатекас	MX	Zacatecas
+92297	Сыпин	CN	Siping
+1294439	Салала	OM	Salalah
+4686	Славонски-Брод	HR	Slavonski Brod
+159232	Санта-Круз	US	Santa Cruz
+44217	Сан-Сальвадор-де-Жужуй	AR	San Salvador de Jujuy
+192181	Сан-Жозе-ду-Риу-Прету	BR	São José do Rio Preto
+249994	Синьчжу	TW	Hsinchu City
+68614	Саньмин	CN	Sanming
+211907	Слау	GB	Slough
+79804	Ситка	US	Sitka
+79804	Ситка	US	Sitka		ситха
+168330	Сахнин		Sakhnin
+203045	Семнан	IR	Semnan
+507080	Сьюдад-Гуаяна	VE	Ciudad Guayana
+57787	Суцянь	CN	Suqian
+236083	Сувалки	PL	Suwałki
+71339	Сяогань	CN	Xiaogan
+739664	Санта-Ана	SV	Santa Ana
+204709	Схидам	NL	Schiedam
+160584	Северодонецк	UA	Siverskodonetsk
+169943	Сан-Матео	US	San Mateo
+331661	Сьюдад-Виктория	MX	Ciudad Victoria
+243293	Секонди-Такоради	GH	Sekondi-Takoradi
+487988	Сент-Огастин	US	St. Augustine
+2219	Сызрань	RU	Syzran
+106268	Старгард	PL	Stargard
+18655	Стокпорт	GB	Stockport
+360942	Сюаньчэн	CN	Xuancheng
+349985	Суйхуа	CN	Suihua
+5647	Советск	RU	Sovetsk	Калининградская область
+217568	Серекунда	GM	Serekunda
+489255	Су-Сити	US	Sioux City
+71373	Сяньнин	CN	Xianning
+68986	Санкт-Мориц	CH	St. Moritz
+68986	Санкт-Мориц	CH	St. Moritz		сан моритц
+847610	Серембан	MY	Seremban
+192119	Сисак	HR	Sisak
+323414	Сими-Валли	US	Simi Valley
+491540	Сарасота	US	Sarasota
+404636	Саньмэнься	CN	Sanmenxia
+2292517	Скикда	DZ	Skikda
+193226	Саранда	AL	Sarandë
+73119	Синьчжоу	CN	Xinzhou	Шаньси
+868631	Суккур	PK	Sukkur
+156243	Синыйджу	KP	Sinuiju
+13127	Синт-Никлас	BE	Sint-Niklaas
+852276	Сиди-Бель-Аббес	DZ	Sidi Bel Abbès
+192501	Сафранболу	TR	Safranbolu
+328000	Сасебо	JP	Sasebo
+319813	Седльце	PL	Siedlce
+653510	Суйта	JP	Suita
+426644	Суйнин	CN	Suining
+828357	Саншайн-Кост	AU	Sunshine Coast
+855997	Саргодха	PK	Sargodha
+740833	Санта-Мария	BR	Santa Maria
+193898	Североморск	RU	Severomorsk
+47772	Сан-Карлос-де-Барилоче	AR	Bariloche
+71401	Суйчжоу	CN	Suizhou
+336350	Сокото	NG	Sokoto
+6226	Сент-Олбанс	GB	St Albans
+44162	Сан-Фернандо-дель-Валье-де-Катамарка	AR	San Fernando del Valle de Catamarca
+316887	Сен-Поль	FR	Saint-Paul
+59698	Свакопмунд	NA	Swakopmund
+207311	Судзука	JP	Suzuka
+2762100	Северная Никосия	CY	North Nicosia
+182428	Силистра	BG	Silistra
+210987	Сало	FI	Salo
+333476	Сегу	ML	Ségou
+722827	Сикасо	ML	Sikasso
+203403	Сент-Джон	CA	Saint John
+1972013	Сальфит		Salfit
+49012	Сан-Луис-Обиспо	US	San Luis Obispo
+51687	Серпрайз	US	Surprise
+249884	Сен-Пьер	FR	Saint-Pierre	Реюньон
+876876	Субанг-Джая	MY	Subang Jaya
+193177	Сандомир	PL	Sandomierz
+310114	Северный Хартум	SD	Khartoum North
+331380	Скенектади	US	Schenectady
+643953	Санта-Мария	US	Santa Maria
+189761	Сексард	HU	Szekszárd
+139229	Сагеней	CA	Saguenay
+820235	Сан-Кристобаль	VE	San Cristóbal
+272254	Сан-Висенти	BR	São Vicente
+196384	Соликамск	RU	Solikamsk
+126805	Сент-Катаринс	CA	St. Catharines
+927243	Стерлинг-Хайтс	US	Sterling Heights
+201729	Санок	PL	Sanok
+52472	Сент-Джордж	US	St. George
+211629	Спаркс	US	Sparks
+189295	Серов	RU	Serov
+44243	Сан-Луис	AR	San Luis
+202422	Саламин	GR	Salamis Island	Аттика
+47952	Солфорд	GB	Salford
+92364	Сунъюань	CN	Songyuan
+196479	Старая Русса	RU	Staraya Russa
+672458	Сан-Мигель	SV	San Miguel
+192918	Сабрата	LY	Sabratha
+683512	Савонлинна	FI	Savonlinna
+388108	Сохаг	EG	Sohag
+925598	Сан-Анджело	US	San Angelo
+845720	Санкти-Спиритус	CU	Sancti Spíritus
+190002	Слайго	IE	Sligo
+158923	Стрый	UA	Stryi
+319959	Сен-Лоран-дю-Марони	FR	Saint-Laurent-du-Maroni
+137203	Сандакан	MY	Sandakan
+194037	Серен	BE	Seraing
+391980	Свободная территория Триест	IT	Free Territory of Trieste
+22642	Саргемин	FR	Sarreguemines
+745120	Сент-Джозеф	US	St. Joseph	Миссури
+204475	Сомбор	RS	Sombor
+659450	Сантарен	BR	Santarém
+194338	Сан-Карлус	BR	São Carlos
+914884	Санди-Спрингс	US	Sandy Springs
+750443	Саваннакхет	LA	Kaysone Phomvihane
+193909	Северск	RU	Seversk
+362959	Синьюй	CN	Xinyu
+185678	Сен-Пьер	FR	Saint-Pierre	Сен-Пьер и Микелон
+667738	Сан-Бруно	US	San Bruno
+202362	Сфынту-Георге	RO	Sfântu Gheorghe
+851034	Сан-Леандро	US	San Leandro
+631915	Сан-Рафел	US	San Rafael
+39526	Слима	MT	Sliema
+79724	Спрингдейл	US	Springdale
+21180	Силькеборг	DK	Silkeborg
+40325	Спрингфилд	US	Springfield	Огайо
+174262	Сент-Питер-Порт	GG	Saint Peter Port
+506411	Сан-Маркос	US	San Marcos	Калифорния
+193522	Саров	RU	Sarov
+79941	Селма	US	Selma
+765553	Себзевар	IR	Sabzevar
+609831	Сан-Педро	CI	San-Pédro
+193505	Сарапул	RU	Sarapul
+743521	Скарборо	GB	Scarborough
+505807	Саривон	KP	Sariwon
+206957	Сере	GR	Serres
+49199	Сомервилл	US	Somerville
+734442	Сока	JP	Sōka-shi
+337636	Сен-Себастьян-сюр-Луар	FR	Saint-Sébastien-sur-Loire
+54756	Сандвикен	SE	Sandviken
+688275	Сан-Леополду	BR	São Leopoldo
+58794	Сатна	IN	Satna
+207748	Силламяэ	EE	Sillamäe
+650630	Силифке	TR	Silifke
+459690	Сан-Жуан-ди-Мерити	BR	São João de Meriti
+605472	Сан-Рамон	US	San Ramon
+506375	Санрайз	US	Sunrise
+153647	Сент-Хеленс	GB	St Helens
+5460	Стелленбос	ZA	Stellenbosch
+478818	Сан-Жозе-дус-Пиньяйс	BR	São José dos Pinhais
+26837	Соронг	ID	Sorong
+7830	Судак		Sudak
+387322	Сентенниал	US	Centennial
+337530	Сарх	TD	Sarh
+48814	Струмица	MK	Strumica
+387396	Свидница	PL	Świdnica
+780534	Сумбе	AO	Sumbe
+39865	Спа	BE	Spa
+10397	Сукабуми	ID	Sukabumi
+914055	Сан-Николас-де-лос-Гарса	MX	San Nicolás de los Garza
+719	Сагино	US	Saginaw	Мичиган
+44215	Санта-Роса	AR	Santa Rosa
+927537	Серра	BR	Serra
+982353	Сан-Маркос	US	San Marcos	Техас
+838772	Саут-Гейт	US	South Gate
+675070	Сан-Клементе	US	San Clemente
+837093	Стаханов	UA	Kadiivka
+207074	Слатина	RO	Slatina
+15335	Сосновый Бор	RU	Sosnovy Bor
+196498	Ступино	RU	Stupino
+79891	Сьерра-Виста	US	Sierra Vista
+384516	Сен-Луи	FR	Saint-Louis
+2448062	Сильван		Silwan
+967648	Сан-Каэтану-ду-Сул	BR	São Caetano do Sul
+944769	Силчар	IN	Silchar
+826782	Стаффорд	GB	Stafford
+765518	Саве	IR	Saveh
+736834	Сент-Клауд	US	St. Cloud	Миннесота
+14907	Санкт-Ингберт	DE	Sankt Ingbert
+70231	Славутич	UA	Slavutych
+499493	Сето	JP	Seto
+3183470	Сигтуна	SE	Sigtuna
+1015654	Санто-Доминго	EC	Santo Domingo
+158485	Семяновице-Слёнске	PL	Siemianowice Śląskie
+463165	Су-Сент-Мари	CA	Sault Ste. Marie
+768506	Сёгют	TR	Söğüt
+504690	Саката	JP	Sakata
+201243	Слуцк	BY	Slutsk
+15640	Сан-Жоан-Деспи	ES	Sant Joan Despí
+216897	Сиверек	TR	Siverek
+524894	Сан-Кристобаль-де-лас-Касас	MX	San Cristóbal de Las Casas
+487212	Сидар-Сити	US	Cedar City
+863576	Слоним	BY	Slonim
+156593	Самбор	UA	Sambir
+1043513	Синселехо	CO	Sincelejo
+194438	Сибай	RU	Sibay
+196397	Сортавала	RU	Sortavala
+19795	Стивенидж	GB	Stevenage
+755566	Солсбери	US	Salisbury	Мэриленд
+681340	Сьюдад-Обрегон	MX	Ciudad Obregón
+498011	Сакура	JP	Sakura	Тиба
+40268	Спрингфилд	US	Springfield	Орегон
+738748	Ситуэ	MM	Sittwe
+578221	Сисеро	US	Cicero
+773432	Сент-Чарльз	US	St. Charles	Миссури
+685224	Сайпресс	US	Cypress
+201393	Солигорск	BY	Salihorsk
+193636	Свободный	RU	Svobodny	Амурская область
+72704	Суджа	RU	Sudzha
+27469	Сакака	SA	Sakakah
+462840	Спишска-Нова-Вес	SK	Spišská Nová Ves
+156053	Сребреница	BA	Srebrenica
+2734	Скерневице	PL	Skierniewice
+503146	Старогард-Гданьский	PL	Starogard Gdański
+768007	Саутхейвен	US	Southaven
+523778	Сахивал	PK	Sahiwal
+658402	Ситрус-Хайтс	US	Citrus Heights
+580649	Селая	MX	Celaya
+737670	Сузану	BR	Suzano
+488545	Спейкениссе	NL	Spijkenisse
+429215	Сангли	IN	Sangli
+643929	Сюнан	JP	Shūnan-shi
+938739	Сан-Лоренсо	PY	San Lorenzo
+943270	Сухар	OM	Sohar
+575316	Серритос	US	Cerritos
+196386	Солнечногорск	RU	Solnechnogorsk
+342428	Саффолк	US	Suffolk
+840951	Сураттхани	TH	Surat Thani
+173813	Стэнфорд	US	Stanford
+1048700	Сибу	MY	Sibu
+51878	Сан-Вито-деи-Норманни	IT	San Vito dei Normanni
+927122	Саут-Сан-Франциско	US	South San Francisco
+4090	Санкт-Августин	DE	Sankt Augustin
+193662	Северобайкальск	RU	Severobaykalsk
+23070	Снек	NL	Sneek
+397343	Солихалл	GB	Solihull
+213296	Синая	RO	Sinaia
+794813	Сонгеа	TZ	Songea
+465698	Сигулда	LV	Sigulda
+55740	Сан-Фернандо	PH	San Fernando	Центральный Лусон
+195662	Славянск-на-Кубани	RU	Slavyansk-na-Kubani
+42113	Сихын	KR	Siheung
+673275	Соддо	ET	Wolaita Sodo
+753891	Сан-Мигель-де-Альенде	MX	San Miguel de Allende
+318404	Силваса	IN	Silvassa
+572366	Свердловск	UA	Dovzhansk
+923780	Сан-Хуан-Капистрано	US	San Juan Capistrano
+857107	Сарыер	TR	Sarıyer
+161970	Саки		Saky
+953437	Сан-Гейбриел	US	San Gabriel
+192888	Смолян	BG	Smolyan
+499047	Садо	JP	Sado
+633945	Сайдзё	JP	Saijo
+605224	Сирджан	IR	Sirjan
+115465	Сьего-де-Авила	CU	Ciego de Ávila
+945404	Сильван	TR	Silvan
+14169	Сингкаванг	ID	Singkawang
+506202	Спотсилвейния	US	Spotsylvania County
+200709	Слубице	PL	Słubice
+837211	Схевенинген	NL	Scheveningen
+34106	Сарния	CA	Sarnia
+247248	Самбхал	IN	Sambhal
+80041	Седона	US	Sedona
+502250	Стонтон	US	Staunton	Виргиния
+42103	Согвипхо	KR	Seogwipo
+846939	Спаниш-Таун	JM	Spanish Town
+181550	Слюдянка	RU	Slyudyanka
+207736	Сент-Андрус	GB	St Andrews
+853785	Сороки	MD	Soroca
+193473	Сальск	RU	Salsk
+11021	Салатига	ID	Salatiga
+390798	Сентендре	HU	Szentendre
+406037	Суньяни	GH	Sunyani
+917836	Суруч	TR	Suruç
+1140136	Сьюдад-де-ла-Пас	GQ	Ciudad de la Paz
+988065	Спокан-Валли	US	Spokane Valley
+737270	Сур	OM	Sur
+927163	Саратога	US	Saratoga
+646912	Сано	JP	Sano
+1861984	Себеранг Перай	MY	Seberang Perai
+976955	Скарду	PK	Skardu
+755741	Силвер-Спринг	US	Silver Spring
+869403	Сьюдад-де-ла-Коста	UY	Ciudad de la Costa
+569676	Санкт-Вендель	DE	Sankt Wendel
+751140	Сталёва-Воля	PL	Stalowa Wola
+923845	Сан-Димас	US	San Dimas
+173849	Сан-Жозе	BR	São José
+852714	Стиллуотер	US	Stillwater	Оклахома
+582212	Сидар-Фолс	US	Cedar Falls
+52470	Санди	US	Sandy	Юта
+770470	Старквилл	US	Starkville
+824009	Саяма	JP	Sayama
+1650620	Салайна	US	Salina
+15471	Сант-Адрия-де-Безос	ES	Sant Adrià de Besòs
+846406	Сан-Фернандо	US	San Fernando
+818019	Сеттат	MA	Settat
+773325	Спартанберг	US	Spartanburg
+1801321	Саламанка	MX	Salamanca
+21179	Сённерборг	DK	Sønderborg
+581562	Сатара	IN	Satara
+15918	Словень-Градец	SI	Slovenj Gradec
+141977	Сен-Жан-сюр-Ришелье	CA	Saint-Jean-sur-Richelieu
+923799	Санти	US	Santee
+845097	Сокоде	TG	Sokodé
+196357	Снежинск	RU	Snezhinsk
+320519	Сенаки	GE	Senaki
+215723	Слобозия	RO	Slobozia
+593039	Сил-Бич	US	Seal Beach
+1013537	Сингараджа	ID	Singaraja
+847607	Санда	JP	Sanda
+1023920	Синнин	CN	Xingning
+156858	Струга	MK	Struga
+745074	Серадз	PL	Sieradz
+988159	Саутфилд	US	Southfield
+1144357	Саратога-Спрингс	US	Saratoga Springs	Нью-Йорк
+115323	Сумбаванга	TZ	Sumbawanga
+1815899	Собрал	BR	Sobral
+208260	Сен-Поль-де-Ванс	FR	Saint-Paul-de-Vence
+876176	Сельчук	TR	Selçuk
+629584	Сузанвилл	US	Susanville
+990764	Сан-Фернандо-де-Апуре	VE	San Fernando de Apure
+390587	Самобор	HR	Samobor
+15309	Сертолово	RU	Sertolovo
+991435	Сьюдад-дель-Кармен	MX	Ciudad del Carmen
+495821	Саку	JP	Saku
+383234	Сан-Карлос	US	San Carlos
+781510	Санта-Крус-ду-Сул	BR	Santa Cruz do Sul
+680596	Сан-Педро-де-Макорис	DO	San Pedro de Macorís
+56136	Сан-Бернардо	CL	San Bernardo
+106909	Стренгнес	SE	Strängnäs
+208098	Сисимиут	GL	Sisimiut
+219595	Смела	UA	Smila
+841226	Сети-Лагоас	BR	Sete Lagoas
+850869	Сан-Марино	US	San Marino
+751094	Стараховице	PL	Starachowice
+985265	Сан-Джасинто	US	San Jacinto
+334874	Сигету-Мармацией	RO	Sighetu Marmației
+1011435	Светловодск	UA	Svitlovodsk
+611867	Сеннар	SD	Sengs
+496431	Сакаиминато	JP	Sakaiminato
+983863	Сан-Пабло	US	San Pablo
+786770	Санфорд	US	Sanford	Флорида
+984577	Сьюпириор	US	Superior
+39625	Севан	AM	Sevan
+942135	Сумаре	BR	Sumaré
+42112	Сунчхон	KR	Suncheon
+192898	Сельфосс	IS	Selfoss
+513727	Самтредиа	GE	Samtredia
+749283	Сан-Хуан	PH	San Juan
+463937	Сент-Томас	US	Saint Thomas
+1949422	Сахарса	IN	Saharsa
+80018	Сан-Луис	US	San Luis
+23044	Сан-Рафаэль	AR	San Rafael
+913386	Сканторп	GB	Scunthorpe
+601950	Сибата	JP	Shibata	Ниигата
+280755	Спитак	AM	Spitak
+15720	Сацумасендай	JP	Satsumasendai
+980040	Сидар-Парк	US	Cedar Park
+1006367	Сан-Жозе-ди-Рибамар	BR	São José de Ribamar
+39551	Сисиан	AM	Sisian
+1023712	Сан-Фернандо	TT	San Fernando
+494604	Санкт-Файт-ан-дер-Глан	AT	St. Veit an der Glan
+15311	Сланцы	RU	Slantsy
+740288	Санта-Крус-де-Момпос	CO	Santa Cruz de Mompós
+193595	Светлогорск	RU	Svetlogorsk	Калининградская область
+983849	Стантон	US	Stanton	Калифорния
+828729	Сосалито	US	Sausalito
+850344	Сакадо	JP	Sakado
+193580	Саяногорск	RU	Sayanogorsk
+73022	Ситтард	NL	Sittard
+510413	Сульяна	PE	Sullana
+1010203	Самтер	US	Sumter
+76010	Санта-Роса	PH	Santa Rosa
+644002	Скаржиско-Каменна	PL	Skarżysko-Kamienna
+377965	Сан-Николас-де-лос-Аройос	AR	San Nicolás de los Arroyos
+640680	Самар	UA	Samar
+988741	Сент-Луис-Парк	US	St. Louis Park
+196415	Сосногорск	RU	Sosnogorsk
+864675	Сан-Хосе-дель-Гуавьяре	CO	San José del Guaviare
+750760	Слидрехт	NL	Sliedrecht
+942122	Сапукая-ду-Сул	BR	Sapucaia do Sul
+324394	Сарнатх	IN	Sarnath
+605521	Стара Любовня	SK	Stará Ľubovňa
+992507	Спринг-Валли	US	Spring Valley
+817273	Сандзё	JP	Sanjō-shi
+524349	Сейхан	TR	Seyhan
+975549	Сегин	US	Seguin
+642828	Солин	HR	Solin
+868647	Саутпорт	GB	Southport
+11592	Сонома	US	Sonoma
+381038	Саис	EG	Sais
+40584	Сан-Фернандо	PH	San Fernando	Илокос
+988919	Стейтсборо	US	Statesboro
+127026	Сакураи	JP	Sakurai
+795595	Сонгкхла	TH	Songkhla
+193082	Свиштов	BG	Svishtov
+755140	Стратфорд	US	Stratford	Коннектикут
+822559	Солванг	US	Solvang
+1451808	Сабара	BR	Sabará
+482552	Спаниш-Форк	US	Spanish Fork
+753075	Сантс-Монтжуик	ES	Sants-Montjuïc
+986634	Су-Сент-Мари	US	Sault Ste. Marie
+2028813	Солсбери	US	Salisbury	Северная Каролина
+605256	Симада	JP	Shimada
+594171	Сирес	US	Ceres
+5984	Сиболга	ID	Sibolga
+983747	Санта-Барбара-д’Уэсти	BR	Santa Bárbara d'Oeste
+1243772	Себеннит	EG	Samannud
+2633019	Сегев-Шалом		Shaqib al-Salam
+13124930	Сома	TR	Soma
+250485	Сохачев	PL	Sochaczew
+16938	Сан-Дорлиго-делла-Валле	IT	San Dorligo della Valle
+196483	Стародуб	RU	Starodub
+997429	Староконстантинов	UA	Starokostiantyniv
+279000	Саут-Шилдс	GB	South Shields
+42105	Сосан	KR	Seosan
+52467	Саут-Джордан	US	South Jordan
+840957	Самандаг	TR	Samandağ
+503818	Сокорро	US	Socorro
+1027100	Савар	BD	Savar Upazila	Дакка
+851492	Сибукава	JP	Shibukawa
+1963483	Сьюдад-Лопес-Матеос	MX	Ciudad López Mateos
+180192	Синоп	BR	Sinop
+989418	Стоктон-он-Тис	GB	Stockton-on-Tees
+965754	Сан-Фелипе	VE	San Felipe
+985348	Санта-Пола	US	Santa Paula
+1022954	Сент-Клэр-Шорс	US	St. Clair Shores
+847598	Сабаэ	JP	Sabae
+251022	Санкт-Иоганн-им-Понгау	AT	St Johann im Pongau
+873536	Содзя	JP	Sōja-shi
+482879	Спрингвилл	US	Springville
+193569	Сатка	RU	Satka
+526318	Сантана-ди-Парнаиба	BR	Santana de Parnaíba
+988209	Саммамиш	US	Sammamish
+983602	Саут-Лейк-Тахо	US	South Lake Tahoe
+685509	Сантьяго-де-Верагуас	PA	Santiago de Veraguas
+669979	Сент-Джулианс	MT	St. Julian's
+1000927	Сокаль	UA	Sokal
+592526	Савьон		Savyon
+1019949	Суригао	PH	Surigao City
+723246	Санта-Текла	SV	Santa Tecla
+857202	Сануки	JP	Sanuki
+4531	Сольтание	IR	Soltaniyeh
+1012854	Сёке	TR	Söke
+646847	Содегаура	JP	Sodegaura
+338009	Сима	JP	Shima
+819664	Сукагава	JP	Sukagawa
+990342	Сакаи	JP	Sakai	Фукуи
+188011	Санто-Доминго	CL	Santo Domingo
+42163	Санджу	KR	Sangju
+196374	Советская Гавань	RU	Sovetskaya Gavan
+1015480	Синьцзи	CN	Xinji
+79709	Серси	US	Searcy
+496448	Сиогама	JP	Shiogama
+917693	Сантана-ду-Ливраменту	BR	Santana do Livramento
+193575	Сафоново	RU	Safonovo	Смоленская область
+855059	Сакаиде	JP	Sakaide
+2898808	Силат-эль-Харисия		Silat al-Harithiya
+838666	Сикокутюо	JP	Shikokuchūō-shi
+1012881	Силопи	TR	Silopi
+868196	Саттон-Колдфилд	GB	Sutton Coldfield
+966486	Седейлия	US	Sedalia
+1815099	Сан-Хуан-дель-Рио	MX	San Juan del Río
+553907	Старый Гоа	IN	Old Goa
+76001	Сан-Пабло	PH	San Pablo
+868700	Сентрейлия	US	Centralia	штат Вашингтон
+640798	Синельниково	UA	Synelnykove
+1020659	Синджан	TR	Sincan district
+608207	Сандаски	US	Sandusky
+987745	Сордс	IE	Swords
+5665	Светлый	RU	Svetly	Калининградская область
+387502	Свеце	PL	Świecie
+847546	Саики	JP	Saiki
+196446	Спасск-Дальний	RU	Spassk-Dalny
+145865	Самора-де-Идальго	MX	Zamora de Hidalgo
+1749424	Снежное	UA	Snizhne
+754788	Снина	SK	Snina
+958676	Смерна	US	Smyrna	Джорджия
+986325	Сафага	EG	Safaga
+993749	Санрайз-Мэнер	US	Sunrise Manor
+146551	Свалява	UA	Svaliava
+1764163	Санту-Антониу-ди-Жезус	BR	Santo Antônio de Jesus
+216978	Синь	HR	Sinj
+462985	Суаньи	BE	Soignies
+331566	Сандански	BG	Sandanski
+2308046	Спарта	GR	Sparta
+986900	Сисайд	US	Seaside	Калифорния
+271925	Созопол	BG	Sozopol
+643878	Сеццу	JP	Settsu
+28031	Свеннборг	DK	Svendborg
+519187	Сирои	JP	Shiroi
+2993461	Старый Каир	EG	Old Cairo
+862658	Стиллуотер	US	Stillwater	Миннесота
+694840	Сан-Габриел-да-Кашуэйра	BR	São Gabriel da Cachoeira
+985072	Ситак	US	SeaTac
+694923	Синсиро	JP	Shinshiro
+990163	Стерлинг	US	Sterling	Колорадо
+861239	Санъёонода	JP	Sanʼyō-Onoda
+991395	Саада	YE	Saada
+2148635	Сабирабад	AZ	Sabirabad	Сабирабадский район
+987345	Старобельск	UA	Starobilsk
+152748	Сен-Вит	BE	Sankt Vith
+750587	Сиракава	JP	Shirakawa	Фукусима
+984721	Стимбот-Спрингс	US	Steamboat Springs
+79577	Скотсборо	US	Scottsboro
+1944489	Сан-Педро-Гарса-Гарсия	MX	San Pedro Garza García
+669688	Скадовск	UA	Skadovsk
+196525	Сусуман	RU	Susuman
+986432	Стьюбенвилл	US	Steubenville
+511352	Синпхо	KP	Sinpo
+873528	Самму	JP	Sanmu
+985256	Соледад	US	Soledad
+765806	Сельмас	IR	Salmas
+196378	Сокол	RU	Sokol	Вологодская область
+997512	Сарны	UA	Sarny
+553956	Стейтсвилл	US	Statesville
+995727	Сакаба	BO	Sacaba
+26065	Саут-Берлингтон	US	South Burlington
+576937	Старый Крым	UA	Staryi Krym	Автономная Республика Крым
+388070	Самоков	BG	Samokov
+271922	Сремски-Карловци	RS	Sremski Karlovci
+942235	Санта-Лузия	BR	Santa Luzia
+54522	Стронголи	IT	Strongoli
+955359	Светлогорск	BY	Svyetlahorsk
+657190	Сент-Люс-сюр-Луар	FR	Sainte-Luce-sur-Loire
+1000642	Саммит	US	Summit	Нью-Джерси
+180082	Стрежевой	RU	Strezhevoy
+948045	Санта-Фе-Спрингс	US	Santa Fe Springs
+715946	Сунчхон	KP	Sunchon
+988909	Северный Майами-Бич	US	North Miami Beach
+1100303	Сигири	GN	Siguiri
+1649301	Сари-Пуль	AF	Sar-e Pol
+259466	Сень	HR	Senj
+179841	Сьюдад-Акунья	MX	Ciudad Acuña
+681999	Сан-Франсиско-де-Макорис	DO	San Francisco de Macorís
+174096	Сорсогон	PH	Sorsogon City
+928701	Сент-Клауд	US	St. Cloud	Флорида
+15306	Светогорск	RU	Svetogorsk
+674320	Серро-де-Паско	PE	Cerro de Pasco
+985536	Скоки	US	Skokie
+369628	Сумото	JP	Sumoto
+846338	Сува	JP	Suwa
+857272	Сиодзири	JP	Shiojiri
+981525	Стивенвилл	US	Stephenville
+50180	Сантьяго	PH	Santiago
+855634	Серове	BW	Serowe
+914860	Сауарита	US	Sahuarita
+79477	Силакога	US	Sylacauga
+194670	Скопин	RU	Skopin
+105520	Семилуки	RU	Semiluki
+877202	Сики	JP	Shiki
+10895	Сан-Джемини	IT	San Gemini
+193906	Североуральск	RU	Severouralsk
+1796467	Сан-Лоренсу-да-Мата	BR	São Lourenço da Mata
+215177	Скаген	DK	Skagen
+79767	Саффорд	US	Safford
+860647	Секи	JP	Seki
+1014248	Сонсонате	SV	Sonsonate
+1645080	Симойнс-Филью	BR	Simões Filho
+1012935	Салихлы	TR	Salihli
+750407	Сеница	SK	Senica
+750224	Страконице	CZ	Strakonice
+755698	Свитави	CZ	Svitavy
+651744	Саннвика	NO	Sandvika
+847594	Симабара	JP	Shimabara
+978175	Салфер-Спрингс	US	Sulphur Springs
+844542	Сарыкамыш	TR	Sarıkamış
+979796	Снайдер	US	Snyder
+1763574	Сан-Матеус	BR	São Mateus
+3240318	Сапалпа	US	Sapulpa
+2321558	Спринг-Хилл	US	Spring Hill	Флорида
+193586	Саянск	RU	Sajanshk
+963597	Сент-Питерс	US	St. Peters
+1797298	Сирса	IN	Sirsa
+204087	Суисун-Сити	US	Suisun City
+383278	Солана Бич	US	Solana Beach
+505930	Сонним	KP	Songrim
+193604	Светлоград	RU	Svetlograd
+732986	Саласпилс	LV	Salaspils
+1994845	Сантана	BR	Santana
+1754389	Сена-Мадурейра	BR	Sena Madureira
+823955	Сагаэ	JP	Sagae
+985365	Сьюдад-Мадеро	MX	Ciudad Madero
+196392	Сорочинск	RU	Sorochinsk
+250935	Сан-Марти	ES	Sant Martí
+986314	Стронгсвилл	US	Strongsville
+1012849	Серик	TR	Serik
+983435	Сан-Хосе-де-Майо	UY	San José de Mayo
+166946	Симанто	JP	Shimanto
+996433	Смирна	US	Smyrna
+29109964	Сюнъань	CN	Xiong'an New Area
+999117	Сан-Хуан-де-лос-Моррос	VE	San Juan de Los Morros
+387387	Свидник	PL	Świdnik
+1020484	Сатпаев		Satpayev
+983845	Саут-Эль-Монте	US	South El Monte
+79919	Сьюард	US	Seward	Аляска
+80092	Сентер-Пойнт	US	Center Point
+1044814	Саннисайд	US	Sunnyside
+134678	Сан-Андрес	CO	San Andrés
+174427	Сэнгер	US	Sanger
+1000166	Саут-Портленд	US	South Portland
+1020696	Силай	PH	Silay
+2151584	Санни-Айлс-Бич	US	Sunny Isles Beach
+939389	Скара	SE	Skara
+838809	Сеннан	JP	Sennan
+1251234	Садикабад	PK	Sadiqabad
+1013249	Секокус	US	Secaucus
+985526	Силвер-Сити	US	Silver City
+727383	Соколов	CZ	Sokolov
+868971	Сатте	JP	Satte
+141263	Селеби-Пхикве	BW	Selebi-Phikwe
+991209	Стивенс-Пойнт	US	Stevens Point
+1627	Северный Гамбург	DE	Hamburg-Nord
+939127	Сент-Альберт	CA	St. Albert
+932261	Сидни	CA	Sydney
+502230	Сейлем	US	Salem	Виргиния
+39678	Степанаван	AM	Stepanavan
+42109	Сокчхо	KR	Sokcho
+75621	Саламия	SY	Salamiyah
+193557	Сасово	RU	Sasovo
+696456	Сома	JP	Sōma-shi
+842810	Смара		Smara
+1007079	Стоу	US	Stow
+988156	Слайделл	US	Slidell
+648732	Сент-Дейвидс	GB	St Davids
+988744	Стьюарт	US	Stuart
+653402	Симода	JP	Shimoda
+462766	Солан	IN	Solan
+10907	Стронконе	IT	Stroncone
+196531	Сысерть	RU	Sysert
+467020	Соспель	FR	Sospel
+852772	Сайренсестер	GB	Cirencester
+326312	Севлиево	BG	Sevlievo
+457820	Сангатт	FR	Sangatte
+981346	Спринг	US	Spring
+2579193	Сираджгандж	BD	Sirajganj
+5787	Сабанг	ID	Sabang
+86206	Сауэ	EE	Saue
+913220	Сандпойнт	US	Sandpoint
+193922	Сегежа	RU	Segezha
+482618	Саратога Спрингс	US	Saratoga Springs	Юта
+194693	Славгород	RU	Slavgorod
+732433	Саджур		Sajur
+932699	Сан-Мигелито	PA	San Miguelito District
+1640261	Салина-Крус	MX	Salina Cruz
+740756	Стратфорд	CA	Stratford	Онтарио
+1650613	Сент-Хеленс	US	St. Helens
+1594054	Смиттаун	US	Smithtown
+385327	Сан-Боржа	BR	São Borja
+847577	Сусоно	JP	Susono
+724182	Сент-Айвс	GB	St Ives	Англия
+953567	Сонора	US	Sonora	Калифорния
+2018200	Санфорд	US	Sanford	Мэн
+42102	Самчхок	KR	Samcheok
+1022733	Сейл	GB	Sale
+754730	Салонта	RO	Salonta
+42100	Сачхон	KR	Sacheon
+2631643	Саутгемптон	US	Southampton	Нью-Йорк
+2022913	Санфорд	US	Sanford	Северная Каролина
+2414524	Сватово	UA	Svatove
+850461	Судзака	JP	Suzaka
+976904	Сидар-Хилл	US	Cedar Hill
+1998315	Симор	US	Seymour	Индиана
+986174	Себастьян	US	Sebastian
+988276	Салида	US	Salida
+958617	Сморгонь	BY	Smarhon
+196402	Сосновоборск	RU	Sosnovoborsk	Красноярский край
+840603	Синдзё	JP	Shinjō-shi
+1442470	Сантония	ES	Santoña
+871209	Солвези	ZM	Solwezi
+998626	Сидни	US	Sidney	Огайо
+194623	Сим	RU	Sim
+196359	Собинка	RU	Sobinka
+742160	Сидзёнавате	JP	Shijōnawate-shi
+981845	Суитуотер	US	Sweetwater
+751154	Сусаки	JP	Susaki
+377834	Сентеш	HU	Szentes
+1001891	Сако	US	Saco
+754790	Сенец	SK	Senec
+959484	Скотсблафф	US	Scottsbluff
+598266	Скотс-Валли	US	Scotts Valley
+1963359	Сан-Хуан-Баутиста-Тустепек	MX	San Juan Bautista Tuxtepec
+575126	Сентрейлия	US	Centralia	Иллинойс
+1001927	Састамала	FI	Sastamala
+79475	Сомертон	US	Somerton
+696394	Сакура	JP	Sakura	Тотиги
+837478	Сабинов	SK	Sabinov
+482405	Сиракьюс	US	Syracuse	Юта
+153331	Сингида	TZ	Singida
+193724	Славков-у-Брна	CZ	Slavkov u Brna
+132189	Сен-Марк	HT	Saint-Marc
+54273	Сентрал-Фолс	US	Central Falls
+955690	Синджар	IQ	Sinjar
+196377	Советский	RU	Sovetsky	Тюменская область
+851804	Симоцуке	JP	Shimotsuke
+1018173	Сикайн	MM	Sagaing
+70598	Сквира	UA	Skvyra
+141724	Сен-Жером	CA	Saint-Jérôme
+492619	Сан-Хосе	PH	San Jose de Buenavista	Антике
+1495814	Спринг-Хилл	US	Spring Hill	Теннесси
+196481	Старица	RU	Staritsa
+432099	Сикамор	US	Sycamore
+1613105	Соколув-Подляский	PL	Sokołów Podlaski
+174026	Сьерра-Мадре	US	Sierra Madre
+194048	Сердобск	RU	Serdobsk
+951436	Селидово		Selydove
+984597	Сан-Ансельмо	US	San Anselmo
+995718	Сан-Карлос	VE	San Carlos
+1114083	Саутбридж	US	Southbridge
+1002537	Сьюдад-Вальес	MX	H. Ayuntamiento de Ciudad Valles
+846877	Сембоку	JP	Semboku
+740853	Сигетсентмиклош	HU	Szigetszentmiklós
+818403	Сокулка	PL	Sokółka
+1765582	Сарриа-Сант-Жерваси	ES	Sarrià-Sant Gervasi
+80016	Сайлом-Спрингс	US	Siloam Springs
+578481	Сент-Чарльз	US	St. Charles	Иллинойс
+59831	Строитель	RU	Stroitel	Белгородская область
+214057	Селтьярнарнес	IS	Seltjarnarnes
+196507	Судогда	RU	Sudogda
+2225836	Сасон	TR	Sason
+858382	Соо	JP	Sō
+661707	Стаурбридж	GB	Stourbridge
+194648	Сковородино	RU	Skovorodino
+2220501	Санд-Спрингс	US	Sand Springs
+570267	Саньчун	TW	Sanchong District
+2045683	Савидж	US	Savage
+2155447	Симпсонвилл	US	Simpsonville
+746839	Сёдерхамн	SE	Söderhamn
+56135	Сан-Антонио	CL	San Antonio, Chile
+919402	Сейлем	US	Salem	Огайо
+7263	Савахлунто	ID	Sawahlunto
+985349	Сигнал-Хилл	US	Signal Hill
+1007037	Серклвилл	US	Circleville
+655258	Сукумо	JP	Sukumo
+2466841	Сан-Хусто	AR	San Justo
+2088134	Сан-Хосе-дель-Кабо	MX	San José del Cabo
+699599	Санкт-Йоганн	AT	St. Johann in Tirol
+196387	Соль-Илецк	RU	Sol-Iletsk
+1024736	Суйфыньхэ	CN	Suifenhe
+1994826	Салту	BR	Salto
+1903286	Спенсер	US	Spencer	Айова
+1025390	Сан-Карлос	PH	San Carlos
+650810	Салфер	US	Sulphur	Луизиана
+100943	Сорболо	IT	Sorbolo
+510840	Сторм-Лейк	US	Storm Lake
+744247	Салдус	LV	Saldus
+10901	Сан-Венанцо	IT	San Venanzo
+533241	Симоцума	JP	Shimotsuma
+1516815	Стар	US	Star
+387463	Свебодзин	PL	Świebodzin
+819620	Сейё	JP	Seiyo
+373542	Сигетвар	HU	Szigetvár
+939838	Севенокс	GB	Sevenoaks
+387861	Селайна	US	Celina
+2168431	Севирвилл	US	Sevierville
+858367	Соса	JP	Sōsa-shi
+195683	Слободской	RU	Slobodskoy
+1937304	Санта-Рита	BR	Santa Rita
+995380	Сан-Луис-Рио-Колорадо	MX	San Luis Río Colorado
+75938	Санта-Крус	PH	Santa Cruz
+1003641	Саут-Сент-Пол	US	South St. Paul
+9869	Сон-эн-Бреугел	NL	Son en Breugel
+978968	Солон	US	Solon
+2674097	Сельчуклу	TR	Selçuklu
+196466	Среднеуральск	RU	Sredneuralsk
+857234	Сёбара	JP	Shōbara-shi
+2910964	Салама		Sallama
+926146	Сандуич	US	Sandwich	Массачусетс
+952992	Сейфти-Харбор	US	Safety Harbor
+581213	Сан-Педру-да-Алдея	BR	São Pedro da Aldeia
+568764	Спирфиш	US	Spearfish
+823489	Сироиси	JP	Shiroishi	Мияги
+1007232	Сан-Педро-Чолула	MX	Cholula de Rivadavia
+196528	Сухой Лог	RU	Sukhoy Log
+1587131	Субре	CI	Soubré
+1020674	Самал	PH	Samal
+120783	Сейлем	US	Salem	Иллинойс
+507147	Сунагава	JP	Sunagawa
+456490	Сине	BE	Ciney
+2155162	Семинол	US	Seminole	Флорида
+196358	Снежногорск	RU	Snezhnogorsk	Мурманская область
+898727	Сёльвесборг	SE	Sölvesborg
+42371	Сермиде	IT	Sermide
+514179	Санкт-Андре	AT	Sankt Andrä
+271151	Синьи	TW	Xinyi District	Тайбэй
+961229	Сайкстон	US	Sikeston
+328647	Сулина	RO	Sulina
+202831	Сиуатанехо	MX	Zihuatanejo
+79844	Статгарт	US	Stuttgart
+141873	Сен-Иасент	CA	Saint-Hyacinthe
+187807	Сан-Фернандо	CL	San Fernando
+691691	Сетоути	JP	Setouchi	Окаяма
+2300959	Скарсдейл	US	Scarsdale
+766942	Сибецу	JP	Shibetsu	Хоккайдо
+50991	Сважендз	PL	Swarzędz
+531275	Саут-Уиттиер	US	South Whittier
+110668	Стебник	UA	Stebnyk
+141699	Сет-Иль	CA	Sept-Îles
+3260995	Стокбридж	US	Stockbridge
+429676	Середь	SK	Sereď
+387260	Сьрем	PL	Śrem
+985173	Сибринг	US	Sebring
+1639930	Снелвилл	US	Snellville
+196369	Советск	RU	Sovetsk	Кировская область
+571136	Сента	RS	Senta
+1773521	Саламанка	ES	Salamanca
+125733	Сент-Хелина	US	St. Helena
+83036	Санкт-Георген	DE	St. Georgen im Schwarzwald
+990350	Сакурагава	JP	Sakuragawa
+1012639	Саконнакхон	TH	Sakon Nakhon
+2189505	Сански-Мост	BA	Sanski Most
+943290	Сайншанд	MN	Sainshand
+1374678	Сентервилл	US	Centreville	Виргиния
+1390081	Санта-Тереза-дель-Туй	VE	Santa Teresa del Tuy
+374458	Стретфорд	GB	Stretford
+939964	Схерпензел	NL	Scherpenzeel
+966911	Саут-Су-Сити	US	South Sioux City
+1416753	Ситра	BH	Sitra
+1000227	Сомерсуэрт	US	Somersworth
+1911131	Сартелл	US	Sartell
+632361	Сиди-Ифни	MA	Sidi Ifni
+196390	Сольцы	RU	Soltsy
+823526	Сингу	JP	Shingu	Вакаяма
+926559	Спрингфилд	US	Springfield	Виргиния
+15916	Сежана	SI	Sežana
+196464	Среднеколымск	RU	Srednekolymsk
+386862	Силвейния	US	Sylvania
+588999	Сентрал-Пойнт	US	Central Point
+387449	Свебодзице	PL	Świebodzice
+989280	Стерджис	US	Sturgis
+185323	Спрингфилд	US	Springfield	Теннесси
+193930	Сельцо	RU	Seltso
+1763694	Сьюдад-Линеаль	ES	Ciudad Lineal
+55599	Сан-Хосе	PH	San Jose	Центральный Лусон
+193941	Семикаракорск	RU	Semikarakorsk
+7266	Солок	ID	Solok
+95139	Сант'Агостино	IT	Sant'Agostino
+208389	Себха	LY	Sabha
+196520	Суровикино	RU	Surovikino
+782928	Ступава	SK	Stupava
+858378	Сибуси	JP	Shibushi
+79816	Сент-Джонс	US	St. Johns	Аризона
+4418748	Сиди-Беннур	MA	Sidi Bennour
+1006586	Сан-Сити	US	Sun City
+2030615	Степногорск		Stepnogorsk
+482606	Саут-Огден	US	South Ogden
+850479	Сайто	JP	Saito
+1430729	Сарычам	TR	Sarıçam district
+745005	Суха-Бескидзка	PL	Sucha Beskidzka
+187802	Сан-Фелипе	CL	San Felipe
+970802	Сагино	US	Saginaw	Техас
+1898089	Сентервилл	US	Centerville	Айова
+196526	Сухиничи	RU	Sukhinichi
+2029443	Сунжа	RU	Sunzha
+193641	Себеж	RU	Sebezh
+980190	Сиболо	US	Cibolo
+161967	Славно	PL	Sławno
+2154827	Саут-Майами	US	South Miami
+606357	Сеснок	AU	Cessnock
+1002908	Санленд-Парк	US	Sunland Park
+777429	Сидартаун	US	Cedartown
+478036	Схонховен	NL	Schoonhoven
+1345322	Сираока	JP	Shiraoka
+1025065	Слипи-Холлоу	US	Sleepy Hollow
+993515	Сок-Рапидс	US	Sauk Rapids
+457052	Сен-Мишель	FR	Saint-Michel
+947304	Саммервилл	US	Summerville
+247240	Светы Юр	SK	Svätý Jur
+457865	Сулехув	PL	Sulechów
+15917	Словенска-Бистрица	SI	Slovenska Bistrica
+750413	Стропков	SK	Stropkov
+2141024	Сороти	UG	Soroti
+46319	Сухэ-Батор	MN	Sükhbaatar
+1569489	Сан-Прери	US	Sun Prairie
+765536	Серахс	IR	Sarakhs
+373768	Синьчжуан	TW	Xinzhuang District
+2493295	Светлодарск	UA	Svitlodarsk
+1001941	Сан-Хосе-де-лас-Лахас	CU	San José de las Lajas
+833845	Свидник	SK	Svidník
+196516	Сураж	RU	Surazh
+193631	Свирск	RU	Svirsk
+2483929	Симдега	IN	Simdega
+2038082	Сент-Майкл	US	St. Michael
+193917	Севск	RU	Sevsk
+193936	Семёнов	RU	Semyonov
+196476	Старая Купавна	RU	Staraya Kupavna
+1325255	Сдот-Ям		Sdot Yam
+246956	Сарате	AR	Zárate
+755736	Смерна	US	Smyrna	Делавэр
+9867	Синт-Уденроде	NL	Sint-Oedenrode
+981827	Сан-Бенито	US	San Benito
+79436	Сентертон	US	Centerton
+483349	Северный Огден	US	North Ogden
+1650230	Сан-Андреу	ES	Sant Andreu
+196501	Суворов	RU	Suvorov
+1000662	Стамфорд	GB	Stamford
+2416599	Санди	US	Sandy	Орегон
+510827	Стшельце-Опольске	PL	Strzelce Opolskie
+946143	Сигнахи	GE	Sighnaghi
+257438	Согус	US	Saugus
+3495356	Сапеле	NG	Sapele
+659996	Санкт-Антон-ам-Арльберг	AT	Sankt Anton am Arlberg
+985549	Сития	GR	Sitia
+862516	Сердешт	IR	Sardasht
+615975	Скагуэй	US	Skagway
+194030	Сергач	RU	Sergach
+985264	Себастопол	US	Sebastopol
+15320	Сясьстрой	RU	Syasstroy
+4420707	Сираджгандж-Садар	BD	Sirajganj Sadar Upazila
+483235	Сентервилл	US	Centerville	Юта
+196533	Сычёвка	RU	Sychyovka	Смоленская область
+611587	Саут-Валли	US	South Valley
+1009308	Сефру	MA	Sefrou
+1000951	Снокуалми	US	Snoqualmie
+2303714	Сомерсет	US	Somerset	Кентукки
+954300	Санта-Роса-де-Копан	HN	Santa Rosa de Copán
+196497	Струнино	RU	Strunino
+537778	Спишске Подградье	SK	Spišské Podhradie
+366907	Свети-Николе	MK	Sveti Nikole
+939727	Сомеро	FI	Somero
+79393	Солдотна	US	Soldotna
+930262	Сала	SE	Sala
+464913	Сидади-Велья	CV	Cidade Velha
+724815	Сан-Игнасио-Кайо	BZ	San Ignacio
+502024	Семинол	US	Seminole	Техас
+340192	Синьдянь	TW	Xindian District
+1967802	Сан-Мигель	AR	San Miguel
+534206	Сен-Жерве-ле-Бен	FR	Saint-Gervais-les-Bains
+2107439	Сателлит-Бич	US	Satellite Beach
+2156221	Спрингфилд	US	Springfield	Флорида
+1094355	Сьюдад-Гусман	MX	Ciudad Guzmán
+581862	Сан-Хуан	US	San Juan	Техас
+404614	Саут-Холланд	US	South Holland
+755663	Сифорд	US	Seaford
+2354470	Суходольск	UA	Sukhodilsk
+953198	Сулеювек	PL	Sulejówek
+587746	Сирет	RO	Siret
+1787527	Сагей	PH	Sagay
+877216	Сисо	JP	Shisō-shi
+387406	Свидвин	PL	Świdwin
+1000056	Сушице	CZ	Sušice
+196380	Солигалич	RU	Soligalich
+2375175	Сентервилл	US	Centerville	Огайо
+999004	Сребреник	BA	Srebrenik
+577816	Стритор	US	Streator
+543639	Саарбург	DE	Saarburg
+2089594	Сиди-Касем	MA	Sidi Kacem
+1530936	Сиддхартханагар	NP	Siddharthanagar
+9864	Схейндел	NL	Schijndel
+586448	Сасандра	CI	Sassandra
+889549	Снигирёвка	UA	Snihurivka
+2276394	Скоттсберг	US	Scottsburg
+2320876	Сайвун	YE	Seiyun
+7592	Сунгайпенух	ID	Sungai Penuh
+216794	Старая Ладога	RU	Staraya Ladoga
+135983	Сальто-дель-Гуайра	PY	Saltos del Guairá
+1763376	Сентро	ES	Centro
+843014	Сарваш	HU	Szarvas
+676136	Стратфорд	GB	Stratford
+218980	Семятыче	PL	Siemiatycze
+2624434	Сисайд	US	Seaside	Орегон
+571215	Суакин	SD	Suakin
+2073595	Сенатобия	US	Senatobia
+165845	Сторновей	GB	Stornoway
+520267	Сайкай	JP	Saikai
+6603	Стеенвоорд	FR	Steenvoorde
+528416	Сент-Антони	US	St. Anthony
+79650	Сентер	US	Centre	Алабама
+1017678	Сальян	AZ	Salyan
+648536	Симрисхамн	SE	Simrishamn
+10859501	Стынгтраенг	KH	Stung Treng
+755156	Сиверн	US	Severn
+846345	Судзу	JP	Suzu
+772614	Сент-Остелл	GB	St Austell
+1940853	Северск	UA	Siversk
+148990	Сновск		Snovsk
+584825	Скорничешти	RO	Scornicești
+995488	Сэндхарст	GB	Sandhurst
+956932	Сагареджо	GE	Sagarejo
+194708	Славск	RU	Slavsk
+608394	Скайлер	US	Schuyler
+52903	Сьрода-Велькопольска	PL	Środa Wielkopolska
+966224	Сьюард	US	Seward	Небраска
+532164	Сейдишехир	TR	Seydişehir
+966516	Сидни	US	Sidney	Небраска
+947353	Силвертон	US	Silverton
+795401	Спринг-Вэлли	US	Spring Valley
+2523774	Сеферихисар	TR	Seferihisar district
+931178	Сейлем	US	Salem	Индиана
+952665	Сегела	CI	Séguéla
+959533	Сидни	US	Sidney	Монтана
+996590	Сок-Сентер	US	Sauk Centre
+1013909	Слани	CZ	Slaný
+1931467	Сент-Питер	US	St. Peter
+2901023	Стонем	US	Stoneham
+1656936	Саэнс-Пенья	AR	Presidencia Roque Sáenz Peña
+1002557	Сафита	SY	Safita
+971700	Стари-Град	RS	Stari Grad City Municipality
+1004614	Савур	TR	Savur district
+147747	Сторожинец	UA	Storozhynets
+1002388	Скаухиган	US	Skowhegan
+196394	Сорск	RU	Sorsk
+2321929	Сопор	IN	Sopore
+956565	Столин	BY	Stolin
+59061593	Сангаредди	IN	Sangareddy
+2984962	Саллисо	US	Sallisaw
+405789	Свиленград	BG	Svilengrad
+642783	Сент-Мэрис	US	St. Marys	Огайо
+2421897	Саут-Майами-Хайтс	US	South Miami Heights
+765671	Сераван	IR	Saravan
+864655	Серхетабад	TM	Serhetabat
+991263	Слатина	HR	Slatina
+2076311	Скарборо	US	Scarborough
+142010	Сорель-Трейси	CA	Sorel‐Tracy
+639224	Слупца	PL	Słupca
+196399	Сосенский	RU	Sosensky
+940829	Сирохи	IN	Sirohi
+2359952	Сиди-Слиман	MA	Sidi Slimane
+2283714	Санта-Барбара	HN	Santa Bárbara
+572040	Саут-Амбой	US	South Amboy
+748559	Стрёмстад	SE	Strömstad
+3887802	Сентрал	US	Central	Луизиана
+661451	Санкт-Фалентин	AT	Sankt Valentin
+259636	Суоненйоки	FI	Suonenjoki
+922840	Сарфсайд	US	Surfside
+5789	Субулуссалам	ID	Subulussalam
+977991	Скегнесс	GB	Skegness
+2375787	Ситрэс-Ридж	US	Four Corners
+582447	Сент-Мэрис	US	St. Marys	Пенсильвания
+977059	Санта-Фе	US	Santa Fe	Техас
+1755283	Сан-Рамон-де-ла-Нуэва-Оран	AR	San Ramón de la Nueva Orán
+201421	Столбцы	BY	Stowbtsy
+201265	Смолевичи	BY	Smalavičy
+575774	Сафира	SY	Al-Safira
+990328	Сольхан	TR	Solhan
+301924	Скавина	PL	Skawina
+852318	Свит	SK	Svit
+928392	Серпц	PL	Sierpc
+989683	Спирит-Лейк	US	Spirit Lake
+194001	Сенгилей	RU	Sengiley
+1023133	Сусурлук	TR	Susurluk
+79253	Сентервилл	US	Centreville	Алабама
+2006102	Страшены	MD	Strășeni
+863240	Сераб	IR	Sarab
+7215385	Сингра	BD	Singra Upazila
+193704	Сен-Бриак-сюр-Мер	FR	Saint-Briac-sur-Mer
+488965	Сондо	KR	Songdo
+193652	Северо-Курильск	RU	Severo-Kurilsk
+1505974	Снохомиш	US	Snohomish
+163507	Саут-Кингстаун	US	South Kingstown
+1321832	Сакё	JP	Sakyō-ku
+2075535	Сурман	LY	Surman
+1000136	Спидуэй	US	Speedway
+2353496	Середина-Буда	UA	Seredyna-Buda
+15919	Словенске-Конице	SI	Slovenske Konjice
+693140	Санта-Крус-Дель-Киче	GT	Santa Cruz del Quiché
+2372425	Севен-Хилс	US	Seven Hills
+156818	Снятын	UA	Sniatyn
+1517173	Сода-Спрингс	US	Soda Springs
+1516936	Салмон	US	Salmon
+826076	Сейны	PL	Sejny
+984562	Санта-Витория-ду-Палмар	BR	Santa Vitória do Palmar
+3348614	Сарайл	BD	Sarail Upazila
+1001154	Соллефтео	SE	Sollefteå
+271124	Суншань	TW	Songshan District
+391938	Счастье	UA	Shchastia
+196443	Спасск	RU	Spassk
+512771	Стара-Тура	SK	Stará Turá
+5998871	Синнурис	EG	Sinnuris
+165482	Смитфилд	US	Smithfield	Северная Каролина
+196514	Суоярви	RU	Suoyarvi
+1514115	Секим	US	Sequim
+52100	Стия	IT	Stia
+570601	Сичжи	TW	Xizhi District
+4407943	Сантхия	BD	Santhia Upazila
+2483850	Сидхи	IN	Sidhi
+196388	Сольвычегодск	RU	Solvychegodsk
+755102	Северна-Парк	US	Severna Park
+3345715	Сонаргаон	BD	Sonargaon Upazila
+1510183	Самнер	US	Sumner
+141505	Сент-Эсташ	CA	Saint-Eustache
+3347099	Сахаджанпур	BD	Shajahanpur Upazila
+2464107	Ситрэс-Парк	US	Citrus Park
+849441	Сент-Джон	US	Saint John
+966660	Скарборо	TT	Scarborough
+858607	Стрейен	NL	Strijen
+765582	Сарполь-э-Захаб	IR	Sarpol-e Zahab
+594610	Сурчин	RS	Surčin City Municipality
+263306	Сде-Варбург		Sde Warburg
+2114103	Суэйнсборо	US	Swainsboro
+730707	Синди	EE	Sindi
+1757529	Саут-Сан-Хосе-Хиллс	US	South San Jose Hills
+1088317	Сейлем	US	Salem	Нью-Джерси
+155288	Сибуту	PH	Sibutu
+52546	Сан-Лоренсо	AR	San Lorenzo
+1637322	Синтруэниго	ES	Cintruénigo
+1084176	Сомерсет	US	Somerset	Нью-Джерси
+79385	Симидзу-ку	JP	Shimizu-ku
+1023655	Салама	GT	Salamá
+2164117	Сан-Исидро	AR	San Isidro
+1962063	Силао	MX	Silao
+281749	Страуд	GB	Stroud
+1376559	Стони-Брук	US	Stony Brook
+2361658	Сангольки	EC	Sangolquí
+4445416	Суджанагар	BD	Sujanagar Upazila
+429430	Сими	GR	Symi
+949535	Сан-Франсиско	AR	San Francisco
+2321266	Сандбач	GB	Sandbach
+1024100	Сан-Сити-Уэст	US	Sun City West
+1020087	Святогорск	UA	Sviatohirsk
+2890345	Салит		Sal'it
+1703483	Сарань	KZ	Saran
+174373	Сикихор	PH	Siquijor
+2047919	Старк	US	Starke
+1949410	Сасарам	IN	Sasaram
+3414556	Слагельсе	DK	Slagelse
+1570402	Стоутон	US	Stoughton	Висконсин
+1002177	Стоунхейвен	GB	Stonehaven
+183329	Саффрон-Уолден	GB	Saffron Walden
+856385	Света Неделя	HR	Sveta Nedelja
+842228	Сангуэса	ES	Sangüesa/Zangoza
+624465	Саффре	FR	Saffré
+1026567	Стайнбак	CA	Steinbach
+950924	Самалут	EG	Samalut
+196469	Сретенск	RU	Sretensk
+208985	Сипокот	PH	Sipocot
+186037	Санкт-Гоар	DE	Sankt Goar
+837161	Сынниколау-Маре	RO	Sânnicolau Mare
+979844	Синтон	US	Sinton
+984831	Сёдерчёпинг	SE	Söderköping
+139248	Сакатеколука	SV	Zacatecoluca
+135864	Санта-Елена	EC	Santa Elena
+196435	Спас-Деменск	RU	Spas-Demensk
+1019470	Скиве	DK	Skive
+3345108	Сариаканди	BD	Sariakandi Upazila
+56137	Сан-Карлос	CL	San Carlos
+1027115	Сипалай	PH	Sipalay
+1094372	Сан-Висенте	SV	San Vicente
+1935566	Сокольники	RU	Sokolniki District
+5300138	Саткхира Садар	BD	Satkhira Sadar Upazila
+681708	Сентер	US	Center	Техас
+979834	Сан-Диего	US	San Diego	Техас
+1569582	Спарта	US	Sparta	Висконсин
+700618	Самджиён	KP	Samjiyon
+888309	Сусенгерд	IR	Susangerd
+1007917	Семинол	US	Seminole	Оклахома
+1019152	Сан-Мартин-де-лос-Андес	AR	San Martín de los Andes
+31990	Сан-Саба	US	San Saba
+768	Супетар	HR	Supetar
+2056675	Саут-Чарлстон	US	South Charleston
+591591	Садбери	US	Sudbury
+1924137	Сент-Джозеф	US	St. Joseph	Миннесота
+2665241	Сваби	PK	Swabi
+1017683	Сиазань	AZ	Siyazan
+841380	Славкув	PL	Sławków
+20728762	Сусия		Susya, Har Hebron
+957490	Салливан	US	Sullivan	Миссури
+149155	Семёновка	UA	Semenivka	Черниговская область
+2028106	Саутерн-Пайнс	US	Southern Pines
+33334	Сикар	IN	Sikar
+161912	Солец-Куявски	PL	Solec Kujawski
+677952	Сен-Флоран	FR	Saint-Florent
+241125	Собранце	SK	Sobrance
+135993	Сан-Педро	PY	San Pedro de Ycuamandiyú
+1153920	Судзуки	JP	Tsuzuki-ku
+2384347	Сапанджа	TR	Sapanca
+982510	Сонора	US	Sonora	Техас
+1018565	Сметик	GB	Smethwick
+2002499	Сэр	US	Sayre
+604516	Сентготхард	HU	Szentgotthárd
+260547	Сиддипет	IN	Siddipet
+1993517	Саатлы	AZ	Saatly
+2205508	Сент-Джозеф	US	St. Joseph	Мичиган
+1823298	Сент-Джеймс	US	St. James
+474669	Сачхере	GE	Sachkhere
+1523372	Сент-Саймонс	US	St. Simons
+376233	Сэкуени	RO	Săcueni
+1962265	Сан-Мартин-Тесмелукан-де-Лабастида	MX	San Martíu Texmelucac
+1023257	Свеллендам	ZA	Swellendam
+527846	Селби	GB	Selby
+970224	Санту-Антониу-ду-Иса	BR	Santo Antônio do Içá
+253435	Свети-Иван-Зелина	HR	Sveti Ivan Zelina
+1021319	Садбери	GB	Sudbury
+1018225	Сент-Нитс	GB	St Neots
+984858	Саариярви	FI	Saarijärvi
+187893	Сан-Педро-де-Атакама	CL	San Pedro de Atacama
+1026976	Сейл	AU	Sale
+544623	Савалу	BJ	Savalou
+739308	Сибити	CG	Sibiti
+149173	Сокиряны	UA	Sokyriany
+324892	Сташув	PL	Staszów
+194020	Серафимович	RU	Serafimovich
+3493021	Спенсер	US	Spencer	Массачусетс
+1013456	Спрус-Гров	CA	Spruce Grove
+2652055	Сан-Андрес-Тустла	MX	San Andrés Tuxtla
+2463902	Саут-Брейдентон	US	South Bradenton
+5241708	Сан Тан Вэлли	US	San Tan Valley
+1927062	Спринг-Лейк-Парк	US	Spring Lake Park
+929946	Сан-Мигель-де-Косумель	MX	San Miguel de Cozumel
+2625675	Строгино	RU	Strogino District
+486720	Солнцево	RU	Solntsevo District
+421913	Сатингтон	US	Southington
+1011256	Сарай	TR	Saray	Текирдаг
+1257603	Саттер-Крик	US	Sutter Creek
+998621	Сент-Клэрсвилл	US	St. Clairsville
+39507	Сан-Гванн	MT	San Ġwann
+3239732	Салфер	US	Sulphur	Оклахома
+2474056	Сан-Пабло-дель-Монте	MX	San Pablo del Monte
+1077022	Симогё	JP	Shimogyō-ku
+304478	Салливан	US	Sullivan	Индиана
+267708	Совата	RO	Sovata
+377396	Самундри	PK	Samundri
+1023559	Стерджен-Бей	US	Sturgeon Bay
+16897309	Сулейманпаша	TR	Süleymanpaşa
+397733	Слунь	HR	Slunj
+497445	Санта-Мария, Кабо-Верде	CV	Santa Maria
+656185	Саут-Ориндж	US	South Orange
+837154	Симерия	RO	Simeria
+986737	Сукхотхай	TH	Sukhothai Thani
+784229	Сигетхалом	HU	Szigethalom
+187974	Санта-Хуана	CL	Santa Juana
+1001696	Селебрейшн	US	Celebration
+1020055	Сосновка	UA	Sosnivka
+2371380	Сан-Андреас	US	San Andreas
+619937	Суифт-Каррент	CA	Swift Current
+246288	Стшегом	PL	Strzegom
+196458	Спасск-Рязанский	RU	Spassk-Ryazansky
+1772719	Санта-Роза-ду-Пурус	BR	Santa Rosa do Purus
+1003201	Стаффансторп	SE	Staffanstorp
+196373	Советск	RU	Sovetsk	Тульская область
+374670	Сан-Карлос	UY	San Carlos
+1773060	Сан-Мигел-ду-Игуасу	BR	São Miguel do Iguaçu
+1000182	Сандстон	US	Sandstone
+713740	Сент-Юбер	BE	Saint-Hubert
+1019915	Сиврихисар	TR	Sivrihisar district
+1022802	Сент-Джонс	US	St. Johns	Мичиган
+40212	Спрингфилд	US	Springfield	Вермонт
+1010479	Синджик	TR	Sincik
+835423	Стшижув	PL	Strzyżów
+564757	Санкт-Гоарсхаузен	DE	Sankt Goarshausen
+54119	Сан-Педро	AR	San Pedro
+2202003	Сегбана	BJ	Ségbana
+1333077	Схират	MA	Skhirat
+368574	Сеффле	SE	Säffle
+1987082	Сент-Мартинвилл	US	St. Martinville
+3345281	Сингайр	BD	Singair Upazila
+953490	Сьюдад-Охеда	VE	Ciudad Ojeda
+220383	Стариград	HR	Stari Grad
+719954	Стшелин	PL	Strzelin
+1052560	Сидарберг	US	Cedarburg
+1011964	Сюрмене	TR	Sürmene
+142039	Салаберри-де-Валлифилд	CA	Salaberry-de-Valleyfield
+686387	Сарабури	TH	Saraburi
+985711	Суминоэ-ку	JP	Suminoe-ku
+577352	Сандуич	US	Sandwich	Иллинойс
+847336	Сечовце	SK	Sečovce
+649075	Спирмен	US	Spearman
+3347743	Сонатала	BD	Sonatala Upazila
+471984	Сен-Макер	FR	Saint-Macaire
+2488555	Саранди	AR	Sarandí
+1994597	Солтэш	GB	Saltash
+678885	Санта-Леополдина	BR	Santa Leopoldina
+196522	Сурск	RU	Sursk
+28723548	Сен-Жам	FR	Saint-James
+854996	Серенч	HU	Szerencs
+570349	Санься	TW	Sanxia District
+575509	Стонтон	US	Staunton	Иллинойс
+1071779	Савара	JP	Sawara-ku
+1185203	Сполдинг	GB	Spalding
+2335680	Сенсунтепеке	SV	Sensuntepeque
+134613	Селеница	AL	Selenicë
+1926959	Сент-Франсис	US	St. Francis
+831718	Сёйдауркроукюр	IS	Sauðárkrókur
+1155010	Сума	JP	Suma-ku
+2674024	Саммит	US	Summit	Иллинойс
+1008737	Семили	CZ	Semily
+773203	Сазхаломбатта	HU	Százhalombatta
+677300	Сан-Педро	BZ	San Pedro Town
+2367583	Северное Медведково	RU	Severnoye Medvedkovo District
+1342787	Самукава	JP	Samukawa
+985702	Сумиёси-ку	JP	Sumiyoshi-ku
+1724848	Сумайиль	IQ	Semel
+583775	Стьюартвилл	US	Stewartville
+935834	Сынджеорз-Бэй	RO	Sângeorz-Băi
+2368142	Силвер-Спрингс-Шорс	US	Silver Springs Shores
+2536859	Стоутон	US	Stoughton	Массачусетс
+282822	Сент-Антони-Виллидж	US	St. Anthony
+2795652	Силвестер	US	Sylvester
+630676	Сарыагаш	KZ	Saryagash
+147196	Сапала	AR	Zapala
+3345271	Саришабари	BD	Sarishabari Upazila
+3545565	Сампалок	PH	Sampaloc
+2344927	Сындыргы	TR	Sındırgı
+765771	Соумеэсера	IR	Sowme'eh Sara
+1927024	Сент-Пол-Парк	US	St. Paul Park
+2241864	Сан-Фернандо	AR	San Fernando
+54006	Спеззано-Пикколо	IT	Spezzano Piccolo
+986180	Спрингфилд	US	Springfield	Кентукки
+143227	Сен-Жорж	CA	Saint-Georges
+18681428	Сержи-Понтуаз	FR	Cergy-Pontoise
+2367469	Северное Тушино	RU	Severnoye Tushino District
+45744	Сатон	TH	Sathon
+1019611	Суанлуанг	TH	Suan Luang
+1153579	Сайвай	JP	Saiwai-ku
+2679162	Сенека	US	Seneca
+1709669	Сан-Хуан-де-лос-Лагос	MX	San Juan de los Lagos
+1153930	Сейя	JP	Seya-ku
+1001939	Стенунгсунд	SE	Stenungsund
+1754543	Санта-Изабел-ду-Риу-Негру	BR	Santa Isabel do Rio Negro
+4405561	Сакхипур	BD	Sakhipur Upazila	Тангайл
+2252920	Сидар-Лейк	US	Cedar Lake
+731606	Сен-Жорж	FR	Saint-Georges
+994217	Сьеница	RS	Sjenica
+2206702	Спрингфилд	US	Springfield	Джорджия
+913962	Сколе	UA	Skole
+1640242	Сифорд	GB	Seaford
+4416552	Серадждикхан	BD	Sirajdikhan Upazila
+987786	Скочув	PL	Skoczów
+123627	Степни	GB	Stepney
+13139252	Самутпракан	TH	Samut Prakan
+1025794	Сомерсет	US	Somerset	Пенсильвания
+1347149	Симамото	JP	Shimamoto
+1015172	Сулеюв	PL	Sulejów
+1757279	Сибю	CF	Sibut
+585420	Санта-Венера	MT	Santa Venera
+1027898	Смитфилд	US	Smithfield	Род-Айленд
+47348	Сольбьяте	IT	Solbiate
+2432482	Сентервилл	US	Centerville	Джорджия
+503379	Сканнерборг	DK	Skanderborg
+1947487	Сарыгёль	TR	Sarıgöl
+2443708	Сан-Карлос-Парк	US	San Carlos Park
+1019420	Сапхансунг	TH	Saphan Sung
+387307	Сьрода-Слёнска	PL	Środa Śląska
+1008750	Стршибро	CZ	Stříbro
+1284453	Сибсагар	IN	Sivasagar
+1006355	Сагар	IN	Sagar
+2668907	Северная Орора	US	North Aurora
+2423149	Саут-Хадли	US	South Hadley
+193455	Салаир	RU	Salair
+2073622	Стон-Маунтин	US	Stone Mountain
+672587	Санкт-Андре-Вёрдерн	AT	Sankt Andrä-Wördern
+605059	Спишска Бела	SK	Spišská Belá
+3346694	Сонагази	BD	Sonagazi Upazila
+1017892	Сесвете	HR	Sesvete
+777619	Стрехая	RO	Strehaia
+1913425	Сибли	US	Sibley
+1207067	Сурин	TH	Surin
+610649	Санта-Роза	US	Santa Rosa	Нью-Мексико
+569548	Ситунь	TW	Xitun District
+1001639	Светла-над-Сазавоу	CZ	Světlá nad Sázavou
+1803373	Санту-Антониу-ду-Судуэсти	BR	Santo Antônio do Sudoeste
+1204965	Сибата	JP	Shibata	Мияги
+995647	Сидмут	GB	Sidmouth
+1202728	Сирахама	JP	Shirahama
+1010188	Схемда	NL	Scheemda
+1027004	Санта-Рита	VE	Santa Rita
+2352156	Сундаргарх	IN	Sundergarh
+3964916	Сонкор	IR	Sonqor
+1375109	Смитфилд	US	Smithfield	Виргиния
+187936	Сан-Висенте-де-Тагуа-Тагуа	CL	San Vicente de Tagua Tagua
+718038	Суленцин	PL	Sulęcin
+3056724	Сайоссет	US	Syosset
+599087	Сьюдад-Конститусьон	MX	Ciudad Constitución
+1345351	Сугито	JP	Sugito
+196400	Сосновка	RU	Sosnovka	Кировская область
+973116	Стантон	US	Stanton	Техас
+2415936	Сичуэйт	US	Scituate
+995752	Сан-Игнасио-де-Веласко	BO	San Ignacio de Velasco
+2566526	Суратгарх	IN	Suratgarh
+966006	Саванна	US	Savannah	Миссури
+166302	Сторс	US	Storrs
+1093479	Сан-Антонио	PY	San Antonio
+2246527	Серкл-Пайнс	US	Circle Pines
+979939	Симор	US	Seymour	Техас
+285323	Стейнс-апон-Темз	GB	Staines-upon-Thames
+4408049	Сапахар	BD	Sapahar Upazila
+2563482	Салур	IN	Saluru
+2422092	Саут-Венис	US	South Venice
+2558498	Сандерсвилл	US	Sandersville
+855717	Сисопхон	KH	Serei Saophoan
+765487	Сервестан	IR	Sarvestan
+772805	Сокобаня	RS	Sokobanja
+718021	Сяоган	TW	Siaogang District
+2599043	Сомбререте	MX	Sombrerete
+1004566	Сушехри	TR	Suşehri
+667098	Самсат	TR	Samsat
+3315989	Сьюдад-Эвита	AR	Ciudad Evita
+3445011	Саттенапалли	IN	Sattenapalli
+955969	Сан-Валли	US	Sun Valley
+2086267	Суомпскотт	US	Swampscott
+1042630	Суруга	JP	Suruga-ku
+1025844	Старый Самбор	UA	Staryi Sambir
+991036	Сан-Хуан-Батиста	US	San Juan Bautista
+1808441	Струд	GB	Strood
+2433835	Сан-Бернардо-дель-Вьенто	CO	San Bernardo del Viento
+1903425	Сок-Сити	US	Sac City
+780731	Сегхалом	HU	Szeghalom
+1017572	Саут-Бенд	US	South Bend	штат Вашингтон
+2010445	Сабинас	MX	Sabinas
+1026911	Судовая Вишня	UA	Sudova Vyshnia
+629479	Санто-Доминго-Теуантепек	MX	Santo Domingo Tehuantepec
+324888	Семпульно-Краеньске	PL	Sępólno Krajeńskie
+1637062	Ставруполи	GR	Stavroupoli
+3423934	Садарпур	BD	Sadarpur Upazila
+2083624	Савски-Венац	RS	Savski Venac City Municipality
+1001935	Странраер	GB	Stranraer
+1280257	Старый Сонч	PL	Stary Sącz
+1891939	Слифорд	GB	Sleaford
+370254	Сьюдад-дель-Плата	UY	Ciudad del Plata
+264818	Саньша	CN	Sansha
+3346361	Стандиш	US	Standish
+1014607	Сент-Джонсбери	US	St. Johnsbury
+2142574	Самтредский муниципалитет	GE	Samtredia Municipality
+545508	Сан-Жозе-ду-Седру	BR	São José do Cedro
+1348760	Сираои	JP	Shiraoi
+1153916	Сакаё	JP	Sakae-ku
+7397672	Саддар	PK	Saddar Town
+73718	Саэки	JP	Saeki-ku
+982803	Стратфорд	US	Stratford	Техас
+662477	Саут-Уинсор	US	South Windsor
+407110	Сопот	BG	Sopot
+736594	Сьюдад-Манте	MX	Ciudad Mante
+478066	Саткхира	BD	Satkhira
+1776167	Сорхе	IR	Sorkheh
+2428888	Саутчейз	US	Southchase
+2024555	Спринг-Лейк	US	Spring Lake
+1148244	Сайпресс-Лейк	US	Cypress Lake
+1647344	Сагареджойский муниципалитет	GE	Sagarejo Municipality
+3459283	Сентрал-Айслип	US	Central Islip
+1359220	Самутсакхон	TH	Samut Sakhon
+11544714	Сидоарджо	ID	Sidoarjo
+854918	Сечень	HU	Szécsény
+3241435	Сантьяго	MX	Santiago
+863058	Саммерсайд	CA	Summerside
+919908	Сиджиуи	MT	Siġġiewi
+978805	Супханбури	TH	Suphan Buri
+1021683	Сикеэ	GR	Sykies
+2019785	Сансет	US	Sunset
+28456847	Стонкрест	US	Stonecrest
+666373	Сейни	RO	Seini
+142072	Сен-Лен-Лорантид	CA	Saint-Lin–Laurentides
+142156	Сент-Жюли	CA	Sainte-Julie
+753836	Саффилд	US	Suffield
+1210679	Синхидака	JP	Shinhidaka
+994379	Стерлинг	US	Sterling	Виргиния
+958847	Скидель	BY	Skidzieĺ
+889731	Сахне	IR	Sahneh
+1015036	Скаршевы	PL	Skarszewy
+2384358	Саваштепе	TR	Savaştepe district
+2384255	Сан-Франсиско-дель-Ринкон	MX	San Francisco del Rincón
+24343	Сальхад	SY	Salkhad
+516131	Скиптон	GB	Skipton
+2889137	Селден	US	Selden
+2002947	Солсбери	US	Salisbury	Массачусетс
+2710676	Сент-Олбанс	US	St. Albans	Западная Виргиния
+1021218	Самбизанга	AO	Sambizanga
+1019904	Сарай	TR	Saray	Ван
+753950	Симсбери	US	Simsbury
+2283736	Самора	EC	Zamora
+1932994	Саут-Брансуик	US	South Brunswick
+2299073	Стаурпорт-он-Северн	GB	Stourport-on-Severn
+668324	Сан-Адриан	ES	San Adrián
+2421098	Сольтанабад	IR	Eqbaliyeh	Казвин
+2429142	Сарасота-Спрингс	US	Sarasota Springs
+275910	Сынтана	RO	Sântana
+603400	Слободзея	MD	Slobozia
+1018239	Селкирк	CA	Selkirk
+867704	Сендзишув-Малопольски	PL	Sędziszów Małopolski
+568249	Сладковичово	SK	Sládkovičovo
+500666	Сырдарья	UZ	Sirdaryo
+1004290	Скуодас	LT	Skuodas
+818418	Сен-Жан-де-Сикс	FR	Saint-Jean-de-Sixt
+917350	Саутбери	US	Southbury
+2453259	Сербитон	GB	Surbiton
+1093741	Ситрус-Спрингс	US	Citrus Springs
+850974	Сегарча	RO	Segarcea
+2321750	Спрингфилд	US	Springfield	Мичиган
+640587	Санкт-Флориан	AT	Sankt Florian
+1001322	Сыцув	PL	Syców
+1442399	Сантакрус	CO	Santacruz
+3906617	Сердиван	TR	Serdivan district
+3347088	Сатурия	BD	Saturia Upazila
+671704	Седиу	SN	Sédhiou
+1894082	Сан-Антонио-Оэсте	AR	San Antonio Oeste
+1802095	Сан-Франсиску-ду-Гуапоре	BR	São Francisco do Guaporé
+717399	Стшельце-Краеньске	PL	Strzelce Krajeńskie
+2704327	Сокол	RU	Sokol District	Москва
+56138	Сан-Клементе	CL	San Clemente
+979980	Сокорро	CO	Socorro
+387568	Столлингс	US	Stallings
+615138	Собеслав	CZ	Soběslav
+1062270	Сакура	JP	Sakura-ku	Сайтама
+1203237	Сейка	JP	Seika
+3139238	Саттон	GB	Sutton
+954162	Силсби	US	Silsbee
+548878	Слейтон	US	Slaton
+1025823	Степанцминда	GE	Stepantsminda
+939236	Спрингфилд	US	Springfield	Колорадо
+578343	Сентлёринц	HU	Szentlőrinc
+146667	Стретем	GB	Streatham
+2355851	Санта-Элена	BR	Santa Helena
+922701	Ситапур	IN	Sitapur
+2454255	Стаумаркет	GB	Stowmarket
+630358	Седльчани	CZ	Sedlčany
+2364933	Саут-Сан-Габриэль	US	South San Gabriel
+1019371	Студенка	CZ	Studénka
+16694762	Сарыаркинский район	KZ	Saryarka District
+1020364	Суонли	GB	Swanley
+187831	Сан-Хавьер-де-Лонкомилья	CL	San Javier
+985616	Севшё	SE	Sävsjö
+514457	Стивенсон	US	Stevenson
+1895761	Серакиб	SY	Saraqib
+114984	Сан-Антонио-де-лос-Баньос	CU	San Antonio de los Baños
+201403	Старые Дороги	BY	Staryja Darohi
+7390500	Синдская торгово-промышленная зона	PK	SITE Town
+614294	Славгород	BY	Slawharad
+969396	Сан-Франциско-Готера	SV	San Francisco Gotera
+2448294	Сакапу	MX	Zacapu
+2450798	Сигнал-Маунтин	US	Signal Mountain
+701497	Синьин	TW	Sinying District
+2280675	Сиахкель	IR	Siahkal
+2365359	Свиблово	RU	Sviblovo District
+304189	Стражнице	CZ	Strážnice
+5030	Сагуа-ла-Гранде	CU	Sagua La Grande
+1349448	Ситинохе	JP	Shichinohe
+2275932	Симор	US	Seymour	Коннектикут
+167792	Сэрмашу	RO	Sărmașu
+139437	Сен-Ламбер	CA	Saint-Lambert
+1203168	Симидзу	JP	Shimizu	Сидзуока
+1398653	Сталибридж	GB	Stalybridge
+673805	Санкт-Петер-ин-дер-Ау	AT	Sankt Peter in der Au
+2249997	Сынжерея	MD	Sîngerei
+3976365	Стербридж	US	Sturbridge
+2150258	Сеффнер	US	Seffner
+701639	Суао	TW	Su'ao Township
+1963171	Северное Бутово	RU	Severnoye Butovo District
+2691345	Сокасти	US	Socastee
+1027659	Страбан	GB	Strabane
+2600411	Сенойя	US	Senoia
+1001897	Сан-Антонио-де-Пале	GQ	San Antonio de Palé
+1207432	Сисакет	TH	Si Sa Ket
+1349406	Сика	JP	Shika
+1787559	Сент-Олбанс	US	Saint Albans	Вермонт
+855001	Сабадсаллаш	HU	Szabadszállás
+1441919	Сан-Хасинто	CO	San Jacinto
+981860	Стерлинг-Сити	US	Sterling City
+876483	Самбалпур	IN	Sambalpur
+1076109	Свислочь	BY	Svislač
+1794989	Сети-Кедас	BR	Sete Quedas
+893325	Сачхерский муниципалитет	GE	Sachkhere Municipality
+427600	Секигахара	JP	Sekigahara
+1093735	Ситрус-Хилс	US	Citrus Hills
+581164	Саммерфилд	US	Summerfield
+994585	Сквежина	PL	Skwierzyna
+2439624	Селси	GB	Selsey
+2159472	Сериа	BN	Seria
+559801	Сан-Кристобаль	CU	San Cristóbal
+142190	Сент-Катрин	CA	Sainte-Catherine
+1968465	Санниквеллие	LR	Sanniquellie
+2660326	Сейди		Seýdi
+728412	Сабанета	VE	Sabaneta
+247807	Сэвени	RO	Săveni
+2744182	Сайхат	SA	Saihat
+1206887	Симе	JP	Shime
+782157	Сисуи	JP	Shisui
+2300140	Ситеки	SZ	Siteki
+3308397	Севан-Шариф	PK	Sehwan
+1014103	Серинхисар	TR	Serinhisar
+158432	Стохов	CZ	Stochov
+2105593	Сумпанго-де-Окампо	MX	Zumpango de Ocampo
+840823	Саулкрасты	LV	Saulkrasti
+1027550	Селим	TR	Selim
+1845155	Сайприс-Гарденс	US	Cypress Gardens
+2572958	Сихор	IN	Sihor
+387336	Сива	JP	Shiwa
+2190705	Сентрал	US	Central	Южная Каролина
+2718234	Семиром	IR	Semirom
+888080	Сефашехр	IR	Safashahr
+81175	Стенвейк	NL	Steenwijk
+2588491	Серахс	TM	Sarahs
+958157	Сезимово-Усти	CZ	Sezimovo Ústí
+852883	Скун	GB	Scone
+1204211	Симосува	JP	Shimosuwa
+1185729	Страудсберг	US	Stroudsburg
+2490876	Сенакский муниципалитет	GE	Senaki Municipality
+405708	Стамболийски	BG	Stamboliyski
+2357921	Сулюкта	KG	Sülüktü
+1365478	Сяри	JP	Shari
+954519	Сенно	BY	Syanno
+3472806	Санта-Лусия	VE	El Rosario de Soapire
+253825	Салча	RO	Salcea
+2465593	Сантьяго-Папаскьяро	MX	Santiago Papasquiaro
+284529	Сан-Кристобаль-Верапаc	GT	San Cristóbal Verapaz
+2305836	Суон-Хилл	AU	Swan Hill
+1925191	Самастипур	IN	Samastipur
+990771	Сальтшёбаден	SE	Saltsjöbaden	Стокгольм
+2407286	Серд-Руд	IR	Sardrud
+2031428	Сейд-Найя	SY	Saidnaya
+1373937	Саут-Бостон	US	South Boston
+1185930	Спрингфилд-Тауншип	US	Springfield Township
+1052498	Сидар-Гров	US	Cedar Grove
+31926034	Сарагоса	ES	Zaragoza
+1019452	Стиккисхоульмюр	IS	Stykkishólmur
+1946041	Сухеднюв	PL	Suchedniów
+3010939	Салмон-Арм	CA	Salmon Arm
+1920412	Сан-Франсиско-Солано	AR	San Francisco Solano
+2430708	Скофилд Бэрракс	US	Schofield Barracks
+1953363	Сигнахский муниципалитет	GE	Sighnaghi Municipality
+1026366	Сонепур	IN	Sonepur
+4426460	Советский район	RU	Sovetsky City District	Татарстан
+1361155	Самутсонгкхрам	TH	Samut Songkhram
+1203337	Сакаи	JP	Sakai	Ибараки
+2552553	Седам	IN	Sedam
+1787284	Сиеста-Ки	US	Siesta Key
+1013970	Саусвел	GB	Heywood
+2148571	Соухэм	GB	Soham
+1027608	Саут-Лебанон	US	South Lebanon
+730546	Сацума	JP	Satsuma
+1348827	Сёнай	JP	Shōnai-machi
+1242795	Сидерфорд	GB	Cinderford
+1750378	Сэнди	GB	Sandy
+2518620	Сан-Исидро-де-Эль-Хенераль	CR	San Isidro de El General
+854913	Сиксо	HU	Szikszó
+1202754	Сакаэ	JP	Sakae
+1340535	Сарканд	KZ	Sarkand
+167602	Санкт-Рупрехт-на-Рабе	AT	Sankt Ruprecht an der Raab
+1203139	Санго	JP	Sangō
+918619	Солотвино	UA	Solotvyno
+2602785	Сан-Антонио-дель-Тачира	VE	San Antonio del Táchira
+1886476	Сунне	SE	Sunne
+2366807	Савёловский район	RU	Savyolovsky District
+1025304	Строне-Слёнске	PL	Stronie Śląskie
+1898575	Сокуэль	US	Soquel
+1016717	Селенгинск	RU	Selenginsk
+305508	Саванна-ла-Мар	JM	Savanna-la-Mar
+39673	Саррат	PH	Sarrat
+369863	Сведала	SE	Svedala
+987997	Серакув	PL	Sieraków
+3273919	Сафферн	US	Suffern
+1332942	Скутеч	CZ	Skuteč
+1206958	Сироиси	JP	Shiroishi-chō	Сага
+541348	Саутси	GB	Southsea
+406143	Своге	BG	Svoge
+59086	Сува-Река		Suva Reka
+4419079	Сикуани	PE	Sicuani
+3831507	Свердловский район	RU	Sverdlovsky District	Пермский край
+1203068	Сиросато	JP	Shirosato
+406470	Сливница	BG	Slivnitsa
+780455	Северный	RU	Severny District	Москва
+1977749	Сормовский район	RU	Sormovsky City District
+478272	Ситигахама	JP	Shichigahama
+1027124	Сток-Мандевиль	GB	Stoke Mandeville
+1009003	Старе-Место	CZ	Staré Město
+2228888	Сеппа	IN	Seppa
+1615386	Сассенхейм	NL	Sassenheim
+406657	Свети-Влас	BG	Sveti Vlas
+2024154	Сайлер-Сити	US	Siler City
+1913522	Сидни	US	Sidney	Айова
+528875	Сьюдад-Истепек	MX	Ciudad Ixtepec
+378879	Сайду-Шариф	PK	Saidu Sharif
+1930452	Сираха	NP	Siraha
+2540118	Санто-Томе	AR	Santo Tomé	Санта-Фе
+2358935	Саннохе	JP	Sannohe
+1817531	Сан-Луис	CU	San Luis
+507846	Себиш	RO	Sebiș
+179185	Сингу	JP	Shingū-machi	Фукуока
+229727	Сумпанго-дель-Рио	MX	Zumpango del Río
+1005414	Стшельно	PL	Strzelno
+2569095	Сент-Айвс	GB	St Ives	Англия
+2093156	Самфья	ZM	Samfya
+1014315	Санта-Лусия	UY	Santa Lucía
+4426466	Советский район	RU	Sovetskiy rayon of Rostov-on-Don	Ростовская область
+1009298	Санадж	GB	Swanage
+1348962	Сакаки	JP	Sakaki
+2015490	Скай-Лейк	US	Sky Lake
+1962484	Сан-Луис-де-ла-Пас	MX	San Luis de la Paz
+912030	Синт-Амандс	BE	Sint-Amands
+2447267	Сальватьерра	MX	Salvatierra
+187961	Санта-Барбара	CL	Santa Bárbara
+12709357	Синфра	CI	Sinfra
+3292703	Соджертиз	US	Saugerties
+1206130	Сасагури	JP	Sasaguri
+992910	Собутка	PL	Sobótka
+20286690	Сауайо-де-Морелос	MX	Sahuayo de Morelos
+187847	Сан-Хосе-де-Майпо	CL	San José de Maipo
+2449386	Сан-Педро	MX	San Pedro
+1348478	Сидзукуиси	JP	Shizukuishi
+255780	Синграули	IN	Singrauli
+1756357	Сешеке	ZM	Sesheke
+2341774	Саут-Апопка	US	South Apopka
+2045076	Советский район	BY	Savyetski District
+2718731	Сингур	IN	Singur
+942842	Смихов	CZ	Smíchov
+1155044	Сатосё	JP	Satosho
+637218	Свесса	UA	Svesa
+10296798	Сиахчешме	IR	Siah Cheshmeh
+1204276	Сёва	JP	Shōwa-chō	Яманаси
+1349563	Сера	JP	Sera
+3709831	Стони-Пойнт	US	Stony Point
+2464039	Саут-Патрик-Шорс	US	South Patrick Shores
+2391830	Сабинас-Идальго	MX	Sabinas Hidalgo
+1829014	Спринг-Гров	US	Spring Grove
+912934	Сан-Пьетро	IT	San Pietro Island
+2449737	Стоун	GB	Stone	Стаффордшир
+2560012	Саутборо	US	Southborough
+2345990	Сихэм	GB	Seaham
+3709805	Саутолд	US	Southold
+1007711	Санбери	AU	Sunbury
+2474275	Сурами	GE	Surami
+2651377	Сан-Фелипе	MX	San Felipe
+1365666	Сатун	TH	Satun
+405646	Средец	BG	Sredets
+755246	Стивенсвилл	US	Stevensville
+1640231	Санта-Росалия	MX	Santa Rosalía
+7428679	Суран	SY	Sawran	Халеб
+2464095	Саутист-Аркейдия	US	Southeast Arcadia
+2605356	Санта-Ана-Чьяутемпан	MX	Chiautempan
+2428901	Саутгейт	US	Southgate
+2586369	Сент-Огастин-Шорс	US	St. Augustine Shores
+1203439	Сиоя	JP	Shioya
+1641705	Славичин	CZ	Slavičín
+2248768	Сёгютлю	TR	Söğütlü
+1004686	Саннесшёэн	NO	Sandnessjøen
+141738	Сент-Агат-де-Мон	CA	Sainte-Agathe-des-Monts
+1897942	Симитли	BG	Simitli
+375215	Сибрук	US	Seabrook
+4426458	Советский район	RU	Sovetsky raion, Krasnoyarsk	Красноярский край
+543008	Свирьстрой	RU	Svirstroy
+1373665	Страсберг	US	Strasburg
+3545567	Санта-Крус	PH	Santa Cruz	Столичный регион
+888754	Суриан	IR	Bavanat
+2571376	Сан-Игнасио	PY	San Ignacio
+570355	Саньчжи	TW	Sanzhi District
+2619068	Схьёрдалсхалсен	NO	Stjørdalshalsen
+1803292	Серранополис-ду-Игуасу	BR	Serranópolis do Iguaçu
+2000092	Сьюдад-Альтамирано	MX	Ciudad Altamirano
+3886817	Сьютленд	US	Suitland
+1853969	Сан-Висенте-де-Каньете	PE	San Vicente de Cañete
+715876	Синьу	TW	Xinwu District
+2528602	Санта-Росалия-де-Камарго	MX	Santa Rosalía de Camargo
+2569174	Ставелей	GB	Staveley
+39059	Скуруп	SE	Skurup
+304278	Сурендранагар	IN	Surendranagar
+956340	Сапингтон	US	Sappington
+2427247	Саттон	US	Sutton
+142436	Сент-Март-сюр-ле-Лак	CA	Sainte-Marthe-sur-le-Lac
+387194	Смигель	PL	Śmigiel
+989846	Севеж	PL	Siewierz
+147782	Сараса	VE	Zaraza
+990709	Сипе-Сипе	BO	Sipe Sipe
+649241	Сьюдад-Арсе	SV	Ciudad Arce
+2574529	Станфорд-ле-Хоуп	GB	Stanford-le-Hope
+988586	Сянув	PL	Sianów
+1351062	Сака	JP	Saka
+1235885	Ситон	GB	Seaton
+1205588	Суэ	JP	Sue
+1247774	Сомертон	GB	Somerton
+4445602	Сузак	KG	Suzak
+924360	Стенли	GB	Stanley
+20204353	Сакатлан	MX	Zacatlán
+1036505	Сетана	JP	Setana
+1643816	Салданья	ZA	Saldanha
+1086154	Спрингфилд	US	Springfield Township	Нью-Джерси
+6644691	Сан-Виллидж	US	Sun Village
+650393	Сент-Роз	US	St. Rose
+2530693	Сенмонором	KH	Senmonorom
+999607	Сендзишув	PL	Sędziszów
+3472203	Сангхар	PK	Sanghar
+1203293	Сирако	JP	Shirako
+2338468	Саус-Вудхэм-Феррес	GB	South Woodham Ferrers
+1019525	Севенум	NL	Sevenum
+7405416	Салман-Пак	IQ	Salman Pak
+260503	Сабунчи	AZ	Sabunçu
+2324252	Саут-Сарасота	US	South Sarasota
+2601700	Санта-Тереза	US	Santa Teresa
+1203689	Сибаяма	JP	Shibayama
+2560184	Саутхэм	GB	Southam
+406523	Септември	BG	Septemvri
+1154955	Синъонсен	JP	Shin'onsen
+1024653	Сэнафе	ER	Senafe
+946827	Савай-Мадхопур	IN	Sawai Madhopur
+761408	Спрингс	ZA	Springs
+2441398	Сангрур	IN	Sangrur
+2717832	Спата	GR	Spata
+511729	Сантурсе	US	Santurce
+707798	Сяншань	TW	Xiangshan District
+26772333	Ставангер	NO	Stavanger
+1367916	Сакэу	TH	Sa Kaeo
+2302156	Саутуик	US	Southwick
+7419141	Санта-Ана	PH	Santa Ana
+537161	Сибанику	CU	Sibanicú
+3474232	Саумлаки	ID	Saumlaki
+1354787	Сиратака	JP	Shirataka
+1003272	Сулковице	PL	Sułkowice
+142102	Сент-Огюстен-де-Демор	CA	Saint-Augustin-de-Desmaures
+425780	'с-Гравендел	NL	's-Gravendeel
+3067441	Сан-Хосе-де-Гуанипа	VE	San José de Guanipa
+1205034	Суоосима	JP	Suō-ōshima-chō
+1022236	Сусуз	TR	Susuz
+4439422	Станица Луганская	UA	Stanytsia Luhanska
+2598735	Сограсс	US	Sawgrass
+33798	Сурагаммар	SE	Surahammar
+2143101	Сан-Хосе-де-Чикитос	BO	San José de Chiquitos
+387095	Сьцинава	PL	Ścinawa
+1052557	Седархерст	US	Cedarhurst
+4426474	Советский район	RU	Sovetsky District	Башкортостан
+1025776	Сент-Агнес	GB	St Agnes
+1347655	Сотогахама	JP	Sotogahama
+2364235	Сарыз	TR	Sarız district
+1527491	Свофхэм	GB	Swaffham
+2412883	Сардарапат	AM	Sardarapat
+1857610	Смедьебаккен	SE	Smedjebacken
+1937212	Сениркент	TR	Senirkent district
+1765382	Сехнице	PL	Siechnice
+2219517	Спеннимур	GB	Spennymoor
+4426436	Советский административный округ	RU	Sovetsky Administrative Okrug
+1349102	Сёдосима	JP	Shōdoshima-chō
+638725	Стеншев	PL	Stęszew
+582712	Суаи	TL	Suai
+1641810	Серебряные Пруды	RU	Serebryanye Prudy
+2325710	Саут-Хайпойнт	US	South Highpoint
+1004192	Сен-Бонифас	CA	Saint Boniface
+990510	Сант-Андреу-де-Паломар	ES	Sant Andreu de Palomar
+2277969	Сьюдад-Сердан	MX	Ciudad Serdan
+991291	Србица		Skënderaj
+1184480	Саё	JP	Sayo
+2730163	Стейплфорд	GB	Stapleford
+3573941	Сэлиште	RO	Săliște
+980992	Санта-Тереза	BR	Santa Teresa
+1249656	Стрит	GB	Street
+1357180	Синтоцукава	JP	Shintotsukawa
+4410160	Свердловский административный округ	RU	Sverdlovsky Okrug
+4426465	Советский район	RU	Sovetsky City District, Nizhny Novgorod	Нижегородская область
+928543	Сивридже	TR	Sivrice
+2631265	Согад	IR	Soghad
+3483299	Сиди-Таиби	MA	Sidi Taibi
+1020273	Сиро-Редондо	CU	Ciro Redondo
+986763	Скальбия	SY	Al-Suqaylabiyah
+1349050	Синано	JP	Shinano
+708004	Сюлинь	TW	Xiulin Township
+1641774	Стари-Пльзенец	CZ	Starý Plzenec
+2723786	Саут-Беруик	US	South Berwick
+2545249	Султанпур-Лодхи	IN	Sultanpur Lodhi
+1529447	Саврань	UA	Savran
+2651304	Сан-Хосе-Итурбиде	MX	San José Iturbide
+13409879	Сирача	TH	Si Racha
+706439	Синьши	TW	Sinshih District
+1835597	Сан-Сальвадор-Атенко	MX	San Salvador Atenco
+986821	Суш	PL	Susz
+715864	Сиху	TW	Xihu Township	уезд Чжанхуа
+4426468	Советский район	RU	Sovetsky City District	Новосибирская область
+4426469	Советский район	RU	Sovetsky City District	Самарская область
+2568748	Санта-Елена-де-Уайрен	VE	Santa Elena de Uairén
+143360	Сен-Совёр	CA	Saint-Sauveur
+916728	Сузун	RU	Suzun
+1203700	Сакухо	JP	Sakuho
+1275240	Сунтар	RU	Suntar
+1350858	Садза	JP	Saza
+710286	Сило	TW	Siluo Township
+516605	Сандаун	GB	Sandown
+1204293	Сэйро	JP	Seiro
+2476184	Сантс	ES	Sants
+1276280	Стеневец	HR	Stenjevec
+1186204	Сибецу	JP	Shibetsu	Хоккайдо
+51004	Сиверский	RU	Siversky
+630692	Сент-Аннс-Бей	JM	Saint Ann's Bay
+713045	Синьфэн	TW	Xinfeng Township
+2669041	Сент-Огастин-Саут	US	St. Augustine South
+3448869	Си-Клифф	US	Sea Cliff
+736725	Сан-Франсиско-де-лос-Ромо	MX	San Francisco de los Romo
+1011327	Староминская	RU	Starominskaya
+941861	Сент-Джаст-ин-Первиф	GB	St Just
+619440	Савусаву	FJ	Savusavu
+2234098	Сиван	IN	Siwan
+1770801	Су-Нгайколок	TH	Su-ngai Kolok
+4426475	Советский район	RU	Sovetskii District	Челябинская область
+5482273	Сан-Блас	MX	San Blas
+2627007	Советский		iIchky
+2449561	Сантьяго-Тьянгистенко-де-Галеана	MX	Santiago Tianguistenco
+7414682	Сан-Лоренсо	EC	San Lorenzo
+514390	Симеиз	UA	Simeiz
+187866	Сан-Николас	CL	San Nicolás
+20249482	Сапотланехо	MX	Zapotlanejo
+2415433	Серабле	IR	Sarableh
+20248948	Саюла	MX	Sayula
+1498128	Салькин	SY	Salqin
+1205751	Сакава	JP	Sakawa
+1015401	Сумбас	TR	Sumbas
+1556536	Свалмен	NL	Swalmen
+1025531	Сальто	AR	Salto
+2048526	Саусборо	GB	Southborough
+2583107	Самух	AZ	Samukh
+2991575	Санта-Клара-дель-Кобре	MX	Santa Clara del Cobre
+141511	Сен-Фелисьен	CA	Saint-Félicien
+888424	Саман	IR	Saman
+1720696	Саутгемптон	US	Southampton	Массачусетс
+671366	Стомпоркув	PL	Stąporków
+2031463	Санто-Томе	AR	Santo Tomé	Корриентес
+1206753	Синтоми	JP	Shintomi
+4448363	Сьюдад-Саагун	MX	Sahagun City
+2462696	Снодленд	GB	Snodland
+2448285	Сантьяго-Хамильтепек	MX	Santiago Jamiltepec
+4121964	Сомониён	TJ	Somoniyon
+2429147	Сараян	IR	Sarayan
+390530	Сидней	CA	Sidney
+2008008	Сан-Николау	BR	São Nicolau
+1002144	Саутпорт	AU	Southport
+4230273	Слобожанское	UA	Slobozhanske	Харьковская область
+1813994	Стоксбридж	GB	Stocksbridge
+1785679	Самбера	NE	Sambéra
+1528514	Сарухан	AM	Sarukhan
+1884316	Сан-Карлос-де-Боливар	AR	San Carlos de Bolívar
+1633376	Секондильяно	IT	Secondigliano
+3358826	Стенхаусмуир	GB	Stenhousemuir
+770913	Синтанг	ID	Sintang
+2972384	Сиуатлан	MX	Cihuatlán
+1718330	Сосница	UA	Sosnytsia
+2097829	Советский	RU	Sovetsky	Марий Эл
+167235	Сан-Антонио-дель-Сур	CU	San Antonio del Sur
+3960539	Силино	RU	Silino District
+735384	Симокитадзава	JP	Shimokitazawa
+1186585	Синьхуа	TW	Sinhua District
+4428376	Солоницевка	UA	Solonytsivka
+2005039	Синталапа-де-Фигероа	MX	Cintalapa de Figueroa
+1205416	Синти	JP	Shinchi
+1002580	Сефаду	SL	Koidu
+1010137	Селибаби	MR	Sélibaby
+4426455	Советский район	RU	Sovetsky District	Волгоградская область
+270090	Сан-Николас-де-Бари	CU	San Nicolás de Bari
+81086	Сас-ван-Гент	NL	Sas van Gent
+706522	Саньсин	TW	Sanxing Township
+146705	Сидкап	GB	Sidcup
+1018794	Сидирокастрон	GR	Sidirokastro
+1195159	Скидра	GR	Skydra
+787279	Стони-Стратфорд	GB	Stony Stratford
+2043122	Србица		Skenderaj Municipality	Косовско-Митровицкий округ
+4426456	Советский район	RU	Soviet District	Воронежская область
+3958518	Северный	RU	Severny	Белгородская область
+44581	Синьи	TW	Sinyi Township	уезд Наньтоу
+1206790	Синкамигото	JP	Shinkamigoto
+2417239	Стратам	US	Stratham
+1068140	Сакха	EG	Xois
+2617065	Сеадет-Шехр	IR	Saadat Shahr
+2279685	Станмор	GB	Stanmore
+1433341	Саутвелл	GB	Southwell
+794044	Сува-Река		Suhareka Municipality	Косово и Метохия
+1346871	Симонита	JP	Shimonita
+474463	Сосьва	RU	Sosva
+1203698	Синто	JP	Shintō-mura
+708820	Сичжоу	TW	Hsichou Township
+1022773	Северный Салем	US	North Salem
+2152012	Состон	GB	Sawston
+2557043	Сулакъюрт	TR	Sulakyurt
+1156548	Сетоути	JP	Setouchi	Кагосима
+1012407	Санта Мария	AR	Santa María
+4410163	Свердловский район	RU	Sverdlovskiy District	Красноярский край
+880159	Суля	YE	Thula
+2289459	Синявино	RU	Sinyavino
+4429986	Софиевская Борщаговка	UA	Sofiivska Borschahivka
+81028	Седе-Ленджан	IR	Sedeh Lenjan
+2380873	Скейнителес	US	Skaneateles
+1972491	Стратфорд	NZ	Stratford
+1019897	Сюльоглу	TR	Süloğlu
+610998	Стейнинг	GB	Steyning
+2361606	Сайстон	GB	Syston
+1851842	Сент-Колумб-Мейор	GB	St Columb Major
+2274413	Серышево	RU	Seryshevo
+1572971	Сейитгази	TR	Seyitgazi
+684267	Стотфолд	GB	Stotfold
+1011429	Слобожанское	UA	Slobozhanske	Днепропетровская область
+5474197	Симеоновград	BG	Simeonovgrad
+4417705	Серноводское	RU	Sernovodskoye
+4408890	Сарыозек	KZ	Saryözek
+1974445	Санто-Томас	PE	Santo Tomás
+4448359	Сьюдад-Мендоса	MX	Ciudad Mendoza
+3831538	Старое Крюково	RU	Staroye Kryukovo District
+4426453	Советский район	RU	Sovetsky City District	Астраханская область
+1156223	Сёо	JP	Shōō-chō
+533476	Сисехт	IR	Sisakht
+718212	Синьган	TW	Xingang Township
+124234	Сент-Джеймс	GB	St James's
+1204478	Сикама	JP	Shikama
+712837	Синьпу	TW	Xinpu Township
+1210322	Славянка	RU	Slavyanka, Primorsky Krai
+1002769	Савинский	RU	Savinsky
+2617493	Сарейн	IR	Sareyn
+15274845	Сан-Хосе-дель-Кастильо	MX	San José del Castillo
+2121249	Стейнфорф	GB	Stainforth
+2613878	Суршджан	IR	Sureshjan
+2624792	Сенджан	IR	Senjan
+2447236	Серро-Асуль	MX	Cerro Azul
+782264	Сартана	UA	Sartana
+1208741	Сибетя	JP	Shibecha
+591900	Собриджворт	GB	Sawbridgeworth
+7413489	Сан-Буэнавентура	MX	San Buenaventura	Коауила
+123219	Спиталфилдс	GB	Spitalfields
+2299099	Солнечный	RU	Solnechny	Хабаровский край
+1192872	Средняя Ахтуба	RU	Srednyaya Akhtuba
+32380	Сергеевка	KZ	Sergeyev
+6620651	Сейдикемер	TR	Seydikemer district
+20295289	Сапотильтик	MX	Zapotiltic
+599251	Спарта	US	Sparta	Нью-Джерси
+1203350	Сиракава	JP	Shirakawa	Гифу
+713611	Синьюань	TW	Shinyuan Township
+984411	Северская	RU	Severskaya
+51557	Сент-Ан-де-Мон	CA	Sainte-Anne-des-Monts
+2119344	Сентервилл	US	Centerville	Южная Каролина
+966989	Суфиан	IR	Sufian
+2219104	Стодулки	CZ	Stodůlky
+2305496	Сакиб	JO	Sakib
+1997646	Суксун	RU	Suksun
+2403040	Суран	IR	Suran
+252543	Стара-Моравица	RS	Stara Moravica
+1205491	Симого	JP	Shimogō-machi
+1966003	Суземка	RU	Suzemka
+25247576	Сакассу	CI	Sakassou
+26720	Сингатока	FJ	Sigatoka
+4407227	Сан-Агустин	MX	San Agustín
+3461439	Сентерпорт	US	Centerport
+7419262	Санта-Барбара-дель-Сулия	VE	Santa Bárbara del Zulia
+745811	Сан-Фернандо	MX	San Fernando	Тамаулипас
+2301531	Сантьяго-Искуинтла	MX	Santiago Ixcuintla
+1210752	Сингбури	TH	Sing Buri
+7645373	Суран	SY	Suran	Хама
+2282217	Сан-Хосе-де-Грасия	MX	San José de Gracia	Агуаскальентес
+3916390	Светлый Яр	RU	Svetly Yar
+955868	Сандиэкр	GB	Sandiacre
+4811309	Садат-Мехелле	IR	Ketalem and Sadat Shahr
+708188	Сюэцзя	TW	Syuejia District
+4448365	Сьюдад-де-Уицуко	MX	Huitzuco
+4120861	Сарай	AZ	Saray
+4426454	Советский район	RU	Sovetskiy District	Брянская область
+24695054	Сент-Сампсон	GG	Saint Sampson
+608400	Славяносербск	UA	Slovianoserbsk
+907314	Северный городской район Бремена	DE	Bremen-Nord
+46632	Смидович	RU	Smidovich
+1771053	Сенган	IR	Sangan
+1806246	Спраустон	GB	Sprowston
+2678895	Саутгейт	GB	Southgate
+2509609	Сунчалес	AR	Sunchales
+846497	Сехбрук	NL	Segbroek
+2933923	Синко-Сальтос	AR	Cinco Saltos
+2472743	Силсден	GB	Silsden
+530885	Стоук-Гиффорд	GB	Stoke Gifford
+126579	Станстед Маунтфитчет	GB	Stansted Mountfitchet
+3978485	Свердловский	RU	Sverdlovsky
+4409652	Саят	TM	Saýat
+1941746	Санта-Понса	ES	Santa Ponça
+1027650	Сернур	RU	Sernur
+3831532	Савёлки	RU	Savyolki District
+569245	Саут-Нормантон	GB	South Normanton
+2523090	Сучьяпа	MX	Suchiapa
+4417399	Серебрянск	KZ	Serebryansk
+2418764	Сандалфут-Ков	US	Sandalfoot Cove
+1709560	Сейедан	IR	Seyyedan
+2297365	Страшнице	CZ	Strašnice
+14283672	Сянчэн	CN	Xiangcheng Town
+250072	Свободный	RU	Svobodny, Sverdlovsk Oblast	Свердловская область
+2490410	Сенгкуронг	BN	Mukim Sengkurong
+1917547	Селестун	MX	Celestún
+889017	Сервабад	IR	Sarvabad
+2224562	Саракташ	RU	Saraktash
+20258263	Сьюдад-Фернандес	MX	Ciudad Fernández
+598446	Сакахоги	JP	Sakahogi
+541541	Старощербиновская	RU	Staroshcherbinovskaya
+1970117	Салинас	UY	Salinas
+985810	Скоугар	IS	Skógar
+1013348	Судиславль	RU	Sudislavl
+3392954	Синдос	GR	Sindos
+5124173	Сьюдад-де-Армерия	MX	Ciudad de Armería
+861903	Саин-Кале	IR	Sain Qaleh
+2194010	Санбери-на-Темзе	GB	Sunbury-on-Thames
+2651188	Саусильо	MX	Saucillo
+2000148	Сьюдад-Тула	MX	Ciudad Tula
+1210528	Симидзу	JP	Shimizu	Хоккайдо
+709004	Сиган	TW	Sigang District
+1780998	Станингдейл	GB	Sunningdale
+2376078	Стивенстон	GB	Stevenston
+4426473	Советский район	RU	Sovetsky District	Бурятия
+2165973	Смилде	NL	Smilde
+141565	Сент-Катрин-де-ла-Жак-Картье	CA	Sainte-Catherine-de-la-Jacques-Cartier
+1002717	Схоорл	NL	Schoorl
+3623579	Светлый	RU	Svetly
+287691	Сурте	SE	Surte
+669805	Стоунхаус	GB	Stonehouse
+1018756	Солткотс	GB	Saltcoats
+1783527	Сютчюлер	TR	Sütçüler
+1187208	Сафоново	RU	Safonovo, Murmansk Oblast	Мурманская область
+2104233	Сиденхам	GB	Sydenham
+430812	Синт-Михилс	BE	Sint-Michiels
+953645	Саус-Элмсол	GB	South Elmsall
+2628984	Сынджера	MD	Sîngera
+1186129	Сиранука	JP	Shiranuka
+84082	Саке	CD	Sake
+2448344	Сан-Хуан-Какауатепек	MX	San Juan Cacahuatepec
+1552353	Сантана	ST	Santana
+4417182	Сергокала	RU	Sergokala
+1205805	Соэда	JP	Soeda
+989452	Скатикок	US	Schaghticoke
+3472617	Санта-Крус	VE	Santa Cruz
+2429190	Сербише	IR	Sarbisheh
+4409518	Сахиль	AZ	Sahil
+1770115	Салехабад	IR	Salehabad
+569814	Синьшэ	TW	Xinshe District
+2097530	Соуэрби-Бридж	GB	Sowerby Bridge
+15329	Санта-Роса-де-Каламучита	AR	Santa Rosa de Calamuchita
+1210187	Сихоро	JP	Shihoro
+3471566	Сан-Матео	VE	San Mateo	Арагуа
+1999588	Сан-Маркос	MX	San Marcos
+1002883	Смирных	RU	Smirnykh
+2332298	Солтберн-бай-Си	GB	Saltburn-by-the-Sea
+2610892	Саадабад	IR	Sadabad
+2627731	Сохревард	IR	Sohrevard
+992883	Сонойта	MX	Sonoyta
+176286	Северомуйск	RU	Severomuysk
+3947434	Сан-Хуан	CR	San Juan
+20248642	Сан-Мигель-эль-Альто	MX	San Miguel el Alto
+7600294	Стэнтонбери	GB	Stantonbury
+28609	Старая Майна	RU	Staraya Maina
+708705	Сяин	TW	Xiaying District
+772507	Селкерк	GB	Selkirk
+1210175	Синтоку	JP	Shintoku
+278100	Смиловичи	BY	Śmiłavičy
+2449180	Санто-Доминго-Санатепек	MX	Santo Domingo Zanatepec
+2621745	Сэгэнэйти	ER	Segeneiti
+522152	Санта-Барбара	MX	Santa Bárbara
+1999944	Стрижавка	UA	Stryzhavka
+4404036	Савинцы	UA	Savyntsi
+1784163	Саранди-дель-Йи	UY	Sarandí del Yí
+1960354	Сьюдад-Идальго	MX	Ciudad Hidalgo
+766307	Синалоа-де-Лейва	MX	Sinaloa de Leyva
+2475908	Санта-Элена	AR	Santa Elena
+3054408	Симко	CA	Simcoe
+3426021	Срунгаварапукота	IN	Srungavarapukota
+2345261	Степное	RU	Stepnoye, Sovetsky District, Saratov Oblast	Саратовская область
+953712	Сибирский	RU	Sibirsky, Altai Krai
+5124159	Сьюдад-Мигель-Алеман	MX	Ciudad Miguel Alemán
+97290972	Сабья	SA	Sabya
+3906458	Смольнинское	RU	Smolninskoye Municipal Okrug
+1357679	Сикаои	JP	Shikaoi
+3739840	Старосубхангулово	RU	Starosubkhangulovo
+3332715	Старые Атаги	RU	Starye Atagi
+4716175	Синьхуа	CN	Xinhua Town
+7415008	Сан-Николас	PH	San Nicolas
+3485096	Синематиали	CI	Sinématiali
+348992	Серишабад	IR	Serishabad
+718205	Сяньси	TW	Xianxi Township
+7581218	Спрингвейл	AU	Springvale
+1970038	Селижарово	RU	Selizharovo
+915653	Софрино	RU	Sofrino
+1997557	Салинас	MX	Salinas de Hidalgo
+2502342	Соутри	GB	Sawtry
+2362701	Суходол	RU	Suchodol
+1203851	Сёва	JP	Shōwa-mura	Гумма
+888767	Софиабад	IR	Safiabad
+1094341	Сьюдад-Аяла	MX	Ciudad Ayala
+16699112	Советский район	RU	Sovetsky district	Приморский край
+2123546	Сакуальпан-де-Амильпас	MX	Zacualpan de Amilpas
+4404519	Садарак	AZ	Sadarak
+4407868	Санта-Мария-Мойоцинго	MX	Santa María Moyotzingo
+6162091	Сьюдад-Селина	AR	Villa Celina
+2427424	Сурек	IR	Surak
+983021	Санди-Хук	US	Sandy Hook
+4406481	Самашки	RU	Samashki
+713031	Саньдимэнь	TW	Sandimen Township
+4441932	Степановка	UA	Stepanivka
+1001064	Солёное	UA	Solone
+12562768	Сортобе	KZ	Sortobe
+20295068	Сакоалько-де-Торрес	MX	Zacoalco de Torres
+710313	Сыху	TW	Sihhu Township
+4429644	Сосново-Озерское	RU	Sosnovo-Ozerskoye
+2651808	Сьюдад-де-Куэцалан	MX	Cuetzalan
+1009247	Смитерс	CA	Smithers
+4116601	Смит-Эннисмор-Лейкфилд	CA	Selwyn
+141500	Сент-Анн-де-Бельвю	CA	Sainte-Anne-de-Bellevue
+1999195	Санта-Эулалия	MX	Santa Eulalia
+9073986	Санта-Анита	MX	Santa Anita
+1026610	Североонежск	RU	Severoonezhsk
+13635828	Сулея	RU	Suleya
+1190778	Советский	RU	Johannes	Ленинградская область
+4412456	Северо-Енисейский	RU	Severo-Yeniseysky
+4446340	Супонево	RU	Suponevo
+7402846	Сакарчага	TM	Sakarçäge
+2596049	Сэндридж	GB	Sandridge
+5601237	Сахиль-Салим	EG	Sahel Selim
+2063589	Страттон-Сент-Маргарет	GB	Stratton St Margaret
+1780381	Санта-Рита	US	Sånta Rita-Sumai
+1976992	Сан-Хуан	TT	San Juan
+4405699	Салар	UZ	Salar
+3708689	Сэнд-Лэйк	US	Sand Lake
+4440729	Староуткинск	RU	Staroutkinsk
+2269003	Семендер	RU	Semender
+2656096	Сент-Хелина-Бей	ZA	St Helena Bay
+2629440	Соджас	IR	Sojas
+677249	Сьятиста	GR	Siatista
+4426445	Советский район	RU	Soviet District	Рязанская область
+3793428	Стерлибашево	RU	Sterlibashevo
+1004103	Стратфорд	CA	Stratford	Остров Принца Эдуарда
+4409547	Сахновщина	UA	Sakhnovshchyna
+3924821	Санчурск	RU	Sanchursk
+4446635	Сурское	RU	Surskoye
+1783586	Саранди-Гранде	UY	Sarandí Grande
+2060955	Сагопши	RU	Sagopshi
+4444175	Стройкерамика	RU	Stroykeramika
+2369961	Спрингфилд	GB	Springfield
+3978518	Свеча	RU	Svecha
+7618827	Стоун	GB	Stone	Кент
+2304617	Саут-Ярра	AU	South Yarra
+2449374	Сан-Педро-Кьятони	MX	San Pedro Quiatoni
+713791	Сикоу	TW	Xikou Township
+16694511	Сантьяго-Тулантепек	MX	Santiago Tulantepec
+2391293	Старая Синява	UA	Stara Syniava
+4423206	Слатино	UA	Slatyne
+4426464	Советский район	RU	Sovetsky District	Орловская область
+888966	Сефиддешт	IR	Sefiddasht
+96634633	Советский район	RU	Sovetskiy district	Тульская область
+586659	Санта-Мария-Уатулько	MX	Santa María Huatulco
+1771102	Селами	IR	Salami
+1972455	Санта-Ана	MX	Santa Ana
+821890	Стоктон-Хиф	GB	Stockton Heath
+915670	Селятино	RU	Selyatino
+713806	Саньи	TW	Sanyi Township
+1645039	Сармин	SY	Sarmin
+4342712	Стенвей	GB	Stanway
+3098785	Сан-Мартин-Идальго	MX	San Martín Hidalgo
+65270	Ставище	UA	Stavyshche
+14522524	Седжфилд	GB	Sedgefield
+429855	Саусе	UY	Sauce
+32362117	Советский район	RU	Sovetsky District	Оренбургская область
+1011948	Стювартон	GB	Stewarton
+3493381	Сипария	TT	Siparia
+3514767	Сусанино	RU	Susanino
+4404723	Садовое	RU	Sadovoe	Калмыкия
+2445553	Старая Выжевка	UA	Stara Vyzhivka
+602726	Сан-Педро-Почутла	MX	San Pedro Pochutla
+2362296	Сходня	RU	Skhodnya
+23992295	Сент-де-Льобрегат	ES	Sant Boi de Llobregat
+39198321	Советский Район	RU	Sovetsky District	Тамбовская область
+1541556	Ставерн	NO	Stavern
+984769	Стоукенчерч	GB	Stokenchurch
+281844	Сан-Хавьер	BO	San Javier
+2056073	Саппемер	NL	Sappemeer
+4424989	Смоленское	RU	Smolenskoye, Altai Krai
+848815	Снежногорск	RU	Snezhnogorsk	Красноярский край
+1020072	Семёновка	UA	Semenivka	Харьковская область
+2290813	Сиваки	RU	Sivaki
+3921788	Сото-ла-Марина	MX	Soto la Marina
+14097955	Седянь	CN	Xiedian Town
+51021	Сухы-Ляс	PL	Suchy Las
+3462310	Солнечнодольск	RU	Solnechnodolsk
+1617245	Суинтон	GB	Swinton
+1616337	Схиплёйден	NL	Schipluiden
+176823	Святой Матиас	BO	San Matías
+3110104	Сима	KM	Sima
+32387	Саумалколь	KZ	Saumalkol
+1819433	Санта-Ана-дель-Якума	BO	Santa Ana del Yacuma
+2299108	Солнечный	RU	Solnechny, Krasnoyarsk Krai	Красноярский край
+4440073	Старобалтачево	RU	Starobaltachevo
+985689	Симор	AU	Seymour
+2620760	Сейдун	IR	Seydun
+649238	Силеби	GB	Sileby
+3961098	Симоховель-де-Альенде	MX	Simojovel de Allende
+2471143	Старобин	BY	Starobin
+1783032	Сомптинг	GB	Sompting
+20292773	Сан-Хулиан	MX	San Julián
+16016046	Соловьёвск	RU	Solovyovsk
+4443640	Стрелецкое	RU	Streletskoye
+2108379	Сан-Клементе-дель-Тую	AR	San Clemente del Tuyú
+7624885	Страуд Тауншип	US	Stroud Township
+1013550	Стрейвен	GB	Strathaven
+1977288	Садахло	GE	Sadakhlo
+4425127	Смоляниново	RU	Smolyaninovo
+4417842	Сертоловское городское поселение	RU	Sertolovskoye urban settlement
+3474658	Савла	ET	Sawla
+46922	Сигаево	RU	Sigayevo
+1784539	Сан-Рамон	UY	San Ramón
+1999854	Сутиски	UA	Sutysky
+2448820	Сан-Габриель-Чилак	MX	San Gabriel Chilac
+3469561	Салаль	TD	Salal
+4416667	Серафимовский	RU	Serafimovsky
+4406422	Самарский район	RU	Samarsky City District
+13667521	Сулак	RU	Sulak
+7414941	Сан-Мигель	PH	San Miguel
+1746019	Стеттлер	CA	Stettler
+584751	Сан-Буэнавентура	MX	San Buenaventura	Чиуауа
+4441079	Старый Крым	UA	Staryi Krym	Донецкая область
+4416242	Сенной	RU	Sennoy
+2073382	Сурхахи	RU	Surkhakhi
+3499380	Стржижков	CZ	Střížkov
+4413098	Сейбаплая	MX	Seybaplaya
+1764096	Сефидшехр	IR	Sefidshahr
+2173192	Старри	GB	Sturry
+82307	Софиевка	UA	Sofiyivka
+2651955	Сан-Диего-де-ла-Унион	MX	San Diego de la Unión
+831752	Среднее Водяное	UA	Serednie Vodiane
+2041007	Степлхарст	GB	Staplehurst
+2223279	Санта-Тересита	AR	Santa Teresita
+1648848	Соли	GB	Sawley
+2209215	Сан-Жозе-душ-Анголареш	ST	São João dos Angolares
+3076557	Стадли	GB	Studley
+525163	Сан-Хасинто	UY	San Jacinto
+2477628	Синакантан	MX	Zinacantán
+4406764	Самойловка	RU	Samoylovka
+7448829	Селстон	GB	Selston
+4440515	Старонижестеблиевская	RU	Staronizhestebliyevskaya
+2585146	Сенчури-Вилидж	US	Century Village
+1768817	Сук	IR	Suq
+3965139	Сосновка	RU	Sosnovka	Тамбовская область
+4440437	Старокорсунская	RU	Starokorsunskaya
+3951105	Савино	RU	Savino (urban locality), Savinsky District, Ivanovo Oblast
+46211	Солбери	US	Solebury Township
+11082394	Синьчжоу	CN	Xinzhou	Гуйчжоу
+1449543	Сан-Хорхе	AR	San Jorge
+13640243	Светлый	RU	Svetly	Оренбургская область
+2094826	Стшалково	PL	Strzałkowo
+2693675	Саусвотер	GB	Southwater
+378822	Сокирница	UA	Sokyrnytsia
+27768095	Сан-Фернандо	MX	San Fernando	Чьяпас
+2544458	Серес	AR	Ceres
+1770170	Сефидсегек	IR	Sefid Sang
+4427488	Сокольское	RU	Sokolskoe
+4431330	Спирово	RU	Spirovo
+20275169	Сан-Хуан-Канкук	MX	San Juan Cancuc
+1003362	Ситрусдал	ZA	Citrusdal
+3946808	Сан-Антонио-де-лас-Вуэльтас	CU	San Antonio de las Vueltas
+3657458	Сопот	RS	Sopot City Municipality
+3976094	Стрижи	RU	Strizhi
+2374864	Старь	RU	Star, Bryansk Oblast
+1204648	Сэкикава	JP	Sekikawa
+1771074	Сольтанабад	IR	Soltanabad	Хорасан-Резави
+4446392	Супсех	RU	Su-Psekh
+4418348	Сибирцево	RU	Sibirtsevo
+20244136	Сан-Хосе-эль-Верде	MX	San José el Verde
+2817339	Старотитаровская	RU	Starotitarovskaya
+2591872	Сомеркотс	GB	Somercotes
+709034	Сиюй	TW	Xiyu Township
+7636858	Сулутепе	AZ	Sulutepe
+952821	Средний	RU	Sredny
+20295355	Сарагоса	MX	Zaragoza	Коауила
+4408597	Сариасия	UZ	Sariosiyo
+4427447	Сокольники	UA	Sokilnyky
+15128846	Сотниково	RU	Sotnikovo
+4429697	Сосновское	RU	Sosnovskoye
+4407294	Сан-Мигель-Каноа	MX	San Miguel Canoa
+4405424	Сакмара	RU	Sakmara
+2181249	Синт Виллеброрд	NL	St. Willebrord
+4448599	Сява	RU	Syava
+9074087	Санта-Мария-Ахолоапан	MX	Santa María Ajoloapan
+3958515	Северное	RU	Severnoye	Новосибирская область
+2397181	Спондон	GB	Spondon
+1754098	Саргатское	RU	Sargatskoye
+4440128	Старовеличковская	RU	Starovelichkovskaya
+11072583	Сиян	CN	Siyang Town
+652511	Суонвик	GB	Swanwick
+20297692	Санта-Мария-Коронанго	MX	Santa María Coronango
+20225431	Сьюдад-Густаво-Диас-Ордас	MX	Ciudad Gustavo Díaz Ordáz
+11082018	Синьчэн	CN	Xincheng
+4408949	Сасыколи	RU	Sasykoli
+3968353	Старая Вичуга	RU	Staraya Vichuga
+2370099	Суворовская	RU	Suvorovskaya
+3396741	Скуэн	GB	Skewen
+1025080	Сустерберг	NL	Soesterberg
+11081891	Синьпо	CN	Xinpo Town
+7640600	Саннингхилл	GB	Sunninghill
+7426953	Сатьяведу	IN	Satyavedu
+4440203	Стародеревянковская	RU	Staroderevyankovskaya
+2466621	Санто-Томас-де-лос-Платанос	MX	Santo Tomás de los Plátanos
+3968751	Ставрово	RU	Stavrovo
+2387813	Ставчены	MD	Stăuceni
+4512135	Слобода	UA	Sloboda
+4425349	Смышляевка	RU	Smyshlyayevka
+3955013	Семибратово	RU	Semibratovo
+3896835	Самарское	RU	Samarskoye, Rostov Oblast
+7623516	Стреттон	GB	Stretton
+3976501	Субиако	AU	Subiaco
+17104877	Сакапоастла	MX	Zacapoaxtla
+2607258	Судеджан	IR	Sudjan
+539151	Сьюдад-Инсурхентес	MX	Ciudad Insurgentes
+2228986	Скарборо	AU	Scarborough
+15850658	Семейный лагерь Терезиенштадт	PL	Theresienstadt family camp
+3965581	Саус-Перт	AU	South Perth
+4439526	Станционно-Ояшинский	RU	Stantsionno-Oyashinsky
+710042	Синьпи	TW	Sinpi Township
+4428233	Соломбальский округ	RU	Solombalsky Territorial Okrug
+10866312	Саньцзян	CN	Sanjiang
+137660346	Сьюдад-Сандино	NI	Ciudad Sandino
+20248726	Сан-Себастьян-дель-Сур	MX	San Sebastián del Sur
+19681477	Среднебелая	RU	Srednebelaya
+2364502	Сосново	RU	Sosnovo
+97663654	Сириус	RU	Sirius
+4442122	Степное Озеро	RU	Stepnoye Ozero
+2544004	Семетей	KG	Semetey
+2602865	Санто-Доминго-де-ла-Кальсада	ES	Comarca de Santo Domingo de la Calzada
+4440052	Староалейское	RU	Staroaleyskoye
+4668620	Сарыханлы	AZ	Sarıxanlı
+4440406	Староказачье	UA	Starokozache
+2190456	Стол	AU	Stawell
+4444121	Строитель	RU	Stroitel	Тамбовская область
+2391280	Сянда	CN	Shamda
+2511164	Селты	RU	Selty
+2080813	Сеправ	PL	Siepraw
+3480691	Сеттекамини	IT	Settecamini
+4428585	Солянка	RU	Solyanka
+4440457	Старокучергановка	RU	Starokucherganovka
+4426504	Советское	RU	Sovetskoye, Altai Krai
+7419450	Санта-Крус-де-Росалес	MX	Santa Cruz de Rosales
+4429651	Сосновоборск	RU	Sosnovoborsk	Пензенская область
+4425031	Смолино	RU	Smolino
+4440508	Старомышастовская	RU	Staromyshastovskaya
+30508	Смирново	KZ	Smirnovo
+3462423	Сент-Оноре	CA	Saint-Honoré
+713793	Саньвань	TW	Sanwan Township
+7532533	Сивана	IN	Siwana
+3642609	Сарон	ZA	Saron
+11041865	Сукуа	EC	Sucúa
+3176913	Стржешовице	CZ	Střešovice
+20247219	Сабанкуй	MX	Sabancuy
+2564102	Сопиште	MK	Sopište
+4417053	Сергиевск	RU	Sergijewsk
+14280788	Сиса	CN	Xisa Town
+5872191	Сомониён	TJ	Somoniyon	Хатлонская область
+4418120	Сеченово	RU	Sechenovo
+4407877	Санта-Фе-де-ла-Лагуна	MX	Santa Fe de la Laguna
+3893536	Сан-Хосе-Чьяпа	MX	San José Chiapa
+3276744	Советская	RU	Sovetskaya, Krasnodar Krai	Краснодарский край
+2677272	Стрышава	PL	Stryszawa
+1015239	Сан-Косме	AR	San Cosme
+355580	С'Ареналь	ES	S'Arenal
+3934863	Старое Шайгово	RU	Staroye Shaygovo
+3489292	Соледад	VE	Ciudad Orinoco
+25425537	Сокольтенанго	MX	Socoltenango
+4720052	Сабирабад	AZ	Sabirabad	Джалилабадский район
+4407944	Сантьяго-Куаутлальпан	MX	Santiago Cuautlalpan
+4439606	Старая	RU	Staraya
+4845420	Сарманово	RU	Sarman
+7646816	Суррей-Хиллз	AU	Surrey Hills
+4423175	Сланцевское городское поселение	RU	Slantsevskoye urban settlement
+20232951	Сарагоса	MX	Zaragoza	Пуэбла
+4409985	Сварычев	UA	Svarychiv
+7617942	Стокбридж	GB	Stockbridge
+386806	Стейпенхил	GB	Stapenhill
+7593405	Сент-Айвс	AU	St Ives
+6399952	Сугдиён	TJ	Khamid Aliev
+5817708	Санта-Мария-Халапа-дель-Маркес	MX	Santa María Jalapa del Marqués
+4447095	Сухобезводное	RU	Sukhobezvodnoye
+9338662	Смитс-Вуд	GB	Smith's Wood
+4405501	Саксаульский	KZ	Sekseuildi
+4445077	Субханкулово	RU	Subkhankulovo
+3398386	Сауфборн	GB	Southbourne
+3917859	Сеница	BY	Sienica
+61241569	Сан-Игнасио-Серро-Гордо	MX	San Ignacio Cerro Gordo
+7593879	Сент-Джулиенс	GB	St Julians
+4440753	Староюрьево	RU	Staroyuryevo
+11081768	Синьхэ	CN	Xinhe
+5120039	Силибибл	GB	Cilybebyll
+4412457	Северо-Задонск	RU	Severo-Zadonsk
+7618427	Сток	GB	Stoke
+20143598	Сан-Хуан-Косала	MX	San Juan Cosalá
+7414308	Сан-Игнасио-Рио-Муэрто	MX	San Ignacio Río Muerto
+7560731	Сонада	IN	Sonada
+23992324	Сант-Феліу-де-Гишольс	ES	Sant Feliu de Guíxols
+2506794	Стомпвейк	NL	Stompwijk
+20136967	Сан-Диего-де-Алехандрия	MX	San Diego de Alejandría
+20289604	Сан-Габриель	MX	San Gabriel
+4415981	Семёновский	RU	Semyonovsky Municipal Okrug
+4408427	Саратовская	RU	Saratovskaya
+5005835	Свейтлинг	GB	Swaythling
+4412337	Северный округ	RU	Severny Territorial Okrug
+7418646	Санкарагуптам	IN	Sankaraguptham
+713724	Сиху	TW	Xihu Township	уезд Мяоли
+12454170	Сиривелла	IN	Sirivella
+3471565	Сан-Матео	VE	San Mateo	Ансоатеги
+4414413	Сельское поселение Любучанское	RU	Lyubuchanskoye rural settlement
+510556	Сан-Рафаэль	MX	San Rafael
+3344209	Сандия	PE	Sandia
+3962555	Скоропусковский	RU	Skoropuskovsky
+4446440	Сураханы	AZ	Surakhany
+20217922	Сан-Хуанито-де-Эскобедо	MX	San Juanito de Escobedo
+6126568	Сее	MX	Seyé
+4407379	Сан-Хуанито	MX	San Juanito
+3963091	Снегири	RU	Snegiri
+7522226	Синдхнур	IN	Sindhnur
+3504675	Санта-Клара-дель-Мар	AR	Santa Clara del Mar
+4410531	Светогорское городское поселение	RU	Svetogorskoye urban settlement
+4427849	Солнечный		Solnechny
+19836848	Сельское поселение Экажево	RU	Ekazhevo rural settlement
+4408138	Сапроново	RU	Sapronovo
+1009690	Стабек	NO	Stabekk
+1007275	Сан-Хуан-де-Паяра	VE	San Juan de Payara
+12831054	Садовое	KG	Sadovoye
+27768065	Сальто-де-Агуа	MX	Salto de Agua
+23759434	Сеитовка	RU	Seitovka
+6272440	Сент-Леонардс	AU	St Leonards
+2378275	Стренсол	GB	Strensall
+2598093	Сянцзяба	CN	Xiangjiaba Town
+4407970	Санчес-Магальянес	MX	Sanchez Magallanes
+7415085	Сан-Патрисио	MX	San Patricio
+16155952	Старобачаты	RU	Starobachaty
+7413471	Сан-Бернардо-дель-Тую	AR	San Bernardo del Tuyú
+4447926	Сылва	RU	Sylva
+4429626	Сосновка	RU	Sosnovka, Cheboksary, Chuvash Republic	Чувашия
+1862563	Силвердейл	GB	Silverdale
+4437994	Спокойная	RU	Spokoynaya
+16694721	Сармаково	RU	Sarmakovo
+2176855	Санта-Роса-де-Кальчинес	AR	Santa Rosa de Calchines
+4427604	Солдато-Александровское	RU	Soldato-Aleksandrovskoye
+14620485	Сычёвка	RU	Sychëvka	Алтайский край
+3973796	Столбовая	RU	Stolbovaya
+4416251	Сенной округ	RU	Sennoy Municipal Okrug
+12702282	Сагиз	KZ	Sagiz
+978419	Серано	MX	San Juan Cerano
+7427803	Савалаги	IN	Savalagi
+4408307	Сарала	RU	Sarala
+7414503	Сан-Хосе-де-Грасия	MX	San José de Gracia	Халиско
+20658540	Сельское поселение «Гурульбинское»	RU	Rural settlement Gurulbinskoye
+4418177	Сиахмансур	IR	Siah Mansur
+20234736	Санта-Мария-дель-Оро	MX	Santa María del Oro
+12561317	Саудакент	KZ	Saudakent
+19721737	Сельское поселение Троицкое	RU	Troitskoye rural settlement
+2455526	Сипотень	MD	Sipoteni
+2195282	Соверби	GB	Sowerby
+4440935	Старые Куты	UA	Kuty Stare
+4439493	Становое	RU	Stanovoye
+11083296	Синьюань	CN	Xinyuan Town
+4439796	Старая Станица	RU	Staraya Stanitsa	Краснодарский край
+13664422	Сарымолдаева	KZ	Sarymoldayev
+4442111	Степное	RU	Stepnoe	Ставропольский край
+4424933	Смоленская	RU	Smolenskaya
+2282220	Синт-Панкрас	NL	Sint Pancras
+7414154	Сан-Франсиско-де-Асис	MX	San Francisco de Asís
+2449332	Сан-Мигель-Панистлауака	MX	San Miguel Panixtlahuaca
+7593036	Сент-Эноде	GB	St Enoder
+16658177	Старый Черек	RU	Stary Cherek
+18409854	сельское поселение Урвань	RU	Urvan	Кабардино-Балкария
+4438687	Средняя Елюзань	RU	Srednyaya Elyuzan
+4410379	Светлогорск	RU	Svetlogorsk	Красноярский край
+7564040	Сотута	MX	Sotuta
+7440290	Сиком	GB	Seacombe
+49850547	Сьюдад-Камарго	MX	Ciudad Camargo
+4601403	Стэнмор	AU	Stanmore
+21193857	Село Бабаюрт	RU	Selo Babayurt
+20210562	Санта-Тереза	MX	Santa Teresa
+3656788	Сайда-Губа	RU	Sayda-Guba
+2523879	Салым	RU	Salym
+13575036	Султан-Янги-Юрт	RU	Sultan-Yangi-Yurt
+12074730	Софадес	GR	Sofades
+4443101	Сторожевая	RU	Storozhevaya
+51006	Сиверское городское поселение	RU	Siverskoye urban settlement
+19836850	Сельское поселение Плиево	RU	Pliyevo rural settlement
+4439799	Старая Станица	RU	Staraya Stanitsa	Ростовская область
+12295369	Стилис	GR	Stylida
+4418134	Сеща	RU	Sescha
+4415941	Семёновка	RU	Semyonovka
+16696596	Сельское поселение Стремиловское	RU	Stremilovskoye rural settlement
+7530597	Сирпур	IN	Sirpur
+21193945	Сельсовет Ботлихский	RU	Botlikhsky selsoviet
+7401398	Сент-Джеймс	TT	Saint James
+4442825	Столбище	RU	Stalbişçı
+7597101	Стейрфут	GB	Stairfoot
+7053663	Северная Аделаида	AU	North Adelaide
+4429869	Сотниковское	RU	Sotnikovskoye
+2566728	Сандифорд	IE	Sandyford
+19836851	Сельское поселение Кантышево	RU	Kantyshevo rural settlement
+20294708	Сан-Педро-Ицикан	MX	San Pedro Itzicán
+4414130	Сельское поселение Ашитковское	RU	Asitkovskoe rural settlement
+4426319	Советская	RU	Sovetskaya	Ставропольский край
+12561247	Састобе	KZ	Sastobe
+19837721	Сельсовет Касумкентский	RU	Kasumkentsky selsoviet
+4406438	Самарское	KZ	Samar
+4438573	Средние Ачалуки	RU	Sredniye Achaluki
+21748359	Сангчарак	AF	Sang-e Chārak
+31540229	Себако	NI	Sébaco
+20128105	Спротброу	GB	Sprotbrough
+6715055	Сукпак	RU	Sukpak
+4448121	Сырский Рудник	RU	Syrskiy Rudnik
+14485455	Сясьстройское городское поселение	RU	Syasstroy rural settlement
+1374922	Седельниково	RU	Sedelnikovo
+4439296	Стальское	RU	Stalskoye
+13664397	Село Андас батыра	KZ	Andas batyr
+31923752	Сан-Лоренсо-де-Эль-Эскориаль	ES	San Lorenzo de El Escorial
+16696570	Сельское поселение Нартан	RU	Nartan rural settlement
+7445161	Седдон	AU	Seddon
+4426658	Совхозный	RU	Sovkhozny, Leninskiy District
+4426524	Советское городское поселение	RU	Sovetskoye urban settlement
+6728320	Сосновское сельское поселение	RU	Sosnovskoye Rural Settlement
+22030524	Сэнди-Окс	US	Sandy Oaks
+7535882	Скирбек	GB	Skirbeck
+4440465	Старолеушковская	RU	Staroleushkovskaya
+16628244	Сан-Андрес-Истлан	MX	San Andrés Ixtlán
+4416666	Серафимовское	RU	Serafimovskoye
+7525352	Сион-Фарм	US	Sion Farm
+4427792	Солнечное	RU	Solnechnoye
+509836	Сындоминик	RO	Sândominic
+21196063	Саянтуйское сельское поселение	RU	Rural settlement Sayantuyskoye
+13655705	Село Кенена Азербаева	KZ	Kenen Azirbaev
+142338420	Сан-Худас	NI	San Judas
+24728109	Солоновка	RU	Solonovka, Smolensky District, Altai Krai
+4413557	Селенгинское городское поселение	RU	Urban settlement Selenginskoye
+4410172	Свердловское городское поселение	RU	Sverdlovskoye urban settlement
+3024248	Самусь	RU	Samus
+7569250	Сауфкоут	GB	Southcote
+20626876	Сунтарский наслег	RU	Suntarsky Nasleg
+4412602	Североморск-3	RU	Severomorsk-3
+19836780	Сельсовет Губденский	RU	Gubdensky selsoviet
+19836299	Сельское поселение Шалушка	RU	Shalushka rural settlement
+7543622	Смолбридж	GB	Smallbridge
+19836853	Сельское поселение Барсуки	RU	Barsuki rural settlement
+21053651	Сан-Карлос	NI	San Carlos
+19836849	Сельское поселение Сурхахи	RU	Surkhakhi rural settlement
+4145114	Сельское поселение Городецкое	RU	Gorodetsky
+4426530	Советское сельское поселение	RU	Sovetskaya
+21053615	Сиуна	NI	Siuna
+23992442	Сан-Пере-де-Рибес	ES	Sant Pere de Ribes
+61243622	Сан-Франсиско-де-ла-Соледад	MX	San Francisco de la Soledad
+16696590	Сельское поселение Синьковское	RU	Rural settlement of Sinkovskoye
+4427340	Соколово-Кундрюченский	RU	Sokolovo-Kundryuchenskiy
+19836867	сельское поселение Сагопши	RU	Sagopshi rural settlement
+4439802	Старая Сунжа	RU	Staraya Sunzha
+11084218	Синьжун	CN	Xinrong
+4417608	Сержень-Юрт	RU	Serzhen'-Yurt
+16696536	Сельское поселение Баранцевское	RU	Barantsevskoye rural settlement
+50030167	Сан-Антонио-Тлаякапан	MX	San Antonio Tlayacapan
+15278937	Спотленд	GB	Spotland
+7084619	Старый Ниго	GH	Old Ningo
+20658538	Сельское поселение «Сотниковское»	RU	Rural settlement Sotnikovskoye
+4414225	Сельское поселение Гжельское	RU	Gzelskoe
+4414523	Сельское поселение Пешковское	RU	Peshkovskoe
+19837117	Сельское поселение Заюково	RU	Zayukovo rural settlement
+19837121	Сельское поселение Исламей	RU	Islamey rural settlement
+4414854	Сельсовет «Коркмаскалинский»	RU	Korkmaskalinsky selsoviet
+20177741	Сокур	RU	Sokur
+21194765	Село Леваши	RU	Selo Levashi
+31513084	Санто-Томас	NI	Santo Tomás
+21194017	Сельсовет Верхнеказанищенский	RU	Verkhnekazanishchensky selsoviet
+19837219	Сельское поселение Чегем-Второй	RU	Chegem-Vtoroy rural settlement
+28498361	Сергокалинский сельсовет	RU	Sergokalinsky selsoviet
+4443128	Сторожевское сельское поселение	RU	Storozhevskoye rural settlement
+3497265	Стара-Болеслав	CZ	Stará Boleslav
+4355376	Селезнёвское сельское поселение	RU	Seleznyovskoye rural settlement
+10866839	Саньцзяочэн	CN	Karsursum
+4414660	Сельское поселение Тарасовское	RU	Tarasovskoye rural settlement
+31526959	Сомотильо	NI	Somotillo
+6118011	Самахиль	MX	Samahil
+21193804	Сельсовет Андийский	RU	Andiysky selsoviet
+14621112	Стромынь	RU	Stromyn
+13667522	Султан	RU	Village Sultan
+4413648	Селецкое сельское поселение	RU	Seletskoye rural settlement
+13648847	Светлый	RU	Svetly, Bodaybinsky District	Иркутская область
+21194769	Село Ленинаул	RU	Selo Leninaul
+4414277	Сельское поселение Жаворонковское	RU	Zhavoronkovskoye rural settlement
+21196313	Сельсовет Хаджалмахинский	RU	Khadzhalmakhinsky selsoviet
+4443662	Стрелка	RU	Strelka
+16696584	Сельское поселение Сафоновское	RU	Safonovskoe settlement
+19836847	Сельское поселение Яндаре	RU	Yandare rural settlement
+21194826	Сельсовет Маджалисский	RU	Madzhalissky selsoviet
+19836779	Сельсовет Кака-Шуринский	RU	Kaka-Shurinsky selsoviet
+21194284	Село Дылым	RU	Selo Dylym
+51011	Сусанинское сельское поселение	RU	Susaninskoye rural settlement
+4414887	Сельсовет «Стальский»	RU	Stalsky selsoviet
+20658816	Сельское поселение «Бичурское»	RU	Rural settlement Bichurskoye
+24728087	Сетовка	RU	Setovka
+4441108	Старый Надым	RU	Staryy Nadym
+4425006	Смоленщина	RU	Smolenschina
+14048011	Сайлайтан	CN	Sêraitang
+20658901	Сельское поселение «Хоринское»	RU	Rural settlement Khorinskoye
+16696604	Сельское поселение Шеметовское	RU	Shemëtovo
+4440478	Старомарьевка	RU	Staromaryevka
+21195638	Село Первомайское	RU	Selo Pervomayskoye
+4446976	Сухая Буйвола	RU	Sukhaya Buyvola
+4414262	Сельское поселение Дороховское	RU	Rural Settlement Dorohovskoe
+4420188	Синегорский	RU	Sinegorsky
+19837272	Сельское поселение Сармаково	RU	Sarmakovo rural settlement
+18007358	Сант Сальбадор	ES	San Salvador
+4414723	Сельское поселение Часцовское	RU	Selsksoye poseleniye Chasovskye
+4414121	Сельское поселение Анискинское	RU	Aniskinskoe
+4445317	Суда	RU	Suda
+131561439	Сан-Рафаэль-дель-Сур	NI	San Rafael del Sur
+4414129	Сельское поселение Атепцевское	RU	Ateptsevskoe
+18397806	Сельское поселение Аргудан	RU	Argudan rural settlement
+4414618	Сельское поселение Софьинское	RU	Sofinskoe rural settlement
+4414103	Сельское поселение Аксиньинское	RU	Aksinyinskoye rurral settelemnt
+19836875	Сельское поселение Верхние Ачалуки	RU	Verkhniye Achaluki rural settlement
+19837099	Сельское поселение Баксанёнок	RU	Baksanyonok rural settlement
+16695030	Сахарная Головка	UA	Saharnaya Golovka
+19916385	Северное	RU	Severnoye	Ставропольский край
+17506193	Солонцовский сельсовет	RU	Solontsovsky Selsovet
+7416285	Сандхван	IN	Sandhwan
+16696546	Сельское поселение Вялковское	RU	Vyalkovskoye rural settlement
+21194472	Сельсовет Карамахинский	RU	Karamakhinsky selsoviet
+18400242	Сельское поселение Кахун	RU	Kakhun rural settlement
+16696576	Сельское поселение Прималкинское	RU	Primalkinskoye rural settlement
+28590385	Сельсовет Хунзахский	RU	Khunzakhsky selsoviet
+4414717	Сельское поселение Царёвское	RU	Tsaryovskoye rural settlement
+2689815	Советский	RU	Sovetsky	Республика Коми
+19836436	Село Терекли-Мектеб	RU	Selo Terekli-Mekteb
+4404695	Садовое	RU	Sadovoye	Ставропольский край
+21193811	Сельсовет Ансалтинский	RU	Ansaltinsky selsoviet
+4414266	Сельское поселение Дубровицкое	RU	Dubrovitskoe
+4414663	Сельское поселение Ташировское	RU	Tashirovskoye rural settlement
+19679835	Сельское поселение Али-Юрт	RU	Ali-Yurt rural settlement
+18397750	Сельское поселение Анзорей	RU	Anzorey rural settlement
+4414106	Сельское поселение Алакуртти	RU	Alakurti rural settlement
+19835883	Смидовичское городское поселение	RU	Smidovichskoe urban settlement
+4414296	Сельское поселение Захаровское	RU	Zakharovskoye rural settlement
+19836852	сельское поселение Долаково	RU	Dolakovo rural settlement
+4414844	Сельсовет «Каратинский»	RU	Karatinsky selsoviet
+19836872	Сельское поселение Инарки	RU	Inarki rural settlement
+4441541	Стекляннорадицкое сельское поселение	RU	Steklyannoraditskoe Rural Settlement
+19721742	сельское поселение Галашки	RU	Galashki rural settlement
+51017	Сяськелевское сельское поселение	RU	Syaskelevskoye rural settlement
+21196264	Сельсовет Уркарахский	RU	Urkarakhsky selsoviet
+4430957	Спасское	RU	Spasskoe
+4406500	Самбек	RU	Sambek
+4414867	Сельсовет «Нечаевский»	RU	Nechayevsky selsoviet
+21195424	Село Новолакское	RU	Selo Novolakskoye
+124962150	Сан-Хуан-дель-Сур	NI	San Juan del Sur
+19837525	Сельское поселение «Петропавловское»	RU	Rural settlement Petropavlovskoye
+19837252	Сельское поселение Малка	RU	Malka rural settlement
+21196253	Село Уллуая	RU	Selo Ulluaya
+31504830	Сан-Хорхе	NI	San Jorge
+4404028	Савинское сельское поселение	RU	Savinskoe rural settlement
+19836605	Сельское поселение «Турунтаевское»	RU	Rural settlement Turuntayevskoye
+4403553	Саблинское	RU	Sablinskoye
+19837728	Сельсовет Ашага-Стальский	RU	Ashaga-Stalsky selsoviet
+21195808	Самойловское муниципальное образование	RU	Samoylovka urban settlement
+18400276	Сельское поселение Псыгансу	RU	Psygansu rural settlement
+14489391	Сельское поселение Дмитровское	RU	Dmitrovskoe Rural Settlement
+18400287	Сельское поселение Старый Черек	RU	Stary Cherek rural settlement
+18400246	сельское поселение Кёнделен	RU	Kyondelen rural settlement
+20658537	Сельское поселение Сингапай	RU	Singapai Rural Settlement
+4414190	Сельское поселение Верейское	RU	Vereiskoe
+114348122	Сан-Исидро	NI	San Isidro
+4414666	Сельское поселение Теряевское	RU	Teryaevskoe
+142091935	Сьерра Маэстра	NI	Sierra Maestra
+21196363	Сельсовет Хучнинский	RU	Khuchninsky selsoviet
+4414141	Сельское поселение Биорковское	RU	Selskoye poseleniye Biorkovskoye
+21196357	Сельсовет Хурикский	RU	Khuriksky selsoviet
+4429646	Сосново-Озерское сельское поселение	RU	Rural settlement Sosnovo-Ozyorskoye
+1883377	Сент-Питер-ве-Грейт-Каунти	GB	St Peter the Great
+18400235	Сельское поселение Карагач	RU	Karagach rural settlement
+4404800	Садовское сельское поселение	RU	Sadovskoye rural municipal division
+4414835	Сельсовет «Зубутли-Миатлинский»	RU	Zubutli-Miatlinsky selsoviet
+16017284	Сонское	RU	Sonskiy
+4444280	Струги Красные	RU	Strugi Krasnyye
+19836846	Старобачатское сельское поселение	RU	Starobachatskoye rural settlement
+19836869	Сельское поселение Новый Редант	RU	Novy Redant rural settlement
+3462385	Сен-Анри	FR	Saint-Henri
+20658783	Сельское поселение «Багдаринское»	RU	Rural settlement Bagdarinskoye
+16696606	Сельское поселение Яникой	RU	Yanikoy rural settlement
+4414870	Сельсовет «Новокаякентский»	RU	Novokayakentsky selsoviet
+4414765	Сельское поселение Якотское	RU	Yakotskoye Settlement
+4445290	Сугхатта	BD	Sughatta
+23898329	Сатинский сельсовет	RU	Satinskiy Selsoviet
+19837686	Сельское поселение «Дабатуйское»	RU	Dabatuyskoye rural settlement
+21194750	Сельское поселение «Курумкан»	RU	Rural settlement Kurumkan
+19836868	сельское поселение Пседах	RU	Psedakh rural settlement
+18400319	сельское поселение Эльбрус	RU	Elbrus rural settlement
+19837096	Сельское поселение Атажукино	RU	Atazhukino rural settlement
+4414040	Сельское поселение «Деревня Верховье»	RU	Rural settlement "Derevnya Verkhov'ye"
+17506449	Сухобузимский сельсовет	RU	Sukhobuzimsky Selsovet
+4414205	Сельское поселение Волковское	RU	Volkovskoye
+4414451	Сельское поселение Непецинское	RU	Nepecin
+19837245	Сельское поселение Каменномостское	RU	Kamennomostskoye rural settlement
+18086342	Сельское поселение Алтуд	RU	Altud rural settlement
+16694573	Сапожковское городское поселение	RU	Sapozhkovskoe settlement
+4442079	Степновский сельсовет	RU	Stepnovsky selsoviet
+19835973	Старожиловское городское поселение	RU	Starozilovo settlement
+19837700	Сельское поселение «Талецкое»	RU	Rural settlement Taletskoye
+19836871	Сельское поселение Нижние Ачалуки	RU	Nizhniye Achaluki rural settlement
+16699298	Соколовское сельское поселение	RU	Sokolovskoye rural settlement
+18400329	Сельское поселение станица Солдатская	RU	stanitsa Soldatskaya rural settlement
+21196318	Село Хамаматюрт	RU	Selo Khamamatyurt
+138756520	Санта Роса	NI	Santa Rosa
+19836873	Сельское поселение Зязиков-Юрт	RU	Zyazikov-Yurt rural settlement
+19837541	Сельское поселение «Джидинское»	RU	Rural settlement Dzhidinskoye
+19837202	Сельское поселение Лечинкай	RU	Lechinkay rural settlement
+139505449	Сиудадела Сан Мартин	NI	Ciudadela San Martín
+19837106	Сельское поселение Куба	RU	Kuba rural settlement
+19837206	Сельское поселение «Выдринское»	RU	Rural settlement Vydrinskoye
+28590642	Село Гимры	RU	Selo Gimry
+18408987	Сельское поселение Аушигер	RU	Aushiger rural settlement
+4414371	Сельское поселение Красный Профинтерн	RU	Krasny Profintern
+18400209	Сельское поселение Верхняя Балкария	RU	Verkhnyaya Balkariya rural settlement
+4414850	Сельсовет «Кизлярский»	RU	Kizlyarsky selsoviet
+19837067	Сельское поселение Дейское	RU	Deyskoye rural settlement
+4414095	Сельское поселение «село Калининаул»	RU	Selo Kalininaul

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>KOMA | ניהול</title><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#0C0C0B"><meta name="referrer" content="strict-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://drnistmypvaeghqzpbyy.supabase.co; style-src 'self' 'unsafe-inline'; img-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="/koma/symbol.svg" type="image/svg+xml"><link rel="stylesheet" href="admin.css?v=312daeaed6dea116ba263c50">
+<script type="application/json" id="t">{}</script><script src="admin.js?v=312daeaed6dea116ba263c50" defer></script></head>
+<body>
+<form id="login" class="login" hidden>
+  <img src="/koma/logo.svg" alt="KOMA" width="160" height="60">
+  <h1>כניסה לניהול</h1>
+  <label>אימייל<input name="email" type="email" autocomplete="username" dir="ltr" required></label>
+  <label>סיסמה<input name="password" type="password" autocomplete="current-password" dir="ltr" required></label>
+  <p class="err" role="alert"></p>
+  <button class="btn">להיכנס</button>
+</form>
+
+<div id="app" hidden>
+  <header class="bar"><img src="/koma/logo.svg" alt="KOMA" width="96" height="36"><span class="pill" data-state></span>
+    <nav aria-label="ניהול" data-tabs><button type="button" data-tab="site">זמינות</button><button type="button" data-tab="stats">נתונים</button><button type="button" data-tab="people">נרשמים</button><button type="button" data-tab="add">הוספה</button><button type="button" data-tab="mail">מיילים</button></nav>
+    <button type="button" class="link" data-out>יציאה</button></header>
+  <main>
+    <section data-panel="site"><h1 data-big></h1>
+      <div class="cards">
+        <div class="card"><h2>עכשיו</h2><p data-now></p><button type="button" class="btn" data-switch></button></div>
+        <form class="card" data-plan><h2>פתיחה אוטומטית</h2><p data-planned></p><label>תאריך ושעה, לפי השעון במחשב הזה<input type="datetime-local" name="at" required></label>
+          <div class="row"><button class="btn sm">לשמור תאריך</button><button type="button" class="btn sm line" data-unplan>לבטל תאריך</button></div><p class="err" role="alert"></p></form>
+        <div class="card wide"><h2>לצפות באתר האמיתי</h2><p>הקישור עובד רק בדפדפן הזה, וכל עוד אתם מחוברים. הוא מתחלף בכל כניסה לדף הניהול.</p>
+          <code dir="ltr" data-link></code><div class="row"><a class="btn sm" target="_blank" data-open="">דף הבית</a><a class="btn sm line" target="_blank" data-open="waitlist">רשימת ההמתנה</a><button type="button" class="btn sm line" data-copy>להעתיק קישור</button></div>
+          <p class="dim">הרשמה מתוך תצוגה מקדימה נשמרת כניסיון ולא נספרת.</p></div>
+      </div></section>
+
+    <section data-panel="stats" hidden><h1>נתונים</h1><div class="tiles" data-tiles></div>
+      <div class="cards"><div class="card wide"><h2>הרשמות ב-30 הימים האחרונים</h2><div class="days" data-days></div><details><summary>להציג כטבלה</summary><div class="scroll" tabindex="0" role="region" aria-label="טבלה"><table data-daytable></table></div></details></div>
+        <div class="card"><h2>ערים</h2><div class="bars" data-bars="by_city"></div></div><div class="card"><h2>מכשירים</h2><div class="bars" data-bars="by_platform"></div><h2 class="next">שפות</h2><div class="bars" data-bars="by_lang"></div></div></div></section>
+
+    <section data-panel="people" hidden><h1>נרשמים</h1>
+      <form class="filters" data-filters><label class="grow">חיפוש<input name="q" type="search" placeholder="שם, מייל, טלפון או עיר"></label><label>עיר<select name="city"></select></label>
+        <label>מכשיר<select name="platform"><option value="">הכול</option><option value="ios">אייפון</option><option value="android">אנדרואיד</option><option value="none">לא צוין</option></select></label>
+        <label>שפה<select name="lang"><option value="">הכול</option><option value="he">עברית</option><option value="en">אנגלית</option><option value="ar">ערבית</option><option value="ru">רוסית</option></select></label>
+        <label>מקור<select name="source"><option value="">הכול</option><option value="site">האתר</option><option value="admin">הוספה ידנית</option><option value="test">ניסיון</option></select></label></form>
+      <div class="row tools"><b data-count aria-live="polite"></b><button type="button" class="btn sm line" data-csv>להוריד CSV</button><button type="button" class="btn sm line" data-del disabled>למחוק מסומנים</button></div>
+      <div class="scroll" tabindex="0" role="region" aria-label="טבלה"><table data-people></table></div>
+      <div class="row"><button type="button" class="btn sm line" data-prev>הקודמים</button><button type="button" class="btn sm line" data-next>הבאים</button></div></section>
+
+    <section data-panel="add" hidden><h1>הוספת נרשמים</h1>
+      <form class="card wide" data-add><p>שורה לכל אדם. אפשר להדביק ישר מאקסל או מ-Google Sheets.</p>
+        <p class="dim">הסדר: שם פרטי, שם משפחה, מייל, טלפון, עיר, מכשיר. שלושת הראשונים חובה.</p>
+        <label>אנשים<textarea name="lines" rows="8" placeholder="דנה, לוי, dana@example.com, 0501234567, חיפה, אייפון" required></textarea></label>
+        <label>השפה שבה נכתוב להם<select name="lang"><option value="he">עברית</option><option value="en">אנגלית</option><option value="ar">ערבית</option><option value="ru">רוסית</option></select></label>
+        <label class="ok"><input type="checkbox" name="consent" required><span>כל האנשים ברשימה הסכימו לקבל עדכונים מ-KOMA.</span></label>
+        <p class="err" role="alert"></p><button class="btn">להוסיף</button><div class="scroll" tabindex="0" role="region" aria-label="טבלה"><table data-added></table></div></form></section>
+
+    <section data-panel="mail" hidden><h1>מיילים</h1><p class="note">עוד לא חיברנו כלי שליחה. אפשר להכין כאן טיוטות, ושום דבר לא נשלח.</p>
+      <div class="cards"><form class="card wide" data-draft><label>נושא<input name="subject" maxlength="200" required></label><label>תוכן<textarea name="body" rows="9" maxlength="20000" required></textarea></label><p class="dim">{first_name} יוחלף בשם הפרטי. קישור להסרה יתווסף לבד בסוף.</p>
+          <div class="filters"><label>עיר<select name="city"></select></label><label>מכשיר<select name="platform"><option value="">הכול</option><option value="ios">אייפון</option><option value="android">אנדרואיד</option></select></label><label>שפה<select name="lang"><option value="">הכול</option><option value="he">עברית</option><option value="en">אנגלית</option><option value="ar">ערבית</option><option value="ru">רוסית</option></select></label></div>
+          <p data-reach aria-live="polite"></p><div class="row"><button class="btn sm">לשמור טיוטה</button><button type="button" class="btn sm line" data-newdraft>טיוטה חדשה</button><button type="button" class="btn sm line" disabled>לשלוח</button></div></form>
+        <div class="card wide"><h2>טיוטות</h2><ul class="drafts" data-drafts></ul></div></div></section>
+  </main>
+</div>
+<dialog><p></p><div class="row"><button type="button" class="btn sm" value="yes"></button><button type="button" class="btn sm line" value="no">לא עכשיו</button></div></dialog>
+<div class="toast" role="status" hidden></div>
+</body></html>

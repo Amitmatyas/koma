@@ -1,0 +1,229 @@
+3808	Яунде	CM	Yaoundé
+35484	Медина	SA	Medina		ятриб
+35484	Медина	SA	Medina		ясриб
+37995	Янгон	MM	Yangon
+3768	Ямусукро	CI	Yamoussoukro
+3768	Ямусукро	CI	Yamoussoukro		ямусукуро
+6610	Якутск	RU	Yakutsk
+6610	Якутск	RU	Yakutsk		якт
+6610	Якутск	RU	Yakutsk		якуцкъ
+2423	Ярославль	RU	Yaroslavl
+2423	Ярославль	RU	Yaroslavl		ярик
+46852	Яссы	RO	Iași
+180294	Яффа		Jaffa
+182394	Йезд	IR	Yazd		язд
+128499	Ялта		Yalta
+210493	Яньтай	CN	Yantai
+57906	Янчжоу	CN	Yangzhou
+167677	Явне		Yavne
+743218	Ионава	LT	Jonava		яново
+205942	Ялова	TR	Yalova
+183199	Янина	GR	Ioannina
+183199	Янина	GR	Ioannina		янине
+57866	Яньчэн	CN	Yancheng
+205526	Ямагата	JP	Yamagata	Ямагата
+207876	Ямагути	JP	Yamaguchi
+59209	Янцзян	CN	Yangjiang
+158006	Явожно	PL	Jaworzno
+515388	Яньань	CN	Yan'an
+2282208	Ятта		Yatta
+383129	Ясудж	IR	Yasuj
+107106	Ястшембе-Здруй	PL	Jastrzębie-Zdrój
+216820	Янгстаун	US	Youngstown
+186569	Ямбол	BG	Yambol
+427557	Яань	CN	Ya'an
+490872	Яо	JP	Yao
+499203	Якима	US	Yakima
+72907	Янцюань	CN	Yangquan
+386697	Ямато	JP	Yamato	Канагава
+147607	Яблонец-над-Нисоу	CZ	Jablonec nad Nisou
+466027	Янбу	SA	Yanbu
+208293	Ярвенпяа	FI	Järvenpää
+328651	Ятиё	JP	Yachiyo	Тиба
+734479	Яцусиро	JP	Yatsushiro
+390358	Ягодина	RS	Jagodina
+696783	Яидзу	JP	Yaizu
+42124	Янджу	KR	Yangju
+661533	Янпу	CN	Yangpu District
+260923	Явата	JP	Yawata
+1023923	Янчунь	CN	Yangchun
+118213	Яматокорияма	JP	Yamatokōriyama
+42123	Янсан	KR	Yangsan
+638296	Ятимата	JP	Yachimata
+199004	Ярцево	RU	Yartsevo
+280709	Яватмал	IN	Yavatmal
+721928	Ярослав	PL	Jarosław
+731805	Явор	PL	Jawor
+2468131	Яфия		Yafa an-Naseriyye
+2640151	Ярка		Yarka
+848983	Ясло	PL	Jasło
+150346	Ялуторовск	RU	Yalutorovsk
+869032	Ясио	JP	Yashio
+198973	Янаул	RU	Yanaul
+1676894	Явнеэль		Yavne'el
+840610	Яманаси	JP	Yamanashi
+997392	Яворов	UA	Yavoriv
+1020077	Ясиноватая		Yasynuvata
+585630	Янагава	JP	Yanagawa
+986355	Ямбио	SS	Yambio
+983832	Язу-Сити	US	Yazoo City
+258429	Яйце	BA	Jajce
+850492	Яме	JP	Yame
+332825	Ятоми	JP	Yatomi
+819678	Янаи	JP	Yanai
+989288	Янктон	US	Yankton
+861214	Ямага	JP	Yamaga
+281371	Ясберень	HU	Jászberény
+198977	Яранск	RU	Yaransk
+838669	Яматотакада	JP	Yamatotakada
+52840	Яроцин	PL	Jarocin
+586687	Ягур		Yagur
+851114	Ясуги	JP	Yasugi
+997434	Яготин	UA	Yahotyn
+2890238	Янух-Джат		Yanuh-Jat
+695926	Яита	JP	Yaita
+105554	Яхрома	RU	Yakhroma
+611642	Ясу	JP	Yasu
+929022	Яница	GR	Giannitsa
+199016	Ясногорск	RU	Yasnogorsk	Московская область
+990743	Якуиба	BO	Yacuiba
+146524	Яремче	UA	Yaremche
+198859	Ядрин	RU	Yadrin
+2888655	Яд-Биньямин		Yad Binyamin
+199022	Ясный	RU	Yasny	Оренбургская область
+6897577	Ясид		Yasid
+200603	Яватахама	JP	Yawatahama
+773311	Ямагата	JP	Yamagata	Гифу
+198990	Яровое	RU	Yarovoye
+869014	Ябу	JP	Yabu
+492297	Ямполь	UA	Yampil
+991472	Ялвач	TR	Yalvaç
+1018215	Яфран	LY	Yafran
+384774	Янгиюль	UZ	Yangiyo‘l
+2360561	Ясенево	RU	Yasenevo District
+999961	Яромерж	CZ	Jaroměř
+1207083	Яла	TH	Yala
+2734153	Янгсвилл	US	Youngsville
+1076993	Ямасина	JP	Yamashina-ku
+2781893	Яунтвилл	US	Yountville
+172251	Ябруд	SY	Yabrud
+396491	Ястребарско	HR	Jastrebarsko
+211505	Янмэй	TW	Yangmei District
+991840	Янув-Любельский	PL	Janów Lubelski
+549427	Яношхальма	HU	Jánoshalma
+1019651	Яннава	TH	Yan Nawa
+899551	Янка	RO	Ianca
+177880	Ятаган	TR	Yatağan district
+1676876	Яблоновский	RU	Yablonovsky
+1044377	Яхата Ниши	JP	Yahatanishi-ku
+597086	Яловены	MD	Ialoveni
+940973	Яко	BF	Yako
+213086	Яро	PH	Jaro
+2367611	Ярославский район	RU	Yaroslavsky District
+497154	Ястарня	PL	Jastarnia
+240026	Ясапати	HU	Jászapáti
+1003948	Яйладагы	TR	Yayladağı
+149108	Яблунков	CZ	Jablunkov
+1023493	Яритагуа	VE	Yaritagua
+1658420	Янгиер	UZ	Yangiyer
+3375469	Яван	TJ	Yovon
+1027149	Явузели	TR	Yavuzeli
+2061386	Яра	CU	Yara
+1807929	Ямунанагар	IN	Yamunanagar
+76785	Янтарный	RU	Yantarny
+1026057	Ярдымлы	AZ	Yardımlı
+994232	Ябланица	BA	Jablanica
+199970	Ястрове	PL	Jastrowie
+487681	Якутат	US	Yakutat
+1203394	Ятиё	JP	Yachiyo	Ибараки
+11168150	Яньцзяо	CN	Yanjiao
+1354242	Якумо	JP	Yakumo
+1204468	Яманоути	JP	Yamanouchi
+1017730	Ясотхон	TH	Yasothon
+2704875	Якиманка	RU	Yakimanka District
+1205709	Яхаба	JP	Yahaba
+748037	Яниково	PL	Janikowo
+1206647	Яэсе	JP	Yaese
+1005607	Янг	UY	Young
+1023790	Ямада	JP	Yamada
+911550	Яношшоморя	HU	Jánossomorja
+1506556	Япакани	BO	Villa Yapacaní
+1205046	Ябуки	JP	Yabuki
+1027147	Языхан	TR	Yazıhan district
+2638696	Ягуарон	PY	Yaguarón
+1093421	Ясиня	UA	Yasinya
+1156136	Ядзу	JP	Yazu
+1346952	Яоцу	JP	Yaotsu
+1350724	Якусима	JP	Yakushima
+1347748	Яманобе	JP	Yamanobe
+857895	Яхатахигаши	JP	Yahatahigashi-ku
+1205163	Ямамото	JP	Yamamoto
+990188	Явожина-Слёнска	PL	Jaworzyna Śląska
+1155340	Якаге	JP	Yakage
+370478	Ямакита	JP	Yamakita
+568905	Ярим	YE	Yarim
+2639854	Янгиабад	UZ	Yangiabad
+1184757	Ямато	JP	Yamato	Кумамото
+430857	Яшкино	RU	Yashkino
+2391335	Ярмолинцы	UA	Yarmolyntsi
+1370248	Якобсберг	SE	Jakobsberg
+3608608	Яйпан	UZ	Yaypan
+713075	Яньчэн	TW	Yancheng District
+6169765	Янгирабат	UZ	Yangirabad
+4536706	Яккабаг	UZ	Yakkabog
+2744414	Яня	BA	Janja
+1348998	Ямагата	JP	Yamagata	Нагано
+643760	Яксли	GB	Yaxley
+4538062	Янино-1	RU	Yanino-1
+1400436	Ярега	RU	Yarega
+707836	Яньчао	TW	Yanchao District
+3571352	Якассе-Аттобру	CI	Yakassé-Attobrou
+708224	Яньшуй	TW	Yanshuei District
+1205018	Ямацури	JP	Yamatsuri
+2606964	Яр-Сале	RU	Yar-Sale
+2462654	Ярм	GB	Yarm
+27767602	Яхалон	MX	Yajalón
+1380121	Ясс	AU	Yass
+1678795	Яя	RU	Yaya
+2499687	Яттон	GB	Yatton
+944249	Ярмут-Порт	US	Yarmouth Port
+2407909	Ямчи	IR	Yamchi
+798259	Янги-Нишан	UZ	Yangi-Nishon
+3077771	Яблонна	PL	Jabłonna
+1349667	Яхико	JP	Yahiko
+921209	Яблонка	PL	Jabłonka
+770345	Явас	RU	Yavas
+1951471	Явоже	PL	Jaworze
+927875	Яшкуль	RU	Yashkul
+2047335	Якшур-Бодья	RU	Yakshur-Bodya
+3305212	Янг	AU	Young
+3148621	Яворницкое	UA	Yavornytske
+1056036	Языково	RU	Yazykovo
+1204394	Яманакако	JP	Yamanakako
+1683420	Яр	RU	Yar, Yarsky Selsoviet, Yarsky District, Udmurt Republic
+20294120	Яуалика-де-Гонсалес-Гальо	MX	Yahualica de González Gallo
+1953951	Яйва	RU	Yayva
+4539379	Ясногорка	UA	Yasnohirka
+4539222	Ясеновский	UA	Yasenivskyi
+19908586	Ясный	RU	Yasny, Amur Oblast	Амурская область
+4538605	Ярково	RU	Yarkovo	Тюменская область
+1867541	Ясеница	PL	Jasienica
+4537406	Ялга	RU	Yalga, Republic of Mordovia
+14121769	Яньци	CN	Yanqi Town
+1252307	Ярославский	RU	Yaroslavsky, Primorsky Krai
+1683852	Ясногорск	RU	Yasnogorsk	Забайкальский край
+687805	Янули	GR	Giannouli
+41215	Явленка	KZ	Yavlenka
+4537455	Ялта	UA	Yalta
+4537969	Яндаре	RU	Yandare
+4537695	Ямное	RU	Yamnoye, Voronezh Oblast
+4539943	Яшлык	TM	Ýaşlyk
+4538815	Ярославская	RU	Yaroslavskaya
+16014766	Ягодное	RU	Yagodnoe, Samara Oblast
+6390135	Ясман	TJ	Yasman
+13643099	Ясная	RU	Yasnaya
+4538604	Ярково	RU	Yarkovo	Новосибирская область
+4536249	Ягуновский	RU	Yagunovskiy
+4539938	Яшкульское сельское муниципальное образование	RU	Yashkulskoye rural municipal division
+4539344	Ясная Поляна	RU	Yasnaya Polyana
+141751621	Яшылдепе	TM	Ýaşyldepe

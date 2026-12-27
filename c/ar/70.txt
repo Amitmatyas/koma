@@ -1,0 +1,3289 @@
+90	باريس	FR	Paris
+1085	براغ	CZ	Prague
+18808	بيونغيانغ	KP	Pyongyang
+1345	فيلادلفيا	US	Philadelphia	بنسيلفانيا
+3926	بريتوريا	ZA	Pretoria
+1850	بنوم بنه	KH	Phnom Penh
+16556	فينيكس	US	Phoenix
+3183	برث	AU	Perth
+23564	بودغوريتسا	ME	Podgorica
+2656	باليرمو	IT	Palermo
+3306	مدينة بنما	PA	Panama City
+34261	بورت أو برانس	HT	Port-au-Prince
+3001	باراماريبو	SR	Paramaribo
+3799	بورتو نوفو	BJ	Porto-Novo
+25270	برشتينة	XK	Pristina
+36526	بورت مورسبي	PG	Port Moresby
+3751	برايا	CV	Praia
+3929	بورت لويس	MU	Port Louis
+1342	بيتسبرغ	US	Pittsburgh	بنسيلفانيا
+13375	بيزا	IT	Pisa
+1538	بونه	IN	Pune
+1711	بوتسدام	DE	Potsdam
+268	بوزنان	PL	Poznań
+6106	بورتلاند	US	Portland	أوريغن
+915	بيرم	RU	Perm
+36433	بورتو	PT	Porto
+19520	بودولسك	RU	Podolsk
+40269	بورتو أليغري	BR	Porto Alegre
+162442	الله أباد	IN	Prayagraj
+617	باذوة	IT	Padua
+18383	بروفيدنس	US	Providence	رود آيلاند
+80484	بتنة	IN	Patna
+39178	بورت أوف سبين	TT	Port of Spain
+37806	بورت فيلا	VU	Port Vila
+2683	بارما	IT	Parma
+1113311	بيشاور	PK	Peshawar
+8826	ميورقة	ES	Palma de Mallorca
+459	بلوفديف	BG	Plovdiv
+12411	بونتيفيدرا	ES	Pontevedra
+43453	بلزن	CZ	Plzeň
+125293	مدينة بويبلا	MX	Puebla
+190828	بتاح تكفا		Petah Tikva
+6730	بربنية	FR	Perpignan
+40747	بيير	US	Pierre
+8131	فلمبان	ID	Palembang
+72259	بورتسموث	GB	Portsmouth
+43382	بليموث	GB	Plymouth
+2214	بسكوف	RU	Pskov
+6616	بواتييه	FR	Poitiers
+13377	براتو	IT	Prato
+156747	بولتافا	UA	Poltava
+13329	بِيَشِنزة	IT	Piacenza
+45779	بيتش	HU	Pécs
+1895	بيتروزوفودسك	RU	Petrozavodsk
+5540	بينزا	RU	Penza
+2704	بسكارا	IT	Pescara
+3543	بُتِنسة	IT	Potenza
+2971	بادربورن	DE	Paderborn
+134509	بورسعيد	EG	Port Said
+133123	بتراس	GR	Patras
+51599	بونتا أريناس	CL	Punta Arenas
+36214	بويرتو مونت	CL	Puerto Montt
+42751	باليكير	FM	Palikir
+58976	بيرايوس	GR	Piraeus
+485176	باسادينا	US	Pasadena	كاليفورنيا
+182378	بوتراجاي	MY	Putrajaya
+25315	فان ثيت	VN	Phan Thiết
+3046	بفورتسهايم	DE	Pforzheim
+102365	بارنو	EE	Pärnu
+170919	باتايا	TH	Pattaya
+7951	بيتروبافلوفسك-كامتشاتسكي	RU	Petropavlovsk-Kamchatsky
+7253	بادنغ	ID	Padang	سومطرة الغربية
+49201	بورتلاند	US	Portland	مين
+132671	بو	FR	Pau
+4656	بولا	HR	Pula
+130800	بابيتي	FR	Papeete
+217432	بورت هاركورت	NG	Port Harcourt
+51689	بلينو	US	Plano
+47265	بالو ألتو	US	Palo Alto
+4190	باساو	DE	Passau
+180233	بوري	FI	Pori
+25304	بتشيلمو	CL	Pichilemu
+1719466	بانيفيزيس	LT	Panevėžys
+35045	بوتوسي	BO	Potosí
+7786	بيكانبارو	ID	Pekanbaru
+160750	باتشوكا	MX	Pachuca
+179585	بلويشت	RO	Ploiești
+172438	بيتربرة	GB	Peterborough
+26119	بريشوف	SK	Prešov
+6640	بوخارا	NP	Pokhara
+486282	بافلودار	KZ	Pavlodar
+223920	بوانت-نوار	CG	Pointe-Noire
+172512	بورتو فاليو	BR	Porto Velho
+178188	بيرسلافل-زالسكي	RU	Pereslavl-Zalessky
+41970	بياتيغورسك	RU	Pyatigorsk
+180918	بافوس	CY	Paphos
+165420	بلفن	BG	Pleven
+125378	بودونغ	CN	Pudong New Area
+44213	بارانا، انتري ريوس	AR	Paraná
+193367	بورفو	FI	Porvoo
+214681	بنجيم	IN	Panaji
+187938	بيتيشت	RO	Pitești
+138391	باترسون	US	Paterson	نيوجيرسي
+23443	بروفو	US	Provo
+51111	بيريرا	CO	Pereira
+36989	باردوبيتسه	CZ	Pardubice
+119219	بيمبري - تشينشواد	IN	Pimpri-Chinchwad
+178993	بالماس	BR	Palmas
+14168	بونتياناك	ID	Pontianak
+207799	بوري	IN	Puri	أريسة
+488004	بالم سبرينغس	US	Palm Springs
+200061	برزرين	XK	Prizren
+146695	فو كوك	VN	Phú Quốc
+189043	بتروبوليس	BR	Petrópolis
+51678	باغو باغو	US	Pago Pago
+208718	بورتسودان	SD	Port Sudan
+184090	برسطن	GB	Preston
+104725	بوتسك	PL	Płock
+233129	بيوريا	US	Peoria	إلينوي
+208473	برزيميسل	PL	Przemyśl
+15826	بالو	ID	Palu
+223966	بيورا	PE	Piura
+223154	بيشكوبي	AL	Peshkopi
+68579	بوتيان	CN	Putian
+675576	بويبلو	US	Pueblo
+26393	بوبراد	SK	Poprad
+208162	بتيالة	IN	Patiala
+3952	بلاوين	DE	Plauen
+486306	بينساكولا	US	Pensacola
+404116	بينغدينغشان	CN	Pingdingshan
+185345	بوتي، جورجيا	GE	Poti
+203349	بول	GB	Poole
+44238	بوساداس، ميسيونيس	AR	Posadas
+488379	بتروبافل	KZ	Petropavl
+320015	باستو	CO	Pasto
+335135	بوبايان	CO	Popayán
+486868	بومونا	US	Pomona	كاليفورنيا
+204150	بينسك	BY	Pinsk
+157032	بريليب	MK	Prilep
+488940	بالمديل	US	Palmdale
+51686	بيوريا	US	Peoria	أريزونا
+200797	بولوتسك	BY	Polatsak
+109188	بيلوتاس	BR	Pelotas
+501715	بورت جنتيل	GA	Port-Gentil
+203000	برث	GB	Perth
+3015863	بيرانشهر	IR	Piranshahr
+667749	بورت سانت لوسي	US	Port St. Lucie
+404484	بويانغ	CN	Puyang
+323986	برييدور	BA	Prijedor
+244139	بينار ديل ريو	CU	Pinar del Río
+8179	بانغكال بينانغ	ID	Pangkal Pinang
+362865	بينغشيانغ	CN	Pingxiang
+232842	بونو	PE	Puno
+864965	فتالينغ جاي	MY	Petaling Jaya
+79931	بريسكوت	US	Prescott	أريزونا
+205432	بانتشيفو	RS	Pančevo
+75230	بانجين	CN	Panjin
+158004	بيوتركوف تريبونالسكي	PL	Piotrków Trybunalski
+671458	بومبانو سيتي	US	Pompano Beach
+14409	بالانغكارايا	ID	Palangka Raya
+241767	بلاسينثيا	ES	Plasencia
+533985	بينغليانغ	CN	Pingliang
+370972	بيمبروك باينز	US	Pembroke Pines
+217071	بوكالبا	PE	Pucallpa
+203370	أيوتثايا	TH	Phra Nakhon Si Ayutthaya
+383622	باكسي	LA	Pāksē
+326295	بليموث	US	Plymouth	ماساتشوستس
+111739	بورتوبرنسس	PH	Puerto Princesa
+9954	بورميراند	NL	Purmerend
+496765	مدينة بوير	CN	Pu'er City
+42157	بوهانغ	KR	Pohang
+330175	بيراسيكابا	BR	Piracicaba
+17189	باساي	PH	Pasay
+986984	برودنيك	PL	Prudnik
+242906	بونتا غروسا	BR	Ponta Grossa
+1624	باسيج	PH	Pasig
+187945	بياترا نيامتس	RO	Piatra Neamț
+15906	بتوي	SI	Ptuj
+844430	بوكيت	TH	Phuket
+425415	بانتشيهوا	CN	Panzhihua
+853258	بويرتو فالارتا	MX	Puerto Vallarta
+17182	باراناك	PH	Parañaque
+2047414	بالانغا	LT	Palanga
+185289	برنيك	BG	Pernik
+237206	بافلوجراد	UA	Pavlohrad
+477148	بل خمري	AF	Pul-e Khomri
+6477	بيرنا	DE	Pirna
+14849	بيرمازنز	DE	Pirmasens
+184147	بروكوبيفسك	RU	Prokopyevsk
+186576	بزارجق	BG	Pazardzhik
+320007	بولافي	PL	Puławy
+42153	باجو	KR	Paju
+244652	محافظة فراي	TH	Phrae
+1647167	بتنكوت	IN	Pathankot
+51695	باسادينا	US	Pasadena	تكساس
+320729	بوكاتيلو	US	Pocatello
+5323	بوريك	HR	Poreč
+639839	بيرياسلاف	UA	Pereiaslav
+212289	بالميرستون نورث	NZ	Palmerston North
+184322	بوشكينو	RU	Pushkino
+842143	بترولينا	BR	Petrolina
+747444	بليسانتون	US	Pleasanton
+816809	بالم باي	US	Palm Bay
+178093	بكبسي	US	Poughkeepsie
+399976	بالم ديزرت	US	Palm Desert
+163012	Pankow	DE
+112657	بيخا		Peja
+2475182	برديس حنا-كركور		Pardes Hanna-Karkur
+639421	بودوتشيري	IN	Pondicherry
+499922	بورتو سيجورو	BR	Porto Seguro
+49184	بيتسفيلد	US	Pittsfield	ماساتشوستس
+984542	بارادايس	US	Paradise
+208750	بريفيدزا	SK	Prievidza
+844016	باسكو	US	Pasco
+1000446	باكروفسك	UA	Pokrovsk
+1346536	بينينغ	CN	Puning
+1382	بيران	SI	Piran
+556200	Piła	PL
+42154	بيونجتايك	KR	Pyeongtaek
+34111	بوتسالو	IT	Pozzallo
+342803	بورتسموث	US	Portsmouth	فرجينيا
+7977	بريوزيرسك	RU	Priozersk
+19157	بيرفورالسك	RU	Pervouralsk
+80012	باين بلاف	US	Pine Bluff
+4113	بولهايم	DE	Pulheim
+211870	بيزلي	GB	Paisley
+990716	بورتوفيخو	EC	Portoviejo
+49200	بوتكيت	US	Pawtucket
+158589	Pabianice	PL
+7074	بينهبرغ	DE	Pinneberg
+525618	بريزيدينت برودينت	BR	Presidente Prudente
+867579	فيتسانولوك	TH	Phitsanulok
+720087	بيتالوما	US	Petaluma
+11026	بيكالونغان	ID	Pekalongan
+51594	بوينتي آلتو	CL	Puente Alto
+45400	بورت أرثر	US	Port Arthur
+984677	بلانتيشن	US	Plantation
+73639	بوغراديك	AL	Pogradec
+830149	باريس	US	Paris	تكساس
+870103	باثين	MM	Pathein
+982550	بيرلاند	US	Pearland
+335322	بوانت-آه-بيتر	FR	Pointe-à-Pitre
+847596	بونتياك	US	Pontiac	ميشيغان
+630805	بنجكنت	TJ	Panjakent
+6850	باينه	DE	Peine
+1771762	بورنيا	IN	Purnia
+170433	باسيك	US	Passaic
+989988	بلايا ديل كارمن	MX	Playa del Carmen
+503852	باراناغوا	BR	Paranaguá
+470380	برشيروف	CZ	Přerov
+985592	بيرث أمبوي	US	Perth Amboy
+927173	بورتيرفيل	US	Porterville
+158488	Piekary Śląskie	PL
+11450	بروبولينغو	ID	Probolinggo
+273114	بوزيغا	HR	Požega
+321074	بييشتاني	SK	Piešťany
+379509	بويرتو لا كروز	VE	Puerto La Cruz
+45114	بايده	EE	Paide
+525647	باسو فوندو	BR	Passo Fundo
+851292	برايا غراندي	BR	Praia Grande
+208209	بينزانس	GB	Penzance
+983609	بيرريس	US	Perris
+281248	بيتسبورغ	US	Pittsburg	كاليفورنيا
+470445	بروستيوف	CZ	Prostějov
+623549	بويرتو دي لا كروث	ES	Puerto de la Cruz
+537214	برنتسلاو	DE	Prenzlau
+862711	بارما	US	Parma	أوهايو
+329485	باركرسبورغ	US	Parkersburg
+949833	باوليستا	BR	Paulista
+179387	بيتشورا	RU	Pechora
+54136	بيبودي	US	Peabody
+5979	بيماتانغسياتار	ID	Pematangsiantar
+548441	بورتغاليتي	ES	Portugalete
+158245	بيسك	CZ	Písek
+49191	بورتسموث	US	Portsmouth	نيوهامبشير
+652895	بيريستيري	GR	Peristeri
+849292	بيدرو خوان كاباليرو	PY	Pedro Juan Caballero
+721937	Pruszków	PL
+514136	بيونغسونغ	KP	Pyongsong
+21169	بيتيو	SE	Piteå
+79252	فينيكس سيتي	US	Phenix City
+925925	باسيفيكا	US	Pacifica
+1568095	بونتا كانا	DO	Punta Cana
+14957	بابنبورغ	DE	Papenburg
+749170	بوشكار	IN	Pushkar
+540727	باواي	US	Poway
+610463	بالم كوست	US	Palm Coast
+30599	بليكو	VN	Pleiku
+841296	بشيبرام	CZ	Příbram
+1028231	بسغات زئيف		Pisgat Ze'ev
+828706	بيكو ريفيرا	US	Pico Rivera
+79509	براتفيل	US	Prattville
+864130	بلاسينتيا	US	Placentia
+179407	بيتشوري	RU	Pechory
+936753	بليموث	US	Plymouth	منيسوتا
+204091	بالديسكي	EE	Paldiski
+177908	بافلوفسك بوساد	RU	Pavlovsky Posad
+945388	بولادلي	TR	Polatlı
+544890	بلينفيلد	US	Plainfield	نيوجيرسي
+927134	باراماونت	US	Paramount
+1000404	بريلوكي	UA	Pryluky
+1643864	بارنايبا	BR	Parnaíba
+184200	بروخالدني	RU	Prokhladny
+179336	بويالوب	US	Puyallup
+208022	Police	PL
+11449	باسوروان	ID	Pasuruan
+15901	بوستوينا	SI	Postojna
+30687	بونتاريناس	CR	Puntarenas
+56069	بونتا دل إيستي	UY	Punta del Este
+590205	برينس جورج، كولومبيا البريطانية	CA	Prince George
+983540	بولمان	US	Pullman
+748028	بويرتو مادرين	AR	Puerto Madryn
+541435	بويرتو مالدونادو	PE	Puerto Maldonado
+5974	بادانغ	ID	Padangsidimpuan
+319787	بوفاجسكا بيستريتسا	SK	Považská Bystrica
+14954	بورتا فستفاليكا	DE	Porta Westfalica
+211968	بازين	HR	Pazin
+876191	بيكسكيل	US	Peekskill
+973513	بالوسا	BR	Palhoça
+889588	بوديلسك	UA	Podilsk
+177839	بافلوفو	RU	Pavlovo
+45100	بولفا	EE	Põlva
+1025181	Pervomaisk	UA
+211343	بلييفليا	ME	Pljevlja
+974642	بندامونهانغابا	BR	Pindamonhangaba
+926713	بارينتينس	BR	Parintins
+385825	باركر	US	Parker	كولورادو
+1779418	Pandharpur	IN
+776930	بيتيربوروغ	CA	Peterborough
+1006240	بلكاد	IN	Palakkad
+991400	بويرتو باريوس	GT	Puerto Barrios
+695411	بالم بيتش	US	Palm Beach
+995695	بويرتو كابيلو	VE	Puerto Cabello
+1000222	بورت هورون	US	Port Huron
+659424	بيزينوك	SK	Pezinok
+579702	Patan	IN		كجرات
+576273	بارك ريدج	US	Park Ridge
+509324	بطنوس	TR	Patnos
+852591	بنما سيتي	US	Panama City
+214945	Pápa	HU
+213898	بروزة	GR	Preveza
+817216	باسوس دي كالداس	BR	Poços de Caldas
+994159	بالم بيتش غاردنز	US	Palm Beach Gardens
+913225	باسكاغولا	US	Pascagoula
+30958	فيليبسبورغ	SX	Philipsburg
+986261	بارناميريم	BR	Parnamirim
+559010	بارشيم	DE	Parchim
+605167	بوتشيفستروم	ZA	Potchefstroom
+874270	باجاديان	PH	Pagadian
+977255	Plungė	LT
+944507	بيندلينتون	US	Pendleton
+754768	بارتيزانسكى	SK	Partizánske
+182871	بوليفسكوي	RU	Polevskoy
+498048	بيمبا	MZ	Pemba
+1801463	Panihati	IN
+984377	بادوكا	US	Paducah
+6634626	بالي	IN	Pali
+949798	بوسو أليغري	BR	Pouso Alegre
+586710	بيفدين	UA	Pivdenne
+178090	بارتيزانسك	RU	Partizansk
+985301	بورت أورنج	US	Port Orange
+934511	بابندريخت	NL	Papendrecht
+586528	باسو روبليس	US	Paso Robles
+7263152	بيلوس	GR	Pylos
+82917	بفولندورف	DE	Pfullendorf
+1806100	باراوابيباس	BR	Parauapebas
+191099	بيتريتش	BG	Petrich
+1018144	بارل	ZA	Paarl
+516500	بفونغسشتات	DE	Pfungstadt
+950926	بليسانت هيل	US	Pleasant Hill
+254778	Puchheim	DE
+772596	بفلوغرفيل	US	Pflugerville
+7261	باياكومبو	ID	Payakumbuh
+1013568	يوزنوكراينسك	UA	Pivdennoukrainsk
+720714	باكدشت	IR	Pakdasht
+852584	بورت أنجلوس	US	Port Angeles
+79940	بيج	US	Page
+13765	بويغثيردا	ES	Puigcerdà
+42155	بوتشون	KR	Pocheon
+2915001	البقيعة		Peki'in
+984571	باتوس دي ميناس	BR	Patos de Minas
+184346	بوشتشينو	RU	Pushchino
+588338	باركلاند	US	Parkland	فلوريدا
+178105	بيفيك	RU	Pevek
+51093	بينكو	CL	Penco
+184220	بوغاتشيوف	RU	Pugachyov
+960468	بابيليون	US	Papillion
+55378	بويرتو جواسيو	AR	Puerto Iguazú
+998669	بلاتسبورغ	US	Plattsburgh
+490319	بفافنهوفن أن در إلم	DE	Pfaffenhofen an der Ilm
+184193	بروتفينو	RU	Protvino
+498540	برلهبرغ	DE	Perleberg
+1001440	بيتيونفيل	HT	Pétion-Ville
+982477	بورت لافاكا	US	Port Lavaca
+8133	برايوموليه	ID	Prabumulih
+1018875	Pardesiya
+617602	فلسطين	US	Palestine
+956008	باولو أفونسو	BR	Paulo Afonso
+644663	بورتمور	JM	Portmore
+982364	فار	US	Pharr
+14636	باري باري	ID	Parepare
+967367	بانابو	PH	Panabo
+386626	بيكرينغ	CA	Pickering
+927485	بليسرفيل	US	Placerville
+374697	بريسكوت فالي	US	Prescott Valley
+511964	بطرسبرغ	US	Petersburg
+982448	بلينفيو	US	Plainview	تكساس
+497060	بلون	DE	Plön
+737345	بوست فولز	US	Post Falls
+976478	بامبا	US	Pampa
+650908	بوروكيرتو	ID	Purwokerto
+953449	بورلامار	VE	Porlamar
+2151669	بينيلاس بارك	US	Pinellas Park
+671431	برينس ألبرت	CA	Prince Albert
+211195	Plav	ME
+26461	بغنيتس	DE	Pegnitz
+51596	بويرتو فاراس	CL	Puerto Varas
+685335	بورتسموث	US	Portsmouth	أوهايو
+182857	بترسهاغن	DE	Petershagen
+683165	Poděbrady	CZ
+1788891	بينيايس	BR	Pinhais
+1020279	بونتو فيخو	VE	Punto Fijo
+1856408	بيدراس نيغراس	MX	Piedras Negras
+254271	بنتزبرغ	DE	Penzberg
+938238	باتيرسون	US	Patterson	كاليفورنيا
+572052	بيرل سيتي	US	Pearl City
+951602	بورت دي بيه	HT	Port-de-Paix
+2467256	بيتشتري سيتي	US	Peachtree City
+666957	بورتاغ	US	Portage	إنديانا
+258481	بوخوف	SK	Púchov
+578328	بيكين	US	Pekin
+746041	بيتروشاني	RO	Petroșani
+79849	بالمر	US	Palmer	ألاسكا
+1027800	بوتسفيل	US	Pottsville
+493924	بازهفالك	DE	Pasewalk
+270656	بلونسك	PL	Płońsk
+139706	باني بت	IN	Panipat
+1022946	بورتاغ	US	Portage	ميشيغان
+998726	بلاتين	US	Palatine
+177867	بافلوفسك، فورونيج أوبلاست	RU	Pavlovsk
+79386	باراغولد	US	Paragould
+179439	بيونيرسكي	RU	Pionersky
+628962	Puck	PL
+183145	بوتشيب	RU	Pochep
+184391	بيت-ياخ	RU	Pyt-Yakh
+1004048	بابنا	BD	Pabna
+1778752	بونكا سيتي	US	Ponca City
+79479	بلهام	US	Pelham
+5542	بلتنبرغ	DE	Plettenberg
+628172	باكو دو لوميار	BR	Paço do Lumiar
+613701	Pieksämäki	FI
+181548	بوكروفسك	RU	Pokrovsk
+741876	بياسيتشنو	PL	Piaseczno
+79609	بريتشارد	US	Prichard
+713377	بينغتونغ	TW	Pingtung City
+541161	فيليبسبورغ	DE	Philippsburg
+1018592	Porto Amboim	AO
+629763	بينولي	US	Pinole
+1010503	Poza Rica de Hidalgo	MX
+1015773	بوريريوا	NZ	Porirua
+377601	بوا	BR	Poá
+983853	بورت هوينيمي	US	Port Hueneme
+948149	بالوس فيرديس إستيتس	US	Palos Verdes Estates
+179372	بيتوشكي	RU	Petushki
+509566	بلاتلينغ	DE	Plattling
+570301	بيدمونت	US	Piedmont	كاليفورنيا
+184095	بريمورسكو-أختارسك	RU	Primorsko-Akhtarsk
+5988644	بندرو	IQ	Pendro
+6419912	بوربندر	IN	Porbandar
+14635	بالوبو	ID	Palopo
+216307	بيرغوس	GR	Pyrgos
+978232	بيكوس	US	Pecos
+117514	باسيفيك غروف	US	Pacific Grove
+269523	بيراتين	UA	Pyriatyn
+740800	باكس	HU	Paks
+396512	بترينجا	HR	Petrinja
+182935	بوليارني	RU	Polyarny
+993458	بريور ليك	US	Prior Lake
+482842	بليزانت غروف	US	Pleasant Grove
+1998349	بيارل	US	Pearl
+953543	بونتا غوردا	US	Punta Gorda
+178857	بيتروفسك	RU	Petrovsk
+833073	Pyinmana	MM
+1945121	Palakollu	IN
+544908	بوتلينغن	DE	Püttlingen
+290504	بيسكو	PE	Pisco
+79584	بيل سيتي	US	Pell City
+928094	Ponta Porã	BR
+2249870	Pithoragarh	IN
+330678	برينفيلي	US	Prineville
+1273644	بيكين	SN	Pikine
+135970	بيلار	PY	Pilar
+1966384	باتوس	BR	Patos
+606153	بورت ماكواري	AU	Port Macquarie
+742835	بالما سوريانو	CU	Palma Soriano
+988590	بروش غدانسكي	PL	Pruszcz Gdański
+985250	بايسون	US	Payson	أريزونا
+279629	بوكينغ	DE	Pocking
+482993	بارك سيتي	US	Park City	يوتا
+8130	باغار عالم	ID	Pagar Alam
+183093	بورونايسك	RU	Poronaysk
+691747	Pyay	MM
+482891	برايس	US	Price
+246685	Polkowice	PL
+948304	Pszczyna	PL
+935482	بورت أوركارد	US	Port Orchard
+985579	باسوس، ميناس جيرايس	BR	Passos
+15301	بودبوروجيي	RU	Podporozhye
+1001339	بويرتو نتالز	CL	Puerto Natales
+386657	بيرو	US	Peru	إنديانا
+1027734	بينغشيانغ، قوانغشي	CN	Pingxiang
+642856	برمت	AL	Përmet
+671367	Perchtoldsdorf	AT
+1075057	بوتيفل	UA	Putyvl
+1979443	بلانت سيتي	US	Plant City
+998596	بيكوا	US	Piqua
+998689	باينسفيل	US	Painesville
+997351	بولوني	UA	Polonne
+82274	بلوشينغن	DE	Plochingen
+912952	Pudasjärvi	FI
+82053	فولينغن	DE	Pfullingen
+183106	بورخوف	RU	Porkhov
+81743	بولسنيتز	DE	Pulsnitz
+639476	بوركوف	UA	Pokrov
+986304	بالم سبرنغز	US	Palm Springs
+797036	بريبولييه	RS	Prijepolje
+184185	بروليتارسك	RU	Proletarsk
+654019	بريبور	CZ	Příbor
+1249801	باكبتان	PK	Pakpattan
+1004653	بازارجق	TR	Pazarcık
+570287	بيسمو بيتش	US	Pismo Beach
+574912	بونتياك	US	Pontiac	إلينوي
+368856	بولوهي	UA	Polohy
+1075852	بنما سيتي بيتش	US	Panama City Beach
+720064	بارس أباد	IR	Parsabad
+998647	بيريسبورغ	US	Perrysburg
+1021051	Pátzcuaro	MX
+18863	برين أم كيمزيه	DE	Prien am Chiemsee
+482941	بايسون	US	Payson	يوتا
+545359	بفاركيرشن	DE	Pfarrkirchen
+325708	بسجوت		Psagot
+606288	ميناء أوغستا	AU	Port Augusta
+1913953	بيتسبرغ	US	Pittsburg	كانساس
+668422	بيري	US	Perry	جورجيا
+627144	بروسبريداد	PH	Prosperidad
+501636	باتنزن	DE	Pattensen
+776662	Paignton	GB
+15235	بيكاليوفو	RU	Pikalyovo
+606268	بورت لينكولن	AU	Port Lincoln
+862041	بارو	BT	Paro
+179464	بلافسك	RU	Plavsk
+988821	بورتاليس	US	Portales
+988952	بليموث	US	Plymouth	إنديانا
+162079	بوخفيستنيفو	RU	Pokhvistnevo
+985486	باهرومب	US	Pahrump
+1925098	بيكيرينغتون	US	Pickerington
+182918	بوليارنيي زوري	RU	Polyarnye Zori
+892694	بيكايون	US	Picayune
+2004395	Piraquara	BR
+500171	بريتس	DE	Preetz
+509952	بريتسفالك	DE	Pritzwalk
+975601	بيريتون	US	Perryton
+1072019	Port Talbot	GB
+573182	بتولمايذا	GR	Ptolemaida
+1022776	بورت شارلوت	US	Port Charlotte
+955462	بوبلار بلوف	US	Poplar Bluff
+179495	بوفورينو	RU	Povorino
+1000073	بلهريموف	CZ	Pelhřimov
+1962777	Papantla de Olarte	MX
+690335	Penzing	AT
+576584	باريس	US	Paris	إلينوي
+115117	Ploče	HR
+1013328	Petržalka	SK
+2320761	Presnensky District	RU
+755844	بوتوماك	US	Potomac
+1084372	بليسنتفيل	US	Pleasantville
+642660	Põltsamaa	EE
+985259	بارلير	US	Parlier
+955907	بالاتكا	US	Palatka
+15307	بريمورسك	RU	Primorsk
+986013	بريسكيو إزلي	US	Presque Isle
+130304	بويرتو كارينيو	CO	Puerto Carreño
+52180	بريزيتشي	IT	Presicce
+7256	Padang Panjang	ID
+69738	Pully	CH
+178238	بيستوفو	RU	Pestovo
+643326	بورت كوكويتلام، كولومبيا البريطانية	CA	Port Coquitlam
+505185	بوسنك	DE	Pößneck
+1964822	Palm Harbor	US
+2349966	بروداتور	IN	Proddatur
+62937	Pułtusk	PL
+543792	بروسر	US	Prosser
+179525	بوكاتشي	RU	Pokachi
+671371	باييت	US	Payette
+372920	Puerto Ayacucho	VE
+179476	بلاست	RU	Plast
+327764	براخاتيتسه	CZ	Prachatice
+420157	قلعة باموق	TR	Pamukkale district
+181531	بوكروف	RU	Pokrov
+998587	بارما هايتس	US	Parma Heights
+182938	برويسيش أولدندورف	DE	Preußisch Oldendorf
+499318	بريناي	LT	Prienai
+821023	بجين	AL	Peqin
+926163	Popești-Leordeni	RO
+183208	بريفولجسك	RU	Privolzhsk
+54760	Plaridel	PH		Central Luzon
+3305250	Podgorica Capital City	ME
+672964	برزاسنيسز	PL	Przasnysz
+3181341	باريس	US	Paris	كنتاكي
+989487	بريري فيليج	US	Prairie Village
+7258	باريامان	ID	Pariaman
+54600	Pandi	PH
+178870	بيتروفسك-زابايكالسكي	RU	Petrovsk-Zabaykalsky
+1026627	باراتشينار	PK	Parachinar
+1268519	Primorsky District	RU		سانت بطرسبرغ
+921239	بيريغامنيو	AR	Pergamino
+182892	بوليسك	RU	Polessk
+18709	Patos	AL
+1017325	باتيروس	PH	Pateros
+986631	بلينفيلد	US	Plainfield	إنديانا
+1019207	باتاسكالا	US	Pataskala
+183183	بوشيخونيي	RU	Poshekhonye
+650239	Philippeville	BE
+2890011	بدوئيل		Peduel
+387183	باراديس	US	Paradise
+3294011	Pine Hills	US
+173944	Polomolok	PH
+1774419	بالا	TD	Pala
+1004432	البدندون	TR	Pozantı district
+983875	Przeworsk	PL
+569668	بلهايم	DE	Pohlheim
+1014231	باليو فاليرو	GR	Palaio Faliro
+55721	Porac	PH
+503763	بابنهايم	DE	Pappenheim
+407372	Pomorie	BG
+2233834	بويل	US	Powell
+253696	Prüm	DE
+208899	Pili	PH
+184361	بيتالوفو	RU	Pytalovo
+1001828	بورت تاونسند	US	Port Townsend
+935334	فيلادلفيا	US	Philadelphia	مسيسيبي
+4341198	بابنا سادار أوبازيلا	BD	Pabna Sadar Upazila
+338696	بكوارة	IN	Phagwara
+2415663	بيتوسكي	US	Petoskey
+2155798	بالميتو	US	Palmetto	فلوريدا
+2648622	بولر	US	Pooler
+179454	بيتكيارانتا	RU	Pitkyaranta
+985005	Pisz	PL
+10888	بورانو	IT	Porano
+640661	Piatykhatky	UA
+1088690	فيليبسبورغ	US	Phillipsburg
+2354490	Perevalsk	UA
+983750	براديس فالي	US	Paradise Valley
+6730925	Palitana	IN
+183193	برافدينسك	RU	Pravdinsk
+676931	بويو	EC	Puyo
+1778791	بيلا	US	Pella
+212748	Parang	PH		Maguindanao del Norte
+1018504	باريس	US	Paris	تينيسي
+3261052	بودر سبرينغز	US	Powder Springs
+499588	Poperinge	BE
+778313	Piastów	PL
+1903220	بليزانت هيل	US	Pleasant Hill	آيوا
+694109	بويرتو بكويريزو مورينو	EC	Puerto Baquerizo Moreno
+275592	Pińczów	PL
+3360716	باك كريت	TH	Pak Kret
+2269797	Poinciana	US
+2094222	بارسونز	US	Parsons
+79542	بليزنت غروف	US	Pleasant Grove
+178132	بيرفومايسك	RU	Pervomaysk
+826112	بونخا	BT	Punakha
+521535	بآيسينبيرغ	DE	Peißenberg
+892242	بيتال	US	Petal
+179486	بلييوس	RU	Plyos
+1199917	بورواكارتا	ID	Purwakarta
+985208	بونتوتوك	US	Pontotoc
+509925	بارسبرغ	DE	Parsberg
+213065	Pohrebyshche	UA
+51590	بوكون	CL	Pucón
+564988	بورتوروز	SI	Portorož
+56457	Paniqui	PH
+406222	باناغيوريشته	BG	Panagyurishte
+1647045	Pacaraima	BR
+980152	بورتلاند	US	Portland	تكساس
+1003910	بالو	TR	Palu
+2002488	بوتو	US	Poteau
+3056514	Pursaklar district	TR
+80054	بوكاهونتاس	US	Pocahontas	أركنساس
+252320	بلينفيلد	DE	Pleinfeld
+390156	Petrila	RO
+1256993	Priboj	RS
+964075	بلاسيدو دي كاسترو	BR	Plácido de Castro
+1011711	فونسافان	LA	Phōnsavan
+575061	بلانو	US	Plano
+183162	بوتشينوك	RU	Pochinok
+736085	Peer	BE
+504762	بوتينشتاين	DE	Pottenstein
+1428659	بيسكاتاواي	US	Piscataway
+1025838	منطقة باثون وان	TH	Pathum Wan
+639442	بيدهورودن	UA	Pidhorodnie
+1024900	Pontypridd	GB
+1997297	بتروبولي	GR	Petroupoli
+398115	باكراتش	HR	Pakrac
+220316	Pushkinsky District	RU
+576257	بروسبيكت هايتس	US	Prospect Heights
+251897	بوإتميس	DE	Pöttmes
+2179848	برنستون	US	Princeton
+956159	Pružany	BY
+578549	بالوس هيلز	US	Palos Hills
+1903195	بايبستون	US	Pipestone
+1065467	بيري	US	Perry	فلوريدا
+1017129	Paimio	FI
+2019260	بريور كريك	US	Pryor Creek
+539012	Pastavy	BY
+71145	بينيغ	DE	Penig
+979752	بوست	US	Post
+1010550	Pargas	FI
+607332	بريستون	US	Preston	أيداهو
+937586	بالميتو باي	US	Palmetto Bay
+966306	بلاتسموث	US	Plattsmouth
+2003054	Puente de Vallecas	ES
+146542	بيريشين	UA	Perechyn
+178175	بيرسفت	RU	Peresvet
+260619	بورتاغ	US	Portage	ويسكونسن
+349995	بوكيوسون	US	Poquoson
+2076150	بالمر	US	Palmer	ماساتشوستس
+1967546	Princeton	US
+69757	Prilly	CH
+668630	Péruwelz	BE
+1015639	برينس روبيرت، كولومبيا البريطانية	CA	Prince Rupert
+3287287	بينيفيلي	US	Pineville
+1753143	Pionki	PL
+578625	بالوس هايتس	US	Palos Heights
+219093	Pyrzyce	PL
+1656936	بريسدنس روكي ساينز بينيا	AR	Presidencia Roque Sáenz Peña
+979446	بيرسال	US	Pearsall
+64679	Pratteln	CH
+22383	Petite-Rosselle	FR
+1006289	بل علم	AF	Pol-e Alam
+1920516	بازار	TR	Pazar	ولاية ريزة
+69525	Payerne	CH
+963395	بولسون	US	Polson
+576648	بيرو	US	Peru
+982452	بيتسبورغ	US	Pittsburg	تكساس
+1786597	بيلار، مقاطعة بوينس آيرس	AR	Pilar
+184258	بوتشيج	RU	Puchezh
+2351777	بلوامة	IN	Pulwama
+620305	برسبير	US	Prosper
+949596	بارك فورست	US	Park Forest	إلينوي
+3286127	باينكريست	US	Pinecrest
+856162	Phuntsholing	BT
+260186	Perg	AT
+1640912	بلايموث	US	Plymouth
+16799	بوستباور هينغ	DE	Postbauer-Heng
+550465	Port Hedland	AU
+156244	Patikul	PH
+574878	برينستون	US	Princeton	إلينوي
+2075665	بويرتو لمبيرا	HN	Puerto Lempira
+755020	بيكسفيل	US	Pikesville	ماريلند
+2855088	بايكسفيل	US	Pikeville
+177920	بالاسوفكا	RU	Pallasovka
+1525441	منطقة فراي ناخون	TH	Phra Nakhon District
+661260	بويسدورف	AT	Poysdorf
+3346134	بتية	BD	Patiya Upazila
+776261	بورت مودي	CA	Port Moody
+493326	Polangui	PH
+1016131	بورت واشنطن	US	Port Washington	ويسكونسن
+275221	Pavia	PH
+976675	بورت جيرفيس	US	Port Jervis
+68269	فافيكون	CH	Pfäffikon
+953070	Parkano	FI
+2037513	بورت تشيستير	US	Port Chester
+184225	بودوج	RU	Pudozh
+1016944	Peterhead	GB
+685357	بورت رويال	JM	Port Royal
+846589	الرحل الجديد	MT	Paola
+4341186	Paba Upazila	BD
+935519	بينتيكتون، كولومبيا البريطانية	CA	Penticton
+1925091	بورت كلينتون	US	Port Clinton
+639340	باندو، أوروغواي	UY	Pando
+2443698	Palm City	US
+503362	بيرباوم	DE	Pyrbaum
+1991268	بورفؤاد	EG	Port Fuad
+179361	بيتوخوفو	RU	Petukhovo (town), Kurgan Oblast
+522639	بفرايمد	DE	Pfreimd
+657637	بروغرسو، يوكاتان	MX	Progreso de Castro
+2249295	بوري	IN	Pauri	أوتاراخند
+213281	Palo	PH
+75923	Pila	PH
+502947	برسات	DE	Pressath
+182906	بوليساييفو	RU	Polysayevo
+4493	Piadena	IT
+55598	بالايان	PH	Palayan
+2308188	بورسيل	US	Purcell
+543883	بيري	US	Perry	آيوا
+315598	Pantukan	PH
+3350511	Parbatipur Upazila	BD
+80027	بطرسبورغ	US	Petersburg	ألاسكا
+10773	بغاو	DE	Pegau
+2465220	باتني	GB	Putney
+149060	Pochaiv	UA
+316259	بينامونغاجان	PH	Pinamungajan
+51098	Peñaflor	CL
+178152	بيرفوز	RU	Perevoz
+51083	بارال	CL	Parral
+1876182	برشمبه	TR	Perşembe
+1029174	باول	US	Powell	وايومنغ
+934619	بري فينج	KH	Prey Veng
+22080932	Poro Region	CI
+620301	برينستون	US	Princeton	تكساس
+169135	Pantelimon	RO
+798906	Penrith	GB
+1807259	بورتلاند	US	Portland	إنديانا
+555876	Pleszew	PL
+1509552	بولسبو	US	Poulsbo
+1011116	بورتولا فالي	US	Portola Valley
+955539	بيريفيل	US	Perryville
+1025966	فطاني	TH	Pattani
+1251087	بويرتو وليمز	CL	Puerto Williams
+713336	Pingzhen District	TW
+299987	Pozza di Fassa	IT
+1410885	بولاسكي	US	Pulaski	تينيسي
+2736707	بارك سيتي	US	Park City	كانساس
+156208	Parang	PH		شبه جزيرة زامبوانجا
+298706	Palani	IN
+695360	بالانا	RU	Palana
+3296010	برونيدال	US	Prunedale
+1992191	بيووكي	US	Pewaukee
+170711	بالابيه	BW	Palapye
+482412	بروفيدنس	US	Providence	يوتا
+2502256	بغمان	AF	Paghman
+502636	بريكسنشتات	DE	Prichsenstadt
+67398	بايك رود	US	Pike Road
+483030	بليزانت فيو	US	Pleasant View
+997462	بيرميشلياني	UA	Peremyshliany
+585620	بريمنتس	DE	Premnitz
+858476	بريلي	LV	Preiļi
+315314	Pikit	PH
+867480	باس كريستيان	US	Pass Christian
+275243	Pototan	PH
+79213	بيدمونت	US	Piedmont	ألاباما
+532344	Parsippany-Troy Hills	US
+990573	Pyhäjärvi	FI
+916314	باركر	US	Parker	أريزونا
+1022127	بورت ألبيرني، كولومبيا البريطانية	CA	Port Alberni
+80101	بيا ريدج	US	Pea Ridge	أركنساس
+1772588	بورتو والتر	BR	Porto Walter
+174255	Pilar	PH		سوروسوغون
+107578	Pinamalayan	PH
+1855693	Passi	PH
+1001326	Pyskowice	PL
+222964	Pécel	HU
+2566460	Punganur	IN
+407570	بشترة	BG	Peshtera
+1822794	Pueblo West	US
+755602	باسادينا	US	Pasadena	ماريلند
+210565	باركلاند	US	Parkland	واشنطن
+2923146	برينستون	US	Princeton	كنتاكي
+572006	بوتبوس	DE	Putbus
+2191790	بيري	US	Perry	أوكلاهوما
+746968	بورتو , بيناسكو	MX	Puerto Peñasco
+1019626	منطقة برويت	TH	Prawet
+79917	باريس	US	Paris	أركنساس
+1014564	Puerto Francisco de Orellana	EC	Coca
+173479	Palimbang	PH
+574791	بايتس	DE	Peitz
+270196	Petrogradsky District	RU
+2797403	بولس فالي	US	Pauls Valley
+53887	بلاو آم زيه	DE	Plau am See
+590620	Purkersdorf	AT
+46521	باديرنو ديل غرابا	IT	Paderno del Grappa
+1026270	بايتا	PE	Paita
+1017624	بورتاج لابريري	CA	Portage la Prairie
+760230	Prymorsk	UA
+1752991	Puerto Escondido	MX
+7197966	Pirganj Upazila	BD		مقاطعة رانجبور
+3344922	فتنيتلا	BD	Patnitala Upazila
+2228008	برينستون	US	Princeton	منيسوتا
+191590	Placer	PH		ماسبات
+842934	Püspökladány	HU
+3193	جزيرة بويل	DE	Poel
+184242	بوستوشكا	RU	Pustoshka
+2436255	بورت وينتورث	US	Port Wentworth
+682639	بونتشاتولا	US	Ponchatoula
+1021164	Pontypool	GB
+1991722	بروتشتيب	MK	Probištip
+606988	برات	US	Pratt
+1013526	Puerto Ayora	EC
+65273	Plan-les-Ouates	CH
+2415307	بيتروفسكي	UA	Petrovo-Krasnosillia
+2152074	باهوكي	US	Pahokee
+14201950	بوليغيروس	GR	Polygyros
+178322	بيتروف فال	RU	Petrov Val
+7130246	Panchagarh Sadar Upazila	BD
+666577	Pressbaum	AT
+42017	Pozorrubio	PH
+59749	Padre Garcia	PH
+7197965	Pirgachha Upazila	BD
+504103	بريسيغ	DE	Pressig
+403100	بلنيتسا زدري	PL	Polanica-Zdrój
+2201876	Presidente Franco District	PY
+155259	Panglima Sugala	PH
+576156	باكستون	US	Paxton	إلينوي
+79303	بينسون	US	Pinson	ألاباما
+3346068	Patuakhali Sadar Upazila	BD
+1075086	بيمبروك	CA	Pembroke
+3347629	Palashbari Upazila	BD
+511363	بيلسينغ	DE	Pilsting
+4384409	Puthia Upazila	BD
+356204	Panay	PH
+256119	Palm River-Clair Mel	US
+213303	Palompon	PH
+80077	بيغوت	US	Piggott
+270114	Petrodvortsovy District	RU
+4846515	بيشتري كورنرز	US	Peachtree Corners
+994977	باغوسا سبرينغز	US	Pagosa Springs
+574886	بيتسفيلد	US	Pittsfield	إلينوي
+1001243	Pszów	PL
+660468	Paternion	AT
+390605	Plužine	ME
+2117001	باولا	US	Paola
+285293	ببر بايك	US	Pepper Pike
+1150740	بوهوسكا	US	Pawhuska
+842923	Pomáz	HU
+1924427	بارك رابيدز	US	Park Rapids
+2674278	بياس	TR	Payas
+256045	Pio Duran	PH
+662505	بلدة بيرل	DE	Perl
+589880	Pucioasa	RO
+1019590	منطقة باسي تشاروين	TH	Phasi Charoen
+754681	بيري هال	US	Perry Hall
+1947514	باموق أووة	TR	Pamukova district
+482813	بلين سيتي	US	Plain City
+2042845	Pace	US
+111883	بودجو بيرني	IT	Poggio Berni
+54464	Pilar	PH		باتان
+1914726	بولك سيتي	US	Polk City
+3346084	Paikgachha Upazila	BD
+51063	Padre Las Casas	CL
+768714	بورتاداون	GB	Portadown
+2483828	Parvathipuram	IN
+208886	Pamplona	PH		كامارينس سور
+1864767	فيلوماث	US	Philomath
+506444	برتزفيلد	DE	Pretzfeld
+945047	Port St. John	US
+967048	Pacific	US
+5158052	فاسير مس	MY	Pasir Mas
+995014	بيمبروك بارك	US	Pembroke Park
+1399190	بورت واشنطن	US	Port Washington	نيويورك
+503149	بلايشتاين	DE	Pleystein
+1025266	Pathanamthitta	IN
+628969	Pfaffenhofen an der Roth	DE
+755039	باركفيل	US	Parkville	ماريلند
+1179844	Pınarbaşı	TR		ولاية قيصرية
+2099152	Plaza de la Revolución	CU
+771447	Parkent	UZ
+861701	بلاسيتاس	CU	Placetas
+2916666	Poria Illit
+431631	بورت نيتشز	US	Port Neches
+357311	Pangantucan	PH
+56575	Palauig	PH
+259694	بولتار	SK	Poltár
+79501	بريري غروف	US	Prairie Grove
+3349619	Patgram Upazila	BD
+575496	بينكنيفيل	US	Pinckneyville
+1009235	Pontefract	GB
+2734083	Palasa Kasibugga	IN
+3349924	Phulbari Upazila	BD
+2258177	Palm Valley	US
+654169	Penonomé	PA
+142271	بوينت كلير	CA	Pointe-Claire
+50978	Puszczykowo	PL
+51120	Porvenir	CL
+4385002	Phulpur Upazila	BD
+1019852	Pustomyty	UA
+4342499	Palash Upazila	BD
+2776285	Porat
+675854	Puyloubier	FR
+119542	بينهورست	US	Pinehurst	كارولاينا الشمالية
+981108	بليزانتون	US	Pleasanton
+2563530	Pithapuram	IN
+706544	Puli Township	TW
+3345907	بنج بيبي	BD	Panchbibi Upazila
+4383841	فوربادالة	BD	Purbadhala Upazila
+530634	Pilisvörösvár	HU
+2888780	Poria – Neve Oved
+3315681	بالما	MZ	Palma
+1953119	باسو دي لوس ليبريس	AR	Paso de los Libres
+2667290	Prague 6	CZ
+2078145	بيغون فورغ	US	Pigeon Forge
+304654	Pigcawayan	PH
+961469	بليزانت هيل	US	Pleasant Hill	ميزوري
+1004488	بالاندوكين	TR	Palandöken district
+1990254	بلاكيومين	US	Plaquemine
+4343904	Pangsha Upazila	BD
+276132	Pecica	RO
+1491106	بور بويت	CI	Port-Bouët
+1023529	بلاتفيل	US	Platteville
+576162	بانا	US	Pana
+356292	Pontevedra	PH		كابيز
+978511	بيكان غروف	US	Pecan Grove
+3346638	Patharghata Upazila	BD
+427792	بنارث	GB	Penarth
+13419437	Pirganj Upazila	BD		إقليم رنكبور
+49327	Peñablanca	PH
+2686587	Prague 4	CZ
+80078	بريسكوت	US	Prescott	أركنساس
+1018157	بورتسهيد	GB	Portishead
+839783	Prelog	HR
+257428	Pinkafeld	AT
+324903	Poddębice	PL
+974325	بالمفيو	US	Palmview
+129989	باروان	US	Parowan
+2354644	بورتلاند	US	Portland	تينيسي
+156195	Pangutaran	PH
+195040	Pamplona	PH		أورينتال نيغروس
+1183864	بن هيلز	US	Penn Hills
+1861513	Parras de la Fuente	MX
+2718721	Phalodi	IN
+575602	بارك سيتي	US	Park City	إلينوي
+749977	بارول	US	Parole
+1787188	بورتسموث	US	Portsmouth	رود آيلاند
+132574	Polanco	PH
+397633	Pleternica	HR
+492577	Patnongon	PH
+374423	باركشتاين	DE	Parkstein
+482784	بيري	US	Perry	يوتا
+908546	بورس	BE	Puurs
+1014155	برايري دو شين	US	Prairie du Chien
+195477	Pontevedra	PH
+3345211	Porsha Upazila	BD
+1185835	بيتستون	US	Pittston
+129976	بانغويتش	US	Panguitch
+2368129	Pinewood	US
+1570359	بليموث	US	Plymouth	ويسكونسن
+2343396	Parczew	PL
+513303	بفيفنهاوزن	DE	Pfeffenhausen
+1663450	بورتلاند	AU	Portland
+473316	منطقة فراي كانونج	TH	Phra Khanong
+1945739	Puttur	IN
+926275	بورت رويال	US	Port Royal
+1018341	Přelouč	CZ
+3349061	Phulchhari Upazila	BD
+1010115	Palekh	RU
+953562	بارك هيلز	US	Park Hills
+137813	President Quirino	PH
+356231	Panitan	PH
+316275	Poro	PH
+492545	Pandan	PH		آنتيك
+1148057	بوميروي	US	Pomeroy
+3625575	بلدية برشتينة		Prishtina Municipality
+156180	Panglima Estino	PH
+1960123	بيراما، أتيكي	GR	Perama
+1089732	Pennsauken	US
+1779576	بوخران	IN	Pokhran
+315334	President Roxas	PH		Soccsksargen
+960219	باركفيل	US	Parkville	ميزوري
+3146	جزيرة بيلورم	DE	Pellworm
+637647	باستو	HU	Pásztó
+258359	بروخوروفكا, أوبلاست بيلغورود	RU	Prokhorovka, Belgorod Oblast
+988169	Prabuty	PL
+988074	Piechowice	PL
+2443501	Palmetto Estates	US
+2227534	Pandua	IN
+1911242	بوكاهونتاس	US	Pocahontas	آيوا
+973057	برايري فيو	US	Prairie View
+573621	Pereshchepyne	UA
+747388	برينستون	US	Princeton	فيرجينيا الغربية
+373582	بليخ	DE	Plech
+356759	Paracale	PH
+156159	Pandami	PH
+816342	Paranas	PH
+772160	Palvancha	IN
+356266	Pilar	PH		بيسايا الغربية
+958219	بمبروك	US	Pembroke
+842239	Preobrazhenskoye District	RU
+1247815	بيترسفيلد	GB	Petersfield
+755199	Plainfield	US
+3346791	Phultala Upazila	BD
+982391	باركر	US	Parker	تكساس
+55567	Pantabangan	PH
+785296	Pivdenne	UA
+988651	Pasłęk	PL
+1635196	بورت لوكو	SL	Port Loko
+641383	Phetchaburi	TH
+964732	بلينتيوود	US	Plentywood
+314944	Padada	PH
+955717	Pietrykaŭ	BY
+2304224	بطرسبورغ	US	Petersburg	إنديانا
+56461	Pura	PH
+1506861	باسيفيك	US	Pacific
+999098	منطقة فايا تاي	TH	Phaya Thai
+1025788	بينرين	GB	Penryn
+984865	Peralta – Azkoien	ES
+953892	بيفيلي	US	Pevely
+2432951	بيبريل	US	Pepperell
+2004387	بلدختر	IR	Pol-e Dokhtar
+720891	Ponnur	IN
+149009	Poręba	PL
+156107	Panamao	PH
+996786	بورت أورفورد	US	Port Orford
+1320204	Phú Mỹ	VN
+982504	بورت إيزابيل	US	Port Isabel
+288160	بريفيليا	UA	Pryvillia
+206197	Pieszyce	PL
+1014296	ريف بروفيدينيا	RU	Provideniya
+155839	Placer	PH		كاراجا
+107585	Pola	PH
+735815	برنجافور	BA	Prnjavor
+603592	بونتا ألتا	AR	Punta Alta
+36049	Paracelis	PH
+2536875	بيمبروك	US	Pembroke	ماساتشوستس
+42801	Perego	IT
+35873	Pinukpuk	PH
+1762242	Pembroke	GB
+175100	Palapag	PH
+751352	Plopeni	RO
+754376	بايك كريك	US	Pike Creek
+1792999	Porto Murtinho	BR
+274022	Piagapo	PH
+1068595	Puttaparthi	IN
+1522393	بارما	US	Parma	أيداهو
+175115	Pambujan	PH
+2005276	بورت جيبسون	US	Port Gibson
+405384	Pilar	PH		بيسايا الوسطى
+2367394	Pechatniki District	RU
+1013914	Polička	CZ
+868553	باليني	GR	Pallini
+2029607	بينفيل	US	Pineville
+278678	Pomichna	UA
+744546	بابايشطون	FR	Papaichton
+3345133	Pakundia Upazila	BD
+274037	بونا بايابوا	PH	Poona Bayabao
+945484	Pasvalys	LT
+2071681	Prague 8	CZ
+55568	Peñaranda	PH
+156225	Pata	PH
+2355741	Port Salerno	US
+1027142	Pelplin	PL
+1086818	بالميرا	US	Palmyra	نيوجيرسي
+274313	Pantao Ragat	PH
+29689	بيدمونت	US	Piedmont	أوكلاهوما
+1921059	Pedro Meoqui	MX
+2629400	برديس	IR	Pardis
+3476984	بلينفيو	US	Plainview	نيويورك
+911558	Putnok	HU
+986912	Poniatowa	PL
+104011	Polillo	PH
+986091	Piława Górna	PL
+3348479	Pirojpur Sadar Upazila	BD
+2287007	Ponda	IN
+212735	Pandag	PH
+990298	برتك	TR	Pertek
+1637671	بيلايا	GR	Pylaia
+39480	بورثكاول	GB	Porthcawl
+661912	Pottendorf	AT
+508485	بالميتو	US	Palmetto	جورجيا
+7135454	برند	IR	Parand
+274343	Poona Piagapo	PH
+720560	بيشوا	IR	Pishva
+39591	Pasuquin	PH
+988574	Paczków	PL
+405801	Provadia	BG
+720608	باوه	IR	Paveh
+19258	برينياس	AL	Prrenjas
+39559	Pagudpud	PH
+1916489	بريستون	US	Preston	منيسوتا
+1015146	بويبت	KH	Poipet
+49331	Piat	PH
+1845421	Pine Castle	US
+75899	Paete	PH
+49324	Pamplona	PH		كاغايان
+753876	Portland	US
+2291270	بيلستانت برايري	US	Pleasant Prairie
+522494	Paranhos	BR
+629314	بولخ	DE	Polch
+122827	Paglat	PH
+964417	بيكوليار	US	Peculiar
+196207	Plaridel	PH		مينداناو الشمالية
+2010576	Penistone	GB
+988658	Połaniec	PL
+2419449	Polgár	HU
+1093360	برنستون ميدوز	US	Princeton Meadows
+2428263	باوا	CF	Paoua
+75910	Pakil	PH
+7238075	Prairieville	US
+577602	Prague 5	CZ
+191558	Palanas	PH
+131941	Payao	PH
+883362	بونتا جوردا	BZ	Punta Gorda
+1508577	برايري ريدج	US	Prairie Ridge
+406068	Popovo	BG
+390177	Petřvald	CZ
+174269	Prieto Diaz	PH
+356313	President Roxas	PH		كابيز
+2418224	بيلهام	US	Pelham	نيوهامبشير
+668674	Pregarten	AT
+274329	Pantar	PH
+921953	برواري	TR	Pervari
+845575	Pilis	HU
+1203794	Point Roberts	US
+1094368	Perico	AR
+1573453	Palenque	MX
+934294	باريس	US	Paris	مين
+3571645	Pamplona metropolitan area	ES
+430313	بورتو كزافييه	BR	Porto Xavier
+673333	Pöllau	AT
+19775	بوترز بار	GB	Potters Bar
+103996	Pitogo	PH
+1962279	Pénjamo	MX
+1634223	Panajachel	GT
+950398	Písac	PE
+3349084	Pallabi Thana	BD
+1962617	Pukalani	US
+741594	بن يان	US	Penn Yan
+52896	Pniewy	PL
+899454	Panciu	RO
+463437	Panchgani	IN
+1890767	بيكشور روكز	US	Picture Rocks
+2127460	Panthersville	US
+2034478	Progress Village	US
+994245	بودوييفو		Podujeva
+75918	Pangil	PH
+1896233	Phalaborwa	ZA
+958159	بيلهام	US	Pelham	نيويورك
+51076	بانجويبولي	CL	Panguipulli
+405663	Pavlikeni	BG
+50102	Palanan	PH
+2076221	Plymouth	US		نيوهامبشير
+51585	بوزو ألمونتي	CL	Pozo Almonte
+685452	بريوتوفو	RU	Priyutovo
+405991	Parvomay	BG
+966990	فونغسالي	LA	Phongsālī
+1014278	بانوراما، ثيسالونيكي	GR	Panorama
+2071648	Perote	MX
+55385	Palpalá	AR
+769846	بشقند	UZ	Piskent
+325631	Pajęczno	PL
+932806	Polgárdi	HU
+2446095	Plainville	US		كونيتيكت
+3411169	بيابون	MM	Pyapon
+1909281	بويرتو آيسن	CL	Puerto Aysén
+39573	Paoay	PH
+2507200	بلدية برزرين		Prizren Municipality
+1756940	Planá	CZ
+275981	Podu Iloaiei	RO
+939049	Prestwick	GB
+973771	بينيتاس	US	Peñitas
+182327	بوليخني	GR	Polichni
+1021395	بيتربورو	US	Peterborough
+3299950	بلدية بليفليه	ME	Pljevlja Municipality
+405427	President Carlos P. Garcia	PH
+610341	Pogoanele	RO
+191581	Pio V. Corpus	PH
+637175	Plesetsk	RU
+1542741	بالميرس	BR	Palmares
+665366	Purgstall an der Erlauf	AT
+51097	Peumo	CL
+208919	Presentacion	PH
+51104	Pichidegua	CL
+158263	Polná	CZ
+667020	Pettenbach	AT
+569938	Praszka	PL
+3273288	بيرل ريفر	US	Pearl River
+195489	Pulupandan	PH
+51074	Palmilla	CL
+132570	Piñan	PH
+753869	Plymouth	US		كونيتيكت
+589958	بولوك بينيس	US	Pollock Pines
+2229494	Panruti	IN
+922329	Pisa	GR
+1484880	Putnam	US
+2743565	Prague 13	CZ
+1365823	Phichit	TH
+2671434	بلوير	US	Plover
+1211346	Phetchabun	TH
+844312	Pregrada	HR
+764315	Puceul	FR
+175909	Pittsford	US
+4378499	Prikubansky Okrug	RU
+255702	Pasing-Obermenzing	DE
+723164	Pap	UZ
+2463923	Pebble Creek	US
+373340	محافظة براشواب خيرى خان	TH	Prachuap Khiri Khan
+3635824	Parshuram Upazila	BD
+30062	Pudtol	PH
+1197824	بيليبت	IN	Pilibhit
+1020874	Přeštice	CZ
+851021	Pâncota	RO
+13058605	Pekua Upazila	BD
+20297997	Puruándiro	MX
+212707	Pagalungan	PH
+51102	Pica	CL
+682657	Pelabuhan Belawan	ID
+2056505	بونته فيردا بيتش	US	Ponte Vedra Beach
+3709653	بيرينتون	US	Perinton
+2116642	بليمووث	US	Plymouth
+985528	Przysucha	PL
+2628384	بدرنالس	DO	Pedernales
+1376301	بولاسكي	US	Pulaski	فرجينيا
+132284	Pitogo	PH		شبه جزيرة زامبوانجا
+2248783	Piraziz	TR
+213323	Pastrana	PH
+1376808	بورسيلفيل	US	Purcellville
+2045165	Pyershamayski District	BY
+2430755	بليسانتفيل	US	Pleasantville
+3429934	بالامينر	IN	Palamaner
+2718080	Pukhrayan	IN
+1084744	بومونا	US	Pomona	نيوجيرسي
+1076130	Piliscsaba	HU
+1518011	باول	US	Paul	أيداهو
+405654	Pirdop	BG
+107493	Paluan	PH
+1641736	Pohořelice	CZ
+39616	Piddig	PH
+2117481	Puerto Morelos	MX
+2307889	Point Pedro	LK
+40466	Pugo	PH
+767738	Puerto Nariño	CO
+2496764	باترسون	US	Patterson	لويزيانا
+2010201	باركر	US	Parker	كارولاينا الجنوبية
+2592708	Pattoki	PK
+693035	بونتون بيتش	US	Pontoon Beach
+2367649	Pokrovskoye-Streshnevo District	RU
+1019440	منطقة بوم برأب سترو فا	TH	Pom Prap Sattru Phai
+103981	Patnanungan	PH
+1009290	Pudsey	GB
+1004613	بوسخوف	TR	Posof
+7144399	Patigi	NG
+179539	محافظة فاتهالونج	TH	Phatthalung
+103987	بيريز	PH	Perez
+2104746	بورت جفرسون	US	Port Jefferson
+2491858	Pine Ridge	US
+2054961	Partille	SE
+2393650	Pelican Bay	US
+1236193	بايانيا	GR	Paiania
+161914	Pieńsk, Lower Silesia	PL
+2995564	بنجكور	PK	Panjgur
+123163	Pandan	PH		كاتاندوانه
+1672897	بيدلي	US	Pedley
+706520	بوزي	TW	Puzi City
+2565536	باليرمو	US	Palermo
+1022943	Potsdam	US
+1207122	محافظة فاياو	TH	Phayao
+162782	بورت أنطونيو	JM	Port Antonio
+3709152	بينفيلد	US	Penfield
+1280603	Piwniczna-Zdrój	PL
+103976	Panukulan	PH
+2453742	بينر	GB	Pinner
+772458	Połczyn-Zdrój	PL
+960540	بينغري	US	Pingree Grove
+263005	بانت ماكاسار	TL	Pante Macassar
+1006155	Piriápolis	UY
+927849	بيني غرين	US	Piney Green
+608674	بلانالتو بارانا	BR	Planalto
+276168	Pătârlagele	RO
+1014456	Puerto Suárez	BO
+923541	بورتو ديسادو	AR	Puerto Deseado
+2056085	Popovača	HR
+29102	Pidigan	PH
+2012385	Porto Esperidião	BR
+4377895	Privolzhsky District	RU
+1516780	بلومير	US	Plummer
+1026219	بوناتا، بوليفيا	BO	Punata
+1365723	باثوم ثاني	TH	Pathum Thani
+274031	بيكونغ	PH	Picong
+1369892	بيت ميدوز، كولومبيا البريطانية	CA	Pitt Meadows
+50992	Pobiedziska	PL
+2507287	Peja Municipality
+25562337	Peddapuram	IN
+949907	بالانبور	IN	Palanpur
+297511	بانفل	IN	Panvel
+755052	بوليسفيل	US	Poolesville
+1802900	برانشيتا	BR	Pranchita
+1803627	باتو براغادو	BR	Pato Bragado
+3133884	Palo Negro	VE
+935250	Pusztaszabolcs	HU
+274047	Pualas	PH
+7252767	Proviso Township	US
+2552416	بوسين	US	Posen
+141551	بينكورت	CA	Pincourt
+1401243	بارتينيت		Partenit
+51601	Purranque	CL
+39629	Pinili	PH
+2228545	Pulivendula	IN
+2376868	باولدن	US	Paulden
+316245	Pilar	PH		بيسايا الوسطى
+3490864	Prague 11	CZ
+2104752	Port LaBelle	US
+29109	Pilar	PH		أبرا
+2046587	Pakenham	AU
+860399	Podujeva Municipality
+955668	بورتو سان جوليان	AR	Puerto San Julián
+1017247	Podbořany	CZ
+1803472	Pérola d'Oeste	BR
+2605372	Pabellón de Arteaga	MX
+1490045	Prague 7	CZ
+1017590	Plottier	AR
+2447258	Paracho de Verduzco	MX
+769908	بايتوق	UZ	Paytug
+4380737	Promyshlenny City District	RU
+1003559	برستويتش	GB	Prestwich
+2536981	Plainville	US		ماساتشوستس
+2000138	بروغريسو	UY	Progreso
+867159	بخته آباد	UZ	Paxtaobod, Andijan Region
+591285	Piatra-Olt	RO
+633430	Parkway–South Sacramento	US
+173713	Padre Burgos	PH
+784824	Pembroke Dock	GB
+6644903	Parkway	US
+2556849	بل دشت	IR	Poldasht
+2475612	Pappinisseri Grama Panchayat	IN
+2563472	Pedana	IN
+2886392	Palatine Township	US
+252184	Pinabacdao	PH
+458242	Porz	DE
+274015	Pagayawan	PH
+2542786	Parangipettai	IN
+3554474	بيريا، ثيسالونيكي	GR	Peraia
+17895	بامسطن	AU	Palmerston
+2991100	ريف بانوكو	MX	Pánuco
+155830	Pilar	PH		كاراجا
+2338831	بيفكي	GR	Pefki
+51598	Punitaqui	CL
+1962831	Prospekt Vernadskogo District	RU
+51602	Purén	CL
+2227344	Paschim Punropara	IN
+1286898	Peščenica – Žitnjak	HR
+1019922	بتركة	TR	Pütürge district
+2674237	برين	US	Prien
+1377350	بيميت هيلز	US	Pimmit Hills
+2228775	Phulia	IN
+51595	Puerto Octay	CL
+1932982	Plainsboro	US
+13139059	Pattan Tehsil	PK
+1181692	بارك فورست	US	Park Forest Village	بنسيلفانيا
+10989700	Piduguralla	IN
+2045200	Partyzanski District	BY
+664156	باسو دي لوس توروس	UY	Paso de los Toros
+2049147	Panauti	NP
+4859821	بلدية بلاف	ME	Plav Municipality
+2001413	بوكلينجتون	GB	Pocklington
+2690524	Peckham	GB
+276083	Potcoava	RO
+935863	بورتر	US	Porter
+3470873	Phelan	US
+2000499	Pūpūkea	US
+2733443	Panchla	IN
+1019429	بدر	SN	Podor
+7124541	Pahartali Thana	BD
+4349424	Pervomayskiy Raion	RU
+2393514	Palm Springs North	US
+1021638	بورت ماثورين	MU	Port Mathurin
+7127461	باليتوا	MM	Paletwa
+593012	بيورا هايتس	US	Peoria Heights
+7130341	Panchlaish Thana	BD
+2539237	باكستون	US	Paxton	ماساتشوستس
+1005428	Przemków	PL
+3348608	Panchhari Upazila	BD
+940880	بروغريس	US	Progress
+14229374	Pileru	IN
+2571410	ريف بيهيهيابان	MX	Pijijiapan
+1935259	Peacehaven	GB
+147524	Peel	IM
+173723	Pintuyan	PH
+196191	Panaon	PH
+104005	Plaridel	PH
+1089874	Pennsville	US
+7195880	بينيروس	BR	Pinheiros District
+35866	Pasil	PH
+2097756	Puerto Villarroel	BO
+2991369	Puente de Ixtla	MX
+2055651	باسو دي كاراسكو	UY	Paso Carrasco
+1786145	Port Glasgow	GB
+17154744	Promyshlenny District	RU		كراي ستافروبول
+2222368	بلدة بليموث	US	Plymouth Charter Township
+287296	Podsused – Vrapče	HR
+769384	Paxtakor	UZ
+3346548	بلاسي	IN	Palashi
+2670995	بازار	TR	Pazar	ولاية توقاد
+999632	Pakość	PL
+3304309	Pirituba District	BR
+972589	بريميرا	US	Primera
+2092325	Pickering	GB
+631483	Punta de Mata	VE
+767858	Pershore	GB
+2854511	بيري هايهتس	US	Perry Heights
+3367230	Pasaje	EC
+1438931	باركسفيل، كولومبيا البريطانية	CA	Parksville
+2112814	بيشين	IR	Pishin
+1184533	Parkville	US
+324880	Proszowice	PL
+2428683	بيرث	CA	Perth
+3354033	Porsgrunn/Skien	NO
+605513	باركس	AU	Parkes
+2079502	Peterlee	GB
+490579	Pedra Badejo	CV
+2073224	Petauke	ZM
+3460279	بورت جيفيرسون ستيشن	US	Port Jefferson Station
+1763105	بارسيان	IR	Parsian
+3490843	Prague 12	CZ
+1976655	بريسكوت	GB	Prescot
+2007807	Poykovsky	RU
+2157550	Prague 14	CZ
+16426501	Poiana Mare	RO
+1502856	باركوود	US	Parkwood
+192646	Panganiban	PH
+1011507	Peebles	GB
+580140	باتشوغو	US	Patchogue
+2657612	Pawcatuck	US
+7169935	Perry Township	US		إنديانا
+4359843	Pisochyn	UA
+2111215	Privolzhsky, Saratov Oblast	RU
+4360151	Petatlán	MX
+970011	بيكان بلانتشن	US	Pecan Plantation
+1985435	Pacora	PA
+589347	بوسيليبو	IT	Posillipo
+2359114	Powdersville	US
+2058200	Pike Creek Valley	US
+918470	Pavlovskaya, Krasnodar Krai	RU
+2090114	Prudhoe	GB
+3708246	فيليبستاون	US	Philipstown
+1021562	باولي	US	Paoli
+3250721	Pleasant Valley	US
+2628088	Pogar	RU
+29094	Peñarrubia	PH
+1011428	Penicuik	GB
+1572109	Poland	US
+3246361	Pasrur	PK
+30891258	Pravoberezhny District	RU
+888210	برندك	IR	Parandak
+2072540	Paraíso	MX
+3452272	بلاينيدج	US	Plainedge
+2341393	Padrauna	IN
+7136717	Parelheiros District	BR
+2113350	Prospect	US
+988522	فريبولنوي	RU	Privolnoye
+2321329	Poulton-le-Fylde	GB
+7159046	Peddapalli	IN
+7128665	Palos Township	US
+2117685	Pujilí	EC
+7207994	بوينت كوك	AU	Point Cook
+2417121	Plaistow	US
+1020104	Primero de Enero	CU
+1365804	براتشين بوري	TH	Prachin Buri
+141783	بورت كارتير	CA	Port-Cartier
+51106	Pinto	CL
+3399549	Portuense	IT
+3367774	Paso de Ovejas	MX
+1183705	باكستونيا	US	Paxtonia
+3313437	بورتاج ليكس	US	Portage Lakes
+133458081	Palma	ES
+1186235	Páty	HU
+2368313	Pervomaiske	UA
+204587	Phang Nga	TH
+10347266	Pedreira District	BR
+2297538	باليسا	UG	Pallisa
+4380523	Proletarsky District	RU
+946533	بلامستد	GB	Plumstead
+4349421	Pervomaysky District	RU		أودمورتيا
+3478240	Piñon Hills	US
+2568545	Princes Risborough	GB
+141385	بريفوست	CA	Prévost
+645979	بيمبروك	US	Pembroke	نيوهامبشير
+51086	Pelluhue	CL
+733057	بوكيكو	NZ	Pukekohe
+1270755	باوند ريدج	US	Pound Ridge
+663058	بوبلار غروف	US	Poplar Grove
+1836445	بلاسيتاس	US	Placitas
+1015063	بويتو	CD	Pweto
+966322	Plainfield Township	US		إلينوي
+3430034	Pakala	IN		أندرا برديش
+1019405	Priozersk
+6644607	Plumas Lake	US
+1115332	Paraparaumu	NZ
+593695	Panna	IN
+746407	Palić	RS
+599678	بويل ريفر، كولومبيا البريطانية	CA	Powell River
+7205889	بليمبتون	GB	Plympton
+3490834	Prague 15	CZ
+7167709	Perdizes District	BR
+3452762	بيلهام مانور	US	Pelham Manor
+170254	بيرو	US	Peru	نيويورك
+81562	Pico Truncado	AR
+7181259	فيلبس	US	Phelps
+7162811	Penha District	BR
+800072	Prymorskyi
+2117512	Puerto Rico de Gran Canaria	ES
+63883	بييمونتي	US	Piedmont
+4378969	Prioksky City District	RU
+1021749	Poltavskaya	RU
+2563502	Pamur	IN
+6067717	Payshanba	UZ
+508016	Penwortham	GB
+1013799	Pankovka	RU
+2572975	Penukonda	IN
+2031369	Pirané	AR
+2568397	Peralassery Grama Panchayat	IN
+2567960	بانج	TJ	Panj
+2415492	بارما	US	Parma	نيويورك
+256494	Paco	PH
+1020830	بل سفيد	IR	Pol-e Sefid
+2614187	بيربكران	IR	Pir Bakran
+816320	Pagsanghan	PH
+7124773	Pailin Municipality	KH
+3402298	Prenestino-Labicano	IT
+748243	Pequannock	US
+7231462	Portage Township	US		إنديانا
+10348806	Perus District	BR
+1753980	بره سر	IR	Pareh Sar
+9043677	Prairie Township	US		ميزوري
+1949370	بيتو	MX	Peto
+2092533	Pidvolochysk	UA
+10351379	Ponte Rasa District	BR
+2736099	Potton	GB
+2236621	Pitsea	GB
+142313	بونت روج	CA	Pont-Rouge
+20263708	Pesquería	MX
+2726653	بوكويو	PE	Puquio
+2239914	بورتستيورت	GB	Portstewart
+3500288	Poruba	CZ
+2567716	بينكويد	GB	Pencoed
+1279608	باكاسيامو	PE	Pacasmayo
+3025882	Poortugaal	NL
+4349422	Pervomaisky City District	RU
+7187342	Phool Nagar	PK
+713813	Pusin Township	TW
+2720731	Pawai	IN
+718388	Pitou Township	TW
+2722346	Pattiam Grama Panchayat	IN
+18632	Poynton	GB
+7195495	بينهورست	US	Pinehurst	ماساتشوستس
+2531632	باباغو	GR	Papagou
+2668994	بيني	US	Piney	أركنساس
+490991	Patacamaya	BO
+773103	Promyshlennaya	RU
+17069656	Patenga Thana	BD
+15474520	Pockau-Lengefeld	DE
+31508528	Pahamuddin	PH
+2629812	Parfino	RU
+3403182	Primavalle	IT
+2247524	Patchway	GB
+4363407	Pirojpur	BD
+2003829	بروغريس	RU	Progress
+1747381	بوليكاسترو	GR	Polykastro
+7193618	Pike Township	US		إنديانا
+1736327	Perstorp	SE
+1046627	أرتيوم	AZ	Pirallahı
+4378726	Primorsky District	RU		كراسنودار كراي
+14449054	Paotai Town	CN
+2027449	Pleasant Garden	US
+17082747	Pervomaysky District	RU		أوبلاست مورمانسك
+1928400	Puerto del Carmen	ES
+2004382	بسيخيكو	GR	Palaio Psychiko
+718356	Puyan Township	TW
+5676584	Penn Township	US		إنديانا
+2000517	Playa Blanca	ES
+424704	بورت كولبورن	CA	Port Colborne
+1020309	باكسان	LA	Pakxan
+1101657	Pianura	IT
+1663366	Pangody	RU
+4349419	Pervomaisky district	RU
+3388055	Pietralata	IT
+4359719	Piskivka	UA
+1238552	Portchester	GB
+2061265	Perito Moreno	AR
+1315847	بوزو كولورادو	PY	Pozo Colorado
+84492802	Prague 9	CZ
+2222099	Parakar	AM
+7199483	بلدة بيتسفيلد تشارتر	US	Pittsfield Charter Township
+1183878	Plymouth Meeting	US
+7997717	Plain Township	US		أوهايو
+1058352	Pingshi Town	CN
+2006534	Piketberg	ZA
+16685617	Pervorechenskiĭ raĭon	RU
+186823	Psebay	RU
+7204002	Pleasant Township	US		إنديانا
+55628478	Palorinya Refugee Settlement	UG
+2103859	Ponticelli	IT
+1503678	Picnic Point-North Lynnwood	US
+2407244	بلايستو	GB	Plaistow
+1027679	Portrush	GB
+976799	Pinehurst	US
+2733716	Panchpara	IN
+2030641	Pontardawe	GB
+3112889	Puerto Esperanza zarza	AR
+84492806	Prague 10	CZ
+2449192	Puente Nacional	MX
+3709168	باتيرسون	US	Patterson	نيويورك
+2120065	Pyshma	RU
+3045886	بيناردفيل	US	Pinardville
+2164623	بيوكا، ثيسالونيكي	GR	Pefka
+1770214	Piedra Blanca	DO
+1011753	Polazna	RU
+4380525	Proletarskiy District, Tver	RU
+2045449	Paranga	RU
+14092487	Puyuan	CN
+1017376	بوبونديتا	PG	Popondetta
+1018693	باسير جودانج	MY	Pasir Gudang
+16688234	Prigorodny District, Sverdlovsk Oblast	RU
+11698432	باولينغ	US	Pawling
+9056501	Pasadena Hills	US
+4349423	Pervomaysky District	RU		بانزا أوبلاست
+3708561	Pomfret	US
+1011210	Pichanal	AR
+1963910	Polegate	GB
+27768377	Pichucalco	MX
+986517	Pleasant Valley Township	US
+4373150	Porokhovye Municipal Okrug	RU
+2396169	Pindushi	RU
+3316257	بيا ريدج	US	Pea Ridge	فيرجينيا الغربية
+1152701	بيتا	GN	Pita
+2602993	Perehinske	UA
+3415029	Palakonda	IN
+3402297	Prenestino-Centocelle	IT
+1471471	Preston	AU
+3056115	Pazaryeri	TR
+7242055	بريستونبانز	GB	Prestonpans
+1018509	Polateli	TR
+2530831	Puerto Rico	AR
+16688878	Promyshlenny District	RU		أورنبرغ أوبلاست
+2270548	بالميرا	US	Palmyra	نيويورك
+7195813	Pingshan	CN
+24347675	Poblacion	PH		حاضرة مانيلا
+51588	Puchuncaví	CL
+2117434	Puerto Quijarro	BO
+23858165	Pedernales	EC
+1918003	Pembury	GB
+3015926	Pemberton Township	US
+3708790	Putnam Valley	US
+2222307	Proshyan	AM
+1026907	Petrove	UA
+718103	Podsljeme	HR
+2262154	بونتلند	GB	Ponteland
+3056024	Pınarbaşı	TR		ولاية قسطمونة
+3708701	Pompey	US
+2105756	Pospelikha	RU
+647678	Pogranichny	RU
+3709170	بيندلتون	US	Pendleton
+3051939	Paraisópolis	BR
+2152461	Paddock Wood	GB
+1635940	Passage West	IE
+525730	Perry	US
+981515	Paloma Creek South	US
+1743985	نهر السلام	CA	Peace River
+2228539	Podara	IN
+10345505	Parque do Carmo District	BR
+952273	بارك دلبلاتا	UY	Parque del Plata
+600486	Pavlovsk, Altai Krai	RU
+11061312	Pingyuan Town	CN		يونان
+4369132	Pokotylivka	UA
+1025278	Painavu	IN
+21746051	Panchagarh	BD
+9064894	Purépero de Echáiz	MX
+7231454	Portage Township	US		إنديانا
+2194250	Penkridge	GB
+11145297	Poji Town	CN
+5763389	برتو لوبيز	EC	Puerto López
+1194851	Padina	RS
+7200707	بلدة بلينفيلد	US	Plainfield Township
+1026312	بويرتو كيتو	EC	Puerto Quito
+1532147	Pan de Azúcar	UY
+14653298	Panjer	ID
+1001512	Priobye	RU
+2364410	برنزبول	GB	Perranzabuloe
+2035820	Padiham	GB
+3709166	Plattekill	US
+932809	Puerto Santa Cruz	AR
+2067240	Peetri	EE
+729579	Paschim Jitpur	IN
+7169940	Perry Township	US		إنديانا
+2017869	Plewiska	PL
+4347629	Paschkovskiy	RU
+3418911	Payakaraopeta	IN
+961647	Puerto Aventuras	MX
+3428861	Pamidi	IN
+3430158	Phirangipuram	IN
+25112769	Putatan	PH
+49998444	Purísima de Bustos	MX
+3132040	Puerto Píritu	VE
+4350907	Peresichne	UA
+6080540	Pleasure Point	US
+131412533	Paucarpata	PE
+2420257	باريز	IR	Pariz
+2072822	Pervomaysky, Korkinsky District, Chelyabinsk Oblast	RU
+21021064	Port Area	PH
+11061105	Pingquan Town	CN		خبي
+1958978	Pinxton	GB
+1615943	Partington	GB
+11004410	بيدرو كاربو	EC	Pedro Carbo
+62107142	Pueblo Nuevo Solistahuacán	MX
+1978638	Palaú	MX
+11060669	Pinggang	CN
+3397684	Pontarddulais	GB
+20224679	Papalotla	MX
+2671066	Pazarlar	TR
+986215	Proletarsky	RU
+13025379	Pu Chao Saming Phrai	TH
+1184824	Penn Wynne	US
+7169955	Perry Township	US		أوهايو
+2275292	Princes Town	GH
+20296317	Poncitlán	MX
+11060900	Pingding Town	CN		غوانغدونغ
+142516	برينسفيل	CA	Princeville
+2733579	Patulia	IN
+3130855	بويرتو أرمويلس	PA	Puerto Armuelles
+1744063	Ponoka	CA
+7138563	Parkland County	CA
+570245	Pinglin District	TW
+7137366	Paris Township	US		أوهايو
+7169916	Perry Township	US		إنديانا
+7178152	Peters Township	US
+6057403	Pajacuarán	MX
+13033789	Petropavlovka	RU
+1626079	Portachuelo	BO
+1973731	Poninka	UA
+47497	Puerto de Sagunto	ES
+4377638	Priargunsk	RU
+1003105	Pokrovske	UA		دنيبروبتروفسك أوبلاست
+11061264	Pingshu Town	CN
+106070997	Prague 17	CZ
+3365067	Pariaguán	VE
+17560547	Picnic Point	US
+2688796	Plantation	US
+3773723	Pelileo	EC
+1005332	Podyuga	RU
+11147663	Paitan Town	CN
+3372826	Proletariy	RU
+2659496	Plieščanicy	BY
+3400742	Pout	SN
+946109	Perton	GB
+11060736	Pingyuan Town	CN		يونان
+3416776	Pamarru	IN
+83294	Perivale	GB
+3514779	Ponazyrevo	RU
+11061093	Pingsha	CN
+282116	Pervomaysky, Kirov Oblast	RU
+10928772	Poxin	CN
+27498533	Pushkino urban settlement	RU
+3905664	Pirri	IT
+1027156	باسنلر	TR	Pasinler
+125766368	Ponce	US
+3392780	Poblados Marítimos	ES
+4377880	Privokzalny City District	RU
+1020236	Portlethen	GB
+1006973	Pawłowice	PL
+2070411	Pereyaslavka	RU
+3365096	Parioli	IT
+2105234	ليمين ماركوبولو، أتيكي	GR	Porto Rafti
+2227376	Parasia, West Bengal	IN
+10930141	Puqian Town	CN
+48741061	Palm Tree	US
+7128762	Paltan Thana	BD
+24014203	Pontevedra city	ES
+3400823	Pyle	GB
+2473540	Pishchanka	UA		مقاطعة فينيتسا
+972353	Polmont	GB
+4361259	بنكث	GB	Penketh
+7229448	Popodara	GN
+2106536	Pochinki	RU
+7228311	Pontllanfraith	GB
+4369422	Pokrovskoye	RU		روستوف أوبلاست
+3490557	Prague 22	CZ
+20264596	Pomoca	MX
+3420642	Polavaram	IN
+2997004	Prittlewell	GB
+11061126	Pinghai Town, Huidong	CN
+3900733	Peskovka	RU
+7264669	Pérez	AR
+986220	Puksoozero	RU
+7206808	Podili	IN
+3404200	Porth	GB
+1002960	Petropavlivka	UA
+12829865	Payariq	UZ
+13898741	Pan'an	CN
+13199990	Pajajaran	ID
+97172403	Porto - Saragozza	IT
+7259962	Punchana	PE
+167271	Pervomaysky, Zabaykalsky Krai	RU
+2733617	Parbbatipur	IN
+4819	Priladozhsky	RU
+1749154	Papparapatti	IN
+106070858	Prague 18	CZ
+1088400	Plumsted Township	US
+7205872	Plymouth Township	US
+427828	Poggioreale	IT
+3905064	Pimentel	DO
+7155362	Paulsgrove	GB
+1967388	Pryazovske	UA
+14585121	Puqian	CN
+4367298	Podgorensky	RU
+2448746	Pilsen 3	CZ
+10930153	Putian Town	CN
+2072817	Pervomaysky	RU		تامبوف أوبلاست
+3708700	Porter	US
+5131710	Paulton	GB
+2371612	Poretskoye	RU
+4221569	Pivnichne	UA
+7193761	Pilar	AR
+56250654	Palencia	ES
+11063391	Pangcun	CN
+7124891	Painesville Township	US
+3335264	Peschanokopskoye	RU
+4384486	Putyovka	RU
+11061291	Pingxiang Town	CN		قانسو
+3661389	Pitnak	UZ
+4376542	Pregradnaya	RU
+3924087	Prospect	AU		جنوب أستراليا
+2228640	Parashkol	IN
+2817214	Platnirovskaya	RU
+4274514	Palo Alto	MX
+3393068	Podiagouiné	CI
+2078708	Prosek	CZ
+7999441	Pekin Township	US
+1249698	Pendino	IT
+5672922	Porters Neck	US
+2096936	Piscinola	IT
+11149325	Pubagang Town	CN
+7206608	Podalakur	IN
+51884315	Pantelhó	MX
+4361999	Pechenihy	UA
+2120402	بوثيا	GR	Pothia
+750499	Poroshkovo	UA
+15630696	Petnjica Municipality	ME
+3388639	Pinciano	IT
+1656867	Presidencia de la Plaza	AR
+947993	Povarovo	RU
+7127972	Palm Beach	AU
+2725364	Pampas	PE
+932998	Perry Township	US		أوهايو
+2628532	Peresecina	MD
+7232838	Porumamilla	IN
+4359969	Piträç	RU
+4375705	Poyarkovo	RU
+7128276	Palmer Township	US
+13859056	Puyang Town	CN
+4347483	Pachelma	RU
+10928754	Potou	CN
+24012704	Pozuelo de Alarcón	ES
+7138110	بلدة بارك، مقاطعة أوتاوا	US	Park Township
+3847005	Pedro Escobedo	MX
+1972020	Purfleet-on-Thames	GB
+4344781	Parabel'	RU
+4382750	Pryamitsyno	RU
+21788686	Pobe	BJ
+3899034	بندلبري	GB	Pendlebury
+3089341	Petrolia	CA
+2586496	Pilsen 1	CZ
+19691775	Poselye	RU
+11069729	Pengcheng	CN
+3424123	Pattikonda	IN
+2095110	Pilna	RU
+925032	Pease Township	US
+9043330	Penn Township	US		آيوا
+2916104	Pyrmont	AU
+2227394	Palakurthi	IN
+824473	Penshurst	AU
+20297162	Progreso	MX		ولاية هيدالغو
+2228766	Pangachhiya	IN
+20294313	Peribán de Ramos	MX
+49287873	Paços de Ferreira	PT
+2605439	Pittstown	US
+14189399	Panxi Town	CN		يونان
+23993852	Pinto	ES
+14416464	Pimian Town	CN
+11080711	Panguan Town	CN
+1769306	Pine Township	US
+8011026	Poland Township	US
+7195248	Pine Lake Park	US
+315215	Pempelfort	DE
+2641647	Pulyny	UA
+642275	بيرشيس	US	Purchase
+2571047	Ponte Mammolo	IT
+11089797	Pu'er Town	CN
+1003738	Puerto Tirol	AR
+1073767	Pittsgrove Township	US
+7160468	Peerzadiguda	IN
+11069787	Pengjiazhai Town	CN		غوانغدونغ
+756550	Pumphrey	US
+1578938	بامبا ديل إنفيرنو	AR	Pampa del Infierno
+7193336	Pigeon Township	US
+7195821	Pingtan Town	CN
+7158967	Pedakakani	IN
+23983014	Puertollano	ES
+7191438	Piecki-Migowo	PL
+2081189	Pechenizhyn	UA
+7253669	Przymorze Wielkie	PL
+4353575	بوروسوزيرو	RU	Porosozero
+75047	Plumstead Township	US
+9060226	Piñeiro, Buenos Aires	AR
+4373589	Posevnaya	RU
+615707	Pedernales	VE
+49288119	Pombal	PT
+2494049	Pinchbeck	GB
+4344025	Panino	RU
+2733435	Purba Tajpur	IN
+10928757	Potou Town	CN
+3305306	Paris	CA
+4746020	Pimampiro	EC
+13025371	Pak Chong	TH
+7239330	Preakness	US
+4896227	Pachuquilla	MX
+7148657	Patton Township	US		بنسيلفانيا
+137700458	Paucarbamba	PE
+1013077	بورتو كريستو	ES	Porto Cristo
+3905220	Pinyug	RU
+20895287	Platón Sánchez	MX
+11173717	Pasteur	ID
+11089724	Purchaqchi Town	CN
+2918803	بوتس بوينت	AU	Potts Point
+7141839	Pascoe Vale	AU
+6271175	Punchbowl	AU
+2652368	Popilnya	UA
+141378	بليسيسفيل	CA	Plessisville
+61253275	Puente Moreno	MX
+7158969	Pedakurapadu	IN
+4379197	Pristen, Pristensky District, Kursk Oblast	RU
+3328129	Preesall	GB
+11182176	Pasirjati	ID
+1006101	Poienile de sub Munte	RO
+3322611	Pomabamba	PE
+2582516	Peasedown St John	GB
+925380	Pierce Township	US		أوهايو
+15310499	Phra Phutthabat	TH
+126540832	Prat de Llobregat, el	ES
+2733439	Paniara	IN
+20266141	Putla Villa de Guerrero	MX
+11184358	Pasirwangi	ID
+11061144	Pingzhou	CN
+11183064	Pasanggrahan	ID
+1623026	Port Melbourne	AU
+11063336	Pangkou Town	CN
+2089640	Poringland	GB
+990043	Pompano Beach Highlands	US
+7169962	Perry Township	US		إنديانا
+20208950	Petaquillas	MX
+7237995	Prairie Township	US		أوهايو
+624999	Pyeongchang	KR
+11060894	Pingdingbu Town	CN
+20231194	Palmarito Tochapan	MX
+5548758	Placilla de Peñuelas	CL
+7169065	Perkins Township	US
+24020094	Paterna	ES
+931053	Pampagrande	BO
+13200110	Pelindung Hewan	ID
+13200084	Pasir Endah	ID
+24013138	Ponferrada	ES
+12503635	Pasirluyu	ID
+4383607	Pulkovsky Meridian Municipal Okrug	RU
+12141857	Polotnyanyy Zavod	RU
+1760467	Prima Porta	IT
+7169723	Perry Barr	GB
+7127901	Pallippad Grama Panchayat	IN
+6083609	Potomac Mills	US
+3428152	Penuganchiprolu	IN
+6076294	Pinos	MX
+3025422	Polesworth	GB
+4370782	Poltavka, Poltavsky District, Omsk Oblast	RU
+11089622	Puhua	CN
+4375848	Pravdinsk	RU
+2100935	Pokrovka	RU		بريمورسكي كراي
+577008	Pervomaysky, Tula Oblast	RU
+20229664	Pueblo Yaqui	MX
+6071934	Peppermill Village	US
+4384304	Putilkovo	RU
+11173954	Pasir Biru	ID
+11060863	Ping'ancheng Town	CN
+7194025	Pilimini	GN
+4362494	Pizhma	RU
+8215260	Píllaro	EC
+1003379	Porterville	ZA
+7170007	Perrysburg Township	US
+137886682	Putinskiy Rayon	RU
+10928835	Pingshang Town	CN		غوانغدونغ
+1985729	Peize	NL
+683092	Pilsen 2	CZ
+7161724	Pelsall	GB
+4371792	Pomuch	MX
+4507938	Panfilovo	KZ
+7227719	Ponders End	GB
+11060790	Pingtan	CN
+14103698	Peijie Town	CN
+7241760	Prestbury	GB
+4379447	Priyutnoye	RU
+7261605	Purton	GB
+4341855	Pavlogradka	RU
+1666625	Piatykhatky, Kharkiv Oblast	UA
+7229388	Poplar Bluff Township	US
+11092258	Pengpu Town	CN
+4360376	Petra-Dubrava	RU
+939867	Pulborough	GB
+75951218	Phraek Sa Mai	TH
+20295153	Pihuamo	MX
+7124745	بايخان	PE	Paiján
+14455094	Pingtang	CN		غوانغدونغ
+3428232	Ponduru	IN
+982071	Providence Village	US
+136443101	Parque Barón, Buenos Aires	AR
+600959	Pueblo Nuevo	VE		فالكون
+2228519	Panuhat	IN
+323084	بورت دي بولينسا	ES	Port de Pollença
+3041568	Pampatar	VE
+20235037	Praderas de San Francisco	MX
+13757305	Pu Town	CN
+4364540	Plastunovskaya	RU
+106070250	Prague 21	CZ
+14146346	Panlong Town	CN		قويتشو
+7163340	Penn Township	US		بنسيلفانيا
+24011934	Puerto Real	ES
+5668728	Platte Township	US
+10928760	Pomei Town	CN
+4350075	Perevolotsky	RU
+8273446	Peakhurst	AU
+20264533	Progreso	MX		ولاية موريلوس
+7199103	Pittalavanipalem	IN
+12504283	Pemangkat	ID
+1058724	Pechea	RO
+24013882	Puerto del Rosario	ES
+3904964	Pilares	BR
+3415214	Prakashpur	NP
+3360261	Pacobo	CI
+11061337	Pingpu Town	CN
+2099499	Plieningen	DE
+7123965	Padstow	AU
+11060805	Pingtang	CN		غوانغدونغ
+6079339	Playas del Rosario	MX
+13693189	Panxi Town	CN		شنشي
+4361533	Petropavlivska Borshchahivka	UA
+6060941	Paraguaipoa	VE
+107439610	Parsippany	US
+7263111	Pymble	AU
+24817402	Přerov I-Město	CZ
+106071082	Prague 16	CZ
+404392	Pravdinsky	RU
+2396806	Princeton Township	US		نيوجيرسي
+60795637	Patkata	IN
+10928830	Pingshang Town	CN		يونان
+3427921	Parkville	AU
+1008934	Palma Nova	ES
+13766682	Pushang Town	CN		خبي
+4368395	Podtyosovo	RU
+847528	Panki	PL
+2638290	Podolí	CZ
+14193929	Pupiao Town	CN
+4361158	Petrovskaya	RU
+2043445	Pingtai	CN
+3890889	Peñón Blanco	MX
+2505105	Påarp	SE
+7228313	Pontnewydd	GB
+25768004	Paramonga	PE
+3115721	Puerto Piray	AR
+3404556	بونتيكلون	GB	Pontyclun
+2389410	Przeźmierowo	PL
+7229945	Poranki	IN
+3368418	Passy	SN
+4376448	Praskoveya	RU
+7194170	Pillgwenlly	GB
+14150000	Puchang Town	CN
+1656101	Puerto Vilelas	AR
+15199163	Phimon Rat	TH
+4368376	Podstepki	RU
+1291708	Pechersk	RU
+4383059	Psyzh	RU
+2677934	Puttershoek	NL
+11061096	Pinghe Town	CN
+14105968	Puzhou Town	CN
+2001624	Pachchawati	NP
+23993426	Premià de Mar	ES
+7157955	Peapally	IN
+7204016	Pleasant Township	US		أوهايو
+2887044	Palmers Green	GB
+23993833	Pineda de Mar	ES
+5803212	Plain Township	US		أوهايو
+967925	Popenguine-Ndayane	SN
+7163342	Penn Township	US		بنسيلفانيا
+1585330	Paraíso de Chabasquén	VE
+11061351	Pingyang Town, Fuping	CN
+2920359	Pagham	GB
+4344148	Pankrushikha, Pankrushikhinsky Selsoviet, Pankrushikhinsky District, Altai Krai	RU
+15199188	Plai Bang	TH
+4365077	Pliyevo	RU
+20271230	Paso del Macho	MX
+7165354	Penumuru	IN
+7131992	Panyam	IN
+7169929	Perry Township	US		أوهايو
+943666	Pontiac Township	US
+12198937	بلاغياري	GR	Plagiari
+7127272	فلسطين	EC	Palestine
+646403	Panchakanya	NP
+2323537	Petersham	GB
+7238666	Prathipadu	IN		أندرا برديش
+7238669	Prathipadu	IN		أندرا برديش
+28804889	Pangu	CN
+10434965	Panjiang Town	CN
+4377252	Preobrazheniye, Primorsky Krai	RU
+7228364	Pontprennau	GB
+16540173	Pen Tranch	GB
+2228725	Parbeliya	IN
+7170978	Peru Township	US		إلينوي
+11089640	Puping Town	CN
+2764979	Prinsenbeek	NL
+13692420	Panlong Town	CN		شنشي
+23982306	Paiporta	ES
+4370458	Polovinnoye, Polovinsky District, Kurgan Oblast	RU
+18795851	Pesochny, Kursk Oblast	RU
+7159019	Pedavegi	IN
+6071354	Pennside	US
+11145378	Poskam Town	CN
+20296205	Pocitos	MX
+11060940	Pingshan Town, Gaozhou	CN
+7163176	Penn Forest Township	US
+60441630	Pukhuria	IN		بنغال الغربية
+10930146	Puzhai, Fengshun County	CN
+11060645	Pingxiang Town	CN		خبي
+7171062	Perumkulam	IN
+3422665	Pedapudi	IN
+4349519	Pervomayskoye	RU		تومسك أوبلاست
+4372732	Popivka	UA
+123296	Petts Wood	GB
+94322439	Phraek Sa	TH
+3415069	Pathapatnam	IN
+5620951	Plátanos	AR
+3368805	باتيفيلكا	PE	Pativilca
+7137519	Paritala	IN
+28405020	Pagirinya Refugee Settlement	UG
+11060695	Pingnan Town	CN
+11060767	Pinggudian Town	CN
+14094629	Pichan Town	CN
+7206317	Pocharam	IN
+3426001	Parchur	IN
+7242057	Prestons	AU
+2624333	Padang Besar	TH
+991558	Purpe	RU
+11089812	Pupeng Town	CN
+7159039	Peddamandyam	IN
+49604502	Pompton Plains	US
+4367392	Podgorny	RU
+11061107	Pingquan Town	CN		قانسو
+14408942	Pantian	CN
+11105902	Pentapadu	IN
+45471294	Pechera concentration camp	UA
+4570373	Przymorze Małe	PL
+7138183	Parkal	IN
+20024924	Piritu	VE		ولاية بورتوغيزا
+7191572	Piedrasblancas	ES
+7206542	Pocono Township	US
+16339673	Peda Boddepalle	IN
+2292222	Parsons Green	GB
+16317116	Palacharla	IN
+120824858	Parang	PH		حاضرة مانيلا
+848796	بلدة بورت هورون	US	Port Huron Township
+3411716	Péhé	CI
+3635462	Parigi	IN		أندرا برديش
+13841610	Peishan Town	CN
+53961696	Paquibato	PH
+11069711	Pengyuan Town	CN
+952675	Pisté de Chichén Itzá	MX
+4347549	Pashino	RU
+13025380	Pak Phun	TH
+10344794	Pari District	BR
+15629547	Patong	TH
+20293118	Paseos de San Juan	MX
+14284123	Pingchuan Town	CN		يونان
+7165282	Pentre	GB
+581864	Pilsen 4	CZ
+13025375	Pak Nam Samut Prakan	TH
+7138209	Parkdale	AU
+7240575	Prenton	GB
+7125414	Pakala	IN		أندرا برديش
+7204013	Pleasant Township	US		إنديانا
+9058905	بيناكاستيلو	ES	Peñacastillo
+1920367	بلدة بينفيلد تشارتر	US	Pennfield Charter Township
+16136110	Perumatty Grama Panchayat	IN
+7165336	Pentyrch	GB
+127607807	Pulanglupa Uno	PH
+20297164	Progreso Industrial	MX
+19815240	Pridorozhny	RU
+5103207	بردنجان	IR	Pardanjan
+7163325	Penn Township	US		بنسيلفانيا
+14414722	Pitou town	CN
+516010	Picton	AU
+14183448	Pucheng Town	CN
+20292554	Panindícuaro	MX
+2107328	Pradl	AT
+11089684	Pu'an	CN
+7198203	Pisarzowice	PL
+24943652	Pericherla	IN
+11144765	Panshui Town	CN
+2614034	Pine Island Ridge	US
+7227938	Ponoka County	CA
+960327	بلاتو، ساحل العاج	CI	Plateau
+23994223	Palafrugell	ES
+3424010	Poduru	IN
+4351277	Pereyаslovskaya	RU
+7236054	Powell	US
+4384919	Puerto Palomas	MX
+7231673	Porter Township	US		أوهايو
+3344087	Picota	PE
+14169409	Panxin Town	CN
+1438297	Port Kembla	AU
+4363172	Pionerske
+7200735	Plains Township	US
+11069809	Pengdianzi Town	CN
+28164161	Para	IN
+7165408	بنيغرايغ	GB	Penygraig
+11076600	Paosha	CN
+165298	Pultney Township	US
+7232537	Portugal Cove–St. Philip's	CA
+7190057	Piang Luang	TH
+20240125	Paseos del Marqués	MX
+15265999	Perry Vale	GB
+13859245	Pushang Town	CN		خبي
+6093426	Puruarán	MX
+7163101	Penmaen	GB
+28883745	Pedro Vicente Maldonado	EC
+20262731	Pesqueira	MX
+14138483	Penjin Town	CN
+7159017	Pedavadlapudi	IN
+4382864	Psedakh	RU
+7413502	Puerto San Carlos	MX
+11106707	Penumantra	IN
+3392798	Poblados del Sur	ES
+12438166	Putrela	IN
+4363507	Pirshaghi	AZ
+7262364	بلدة بوتنام	US	Putnam Township
+7202423	Plato Township	US
+96399512	Plainview	PH
+7136294	Parawol	GN
+7245020	Princeton Township	US		إلينوي
+5414039	Paris Township	US		إلينوي
+20297150	Profesor Carlos Hank González	MX
+5575478	Pont d'Inca	ES
+14935543	Pimpama	AU
+7262203	Puthalapattu	IN
+429	Pcim	PL
+21195726	Plastovskoe urban settlement	RU
+7231520	Portarlington	AU
+11941952	Platja d'Aro	ES
+7170982	Peru Township	US		إنديانا
+11078033	Paisha Town	CN
+13931002	Panke Town	CN
+13835069	Pukou Town	CN
+20271556	Playa Vicente	MX
+540901	Perkiomen Township	US
+6270744	Pennant Hills	AU
+16898352	Pașcani	RO
+11060916	Pingshan Town, Hezhang	CN
+11061055	Pingliang Town, Hanyin County	CN
+11089760	Puwen Town	CN
+2233828	Portola Hills	US
+11060839	Pingzi Town	CN
+7169386	Pernametta	IN
+48734523	Paikar	IN
+7131674	Pant-teg	GB
+7197215	Pipe Creek Township	US		إنديانا
+11071115	Paihuai	CN
+2832582	Petrie	AU
+127607817	Pulanglupa Dos	PH
+4343816	Panabá	MX
+20224678	Panotla	MX
+14098887	Peizhuang Town	CN
+9043581	Polk Township	US		ميزوري
+20270968	Pajapan	MX
+14176701	Panjiang	CN
+7197480	Pippara	IN
+20009297	Palocco	IT
+20228301	Parrilla	MX
+106070714	Prague 19	CZ
+7198984	Pitlam	IN
+451837	بلدة بينينسولا	US	Peninsula Township
+2991688	Pitiquito	MX
+7258347	Pudimadaka	IN
+90280475	Pak Phraek	TH
+7191034	Picoazá	EC
+4377904	Privolzhye	RU
+60444664	Panchanandapur	IN
+7228398	Pontymoile	GB
+2196348	Ponte San Giovanni	IT
+7996074	Patoka Township	US		إنديانا
+29168518	Portland	GB
+4345904	Partizanskoye	RU
+6634647	Poli	TZ
+955254	Porter Township	US		إنديانا
+11026914	Pedda Kadubur	IN
+12503577	Pasir Impun	ID
+14170384	Panjiazhuang Town	CN
+20271753	Puerto Esmeralda	MX
+4371564	Polyanskoye rural settlement	RU
+7134528	Parafield Gardens	AU
+18465837	Píritu	VE		أنزواتغي
+4382307	Prochnookopskaya	RU
+24011697	Priego de Córdoba	ES
+11060629	Pingdong Town	CN
+5646541	Pleasant Township	US		أوهايو
+14247956	Panhe Town	CN
+13001737	Parigi	IN		تلنكانة
+4369410	Pokrovske	UA		دنيبروبتروفسك أوبلاست
+11069770	Pengjiazhai Town	CN		تشينغهاي
+134227370	Pathari	NP
+41216	Presnovka	KZ
+14157704	Piaojing Town	CN
+12137490	Palazu Mare	RO
+4361011	Petrivka
+60436678	Paschim Sahebrampur	IN
+7143039	Pastor Ortiz	MX
+7230598	Port Elgin	CA
+19835670	Priyutovsky possoviet	RU
+3901896	Pian Due Torri	IT
+14155456	Pingshang Town	CN		قويتشو
+12502373	Pamoyanan	ID
+20271428	Piedras Negras	MX
+2070114	Peramiho	TZ
+13003132	Polekurru	IN
+12503629	Pasirkaliki	ID
+7138722	Parkstone	GB
+17107970	بالمر رانش	US	Palmer Ranch
+14100067	Peishe Town	CN
+3416849	Pachipenta	IN
+11078038	Paipu	CN
+3428393	Purbakushaha	NP
+11060782	Pingba	CN
+13754655	Panzhuang Town	CN
+7169931	Perry Township	US		أوهايو
+28964752	Palashipara	IN
+7129812	Panagarh	IN
+6090936	Pueblo Nuevo	VE		سولية
+120173138	Petrer	ES
+11061121	Pinglang town	CN
+3420541	Peddavadugur	IN
+2294074	Periș	RO
+13025378	Pak Phanang	TH
+1902011	Pequea Township	US
+3419657	Pipalmadi	NP
+4368209	Podporozhskoye urban settlement	RU
+7141845	Pascoe Vale South	AU
+15273086	Prejmer	RO
+4349467	Pevomayskoye	RU
+7996140	بلدة بافيليون	US	Pavilion Township
+7161759	بلتون	GB	Pelton
+3420553	Pebbair	IN
+13200180	Pungkur	ID
+7225489	Polk Township	US		بنسيلفانيا
+110712346	Painkulam	IN
+7139714	Parr	GB
+11060680	Pingfeng Town	CN		غوانغدونغ
+984779	Pinamar – Pinepark	UY
+7144339	Patcham	GB
+9043320	Pee Pee Township	US
+7164562	Penrhiwceiber	GB
+23993587	Paracuellos de Jarama	ES
+7122905	Packanack Lake	US
+11063346	Pangjiazuo Town	CN
+7122622	Pacific Pines	AU
+15176892	Phra Pradaeng	TH
+13840310	Puxi Town	CN
+3424181	Pedda Adiserla Palle	IN
+7205460	Plumpton	AU
+5848910	Plattin Township	US
+7171116	Peruru	IN
+7158997	Pedanandipadu	IN
+3420762	Palakoderu	IN
+4359961	Pestravka	RU
+7230738	Port Kennedy	AU
+20297446	Puente Grande	MX
+7129740	Pana Township	US
+13941087	Puma Town	CN
+7259415	Pullampeta	IN
+2994644	Pervomayskoye	RU		لينينغراد أوبلاست
+11820435	Podlesí	CZ
+7132054	Panziazou	GN
+14232840	Păunești	RO
+11085323	Panhai Town	CN
+13001712	Parimpudi	IN
+18327062	Pótam	MX
+7225729	Pollokshields	GB
+7130032	Panania	AU
+11060786	Pingba Town	CN
+7252498	Providence Township	US
+10928776	Podu Town	CN
+16302759	Pedernales	MX
+3362761	Papara	CI
+965020	Petersham	AU
+24931145	Pulla	IN
+11102473	Pagidyala	IN
+7169942	Perry Township	US		أوهايو
+11060797	Pingcheng Town	CN
+3182198	Povel	CZ
+14169383	Panshi Town	CN
+11060899	Pingdingying Town	CN
+4349383	Pervomaysky	RU		أورنبرغ أوبلاست
+11069732	Pengbu Town	CN
+6069369	محافظة بيدرو لورو	AR	Pedro Luro
+7198320	Pishkamar	IR
+484865	Port Perry	CA
+7201997	Plasnewydd	GB
+7137367	Paris Township	US		أوهايو
+7203990	Pleasant Township	US		أوهايو
+3423819	Pandusain	NP
+7166887	Perali	IN
+13920747	Pan'an Town	CN
+11060836	Pingtou Town	CN		شانشي
+11060982	Pingbei Town	CN
+14042791	Panlong Town	CN		شانشي
+23982718	Picassent	ES
+7123243	Padanna	IN
+20235000	Paseos del Roble	MX
+7193622	Pike Township	US		أوهايو
+925557	Pleasant Township	US		أوهايو
+10804819	Perry Township	US		ميزوري
+20243736	Presas	MX
+7996059	Patoka Township	US		إنديانا
+11063349	Pangjiabu Town	CN
+7148453	Patterson Lakes	AU
+11089763	Puming Town	CN
+3437291	Pendle Hill	AU
+2273404	Pannal	GB
+11089847	Pujue Town	CN
+7258273	Pucusana	PE
+7169958	Perry Township	US		إنديانا
+7135062	Paralowie	AU
+12047925	Předměstí	CZ		مقاطعة ليتوميريتسه
+7232527	Portswood	GB
+12438625	Pedda Harivanam	IN
+17506611	Pokrovsky rural settlement	RU
+2393416	Pound Hill	GB
+15265669	Patiram	IN		بنغال الغربية
+20265946	Pinotepa de Don Luis	MX
+16896388	Pallamkurru	IN
+14260939	Pianjiao Town	CN
+4360015	Pishchanka	UA		خاركيف أوبلاست
+12438531	Peda Avutapalle	IN
+3393115	Poblados del Oeste	ES
+3406657	Penydarren	GB
+7259403	Pullalacheruvu	IN
+55630803	Purba Gabberia	IN
+12045758	Pod Bezručovým vrchem	CZ
+7200632	Plain Township	US		إنديانا
+33472626	Pilcomayo	PE
+3397703	Ponte Galeria	IT
+13905074	Peijiaying Town	CN
+11060830	Pingtou Town, Songtao	CN
+21778986	Povalikha	RU
+11089692	Puyi	CN
+20294388	Petalcingo	MX
+9064372	Puente Tocinos	ES
+24011698	Pozoblanco	ES
+19836850	Pliyevo rural settlement	RU
+7190625	Pichari	PE
+24011702	Palma del Río	ES
+3422617	Pamulapadu	IN
+4361366	Petrovskoye	RU
+7123297	Padbury	AU
+3920943	Poputnaya	RU
+5791019	Pawnee Township	US
+16898795	Pothavaram	IN
+7203989	Pleasant Township	US		أوهايو
+19827003	Peny	RU
+4377710	Pribrezhnyy	RU
+3415846	Palapu	NP
+13002626	Peda Palakaluru	IN
+3410874	Punta de Piedras	VE
+14619268	Pervomayskoye rural settlement	RU		لينينغراد أوبلاست
+7161872	Pemberton	GB
+61242632	Plan de Ayala	MX
+3417637	Parwanipur	NP
+14485452	Priozerskoye urban settlement	RU
+3900732	Peski, Kolomensky District, Moscow Oblast	RU
+11060866	Ping'anbu Town	CN
+4378753	Primorskoye urban settlement	RU
+4376541	Pregradnoe	RU
+4346221	Parfyonovo	RU
+7163460	Pennington	GB
+16628018	Pakour	SN
+9043501	Pleasant Hill Township	US
+65070590	Potharlanka	IN
+4376049	Pravoberezhna Sokilka	UA
+1009696	Pinares – Las Delicias	UY
+12046166	Polabiny	CZ
+7203994	Pleasant Township	US		إنديانا
+7227913	Ponnekallu	IN
+14095305	Palwantur	CN
+4345016	Paraul	RU
+7234967	Potladurthi	IN
+61260297	Prados de Santa Rosa	MX
+7156089	بلدة باو باو	US	Paw Paw Township
+4349490	Pervomayskoye	RU		داغستان
+383094	Playa Pascual	UY
+7167769	Peregian Springs	AU
+13001930	Patha Gannavaram	IN
+11823838	Ponikwoda	PL
+11069767	Pengjiaping Town	CN
+4349381	Pervomaysky, Orenburgsky District	RU
+5814914	Pipe Creek Township	US		إنديانا
+4341891	Pavlodolskaya	RU
+7127330	Palestine Township	US
+10928901	Pingtian	CN
+49288129	Ponte de Sor	PT
+11060951	Pingfeng Town	CN		نينغشيا
+3420742	Pusapatirega	IN
+7164819	Pensnett	GB
+5658449	Paradise Township	US
+18797963	Prigorodnyy	RU
+24045809	Petit Raffray	MU
+11078053	Paidiao Town	CN
+7163318	Penn Township	US		بنسيلفانيا
+4359652	Peski, Povorinsky District, Voronezh Oblast	RU
+4361527	Petropavlovskaya	RU		كراسنودار كراي
+7190234	Piara Waters	AU
+12670518	Putinai	LT
+19836292	Pochepskoye Urban Settlement	RU
+16254835	Pragadavaram	IN
+11061086	Pingjiang Town	CN
+3032523	Pakefield	GB
+28790359	Pang Makha	TH
+7158965	Pedakallepalle	IN
+131406242	Phidim	NP
+7127471	Palfrey	GB
+13544023	Pakemitan	ID
+24009366	Pilar de la Horadada	ES
+16896386	Panasapadu	IN
+20292273	Palomar	MX
+7195881	Pinhoe	GB
+11060953	Pingchuan Town	CN		قانسو
+4351759	Persianovsky	RU
+7128451	Palmyra	AU
+3430015	Penuballi	IN
+24013473	بونتا أومبريا	ES	Punta Umbría
+49287912	Peso da Régua	PT
+60437067	Panchgram	IN
+24728375	Pervomayskoye, Pervomaysky District, Altai Krai	RU
+7139925	Parsa	NP
+7227893	Ponnaluru	IN
+12438778	Polakal	IN
+11697496	Pampán	VE
+3360475	Pagouda	TG
+5397138	Purdue University CDP	US
+3414609	Pattharkot	NP
+60444816	Par Deonapur	IN
+3069685	Pihlajamäki	FI
+7200708	Plainfield Township	US		بنسيلفانيا
+11121579	Pingxingguan Town	CN
+4341747	Pavlovskaya Sloboda	RU
+20219194	Primo Tapia	MX
+23983042	Puçol	ES
+3489907	Praha-Čakovice	CZ
+13028181	Pryluki	BY
+256799	Patton Township	US		إلينوي
+168279	Praha-Zbraslav	CZ
+12048145	Příbram VII	CZ
+13944783	Pipa	CN
+61249938	Parque San Mateo	MX
+12043812	Pardubice V	CZ
+7178288	Peteru	IN
+7228084	Pontcanna	GB
+4374486	Posyolok sovkhoza imeni Lenina	RU
+25247429	Pursura	IN
+12932504	Pedalanka	IN
+7134189	Paradise	AU
+14150188	Pingle Town	CN
+3156548	Puerto de Mazarrón	ES
+10424153	Pakkala	FI
+957788	Peretu	RO
+16185079	Pyoseon-myeon	KR
+11089664	Puqiao	CN
+5648790	Poplar Grove Township	US
+12437346	Palukur	IN		أندرا برديش
+60610243	Pathar Ghata	IN
+7159000	Pedapadu I	IN
+127607806	Pamplona Uno	PH
+7141583	Pasalapudi	IN
+3426168	Polaki	IN
+11060801	Pingbao Town	CN
+525079	Prairie Township	US		إنديانا
+23982756	Pilas	ES
+20296918	Prados de San Juan	MX
+543962	Pshekhskaya	RU
+3426036	Putlur	IN
+64219708	Puchheim-Bahnhof	DE
+16689335	Psygansu	RU
+20260304	Ponciano Arriaga	MX
+7156238	Pawhuska Township	US
+20901680	Puebloviejo	EC
+16339149	Pulletikurru	IN
+55629732	Petua	IN
+7169947	Perry Township	US		إنديانا
+10928784	Pojiao Town	CN
+136312330	Pueblo Nuevo	MX
+20271245	Paso del Toro	MX
+7261287	Puritipenta	IN
+16020195	Pravdinsky urban settlement	RU
+11061058	Pingmu	CN
+3490530	Petrovice	CZ
+7138051	Park Street	GB
+20236356	Pedro Amaro	MX
+3411911	Périer	FR
+3426055	Peravali	IN		أندرا برديش
+61989364	Purba Bishnupur	IN		بنغال الغربية
+11826945	Pražské Předměstí	CZ		إقليم هرادتس كرالوفه
+48725464	Panch Thupi	IN
+10928786	Pogong Town	CN
+137700677	Pocollay	PE
+11060834	Pingtouchuan	CN
+11069698	Penggong Town	CN
+15640507	Primalkinskoe	RU
+10928865	Pingtou Town	CN		شنشي
+7130464	Pandalapaka	IN
+4350277	Peredovaya	RU
+4369813	Poletayevo	RU
+656706	Purbrook	GB
+110756667	Potomac Park	US
+4376097	Pravokumskoe	RU
+11061080	Pingyong Town	CN
+20293109	Paseos de la Providencia	MX
+4377937	Privolnaya	RU
+7205771	Plymouth Center	US
+4369076	Pokoynoe	RU
+13653594	Podstepnoye	KZ
+60802029	Phulbari	IN		بنغال الغربية
+7128468	Palmyra Township	US
+60626090	Phul Malancha	IN
+18796754	Podgorodnyaya Pokrovka	RU
+10928882	Pingqiao Town	CN
+12399832	Poio	ES
+4372006	Ponomaryovka	RU
+28402660	Pandrangi	IN
+7138830	Parkwood	AU		كوينزلاند
+11089908	Putuoshan Town	CN
+6078387	Playa Honda	ES
+6058978	Palmarejo	VE
+7225586	Pollards Hill	GB
+6395166	Porshinev	TJ
+10928771	Poxin Town	CN
+4341882	Pavlodarskoe	KZ
+61236141	Paseos de Tultepec	MX
+57813766	Poali	IN
+47510625	Pylypiv Potik	UA
+20247523	Paseo del Prado	MX
+50003283	Pilcaya	MX
+7139189	Parmelia	AU
+116813782	Polokwane Ext 44	ZA
+7127896	Pallion	GB
+16339930	Pelluru	IN
+20870954	Palenque	EC
+61244236	Paseos del Valle	MX		ولاية خاليسكو
+7230936	بلدة بورت شيلدون	US	Port Sheldon Township
+12932524	Peddapasupula	IN
+60616215	Panitar	IN
+3489926	Praha-Libuš	CZ
+6092225	Port d'Alcúdia	ES
+13001621	Padugupadu	IN
+11060883	Ping'an Town	CN
+4363119	Pioner	RU
+7123260	Padarthi	IN
+12438498	Pulakurthy	IN
+7241815	Preston	GB
+23982714	Picanya	ES
+60742101	Panuria	IN
+2189635	Praha-Zličín	CZ
+7132130	Paoli Township	US
+7159010	Pedaravur	IN
+1749201	Puesto Viejo	AR
+7134339	Paradise Point	AU
+12438585	Penugolanu	IN
+20243645	Panuaya	MX
+4349287	Pervomayskaya	RU
+28173314	Palpara	IN
+5824496	Pol-e Sharqi	IR
+20240128	Paso de Mata	MX
+11061114	Pingluo	CN
+7126550	Palagara	IN
+13025414	Photharam	TH
+24943337	Pedaparimi	IN
+7129310	Pamidi Padu	IN
+7998151	Park Township	US
+9043397	Pierce Township	US		ميزوري
+19838141	Phichai	TH
+7138538	Parkinson	AU
+24728333	Pautovo	RU
+39047077	Pulipadu	IN
+10888797	Piancheng Town	CN
+4347127	Patharghata	BD
+7166961	Peravaram	IN
+133458086	Platja de Palma	ES
+13025381	Phanat Nikhom	TH
+55311571	Panchor National Housing Scheme	BN
+11069986	Pengzhen Town, Yijun	CN
+16313122	Peddapalle	IN
+24208613	Pobedinskoye rural settlement	RU
+7195076	Pine Brook	US
+10928844	Pingdi Town	CN
+12437825	Palthur	IN
+13002980	Perupalem	IN
+7126551	Palahalli	IN
+6062082	Parque Coimbra	ES
+7137739	Park Gate	GB
+50996	Pudostskoye rural settlement	RU
+60378741	Patrasayer	IN
+13025382	Phibun Mangsahan	TH
+16340449	Ponnetipalem	IN
+1228554	Palmerston	AU
+7159004	Pedapulivarru	IN
+12046715	Prachatice II	CZ
+7234904	Pothnal	IN
+7234928	Pothunuru	IN
+13544832	Padang Bulan	ID
+15265835	Pelaw	GB
+7158947	Peda Araveedu	IN
+12436598	Pandikona	IN
+122392525	Platero	PH
+13002751	Peddathippasamudram	IN
+7205891	Plympton	AU
+24011325	Peligros	ES
+4378070	Prigorodnoye	RU
+10894482	Payzawat Headquarters Farm of the 3rd Division	CN
+60470216	Panjipara	IN
+12438624	Pedda Thumbalam	IN
+4414523	Peshkovskoe	RU
+7128446	Palmwoods	AU
+49954835	Parajes del Valle	MX
+60470000	Purba Chutiakhor	IN
+11061019	Pingmu Town	CN
+7203985	Pleasant Township	US		كانساس
+60436189	Paikpara	IN		بنغال الغربية
+24011699	Peñarroya-Pueblonuevo	ES
+17082020	Pasarlapudi	IN
+61298982	Pericos	MX
+18389156	Polamuru	IN		أندرا برديش
+28842153	Perrelos	PH
+60470082	Purba Gomaidighi	IN
+28164140	Pingla	IN
+4363716	Pistsovo	RU
+122746158	Pachar, Sikar	IN
+7235406	Pottsville	AU
+12438661	Perur	IN		أندرا برديش
+4365393	Plotnikovo	RU
+3437255	Prospect	AU		نيوساوث ويلز
+60610253	Palsunda	IN
+7137963	Park Ridge	AU
+16338582	Pasumarru	IN
+24949900	Panchghara	IN
+23994224	Palamós	ES
+7228491	Pooc	PH
+7123210	Padamatiyaleru	IN
+28737739	Phak Hai	TH
+7124258	Page Moss	GB
+4369398	Pokrovskoye	RU		داغستان
+3388644	Pinda-Boroko	CI
+7197197	Pipariya, Janakpur	NP
+23994236	Pallejà	ES
+2721368	Plosca	RO
+4342959	Pamyati 13 Bortsov	RU
+25565660	Paravada	IN
+12438592	Peravali	IN		أندرا برديش
+60436138	Paharpur	IN
+7164727	Pensby	GB
+4361524	Petropavlovskaya	RU		الشيشان
+60437867	Patikabari	IN
+2383655	Praha-Suchdol	CZ
+13001956	Pathareddipalem	IN
+12046344	Ponava	CZ
+7262429	Putsuri	IN
+16340057	Perur	IN		أندرا برديش
+23982303	Padul	ES
+9043383	Pettis Township	US
+60470059	Phulhara	IN
+6078529	Playa Unión	AR
+60624531	Pitha Pukuria	IN
+10888794	Pianpoying Town	CN
+3393120	Poblados del Norte	ES
+60499289	Pol	IN
+4361415	Petrovskoye rural settlement	RU
+49278067	Picsi	PE
+34770984	Předměstí	CZ		مقاطعة هودونين
+97178742	Ponnamanda	IN
+31213598	Polba	IN
+24014344	Palomares del Río	ES
+11060727	Pingyuan Town	CN		قويتشو
+11060961	Pingzhuang Town	CN
+13002402	Pulluru	IN
+7160532	Pegadapally	IN
+12932757	Podaralla	IN
+137643888	Paseos del Lago II	MX
+75152684	Patuli	IN
+28173716	P. Mallavaram	IN
+11061156	Pingxi Town, Huangping	CN
+7190982	Picnic Point	AU
+61268825	Peñuela	MX
+4369026	Pokanaevka	RU
+4371572	Polyany	RU
+60437781	Pratappur	IN
+15380573	Prakhon Chai	TH
+20965992	Pangobilian	PH
+14473241	Piridi	IN
+4374588	Potanino	RU
+49007570	Pájaros	US
+60469951	Paschim Chutiakhor	IN
+6333575	Pelican Waters	AU
+4344105	Pankovskoye Urban Settlement	RU
+119828240	Payompon	PH
+13005760	Paluvoi	IN
+2109451	Pribrezhniy	RU
+7207589	Pogiri	IN
+60436326	Popara	IN
+13002997	Pydiparru	IN
+60802347	Patchhara	IN
+12932235	Punadipadu	IN
+12438521	Pendikallu	IN
+49959472	Paseos de Aguascalientes	MX
+12438987	Pyalakurthy	IN
+2067699	Praha-Řeporyje	CZ
+12438564	Peddannavaripalle	IN
+24009561	Polinyà	ES
+18389152	Polamuru	IN		أندرا برديش
+4348168	Pelagiada	RU
+12045762	Pod Cvilínem	CZ
+14174042	Panxi Town, Jianghe	CN
+12869881	Partskhanakanevi	GE
+29105819	Pétange	LU
+12438035	P.Kotakonda	IN
+60610258	Panchdara Abhaynagar	IN
+4385794	Pyatigorskiy	RU
+13002108	Pavulur	IN
+2331089	Pilgrims Hatch	GB
+4367317	Podgornaya	RU
+60611048	Payradanda	IN
+7263471	Pyrford	GB
+13002189	Pinnelli	IN
+13737755	Panlong Town	CN		شنشي
+4145586	Pechenga urban settlement	RU
+7159028	Pedda Rampadu	IN
+97027423	Puding Village	TW
+12046015	Poděbrady III	CZ
+24008494	Pego	ES
+60444492	Paschim Chandipur	IN
+24945267	Podagatlapalle	IN
+23982870	Pollença	ES
+7133648	Para Hills	AU
+13830362	Peijiawan Town	CN
+16308940	Pedaganjam	IN
+12436867	Pathur	IN
+12438561	Peddachintakunta	IN
+60470121	Panchdimti	IN
+60625287	Panch Gansingber	IN
+107345568	Poblacion	PH		Ilocos Region
+60655174	Panchrol	IN
+7163361	Pennada Agraharam	IN
+60610242	Puthimari	IN
+12932491	Pedapalle	IN
+12438525	Petnikota	IN
+12046927	Pražské Předměstí	CZ		إقليم جنوب بوهيميا
+60478760	Pichhaldaha	IN
+7191268	Pidari	NP
+11061221	Pingqiu Town	CN
+7123321	Paddington	AU
+7163068	Penkhull	GB
+4145575	Povarovo Urban Settlement	RU
+4349487	Pervomayskoye	RU		كراي ستافروبول
+4383055	Psyzhskoye rural settlement	RU
+29467345	Parulia	IN
+17601570	Pla de Na Tesa	ES
+60624692	Patikhali	IN
+60610087	Patabukahuda	IN
+13002449	Pudipatla	IN
+17069639	Paltapara	IN
+11888989	Puijonlaakso	FI
+16314848	Penumadam	IN
+12045917	Podmokly	CZ
+11060890	Ping'an Town, Zhengba	CN
+23982478	Pedro Muñoz	ES
+16316398	Patha Thungapadu	IN
+18408168	Pokrovka	RU		أورنبرغ أوبلاست
+13002017	Pamudurthi	IN
+4362206	Peshkovo	RU
+60615245	Phulsara	IN
+4383132	Ptichye	RU
+11061213	Pinglue Town	CN
+55629194	Pat Pukur	IN
+60437674	Purba Narayanpur	IN
+79482024	Parota	IN
+13001506	Pandilla Palle	IN
+60801787	Panigram	IN
+12438534	Pedatummidi	IN
+55628351	Padmerhat	IN
+61294463	Plutarco Elías Calles	MX
+6083793	Pozo Estrecho	ES
+60615025	Panchita	IN
+12047924	Předměstí	CZ		مقاطعة سفيتافي
+60795551	Padamati	IN
+50995	Pudomyagskoye rural settlement	RU
+60610517	Petuabhanga	IN
+7138832	Parkwood	AU		أستراليا الغربية
+12438022	Pillalapalle	IN
+60802461	Panisala	IN
+17069624	Palladaha	IN
+61285628	Pozo de Gamboa	MX
+60615308	Panchpota	IN
+60625417	Patra	IN
+60444786	Palgachhi	IN
+61289979	Pie de Gallo	MX
+22828416	Palafolls	ES
+55628469	Palla	IN		بنغال الغربية
+13918146	Puwo Town	CN
+7138504	Parkhurst	GB
+60615083	Purana Bangaon	IN
+60626381	Patibania	IN
+60610809	Pansila	IN
+60437810	Padmanabhpur	IN
+12438522	Pendyala	IN
+16341462	Pro. Ragampeta	IN
+12437368	Pallur	IN
+73345532	Pinghe Village	TW		تايبيه الجديدة
+13003102	Ponnada	IN		أندرا برديش
+7128815	Palukur	IN		أندرا برديش
+24011322	Pinos Puente	ES
+12438551	Pedda Nelatur	IN
+7162376	Pendeford	GB
+16315637	Palivela	IN
+23982827	Pizarra	ES
+12438568	Peddapolamada	IN
+16696576	Primalkinskoye rural settlement	RU
+60616415	Patharghata	IN
+60652903	Paramanandapur	IN
+60817199	Pursha	IN
+13002766	Peddapadu	IN
+17069609	Palashi	IN
+16310426	Pedabhogila	IN
+96975582	Puzi Village	TW
+3360970	Palais de Justice	FR
+73344564	Panshan Village	TW
+61940668	Puyuan Village	TW
+16315989	Pasivedala	IN
+23993811	Piera	ES
+60615530	Phultala	IN
+13001608	Patrapalle	IN
+60497707	Purba Ramnagar	IN
+136503237	Paseos del Valle	MX		ولاية مكسيكو
+2479473	Paradas	ES
+15143749	Patha Tiruvuru	IN
+4361283	Petrovsky selsoviet	RU
+12437777	Palavoy	IN
+25270227	Pinalejo	HN
+73346985	Pingtong Village	TW
+15651224	Panchalingala	IN
+4376540	Pregradnenskoye rural settlement	RU
+23898145	Petrovskiy rural settlement	RU
+7228845	Pooraka	AU
+97023136	Pipa Village	TW
+16311145	Peddauppara Palle	IN
+60652914	Purba Dakshinmayna	IN
+10888820	Pianqiaozi	CN
+60615358	Purba Polta	IN
+12438360	Pullur	IN
+13002657	Pedabrahmadevam	IN
+15656572	Peddacheppalle	IN
+12438574	Peddasettipalle	IN
+18521803	Puebla de Vícar	ES
+97020704	Pingnan Village	TW
+60795373	Purba Magurmari	IN
+16340180	Pondalur	IN
+60470158	Paschim Pachhurasia	IN
+60815457	Purba Gopalpur	IN
+16341066	Pragnapur	IN
+11060788	Pingpo Town	CN
+7128445	Palmview	AU
+55628525	Panighatta	IN
+7195089	Pine City	US
+61989365	Purba Ranaghat	IN
+13002852	Peddemul	IN
+122008907	Pharenji	IN
+12437724	Parumanchala	IN
+24014239	Peñaranda de Bracamonte	ES
+16317936	Pillutla	IN
+7138698	Parkside	AU
+9062068	Pozo de Maza	AR
+12931352	Pallavolu	IN
+12438335	Pulakurthi	IN
+60499282	Purba Thakurani Chak	IN
+61941048	Pilin Village	TW
+60789799	Patiram	IN		بنغال الغربية
+127509401	Polígon 1	ES
+15656929	Perusomala	IN
+23982452	Pedreguer	ES
+24013240	Porcuna	ES
+18400276	Psygansu rural settlement	RU
+12436781	Patnam	IN		أندرا برديش
+96975244	Pingxing Village	TW		تاي شانغ
+60478079	Penro Harishpur	IN
+16315959	Pavara	IN
+60444567	Purba Saidpur	IN
+60436806	Purushottampur	IN
+24008493	Pinoso	ES
+60794693	Purba Kathalbari	IN
+24011933	Puerto Serrano	ES
+60804545	Petla	IN
+13003100	Ponnada	IN		أندرا برديش
+24009602	Puebla de la Calzada	ES
+60626339	Purrusottampur	IN
+13003119	Polakala	IN
+60795280	Purba Daukimari	IN
+60478190	Purba Gazipur	IN
+13753036	Puti Town	CN
+60817743	Palla	IN		بنغال الغربية
+15706177	Patavala	IN
+60788888	Pumong Tea Garden	IN
+16309527	Pedanindrakolanu	IN
+60793849	Pani Kauri	IN
+3904915	Pignatelli	IT
+13003067	Potturu	IN
+60616675	Parghumti	IN
+13002851	Peddevam	IN
+60616002	Parpatna	IN
+13001437	Pangidigudem	IN
+7162048	Pemulwuy	AU
+49094001	Prasauni	NP
+10930150	Puxin Village	TW
+137398528	Perungalur	IN
+4349543	Pervomayskoye rural settlement	RU		كراي ستافروبول
+96973246	Pingding Village	TW
+11888258	Pirtti	FI
+24011936	Prado del Rey	ES
+60499460	Palashpai	IN
+106098771	Pucalá	PE
+60790023	Purba Madati	IN
+60789159	Paiyong Khasmahal	IN
+60443287	Parakaram	IN
+16339639	Peda Alavala Padu	IN
+60626451	Paschim Surendra Nagar	IN
+16338741	Palteru	IN
+49362755	Puerto Real	US
+96975231	Pingde Village	TW
+60626486	Paschim Sripatinagar	IN
+16332345	Paralia	GR
+13001576	Padamatipalem	IN
+13002563	Peda Irla Padu	IN
+60616673	Patghara	IN
+14489257	Pashskoye rural settlement	RU
+19836868	Psedakh rural settlement	RU
+4378759	Primorskoye rural settlement	RU
+28224180	Park Avenue	AU
+26780886	Puduppatti	IN
+24011937	Paterna de Rivera	ES
+133457981	Platja d'Alcúdia	ES
+23895258	Prigorodny Selsovet	RU
+16338773	Pitikayagulla	IN
+27213542	Puerto Bermúdez	PE
+4379440	Priyutnenskoye rural municipal division	RU
+60478633	Panitras	IN
+16309445	Pedatadivada	IN
+60815394	Palisgram	IN
+4380556	Proletarskoye urban settlement	RU
+96974724	Puping Village	TW
+4378511	Priladozhskoye urban settlement	RU
+60614981	Parmadan	IN
+15706167	Putchanuthala	IN
+126519771	Parets del Vallès	ES
+97023100	Pinghe Village	TW		مقاطعة نانتو
+13002618	Pedateenarla	IN
+13002464	Punuru	IN
+60611092	Paschim Harindanga	IN
+96977916	Puyi Village	TW
+4384762	Pushkinogorye	RU
+60801407	Purba Dhulia Baidiahati	IN
+60802207	Paschim Moamari	IN
+13002496	Pusapadu	IN
+60794975	Purba Chepani	IN
+13001590	Panidem	IN
+16310498	Pedamatlapudi	IN
+24014343	Pedrera	ES
+60623092	Purba Barisha	IN
+60610118	Pipulkhola	IN
+16316072	Padamara Vipparru	IN
+97024460	Pinglin Village	TW
+23993701	Peñafiel	ES
+97020701	Ping'an Village	TW		مدينة تاويون
+12146238	Pioner	UA
+60626352	Phatikpur	IN
+16340637	Pothapalu	IN
+57491025	Pedapatnam	IN
+24019243	Porreres	ES
+97020696	Pingxing Village	TW		مدينة تاويون
+13001480	Pandithavilluru	IN
+60795248	Pradhanpara	IN
+60801912	Pachagar	IN
+60626220	Paschim Jatar Deul	IN
+13002501	Pusalapadu	IN
+60478404	Pulgusti	IN
+16339635	Pedamiram	IN
+16308482	Pedakancherla	IN
+60624581	Panapukur	IN
+13002021	Pamulaparthi	IN
+60616171	Pipha	IN
+60626302	Phuldubi	IN
+16340608	Potha Kamuru	IN
+31039376	Point Vernon	AU
+60292705	Paschim Bero	IN
+96975183	Pingtian Village	TW
+60610450	Parkula	IN
+60626068	Purba Gurguria	IN
+132560149	Patan	NP
+32228831	Poing	DE
+97027546	Panshi Village	TW
+13002044	Parla	IN
+60499355	Purba Radhanagar	IN
+13002690	Pedda Kannali	IN
+60817127	Paraj	IN
+60444510	Paschim Narayanpur	IN
+60470230	Pokharia	IN
+60804109	Pestharjhar	IN
+60611059	Purba Khamar Simulia	IN
+60789205	Paten Godak Khasmahal	IN
+13002756	Peddanapalle	IN
+60437980	Palitpara	IN
+60499281	Paschim Thakurani Chak	IN
+60293997	Palpal	IN
+13001485	Panduru	IN
+60795382	Purba Mallikpara	IN
+60499291	Patul	IN
+13002857	Pengara Kunta	IN
+60626150	Puinjali	IN
+60615323	Parui	IN
+13002160	Pidatapolur	IN
+7250822	Prospect Vale	AU
+13001573	Paramatikona	IN
+60615065	Paikpara	IN		بنغال الغربية
+60420869	Palsa	IN
+132774208	Pedda Kothapalle	IN
+60293759	Puncha	IN
+24009379	Pulpí	ES
+60626224	Purba Shridharpur	IN
+27645676	Prášily	CZ
+126684543	Palaudàries	ES
+97023113	Pingshan Village	TW
+27194454	Pedro Ruiz Gallo	PE
+13002050	Palangi	IN
+97022253	Pulun Village	TW
+19835887	Priamurskoe urban settlement	RU
+60652322	Putputya	IN
+60438004	Pilkhana	IN
+60805289	Petlaepra	IN
+4363717	Pistsovkoye rural settlement	RU
+13002964	Petasannigandla	IN
+13003274	Poli	IN
+13001524	Pakki	IN
+96973785	Puqian Village	TW
+13001598	Pattamvandlapalle	IN
+15706198	Patnam	IN		أندرا برديش
+24013242	Peal de Becerro	ES
+24012709	Pedrezuela	ES
+96975227	Ping'an Village	TW		تاي شانغ
+60794732	Pukuritola	IN
+19836208	Pobedinskoe urban settlement	RU
+60424341	Papuri	IN
+16315815	Pallivuru @ Sangaruvanipeta	IN
+28709815	Poblacion	PH		بيسايا الوسطى
+60626482	Purba Surendranagar	IN
+13003168	Potumeraka	IN
+13001823	Pallipalem	IN
+130547350	Pullach im Isartal	DE
+60436758	Pardiar	IN
+60444370	Phulbaria	IN
+10928866	Pingding Town	CN		قانسو
+13003353	Prathipadu	IN		أندرا برديش
+15706126	Panduva Nagula Varam	IN
+28823929	Patao	PH
+60436224	Paschim Durbarpara	IN
+56413399	Planá u Mariánských Lázní	CZ
+60611247	Paschim Noapara	IN
+16340789	Polepalle	IN
+60436565	Pukhuria	IN		بنغال الغربية
+60498468	Paunan	IN
+60815361	Purba Nayapara	IN
+64358481	Pengxing Village	TW
+96782137	Povo	IT
+64358465	Pengfu Village	TW
+60654181	Patna	IN
+96975243	Pingyang Village	TW
+96975240	Pingxin Village	TW
+96977914	Puren Village	TW
+96974720	Putou Village	TW
+96974758	Pitou Village	TW
+141353489	Primero de Mayo	NI
+97020624	Pingzhen Village	TW
+60611490	Purba Bishnupur	IN		بنغال الغربية
+96975245	Pingchang Village	TW
+60611120	Panpara	IN
+60470134	Phulbari	IN		بنغال الغربية
+60454288	Patan	IN		بنغال الغربية
+120173583	Puebla de Farnals	ES
+96974515	Peipo Village	TW

@@ -1,0 +1,303 @@
+1218	القدس		Jerusalem
+1218	القدس		Jerusalem		قدس الشريف
+406	إسطنبول	TR	Istanbul		قسطنطينيه
+85	القاهرة	EG	Cairo
+85	القاهرة	EG	Cairo		قاهره المعز
+14773	ماكاو	CN	Macau		قايمه جزر ماكاو
+16572	غوانزو	CN	Guangzhou		قوانغتشو
+16572	غوانزو	CN	Guangzhou		قوانجو
+16572	غوانزو	CN	Guangzhou		قوانتشو
+365	كولونيا	DE	Cologne		قلونيه
+900	قازان	RU	Kazan
+900	قازان	RU	Kazan		قزان
+1296	خنت	BE	Ghent		قنط
+1903	قطانية	IT	Catania
+79857	قونية	TR	Konya
+48338	قيصرية	TR	Kayseri
+657461	قرطاجنة	CO	Cartagena
+44210	قرطبة	AR	Córdoba
+44210	قرطبة	AR	Córdoba		قرطبه الارجنتينيه
+44210	قرطبة	AR	Córdoba		قرطبه الارجنتين
+170573	قم	IR	Qom
+170573	قم	IR	Qom		قم المقدسه
+45604	قندهار	AF	Kandahar
+8757	قرجيطة	ES	A Coruña
+79808	قسطنطة	RO	Constanța
+79808	قسطنطة	RO	Constanța		قسطنطنه
+484706	كارقندا	KZ	Karaganda		قراغندي
+3883	قطنصار	IT	Catanzaro
+158467	قاليور	IN	Gwalior
+158467	قاليور	IN	Gwalior		قواليور
+83965	ولاية قوجالة	TR	Kocaeli Province		قوجاله
+81551	ولاية قونية	TR	Konya Province		قونيه
+6662	قاصنة	IT	Cesena
+187346	قسنطينة	DZ	Constantine
+28729	قاليقوط	IN	Kozhikode
+134703	مرعش	TR	Kahramanmaraş		قهرمان مرعش
+199712	جناق قلعة	TR	Çanakkale		قلعه جناق
+134287	طرسوس	TR	Tarsus		قضاء طرسوس
+127063	قارص	TR	Kars
+3758	كايزرسلاوترن	DE	Kaiserslautern		قيصرلوطرن
+103011	قورنثوس	GR	Corinth
+108155	قندوز	AF	Kunduz
+15092	قسطلونة	ES	Castellón de la Plana
+15092	قسطلونة	ES	Castellón de la Plana		قسطلونه بلنسيه
+181578	قزوين	IR	Qazvin
+192541	قطيسفون	IQ	Ctesiphon
+489890	قوقند	UZ	Qoʻqon
+720937	قائم شهر	IR	Qaem Shahr
+262579	قرمان	TR	Karaman
+319242	قيسارية ماريتيما		Caesarea Maritima
+488990	قوستاناي	KZ	Kostanay
+194452	قرة قول	KG	Karakol
+208005	قرشهر	TR	Kırşehir
+155915	قسطمونة	TR	Kastamonu
+478207	القنيطرة	MA	Kenitra
+623159	قلقيلية		Qalqilya
+189697	قربوك	TR	Karabük
+932886	قاضي كوي	TR	Kadıköy
+644008	قرشي	UZ	Qarshi
+206903	قرقلر إيلي	TR	Kırklareli
+211952	قوش أطاسة	TR	Kuşadası
+168152	قلنسوة		Qalansawe
+212757	القامشلي	SY	Qamishli
+336661	قنا	EG	Qena
+1615560	قيسارية		Caesarea
+187352	قوالة	GR	Kavala
+205832	قرفس	GR	Corfu
+1012419	قامدو	CN	Chamdo
+576368	القنيطرة		Quneitra
+12191144	القاهرة الجديدة	EG	New Cairo
+1899332	قباطية		Qabatiya
+989283	قصور	PK	Kasur
+311199	القضارف	SD	Al Qadarif
+46702	قواية	AL	Kavajë
+614890	قنوج	IN	Kannauj
+192875	قرجة علي	BG	Kardzhali
+1814845	القرارة		Al-Qarara
+1736959	قصرين		Katzrin
+202565	قسطنس	FR	Coutances
+926426	قوزان	TR	Kozan
+94800	قلنديا		Kalandia
+302745	قاعة تيرول	AT	Hall in Tirol
+609871	قالمة	DZ	Guelma
+989492	قرطبة	MX	Córdoba
+62677	قراقورم	MN	Karakorum
+144969	قرة بولاق	RU	Karabulak
+766974	قدس	IR	Qods
+244236	قبلة	AZ	Qabala
+2537446	قرجك	IR	Qarchak
+145073	قراتشايفسك	RU	Karachayevsk
+1004438	قاش	TR	Kaş
+2916342	قرنيه شمرون		Karnei Shomron
+272800	قرية جركز	TR	Çerkezköy
+52603	القصر الكبير	MA	Ksar el-Kebir
+2892780	قَفِّين		Qaffin
+2670720	قارشي يقا	TR	Karşıyaka district
+396579	قشتيلا	HR	Kaštela
+2993461	القاهرة القديمة	EG	Old Cairo
+599333	قبيا		Qibya
+7267085	قطنة، القدس		Qatanna
+7265686	قبلان		Qabalan
+3928087	قصرة		Qusra
+935454	قفط	EG	Qift
+2279529	قوناق	TR	Konak
+221203	قاقورتوق	GL	Qaqortoq
+765793	قوتشان	IR	Quchan
+336724	قليوب	EG	Qalyub
+1070175	قمرة	TD	Koumra
+2897029	قراوة بني حسان		Qarawat Bani Hassan
+1012824	قادرلي	TR	Kadirli
+2326109	القناة		Elkana
+2015760	قره بالتا	KG	Kara-Balta
+477171	قزلق	TR	Kozluk
+729304	قرطاج	US	Carthage	ميزوري
+6041947	القبيبة، القدس		Al-Qubayba, Jerusalem
+246995	قرية السيد		Al-Sayyid
+697662	قصور	CM	Kousséri
+130539	قراجة بك	TR	Karacabey
+1012940	قرقخان	TR	Kırıkhan
+55596	قابان	PH	Gapan
+2353905	القائم	IQ	Al-Qa'im
+2087855	القاهرة	US	Cairo	جورجيا
+420157	قلعة باموق	TR	Pamukkale district
+7266762	قراوة بني زيد		Qarawat Bani Zeid
+2633179	قصر السر		Qasr al-Sir
+145715	قوسار	AZ	Qusar
+1657994	قونغيرات	UZ	Kungrad
+7266899	قريوت		Qaryut
+376854	قراطاش	TR	Karataş
+765594	قروه	IR	Qorveh
+990201	قغزمان	TR	Kağızman
+328455	قرية إلك غروف	US	Elk Grove Village
+1816589	قوص	EG	Qus
+1004471	قومليجة	TR	Kumluca
+575306	القاهرة	US	Cairo	إلينوي
+1017662	قاخ	AZ	Qakh
+1023393	قسم ريتالهوليو	GT	Retalhuleu
+315965	قرطبة	PH	Cordova
+1107567	قرية قولة		Qula
+7273003	قوصين		Qusin
+1026436	قاديان دارالأمان	IN	Qadian
+26396	قلعه نو	AF	Qala e Naw
+1026291	قند	KG	Kant
+10565907	قورغاس	CN	Khorgos
+2578786	قرتبة	TR	Kartepe
+3123558	قره تاي	TR	Karatay
+720028	قاين	IR	Qaen
+7267910	قيرة		Qira, Salfit
+3112862	قوز بيضة	TD	Goz Beïda
+310751	القصير	EG	El-Quseir
+1020663	قزلجة حمام	TR	Kızılcahamam district
+1783599	قونية ألتي	TR	Konyaaltı
+990305	قره قوجان	TR	Karakoçan
+1017710	قبادلی	AZ	Gubadly
+4208371	قاضيفور، سراجغنج	BD	Kazipur Upazila
+7266389	قلقس		Qalqas
+5247279	القباقية	TR	Kapaklı
+609840	قرة قول	UZ	Qorako‘l
+97290671	القريات	SA	Qurayyat
+3348484	قصبة	BD	Kasba Upazila
+579711	قرطاج	US	Carthage	إلينوي
+2574863	القرنة	IQ	Al-Qurnah
+1948452	قرق آغاج	TR	Kırkağaç
+195410	القصير	SY	Al-Qusayr
+888344	قشم	IR	Qeshm
+1921314	قورلة	TR	Görele
+3276918	قوينت ويست	CA	Quinte West
+310844	القوصية	EG	El Quseyya
+2313597	قادين خاني	TR	Kadınhanı district
+6635526	قرة كبرة	TR	Karaköprü
+2581527	قلات	PK	Kalat
+1074968	قامان	TR	Kaman
+2228273	قومري	TR	Kumru
+1029645	قضاء بلد	IQ	Balad
+933566	قيصرياني	GR	Kaisariani
+966350	القليعة	MA	Lqliâa
+447265	القصير	TR	Altınözü
+867152	قبا	UZ	Quva
+955561	قلب	TR	Kulp
+3181093	قطبديا	BD	Kutubdia Upazila
+2552984	القبة	LY	Al Qubbah
+967071	قلعة جك	TR	Kalecik
+8139321	قصر شيرين	IR	Qasr-e Shirin
+68127	قطنوود	US	Cottonwood
+64831	قولة	TR	Kula
+743314	قره برون	TR	Karaburun district
+94593	قوجة علي	TR	Kocaali
+1023304	قرلاوة	TR	Karlıova
+2901034	قنق	TR	Kınık
+932507	القادر	US	Elkader
+2738888	قيتروس	US	Citrus
+1004534	قيوجق	TR	Kuyucak
+862549	قرة ضياء الدين	IR	Qarah Zia od Din
+2443480	قاولدز	US	Goulds
+1635301	القوجارية	TR	Koçarlı district
+609368	قرغان تبه	UZ	Ķürgontepa
+2159878	قميشان	IR	Gomishan
+764030	قبوستان	AZ	Gobustan
+125556368	قلاع زيتا		Qla’a Zeta
+2383366	القصر الصغير	MA	Ksar es-Seghir
+888955	قير	IR	Qir
+4703079	القريتين	SY	Al-Qaryatayn, Homs
+1179834	قواق	TR	Kavak
+861898	قيدار	IR	Qeydar
+2614246	قهدريجان	IR	Qahderijan
+2447988	قبسوط	TR	Kepsut district
+2793707	قرية فاندنبيرغ	US	Vandenberg Village
+1280049	قطنا	SY	Qatana
+1728892	قرجهصو	TR	Karacasu
+5603262	القنطرة غرب	EG	Al-Qantarah Gharb
+527318	قلات غلجي	AF	Qalat
+2121778	قرصو	UZ	Qorasuv
+957486	قضاء مرمرة	TR	Marmara district
+18126443	قدمتلي، داكا	BD	Kadamtali Thana
+615088	قينرجة	TR	Kaynarca
+2617059	قائميه	IR	Qaemiyeh
+650352	قلعة آسيا	UZ	Galaasiya
+732759	قندع	ER	Ghinda
+798021	قمشي	UZ	Kamashi
+2502626	قبادوز	TR	Kabadüz district
+1728980	قره بورجك	TR	Karapürçek district
+4699596	القاهرة	US	Cairo	نيويورك
+888437	قادر أباد	IR	Qaderabad
+4118337	قدسيا	SY	Qudsayya
+13423629	قرنفلي، بنغلاديش	BD	Karnaphuli Upazila
+1734375	القربوزية	TR	Karpuzlu
+675531	قاسم بازار	IN	Cossimbazar
+101948176	قُرطبة	ES	Córdoba
+3008796	القيس	EG	Cynopolis
+808437	قلعة بارنارد	GB	Barnard Castle
+2670776	قلقندرة	TR	Kalkandere
+15615482	قريضة	SD	Gereida
+844404	قوما	CN	Guma
+3608545	قوم قورغان	UZ	Kumkurghon
+2625858	قلعة دزة	IQ	Qaladiza
+1014443	القرمانية	TR	Karamanlı
+867044	قراوول بازار	UZ	Karaulbazar
+888412	قطب أباد	IR	Qotbabad
+1027176	القلعة	TR	Kale
+722945	قزل تبه	UZ	Kyzyltepa
+12232099	قب الياس	LB	Kabelias
+1150394	ألقوش	IQ	Alqosh
+2063957	قوزانلي	AZ	Quzanlı
+2831925	قرية ألبيون	US	Albion
+2625218	قلعة تل	IR	Qaleh Tall
+2670983	القرشونية	TR	Kurşunlu
+7265828	قها	EG	Qaha
+967001	قصر قند	IR	Qasr-e Qand
+2744219	قباطاش	TR	Kabataş
+498462	قلعه غنج	IR	Qaleh Ganj
+1559296	قضاء كوكجة آطة	TR	Gökçeada district
+7267048	قصروك	IQ	Qasrok
+2633385	قنوات	IR	Qanavat
+1895549	قزلرماق	TR	Kızılırmak
+369488	قروه درجزين	IR	Qorveh-e Darjazin
+5607284	قرية تصفا - كفر شكر	EG	Tesfa - Kafr Shokr
+12191403	القطيف	SA	Qatif
+1849093	قيوراق	AZ	Givrag
+2054709	قوريولي	SO	Qoryoley
+2424773	قرغون	TR	Korgun
+3660783	قره أوزاك	UZ	Qorao‘zak
+4121884	قباديان	TJ	Qabodiyon
+280123	قشن	YE	Qishn
+2076861	قلعة سكر	IQ	Qalat Sukkar
+3115965	قرية غريت نيك	US	Great Neck
+2368809	قصيبية	MA	Kceibya
+2045277	قيرغيز مياكي	RU	Kirgiz-Miyaki
+3051316	القباب	MA	El Kebab
+7888876	القاع	LB	Qaa
+2633584	قرة آغاج	IR	Qarah Aghaj
+5731263	قطور		Qatur
+2097405	قنتير	EG	Qantir
+6440696	قصر بجير	MA	Ksar Bjir
+12232934	قصبة بن مشيش	MA	Kasbat Ben Mchich
+5600202	قطور	EG	Qutur
+3661518	قانليكول	UZ	Qanliko‘l
+1771076	قاسم أباد	IR	Qasemabad
+113854779	القرية العصرية	IQ	Al Qaryah al ‘Aşrīyah
+2101474	قرية الكفر	SY	Al-Kafr
+31174557	القنفذة	SA	Al Qunfudhah
+305241	قدموس	SY	Al-Qadmus
+5360139	قرية الهايي	IR	Elhayi
+12233550	قمن العروس	EG	Qiman al-Arus
+3926338	قهجاورستان	IR	Qahjavarestan
+6722564	قندابيل	PK	Gandava
+6440690	قصابي ملوية	MA	Ksabi Moulouya
+12191100	القارة، قنا	EG	Continent
+2368920	قرية بن عودة	MA	Kariat Ben Aouda
+4561750	القطيلبية	SY	Al-Qutailibiyah
+3411614	قرية بهيمفيدي	NP	Bhimfedi
+14218406	القلعة	EG	el-Qala
+5223655	قرية دارخوين	IR	Darkhoveyn
+4702412	القارة	SA	Al-Qarah
+15525069	قرية كوخرد	IR	Kukherdharang
+97293119	قرية العليا	SA	Qaryat al-Ulya
+12232933	قصبة الطرش	MA	Kasbat Troch
+12233329	قفادة	EG	Qufada
+97291914	قبيله بني مالك خولان	SA	Al ddayer
+12191150	القايات	EG	al-Qayat
+12232938	قصبة سيدي عبد الله بن مبارك	MA	Kasbat Sidi Abdellah Ben M'Barek
+12241875	قبة	SA	Qiba
+23988715	القصر	ES	Alcàsser
+131625963	قصبة الجنة	DZ	Kasbate El Djena

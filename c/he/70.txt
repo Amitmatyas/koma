@@ -1,0 +1,3289 @@
+90	פריז	FR	Paris
+1085	פראג	CZ	Prague
+18808	פיונגיאנג	KP	Pyongyang
+1345	פילדלפיה	US	Philadelphia	פנסילבניה
+3926	פרטוריה	ZA	Pretoria
+1850	פנום פן	KH	Phnom Penh
+16556	פיניקס	US	Phoenix
+3183	פרת'	AU	Perth
+23564	פודגוריצה	ME	Podgorica
+2656	פלרמו	IT	Palermo
+3306	פנמה סיטי	PA	Panama City
+34261	פורט-או-פרנס	HT	Port-au-Prince
+3001	פרמריבו	SR	Paramaribo
+3799	פורטו נובו	BJ	Porto-Novo
+25270	פרישטינה	XK	Pristina
+36526	פורט מורסבי	PG	Port Moresby
+3751	פראיה	CV	Praia
+3929	פור לואי	MU	Port Louis
+1342	פיטסבורג	US	Pittsburgh	פנסילבניה
+13375	פיזה	IT	Pisa
+1538	פונה	IN	Pune
+1711	פוטסדאם	DE	Potsdam
+268	פוזנן	PL	Poznań
+6106	פורטלנד	US	Portland	אורגון
+915	פרם	RU	Perm
+36433	פורטו	PT	Porto
+19520	פודולסק	RU	Podolsk
+40269	פורטו אלגרה	BR	Porto Alegre
+162442	אללהאבאד	IN	Prayagraj
+617	פדובה	IT	Padua
+18383	פרובידנס	US	Providence
+80484	פטנה	IN	Patna
+39178	פורט אוף ספיין	TT	Port of Spain
+37806	פורט וילה	VU	Port Vila
+2683	פארמה	IT	Parma
+1113311	פשאוור	PK	Peshawar
+8826	פלמה דה מיורקה	ES	Palma de Mallorca
+459	פלובדיב	BG	Plovdiv
+12411	פונטבדרה	ES	Pontevedra
+43453	פלזן	CZ	Plzeň
+125293	פואבלה	MX	Puebla
+190828	פתח תקווה		Petah Tikva
+6730	פרפיניאן	FR	Perpignan
+40747	פיר	US	Pierre
+8131	פלמבאנג	ID	Palembang
+72259	פורטסמות'	GB	Portsmouth
+43382	פלימות'	GB	Plymouth
+2214	פסקוב	RU	Pskov
+6616	פואטייה	FR	Poitiers
+13377	פראטו	IT	Prato
+156747	פולטבה	UA	Poltava
+13329	פיאצ'נצה	IT	Piacenza
+45779	פץ'	HU	Pécs
+1895	פטרוזבודסק	RU	Petrozavodsk
+5540	פנזה	RU	Penza
+2704	פסקארה	IT	Pescara
+3543	פוטנצה	IT	Potenza
+2971	פאדרבורן	DE	Paderborn
+134509	פורט סעיד	EG	Port Said
+133123	פטרס	GR	Patras
+51599	פונטה ארנס	CL	Punta Arenas
+36214	פוארטו מונט	CL	Puerto Montt
+42751	פליקיר	FM	Palikir
+58976	פיראוס	GR	Piraeus
+485176	פסדינה	US	Pasadena	קליפורניה
+182378	פוטרג'איה	MY	Putrajaya
+25315	פאן ת'יט	VN	Phan Thiết
+3046	פפורצהיים	DE	Pforzheim
+102365	פרנו	EE	Pärnu
+170919	פאטאיה	TH	Pattaya
+7951	פטרופבלובסק-קמצ'טסקי	RU	Petropavlovsk-Kamchatsky
+7253	פדאנג	ID	Padang
+49201	פורטלנד	US	Portland	מיין
+132671	פו	FR	Pau
+4656	פולה	HR	Pula
+130800	פפאטה	FR	Papeete
+217432	פורט הרקורט	NG	Port Harcourt
+51689	פלאנו	US	Plano	טקסס
+47265	פאלו אלטו	US	Palo Alto
+4190	פסאו	DE	Passau
+180233	פורי	FI	Pori
+25304	פיצ'ילמו	CL	Pichilemu
+1719466	פוניבז'	LT	Panevėžys
+35045	פוטוסי	BO	Potosí
+7786	פקאנבארו	ID	Pekanbaru
+160750	פצ'וקה	MX	Pachuca
+179585	פלוישט	RO	Ploiești
+172438	פיטרבורו	GB	Peterborough
+26119	פרשוב	SK	Prešov
+26119	פרשוב	SK	Prešov		preshov
+6640	פוקהרה	NP	Pokhara
+486282	פבלודר	KZ	Pavlodar
+223920	פואנט נואר	CG	Pointe-Noire
+172512	פורטו וליו	BR	Porto Velho
+178188	פריאסלאבל-זלסקי	RU	Pereslavl-Zalessky
+41970	פיאטיגורסק	RU	Pyatigorsk
+180918	פאפוס	CY	Paphos
+165420	פלבן	BG	Pleven
+125378	פודונג	CN	Pudong New Area
+44213	פרנה	AR	Paraná
+193367	פורבו	FI	Porvoo
+214681	פאנאג'י	IN	Panaji
+187938	פיטשט	RO	Pitești
+138391	פטרסון	US	Paterson	ניו ג'רזי
+23443	פרובו	US	Provo
+51111	פריירה	CO	Pereira
+36989	פרדוביצה	CZ	Pardubice
+119219	Pimpri-Chinchwad	IN
+178993	פלמס	BR	Palmas
+14168	פונטיאנק	ID	Pontianak
+207799	פורי	IN	Puri
+488004	פאלם ספרינגס	US	Palm Springs
+200061	פריזרן	XK	Prizren
+146695	פו קווק	VN	Phú Quốc
+189043	פטרופוליס	BR	Petrópolis
+51678	פאגו פאגו	US	Pago Pago
+208718	פורט סודאן	SD	Port Sudan
+184090	פרסטון	GB	Preston
+104725	פלוצק	PL	Płock
+233129	פאוריה	US	Peoria
+208473	פשמישל	PL	Przemyśl
+15826	פאלו	ID	Palu
+223966	פיורה	PE	Piura
+223154	פשקופיה	AL	Peshkopi
+68579	פוטיין	CN	Putian
+675576	פואבלו	US	Pueblo
+26393	פופרד	SK	Poprad
+208162	פטיאלה	IN	Patiala
+3952	פלאואן	DE	Plauen
+486306	פנסקולה	US	Pensacola
+404116	פינגדינגשאן	CN	Pingdingshan
+185345	פותי	GE	Poti
+203349	פול	GB	Poole
+44238	פוסאדאס	AR	Posadas
+488379	פטרופבל	KZ	Petropavl
+320015	סן חואן דה פסטו	CO	Pasto
+335135	פופאיאן	CO	Popayán
+486868	פומונה	US	Pomona
+204150	פינסק	BY	Pinsk
+157032	פרילפ	MK	Prilep
+488940	פאלמדייל	US	Palmdale
+51686	Peoria	US
+200797	פולאצק	BY	Polatsak
+109188	פלוטאס	BR	Pelotas
+501715	פורט-גנטיל	GA	Port-Gentil
+203000	פרת'	GB	Perth
+3015863	פיראנשהר	IR	Piranshahr
+667749	פורט סנט לוסי	US	Port St. Lucie
+404484	פו-יאנג	CN	Puyang	חנאן
+323986	פריידור	BA	Prijedor
+244139	פינאר דל ריו	CU	Pinar del Río
+8179	פנגקל פיננג	ID	Pangkal Pinang
+362865	פינגשיאנג	CN	Pingxiang
+232842	Puno	PE
+864965	Petaling Jaya	MY
+79931	פרסקוט	US	Prescott
+205432	פנצ'בו	RS	Pančevo
+75230	פאנג'ין	CN	Panjin
+158004	פיוטרקוב טריבונלסקי	PL	Piotrków Trybunalski
+671458	פומפנו ביץ'	US	Pompano Beach
+14409	פאלנגקה ראיה	ID	Palangka Raya
+241767	פלסנסיה	ES	Plasencia
+533985	פינגליאנג	CN	Pingliang
+370972	פמברוק פיינס	US	Pembroke Pines
+217071	Pucallpa	PE
+203370	איוטהאיה	TH	Phra Nakhon Si Ayutthaya
+383622	פקסה	LA	Pāksē
+326295	פלימות'	US	Plymouth	מסצ'וסטס
+111739	פוארטו פרינססה	PH	Puerto Princesa
+9954	פורמרנד	NL	Purmerend
+496765	פו'אר	CN	Pu'er City
+42157	פוהאנג	KR	Pohang
+330175	פיראסיקבה	BR	Piracicaba
+17189	פאסאי	PH	Pasay
+986984	פרודניק	PL	Prudnik
+242906	Ponta Grossa	BR
+1624	Pasig	PH
+187945	פיאטרה ניאמץ	RO	Piatra Neamț
+15906	פטוי	SI	Ptuj
+844430	פוקט	TH	Phuket
+425415	פאנג'ה-חווה	CN	Panzhihua
+853258	פוארטו ואיארטה	MX	Puerto Vallarta
+17182	Parañaque	PH
+2047414	פלאנגה	LT	Palanga
+185289	פרניק	BG	Pernik
+237206	פאבלוהראד	UA	Pavlohrad
+477148	פול-י ח'ומרי	AF	Pul-e Khomri
+6477	פירנה	DE	Pirna
+14849	פירמזנס	DE	Pirmasens
+184147	פרוקופייבסק	RU	Prokopyevsk
+186576	פאזארדז'יק	BG	Pazardzhik
+320007	פולאווי	PL	Puławy
+42153	פאג'ו	KR	Paju
+244652	Phrae	TH
+1647167	Pathankot	IN
+51695	פסדינה	US	Pasadena	טקסס
+320729	פוקטלו	US	Pocatello
+5323	פורץ'	HR	Poreč
+639839	פריאסלאב	UA	Pereiaslav
+212289	פלמרסטון נורת'	NZ	Palmerston North
+184322	פושקינו	RU	Pushkino
+842143	Petrolina	BR
+747444	פלזנטון	US	Pleasanton
+816809	פאלם ביי	US	Palm Bay
+178093	פוקיפסי	US	Poughkeepsie
+399976	פאלם דזרט	US	Palm Desert
+163012	פנקו	DE	Pankow
+112657	פץ'		Peja
+2475182	פרדס חנה-כרכור		Pardes Hanna-Karkur
+639421	פודוצ'רי	IN	Pondicherry
+499922	Porto Seguro	BR
+49184	פיטספילד	US	Pittsfield
+984542	פרדייס	US	Paradise
+208750	פרייבידזה	SK	Prievidza
+844016	פסקו	US	Pasco
+1000446	פוקרובסק	UA	Pokrovsk
+1346536	Puning	CN
+1382	פיראן	SI	Piran
+556200	פילה	PL	Piła
+42154	פיונגטהאק	KR	Pyeongtaek
+34111	Pozzallo	IT
+342803	פורטסמות'	US	Portsmouth	וירג'יניה
+7977	פריאוזרסק	RU	Priozersk
+19157	Pervouralsk	RU
+80012	פיין בלאף	US	Pine Bluff
+4113	פולהיים	DE	Pulheim
+211870	פייזלי	GB	Paisley
+990716	Portoviejo	EC
+49200	פוטאקט	US	Pawtucket
+158589	פביאניצה	PL	Pabianice
+7074	פינברג	DE	Pinneberg
+525618	פרזידנטה פרודנטה	BR	Presidente Prudente
+867579	פיטסאנולוק	TH	Phitsanulok
+720087	פטלומה	US	Petaluma
+11026	Pekalongan	ID
+51594	פואנטה אלטו	CL	Puente Alto
+45400	פורט ארתור	US	Port Arthur
+984677	פלנטיישן	US	Plantation
+73639	פוגרדץ	AL	Pogradec
+830149	פריז	US	Paris	טקסס
+870103	פאטיין	MM	Pathein
+982550	פירלנד	US	Pearland
+335322	פואנט-א-פיטר	FR	Pointe-à-Pitre
+847596	פונטיאק	US	Pontiac
+630805	פנג'אקנט	TJ	Panjakent
+6850	פיינה	DE	Peine
+1771762	פורניה	IN	Purnia
+170433	פסאיק	US	Passaic
+989988	פלאיה דל כרמן	MX	Playa del Carmen
+503852	Paranaguá	BR
+470380	פז'רוב	CZ	Přerov
+985592	פרת' אמבוי	US	Perth Amboy
+927173	Porterville	US
+158488	פיקארי שלסקי	PL	Piekary Śląskie
+11450	פרובולינגו	ID	Probolinggo
+273114	פוז'גה	HR	Požega
+321074	פיישטיאני	SK	Piešťany
+379509	פוארטו לה קרוס	VE	Puerto La Cruz
+45114	פאידה	EE	Paide
+525647	פאסו פונדו	BR	Passo Fundo
+851292	פראייה גראנדה	BR	Praia Grande
+208209	פנזנס	GB	Penzance
+983609	Perris	US
+281248	פיטסבורג	US	Pittsburg	קליפורניה
+470445	פרוסטיוב	CZ	Prostějov
+623549	פוארטו דה לה קרוס	ES	Puerto de la Cruz
+537214	פרנצלאו	DE	Prenzlau
+862711	פארמה	US	Parma
+329485	פרקרסבורג	US	Parkersburg
+949833	Paulista	BR
+179387	פצ'ורה	RU	Pechora
+54136	פיבודי	US	Peabody
+5979	Pematangsiantar	ID
+548441	פורטוגלטה	ES	Portugalete
+158245	פיסק	CZ	Písek
+49191	פורטסמות', ניו המפשייר	US	Portsmouth
+652895	פריסטרי	GR	Peristeri
+849292	פדרו חואן קבאיירו	PY	Pedro Juan Caballero
+721937	פרושקוב	PL	Pruszków
+514136	פיונגסונג	KP	Pyongsong
+21169	פיטיו	SE	Piteå
+79252	פניקס סיטי	US	Phenix City
+925925	פסיפיקה	US	Pacifica
+1568095	פונטה קאנה	DO	Punta Cana
+14957	Papenburg	DE
+749170	פושקר	IN	Pushkar
+540727	פאוויי	US	Poway
+610463	Palm Coast	US
+30599	Pleiku	VN
+841296	פריבראם	CZ	Příbram
+1028231	פסגת זאב		Pisgat Ze'ev
+828706	פיקו ריברה	US	Pico Rivera
+79509	פראטוויל	US	Prattville
+864130	Placentia	US
+179407	פצ'ורי	RU	Pechory
+936753	פלימות'	US	Plymouth	מינסוטה
+204091	פלדיסקי	EE	Paldiski
+177908	פבלובסקי פוסד	RU	Pavlovsky Posad
+945388	Polatlı	TR
+544890	פליינפילד	US	Plainfield	ניו ג'רזי
+927134	Paramount	US
+1000404	פרילוקי	UA	Pryluky
+1643864	Parnaíba	BR
+184200	פרוחלאדני	RU	Prokhladny
+179336	Puyallup	US
+208022	Police	PL
+11449	Pasuruan	ID
+15901	פוסטוינה	SI	Postojna
+30687	פונטרנס	CR	Puntarenas
+56069	פונטה דל אסטה	UY	Punta del Este
+590205	פרינס ג'ורג'	CA	Prince George
+983540	פולמן	US	Pullman
+748028	פוארטו מדרין	AR	Puerto Madryn
+541435	פוארטו מלדונדו	PE	Puerto Maldonado
+5974	Padangsidimpuan	ID
+319787	Považská Bystrica	SK
+14954	פורטה וסטפאליקה	DE	Porta Westfalica
+211968	פאזין	HR	Pazin
+876191	פיקסקיל	US	Peekskill
+973513	Palhoça	BR
+889588	פודילסק	UA	Podilsk
+177839	Pavlovo	RU
+45100	פילבה	EE	Põlva
+1025181	פרבומייסק	UA	Pervomaisk
+211343	פלייבליה	ME	Pljevlja
+974642	פינדמוניינגבה	BR	Pindamonhangaba
+926713	פרינטינס	BR	Parintins
+385825	פארקר	US	Parker	קולורדו
+1779418	Pandharpur	IN
+776930	פטרבורו	CA	Peterborough
+1006240	פאלאקאד	IN	Palakkad
+991400	פוארטו באריוס	GT	Puerto Barrios
+695411	פאלם ביץ'	US	Palm Beach
+995695	פוארטו קביו	VE	Puerto Cabello
+1000222	פורט הורון	US	Port Huron
+659424	פזינוק	SK	Pezinok
+579702	Patan	IN		גוג'ראט
+576273	פארק רידג'	US	Park Ridge
+509324	Patnos	TR
+852591	פנמה סיטי	US	Panama City
+214945	פאפה	HU	Pápa
+213898	פרבזה	GR	Preveza
+817216	פוסוס דה קלדס	BR	Poços de Caldas
+994159	פאלם ביץ' גארדנס	US	Palm Beach Gardens
+913225	פסקגולה	US	Pascagoula
+30958	פיליפסבורג	SX	Philipsburg
+986261	Parnamirim	BR
+559010	פרכים	DE	Parchim
+605167	פוצ'פסטרום	ZA	Potchefstroom
+874270	Pagadian	PH
+977255	פלונגה	LT	Plungė
+944507	Pendleton	US
+754768	פרטיזנסקה	SK	Partizánske
+182871	פולבסקוי	RU	Polevskoy
+498048	Pemba	MZ
+1801463	Panihati	IN
+984377	פאדוקה	US	Paducah
+6634626	Pali	IN
+949798	Pouso Alegre	BR
+586710	פיבדנה	UA	Pivdenne
+178090	Partizansk	RU
+985301	פורט אורנג'	US	Port Orange
+934511	Papendrecht	NL
+586528	פאסו רובלס	US	Paso Robles
+7263152	פילוס	GR	Pylos
+82917	פולנדורף	DE	Pfullendorf
+1806100	Parauapebas	BR
+191099	פטריץ'	BG	Petrich
+1018144	פארל	ZA	Paarl
+516500	פפונגשטאדט	DE	Pfungstadt
+950926	Pleasant Hill	US		קליפורניה
+254778	Puchheim	DE
+772596	Pflugerville	US
+7261	פאיאקומבוה	ID	Payakumbuh
+1013568	פיבדנואוקראינסק	UA	Pivdennoukrainsk
+720714	פאכדשת	IR	Pakdasht
+852584	פורט אנג'לס	US	Port Angeles
+79940	פייג'	US	Page
+13765	פגסרדה	ES	Puigcerdà
+42155	Pocheon	KR
+2915001	פקיעין		Peki'in
+984571	Patos de Minas	BR
+184346	Pushchino	RU
+588338	פרקלנד	US	Parkland
+178105	פווק	RU	Pevek
+51093	פנקו	CL	Penco
+184220	Pugachyov	RU
+960468	Papillion	US
+55378	פוארטו איגואסו	AR	Puerto Iguazú
+998669	פלטסברג	US	Plattsburgh
+490319	פאפנהופן אן דר אילם	DE	Pfaffenhofen an der Ilm
+184193	Protvino	RU
+498540	פרלברג	DE	Perleberg
+1001440	Pétion-Ville	HT
+982477	Port Lavaca	US
+8133	Prabumulih	ID
+1018875	פרדסיה		Pardesiya
+617602	פלסטיין	US	Palestine
+956008	Paulo Afonso	BR
+644663	פורטמור	JM	Portmore
+982364	Pharr	US
+14636	Parepare	ID
+967367	Panabo	PH
+386626	פיקרינג	CA	Pickering
+927485	פלייסרוויל	US	Placerville
+374697	Prescott Valley	US
+511964	פיטרסבורג	US	Petersburg
+982448	פליינוויו	US	Plainview	טקסס
+497060	פלן	DE	Plön
+737345	Post Falls	US
+976478	פמפה	US	Pampa
+650908	Purwokerto	ID
+953449	Porlamar	VE
+2151669	Pinellas Park	US
+671431	פרינס אלברט	CA	Prince Albert
+211195	Plav	ME
+26461	Pegnitz	DE
+51596	Puerto Varas	CL
+685335	פורטסמות'	US	Portsmouth	אוהיו
+182857	פטרסהאגן	DE	Petershagen
+683165	פודבראדי	CZ	Poděbrady
+1788891	Pinhais	BR
+1020279	Punto Fijo	VE
+1856408	פיידראס נגראס	MX	Piedras Negras
+254271	פנצברג	DE	Penzberg
+938238	פטרסון	US	Patterson	קליפורניה
+572052	פרל סיטי	US	Pearl City
+951602	פור-דה-פה	HT	Port-de-Paix
+2467256	פיצ'טרי סיטי	US	Peachtree City
+666957	Portage	US		אינדיאנה
+258481	Púchov	SK
+578328	פקין	US	Pekin
+746041	פטרוז'ן	RO	Petroșani
+79849	פאלמר	US	Palmer
+1027800	פוטסוויל	US	Pottsville
+493924	Pasewalk	DE
+270656	פלונסק	PL	Płońsk
+139706	פניפט	IN	Panipat
+1022946	Portage	US		מישיגן
+998726	פאלאטיין	US	Palatine
+177867	Pavlovsk	RU
+79386	Paragould	US
+179439	פיונרסקי	RU	Pionersky
+628962	Puck	PL
+183145	פוצ'פ	RU	Pochep
+184391	Pyt-Yakh	RU
+1004048	Pabna	BD
+1778752	פונקה סיטי	US	Ponca City
+79479	Pelham	US		אלבמה
+5542	פלטנברג	DE	Plettenberg
+628172	Paço do Lumiar	BR
+613701	פיקסמקי	FI	Pieksämäki
+181548	Pokrovsk	RU
+741876	פיאסצ'נו	PL	Piaseczno
+79609	Prichard	US
+713377	Pingtung City	TW
+541161	פיליפסבורג	DE	Philippsburg
+1018592	Porto Amboim	AO
+629763	Pinole	US
+1010503	פוסה ריקה	MX	Poza Rica de Hidalgo
+1015773	פורירואה	NZ	Porirua
+377601	Poá	BR
+983853	Port Hueneme	US
+948149	Palos Verdes Estates	US
+179372	Petushki	RU
+509566	Plattling	DE
+570301	פידמונט	US	Piedmont
+184095	Primorsko-Akhtarsk	RU
+5988644	פנדרו	IQ	Pendro
+6419912	פורבאנדר	IN	Porbandar
+14635	Palopo	ID
+216307	פירחוס	GR	Pyrgos
+978232	Pecos	US
+117514	פסיפיק גרוב	US	Pacific Grove
+269523	פיריאטין	UA	Pyriatyn
+740800	פקש	HU	Paks
+396512	פטריניה	HR	Petrinja
+182935	Polyarny	RU
+993458	Prior Lake	US
+482842	Pleasant Grove	US		יוטה
+1998349	Pearl	US
+953543	Punta Gorda	US
+178857	פטרובסק	RU	Petrovsk
+833073	לדי סיאדאו	MM	Pyinmana
+1945121	Palakollu	IN
+544908	פיטלינגן	DE	Püttlingen
+290504	Pisco	PE
+79584	Pell City	US
+928094	Ponta Porã	BR
+2249870	Pithoragarh	IN
+330678	פרינוויל	US	Prineville
+1273644	פיקין	SN	Pikine
+135970	Pilar	PY
+1966384	Patos	BR
+606153	פורט מקווארי	AU	Port Macquarie
+742835	פלמה סוריאנו	CU	Palma Soriano
+988590	Pruszcz Gdański	PL
+985250	Payson	US
+279629	פוקינג	DE	Pocking
+482993	פארק סיטי	US	Park City
+8130	Pagar Alam	ID
+183093	Poronaysk	RU
+691747	פיאי	MM	Pyay
+482891	Price	US
+246685	פולקוביצה	PL	Polkowice
+948304	פשצ'ינה	PL	Pszczyna
+935482	פורט אורצ'רד	US	Port Orchard
+985579	Passos	BR
+15301	Podporozhye	RU
+1001339	Puerto Natales	CL
+386657	פרו	US	Peru	אינדיאנה
+1027734	Pingxiang	CN
+642856	פרמט	AL	Përmet
+671367	פרכטולדסדורף	AT	Perchtoldsdorf
+1075057	Putyvl	UA
+1979443	Plant City	US
+998596	פיקווה	US	Piqua
+998689	פליינסוויל	US	Painesville
+997351	פולונה	UA	Polonne
+82274	Plochingen	DE
+912952	Pudasjärvi	FI
+82053	פולינגן	DE	Pfullingen
+183106	Porkhov	RU
+81743	Pulsnitz	DE
+639476	פוקרוב	UA	Pokrov
+986304	פלם ספרינגס	US	Palm Springs
+797036	פרייפוליה	RS	Prijepolje
+184185	Proletarsk	RU
+654019	פרייברג	CZ	Příbor
+1249801	Pakpattan	PK
+1004653	Pazarcık	TR
+570287	פיזמו ביץ'	US	Pismo Beach
+574912	Pontiac	US
+368856	פולוהי	UA	Polohy
+1075852	Panama City Beach	US
+720064	Parsabad	IR
+998647	Perrysburg	US
+1021051	Pátzcuaro	MX
+18863	פרין אם קימיזה	DE	Prien am Chiemsee
+482941	פייסון	US	Payson
+545359	Pfarrkirchen	DE
+325708	פסגות		Psagot
+606288	פורט אוגוסטה	AU	Port Augusta
+1913953	פיטסבורג	US	Pittsburg	קנזס
+668422	פרי	US	Perry	ג'ורג'יה
+627144	Prosperidad	PH
+501636	פאטנזן	DE	Pattensen
+776662	פיינטון	GB	Paignton
+15235	פיקאליובו	RU	Pikalyovo
+606268	פורט לינקולן	AU	Port Lincoln
+862041	פארו	BT	Paro
+179464	Plavsk	RU
+988821	Portales	US
+988952	Plymouth	US		אינדיאנה
+162079	Pokhvistnevo	RU
+985486	פארמפ	US	Pahrump
+1925098	Pickerington	US
+182918	Polyarnye Zori	RU
+892694	Picayune	US
+2004395	Piraquara	BR
+500171	פריץ	DE	Preetz
+509952	פריצוואלק	DE	Pritzwalk
+975601	Perryton	US
+1072019	פורט טלבוט	GB	Port Talbot
+573182	Ptolemaida	GR
+1022776	Port Charlotte	US
+955462	Poplar Bluff	US
+179495	Povorino	RU
+1000073	פלהרימוב	CZ	Pelhřimov
+1962777	Papantla de Olarte	MX
+690335	פנצינג	AT	Penzing
+576584	Paris	US		אילינוי
+115117	Ploče	HR
+1013328	Petržalka	SK
+2320761	פרסננסקי ראיון	RU	Presnensky District
+755844	פוטומק	US	Potomac
+1084372	פלזנטוויל	US	Pleasantville
+642660	Põltsamaa	EE
+985259	פרלייר	US	Parlier
+955907	פלטקה	US	Palatka
+15307	Primorsk	RU
+986013	Presque Isle	US
+130304	פוארטו קרניו	CO	Puerto Carreño
+52180	Presicce	IT
+7256	Padang Panjang	ID
+69738	פילי	CH	Pully
+178238	Pestovo	RU
+643326	פורט קוקויטלם	CA	Port Coquitlam
+505185	פסנק	DE	Pößneck
+1964822	פאלם הארבור	US	Palm Harbor
+2349966	Proddatur	IN
+62937	פולטוסק	PL	Pułtusk
+543792	Prosser	US
+179525	Pokachi	RU
+671371	Payette	US
+372920	Puerto Ayacucho	VE
+179476	Plast	RU
+327764	פראחטיצה	CZ	Prachatice
+420157	פמוקלה	TR	Pamukkale district
+181531	Pokrov	RU
+998587	Parma Heights	US
+182938	Preußisch Oldendorf	DE
+499318	פרינאי	LT	Prienai
+821023	פקין	AL	Peqin
+926163	Popești-Leordeni	RO
+183208	Privolzhsk	RU
+54760	Plaridel	PH		מרכז לוזון
+3305250	מחוז פודגוריצה	ME	Podgorica Capital City
+672964	פשאסניש	PL	Przasnysz
+3181341	פריז	US	Paris	קנטקי
+989487	Prairie Village	US
+7258	פאריאמן	ID	Pariaman
+54600	Pandi	PH
+178870	פטרובסק-זבאיקלסקי	RU	Petrovsk-Zabaykalsky
+1026627	Parachinar	PK
+1268519	האזור הסמוך לים	RU	Primorsky District
+921239	פרגמינו	AR	Pergamino
+182892	פולסק	RU	Polessk
+18709	פאטוס	AL	Patos
+1017325	Pateros	PH
+986631	פליינפילד	US	Plainfield	אינדיאנה
+1019207	Pataskala	US
+183183	Poshekhonye	RU
+650239	Philippeville	BE
+2890011	פדואל		Peduel
+387183	פרדייז	US	Paradise
+3294011	Pine Hills	US
+173944	Polomolok	PH
+1774419	Pala	TD
+1004432	Pozantı district	TR
+983875	פשבורסק	PL	Przeworsk
+569668	Pohlheim	DE
+1014231	Palaio Faliro	GR
+55721	Porac	PH
+503763	פפנהיים	DE	Pappenheim
+407372	פומוריה	BG	Pomorie
+2233834	Powell	US		אוהיו
+253696	פרים	DE	Prüm
+208899	Pili	PH
+184361	Pytalovo	RU
+1001828	פורט טאונסנד	US	Port Townsend
+935334	פילדלפיה	US	Philadelphia	מיסיסיפי
+4341198	Pabna Sadar Upazila	BD
+338696	Phagwara	IN
+2415663	פטוסקי	US	Petoskey
+2155798	Palmetto	US		פלורידה
+2648622	Pooler	US
+179454	פיטקיאראנטה	RU	Pitkyaranta
+985005	פיש	PL	Pisz
+10888	Porano	IT
+640661	Piatykhatky	UA
+1088690	Phillipsburg	US
+2354490	Perevalsk	UA
+983750	עמק גן עדן	US	Paradise Valley
+6730925	פליטנה	IN	Palitana
+183193	Pravdinsk	RU		מחוז קלינינגרד
+676931	Puyo	EC
+1778791	Pella	US
+212748	Parang	PH		Maguindanao del Norte
+1018504	פריס	US	Paris	טנסי
+3261052	Powder Springs	US
+499588	פופרינגה	BE	Poperinge
+778313	Piastów	PL
+1903220	Pleasant Hill	US		איווה
+694109	פוארטו בקריסו מורנו	EC	Puerto Baquerizo Moreno
+275592	פינצ'וב	PL	Pińczów
+3360716	Pak Kret	TH
+2269797	Poinciana	US
+2094222	פרסונס	US	Parsons
+79542	Pleasant Grove	US		אלבמה
+178132	Pervomaysk	RU
+826112	פונקה	BT	Punakha
+521535	Peißenberg	DE
+892242	Petal	US
+179486	Plyos	RU
+1199917	Purwakarta	ID
+985208	פונטוטוק	US	Pontotoc
+509925	פרסברג	DE	Parsberg
+213065	פוהרבישצ'ה	UA	Pohrebyshche
+51590	פוקון	CL	Pucón
+564988	פורטורוז'	SI	Portorož
+56457	Paniqui	PH
+406222	פנגיורישטה	BG	Panagyurishte
+1647045	Pacaraima	BR
+980152	Portland	US		טקסס
+1003910	פאלו	TR	Palu
+2002488	Poteau	US
+3056514	Pursaklar district	TR
+80054	Pocahontas	US		ארקנסו
+252320	פליינפלד	DE	Pleinfeld
+390156	Petrila	RO
+1256993	פריבוי	RS	Priboj
+964075	Plácido de Castro	BR
+1011711	Phōnsavan	LA
+575061	פלאנו	US	Plano	אילינוי
+183162	פוצ'ינוק	RU	Pochinok
+736085	Peer	BE
+504762	Pottenstein	DE
+1428659	פיסקטווי	US	Piscataway
+1025838	מחוז פאטום וואן	TH	Pathum Wan
+639442	Pidhorodnie	UA
+1024900	פונטיפריד	GB	Pontypridd
+1997297	Petroupoli	GR
+398115	פאקראץ	HR	Pakrac
+220316	רובע פושקין	RU	Pushkinsky District
+576257	Prospect Heights	US
+251897	Pöttmes	DE
+2179848	Princeton	US		אינדיאנה
+956159	פרוז'ני	BY	Pružany
+578549	Palos Hills	US
+1903195	Pipestone	US
+1065467	Perry	US		פלורידה
+1017129	Paimio	FI
+2019260	Pryor Creek	US
+539012	פסטאווי	BY	Pastavy
+71145	פניג	DE	Penig
+979752	Post	US
+1010550	Pargas	FI
+607332	Preston	US		איידהו
+937586	Palmetto Bay	US
+966306	פלטסמות'	US	Plattsmouth
+2003054	Puente de Vallecas	ES
+146542	Perechyn	UA
+178175	Peresvet	RU
+260619	פורטייג'	US	Portage
+349995	Poquoson	US
+2076150	Palmer	US
+1967546	Princeton	US		פלורידה
+69757	Prilly	CH
+668630	Péruwelz	BE
+1015639	פרינס רופרט	CA	Prince Rupert
+3287287	פינוויל	US	Pineville
+1753143	פיונקי	PL	Pionki
+578625	פאלוס הייטס	US	Palos Heights
+219093	Pyrzyce	PL
+1656936	פרסידנסיה רוקה סאנס פניה	AR	Presidencia Roque Sáenz Peña
+979446	Pearsall	US
+64679	Pratteln	CH
+22383	Petite-Rosselle	FR
+1006289	פול-י עלם	AF	Pol-e Alam
+1920516	Pazar	TR		Rize Province
+69525	פאיירן	CH	Payerne
+963395	Polson	US
+576648	Peru	US
+982452	Pittsburg	US
+1786597	Pilar	AR		בואנוס איירס
+184258	Puchezh	RU
+2351777	Pulwama	IN
+620305	Prosper	US
+949596	פארק פורסט	US	Park Forest
+3286127	Pinecrest	US
+856162	פונצ'ולינג	BT	Phuntsholing
+260186	Perg	AT
+1640912	Plymouth	US		מישיגן
+16799	Postbauer-Heng	DE
+550465	פורט הדלנד	AU	Port Hedland
+156244	פטיקול	PH	Patikul
+574878	Princeton	US		אילינוי
+2075665	Puerto Lempira	HN
+755020	פייקסוויל	US	Pikesville
+2855088	Pikeville	US
+177920	Pallasovka	RU
+1525441	Phra Nakhon District	TH
+661260	Poysdorf	AT
+3346134	Patiya Upazila	BD
+776261	פורט מודי	CA	Port Moody
+493326	Polangui	PH
+1016131	Port Washington	US		ויסקונסין
+275221	Pavia	PH
+976675	פורט ג'רוויס	US	Port Jervis
+68269	Pfäffikon	CH
+953070	Parkano	FI
+2037513	פורט צ'סטר	US	Port Chester
+184225	Pudozh	RU
+1016944	פיטרהאד	GB	Peterhead
+685357	פורט רויאל	JM	Port Royal
+846589	פאולה	MT	Paola
+4341186	Paba Upazila	BD
+935519	פנטיקטון	CA	Penticton
+1925091	Port Clinton	US
+639340	פנדו	UY	Pando
+2443698	Palm City	US
+503362	Pyrbaum	DE
+1991268	פורט פואד	EG	Port Fuad
+179361	Petukhovo (town), Kurgan Oblast	RU
+522639	Pfreimd	DE
+657637	פרוגרסו	MX	Progreso de Castro
+2249295	פאורי	IN	Pauri
+213281	Palo	PH
+75923	Pila	PH
+502947	פרסאת	DE	Pressath
+182906	Polysayevo	RU
+4493	Piadena	IT
+55598	Palayan	PH
+2308188	Purcell	US
+543883	Perry	US		איווה
+315598	Pantukan	PH
+3350511	Parbatipur Upazila	BD
+80027	Petersburg	US
+10773	Pegau	DE
+2465220	פאטני	GB	Putney
+149060	פוצ'יוב	UA	Pochaiv
+316259	Pinamungajan	PH
+51098	Peñaflor	CL
+178152	Perevoz	RU
+51083	פַּרָל	CL	Parral
+1876182	Perşembe	TR
+1029174	Powell	US		ויומינג
+934619	Prey Veng	KH
+22080932	מחוז פורו	CI	Poro Region
+620301	Princeton	US		טקסס
+169135	Pantelimon	RO
+798906	פנרית'	GB	Penrith
+1807259	פורטלנד	US	Portland	אינדיאנה
+555876	פלשב	PL	Pleszew
+1509552	Poulsbo	US
+1011116	עמק פורטולה	US	Portola Valley
+955539	Perryville	US
+1025966	Pattani	TH
+1251087	פוארטו ויליאמס	CL	Puerto Williams
+713336	Pingzhen District	TW
+299987	פוצה די פאסה	IT	Pozza di Fassa
+1410885	פולסקי	US	Pulaski
+2736707	Park City	US		קנזס
+156208	Parang	PH		Zamboanga Peninsula
+298706	Palani	IN
+695360	פלנה	RU	Palana
+3296010	Prunedale	US
+1992191	פיווקי	US	Pewaukee
+170711	Palapye	BW
+482412	Providence	US
+2502256	Paghman	AF
+502636	Prichsenstadt	DE
+67398	Pike Road	US
+483030	Pleasant View	US
+997462	פרמישלן	UA	Peremyshliany
+585620	Premnitz	DE
+858476	פריילי	LV	Preiļi
+315314	Pikit	PH
+867480	פאס כריסטיאן	US	Pass Christian
+275243	Pototan	PH
+79213	פיידמונט	US	Piedmont
+532344	פרסיפני-טרוי הילס	US	Parsippany-Troy Hills
+990573	Pyhäjärvi	FI
+916314	פארקר	US	Parker	אריזונה
+1022127	פורט אלבני	CA	Port Alberni
+80101	Pea Ridge	US		ארקנסו
+1772588	Porto Walter	BR
+174255	Pilar	PH		Sorsogon
+107578	Pinamalayan	PH
+1855693	Passi	PH
+1001326	פיסקוביצה	PL	Pyskowice
+222964	פצל	HU	Pécel
+2566460	Punganur	IN
+407570	פשטרה	BG	Peshtera
+1822794	Pueblo West	US
+755602	Pasadena	US
+210565	Parkland	US
+2923146	Princeton	US		קנטקי
+572006	Putbus	DE
+2191790	Perry	US		אוקלהומה
+746968	פוארטו פניאסקו	MX	Puerto Peñasco
+1019626	Prawet	TH
+79917	Paris	US		ארקנסו
+173479	Palimbang	PH
+574791	Peitz	DE
+270196	רובע פטרוגרד	RU	Petrogradsky District
+2797403	פאולס ואלי	US	Pauls Valley
+53887	Plau am See	DE
+590620	פורקרסדורף	AT	Purkersdorf
+46521	Paderno del Grappa	IT
+1026270	פאיטה	PE	Paita
+1017624	Portage la Prairie	CA
+760230	Prymorsk	UA
+1752991	Puerto Escondido	MX
+7197966	Pirganj Upazila	BD		Rangpur District
+3344922	Patnitala Upazila	BD
+2228008	פרינסטון	US	Princeton
+191590	Placer	PH		מסבאטה
+842934	פישפקלדאן	HU	Püspökladány
+3193	Poel	DE
+184242	פוסטושקה	RU	Pustoshka
+2436255	Port Wentworth	US
+682639	Ponchatoula	US
+1021164	Pontypool	GB
+1991722	Probištip	MK
+606988	Pratt	US
+1013526	פוארטו איורה	EC	Puerto Ayora
+65273	Plan-les-Ouates	CH
+2415307	Petrovo-Krasnosillia	UA
+2152074	Pahokee	US
+14201950	פוליגירוס	GR	Polygyros
+178322	Petrov Val	RU
+7130246	Panchagarh Sadar Upazila	BD
+666577	פרסבאום	AT	Pressbaum
+42017	Pozorrubio	PH
+59749	Padre Garcia	PH
+7197965	Pirgachha Upazila	BD
+504103	Pressig	DE
+403100	פולניצה-זדרוי	PL	Polanica-Zdrój
+2201876	Presidente Franco District	PY
+155259	Panglima Sugala	PH
+576156	Paxton	US		אילינוי
+79303	Pinson	US
+3346068	Patuakhali Sadar Upazila	BD
+1075086	Pembroke	CA
+3347629	Palashbari Upazila	BD
+511363	פילסטינג	DE	Pilsting
+4384409	Puthia Upazila	BD
+356204	Panay	PH
+256119	Palm River-Clair Mel	US
+213303	Palompon	PH
+80077	Piggott	US
+270114	אזור ארמונות פיוטר הגדול	RU	Petrodvortsovy District
+4846515	Peachtree Corners	US
+994977	Pagosa Springs	US
+574886	Pittsfield	US
+1001243	Pszów	PL
+660468	Paternion	AT
+390605	Plužine	ME
+2117001	פאולה	US	Paola
+285293	Pepper Pike	US
+1150740	Pawhuska	US
+842923	פומאז	HU	Pomáz
+1924427	Park Rapids	US
+2674278	Payas	TR
+256045	Pio Duran	PH
+662505	Perl	DE
+589880	Pucioasa	RO
+1019590	Phasi Charoen	TH
+754681	Perry Hall	US
+1947514	Pamukova district	TR
+482813	Plain City	US
+2042845	Pace	US
+111883	Poggio Berni	IT
+54464	Pilar	PH		בטאן
+1914726	Polk City	US
+3346084	Paikgachha Upazila	BD
+51063	Padre Las Casas	CL
+768714	פורטאדון	GB	Portadown
+2483828	Parvathipuram	IN
+208886	Pamplona	PH		איי קמרינס
+1864767	Philomath	US
+506444	פרצפלד	DE	Pretzfeld
+945047	Port St. John	US
+967048	Pacific	US		מיזורי
+5158052	Pasir Mas	MY
+995014	Pembroke Park	US
+1399190	Port Washington	US		ניו יורק
+503149	Pleystein	DE
+1025266	Pathanamthitta	IN
+628969	Pfaffenhofen an der Roth	DE
+755039	פארקוויל	US	Parkville
+1179844	Pınarbaşı	TR		Kayseri Province
+2099152	Plaza de la Revolución	CU
+771447	פרקנט	UZ	Parkent
+861701	פלאסטאס	CU	Placetas
+2916666	פוריה עילית		Poria Illit
+431631	Port Neches	US
+357311	Pangantucan	PH
+56575	Palauig	PH
+259694	Poltár	SK
+79501	Prairie Grove	US
+3349619	Patgram Upazila	BD
+575496	פינקניוויל	US	Pinckneyville
+1009235	פונטפרקט	GB	Pontefract
+2734083	Palasa Kasibugga	IN
+3349924	Phulbari Upazila	BD
+2258177	Palm Valley	US
+654169	Penonomé	PA
+142271	Pointe-Claire	CA
+50978	פושצ'יקובו	PL	Puszczykowo
+51120	Porvenir	CL
+4385002	Phulpur Upazila	BD
+1019852	Pustomyty	UA
+4342499	Palash Upazila	BD
+2776285	פורת		Porat
+675854	Puyloubier	FR
+119542	פיינהארסט	US	Pinehurst
+981108	Pleasanton	US
+2563530	Pithapuram	IN
+706544	פולי	TW	Puli Township
+3345907	Panchbibi Upazila	BD
+4383841	Purbadhala Upazila	BD
+530634	פילישוורשוואר	HU	Pilisvörösvár
+2888780	פוריה - נווה עובד		Poria – Neve Oved
+3315681	פלמה	MZ	Palma
+1953119	פאסו דה לוס ליברס	AR	Paso de los Libres
+2667290	Prague 6	CZ
+2078145	פיג'ון פורג'	US	Pigeon Forge
+304654	Pigcawayan	PH
+961469	Pleasant Hill	US		מיזורי
+1004488	Palandöken district	TR
+1990254	Plaquemine	US
+4343904	Pangsha Upazila	BD
+276132	Pecica	RO
+1491106	Port-Bouët	CI
+1023529	פלאטוויל	US	Platteville
+576162	Pana	US
+356292	Pontevedra	PH		Capiz
+978511	Pecan Grove	US
+3346638	Patharghata Upazila	BD
+427792	פנארת'	GB	Penarth
+13419437	Pirganj Upazila	BD		Rangpur Division
+49327	Peñablanca	PH
+2686587	פראג 4	CZ	Prague 4
+80078	Prescott	US
+1018157	Portishead	GB
+839783	Prelog	HR
+257428	Pinkafeld	AT
+324903	פודמביצה	PL	Poddębice
+974325	Palmview	US
+129989	פרוואן	US	Parowan
+2354644	פורטלנד, טנסי	US	Portland
+156195	Pangutaran	PH
+195040	Pamplona	PH		נגרוס אוריינטל
+1183864	פן הילס	US	Penn Hills
+1861513	Parras de la Fuente	MX
+2718721	Phalodi	IN
+575602	Park City	US		אילינוי
+749977	Parole	US
+1787188	פורטסמות'	US	Portsmouth	רוד איילנד
+132574	Polanco	PH
+397633	Pleternica	HR
+492577	Patnongon	PH
+374423	Parkstein	DE
+482784	Perry	US		יוטה
+908546	פורס	BE	Puurs
+1014155	פרירי דו שיין	US	Prairie du Chien
+195477	Pontevedra	PH
+3345211	Porsha Upazila	BD
+1185835	Pittston	US
+129976	Panguitch	US
+2368129	Pinewood	US
+1570359	פלימות'	US	Plymouth	ויסקונסין
+2343396	פרצ'ב	PL	Parczew
+513303	Pfeffenhausen	DE
+1663450	Portland	AU
+473316	Phra Khanong	TH
+1945739	Puttur	IN
+926275	Port Royal	US
+1018341	Přelouč	CZ
+3349061	Phulchhari Upazila	BD
+1010115	Palekh	RU
+953562	Park Hills	US
+137813	President Quirino	PH
+356231	Panitan	PH
+316275	Poro	PH
+492545	Pandan	PH		Antique
+1148057	Pomeroy	US
+3625575	Prishtina Municipality
+156180	Panglima Estino	PH
+1960123	Perama	GR
+1089732	Pennsauken	US
+1779576	Pokhran	IN
+315334	President Roxas	PH		Soccsksargen
+960219	Parkville	US		מיזורי
+3146	Pellworm	DE
+637647	פאסטו, הונגריה	HU	Pásztó
+258359	פרוחורובקה	RU	Prokhorovka, Belgorod Oblast
+988169	פראבוטי	PL	Prabuty
+988074	Piechowice	PL
+2443501	Palmetto Estates	US
+2227534	Pandua	IN
+1911242	Pocahontas	US		איווה
+973057	פרארי וויו	US	Prairie View
+573621	Pereshchepyne	UA
+747388	פרינסטון, וירג'יניה המערבית	US	Princeton
+373582	Plech	DE
+356759	Paracale	PH
+156159	Pandami	PH
+816342	Paranas	PH
+772160	Palvancha	IN
+356266	Pilar	PH		מערב ויסאיאס
+958219	Pembroke	US		ג'ורג'יה
+842239	פראובראז'נסקויה	RU	Preobrazhenskoye District
+1247815	פיטרספילד	GB	Petersfield
+755199	Plainfield	US
+3346791	Phultala Upazila	BD
+982391	Parker	US		טקסס
+55567	Pantabangan	PH
+785296	Pivdenne	UA
+988651	Pasłęk	PL
+1635196	פורט לוקו	SL	Port Loko
+641383	פט בורי	TH	Phetchaburi
+964732	Plentywood	US
+314944	Padada	PH
+955717	פטריקוב	BY	Pietrykaŭ
+2304224	פטרסבורג	US	Petersburg
+56461	Pura	PH
+1506861	Pacific	US		וושינגטון
+999098	Phaya Thai	TH
+1025788	פנרין	GB	Penryn
+984865	Peralta – Azkoien	ES
+953892	Pevely	US
+2432951	Pepperell	US
+2004387	פול-י דוח'תר	IR	Pol-e Dokhtar
+720891	Ponnur	IN
+149009	Poręba	PL
+156107	Panamao	PH
+996786	פורט אורפורד	US	Port Orford
+1320204	Phú Mỹ	VN
+982504	Port Isabel	US
+288160	פריוויליה	UA	Pryvillia
+206197	פיישיצה	PL	Pieszyce
+1014296	פרובידנייה	RU	Provideniya
+155839	Placer	PH		Caraga
+107585	Pola	PH
+735815	Prnjavor	BA
+603592	פונטה אלטה	AR	Punta Alta
+36049	Paracelis	PH
+2536875	Pembroke	US		מסצ'וסטס
+42801	Perego	IT
+35873	Pinukpuk	PH
+1762242	פמברוק	GB	Pembroke
+175100	Palapag	PH
+751352	Plopeni	RO
+754376	Pike Creek	US
+1792999	Porto Murtinho	BR
+274022	Piagapo	PH
+1068595	Puttaparthi	IN
+1522393	Parma	US		איידהו
+175115	Pambujan	PH
+2005276	Port Gibson	US
+405384	Pilar	PH		Central Visayas
+2367394	פצ'אטניקי	RU	Pechatniki District
+1013914	פוליצ'קה	CZ	Polička
+868553	Pallini	GR
+2029607	פיינוויל	US	Pineville
+278678	Pomichna	UA
+744546	Papaichton	FR
+3345133	Pakundia Upazila	BD
+274037	Poona Bayabao	PH
+945484	פסווליס	LT	Pasvalys
+2071681	Prague 8	CZ
+55568	Peñaranda	PH
+156225	Pata	PH
+2355741	Port Salerno	US
+1027142	Pelplin	PL
+1086818	Palmyra	US		ניו ג'רזי
+274313	Pantao Ragat	PH
+29689	Piedmont	US		אוקלהומה
+1921059	Pedro Meoqui	MX
+2629400	Pardis	IR
+3476984	פליינוויו	US	Plainview	ניו יורק
+911558	פוטנוק	HU	Putnok
+986912	פוניאטובה	PL	Poniatowa
+104011	Polillo	PH
+986091	Piława Górna	PL
+3348479	Pirojpur Sadar Upazila	BD
+2287007	Ponda	IN
+212735	Pandag	PH
+990298	Pertek	TR
+1637671	Pylaia	GR
+39480	פורת'קאול	GB	Porthcawl
+661912	Pottendorf	AT
+508485	Palmetto	US		ג'ורג'יה
+7135454	Parand	IR
+274343	Poona Piagapo	PH
+720560	Pishva	IR
+39591	Pasuquin	PH
+988574	Paczków	PL
+405801	פרובאדיה	BG	Provadia
+720608	Paveh	IR
+19258	פרניאס	AL	Prrenjas
+39559	Pagudpud	PH
+1916489	Preston	US		מינסוטה
+1015146	פיופט	KH	Poipet
+49331	Piat	PH
+1845421	Pine Castle	US
+75899	Paete	PH
+49324	Pamplona	PH		Cagayan
+753876	Portland	US		קונטיקט
+2291270	Pleasant Prairie	US
+522494	פרניוס	BR	Paranhos
+629314	Polch	DE
+122827	Paglat	PH
+964417	Peculiar	US
+196207	Plaridel	PH		Northern Mindanao
+2010576	פניסטון	GB	Penistone
+988658	פולנייץ	PL	Połaniec
+2419449	פולגאר	HU	Polgár
+1093360	Princeton Meadows	US
+2428263	Paoua	CF
+75910	Pakil	PH
+7238075	Prairieville	US
+577602	פראג 5	CZ	Prague 5
+191558	Palanas	PH
+131941	Payao	PH
+883362	פונטה גורדה	BZ	Punta Gorda
+1508577	Prairie Ridge	US
+406068	פופובו	BG	Popovo
+390177	Petřvald	CZ
+174269	Prieto Diaz	PH
+356313	President Roxas	PH		Capiz
+2418224	Pelham	US		ניו המפשייר
+668674	Pregarten	AT
+274329	Pantar	PH
+921953	Pervari	TR
+845575	Pilis	HU
+1203794	Point Roberts	US
+1094368	סיודד פריקו	AR	Perico
+1573453	Palenque	MX
+934294	פריס	US	Paris	מיין
+3571645	Pamplona metropolitan area	ES
+430313	Porto Xavier	BR
+673333	Pöllau	AT
+19775	Potters Bar	GB
+103996	Pitogo	PH
+1962279	Pénjamo	MX
+1634223	Panajachel	GT
+950398	פיסק	PE	Písac
+3349084	Pallabi Thana	BD
+1962617	Pukalani	US
+741594	Penn Yan	US
+52896	פינה	PL	Pniewy
+899454	פאנצ'ו	RO	Panciu
+463437	Panchgani	IN
+1890767	Picture Rocks	US
+2127460	Panthersville	US
+2034478	Progress Village	US
+994245	פודוייבו		Podujeva
+75918	Pangil	PH
+1896233	פלבורווה	ZA	Phalaborwa
+958159	פלהאם	US	Pelham
+51076	פאנגואיפואי	CL	Panguipulli
+405663	פאבליקני	BG	Pavlikeni
+50102	Palanan	PH
+2076221	Plymouth	US		ניו המפשייר
+51585	פוסו אלמונטה	CL	Pozo Almonte
+685452	Priyutovo	RU
+405991	פרבומאי	BG	Parvomay
+966990	פונגסאלי	LA	Phongsālī
+1014278	Panorama	GR
+2071648	Perote	MX
+55385	פלפלה	AR	Palpalá
+769846	Piskent	UZ
+325631	פאיינצ'נו	PL	Pajęczno
+932806	פולגארדי	HU	Polgárdi
+2446095	Plainville	US		קונטיקט
+3411169	Pyapon	MM
+1909281	Puerto Aysén	CL
+39573	Paoay	PH
+2507200	Prizren Municipality
+1756940	פלאנה	CZ	Planá
+275981	פודו אילואיי	RO	Podu Iloaiei
+939049	פרסטוויק	GB	Prestwick
+973771	Peñitas	US
+182327	Polichni	GR
+1021395	פיטרבורו	US	Peterborough
+3299950	Pljevlja Municipality	ME
+405427	President Carlos P. Garcia	PH
+610341	Pogoanele	RO
+191581	Pio V. Corpus	PH
+637175	פלסצק	RU	Plesetsk
+1542741	פלמארס	BR	Palmares
+665366	Purgstall an der Erlauf	AT
+51097	Peumo	CL
+208919	Presentacion	PH
+51104	Pichidegua	CL
+158263	Polná	CZ
+667020	פטנבאך	AT	Pettenbach
+569938	פראשקה	PL	Praszka
+3273288	Pearl River	US
+195489	Pulupandan	PH
+51074	Palmilla	CL
+132570	Piñan	PH
+753869	Plymouth	US		קונטיקט
+589958	Pollock Pines	US
+2229494	Panruti	IN
+922329	פיסה	GR	Pisa
+1484880	Putnam	US
+2743565	Prague 13	CZ
+1365823	Phichit	TH
+2671434	Plover	US
+1211346	Phetchabun	TH
+844312	Pregrada	HR
+764315	Puceul	FR
+175909	פיטספורד	US	Pittsford
+4378499	Prikubansky Okrug	RU
+255702	Pasing-Obermenzing	DE
+723164	Pap	UZ
+2463923	Pebble Creek	US
+373340	Prachuap Khiri Khan	TH
+3635824	Parshuram Upazila	BD
+30062	Pudtol	PH
+1197824	Pilibhit	IN
+1020874	פז'שטיצה	CZ	Přeštice
+851021	פנקוטה	RO	Pâncota
+13058605	Pekua Upazila	BD
+20297997	Puruándiro	MX
+212707	Pagalungan	PH
+51102	Pica	CL
+682657	Pelabuhan Belawan	ID
+2056505	פונטה ודרה ביץ'	US	Ponte Vedra Beach
+3709653	Perinton	US
+2116642	Plymouth	US		קליפורניה
+985528	פשיסחה	PL	Przysucha
+2628384	Pedernales	DO
+1376301	Pulaski	US
+132284	Pitogo	PH		Zamboanga Peninsula
+2248783	Piraziz	TR
+213323	Pastrana	PH
+1376808	Purcellville	US
+2045165	Pyershamayski District	BY
+2430755	פלסנטוויל	US	Pleasantville
+3429934	Palamaner	IN
+2718080	Pukhrayan	IN
+1084744	Pomona	US
+1076130	פילישצ'אבה	HU	Piliscsaba
+1518011	Paul	US
+405654	פירדופ	BG	Pirdop
+107493	Paluan	PH
+1641736	פוהרליץ	CZ	Pohořelice
+39616	פידיג	PH	Piddig
+2117481	Puerto Morelos	MX
+2307889	Point Pedro	LK
+40466	Pugo	PH
+767738	Puerto Nariño	CO
+2496764	Patterson	US
+2010201	Parker	US		קרוליינה הדרומית
+2592708	Pattoki	PK
+693035	Pontoon Beach	US
+2367649	פוקרובסקויה-סטרשנבו	RU	Pokrovskoye-Streshnevo District
+1019440	Pom Prap Sattru Phai	TH
+103981	Patnanungan	PH
+1009290	פודסי	GB	Pudsey
+1004613	Posof	TR
+7144399	Patigi	NG
+179539	Phatthalung	TH
+103987	Perez	PH
+2104746	פורט ג'פרסון	US	Port Jefferson
+2491858	Pine Ridge	US
+2054961	פרטילה	SE	Partille
+2393650	Pelican Bay	US
+1236193	Paiania	GR
+161914	Pieńsk, Lower Silesia	PL
+2995564	Panjgur	PK
+123163	Pandan	PH		Catanduanes
+1672897	Pedley	US
+706520	Puzi City	TW
+2565536	Palermo	US
+1022943	פוטסדאם	US	Potsdam
+1207122	Phayao	TH
+162782	פורט אנטוניו	JM	Port Antonio
+3709152	Penfield	US
+1280603	פיבניצ'נה	PL	Piwniczna-Zdrój
+103976	Panukulan	PH
+2453742	פינר	GB	Pinner
+772458	Połczyn-Zdrój	PL
+960540	Pingree Grove	US
+263005	פנטה מקאסאר	TL	Pante Macassar
+1006155	Piriápolis	UY
+927849	Piney Green	US
+608674	Planalto	BR
+276168	Pătârlagele	RO
+1014456	Puerto Suárez	BO
+923541	פוארטו דסאדו	AR	Puerto Deseado
+2056085	Popovača	HR
+29102	פידיגאן	PH	Pidigan
+2012385	Porto Esperidião	BR
+4377895	Privolzhsky District	RU
+1516780	Plummer	US
+1026219	Punata	BO
+1365723	Pathum Thani	TH
+274031	Picong	PH
+1369892	פיט מדוז	CA	Pitt Meadows
+50992	Pobiedziska	PL
+2507287	Peja Municipality
+25562337	Peddapuram	IN
+949907	Palanpur	IN
+297511	Panvel	IN
+755052	Poolesville	US
+1802900	Pranchita	BR
+1803627	Pato Bragado	BR
+3133884	Palo Negro	VE
+935250	Pusztaszabolcs	HU
+274047	Pualas	PH
+7252767	Proviso Township	US
+2552416	Posen	US
+141551	Pincourt	CA
+1401243	Partenit
+51601	Purranque	CL
+39629	Pinili	PH
+2228545	Pulivendula	IN
+2376868	Paulden	US
+316245	Pilar	PH		Central Visayas
+3490864	Prague 11	CZ
+2104752	Port LaBelle	US
+29109	Pilar	PH		Abra
+2046587	פייקנהם	AU	Pakenham
+860399	Podujeva Municipality
+955668	פוארטו סן חוליאן	AR	Puerto San Julián
+1017247	פודבוז'ני	CZ	Podbořany
+1803472	Pérola d'Oeste	BR
+2605372	Pabellón de Arteaga	MX
+1490045	Prague 7	CZ
+1017590	Plottier	AR
+2447258	Paracho de Verduzco	MX
+769908	Paytug	UZ
+4380737	Promyshlenny City District	RU
+1003559	פרסטוויץ'	GB	Prestwich
+2536981	Plainville	US		מסצ'וסטס
+2000138	Progreso	UY
+867159	Paxtaobod, Andijan Region	UZ
+591285	Piatra-Olt	RO
+633430	Parkway–South Sacramento	US
+173713	Padre Burgos	PH
+784824	Pembroke Dock	GB
+6644903	Parkway	US
+2556849	Poldasht	IR
+2475612	Pappinisseri Grama Panchayat	IN
+2563472	Pedana	IN
+2886392	Palatine Township	US
+252184	Pinabacdao	PH
+458242	Porz	DE
+274015	Pagayawan	PH
+2542786	Parangipettai	IN
+3554474	Peraia	GR
+17895	Palmerston	AU
+2991100	Pánuco	MX
+155830	Pilar	PH		Caraga
+2338831	Pefki	GR
+51598	פוניטאקי	CL	Punitaqui
+1962831	פרוספקט ורנדסקוגו	RU	Prospekt Vernadskogo District
+51602	Purén	CL
+2227344	Paschim Punropara	IN
+1286898	Peščenica – Žitnjak	HR
+1019922	Pütürge district	TR
+2674237	Prien	US
+1377350	Pimmit Hills	US
+2228775	Phulia	IN
+51595	Puerto Octay	CL
+1932982	פיינסבורו	US	Plainsboro
+13139059	Pattan Tehsil	PK
+1181692	Park Forest Village	US
+10989700	Piduguralla	IN
+2045200	Partyzanski District	BY
+664156	פאסו דה לוס טורוס	UY	Paso de los Toros
+2049147	פאנאוטי	NP	Panauti
+4859821	Plav Municipality	ME
+2001413	Pocklington	GB
+2690524	פקהאם	GB	Peckham
+276083	Potcoava	RO
+935863	Porter	US		אינדיאנה
+3470873	Phelan	US
+2000499	פופוקיאה	US	Pūpūkea
+2733443	Panchla	IN
+1019429	פודור	SN	Podor
+7124541	Pahartali Thana	BD
+4349424	Pervomayskiy Raion	RU
+2393514	Palm Springs North	US
+1021638	פורט מתהורין	MU	Port Mathurin
+7127461	Paletwa	MM
+593012	Peoria Heights	US
+7130341	Panchlaish Thana	BD
+2539237	Paxton	US		מסצ'וסטס
+1005428	פרזמקוב	PL	Przemków
+3348608	Panchhari Upazila	BD
+940880	Progress	US
+14229374	Pileru	IN
+2571410	פיחיחיאפן	MX	Pijijiapan
+1935259	פיסהייבן	GB	Peacehaven
+147524	Peel	IM
+173723	Pintuyan	PH
+196191	Panaon	PH
+104005	Plaridel	PH
+1089874	Pennsville	US
+7195880	Pinheiros District	BR
+35866	Pasil	PH
+2097756	Puerto Villarroel	BO
+2991369	Puente de Ixtla	MX
+2055651	Paso Carrasco	UY
+1786145	פורט גלאזגו	GB	Port Glasgow
+17154744	Promyshlenny District	RU		מחוז סטברופול
+2222368	Plymouth Charter Township	US
+287296	Podsused – Vrapče	HR
+769384	Paxtakor	UZ
+3346548	Palashi	IN		מערב בנגל
+2670995	Pazar	TR		טוקט
+999632	Pakość	PL
+3304309	Pirituba District	BR
+972589	Primera	US
+2092325	Pickering	GB
+631483	Punta de Mata	VE
+767858	Pershore	GB
+2854511	Perry Heights	US
+3367230	Pasaje	EC
+1438931	Parksville	CA
+2112814	Pishin	IR
+1184533	Parkville	US		פנסילבניה
+324880	פרושוביצה	PL	Proszowice
+2428683	Perth	CA
+3354033	Porsgrunn/Skien	NO
+605513	Parkes	AU
+2079502	פיטרלי	GB	Peterlee
+490579	Pedra Badejo	CV
+2073224	Petauke	ZM
+3460279	Port Jefferson Station	US
+1763105	Parsian	IR
+3490843	Prague 12	CZ
+1976655	פרסקוט	GB	Prescot
+2007807	Poykovsky	RU
+2157550	Prague 14	CZ
+16426501	Poiana Mare	RO
+1502856	Parkwood	US
+192646	Panganiban	PH
+1011507	Peebles	GB
+580140	פתצ'וג	US	Patchogue
+2657612	Pawcatuck	US
+7169935	Perry Township	US		אינדיאנה
+4359843	Pisochyn	UA
+2111215	Privolzhsky, Saratov Oblast	RU
+4360151	Petatlán	MX
+970011	Pecan Plantation	US
+1985435	Pacora	PA
+589347	פוזיליפו	IT	Posillipo
+2359114	Powdersville	US
+2058200	Pike Creek Valley	US
+918470	Pavlovskaya, Krasnodar Krai	RU
+2090114	Prudhoe	GB
+3708246	Philipstown	US
+1021562	Paoli	US
+3250721	Pleasant Valley	US
+2628088	Pogar	RU
+29094	Peñarrubia	PH
+1011428	פיניקויק	GB	Penicuik
+1572109	Poland	US
+3246361	Pasrur	PK
+30891258	Pravoberezhny District	RU
+888210	Parandak	IR
+2072540	Paraíso	MX
+3452272	Plainedge	US
+2341393	Padrauna	IN
+7136717	Parelheiros District	BR
+2113350	Prospect	US
+988522	פריבולנויה	RU	Privolnoye
+2321329	Poulton-le-Fylde	GB
+7159046	Peddapalli	IN
+7128665	Palos Township	US
+2117685	Pujilí	EC
+7207994	Point Cook	AU
+2417121	Plaistow	US
+1020104	Primero de Enero	CU
+1365804	Prachin Buri	TH
+141783	Port-Cartier	CA
+51106	Pinto	CL
+3399549	Portuense	IT
+3367774	Paso de Ovejas	MX
+1183705	Paxtonia	US
+3313437	Portage Lakes	US
+133458081	Palma	ES
+1186235	פאטי	HU	Páty
+2368313	Pervomaiske	UA
+204587	Phang Nga	TH
+10347266	Pedreira District	BR
+2297538	Pallisa	UG
+4380523	Proletarsky District	RU
+946533	פלאמסטיד	GB	Plumstead
+4349421	Pervomaysky District	RU		אודמורטיה
+3478240	Piñon Hills	US
+2568545	Princes Risborough	GB
+141385	Prévost	CA
+645979	Pembroke	US		ניו המפשייר
+51086	Pelluhue	CL
+733057	Pukekohe	NZ
+1270755	פאונד רידג'	US	Pound Ridge
+663058	Poplar Grove	US
+1836445	Placitas	US
+1015063	Pweto	CD
+966322	Plainfield Township	US		אילינוי
+3430034	Pakala	IN		אנדרה פרדש
+1019405	Priozersk
+6644607	Plumas Lake	US
+1115332	Paraparaumu	NZ
+593695	Panna	IN
+746407	Palić	RS
+599678	Powell River	CA
+7205889	פלימפטון	GB	Plympton
+3490834	Prague 15	CZ
+7167709	Perdizes District	BR
+3452762	פלהם מאנור	US	Pelham Manor
+170254	פרו	US	Peru	ניו יורק
+81562	פיקו טרונקדו	AR	Pico Truncado
+7181259	Phelps	US
+7162811	Penha District	BR
+800072	Prymorskyi
+2117512	Puerto Rico de Gran Canaria	ES
+63883	Piedmont	US		קרוליינה הדרומית
+4378969	Prioksky City District	RU
+1021749	Poltavskaya	RU
+2563502	Pamur	IN
+6067717	Payshanba	UZ
+508016	Penwortham	GB
+1013799	Pankovka	RU
+2572975	Penukonda	IN
+2031369	פירנה	AR	Pirané
+2568397	Peralassery Grama Panchayat	IN
+2567960	Panj	TJ
+2415492	Parma	US		ניו יורק
+256494	פאקו	PH	Paco
+1020830	Pol-e Sefid	IR
+2614187	Pir Bakran	IR
+816320	Pagsanghan	PH
+7124773	Pailin Municipality	KH
+3402298	Prenestino-Labicano	IT
+748243	פקנוק	US	Pequannock
+7231462	Portage Township	US		אינדיאנה
+10348806	Perus District	BR
+1753980	Pareh Sar	IR
+9043677	Prairie Township	US		מיזורי
+1949370	Peto	MX
+2092533	פידבולוצ'יסק	UA	Pidvolochysk
+10351379	Ponte Rasa District	BR
+2736099	Potton	GB
+2236621	Pitsea	GB
+142313	Pont-Rouge	CA
+20263708	Pesquería	MX
+2726653	Puquio	PE
+2239914	Portstewart	GB
+3500288	Poruba	CZ
+2567716	Pencoed	GB
+1279608	Pacasmayo	PE
+3025882	Poortugaal	NL
+4349422	Pervomaisky City District	RU
+7187342	Phool Nagar	PK
+713813	Pusin Township	TW
+2720731	Pawai	IN
+718388	Pitou Township	TW
+2722346	Pattiam Grama Panchayat	IN
+18632	פוינטון	GB	Poynton
+7195495	Pinehurst	US		מסצ'וסטס
+2531632	Papagou	GR
+2668994	Piney	US
+490991	Patacamaya	BO
+773103	Promyshlennaya	RU
+17069656	Patenga Thana	BD
+15474520	Pockau-Lengefeld	DE
+31508528	Pahamuddin	PH
+2629812	Parfino	RU
+3403182	Primavalle	IT
+2247524	Patchway	GB
+4363407	Pirojpur	BD
+2003829	Progress	RU
+1747381	פוליקסטרו	GR	Polykastro
+7193618	Pike Township	US		אינדיאנה
+1736327	פרסטורפ	SE	Perstorp
+1046627	Pirallahı	AZ
+4378726	Primorsky District	RU
+14449054	Paotai Town	CN
+2027449	Pleasant Garden	US
+17082747	Pervomaysky District	RU		מחוז מורמנסק
+1928400	Puerto del Carmen	ES
+2004382	Palaio Psychiko	GR
+718356	Puyan Township	TW
+5676584	Penn Township	US		אינדיאנה
+2000517	Playa Blanca	ES
+424704	Port Colborne	CA
+1020309	פקסן	LA	Pakxan
+1101657	Pianura	IT
+1663366	Pangody	RU
+4349419	Pervomaisky district	RU
+3388055	Pietralata	IT
+4359719	Piskivka	UA
+1238552	פורטצ'סטר	GB	Portchester
+2061265	פריטו מורנו	AR	Perito Moreno
+1315847	Pozo Colorado	PY
+84492802	Prague 9	CZ
+2222099	Parakar	AM
+7199483	Pittsfield Charter Township	US
+1183878	Plymouth Meeting	US
+7997717	Plain Township	US		אוהיו
+1058352	Pingshi Town	CN
+2006534	Piketberg	ZA
+16685617	Pervorechenskiĭ raĭon	RU
+186823	Psebay	RU
+7204002	Pleasant Township	US		אינדיאנה
+55628478	Palorinya Refugee Settlement	UG
+2103859	Ponticelli	IT
+1503678	Picnic Point-North Lynnwood	US
+2407244	פלייסטו	GB	Plaistow
+1027679	Portrush	GB
+976799	Pinehurst	US		טקסס
+2733716	Panchpara	IN
+2030641	פונטרדאו	GB	Pontardawe
+3112889	Puerto Esperanza zarza	AR
+84492806	Prague 10	CZ
+2449192	Puente Nacional	MX
+3709168	פטרסון	US	Patterson	ניו יורק
+2120065	Pyshma	RU
+3045886	Pinardville	US
+2164623	Pefka	GR
+1770214	Piedra Blanca	DO
+1011753	Polazna	RU
+4380525	Proletarskiy District, Tver	RU
+2045449	Paranga	RU
+14092487	Puyuan	CN
+1017376	פופונדטה	PG	Popondetta
+1018693	Pasir Gudang	MY
+16688234	Prigorodny District, Sverdlovsk Oblast	RU
+11698432	Pawling	US
+9056501	Pasadena Hills	US
+4349423	Pervomaysky District	RU		מחוז פנזה
+3708561	Pomfret	US
+1011210	Pichanal	AR
+1963910	Polegate	GB
+27768377	Pichucalco	MX
+986517	Pleasant Valley Township	US
+4373150	Porokhovye Municipal Okrug	RU
+2396169	Pindushi	RU
+3316257	Pea Ridge	US		וירג'יניה המערבית
+1152701	Pita	GN
+2602993	פרהינסקה	UA	Perehinske
+3415029	Palakonda	IN
+3402297	Prenestino-Centocelle	IT
+1471471	Preston	AU
+3056115	Pazaryeri	TR
+7242055	Prestonpans	GB
+1018509	Polateli	TR
+2530831	פוארטו ריקו	AR	Puerto Rico
+16688878	Promyshlenny District	RU		מחוז אורנבורג
+2270548	Palmyra	US		ניו יורק
+7195813	Pingshan	CN
+24347675	Poblacion	PH		אזור מנילה רבתי
+51588	Puchuncaví	CL
+2117434	Puerto Quijarro	BO
+23858165	Pedernales	EC
+1918003	פמברי	GB	Pembury
+3015926	Pemberton Township	US
+3708790	פאטנם ואלי	US	Putnam Valley
+2222307	Proshyan	AM
+1026907	Petrove	UA
+718103	Podsljeme	HR
+2262154	Ponteland	GB
+3056024	Pınarbaşı	TR		Kastamonu Province
+3708701	פומפיי	US	Pompey
+2105756	Pospelikha	RU
+647678	Pogranichny	RU
+3709170	פנדלטון	US	Pendleton
+3051939	Paraisópolis	BR
+2152461	Paddock Wood	GB
+1635940	Passage West	IE
+525730	פרי	US	Perry	ניו יורק
+981515	Paloma Creek South	US
+1743985	פיס ריבר	CA	Peace River
+2228539	Podara	IN
+10345505	Parque do Carmo District	BR
+952273	Parque del Plata	UY
+600486	Pavlovsk, Altai Krai	RU
+11061312	Pingyuan Town	CN		יונאן
+4369132	Pokotylivka	UA
+1025278	Painavu	IN
+21746051	Panchagarh	BD
+9064894	Purépero de Echáiz	MX
+7231454	Portage Township	US		אינדיאנה
+2194250	Penkridge	GB
+11145297	Poji Town	CN
+5763389	Puerto López	EC
+1194851	Padina	RS
+7200707	Plainfield Township	US		מישיגן
+1026312	Puerto Quito	EC
+1532147	Pan de Azúcar	UY
+14653298	Panjer	ID
+1001512	Priobye	RU
+2364410	Perranzabuloe	GB
+2035820	Padiham	GB
+3709166	Plattekill	US
+932809	Puerto Santa Cruz	AR
+2067240	Peetri	EE
+729579	Paschim Jitpur	IN
+7169940	Perry Township	US		אינדיאנה
+2017869	Plewiska	PL
+4347629	Paschkovskiy	RU
+3418911	Payakaraopeta	IN
+961647	Puerto Aventuras	MX
+3428861	Pamidi	IN
+3430158	Phirangipuram	IN
+25112769	Putatan	PH
+49998444	Purísima de Bustos	MX
+3132040	Puerto Píritu	VE
+4350907	Peresichne	UA
+6080540	פלז'ר פוינט	US	Pleasure Point
+131412533	Paucarpata	PE
+2420257	Pariz	IR
+2072822	Pervomaysky, Korkinsky District, Chelyabinsk Oblast	RU
+21021064	Port Area	PH
+11061105	Pingquan Town	CN		חביי
+1958978	Pinxton	GB
+1615943	Partington	GB
+11004410	Pedro Carbo	EC
+62107142	Pueblo Nuevo Solistahuacán	MX
+1978638	Palaú	MX
+11060669	Pinggang	CN
+3397684	פונטרדולאיס	GB	Pontarddulais
+20224679	Papalotla	MX
+2671066	Pazarlar	TR
+986215	Proletarsky	RU
+13025379	Pu Chao Saming Phrai	TH
+1184824	Penn Wynne	US
+7169955	Perry Township	US		אוהיו
+2275292	Princes Town	GH
+20296317	Poncitlán	MX
+11060900	Pingding Town	CN		גואנגדונג
+142516	Princeville	CA
+2733579	Patulia	IN
+3130855	Puerto Armuelles	PA
+1744063	Ponoka	CA
+7138563	Parkland County	CA
+570245	Pinglin District	TW
+7137366	Paris Township	US		אוהיו
+7169916	Perry Township	US		אינדיאנה
+7178152	Peters Township	US
+6057403	Pajacuarán	MX
+13033789	Petropavlovka	RU
+1626079	Portachuelo	BO
+1973731	פונינקה	UA	Poninka
+47497	Puerto de Sagunto	ES
+4377638	Priargunsk	RU
+1003105	Pokrovske	UA		דנפרופטרובסק
+11061264	Pingshu Town	CN
+106070997	Prague 17	CZ
+3365067	Pariaguán	VE
+17560547	Picnic Point	US
+2688796	Plantation	US
+3773723	Pelileo	EC
+1005332	Podyuga	RU
+11147663	Paitan Town	CN
+3372826	Proletariy	RU
+2659496	פלשצ'ניצי	BY	Plieščanicy
+3400742	Pout	SN
+946109	Perton	GB
+11060736	Pingyuan Town	CN		יונאן
+3416776	Pamarru	IN
+83294	פריווייל	GB	Perivale
+3514779	Ponazyrevo	RU
+11061093	Pingsha	CN
+282116	Pervomaysky, Kirov Oblast	RU
+10928772	Poxin	CN
+27498533	Pushkino urban settlement	RU
+3905664	Pirri	IT
+1027156	Pasinler	TR
+125766368	Ponce	US
+3392780	Poblados Marítimos	ES
+4377880	Privokzalny City District	RU
+1020236	Portlethen	GB
+1006973	Pawłowice	PL
+2070411	Pereyaslavka	RU
+3365096	Parioli	IT
+2105234	Porto Rafti	GR
+2227376	Parasia, West Bengal	IN
+10930141	Puqian Town	CN
+48741061	פאלם טרי	US	Palm Tree
+7128762	Paltan Thana	BD
+24014203	Pontevedra city	ES
+3400823	Pyle	GB
+2473540	Pishchanka	UA		מחוז ויניצה
+972353	Polmont	GB
+4361259	Penketh	GB
+7229448	Popodara	GN
+2106536	Pochinki	RU
+7228311	Pontllanfraith	GB
+4369422	Pokrovskoye	RU		מחוז רוסטוב
+3490557	Prague 22	CZ
+20264596	Pomoca	MX
+3420642	Polavaram	IN
+2997004	Prittlewell	GB
+11061126	Pinghai Town, Huidong	CN
+3900733	Peskovka	RU
+7264669	פרס	AR	Pérez
+986220	Puksoozero	RU
+7206808	Podili	IN
+3404200	Porth	GB
+1002960	Petropavlivka	UA
+12829865	Payariq	UZ
+13898741	Pan'an	CN
+13199990	Pajajaran	ID
+97172403	Porto - Saragozza	IT
+7259962	Punchana	PE
+167271	Pervomaysky, Zabaykalsky Krai	RU
+2733617	Parbbatipur	IN
+4819	פרילאדוז'סקי	RU	Priladozhsky
+1749154	Papparapatti	IN
+106070858	Prague 18	CZ
+1088400	Plumsted Township	US
+7205872	Plymouth Township	US
+427828	Poggioreale	IT
+3905064	Pimentel	DO
+7155362	Paulsgrove	GB
+1967388	Pryazovske	UA
+14585121	Puqian	CN
+4367298	Podgorensky	RU
+2448746	Pilsen 3	CZ
+10930153	Putian Town	CN
+2072817	Pervomaysky	RU		מחוז טמבוב
+3708700	Porter	US		ניו יורק
+5131710	Paulton	GB
+2371612	Poretskoye	RU
+4221569	Pivnichne	UA
+7193761	Pilar	AR		קורדובה
+56250654	Palencia	ES
+11063391	Pangcun	CN
+7124891	Painesville Township	US
+3335264	Peschanokopskoye	RU
+4384486	Putyovka	RU
+11061291	Pingxiang Town	CN		גאנסו
+3661389	Pitnak	UZ
+4376542	Pregradnaya	RU
+3924087	Prospect	AU		אוסטרליה הדרומית
+2228640	Parashkol	IN
+2817214	Platnirovskaya	RU
+4274514	Palo Alto	MX
+3393068	Podiagouiné	CI
+2078708	Prosek	CZ
+7999441	Pekin Township	US
+1249698	פנדינו	IT	Pendino
+5672922	Porters Neck	US
+2096936	Piscinola	IT
+11149325	Pubagang Town	CN
+7206608	Podalakur	IN
+51884315	Pantelhó	MX
+4361999	פצ'נגי	UA	Pechenihy
+2120402	Pothia	GR
+750499	Poroshkovo	UA
+15630696	Petnjica Municipality	ME
+3388639	Pinciano	IT
+1656867	Presidencia de la Plaza	AR
+947993	Povarovo	RU
+7127972	פאלם ביץ'	AU	Palm Beach
+2725364	Pampas	PE
+932998	Perry Township	US		אוהיו
+2628532	Peresecina	MD
+7232838	Porumamilla	IN
+4359969	Piträç	RU
+4375705	פויארקובו	RU	Poyarkovo
+7128276	Palmer Township	US
+13859056	Puyang Town	CN
+4347483	Pachelma	RU
+10928754	Potou	CN
+24012704	Pozuelo de Alarcón	ES
+7138110	Park Township	US		מישיגן
+3847005	Pedro Escobedo	MX
+1972020	Purfleet-on-Thames	GB
+4344781	Parabel'	RU
+4382750	Pryamitsyno	RU
+21788686	Pobe	BJ
+3899034	פנדלברי	GB	Pendlebury
+3089341	Petrolia	CA
+2586496	Pilsen 1	CZ
+19691775	Poselye	RU
+11069729	Pengcheng	CN
+3424123	Pattikonda	IN
+2095110	Pilna	RU
+925032	Pease Township	US
+9043330	Penn Township	US		איווה
+2916104	פירמונט	AU	Pyrmont
+2227394	Palakurthi	IN
+824473	פנסהרסט	AU	Penshurst
+20297162	Progreso	MX		אידלגו
+2228766	Pangachhiya	IN
+20294313	Peribán de Ramos	MX
+49287873	Paços de Ferreira	PT
+2605439	Pittstown	US
+14189399	Panxi Town	CN		יונאן
+23993852	Pinto	ES
+14416464	Pimian Town	CN
+11080711	Panguan Town	CN
+1769306	Pine Township	US
+8011026	Poland Township	US
+7195248	Pine Lake Park	US
+315215	Pempelfort	DE
+2641647	צ'רוונוארמיסק	UA	Pulyny
+642275	פרצ'ס	US	Purchase
+2571047	Ponte Mammolo	IT
+11089797	Pu'er Town	CN
+1003738	Puerto Tirol	AR
+1073767	Pittsgrove Township	US
+7160468	Peerzadiguda	IN
+11069787	Pengjiazhai Town	CN		גואנגדונג
+756550	Pumphrey	US
+1578938	Pampa del Infierno	AR
+7193336	Pigeon Township	US
+7195821	Pingtan Town	CN
+7158967	Pedakakani	IN
+23983014	Puertollano	ES
+7191438	Piecki-Migowo	PL
+2081189	פצ'ניז'ין	UA	Pechenizhyn
+7253669	Przymorze Wielkie	PL
+4353575	Porosozero	RU
+75047	Plumstead Township	US
+9060226	Piñeiro, Buenos Aires	AR
+4373589	Posevnaya	RU
+615707	Pedernales	VE
+49288119	Pombal	PT
+2494049	Pinchbeck	GB
+4344025	Panino	RU
+2733435	Purba Tajpur	IN
+10928757	Potou Town	CN
+3305306	פריז	CA	Paris
+4746020	Pimampiro	EC
+13025371	Pak Chong	TH
+7239330	Preakness	US
+4896227	Pachuquilla	MX
+7148657	Patton Township	US		פנסילבניה
+137700458	Paucarbamba	PE
+1013077	Porto Cristo	ES
+3905220	Pinyug	RU
+20895287	Platón Sánchez	MX
+11173717	Pasteur	ID
+11089724	Purchaqchi Town	CN
+2918803	פוטס פוינט	AU	Potts Point
+7141839	Pascoe Vale	AU
+6271175	פנצ'בול	AU	Punchbowl
+2652368	Popilnya	UA
+141378	Plessisville	CA
+61253275	Puente Moreno	MX
+7158969	Pedakurapadu	IN
+4379197	Pristen, Pristensky District, Kursk Oblast	RU
+3328129	Preesall	GB
+11182176	Pasirjati	ID
+1006101	פוינילה דה סוב מונטה	RO	Poienile de sub Munte
+3322611	Pomabamba	PE
+2582516	Peasedown St John	GB
+925380	Pierce Township	US		אוהיו
+15310499	Phra Phutthabat	TH
+126540832	Prat de Llobregat, el	ES
+2733439	Paniara	IN
+20266141	Putla Villa de Guerrero	MX
+11184358	Pasirwangi	ID
+11061144	Pingzhou	CN
+11183064	Pasanggrahan	ID
+1623026	פורט מלבורן	AU	Port Melbourne
+11063336	Pangkou Town	CN
+2089640	פורינגלנד	GB	Poringland
+990043	Pompano Beach Highlands	US
+7169962	Perry Township	US		אינדיאנה
+20208950	Petaquillas	MX
+7237995	Prairie Township	US		אוהיו
+624999	Pyeongchang	KR
+11060894	Pingdingbu Town	CN
+20231194	Palmarito Tochapan	MX
+5548758	Placilla de Peñuelas	CL
+7169065	Perkins Township	US
+24020094	Paterna	ES
+931053	Pampagrande	BO
+13200110	Pelindung Hewan	ID
+13200084	Pasir Endah	ID
+24013138	Ponferrada	ES
+12503635	Pasirluyu	ID
+4383607	Pulkovsky Meridian Municipal Okrug	RU
+12141857	Polotnyanyy Zavod	RU
+1760467	Prima Porta	IT
+7169723	Perry Barr	GB
+7127901	Pallippad Grama Panchayat	IN
+6083609	Potomac Mills	US
+3428152	Penuganchiprolu	IN
+6076294	Pinos	MX
+3025422	Polesworth	GB
+4370782	Poltavka, Poltavsky District, Omsk Oblast	RU
+11089622	Puhua	CN
+4375848	Pravdinsk	RU		מחוז ניז'ני נובגורוד
+2100935	Pokrovka	RU		פרימוריה
+577008	Pervomaysky, Tula Oblast	RU
+20229664	Pueblo Yaqui	MX
+6071934	Peppermill Village	US
+4384304	Putilkovo	RU
+11173954	Pasir Biru	ID
+11060863	Ping'ancheng Town	CN
+7194025	Pilimini	GN
+4362494	Pizhma	RU
+8215260	Píllaro	EC
+1003379	Porterville	ZA
+7170007	Perrysburg Township	US
+137886682	Putinskiy Rayon	RU
+10928835	Pingshang Town	CN		גואנגדונג
+1985729	Peize	NL
+683092	Pilsen 2	CZ
+7161724	Pelsall	GB
+4371792	Pomuch	MX
+4507938	Panfilovo	KZ
+7227719	Ponders End	GB
+11060790	Pingtan	CN
+14103698	Peijie Town	CN
+7241760	Prestbury	GB
+4379447	Priyutnoye	RU
+7261605	פורטון	GB	Purton
+4341855	Pavlogradka	RU
+1666625	Piatykhatky, Kharkiv Oblast	UA
+7229388	Poplar Bluff Township	US
+11092258	Pengpu Town	CN
+4360376	Petra-Dubrava	RU
+939867	Pulborough	GB
+75951218	Phraek Sa Mai	TH
+20295153	Pihuamo	MX
+7124745	Paiján	PE
+14455094	Pingtang	CN		גואנגדונג
+3428232	Ponduru	IN
+982071	Providence Village	US
+136443101	Parque Barón, Buenos Aires	AR
+600959	Pueblo Nuevo	VE		פלקון
+2228519	Panuhat	IN
+323084	Port de Pollença	ES
+3041568	Pampatar	VE
+20235037	Praderas de San Francisco	MX
+13757305	Pu Town	CN
+4364540	פלאסטונובסקאיה	RU	Plastunovskaya
+106070250	Prague 21	CZ
+14146346	Panlong Town	CN		גוויג'ואו
+7163340	Penn Township	US		פנסילבניה
+24011934	פוארטו ריאל	ES	Puerto Real
+5668728	Platte Township	US
+10928760	Pomei Town	CN
+4350075	Perevolotsky	RU
+8273446	פיקהרסט	AU	Peakhurst
+20264533	Progreso	MX		מורלוס
+7199103	Pittalavanipalem	IN
+12504283	Pemangkat	ID
+1058724	Pechea	RO
+24013882	פוארטו דל רוסריו	ES	Puerto del Rosario
+3904964	Pilares	BR
+3415214	Prakashpur	NP
+3360261	Pacobo	CI
+11061337	Pingpu Town	CN
+2099499	Plieningen	DE
+7123965	Padstow	AU
+11060805	Pingtang	CN		גואנגדונג
+6079339	Playas del Rosario	MX
+13693189	Panxi Town	CN		שאאנשי
+4361533	Petropavlivska Borshchahivka	UA
+6060941	Paraguaipoa	VE
+107439610	Parsippany	US
+7263111	פימבל	AU	Pymble
+24817402	Přerov I-Město	CZ
+106071082	Prague 16	CZ
+404392	Pravdinsky	RU
+2396806	Princeton Township	US		ניו ג'רזי
+60795637	Patkata	IN
+10928830	Pingshang Town	CN		יונאן
+3427921	Parkville	AU
+1008934	פלמה נובה	ES	Palma Nova
+13766682	Pushang Town	CN		חביי
+4368395	Podtyosovo	RU
+847528	Panki	PL
+2638290	Podolí	CZ
+14193929	Pupiao Town	CN
+4361158	Petrovskaya	RU
+2043445	Pingtai	CN
+3890889	Peñón Blanco	MX
+2505105	Påarp	SE
+7228313	Pontnewydd	GB
+25768004	Paramonga	PE
+3115721	Puerto Piray	AR
+3404556	Pontyclun	GB
+2389410	Przeźmierowo	PL
+7229945	Poranki	IN
+3368418	Passy	SN
+4376448	Praskoveya	RU
+7194170	Pillgwenlly	GB
+14150000	Puchang Town	CN
+1656101	Puerto Vilelas	AR
+15199163	Phimon Rat	TH
+4368376	Podstepki	RU
+1291708	Pechersk	RU
+4383059	Psyzh	RU
+2677934	Puttershoek	NL
+11061096	Pinghe Town	CN
+14105968	Puzhou Town	CN
+2001624	Pachchawati	NP
+23993426	Premià de Mar	ES
+7157955	Peapally	IN
+7204016	Pleasant Township	US		אוהיו
+2887044	Palmers Green	GB
+23993833	Pineda de Mar	ES
+5803212	Plain Township	US		אוהיו
+967925	Popenguine-Ndayane	SN
+7163342	Penn Township	US		פנסילבניה
+1585330	Paraíso de Chabasquén	VE
+11061351	Pingyang Town, Fuping	CN
+2920359	Pagham	GB
+4344148	Pankrushikha, Pankrushikhinsky Selsoviet, Pankrushikhinsky District, Altai Krai	RU
+15199188	Plai Bang	TH
+4365077	Pliyevo	RU
+20271230	Paso del Macho	MX
+7165354	Penumuru	IN
+7131992	Panyam	IN
+7169929	Perry Township	US		אוהיו
+943666	Pontiac Township	US
+12198937	Plagiari	GR
+7127272	Palestine	EC
+646403	Panchakanya	NP
+2323537	Petersham	GB
+7238666	Prathipadu	IN		אנדרה פרדש
+7238669	Prathipadu	IN		אנדרה פרדש
+28804889	Pangu	CN
+10434965	Panjiang Town	CN
+4377252	Preobrazheniye, Primorsky Krai	RU
+7228364	Pontprennau	GB
+16540173	Pen Tranch	GB
+2228725	Parbeliya	IN
+7170978	Peru Township	US		אילינוי
+11089640	Puping Town	CN
+2764979	Prinsenbeek	NL
+13692420	Panlong Town	CN		שאאנשי
+23982306	Paiporta	ES
+4370458	Polovinnoye, Polovinsky District, Kurgan Oblast	RU
+18795851	Pesochny, Kursk Oblast	RU
+7159019	Pedavegi	IN
+6071354	Pennside	US
+11145378	Poskam Town	CN
+20296205	Pocitos	MX
+11060940	Pingshan Town, Gaozhou	CN
+7163176	Penn Forest Township	US
+60441630	Pukhuria	IN		מערב בנגל
+10930146	Puzhai, Fengshun County	CN
+11060645	Pingxiang Town	CN		חביי
+7171062	Perumkulam	IN
+3422665	Pedapudi	IN
+4349519	Pervomayskoye	RU		מחוז טומסק
+4372732	Popivka	UA
+123296	Petts Wood	GB
+94322439	Phraek Sa	TH
+3415069	Pathapatnam	IN
+5620951	Plátanos	AR
+3368805	Pativilca	PE
+7137519	Paritala	IN
+28405020	Pagirinya Refugee Settlement	UG
+11060695	Pingnan Town	CN
+11060767	Pinggudian Town	CN
+14094629	Pichan Town	CN
+7206317	Pocharam	IN
+3426001	Parchur	IN
+7242057	פרסונס	AU	Prestons
+2624333	Padang Besar	TH
+991558	Purpe	RU
+11089812	Pupeng Town	CN
+7159039	Peddamandyam	IN
+49604502	Pompton Plains	US
+4367392	Podgorny	RU
+11061107	Pingquan Town	CN		גאנסו
+14408942	Pantian	CN
+11105902	Pentapadu	IN
+45471294	מחנה הריכוז פצ'ורה	UA	Pechera concentration camp
+4570373	Przymorze Małe	PL
+7138183	Parkal	IN
+20024924	Piritu	VE		פורטוגסה
+7191572	Piedrasblancas	ES
+7206542	Pocono Township	US
+16339673	Peda Boddepalle	IN
+2292222	פארסונס גרין	GB	Parsons Green
+16317116	Palacharla	IN
+120824858	Parang	PH		אזור מנילה רבתי
+848796	Port Huron Township	US
+3411716	Péhé	CI
+3635462	Parigi	IN		אנדרה פרדש
+13841610	Peishan Town	CN
+53961696	Paquibato	PH
+11069711	Pengyuan Town	CN
+952675	Pisté de Chichén Itzá	MX
+4347549	Pashino	RU
+13025380	Pak Phun	TH
+10344794	Pari District	BR
+15629547	Patong	TH
+20293118	Paseos de San Juan	MX
+14284123	Pingchuan Town	CN		יונאן
+7165282	Pentre	GB
+581864	Pilsen 4	CZ
+13025375	Pak Nam Samut Prakan	TH
+7138209	Parkdale	AU
+7240575	Prenton	GB
+7125414	Pakala	IN		אנדרה פרדש
+7204013	Pleasant Township	US		אינדיאנה
+9058905	Peñacastillo	ES
+1920367	Pennfield Charter Township	US
+16136110	Perumatty Grama Panchayat	IN
+7165336	פנטריץ'	GB	Pentyrch
+127607807	Pulanglupa Uno	PH
+20297164	Progreso Industrial	MX
+19815240	Pridorozhny	RU
+5103207	Pardanjan	IR
+7163325	Penn Township	US		פנסילבניה
+14414722	Pitou town	CN
+516010	פיקטון	AU	Picton
+14183448	Pucheng Town	CN
+20292554	Panindícuaro	MX
+2107328	Pradl	AT
+11089684	Pu'an	CN
+7198203	Pisarzowice	PL
+24943652	Pericherla	IN
+11144765	Panshui Town	CN
+2614034	Pine Island Ridge	US
+7227938	Ponoka County	CA
+960327	Plateau	CI
+23994223	Palafrugell	ES
+3424010	Poduru	IN
+4351277	Pereyаslovskaya	RU
+7236054	Powell	US		טנסי
+4384919	Puerto Palomas	MX
+7231673	Porter Township	US		אוהיו
+3344087	Picota	PE
+14169409	Panxin Town	CN
+1438297	Port Kembla	AU
+4363172	Pionerske
+7200735	Plains Township	US
+11069809	Pengdianzi Town	CN
+28164161	Para	IN
+7165408	Penygraig	GB
+11076600	Paosha	CN
+165298	Pultney Township	US
+7232537	Portugal Cove–St. Philip's	CA
+7190057	Piang Luang	TH
+20240125	Paseos del Marqués	MX
+15265999	Perry Vale	GB
+13859245	Pushang Town	CN		חביי
+6093426	Puruarán	MX
+7163101	Penmaen	GB
+28883745	Pedro Vicente Maldonado	EC
+20262731	Pesqueira	MX
+14138483	Penjin Town	CN
+7159017	Pedavadlapudi	IN
+4382864	Psedakh	RU
+7413502	Puerto San Carlos	MX
+11106707	Penumantra	IN
+3392798	Poblados del Sur	ES
+12438166	Putrela	IN
+4363507	Pirshaghi	AZ
+7262364	Putnam Township	US
+7202423	Plato Township	US
+96399512	Plainview	PH
+7136294	Parawol	GN
+7245020	Princeton Township	US		אילינוי
+5414039	Paris Township	US		אילינוי
+20297150	Profesor Carlos Hank González	MX
+5575478	Pont d'Inca	ES
+14935543	Pimpama	AU
+7262203	Puthalapattu	IN
+429	Pcim	PL
+21195726	Plastovskoe urban settlement	RU
+7231520	Portarlington	AU
+11941952	Platja d'Aro	ES
+7170982	Peru Township	US		אינדיאנה
+11078033	Paisha Town	CN
+13931002	Panke Town	CN
+13835069	Pukou Town	CN
+20271556	Playa Vicente	MX
+540901	Perkiomen Township	US
+6270744	פננט הילס	AU	Pennant Hills
+16898352	פשקאן	RO	Pașcani
+11060916	Pingshan Town, Hezhang	CN
+11061055	Pingliang Town, Hanyin County	CN
+11089760	Puwen Town	CN
+2233828	Portola Hills	US
+11060839	Pingzi Town	CN
+7169386	Pernametta	IN
+48734523	Paikar	IN
+7131674	Pant-teg	GB
+7197215	Pipe Creek Township	US		אינדיאנה
+11071115	Paihuai	CN
+2832582	Petrie	AU
+127607817	Pulanglupa Dos	PH
+4343816	Panabá	MX
+20224678	Panotla	MX
+14098887	Peizhuang Town	CN
+9043581	Polk Township	US		מיזורי
+20270968	Pajapan	MX
+14176701	Panjiang	CN
+7197480	Pippara	IN
+20009297	Palocco	IT
+20228301	Parrilla	MX
+106070714	Prague 19	CZ
+7198984	Pitlam	IN
+451837	Peninsula Township	US
+2991688	Pitiquito	MX
+7258347	Pudimadaka	IN
+90280475	Pak Phraek	TH
+7191034	Picoazá	EC
+4377904	Privolzhye	RU
+60444664	Panchanandapur	IN
+7228398	Pontymoile	GB
+2196348	Ponte San Giovanni	IT
+7996074	Patoka Township	US		אינדיאנה
+29168518	Portland	GB
+4345904	Partizanskoye	RU
+6634647	Poli	TZ
+955254	Porter Township	US		אינדיאנה
+11026914	Pedda Kadubur	IN
+12503577	Pasir Impun	ID
+14170384	Panjiazhuang Town	CN
+20271753	Puerto Esmeralda	MX
+4371564	Polyanskoye rural settlement	RU
+7134528	Parafield Gardens	AU
+18465837	Píritu	VE		אנסואטגי
+4382307	Prochnookopskaya	RU
+24011697	Priego de Córdoba	ES
+11060629	Pingdong Town	CN
+5646541	Pleasant Township	US		אוהיו
+14247956	Panhe Town	CN
+13001737	Parigi	IN		טלנגאנה
+4369410	Pokrovske	UA		דנפרופטרובסק
+11069770	Pengjiazhai Town	CN		צ'ינגהאי
+134227370	Pathari	NP
+41216	Presnovka	KZ
+14157704	Piaojing Town	CN
+12137490	Palazu Mare	RO
+4361011	Petrivka
+60436678	Paschim Sahebrampur	IN
+7143039	Pastor Ortiz	MX
+7230598	Port Elgin	CA
+19835670	Priyutovsky possoviet	RU
+3901896	Pian Due Torri	IT
+14155456	Pingshang Town	CN		גוויג'ואו
+12502373	Pamoyanan	ID
+20271428	Piedras Negras	MX
+2070114	Peramiho	TZ
+13003132	Polekurru	IN
+12503629	Pasirkaliki	ID
+7138722	פארקסטון	GB	Parkstone
+17107970	Palmer Ranch	US
+14100067	Peishe Town	CN
+3416849	Pachipenta	IN
+11078038	Paipu	CN
+3428393	Purbakushaha	NP
+11060782	Pingba	CN
+13754655	Panzhuang Town	CN
+7169931	Perry Township	US		אוהיו
+28964752	Palashipara	IN
+7129812	Panagarh	IN
+6090936	Pueblo Nuevo	VE		סוליה
+120173138	Petrer	ES
+11061121	Pinglang town	CN
+3420541	Peddavadugur	IN
+2294074	Periș	RO
+13025378	Pak Phanang	TH
+1902011	Pequea Township	US
+3419657	Pipalmadi	NP
+4368209	Podporozhskoye urban settlement	RU
+7141845	Pascoe Vale South	AU
+15273086	פרז'מר	RO	Prejmer
+4349467	Pevomayskoye	RU
+7996140	Pavilion Township	US
+7161759	Pelton	GB
+3420553	Pebbair	IN
+13200180	Pungkur	ID
+7225489	Polk Township	US		פנסילבניה
+110712346	Painkulam	IN
+7139714	Parr	GB
+11060680	Pingfeng Town	CN		גואנגדונג
+984779	Pinamar – Pinepark	UY
+7144339	Patcham	GB
+9043320	Pee Pee Township	US
+7164562	Penrhiwceiber	GB
+23993587	Paracuellos de Jarama	ES
+7122905	Packanack Lake	US
+11063346	Pangjiazuo Town	CN
+7122622	Pacific Pines	AU
+15176892	Phra Pradaeng	TH
+13840310	Puxi Town	CN
+3424181	Pedda Adiserla Palle	IN
+7205460	פלומפון	AU	Plumpton
+5848910	Plattin Township	US
+7171116	Peruru	IN
+7158997	Pedanandipadu	IN
+3420762	Palakoderu	IN
+4359961	Pestravka	RU
+7230738	Port Kennedy	AU
+20297446	Puente Grande	MX
+7129740	Pana Township	US
+13941087	Puma Town	CN
+7259415	Pullampeta	IN
+2994644	Pervomayskoye	RU		מחוז לנינגרד
+11820435	Podlesí	CZ
+7132054	Panziazou	GN
+14232840	Păunești	RO
+11085323	Panhai Town	CN
+13001712	Parimpudi	IN
+18327062	Pótam	MX
+7225729	Pollokshields	GB
+7130032	פנניה	AU	Panania
+11060786	Pingba Town	CN
+7252498	Providence Township	US
+10928776	Podu Town	CN
+16302759	Pedernales	MX
+3362761	Papara	CI
+965020	פטרשהם	AU	Petersham
+24931145	Pulla	IN
+11102473	Pagidyala	IN
+7169942	Perry Township	US		אוהיו
+11060797	Pingcheng Town	CN
+3182198	Povel	CZ
+14169383	Panshi Town	CN
+11060899	Pingdingying Town	CN
+4349383	Pervomaysky	RU		מחוז אורנבורג
+11069732	Pengbu Town	CN
+6069369	Pedro Luro	AR
+7198320	Pishkamar	IR
+484865	פורט פרי	CA	Port Perry
+7201997	Plasnewydd	GB
+7137367	Paris Township	US		אוהיו
+7203990	Pleasant Township	US		אוהיו
+3423819	Pandusain	NP
+7166887	Perali	IN
+13920747	Pan'an Town	CN
+11060836	Pingtou Town	CN		שאנשי
+11060982	Pingbei Town	CN
+14042791	Panlong Town	CN		שאנשי
+23982718	Picassent	ES
+7123243	Padanna	IN
+20235000	Paseos del Roble	MX
+7193622	Pike Township	US		אוהיו
+925557	Pleasant Township	US		אוהיו
+10804819	Perry Township	US		מיזורי
+20243736	Presas	MX
+7996059	Patoka Township	US		אינדיאנה
+11063349	Pangjiabu Town	CN
+7148453	Patterson Lakes	AU
+11089763	Puming Town	CN
+3437291	פנדל היל	AU	Pendle Hill
+2273404	Pannal	GB
+11089847	Pujue Town	CN
+7258273	Pucusana	PE
+7169958	Perry Township	US		אינדיאנה
+7135062	Paralowie	AU
+12047925	Předměstí	CZ		מחוז משנה ליטומריצה
+7232527	Portswood	GB
+12438625	Pedda Harivanam	IN
+17506611	Pokrovsky rural settlement	RU
+2393416	Pound Hill	GB
+15265669	Patiram	IN		מערב בנגל
+20265946	Pinotepa de Don Luis	MX
+16896388	Pallamkurru	IN
+14260939	Pianjiao Town	CN
+4360015	Pishchanka	UA		מחוז חרקיב
+12438531	Peda Avutapalle	IN
+3393115	Poblados del Oeste	ES
+3406657	Penydarren	GB
+7259403	Pullalacheruvu	IN
+55630803	Purba Gabberia	IN
+12045758	Pod Bezručovým vrchem	CZ
+7200632	Plain Township	US		אינדיאנה
+33472626	Pilcomayo	PE
+3397703	Ponte Galeria	IT
+13905074	Peijiaying Town	CN
+11060830	Pingtou Town, Songtao	CN
+21778986	Povalikha	RU
+11089692	Puyi	CN
+20294388	Petalcingo	MX
+9064372	Puente Tocinos	ES
+24011698	Pozoblanco	ES
+19836850	Pliyevo rural settlement	RU
+7190625	Pichari	PE
+24011702	Palma del Río	ES
+3422617	Pamulapadu	IN
+4361366	Petrovskoye	RU
+7123297	Padbury	AU
+3920943	Poputnaya	RU
+5791019	Pawnee Township	US
+16898795	Pothavaram	IN
+7203989	Pleasant Township	US		אוהיו
+19827003	פני	RU	Peny
+4377710	Pribrezhnyy	RU
+3415846	Palapu	NP
+13002626	Peda Palakaluru	IN
+3410874	Punta de Piedras	VE
+14619268	Pervomayskoye rural settlement	RU		מחוז לנינגרד
+7161872	Pemberton	GB
+61242632	Plan de Ayala	MX
+3417637	Parwanipur	NP
+14485452	Priozerskoye urban settlement	RU
+3900732	Peski, Kolomensky District, Moscow Oblast	RU
+11060866	Ping'anbu Town	CN
+4378753	Primorskoye urban settlement	RU
+4376541	Pregradnoe	RU
+4346221	Parfyonovo	RU
+7163460	Pennington	GB
+16628018	Pakour	SN
+9043501	Pleasant Hill Township	US
+65070590	Potharlanka	IN
+4376049	Pravoberezhna Sokilka	UA
+1009696	Pinares – Las Delicias	UY
+12046166	Polabiny	CZ
+7203994	Pleasant Township	US		אינדיאנה
+7227913	Ponnekallu	IN
+14095305	Palwantur	CN
+4345016	Paraul	RU
+7234967	Potladurthi	IN
+61260297	Prados de Santa Rosa	MX
+7156089	Paw Paw Township	US
+4349490	Pervomayskoye	RU		דגסטן
+383094	Playa Pascual	UY
+7167769	Peregian Springs	AU
+13001930	Patha Gannavaram	IN
+11823838	Ponikwoda	PL
+11069767	Pengjiaping Town	CN
+4349381	Pervomaysky, Orenburgsky District	RU
+5814914	Pipe Creek Township	US		אינדיאנה
+4341891	Pavlodolskaya	RU
+7127330	Palestine Township	US
+10928901	Pingtian	CN
+49288129	Ponte de Sor	PT
+11060951	Pingfeng Town	CN		נינגשיה
+3420742	Pusapatirega	IN
+7164819	Pensnett	GB
+5658449	Paradise Township	US
+18797963	Prigorodnyy	RU
+24045809	Petit Raffray	MU
+11078053	Paidiao Town	CN
+7163318	Penn Township	US		פנסילבניה
+4359652	Peski, Povorinsky District, Voronezh Oblast	RU
+4361527	Petropavlovskaya	RU		מחוז קרסנודאר
+7190234	Piara Waters	AU
+12670518	Putinai	LT
+19836292	Pochepskoye Urban Settlement	RU
+16254835	Pragadavaram	IN
+11061086	Pingjiang Town	CN
+3032523	Pakefield	GB
+28790359	Pang Makha	TH
+7158965	Pedakallepalle	IN
+131406242	Phidim	NP
+7127471	Palfrey	GB
+13544023	Pakemitan	ID
+24009366	Pilar de la Horadada	ES
+16896386	Panasapadu	IN
+20292273	Palomar	MX
+7195881	Pinhoe	GB
+11060953	Pingchuan Town	CN		גאנסו
+4351759	Persianovsky	RU
+7128451	Palmyra	AU
+3430015	Penuballi	IN
+24013473	Punta Umbría	ES
+49287912	Peso da Régua	PT
+60437067	Panchgram	IN
+24728375	Pervomayskoye, Pervomaysky District, Altai Krai	RU
+7139925	Parsa	NP
+7227893	Ponnaluru	IN
+12438778	Polakal	IN
+11697496	Pampán	VE
+3360475	Pagouda	TG
+5397138	Purdue University CDP	US
+3414609	Pattharkot	NP
+60444816	Par Deonapur	IN
+3069685	Pihlajamäki	FI
+7200708	Plainfield Township	US		פנסילבניה
+11121579	Pingxingguan Town	CN
+4341747	Pavlovskaya Sloboda	RU
+20219194	Primo Tapia	MX
+23983042	Puçol	ES
+3489907	Praha-Čakovice	CZ
+13028181	Pryluki	BY
+256799	Patton Township	US		אילינוי
+168279	Praha-Zbraslav	CZ
+12048145	Příbram VII	CZ
+13944783	Pipa	CN
+61249938	Parque San Mateo	MX
+12043812	Pardubice V	CZ
+7178288	Peteru	IN
+7228084	Pontcanna	GB
+4374486	Posyolok sovkhoza imeni Lenina	RU
+25247429	Pursura	IN
+12932504	Pedalanka	IN
+7134189	Paradise	AU
+14150188	Pingle Town	CN
+3156548	Puerto de Mazarrón	ES
+10424153	Pakkala	FI
+957788	Peretu	RO
+16185079	Pyoseon-myeon	KR
+11089664	Puqiao	CN
+5648790	Poplar Grove Township	US
+12437346	Palukur	IN		אנדרה פרדש
+60610243	Pathar Ghata	IN
+7159000	Pedapadu I	IN
+127607806	Pamplona Uno	PH
+7141583	Pasalapudi	IN
+3426168	Polaki	IN
+11060801	Pingbao Town	CN
+525079	Prairie Township	US		אינדיאנה
+23982756	Pilas	ES
+20296918	Prados de San Juan	MX
+543962	Pshekhskaya	RU
+3426036	Putlur	IN
+64219708	Puchheim-Bahnhof	DE
+16689335	Psygansu	RU
+20260304	Ponciano Arriaga	MX
+7156238	Pawhuska Township	US
+20901680	Puebloviejo	EC
+16339149	Pulletikurru	IN
+55629732	Petua	IN
+7169947	Perry Township	US		אינדיאנה
+10928784	Pojiao Town	CN
+136312330	Pueblo Nuevo	MX
+20271245	Paso del Toro	MX
+7261287	Puritipenta	IN
+16020195	Pravdinsky urban settlement	RU
+11061058	Pingmu	CN
+3490530	Petrovice	CZ
+7138051	Park Street	GB
+20236356	Pedro Amaro	MX
+3411911	Périer	FR
+3426055	Peravali	IN		אנדרה פרדש
+61989364	Purba Bishnupur	IN		מערב בנגל
+11826945	Pražské Předměstí	CZ		הראדץ קראלובה
+48725464	Panch Thupi	IN
+10928786	Pogong Town	CN
+137700677	Pocollay	PE
+11060834	Pingtouchuan	CN
+11069698	Penggong Town	CN
+15640507	Primalkinskoe	RU
+10928865	Pingtou Town	CN		שאאנשי
+7130464	Pandalapaka	IN
+4350277	Peredovaya	RU
+4369813	Poletayevo	RU
+656706	Purbrook	GB
+110756667	Potomac Park	US
+4376097	Pravokumskoe	RU
+11061080	Pingyong Town	CN
+20293109	Paseos de la Providencia	MX
+4377937	Privolnaya	RU
+7205771	Plymouth Center	US
+4369076	Pokoynoe	RU
+13653594	Podstepnoye	KZ
+60802029	Phulbari	IN		מערב בנגל
+7128468	Palmyra Township	US
+60626090	Phul Malancha	IN
+18796754	Podgorodnyaya Pokrovka	RU
+10928882	Pingqiao Town	CN
+12399832	Poio	ES
+4372006	Ponomaryovka	RU
+28402660	Pandrangi	IN
+7138830	Parkwood	AU		קווינסלנד
+11089908	Putuoshan Town	CN
+6078387	Playa Honda	ES
+6058978	Palmarejo	VE
+7225586	Pollards Hill	GB
+6395166	Porshinev	TJ
+10928771	Poxin Town	CN
+4341882	Pavlodarskoe	KZ
+61236141	Paseos de Tultepec	MX
+57813766	Poali	IN
+47510625	Pylypiv Potik	UA
+20247523	Paseo del Prado	MX
+50003283	Pilcaya	MX
+7139189	Parmelia	AU
+116813782	Polokwane Ext 44	ZA
+7127896	Pallion	GB
+16339930	Pelluru	IN
+20870954	Palenque	EC
+61244236	Paseos del Valle	MX		חליסקו
+7230936	Port Sheldon Township	US
+12932524	Peddapasupula	IN
+60616215	Panitar	IN
+3489926	Praha-Libuš	CZ
+6092225	Port d'Alcúdia	ES
+13001621	Padugupadu	IN
+11060883	Ping'an Town	CN
+4363119	Pioner	RU
+7123260	Padarthi	IN
+12438498	Pulakurthy	IN
+7241815	Preston	GB
+23982714	Picanya	ES
+60742101	Panuria	IN
+2189635	Praha-Zličín	CZ
+7132130	Paoli Township	US
+7159010	Pedaravur	IN
+1749201	Puesto Viejo	AR
+7134339	Paradise Point	AU
+12438585	Penugolanu	IN
+20243645	Panuaya	MX
+4349287	Pervomayskaya	RU
+28173314	Palpara	IN
+5824496	Pol-e Sharqi	IR
+20240128	Paso de Mata	MX
+11061114	Pingluo	CN
+7126550	Palagara	IN
+13025414	Photharam	TH
+24943337	Pedaparimi	IN
+7129310	Pamidi Padu	IN
+7998151	Park Township	US		קנזס
+9043397	Pierce Township	US		מיזורי
+19838141	Phichai	TH
+7138538	Parkinson	AU
+24728333	Pautovo	RU
+39047077	Pulipadu	IN
+10888797	Piancheng Town	CN
+4347127	Patharghata	BD
+7166961	Peravaram	IN
+133458086	Platja de Palma	ES
+13025381	Phanat Nikhom	TH
+55311571	Panchor National Housing Scheme	BN
+11069986	Pengzhen Town, Yijun	CN
+16313122	Peddapalle	IN
+24208613	Pobedinskoye rural settlement	RU
+7195076	פיין ברוק	US	Pine Brook
+10928844	Pingdi Town	CN
+12437825	Palthur	IN
+13002980	Perupalem	IN
+7126551	Palahalli	IN
+6062082	Parque Coimbra	ES
+7137739	Park Gate	GB
+50996	Pudostskoye rural settlement	RU
+60378741	Patrasayer	IN
+13025382	Phibun Mangsahan	TH
+16340449	Ponnetipalem	IN
+1228554	Palmerston	AU		טריטוריית הבירה האוסטרלית
+7159004	Pedapulivarru	IN
+12046715	Prachatice II	CZ
+7234904	Pothnal	IN
+7234928	Pothunuru	IN
+13544832	Padang Bulan	ID
+15265835	Pelaw	GB
+7158947	Peda Araveedu	IN
+12436598	Pandikona	IN
+122392525	Platero	PH
+13002751	Peddathippasamudram	IN
+7205891	Plympton	AU
+24011325	Peligros	ES
+4378070	Prigorodnoye	RU
+10894482	Payzawat Headquarters Farm of the 3rd Division	CN
+60470216	Panjipara	IN
+12438624	Pedda Thumbalam	IN
+4414523	Peshkovskoe	RU
+7128446	Palmwoods	AU
+49954835	Parajes del Valle	MX
+60470000	Purba Chutiakhor	IN
+11061019	Pingmu Town	CN
+7203985	Pleasant Township	US		קנזס
+60436189	Paikpara	IN		מערב בנגל
+24011699	Peñarroya-Pueblonuevo	ES
+17082020	Pasarlapudi	IN
+61298982	Pericos	MX
+18389156	Polamuru	IN		אנדרה פרדש
+28842153	Perrelos	PH
+60470082	Purba Gomaidighi	IN
+28164140	Pingla	IN
+4363716	Pistsovo	RU
+122746158	Pachar, Sikar	IN
+7235406	Pottsville	AU
+12438661	Perur	IN		אנדרה פרדש
+4365393	Plotnikovo	RU
+3437255	Prospect	AU		ניו סאות' ויילס
+60610253	Palsunda	IN
+7137963	Park Ridge	AU
+16338582	Pasumarru	IN
+24949900	Panchghara	IN
+23994224	Palamós	ES
+7228491	Pooc	PH
+7123210	Padamatiyaleru	IN
+28737739	Phak Hai	TH
+7124258	Page Moss	GB
+4369398	Pokrovskoye	RU		דגסטן
+3388644	Pinda-Boroko	CI
+7197197	Pipariya, Janakpur	NP
+23994236	Pallejà	ES
+2721368	Plosca	RO
+4342959	Pamyati 13 Bortsov	RU
+25565660	Paravada	IN
+12438592	Peravali	IN		אנדרה פרדש
+60436138	Paharpur	IN
+7164727	Pensby	GB
+4361524	Petropavlovskaya	RU		צ'צ'ניה
+60437867	Patikabari	IN
+2383655	Praha-Suchdol	CZ
+13001956	Pathareddipalem	IN
+12046344	Ponava	CZ
+7262429	Putsuri	IN
+16340057	Perur	IN		אנדרה פרדש
+23982303	Padul	ES
+9043383	Pettis Township	US
+60470059	Phulhara	IN
+6078529	Playa Unión	AR
+60624531	Pitha Pukuria	IN
+10888794	Pianpoying Town	CN
+3393120	Poblados del Norte	ES
+60499289	Pol	IN
+4361415	Petrovskoye rural settlement	RU
+49278067	Picsi	PE
+34770984	Předměstí	CZ		מחוז משנה הודונין
+97178742	Ponnamanda	IN
+31213598	Polba	IN
+24014344	Palomares del Río	ES
+11060727	Pingyuan Town	CN		גוויג'ואו
+11060961	Pingzhuang Town	CN
+13002402	Pulluru	IN
+7160532	Pegadapally	IN
+12932757	Podaralla	IN
+137643888	Paseos del Lago II	MX
+75152684	Patuli	IN
+28173716	P. Mallavaram	IN
+11061156	Pingxi Town, Huangping	CN
+7190982	פיקניק פוינט	AU	Picnic Point
+61268825	Peñuela	MX
+4369026	Pokanaevka	RU
+4371572	Polyany	RU
+60437781	Pratappur	IN
+15380573	Prakhon Chai	TH
+20965992	Pangobilian	PH
+14473241	Piridi	IN
+4374588	Potanino	RU
+49007570	Pájaros	US
+60469951	Paschim Chutiakhor	IN
+6333575	Pelican Waters	AU
+4344105	Pankovskoye Urban Settlement	RU
+119828240	Payompon	PH
+13005760	Paluvoi	IN
+2109451	Pribrezhniy	RU
+7207589	Pogiri	IN
+60436326	Popara	IN
+13002997	Pydiparru	IN
+60802347	Patchhara	IN
+12932235	Punadipadu	IN
+12438521	Pendikallu	IN
+49959472	Paseos de Aguascalientes	MX
+12438987	Pyalakurthy	IN
+2067699	Praha-Řeporyje	CZ
+12438564	Peddannavaripalle	IN
+24009561	Polinyà	ES
+18389152	Polamuru	IN		אנדרה פרדש
+4348168	Pelagiada	RU
+12045762	Pod Cvilínem	CZ
+14174042	Panxi Town, Jianghe	CN
+12869881	Partskhanakanevi	GE
+29105819	Pétange	LU
+12438035	P.Kotakonda	IN
+60610258	Panchdara Abhaynagar	IN
+4385794	Pyatigorskiy	RU
+13002108	Pavulur	IN
+2331089	Pilgrims Hatch	GB
+4367317	Podgornaya	RU
+60611048	Payradanda	IN
+7263471	Pyrford	GB
+13002189	Pinnelli	IN
+13737755	Panlong Town	CN		שאאנשי
+4145586	Pechenga urban settlement	RU
+7159028	Pedda Rampadu	IN
+97027423	Puding Village	TW
+12046015	Poděbrady III	CZ
+24008494	Pego	ES
+60444492	Paschim Chandipur	IN
+24945267	Podagatlapalle	IN
+23982870	פולנסה	ES	Pollença
+7133648	Para Hills	AU
+13830362	Peijiawan Town	CN
+16308940	Pedaganjam	IN
+12436867	Pathur	IN
+12438561	Peddachintakunta	IN
+60470121	Panchdimti	IN
+60625287	Panch Gansingber	IN
+107345568	Poblacion	PH		מחוז אילוקוס
+60655174	Panchrol	IN
+7163361	Pennada Agraharam	IN
+60610242	Puthimari	IN
+12932491	Pedapalle	IN
+12438525	Petnikota	IN
+12046927	Pražské Předměstí	CZ		דרום בוהמיה
+60478760	Pichhaldaha	IN
+7191268	Pidari	NP
+11061221	Pingqiu Town	CN
+7123321	Paddington	AU
+7163068	Penkhull	GB
+4145575	Povarovo Urban Settlement	RU
+4349487	Pervomayskoye	RU		מחוז סטברופול
+4383055	Psyzhskoye rural settlement	RU
+29467345	Parulia	IN
+17601570	Pla de Na Tesa	ES
+60624692	Patikhali	IN
+60610087	Patabukahuda	IN
+13002449	Pudipatla	IN
+17069639	Paltapara	IN
+11888989	Puijonlaakso	FI
+16314848	Penumadam	IN
+12045917	Podmokly	CZ
+11060890	Ping'an Town, Zhengba	CN
+23982478	Pedro Muñoz	ES
+16316398	Patha Thungapadu	IN
+18408168	Pokrovka	RU		מחוז אורנבורג
+13002017	Pamudurthi	IN
+4362206	Peshkovo	RU
+60615245	Phulsara	IN
+4383132	Ptichye	RU
+11061213	Pinglue Town	CN
+55629194	Pat Pukur	IN
+60437674	Purba Narayanpur	IN
+79482024	Parota	IN
+13001506	Pandilla Palle	IN
+60801787	Panigram	IN
+12438534	Pedatummidi	IN
+55628351	Padmerhat	IN
+61294463	Plutarco Elías Calles	MX
+6083793	Pozo Estrecho	ES
+60615025	Panchita	IN
+12047924	Předměstí	CZ		מחוז משנה סביטאבי
+60795551	Padamati	IN
+50995	Pudomyagskoye rural settlement	RU
+60610517	Petuabhanga	IN
+7138832	Parkwood	AU		אוסטרליה המערבית
+12438022	Pillalapalle	IN
+60802461	Panisala	IN
+17069624	Palladaha	IN
+61285628	Pozo de Gamboa	MX
+60615308	Panchpota	IN
+60625417	Patra	IN
+60444786	Palgachhi	IN
+61289979	Pie de Gallo	MX
+22828416	Palafolls	ES
+55628469	Palla	IN		מערב בנגל
+13918146	Puwo Town	CN
+7138504	Parkhurst	GB
+60615083	Purana Bangaon	IN
+60626381	Patibania	IN
+60610809	Pansila	IN
+60437810	Padmanabhpur	IN
+12438522	Pendyala	IN
+16341462	Pro. Ragampeta	IN
+12437368	Pallur	IN
+73345532	Pinghe Village	TW		ניו טאיפיי
+13003102	Ponnada	IN		אנדרה פרדש
+7128815	Palukur	IN		אנדרה פרדש
+24011322	Pinos Puente	ES
+12438551	Pedda Nelatur	IN
+7162376	Pendeford	GB
+16315637	Palivela	IN
+23982827	Pizarra	ES
+12438568	Peddapolamada	IN
+16696576	Primalkinskoye rural settlement	RU
+60616415	Patharghata	IN
+60652903	Paramanandapur	IN
+60817199	Pursha	IN
+13002766	Peddapadu	IN
+17069609	Palashi	IN		מערב בנגל
+16310426	Pedabhogila	IN
+96975582	Puzi Village	TW
+3360970	Palais de Justice	FR
+73344564	Panshan Village	TW
+61940668	Puyuan Village	TW
+16315989	Pasivedala	IN
+23993811	Piera	ES
+60615530	Phultala	IN
+13001608	Patrapalle	IN
+60497707	Purba Ramnagar	IN
+136503237	Paseos del Valle	MX		מקסיקו
+2479473	Paradas	ES
+15143749	Patha Tiruvuru	IN
+4361283	Petrovsky selsoviet	RU
+12437777	Palavoy	IN
+25270227	Pinalejo	HN
+73346985	Pingtong Village	TW
+15651224	Panchalingala	IN
+4376540	Pregradnenskoye rural settlement	RU
+23898145	Petrovskiy rural settlement	RU
+7228845	Pooraka	AU
+97023136	Pipa Village	TW
+16311145	Peddauppara Palle	IN
+60652914	Purba Dakshinmayna	IN
+10888820	Pianqiaozi	CN
+60615358	Purba Polta	IN
+12438360	Pullur	IN
+13002657	Pedabrahmadevam	IN
+15656572	Peddacheppalle	IN
+12438574	Peddasettipalle	IN
+18521803	Puebla de Vícar	ES
+97020704	Pingnan Village	TW
+60795373	Purba Magurmari	IN
+16340180	Pondalur	IN
+60470158	Paschim Pachhurasia	IN
+60815457	Purba Gopalpur	IN
+16341066	Pragnapur	IN
+11060788	Pingpo Town	CN
+7128445	Palmview	AU
+55628525	Panighatta	IN
+7195089	Pine City	US
+61989365	Purba Ranaghat	IN
+13002852	Peddemul	IN
+122008907	Pharenji	IN
+12437724	Parumanchala	IN
+24014239	Peñaranda de Bracamonte	ES
+16317936	Pillutla	IN
+7138698	Parkside	AU
+9062068	Pozo de Maza	AR
+12931352	Pallavolu	IN
+12438335	Pulakurthi	IN
+60499282	Purba Thakurani Chak	IN
+61941048	Pilin Village	TW
+60789799	Patiram	IN		מערב בנגל
+127509401	Polígon 1	ES
+15656929	Perusomala	IN
+23982452	Pedreguer	ES
+24013240	Porcuna	ES
+18400276	Psygansu rural settlement	RU
+12436781	Patnam	IN		אנדרה פרדש
+96975244	Pingxing Village	TW		טאיג'ונג
+60478079	Penro Harishpur	IN
+16315959	Pavara	IN
+60444567	Purba Saidpur	IN
+60436806	Purushottampur	IN
+24008493	Pinoso	ES
+60794693	Purba Kathalbari	IN
+24011933	Puerto Serrano	ES
+60804545	Petla	IN
+13003100	Ponnada	IN		אנדרה פרדש
+24009602	Puebla de la Calzada	ES
+60626339	Purrusottampur	IN
+13003119	Polakala	IN
+60795280	Purba Daukimari	IN
+60478190	Purba Gazipur	IN
+13753036	Puti Town	CN
+60817743	Palla	IN		מערב בנגל
+15706177	Patavala	IN
+60788888	Pumong Tea Garden	IN
+16309527	Pedanindrakolanu	IN
+60793849	Pani Kauri	IN
+3904915	Pignatelli	IT
+13003067	Potturu	IN
+60616675	Parghumti	IN
+13002851	Peddevam	IN
+60616002	Parpatna	IN
+13001437	Pangidigudem	IN
+7162048	פמולווי	AU	Pemulwuy
+49094001	Prasauni	NP
+10930150	Puxin Village	TW
+137398528	Perungalur	IN
+4349543	Pervomayskoye rural settlement	RU		מחוז סטברופול
+96973246	Pingding Village	TW
+11888258	Pirtti	FI
+24011936	Prado del Rey	ES
+60499460	Palashpai	IN
+106098771	Pucalá	PE
+60790023	Purba Madati	IN
+60789159	Paiyong Khasmahal	IN
+60443287	Parakaram	IN
+16339639	Peda Alavala Padu	IN
+60626451	Paschim Surendra Nagar	IN
+16338741	Palteru	IN
+49362755	Puerto Real	US
+96975231	Pingde Village	TW
+60626486	Paschim Sripatinagar	IN
+16332345	Paralia	GR
+13001576	Padamatipalem	IN
+13002563	Peda Irla Padu	IN
+60616673	Patghara	IN
+14489257	Pashskoye rural settlement	RU
+19836868	Psedakh rural settlement	RU
+4378759	Primorskoye rural settlement	RU
+28224180	Park Avenue	AU
+26780886	Puduppatti	IN
+24011937	Paterna de Rivera	ES
+133457981	Platja d'Alcúdia	ES
+23895258	Prigorodny Selsovet	RU
+16338773	Pitikayagulla	IN
+27213542	Puerto Bermúdez	PE
+4379440	Priyutnenskoye rural municipal division	RU
+60478633	Panitras	IN
+16309445	Pedatadivada	IN
+60815394	Palisgram	IN
+4380556	Proletarskoye urban settlement	RU
+96974724	Puping Village	TW
+4378511	Priladozhskoye urban settlement	RU
+60614981	Parmadan	IN
+15706167	Putchanuthala	IN
+126519771	Parets del Vallès	ES
+97023100	Pinghe Village	TW		מחוז נאנטו
+13002618	Pedateenarla	IN
+13002464	Punuru	IN
+60611092	Paschim Harindanga	IN
+96977916	Puyi Village	TW
+4384762	Pushkinogorye	RU
+60801407	Purba Dhulia Baidiahati	IN
+60802207	Paschim Moamari	IN
+13002496	Pusapadu	IN
+60794975	Purba Chepani	IN
+13001590	Panidem	IN
+16310498	Pedamatlapudi	IN
+24014343	Pedrera	ES
+60623092	Purba Barisha	IN
+60610118	Pipulkhola	IN
+16316072	Padamara Vipparru	IN
+97024460	Pinglin Village	TW
+23993701	Peñafiel	ES
+97020701	Ping'an Village	TW		Taoyuan
+12146238	Pioner	UA
+60626352	Phatikpur	IN
+16340637	Pothapalu	IN
+57491025	Pedapatnam	IN
+24019243	Porreres	ES
+97020696	Pingxing Village	TW		Taoyuan
+13001480	Pandithavilluru	IN
+60795248	Pradhanpara	IN
+60801912	Pachagar	IN
+60626220	Paschim Jatar Deul	IN
+13002501	Pusalapadu	IN
+60478404	Pulgusti	IN
+16339635	Pedamiram	IN
+16308482	Pedakancherla	IN
+60624581	Panapukur	IN
+13002021	Pamulaparthi	IN
+60616171	Pipha	IN
+60626302	Phuldubi	IN
+16340608	Potha Kamuru	IN
+31039376	Point Vernon	AU
+60292705	Paschim Bero	IN
+96975183	Pingtian Village	TW
+60610450	Parkula	IN
+60626068	Purba Gurguria	IN
+132560149	Patan	NP
+32228831	Poing	DE
+97027546	Panshi Village	TW
+13002044	Parla	IN
+60499355	Purba Radhanagar	IN
+13002690	Pedda Kannali	IN
+60817127	Paraj	IN
+60444510	Paschim Narayanpur	IN
+60470230	Pokharia	IN
+60804109	Pestharjhar	IN
+60611059	Purba Khamar Simulia	IN
+60789205	Paten Godak Khasmahal	IN
+13002756	Peddanapalle	IN
+60437980	Palitpara	IN
+60499281	Paschim Thakurani Chak	IN
+60293997	Palpal	IN
+13001485	Panduru	IN
+60795382	Purba Mallikpara	IN
+60499291	Patul	IN
+13002857	Pengara Kunta	IN
+60626150	Puinjali	IN
+60615323	Parui	IN
+13002160	Pidatapolur	IN
+7250822	Prospect Vale	AU
+13001573	Paramatikona	IN
+60615065	Paikpara	IN		מערב בנגל
+60420869	Palsa	IN
+132774208	Pedda Kothapalle	IN
+60293759	Puncha	IN
+24009379	Pulpí	ES
+60626224	Purba Shridharpur	IN
+27645676	Prášily	CZ
+126684543	Palaudàries	ES
+97023113	Pingshan Village	TW
+27194454	Pedro Ruiz Gallo	PE
+13002050	Palangi	IN
+97022253	Pulun Village	TW
+19835887	Priamurskoe urban settlement	RU
+60652322	Putputya	IN
+60438004	Pilkhana	IN
+60805289	Petlaepra	IN
+4363717	Pistsovkoye rural settlement	RU
+13002964	Petasannigandla	IN
+13003274	Poli	IN
+13001524	Pakki	IN
+96973785	Puqian Village	TW
+13001598	Pattamvandlapalle	IN
+15706198	Patnam	IN		אנדרה פרדש
+24013242	Peal de Becerro	ES
+24012709	Pedrezuela	ES
+96975227	Ping'an Village	TW		טאיג'ונג
+60794732	Pukuritola	IN
+19836208	Pobedinskoe urban settlement	RU
+60424341	Papuri	IN
+16315815	Pallivuru @ Sangaruvanipeta	IN
+28709815	Poblacion	PH		Central Visayas
+60626482	Purba Surendranagar	IN
+13003168	Potumeraka	IN
+13001823	Pallipalem	IN
+130547350	Pullach im Isartal	DE
+60436758	Pardiar	IN
+60444370	Phulbaria	IN
+10928866	Pingding Town	CN		גאנסו
+13003353	Prathipadu	IN		אנדרה פרדש
+15706126	Panduva Nagula Varam	IN
+28823929	Patao	PH
+60436224	Paschim Durbarpara	IN
+56413399	Planá u Mariánských Lázní	CZ
+60611247	Paschim Noapara	IN
+16340789	Polepalle	IN
+60436565	Pukhuria	IN		מערב בנגל
+60498468	Paunan	IN
+60815361	Purba Nayapara	IN
+64358481	Pengxing Village	TW
+96782137	Povo	IT
+64358465	Pengfu Village	TW
+60654181	Patna	IN
+96975243	Pingyang Village	TW
+96975240	Pingxin Village	TW
+96977914	Puren Village	TW
+96974720	Putou Village	TW
+96974758	Pitou Village	TW
+141353489	Primero de Mayo	NI
+97020624	Pingzhen Village	TW
+60611490	Purba Bishnupur	IN		מערב בנגל
+96975245	Pingchang Village	TW
+60611120	Panpara	IN
+60470134	Phulbari	IN		מערב בנגל
+60454288	Patan	IN		מערב בנגל
+120173583	Puebla de Farnals	ES
+96974515	Peipo Village	TW

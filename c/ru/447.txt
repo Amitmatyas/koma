@@ -1,0 +1,615 @@
+1297	Чикаго	US	Chicago
+11725	Чунцин	CN	Chongqing
+1352	Ченнаи	IN	Chennai
+30340	Чжэнчжоу	CN	Zhengzhou
+30002	Чэнду	CN	Chengdu
+891	Нижний Новгород	RU	Nizhny Novgorod		чулхула
+376749	Читтагонг	BD	Chittagong
+906	Челябинск	RU	Chelyabinsk
+906	Челябинск	RU	Chelyabinsk		челяба
+906	Челябинск	RU	Chelyabinsk		челик
+20934	Инчхон	KR	Incheon		чемульпо
+43433	Чандигарх	IN	Chandigarh
+174091	Чанша	CN	Changsha
+92161	Чанчунь	CN	Changchun
+157053	Чернигов	UA	Chernihiv
+5337	Оренбург	RU	Orenburg		чкалов
+5470	Чебоксары	RU	Cheboksary
+44564	Чарлстон	US	Charleston	Западная Виргиния
+44564	Чарлстон	US	Charleston	Западная Виргиния	чарльстон
+44564	Чарлстон	US	Charleston	Западная Виргиния	чарлстон западная вирджиния
+485496	Шымкент	KZ	Shymkent		чимкент
+157725	Черновцы	UA	Chernivtsi
+157725	Черновцы	UA	Chernivtsi		черновицы
+52028	Чиангмай	TH	Chiang Mai
+157055	Черкассы	UA	Cherkasy
+131416	Дербент	RU	Derbent		чора
+53139	Чита	RU	Chita
+53139	Чита	RU	Chita		чита забаикальскии краи
+6662	Чезена	IT	Cesena
+103217	Ченстохова	PL	Częstochowa
+103217	Ченстохова	PL	Częstochowa		ченстохово
+103217	Ченстохова	PL	Częstochowa		чева
+61302	Чиуауа	MX	Chihuahua City
+61302	Чиуауа	MX	Chihuahua City		чихуахуа
+199712	Чанаккале	TR	Çanakkale
+199712	Чанаккале	TR	Çanakkale		чанаккале город
+16506	Ческе-Будеёвице	CZ	České Budějovice
+59095	Чжухай	CN	Zhuhai
+47716	Чарлстон	US	Charleston	Южная Каролина
+47716	Чарлстон	US	Charleston	Южная Каролина	чарльстон
+3774	Чильян	CL	Chillán
+170263	Честер	GB	Chester
+57970	Чанчжоу	CN	Changzhou
+186702	Чаттануга	US	Chattanooga
+49272	Чандлер	US	Chandler
+59223	Чжуншань	CN	Zhongshan
+206900	Чорум	TR	Çorum
+2144	Череповец	RU	Cherepovets
+208472	Бингёль	TR	Bingöl		чапагджур
+208472	Бингёль	TR	Bingöl		чапагаджур
+208472	Бингёль	TR	Bingöl		чапалджур
+5326	Черкесск	RU	Cherkessk
+59144	Чжаньцзян	CN	Zhanjiang
+49270	Чула-Виста	US	Chula Vista
+68814	Чжанчжоу	CN	Zhangzhou
+129677	Чернобыль	UA	Chernobyl
+59227	Чаочжоу	CN	Chaozhou
+260911	Чиклайо	PE	Chiclayo
+49222	Чесапик	US	Chesapeake
+59164	Чжаоцин	CN	Zhaoqing
+243327	Чханвон	KR	Changwon
+58675	Чэндэ	CN	Chengde
+109336	Чхонджин	KP	Chongjin
+58650	Чжанцзякоу	CN	Zhangjiakou
+416544	Чандэ	CN	Changde
+197379	Чжанцзяцзе	CN	Zhangjiajie
+42140	Чонджу	KR	Jeonju
+207935	Чильпансинго-де-лос-Браво	MX	Chilpancingo
+198266	Чжучжоу	CN	Zhuzhou
+57958	Чжэньцзян	CN	Zhenjiang
+207639	Чичестер	GB	Chichester
+188082	Чески-Крумлов	CZ	Český Krumlov
+114045	Чучжоу	CN	Chuzhou
+198061	Чжоукоу	CN	Zhoukou
+210985	Челмсфорд	GB	Chelmsford
+198240	Чжумадянь	CN	Zhumadian
+459553	Четумаль	MX	Chetumal
+570829	Чифэн	CN	Chifeng
+197519	Чжаотун	CN	Zhaotong
+214655	Чорлу	TR	Çorlu
+197402	Чжанъе	CN	Zhangye
+72945	Чанчжи	CN	Changzhi
+206988	Челтнем	GB	Cheltenham
+416748	Чэньчжоу	CN	Chenzhou
+209925	Чанкыры	TR	Çankırı
+572231	Чунцзо	CN	Chongzuo
+42147	Чхонджу	KR	Cheongju
+208038	Чачак	RS	Čačak
+42142	Чеджу	KR	Jeju
+277966	Чикапа	CD	Tshikapa
+58324	Чжоушань	CN	Zhoushan
+360870	Чичжоу	CN	Chizhou
+10395	Чиребон	ID	Cirebon
+75336	Чаоян	CN	Chaoyang
+432152	Чико	US	Chico
+42148	Чхунчхон	KR	Chuncheon
+518431	Чимботе	PE	Chimbote
+167839	Чаковец	HR	Čakovec
+10394	Чимахи	ID	Cimahi
+198102	Чистополь	RU	Chistopol
+506395	Чино	US	Chino
+1012419	Чамдо	CN	Chamdo
+944395	Чарикар	AF	Charikar
+823600	Честерфилд	GB	Chesterfield
+195769	Чимальуакан	MX	Santa María Chimalhuacán
+5655	Черняховск	RU	Chernyakhovsk
+198087	Чехов	RU	Chekhov
+671812	Чапел-Хилл	US	Chapel Hill
+197654	Чайковский	RU	Chaykovsky
+852721	Чино-Хилс	US	Chino Hills
+3765	Чигуаянте	CL	Chiguayante
+217720	Чешме	TR	Çeşme
+889530	Черноморск	UA	Chornomorsk
+42144	Чинджу	KR	Jinju
+42146	Чхонан	KR	Cheonan
+197922	Чжунвэй	CN	Zhongwei
+126758	Черногорск	RU	Chernogorsk
+318245	Чойбалсан	MN	Choibalsan
+399119	Читунгвиза	ZW	Chitungwiza
+1444575	Чагуанас	TT	Chaguanas
+54156	Челси	US	Chelsea
+31094	Чхунджу	KR	Chungju
+1020646	Чанкая	TR	Çankaya
+695591	Чанданнагар	IN	Chandannagar
+41827	Читторгарх	IN	Chittorgarh
+856772	Чианграй	TH	Chiang Rai
+431533	Чингола	ZM	Chingola
+148473	Чортков	UA	Chortkiv
+10124	Чилегон	ID	Cilegon
+913406	Чирчик	UZ	Chirchiq
+211030	Черапунджи	IN	Cherrapunji
+740863	Ческа-Липа	CZ	Česká Lípa
+197677	Чапаевск	RU	Chapayevsk
+743535	Челси	GB	Chelsea
+1650454	Чикопи	US	Chicopee
+197942	Черемхово	RU	Cheremkhovo
+198143	Чусовой	RU	Chusovoy
+11198998	Читтур	IN	Chittoor
+1017651	Чиниот	PK	Chiniot
+856151	Чипата	ZM	Chipata
+862466	Чехбехар	IR	Chabahar
+197860	Чебаркуль	RU	Chebarkul
+278877	Чески-Тешин	CZ	Český Těšín
+986135	Чхиндвара	IN	Chhindwara
+337478	Чадца	SK	Čadca
+198047	Черноголовка	RU	Chernogolovka
+757133	Чачапояс	PE	Chachapoyas
+161980	Чигирин	UA	Chyhyryn
+195215	Чжанхуа	TW	Changhua City
+988739	Чилликоте	US	Chillicothe
+272800	Черкезкёй	TR	Çerkezköy
+217443	Чиатура	GE	Chiatura
+729006	Чатем	GB	Chatham
+983026	Чилливак	CA	Chilliwack
+42143	Чечхон	KR	Jecheon
+577909	Чарлстон	US	Charleston	Иллинойс
+368045	Честер	US	Chester	Пенсильвания
+578277	Чикаго-Хайтс	US	Chicago Heights
+889618	Чугуев	UA	Chuhuiv
+959443	Честерфилд	US	Chesterfield	Миссури
+1251473	Чаквал	PK	Chakwal
+219193	Чоп	UA	Chop
+1451780	Чаренцаван	AM	Charentsavan
+280102	Часка	US	Chaska
+12126543	Читрал	PK	Chitral
+648696	Чугучак	CN	Tacheng
+213169	Чонджу	KP	Chongju
+161605	Челядзь	PL	Czeladź
+736276	Чернаводэ	RO	Cernavodă
+958621	Чагчаран	AF	Firuzkoh
+105548	Чернушка	RU	Chernushka
+113464	Чатем-Кент	CA	Chatham-Kent
+198135	Чудово	RU	Chudovo
+985260	Чаучилла	US	Chowchilla
+29624	Чжубэй	TW	Zhubei City
+1515246	Чаббак	US	Chubbuck
+42141	Чонып	KR	Jeongeup
+1017644	Чаман	PK	Chaman
+565795	Чианджур	ID	Cianjur
+172146	Чжунли	TW	Zhongli District
+1642808	Чарсадда	PK	Charsadda
+775299	Чиппенем	GB	Chippenham
+2794790	Чикашей	US	Chickasha
+2527605	Чамбли	US	Chamblee
+58006	Чопау	DE	Zschopau
+272649	Чаршамба	TR	Çarşamba
+272948	Чукурова	TR	Çukurova district
+1962104	Чалько-де-Диас-Коваррубьяс	MX	Chalco de Díaz Covarrubias
+782743	Чинхойи	ZW	Chinhoyi
+755226	Чешир	US	Cheshire
+3346357	Чандпур	BD	Chandpur Sadar Upazila
+537877	Чарльз-Сити	US	Charles City
+197934	Чердынь	RU	Cherdyn
+993200	Чилилабомбве	ZM	Chililabombwe
+263684	Чеховице-Дзедзице	PL	Czechowice-Dziedzice
+197890	Чегем	RU	Chegem
+197859	Чжунхэ	TW	Zhonghe District
+341728	Чукарица	RS	Čukarica City Municipality
+1090050	Чуст	UZ	Chust
+987126	Чамплин	US	Champlin
+990685	Чинча-Альта	PE	Chincha Alta
+985261	Чино-Валли	US	Chino Valley
+337683	Чаплина	BA	Čapljina
+341777	Часлав	CZ	Čáslav
+197954	Черепаново	RU	Cherepanovo
+197691	Чаплыгин	RU	Chaplygin
+1911118	Чермик	TR	Çermik district
+1012924	Чадыр-Лунга	MD	Ceadîr-Lunga
+1017314	Чолпон-Ата	KG	Çolpon-Ata
+197643	Чадан	RU	Chadan
+337888	Чазма	HR	Čazma
+982513	Чилдресс	US	Childress
+940349	Чиппева-Фолс	US	Chippewa Falls
+2318398	Челмсфорд	US	Chelmsford
+272856	Чине	TR	Çine
+1024822	Чамбарак	AM	Chambarak
+690421	Чибанга	GA	Tchibanga
+649214	Чонград	HU	Csongrád
+862547	Чалус	IR	Chalus
+1068849	Чиктовага	US	Cheektowaga
+80065	Чикасо	US	Chickasaw
+1193800	Чирала	IN	Chirala
+1766348	Чамартин	ES	Chamartín
+532883	Чайбаса	IN	Chaibasa
+249441	Чехейлис	US	Chehalis
+272362	Чалдыран	TR	Çaldıran
+1763370	Чамбери	ES	Chamberí
+1915489	Чай	TR	Çay
+272867	Чивриль	TR	Çivril district
+1908058	Чигли	TR	Çiğli district
+138589	Чонбури	TH	Chonburi
+575518	Честер	US	Chester	Иллинойс
+336475	Чуприя	RS	Ćuprija
+80000	Чилдерсберг	US	Childersburg
+2710598	Черри-Хилл	US	Cherry Hill
+888946	Чаркхи-Дадри	IN	Charkhi Dadri
+2747508	Чамраджнагар	IN	Chamarajanagar
+837173	Чиснэдие	RO	Cisnădie
+198145	Чухлома	RU	Chukhloma
+174126	Чёпинг	SE	Köping
+341056	Ческа-Тршебова	CZ	Česká Třebová
+959568	Чилликоти	US	Chillicothe
+637500	Чумпхон	TH	Chumphon
+982006	Чаннелвью	US	Channelview
+1907695	Чанат	US	Chanute
+278913	Чакрадхарпур	IN	Chakradharpur
+3292506	Честертон	US	Chesterton
+782857	Чьянгугу	RW	Cyangugu
+595297	Чероки	US	Cherokee
+997062	Чайяпхум	TH	Chaiyaphum
+2290501	Чалатенанго	SV	Chalatenango
+861194	Чандрапур	IN	Chandrapur
+198140	Чулым	RU	Chulym
+1014306	Чиполлетти	AR	Cipolletti
+1027111	Чёнгтун	MM	Kengtung
+1015899	Чантхабури	TH	Chanthaburi
+3098721	Чокто	US	Choctaw
+2078535	Чорли	GB	Chorley
+51438	Чарнкув	PL	Czarnków
+198125	Чкаловск	RU	Chkalovsk
+640469	Члухув	PL	Człuchów
+19307	Чоровода	AL	Çorovodë
+328451	Чантилли	US	Chantilly
+4507771	Чатмохар	BD	Chatmohar Upazila
+271167	Чжуншань	TW	Zhongshan District
+2248873	Чаели	TR	Çayeli
+163464	Чаральяве	VE	Charallave
+5088055	Чауддаграм	BD	Chouddagram Upazila	Читтагонг
+528541	Чалметт	US	Chalmette
+2843015	Чатсуэрт	US	Chatsworth	Джорджия
+2671609	Чайырова	TR	Çayırova
+2085574	Чьяпа-де-Корсо	MX	Chiapa de Corzo
+272568	Чан	TR	Çan
+1073108	Чимбай	UZ	Shimbay
+272992	Чинар	TR	Çınar
+1250229	Чиштиан-Манди	PK	Chishtian
+272782	Челикхан	TR	Çelikhan
+1072833	Чилесито	AR	Chilecito
+4518073	Чунаругхат	BD	Chunarughat Upazila
+843001	Чорна	HU	Csorna
+1774812	Чатем	US	Chatham
+401296	Чибинонг	ID	Cibinong
+867722	Чечерск	BY	Chachersk
+746329	Чибитоке	BI	Cibitoke
+2248619	Чифтликкёй	TR	Çiftlikköy
+771986	Чепстоу	GB	Chepstow
+2415330	Часов Яр	UA	Chasiv Yar
+4507356	Чаргхат	BD	Charghat Upazila	Раджшахи
+955113	Чаусы	BY	Chavusy
+1019598	Чомтхонг	TH	Chom Thong
+1147163	Чиберджая	MY	Cyberjaya
+667818	Чинна	SE	Kinna
+2195827	Чисаго-Сити	US	Chisago City
+2001181	Чарльз-Таун	US	Charles Town
+1026368	Чаченгсау	TH	Chachoengsao
+212590	Чьерна-над-Тисоу	SK	Čierna nad Tisou
+2570968	Ченаран	IR	Chenaran
+642346	Чойр	MN	Choir
+1005538	Червёнка-Лещины	PL	Czerwionka-Leszczyny
+2156023	Чипли	US	Chipley
+4513744	Чернобаевка	UA	Chornobaivka
+943380	Чишмы	RU	Chishmy
+79336	Чарлстон	US	Charleston	Арканзас
+1074444	Чинсали	ZM	Chinsali
+198033	Чёрмоз	RU	Chyormoz
+2570025	Честер-ле-Стрит	GB	Chester-le-Street
+201458	Червень	BY	Červień
+737276	Чеху-Силваньей	RO	Cehu Silvaniei
+2323222	Честер	US	Chester	Южная Каролина
+1076003	Чома	ZM	Choma
+953943	Чарлстон	US	Charleston	Миссури
+3348460	Чатхил	BD	Chatkhil Upazila
+584115	Чампотон	MX	Champotón
+2249559	Чынарджык	TR	Çınarcık
+15861	Чрномель	SI	Črnomelj
+3782	Чимбаронго	CL	Chimbarongo
+2565837	Чальчуапа	SV	Chalchuapa
+272745	Чаглаянджерит	TR	Çağlayancerit
+3779	Чильян-Вьехо	CL	Chillán Viejo
+5088147	Чаухали	BD	Chauhali Upazila
+267203	Чембра	IT	Cembra
+3344934	Читалмари	BD	Chitalmari Upazila
+272667	Чатак	TR	Çatak district
+755851	Честертаун	US	Chestertown
+338616	Челаковице	CZ	Čelákovice
+1948398	Чобанлар	TR	Çobanlar district
+2019719	Чимишлия	MD	Cimișlia
+962767	Чешем	GB	Chesham
+1015160	Черск	PL	Czersk
+3778007	Чингфорд	GB	Chingford
+1070428	Чертси	GB	Chertsey
+1963154	Чертаново Южное	RU	Chertanovo Yuzhnoye District
+272939	Чукурджа	TR	Çukurca
+407340	Чирпан	BG	Chirpan
+341223	Чески-Брод	CZ	Český Brod
+1962823	Чертаново Центральное	RU	Chertanovo Tsentralnoye District
+722997	Чартак	UZ	Chortoq
+1112926	Черёмушки	RU	Cheryomushki District	Москва
+886632	Чаннараяпатна	IN	Channarayapatna
+3790	Чепика	CL	Chépica
+2677190	Часкомус	AR	Chascomús
+713729	Чжунань	TW	Zhunan Township
+1962047	Чилапа-де-Альварес	MX	Chilapa de Álvarez
+1851883	Чевал	US	Cheval
+955126	Чериков	BY	Cherykaw
+149271	Чуднов	UA	Chudniv
+1019479	Чеддер	GB	Cheddar
+1555482	Черноморское		Chornomorske
+407330	Червен-Бряг	BG	Cherven bryag
+269506	Чиатурский муниципалитет	GE	Chiatura Municipality
+272985	Чилдыр	TR	Çıldır
+713780	Чжудун	TW	Zhudong Township
+3759	Чайтен	CL	Chaitén
+1962799	Чертаново Северное	RU	Chertanovo Severnoye District
+13025343	Чаупхрая Сурасак	TH	Chaophraya Surasak
+679238	Чаплинек	PL	Czaplinek
+67150	Чатом	US	Chatom
+2248704	Чифтелер	TR	Çifteler
+272722	Чайырлы	TR	Çayırlı
+657763	Читре	PA	Chitré
+584966	Чарна-Белостоцка	PL	Czarna Białostocka
+954421	Чашники	BY	Chashniki
+117810	Чард	GB	Chard
+1065474	Чиппинг-Нортон	GB	Chipping Norton
+966181	Чинук	US	Chinook
+1068972	Чегуту	ZW	Chegutu
+2061316	Чуаданга	BD	Chuadanga
+1015157	Чарне	PL	Czarne
+117493	Чевлинге	SE	Kävlinge
+339112	Черношице	CZ	Černošice
+2327517	Чхороцкуский муниципалитет	GE	Chkhorotsqu Municipality
+272652	Чат	TR	Çat district
+2466860	Чохатаурский муниципалитет	GE	Chokhatauri Municipality
+3321325	Чичаватни	PK	Chichawatni
+2654603	Чахари	AR	Chajarí
+341053	Ческа-Скалице	CZ	Česká Skalice
+2437702	Чехарбаг	IR	Chaharbagh
+122917	Чизлхерст	GB	Chislehurst
+4358315	Чкаловский район	RU	Chkalovski district
+325736	Чакова	RO	Ciacova
+1026307	Чуй	UY	Chuy
+340680	Ческа-Каменице	CZ	Česká Kamenice
+197930	Чжунсинсиньцунь	TW	Zhongxing New Village
+1071519	Чхатарпур	IN	Chhatarpur
+1089449	Чулуканас	PE	Chulucanas
+888941	Черам	IR	Choram
+706699	Чжунси	TW	West Central District
+1059129	Чайнат	TH	Chai Nat
+2964558	Чота	PE	Chota
+272835	Чифтлик	TR	Çiftlik
+708790	Чаочжоу	TW	Chaojhou Township
+272978	Чюнгюш	TR	Çüngüş
+3785	Чольчоль	CL	Cholchol
+708400	Чжушань	TW	Jhushan Township
+980917	Чикмагалур	IN	Chikmagalur
+1020266	Чартерс-Тауэрс	AU	Charters Towers
+272692	Чавдыр	TR	Çavdır
+4518335	Чухар-Кана	PK	Farooqabad
+3788	Чончи	CL	Chonchi
+1058698	Чадуэлл-Хит	GB	Chadwell Heath
+1813015	Чичекдагы	TR	Çiçekdağı
+1067477	Чарлтон	GB	Charlton
+2223832	Честерфилд	US	Chesterfield Township	Мичиган
+763824	Чекерек	TR	Çekerek
+94603	Чамлыяйла	TR	Çamlıyayla
+11168982	Чанкай	PE	Chancay
+893085	Челтенхем	US	Cheltenham Township
+1020942	Чатсуэрт	US	Chatsworth	Калифорния
+3345117	Чарбхадрасан	BD	Charbhadrasan Upazila	Дакка
+770553	Чиназ	UZ	Chinaz
+2636013	Чаттерис	GB	Chatteris
+1060628	Чамбас	CU	Chambas
+888428	Чемран	IR	Chamran
+1977617	Чунджа	KZ	Chundzha
+876321	Чёмёр	HU	Csömör
+2670707	Чайкара	TR	Çaykara
+2619996	Чемишгезек	TR	Çemişgezek
+753806	Честер	US	Chester	Мэриленд
+927810	Ча-Ам	TH	Cha-am
+2658192	Чаплинка	UA	Chaplynka
+272352	Чал	TR	Çal district
+666295	Чиппинг-Содбери	GB	Chipping Sodbury
+1603067	Чульман	RU	Chulman
+2717325	Чадеган	IR	Chadegan
+1074697	Чиредзи	ZW	Chiredzi
+2343015	Чхороцку	GE	Chkhorotsqu
+2631684	Чиракчи	UZ	Chirakchi
+2083896	Чорку	TJ	Chorkuh
+3190049	Чендлерс-Форд	GB	Chandler's Ford
+944734	Чигвелл	GB	Chigwell
+1285592	Чрномерец	HR	Črnomerec
+1075824	Чойс	MX	Choix
+999303	Честермир	CA	Chestermere
+718221	Чжунпу	TW	Zhongpu Township
+1093428	Чинадиево	UA	Chynadiyovo
+3646262	Чакви	GE	Chakvi
+2069940	Чиппинг-Онгар	GB	Chipping Ongar
+718362	Чжуци	TW	Zhuqi Township
+2335129	Чорливуд	GB	Chorleywood
+491952	Чамзинка	RU	Chamzinka, Chamzinsky District, Republic of Mordovia
+81019	Чемгордан	IR	Chamgardan
+1754176	Чабоксер	IR	Chaboksar
+272375	Чамарды	TR	Çamardı
+872377	Черняхов	UA	Cherniakhiv
+708626	Чэнгун	TW	Chenggong Township
+909079	Чунский	RU	Chunsky
+48800	Чернышевск	RU	Chernyshevsk
+1062635	Чапала	MX	Chapala
+1111888	Чурапча	RU	Churapcha
+2457760	Чердаклы	RU	Cherdakly
+821906	Чаны	RU	Chany
+81021	Чермехин	IR	Chermahin
+2711981	Чамба	TG	Tchamba
+910773	Чегдомын	RU	Chegdomyn
+1721808	Чечельник	UA	Chechelnyk
+3793560	Чекмагуш	RU	Chekmagush
+2351933	Чивай	PE	Chivay
+2006494	Чалфонт-Сент-Питер	GB	Chalfont St Peter
+1766619	Чулумани	BO	Chulumani
+1134243	Честербрук	US	Chesterbrook
+712947	Чжуанвэй	TW	Zhuangwei Township
+918845	Чернянка	RU	Chernyanka
+5103763	Чодаварам	IN	Chodavaram
+1960322	Чидл	GB	Cheadle	Великобритания
+2361780	Чапел-эн-ле-Фриф	GB	Chapel-en-le-Frith
+2543000	Чангу	ID	Canggu
+272995	Чиралы	TR	Çıralı
+1117869	Чиплун	IN	Chiplun
+4506954	Чалтырь	RU	Chaltyr
+2889052	Чичиуалько	MX	Chichihualco
+2448664	Чикола	RU	Chikola
+8345288	Чеви Чейз	US	Chevy Chase
+2597496	Чедл-Халм	GB	Cheadle Hulme
+52522	Чоэле-Чоэль	AR	Choele Choel
+2652148	Черноморское	UA	Chornomorske
+4025604	Чистоозёрное	RU	Chistoozyornoye
+4507469	Чарск		Shar
+4518846	Чёрный Яр	RU	Chorny Yar
+707733	Чанчжи	TW	Changjhih Township
+1135297	Чишан	TW	Chihshang Township
+4811373	Чаф и Чамхале	IR	Chaf and Chamkhaleh
+1621837	Черлак	RU	Cherlak
+546706	Чабаны	UA	Chabany
+1021903	Чиву	ZW	Chivhu
+1024118	Чорлтон-кам-Харди	GB	Chorlton-cum-Hardy
+272779	Чельтикчи	TR	Çeltikçi
+2457090	Черноморский	RU	Chernomorsky
+532847	Чинар	RU	Chinar
+2017040	Чупа	RU	Chupa, Republic of Karelia
+718340	Чжутан	TW	Chutang Township
+2482483	Чалан-Паго-Ордот	US	Chalan Pago-Ordot
+1967078	Черниговка	UA	Chernihivka
+7320272	Чугуевка	RU	Chuhuyivka
+1968782	Чагода	RU	Chagoda
+4514667	Чертково	RU	Chertkovo
+10874909	Чжунчэн	CN	Zhongcheng Town
+387107	Чикшулуб	MX	Chicxulub Puerto
+212477	Черниговка	RU	Chernigovka
+2000843	Чутово	UA	Chutove
+5101314	Чинталапуди	IN	Chintalapudi
+708017	Чжоси	TW	Zhuoxi Township
+861964	Чуар	IR	Chavar
+4508384	Челек	UZ	Chelak
+6419349	Чимтеппа	TJ	Oqkurgan
+1170470	Чалфонт-Сент-Джайлс	GB	Chalfont St Giles
+713745	Чжунляо	TW	Jhongliao Township
+8345195	Чемаш	MX	Chemax
+27772401	Чилон	MX	Chilón
+3516605	Червоногригоровка	UA	Chervonohryhorivka
+2447301	Чавинда	MX	Chavinda
+11110165	Чжайгоубао	CN	Chaigoubu
+2624797	Чекаболь	IR	Chaqabol
+5115216	Чуанькоу	CN	Chuankou
+19691766	Чигири	RU	Chigiri
+2659033	Черчдаун	GB	Churchdown
+20211392	Чаналь	MX	Chanal
+272565	Чамьюва	TR	Çamyuva
+6392311	Чоргултеппа	TJ	Kuktosh
+2334880	Чикерелл	GB	Chickerell
+2457807	Черёмушки	RU	Cheryomushki	Хакасия
+744517	Чалфорд	GB	Chalford
+2391379	Чемеровцы	UA	Chemerivtsi
+628212	Чёрный мост	CZ	Černý Most
+3360588	Черчен	CN	Qiemo Town
+1945471	Чикхли	IN	Chikhli
+10929443	Чэнгуань	CN	Chengguan	Ганьсу
+707761	Чжутянь	TW	Jhutian Township
+4541631	Чеменли	AZ	Çəmənli
+4506838	Чайлы	AZ	Çaylı, Qazakh
+3416910	Чипурупалли	IN	Cheepurupalli
+4514827	Чесма	RU	Chesma
+3071379	Ченто	MK	Čento
+6394302	Чортеппа	TJ	Chorteppa
+2476358	Чарлтон-Кингс	GB	Charlton Kings
+4025593	Чернь	RU	Chern
+6394311	Чорбог	TJ	Chorbogh
+27772384	Чикомусело	MX	Chicomuselo
+51016	Червонак	PL	Czerwonak
+19721756	Чусовское городское поселение	RU	Chusovskoye Urban Settlement
+1615894	Чидл	GB	Cheadle	Англия
+4514209	Чернухино	UA	Chornushyne
+5088507	Чубиде	IR	Chavibdeh
+11271869	Чумунджин	KR	Jumunjin
+8344891	Чаркас	MX	Charcas
+10929492	Чэнгуань	CN	Chengguan	Цинхай
+1623878	Чистые Боры	RU	Chistye Bory
+2420303	Четруд	IR	Chatrud
+3665760	Чалештар	IR	Chaleshtar
+5116580	Черч-Крукхэм	GB	Church Crookham
+996085	Чиенги	ZM	Chienge
+712977	Чэчэн	TW	Checheng Township
+325376	Чедлтон	GB	Cheddleton
+4515802	Чик	RU	Chik
+4517607	Чудей	UA	Chudei
+13134307	Чисть	BY	Chysts
+4516058	Чингирлау	KZ	Shyngyrlau
+5069048	Чалонг	TH	Chalong
+2457921	Черусти	RU	Cherusti
+1712242	Чарагуа	BO	Charagua
+1074618	Чиппинг-Нортон	AU	Chipping Norton
+4506545	Чаадаевка	RU	Chaadayevka
+3740264	Черемшан	RU	Cheremshan
+4516209	Чиркей	RU	Chirkey
+2136719	Чеслин-Хэй	GB	Cheslyn Hay
+3942764	Чарклык	CN	Ruoqiang Town
+5104873	Чоппингтон	GB	Choppington
+3541520	Чаек	KG	Chaek
+2525611	Чайнхэм	GB	Chineham
+3666115	Чандпур	IN	Chandpur	Западная Бенгалия
+49279269	Чаханьусу	CN	Qagan Us
+84763814	Чаковице	CZ	Čakovice
+10929357	Чэнгуань	CN	Chengguan	Ганьсу
+4295663	Чермен	RU	Chermen
+14080517	Чжаою	CN	Zhaoyu Town
+10929449	Чэнгуань	CN	Chengguan	Ганьсу
+13650024	Чегем Второй	RU	Chegem Vtoroy
+10919808	Чуйматань	CN	Chuimatan Town
+5118335	Чурулия	IN	Churulia
+14286145	Чжедао	CN	Zhedao Town
+5096576	Чикурео	CL	Chicureo
+137503076	Чичигальпа	NI	Chichigalpa
+19836149	Чишминский поссовет	RU	Chishminsky possoviet
+52104122	Чахи-Аб	AF	Chah Ab
+4516373	Чистенькое		Chistenke
+3666269	Чапелтаун	GB	Chapeltown
+672969	Чобручи	MD	Chobruchi
+6162154	Чонтальпа	MX	Estación Chontalpa
+4511998	Червлённая	RU	Chervlyonnaya
+4517176	Чонтаул	RU	Chontaul
+4514018	Чернолесское	RU	Chernolesskoye
+4025590	Черкизово	RU	Cherkizovo
+5766039	Чичимила	MX	Chichimila
+13211221	Челно-Вершины	RU	Chelno-Vershiny
+4516171	Чири-Юрт	RU	Chiri-Yurt
+5115287	Чубиндер	IR	Chubin Dar
+4515305	Чечен-Аул	RU	Chechen-Aul
+4506939	Чална	RU	Chalna
+2440414	Чимице	CZ	Čimice
+4508365	Челбасская	RU	Chelbasskaya
+428572	Чореску	MD	Ciorescu
+8311385	Ческе-Будеёвице 7	CZ	České Budějovice 7
+1005309	Чакрас-де-Пайсанду	UY	Chacras de Paysandú
+4507226	Чапаевское	RU	Chapayevskoye
+20084659	Чурапчинский наслег	RU	Churapchinsky nasleg
+8077826	Чаача	TM	Çäçe
+14049329	Чэньвэнь	CN	Triwang
+5103459	Чобанкара	SU	Chobankara
+4518710	Чёрное	RU	Chernoe
+4508826	Чемодановка	RU	Chemodanovka
+60615173	Чауберия	IN	Chauberia
+61989362	Чандпур	IN	Chandpur	Западная Бенгалия
+4507744	Часцы	RU	Chastsy
+19901084	Чиколинское сельское поселение	RU	Chikolinsky rural settlement
+19788393	Чесменское сельское поселение	RU	Chesmenskoye rural settlement
+4507229	Чапаевское сельское поселение	RU	Chapayevskoye rural settlement

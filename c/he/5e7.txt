@@ -1,0 +1,1513 @@
+406	איסטנבול	TR	Istanbul		קושטא
+1899	קייב	UA	Kyiv
+85	קהיר	EG	Cairo
+4361	קוריטיבה	BR	Curitiba
+4361	קוריטיבה	BR	Curitiba		קוריציבה
+34600	קיוטו	JP	Kyoto
+1748	קופנהגן	DK	Copenhagen
+1748	קופנהגן	DK	Copenhagen		קופנהאגן
+5838	קאבול	AF	Kabul
+5465	קייפטאון	ZA	Cape Town	הכף המערבי
+5465	קייפטאון	ZA	Cape Town	הכף המערבי	קייפ טאון
+1865	קואלה לומפור	MY	Kuala Lumpur
+3646	קרסנודאר	RU	Krasnodar
+3838	קינשאסה	CD	Kinshasa
+8660	קראצ'י	PK	Karachi
+8660	קראצ'י	PK	Karachi		קאראצי
+8660	קראצ'י	PK	Karachi		קרצי
+1533	קראקס	VE	Caracas
+1880	קונספסיון	CL	Concepción
+1348	קולקטה	IN	Kolkata
+3114	קנברה	AU	Canberra
+3114	קנברה	AU	Canberra		קנברה אוסטרליה
+3114	קנברה	AU	Canberra		קנברה טריטוריית הבירה האוסטרלית
+2316	קורוב	PL	Kurów
+3037	קטמנדו	NP	Kathmandu
+21197	קישינב	MD	Chișinău
+21197	קישינב	MD	Chișinău		קישינייב
+21197	קישינב	MD	Chișinău		קישיניב
+21197	קישינב	MD	Chișinău		קישיניוב
+21197	קישינב	MD	Chișinău		קישינאו
+21197	קישינב	MD	Chișinău		קישינוב
+365	קלן	DE	Cologne
+365	קלן	DE	Cologne		קולון
+365	קלן	DE	Cologne		קולוניא
+365	קלן	DE	Cologne		קוילן
+3894	קמפלה	UG	Kampala
+31487	קרקוב	PL	Kraków
+31487	קרקוב	PL	Kraków		קראקא
+31487	קרקוב	PL	Kraków		קרקאו
+31487	קרקוב	PL	Kraków		קרקא
+31487	קרקוב	PL	Kraków		קראקוב
+31487	קרקוב	PL	Kraków		קראקאו
+2900	קיטו	EC	Quito
+3859	קיגאלי	RW	Kigali
+3733	קונאקרי	GN	Conakry
+900	קאזאן	RU	Kazan
+16567	קולומבוס	US	Columbus	אוהיו
+1959	קונסקובולה	PL	Końskowola
+7903	קזבלנקה	MA	Casablanca
+34692	קינגסטון	JM	Kingston
+10690	קארדיף	GB	Cardiff
+1829	קלינינגרד	RU	Kaliningrad
+1829	קלינינגרד	RU	Kaliningrad		קניגסברג
+588	קטוביץ	PL	Katowice
+35381	קולומבו	LK	Colombo
+36312	קלגרי	CA	Calgary
+2145	קוויבק סיטי	CA	Quebec City
+4115712	קובנה	LT	Kaunas
+4115712	קובנה	LT	Kaunas		קאונס
+48320	קובה	JP	Kobe
+350	קיימברידג'	GB	Cambridge
+350	קיימברידג'	GB	Cambridge		קמברידג
+1707	קיל	DE	Kiel
+37320	קליבלנד	US	Cleveland
+37320	קליבלנד	US	Cleveland		קליוולנד
+1903	קטניה	IT	Catania
+1040	קרלסרוהה	DE	Karlsruhe
+1040	קרלסרוהה	DE	Karlsruhe		קארלסרואה
+1040	קרלסרוהה	DE	Karlsruhe		קארלסרוהה
+1040	קרלסרוהה	DE	Karlsruhe		קרלסרוא
+79990	כרייסטצ'רץ'	NZ	Christchurch		קריסטצרץ
+79990	כרייסטצ'רץ'	NZ	Christchurch		קרייסטצרץ
+182852	קונמינג	CN	Kunming
+919	קרסנויארסק	RU	Krasnoyarsk
+41819	קנזס סיטי	US	Kansas City
+79857	קוניה	TR	Konya
+66568	קאנפור	IN	Kanpur
+48338	קייסרי	TR	Kayseri
+38453	קולומביה	US	Columbia	קרוליינה הדרומית
+776965	קלייפדה	LT	Klaipėda
+657461	קרטחנה	CO	Cartagena
+39984	קאן	FR	Cannes
+100188	קלוז'-נאפוקה	RO	Cluj-Napoca
+100188	קלוז'-נאפוקה	RO	Cluj-Napoca		קולוזוואר
+100188	קלוז'-נאפוקה	RO	Cluj-Napoca		קלוז נפוקה
+100188	קלוז'-נאפוקה	RO	Cluj-Napoca		קלויזנבורג
+100188	קלוז'-נאפוקה	RO	Cluj-Napoca		קלויזענבורג
+162279	קואופיו	FI	Kuopio
+162279	קואופיו	FI	Kuopio		קופיו
+2795	קמניץ	DE	Chemnitz
+42168	קלרמון-פראן	FR	Clermont-Ferrand
+43595	קוטונו	BJ	Cotonou
+5582862	קוסקו	PE	Cusco
+40881	קרסון סיטי	US	Carson City
+40881	קרסון סיטי	US	Carson City		קארסון סיטי
+44210	קורדובה	AR	Córdoba
+28249	קונקורד	US	Concord	ניו המפשייר
+1800	קוצ'י	IN	Kochi
+164234	קווסאקי	JP	Kawasaki
+49258	קולורדו ספרינגס	US	Colorado Springs
+170573	קום	IR	Qom
+41699	קסטריז	LC	Castries
+41699	קסטריז	LC	Castries		קסטריס
+2865	קאסל	DE	Kassel
+45604	קנדהאר	AF	Kandahar
+45604	קנדהאר	AF	Kandahar		קנדהר
+45604	קנדהאר	AF	Kandahar		קנדאהר
+44401	קאיין	FR	Cayenne
+44401	קאיין	FR	Cayenne		קיין
+1308	קומו	IT	Como
+36647	קורק	IE	Cork
+1475	קזון סיטי	PH	Quezon City
+41185	קן	FR	Caen
+8969	קנקון	MX	Cancún
+6454	קאלה	FR	Calais
+182059	קומאסי	GH	Kumasi
+41753	קלגנפורט	AT	Klagenfurt am Wörthersee
+41753	קלגנפורט	AT	Klagenfurt am Wörthersee		קלאגנפורט
+3159	קורסק	RU	Kursk
+3104	קובלנץ	DE	Koblenz
+41283	קוואנגג'ו	KR	Gwangju
+79808	קונסטנצה	RO	Constanța
+484706	קראגנדי	KZ	Karaganda
+484706	קראגנדי	KZ	Karaganda		קרגנדי
+484706	קראגנדי	KZ	Karaganda		קרגנדה
+25409	קושיצה	SK	Košice
+25409	קושיצה	SK	Košice		קאשוי
+6225	קובנטרי	GB	Coventry
+6231	קרמונה	IT	Cremona
+41474	קינגסטאון	VC	Kingstown
+172415	כותאיסי	GE	Kutaisi		קוטאיסי
+172415	כותאיסי	GE	Kutaisi		קוטייסי
+172415	כותאיסי	GE	Kutaisi		קוטאטיסי
+2837	קלוגה	RU	Kaluga
+182984	קנו	NG	Kano
+182984	קנו	NG	Kano		קנו עיר
+157137	קריבי ריה	UA	Kryvyi Rih
+157137	קריבי ריה	UA	Kryvyi Rih		קריבוי רוג
+6066	קמרובו	RU	Kemerovo
+116341	קורצ'ה	AL	Korçë
+3883	קטנצארו	IT	Catanzaro
+170521	קאשגאר	CN	Kashgar
+5384	קירוב	RU	Kirov	מחוז קירוב
+2805	קרפלד	DE	Krefeld
+2805	קרפלד	DE	Krefeld		קרייפלד
+9885	קוימבטור	IN	Coimbatore
+188806	קיטאקיושו	JP	Kitakyūshū
+188806	קיטאקיושו	JP	Kitakyūshū		קיטקיושו
+216075	קאן טהו	VN	Cần Thơ
+160544	הרקליון	GR	Heraklion		קנדיה
+160544	הרקליון	GR	Heraklion		קנדיאה
+83965	קוג'אלי	TR	Kocaeli Province
+83965	קוג'אלי	TR	Kocaeli Province		קוגלי
+49111	קיימברידג'	US	Cambridge	מסצ'וסטס
+2592	קוסטרומה	RU	Kostroma
+173121	קרטרו	MX	Querétaro
+199889	קוממוטו	JP	Kumamoto
+199889	קוממוטו	JP	Kumamoto		קומאמוטו
+3214	קוטבוס	DE	Cottbus
+49242	קורפוס כריסטי	US	Corpus Christi
+15674	קגושימה	JP	Kagoshima
+158292	קרופיבניצקי	UA	Kropyvnytskyi
+158292	קרופיבניצקי	UA	Kropyvnytskyi		קירובוגראד
+187346	קונסטנטין	DZ	Constantine
+191130	קנאזווה	JP	Kanazawa
+28729	קוזי'קוד	IN	Kozhikode
+28729	קוזי'קוד	IN	Kozhikode		קליקוט
+28729	קוזי'קוד	IN	Kozhikode		קוזיקודה
+168929	קמפו גראנדה	BR	Campo Grande
+168929	קמפו גראנדה	BR	Campo Grande		קאמפו גרנדה
+170762	קויאבה	BR	Cuiabá
+168057	קראיובה	RO	Craiova
+168057	קראיובה	RO	Craiova		קריובה
+134703	קהרמאנמרש	TR	Kahramanmaraş
+134703	קהרמאנמרש	TR	Kahramanmaraş		קרמאנמרש
+171617	קמפינאס	BR	Campinas
+171617	קמפינאס	BR	Campinas		קמפינס
+35135	קטלאו	BR	Catalão
+29303	קנטרברי	GB	Canterbury
+128147	האל	GB	Kingston upon Hull		קינגסטון שעל הנהר האל
+128147	האל	GB	Kingston upon Hull		קינגסטון אפון האל
+6049	קיזיל	RU	Kyzyl
+3834	קונסטנץ	DE	Constance
+171357	קצ'קמט	HU	Kecskemét
+384544	קרלובי וארי	CZ	Karlovy Vary
+384544	קרלובי וארי	CZ	Karlovy Vary		קרלסבאד
+5968	קונאו	IT	Cuneo
+183124	קוצ'במבה	BO	Cochabamba
+157065	קרץ'		Kerch
+13372	קרארה	IT	Carrara
+102317	קיילצה	PL	Kielce
+102317	קיילצה	PL	Kielce		קילץ
+102317	קיילצה	PL	Kielce		קעלץ
+102317	קיילצה	PL	Kielce		קלצה
+102317	קיילצה	PL	Kielce		קילצה
+102317	קיילצה	PL	Kielce		קיאלצה
+102317	קיילצה	PL	Kielce		קלץ
+208471	קאיפנג	CN	Kaifeng
+188894	קוטאהיא	TR	Kütahya
+137271	קוטה קינבאלו	MY	Kota Kinabalu
+127063	קארס	TR	Kars
+6681	קרוטונה	IT	Crotone
+167394	קרגוייבץ	RS	Kragujevac
+220445	קוצ'ינג	MY	Kuching
+203197	קאנדי	LK	Kandy
+1906	קזרטה	IT	Caserta
+3758	קייזרסלאוטרן	DE	Kaiserslautern
+25457	קרלסטד	SE	Karlstad
+103011	קורינתוס	GR	Corinth
+13379	קורגן	RU	Kurgan
+216847	קוקוטה	CO	Cúcuta
+133026	קולומנה	RU	Kolomna
+125905	קימברלי	ZA	Kimberley
+108155	קונדוז	AF	Kunduz
+15092	קאסטיון דה לה פלאנה	ES	Castellón de la Plana
+105037	קייאו	PE	Callao
+37672	קמפורה סן ג'ובאני	IT	Campora San Giovanni
+239143	קאולון	CN	Kowloon
+154801	קומסומולסק על אמור	RU	Komsomolsk-on-Amur
+146723	קיסנגני	CD	Kisangani
+54886	קואנקה	EC	Cuenca
+211760	קוליאקאן	MX	Culiacán
+156724	קרמנצ'וג	UA	Kremenchuk
+156724	קרמנצ'וג	UA	Kremenchuk		קרמנצוק
+156724	קרמנצ'וג	UA	Kremenchuk		קרעמענטשוג
+181578	קזווין	IR	Qazvin
+14155	קופאנג	ID	Kupang
+26345	קאלמאר	SE	Kalmar
+330531	קוטה	IN	Kota
+204245	קוארנבקה	MX	Cuernavaca
+189133	קיירנס	AU	Cairns
+189133	קיירנס	AU	Cairns		קיירנס קווינסלנד
+189133	קיירנס	AU	Cairns		קיירנס אוסטרליה
+192541	קטסיפון	IQ	Ctesiphon
+12995	קורטרייק	BE	Kortrijk
+115329	קמגואיי	CU	Camagüey
+25789	קרלסקרונה	SE	Karlskrona
+25789	קרלסקרונה	SE	Karlskrona		קארלסקרונה
+192155	קוטקה	FI	Kotka
+239870	קולומבוס	US	Columbus	ג'ורג'יה
+152406	קריית גת		Kiryat Gat
+46135	קרטיי	FR	Créteil
+489890	קוקנד	UZ	Qoʻqon
+189471	קופרטינו	US	Cupertino
+243325	קהולנה	BD	Khulna
+163852	קואופווגיר	IS	Kópavogur
+163852	קואופווגיר	IS	Kópavogur		קופווגור
+720937	קאאם-שהר	IR	Qaem Shahr
+262579	קאראמאן	TR	Karaman
+459360	קבינדה	AO	Cabinda
+205327	קאנאגה	CD	Kananga
+200267	קמקורה	JP	Kamakura
+327413	קריית שמונה		Kiryat Shmona
+3994	קמפטן	DE	Kempten
+184163	קולצ'סטר	GB	Colchester
+319242	קיסריה		Caesarea Maritima	מחוז חיפה
+491123	קיזילאורדה	KZ	Kyzylorda
+207324	קוטאק	IN	Cuttack
+234056	קוהימה	IN	Kohima
+210197	קוקס	AL	Kukës
+33613	קראמטורסק	UA	Kramatorsk
+155569	קרסנוגורסק	RU	Krasnogorsk
+1015	קופר	SI	Koper
+202973	קינגסטון	CA	Kingston
+651131	קוטה בהארו	MY	Kota Bharu
+153676	קיסלובודסק	RU	Kislovodsk
+62868	קושאלין	PL	Koszalin
+1478	קלואוקן	PH	Caloocan
+41158	קורטינה	IT	Cortina d'Ampezzo
+200251	קוצ'י	JP	Kōchi-shi
+152602	קריית אתא		Kiryat Ata
+193965	קמניץ-פודולסקי	UA	Kamianets-Podilskyi
+488990	קוסטנאי	KZ	Kostanay
+214485	קיסומו	KE	Kisumu
+80004	קורונל פבריסיאנו	BR	Coronel Fabriciano
+6737	קסטלמארה די סטביה	IT	Castellammare di Stabia
+44211	קוריינטס	AR	Corrientes
+152501	קריית אונו		Kiryat Ono
+184998	קאפושוואר	HU	Kaposvár
+192896	קרלייל	GB	Carlisle
+40623	קוודלינבורג	DE	Quedlinburg
+194452	קארקול	KG	Karakol
+3810	קויאיקה	CL	Coyhaique
+200166	קיצ'נר	CA	Kitchener
+14821	קובורג	DE	Coburg
+174002	קולומב	FR	Colombes
+208318	קדונה	NG	Kaduna
+328941	קלארקסוויל	US	Clarksville	טנסי
+462161	קנושה	US	Kenosha
+152567	קריית מוצקין		Kiryat Motzkin
+485186	קי וסט	US	Key West
+485186	קי וסט	US	Key West		קי ווסט
+4197	קוקסהאפן	DE	Cuxhaven
+3617	קרלובץ	HR	Karlovac
+155915	קסטמונו	TR	Kastamonu
+155993	קלאדנו	CZ	Kladno
+52842	קאליש	PL	Kalisz
+206881	קיליס	TR	Kilis
+623159	קלקיליה		Qalqilya
+152374	קריית ביאליק		Kiryat Bialik
+110017	קשיאס דו סול	BR	Caxias do Sul	ריו גראנדה דו סול
+1021	קראן	SI	Kranj
+156719	קמיאנסקה	UA	Kamyanske
+201932	קופו	JP	Kofu
+188179	קורסארה	EE	Kuressaare
+334577	קצאלטננגו	GT	Quetzaltenango
+36576	קיינג יאנג	VN	Kiên Giang
+42061	קויאנג	KR	Goyang
+27119	קולדינג	DK	Kolding
+817578	קואנטן	MY	Kuantan
+491099	קרלסבד	US	Carlsbad	קליפורניה
+210470	קתריני	GR	Katerini
+206891	קרקקלה	TR	Kırıkkale
+494707	קורונה	US	Corona
+932886	קדיקוי	TR	Kadıköy
+83232	קירונה	SE	Kiruna
+170693	קפלאוויק	IS	Keflavík
+644008	קרשי	UZ	Qarshi
+501543	קריית מלאכי		Kiryat Malachi
+33396	קואנג נינג	VN	Quảng Ninh
+155309	קורוליוב	RU	Korolyov
+152387	קריית ים		Kiryat Yam
+206903	קרקלארלי	TR	Kırklareli
+145507	קספיסק	RU	Kaspiysk
+204382	קובולה	FI	Kouvola
+59670	קולומביה	US	Columbia	מיזורי
+61320	קולימה	MX	Colima
+856003	קלנג	MY	Klang
+244146	קלירווטר	US	Clearwater
+239580	קיטווה	ZM	Kitwe
+487522	קלוסטרנויבורג	AT	Klosterneuburg
+462789	קייפ קורל	US	Cape Coral
+319743	קאשיווה	JP	Kashiwa
+320934	קורומה	JP	Kurume
+487119	קומפטון	US	Compton
+15270	קינגיספ	RU	Kingisepp
+467487	קורשיקי	JP	Kurashiki
+54452	קומאנובו	MK	Kumanovo
+223177	קספר	US	Casper
+205119	קחאמרקה	PE	Cajamarca
+232226	קלונה	CA	Kelowna
+31583	קפאן	AM	Kapan
+490643	קוקשטאו		Kokshetau
+387136	קווגוצ'י	JP	Kawaguchi
+155975	קוטנה הורה	CZ	Kutná Hora
+211952	קושדסי	TR	Kuşadası
+206317	קראלייבו	RS	Kraljevo
+42097	קיונגג'ו	KR	Gyeongju
+12825018	קולון	PA	Colón City
+3635276	קורנול	IN	Kurnool
+212332	קנצ'יפוראם	IN	Kanchipuram
+168152	קלנסווה		Qalansawe
+207891	קוקולה	FI	Kokkola
+223439	קורה	JP	Kure
+102445	קוברוב	RU	Kovrov
+490441	קונקורד	US	Concord	קליפורניה
+144170	קמישין	RU	Kamyshin
+1645	קגאיאן דה אורו	PH	Cagayan de Oro
+167155	קאלאמזו	US	Kalamazoo
+1134454	קורו	VE	Coro
+145810	קיזליאר	RU	Kizlyar
+201442	קרושבץ	RS	Kruševac
+212757	קמישלי	SY	Qamishli
+658240	קאראמאי	CN	Karamay
+497952	קושיגאיה	JP	Koshigaya
+49143	קווינסי	US	Quincy
+110011	קולברג	PL	Kołobrzeg
+162083	קונוטופ	UA	Konotop
+105444	קאמנסק אוראלסק	RU	Kamensk-Uralsky
+193180	קאיאני	FI	Kajaani
+178948	קהג'וראהו	IN	Khajuraho
+155455	קוטלאס	RU	Kotlas
+14805	קאופבורן	DE	Kaufbeuren
+949746	קוקס באזר	BD	Cox's Bazar
+271917	קושירו	JP	Kushiro
+56064	קולוניה דל סקרמנטו	UY	Colonia del Sacramento
+486341	קופשטיין	AT	Kufstein
+44162	קטמרקה	AR	San Fernando del Valle de Catamarca
+167895	קלמטה	GR	Kalamata
+26937	קריסטיאנסאד	SE	Kristianstad
+844091	קלבר	NG	Calabar
+244509	קיגומה	TZ	Kigoma
+52193	קולומיאה	UA	Kolomyia
+494690	קרסון	US	Carson
+193016	קאמפינה-גראנדי	BR	Campina Grande
+846502	קואלה טרנגנו	MY	Kuala Terengganu
+499196	קוסטה מסה	US	Costa Mesa
+191793	קרבינה	CZ	Karviná
+336661	קינא	EG	Qena
+194325	קאנואס	BR	Canoas
+499681	קור ד'אלן	US	Coeur d'Alene
+221921	קומודורו ריבדביה	AR	Comodoro Rivadavia
+145457	קאסימוב	RU	Kasimov
+155974	קונגור	RU	Kungur
+138367	קמדן	US	Camden	ניו ג'רזי
+180176	קוזאני	GR	Kozani
+131266	קרמס	AT	Krems
+206760	קירניה	CY	Kyrenia
+15379	קנדרי	ID	Kendari
+187352	קוואלה	GR	Kavala
+319476	קומאנה	VE	Cumaná
+689868	קמפוס דוס גויטקזס	BR	Campos dos Goytacazes
+208403	קומוטיני	GR	Komotini
+491239	קנטון	US	Canton	אוהיו
+128228	קילין	US	Killeen
+208764	קטוויק	NL	Katwijk
+3871	קוקימבו	CL	Coquimbo
+153698	קלין	RU	Klin
+271404	קולווזי	CD	Kolwezi
+205832	קורפו	GR	Corfu
+221283	קייפ קוסט	GH	Cape Coast
+505557	קורל ספרינגס	US	Coral Springs
+128261	קרולטון	US	Carrollton
+852665	קרי	US	Cary
+216902	קבווה	ZM	Kabwe
+156704	קובל	UA	Kovel
+622830	קרוארו	BR	Caruaru
+493378	קולבר סיטי	US	Culver City
+30651	קדפה	IN	Kadapa
+132043	קולוב	TJ	Kulob
+42082	קימהה	KR	Gimhae
+695511	קולג' סטיישן	US	College Station
+506398	קלרמונט	US	Claremont
+48472	קנאורגנץ'	TM	Köneürgenç
+844008	קנט	US	Kent	וושינגטון
+52845	קונין	PL	Konin
+164197	קוסלדה	ES	Coslada
+146453	קאלוש	UA	Kalush
+34205	קוקבורן טאון	GB	Cockburn Town
+487921	קלוו	DE	Calw
+242874	קוגני	JP	Koganei
+844908	קראולי	GB	Crawley
+155148	קופייסק	RU	Kopeysk
+153380	קינשמה	RU	Kineshma
+735138	קדאייני	LT	Kėdainiai
+6842	קלווה	DE	Kleve
+109092	קילקני	IE	Kilkenny
+192926	קאזאנלק	BG	Kazanlak
+34993	קורמאיור	IT	Courmayeur
+5640	קופריבניצה	HR	Koprivnica
+534409	קרן	ER	Keren
+79733	קינגמן	US	Kingman
+695565	קאונסיל בלאפס	US	Council Bluffs
+303794	קלוביס	US	Clovis
+270787	קיסמאיו	SO	Kismayo
+158904	קורוסטן	UA	Korosten
+144345	קאנסק	RU	Kansk
+203619	קמי	FI	Kemi
+41106	קומאגאיה	JP	Kumagaya
+844033	קנוויק	US	Kennewick
+216835	קאפ-האיסיין	HT	Cap-Haïtien
+473209	קאמלופס	CA	Kamloops
+43981	קטצ'יקן	US	Ketchikan
+16048	קריילסהיים	DE	Crailsheim
+3685	קלמה	CL	Calama
+576368	קוניטרה		Quneitra
+162890	קסנטן	DE	Xanten
+12191144	קהיר החדשה	EG	New Cairo
+270225	קינדו	CD	Kindu
+1796771	קטן	DE	Köthen
+158239	קרמזיר	CZ	Kroměříž
+889555	קופיאנסק	UA	Kupiansk
+171080	קוטור	ME	Kotor
+216853	קמיור	IT	Camaiore
+210796	קומארנו	SK	Komárno
+155281	קולדיגה	LV	Kuldīga
+49197	קרנסטון	US	Cranston
+740456	קישיוואדה	JP	Kishiwada
+318306	קווילימאנה	MZ	Quelimane
+1899332	קבטיה		Qabatiya
+261887	קיקביט	CD	Kikwit
+241122	קומראט	MD	Comrat
+496319	קאשיהארה	JP	Kashihara
+629088	קלבסס	US	Calabasas
+985627	קורוגו	CI	Korhogo
+623049	קפנברג	AT	Kapfenberg
+496472	קוואנה	JP	Kuwana
+194164	קרויה	AL	Krujë
+838782	קובינה	US	Covina
+846040	קמרילו	US	Camarillo
+1006296	קומילה	BD	Cumilla
+53870	קוריליאנו קלאברו	IT	Corigliano Calabro
+189305	קיוסטנדיל	BG	Kyustendil
+15979	קל	DE	Kehl
+79853	קונוויי	US	Conway
+826068	קרוסנו	PL	Krosno
+937487	קאצינה	NG	Katsina
+3898	קאסטרופ-ראוקסל	DE	Castrop-Rauxel
+941870	קולומבוס, אינדיאנה	US	Columbus
+816420	קיבדו	CO	Quibdó
+612773	קרסני לוץ'	UA	Khrustalnyi
+643215	קוקוויטלם	CA	Coquitlam
+155947	קוזנצק	RU	Kuznetsk
+735025	קאבו פריו	BR	Cabo Frio
+222267	קניאקומארי	IN	Kanniyakumari
+828782	קילמס	AR	Quilmes
+7938	קירישי	RU	Kirishi
+825673	קוסינארא	IN	Kushinagar
+691685	קרקודי	GB	Kirkcaldy
+207999	קוסאמו	FI	Kuusamo
+331584	קרלנדייק	NL	Kralendijk
+1020776	קאבו סן לוקאס	MX	Cabo San Lucas
+46702	קבאייה	AL	Kavajë
+679169	קומאיאגואה	HN	Comayagua
+738275	קרצו	JP	Karatsu
+748474	קורווליס	US	Corvallis
+210296	קסנתי	GR	Xanthi
+427559	קורל גייבלס	US	Coral Gables
+734860	קאפל אן דן אייסל	NL	Capelle aan den IJssel
+605483	קנדז'ז'ין-קוז'לה	PL	Kędzierzyn-Koźle
+3959	קרפן	DE	Kerpen
+1020646	קאנקיה	TR	Çankaya
+3744	קסטרו	CL	Castro
+753034	קלקסיקו	US	Calexico
+165243	קונסטנטינובקה	UA	Kostiantynivka
+502023	קואצקואלקוס	MX	Coatzacoalcos
+614890	קנוג'	IN	Kannauj
+157598	קולמבך	DE	Kulmbach
+874317	קאנקאן	GN	Kankan
+264665	קיצביל	AT	Kitzbühel
+192875	קרדז'אלי	BG	Kardzhali
+213555	קורטי	FR	Corte
+747599	קובינגטון	US	Covington	קנטקי
+936768	קירקלנד	US	Kirkland
+669305	קוטיה	BR	Cotia
+847677	קאולק	SN	Kaolack
+10014	קמפן	NL	Kampen
+852577	קרלסבד	US	Carlsbad	ניו מקסיקו
+1136204	קמאסארי	BR	Camaçari
+1736959	קצרין		Katzrin
+153715	קלינצי	RU	Klintsy
+876526	קון קאן	TH	Khon Kaen
+202565	קוטנס	FR	Coutances
+1030184	קונקורד	US	Concord	קרוליינה הצפונית
+7028	קאמן	DE	Kamen
+63905	קרויצלינגן	CH	Kreuzlingen
+926426	קוזאן	TR	Kozan
+1743479	קריית טבעון		Kiryat Tiv'on
+583894	קיסימי	US	Kissimmee
+156337	קייחטה	RU	Kyakhta
+214344	קוצ'אני	MK	Kočani
+849116	קרמניץ	UA	Kremenets
+846044	קירני	US	Kearney	נברסקה
+16013	קניגס ווסטרהאוזן	DE	Königs Wusterhausen
+985648	קולומבוס	US	Columbus	מיסיסיפי
+470369	קולין	CZ	Kolín
+868660	קינגסטון	US	Kingston	ניו יורק
+79889	קאסה גרנדה	US	Casa Grande
+42074	קונסאן	KR	Gunsan
+605160	קאמזה	AL	Kamëz
+716127	קאצ'ון	KP	Kaechon
+154630	קוגלים	RU	Kogalym
+849592	קולדוול	US	Caldwell
+634698	קנמה	SL	Kenema
+124377	קנרי וורף	GB	Canary Wharf
+94800	קלנדיה		Kalandia
+79985	קודיאק	US	Kodiak
+866294	קייפ ג'ררדו	US	Cape Girardeau
+144264	קנדלאקשה	RU	Kandalaksha
+575750	קווינסי, אילינוי	US	Quincy
+153565	קירובו-צ'פצק	RU	Kirovo-Chepetsk
+12988	קנוקה-הייסט	BE	Knokke-Heist
+846606	קולטון	US	Colton
+155331	קורסקוב	RU	Korsakov
+81722	קמנץ	DE	Kamenz
+145799	קיזיליורט	RU	Kizilyurt
+309355	קיקינדה	RS	Kikinda
+247003	קריית ארבע		Kiryat Arba
+1028279	קיימברידג'	CA	Cambridge
+158053	קרסנודון	UA	Sorokyne
+146509	קששוביצה	PL	Krzeszowice
+16059	קלופנבורג	DE	Cloppenburg
+144234	קנאש	RU	Kanash
+14866	קירכהיים מתחת טק	DE	Kirchheim unter Teck
+30963	קינגסטון	AU	Kingston
+11443	קדירי	ID	Kediri
+55595	קאבנטואן	PH	Cabanatuan
+588477	קרגפור	IN	Kharagpur
+989492	קורדובה	MX	Córdoba
+501090	קסטרו אורדיאלס	ES	Castro Urdiales
+578351	קנקאקי	US	Kankakee
+13030	קוריקו	CL	Curicó
+21184	קו	DK	Køge
+146435	קימרי	RU	Kimry
+216900	קרווה	FI	Kerava
+855724	קמפונג צ'אם	KH	Kampong Cham
+208514	קנין	HR	Knin
+531958	קויהוגה פולס	US	Cuyahoga Falls
+206954	קסטוריה	GR	Kastoria
+221189	קרפינה	HR	Krapina
+478518	קליתאה	GR	Kallithea
+319397	קנטשין	PL	Kętrzyn
+600893	קסאמה	ZM	Kasama
+202160	קוטנו	PL	Kutno
+523240	קונקורד	US	Concord	מסצ'וסטס
+79484	קולמן	US	Cullman
+990145	קלארקסדייל	US	Clarksdale
+254428	קליפטון	US	Clifton
+646898	קומצו	JP	Komatsu
+989949	קנט	US	Kent	אוהיו
+333661	קהוקיה	US	Cahokia
+925340	קניב	UA	Kaniv
+208329	קירקוול	GB	Kirkwall
+144969	קאראבולאק	RU	Karabulak
+727181	קולאר	IN	Kolar
+735563	קארינה	FI	Kaarina
+69364	קרוז'	CH	Carouge
+189361	קלאקסוויק		Klaksvík
+569634	קרונברג אים טאונוס	DE	Kronberg im Taunus
+503469	קאחול	MD	Cahul
+209698	קולהפור	IN	Kolhapur
+866307	קטרינג	US	Kettering
+817954	קובטאו	BR	Cubatão
+155108	קונדופוגה	RU	Kondopoga
+12444	קניגסווינטר	DE	Königswinter
+214212	קרדיצה	GR	Kardítsa
+327977	קז'מארוק	SK	Kežmarok
+647982	קובה	AZ	Guba
+155632	קרסנוקמסק	RU	Krasnokamsk
+153609	קירובסק	RU	Kirovsk	מחוז מורמנסק
+858352	קירישימה	JP	Kirishima
+248922	קליבלנד הייטס	US	Cleveland Heights
+648810	קרו	GB	Crewe
+155615	קרסנוזנאמנסק	RU	Krasnoznamensk
+269447	קיצינגן	DE	Kitzingen
+2670398	קדימה-צורן		Tzoran-Kadima
+766974	קודס	IR	Qods
+329503	קלגורלי	AU	Kalgoorlie
+284604	קלודזקו	PL	Kłodzko
+986415	קאולון סיטי	CN	Kowloon City District
+2350295	קרמינה	UA	Kreminna
+939602	קורסיקנה	US	Corsicana
+2640159	קריית עקרון		Kiryat Ekron
+933380	קולטינה	BR	Colatina
+613602	קווינסטאון	NZ	Queenstown
+527268	קגואס	US	Caguas
+853175	קליספל	US	Kalispell
+526335	קסטהיי	HU	Keszthely
+494305	קלהיים	DE	Kelheim
+72380	קורצ'אטוב	RU	Kurchatov
+42062	קונגג'ו	KR	Gongju
+326582	קווידז'ין	PL	Kwidzyn
+767364	קיני, ניו המפשיר	US	Keene
+604283	קופס הארבור	AU	Coffs Harbour
+955992	קוברין	BY	Kobryn
+1315249	קנטאו	KZ	Kentau
+754868	קמברלנד	US	Cumberland
+820496	קונאן	JP	Kōnan-shi
+157341	קינגס לין	GB	King's Lynn
+491603	קיטה	FI	Kitee
+860729	קארה	TG	Kara
+577511	קרבונדייל, אילינוי	US	Carbondale
+244236	קאבאלה	AZ	Qabala
+52578	קונקורדיה	AR	Concordia
+27455	קונגאלב	SE	Kungälv
+668676	קולג' פארק	US	College Park	מרילנד
+845666	קאנדי	BJ	Kandi
+991464	קנר	US	Kenner
+241814	קינגספורט	US	Kingsport
+576562	קילמרנוק	GB	Kilmarnock
+956690	קורנוול	CA	Cornwall
+288781	קנזינגטון	GB	Kensington
+54758	קטרינהולם	SE	Katrineholm
+1001316	קנסו	US	Kennesaw
+984534	קון ראפידס	US	Coon Rapids
+2537446	קרצ'כ	IR	Qarchak
+1816833	קונאייב	KZ	Qonayev
+494537	קרונאך	DE	Kronach
+155955	קויבישב	RU	Kuybyshev
+406358	קופורידוה	GH	Koforidua
+525007	קרוויל	US	Kerrville
+507854	קרלשטדט על המיין	DE	Karlstadt am Main
+538953	קונספסיון דה לה וגה	DO	La Vega
+1788115	קרטינגה	LT	Kretinga
+145073	קאראצ'אייבסק	RU	Karachayevsk
+509355	קניגסברון	DE	Königsbrunn
+54769	קרלסהמן	SE	Karlshamn
+983498	קרגואטובה	BR	Caraguatatuba
+916603	קודי	US	Cody
+502615	קרב מוהלדורף	DE	Mühldorf am Inn
+504590	קלאוסתאל-צלרפלד	DE	Clausthal-Zellerfeld
+33994	קואנג נגאי	VN	Quảng Ngãi
+428829	קרנארבון	GB	Caernarfon
+2916342	קרני שומרון		Karnei Shomron
+963572	קירקווד	US	Kirkwood
+156837	קוסטשין על האודר	PL	Kostrzyn nad Odrą
+209423	קירקנס	NO	Kirkenes
+154704	קולה	RU	Kola
+397905	קולומביה	US	Columbia	מרילנד
+828753	קורונדו	US	Coronado
+766464	קאיה	BF	Kaya
+268916	קוטג' גרוב, מיניסוטה	US	Cottage Grove
+69216	קיסנאכט	CH	Küsnacht
+153434	קירז'אץ'	RU	Kirzhach
+625154	קומארום	HU	Komárom
+158088	קבדרצי	MK	Kavadarci
+145115	קאראצ'ב	RU	Karachev
+953506	קודאהיי	US	Cudahy	קליפורניה
+2213391	קרוידון	GB	Croydon
+652856	קלאפאט	RO	Calafat
+155379	קוסטומוקשה	RU	Kostomuksha
+970495	קינגסוויל	US	Kingsville
+329775	קישקונהלש	HU	Kiskunhalas
+851680	קאזו	JP	Kazo
+155066	קרדלה	EE	Kärdla
+2366487	קריית יערים		Kiryat Ye'arim
+28374	קונגסבקה	SE	Kungsbacka
+1992093	קורינת'	US	Corinth
+994925	קורבי	GB	Corby
+2892780	קפין		Qaffin
+369383	קוזיאטין	UA	Koziatyn
+10762	קולדיץ	DE	Colditz
+852653	קוקו ביץ'	US	Cocoa Beach
+316841	קרלובו	BG	Karlovo
+155276	קורקינו	RU	Korkino	מחוז צ'ליאבינסק
+846146	קלאמת פולס	US	Klamath Falls
+776648	קרני	US	Kearny
+988906	קוקונט קריק	US	Coconut Creek
+841309	קיינן, יפן	JP	Kainan
+266071	קרסנאיה פוליאנה	RU	Krasnaya Polyana
+957934	קראון פוינט	US	Crown Point
+211703	קארלאו	IE	Carlow
+841342	קנלונס	UY	Canelones
+985304	קוניירס	US	Conyers
+876549	קמפוט	KH	Kampot
+983683	קטאנדובה	BR	Catanduva
+847584	קוקה	JP	Kōka-shi
+1179634	קאירפור	PK	Khairpur
+243554	קלקר	DE	Kalkar
+623382	קילרני	IE	Killarney
+79422	קנאי	US	Kenai
+995413	קפאלימה	TG	Kpalimé
+983723	קרשניק	PL	Kraśnik
+208287	קאוניאיינן	FI	Kauniainen
+2029146	קאנאפוליס	US	Kannapolis
+939959	קאוטלה	MX	Cuautla de Morelos
+15273	קירובסק	RU	Kirovsk	מחוז לנינגרד
+30617	קרטגו	CR	Cartago
+986629	קרופורדסוויל	US	Crawfordsville
+599333	קיביה		Qibya
+7267085	קטנה		Qatanna
+941136	קרוזיירו דו סול	BR	Cruzeiro do Sul
+52853	קולו	PL	Koło
+478038	קישקונפלדיהאזה	HU	Kiskunfélegyháza
+2207351	קאנטון	US	Canton
+153490	קירוב	RU	Kirov	מחוז קלוגה
+158079	קיצ'בו	MK	Kičevo
+214347	קילקיס	GR	Kilkis
+7265686	קבלאן		Qabalan
+523000	קיטלה	KE	Kitale
+913487	קורקורן	US	Corcoran	קליפורניה
+502749	קוכם	DE	Cochem
+850515	קוסאי	JP	Kosai
+849439	קופריביצה	CZ	Kopřivnice
+659841	קורנויבורג	AT	Korneuburg
+861270	קאנ'אונג'י	JP	Kan'onji
+166866	קרסנט סיטי	US	Crescent City
+659823	קונווי	US	Conway
+864100	קאטימה מולילו	NA	Katima Mulilo
+1012975	קאהולואי	US	Kahului
+639667	קלקהיים	DE	Kelkheim
+2160189	קדומים		Kedumim
+39578	קורמי	MT	Qormi
+396536	קוטינה, קרואטיה	HR	Kutina
+3928087	קוסרא		Qusra
+966657	קייפ קנוורל	US	Cape Canaveral
+253445	קולברמור	DE	Kolbermoor
+518204	קוורפורט	DE	Querfurt
+997121	קריבי	CM	Kribi
+155902	קובינבקה	RU	Kubinka
+160884	קיטמנסהופ	NA	Keetmanshoop
+68111	קיאסו	CH	Chiasso
+1000353	קראבי	TH	Krabi
+935454	קופטוס	EG	Qift
+1020122	קאליניבקה	UA	Kalynivka
+239121	קנצ'נבורי	TH	Kanchanaburi
+219110	קאמיינה גורה	PL	Kamienna Góra
+217057	קלונמל	IE	Clonmel
+626721	קאליבו	PH	Kalibo
+155774	קרסנורלסק	RU	Krasnouralsk
+1020700	קסטרו ואלי	US	Castro Valley
+773225	קבדו	EC	Quevedo
+496499	קאזונו	JP	Kazuno
+577845	קולינסוויל	US	Collinsville
+5992	קאוהג'וקי	FI	Kauhajoki
+966460	קירקסוויל	US	Kirksville
+997047	קומבה	CM	Kumba
+61663	קורנטל-מינצ'ינגן	DE	Korntal-Münchingen
+214942	קזינצברציקה	HU	Kazincbarcika
+569661	קניגשטיין אים טאורוס	DE	Königstein im Taunus
+2279529	קונאק	TR	Konak
+46866	קלינגנתל	DE	Klingenthal
+144123	קמיזיאק	RU	Kamyzyak
+1026376	קמפו לרגו	BR	Campo Largo
+79810	קוצביו	US	Kotzebue
+155515	קוחמה	RU	Kokhma
+577336	קאלבאיוג	PH	Calbayog
+221203	קאקורטוק	GL	Qaqortoq
+15886	קרשקו	SI	Krško
+201557	קארקי	AZ	Karki
+2456192	קוקוויל	US	Cookeville
+725826	קומלה	SE	Kumla
+984613	קטרינג	GB	Kettering
+143614	קלצ'ינסק	RU	Kalachinsk
+1380739	קורטלנד	US	Cortland	ניו יורק
+985822	קפירי מפושי	ZM	Kapiri Mposhi
+733093	קוב	IE	Cóbh
+482516	קייסוויל	US	Kaysville
+504803	קרומבאך	DE	Krumbach
+56108	קיוטה	CL	Quillota
+765793	קוצ'אן	IR	Quchan
+2046869	קליירמור	US	Claremore
+249454	קיימברידג'	US	Cambridge	אוהיו
+966819	קירה טאון	UG	Kira Town
+602976	קלטאו	CZ	Klatovy
+148985	קוסטופיל	UA	Kostopil
+2086257	קנטון	US	Canton	מישיגן
+986168	קוקו	US	Cocoa
+1006282	קודונגאלור	IN	Kodungallur
+768356	קוגה	JP	Koga
+42077	קימג'ה	KR	Gimje
+336724	קליוב	EG	Qalyub
+755862	קמברידג'	US	Cambridge
+990168	קית'לי	GB	Keighley
+948168	קלייטון	US	Clayton	קליפורניה
+1998325	קנטון	US	Canton	מיסיסיפי
+550623	קנצינגן	DE	Kenzingen
+494533	קונדה-סור-ל'אסקאו	FR	Condé-sur-l'Escaut
+1823331	קאסלברי	US	Casselberry
+155088	קרסניסטב	PL	Krasnystaw
+859290	קלואט	US	Cloquet
+2897029	קראוות בני חסאן		Qarawat Bani Hassan
+149190	קורוסטישיב	UA	Korostyshiv
+1012824	קארידי	TR	Kadirli
+935784	קושצ'ינה	PL	Kościerzyna
+1193960	קובינגטון	US	Covington	ג'ורג'יה
+2015760	קרה בלתה	KG	Kara-Balta
+326771	קובן	BE	Couvin
+1940361	קולירוויל	US	Collierville
+732549	קאוקוק	US	Keokuk
+754725	קאריי	RO	Carei
+985833	קלאקטון-און-סי	GB	Clacton-on-Sea
+465545	קוקזידה	BE	Koksijde
+981796	קאטי	US	Katy
+532408	קונרסוויל	US	Connersville
+325164	קאייאס	ML	Kayes
+729304	קרתגו	US	Carthage
+992665	קאנוק	GB	Cannock
+653545	קיטה-אקיטה	JP	Kitaakita
+79926	קלארקסוויל	US	Clarksville	ארקנסו
+974745	קוניץ	BA	Konjic
+782743	קרב סינויה	ZW	Chinhoyi
+1003060	קואלוז'	PT	Queluz
+749189	קונארק	IN	Konark
+79446	קמדן	US	Camden	ארקנסו
+516567	קאפלן	DE	Kappeln
+966922	קלייטון	US	Clayton	מיזורי
+695911	קוג'י	JP	Kuji
+749196	קאסטלבר	IE	Castlebar
+79463	קוטונווד	US	Cottonwood
+697662	קוסרי	CM	Kousséri
+56427	קאפאס	PH	Capas
+148890	קיברצי	UA	Kivertsi
+498895	קולאשין	ME	Kolašin	קולאשין
+974087	קופראס קוב	US	Copperas Cove
+867349	קונסטנטינוב לודזקי	PL	Konstantynów Łódzki
+5718	קריז'בצי	HR	Križevci
+83442	קולו	IN	Kullu
+1007719	קיסי	KE	Kisii
+522025	קאדולצבורג	DE	Cadolzburg
+222472	קליבלנד, מיסיסיפי	US	Cleveland
+1006574	קרמייקל	US	Carmichael
+844062	קידרמינסטר	GB	Kidderminster
+994575	קנדל	GB	Kendal
+200763	קירכהימבולאנדן	DE	Kirchheimbolanden
+155923	קובשינובו	RU	Kuvshinovo
+1020709	קטבאלוגאן	PH	Catbalogan
+985263	קואלינגה	US	Coalinga
+195144	קרול סטרים	US	Carol Stream
+219766	קורסון-שבצ'נקיבסקי	UA	Korsun-Shevchenkivskyi
+1010228	קרלייל	US	Carlisle
+996804	קופייוייל	US	Coffeyville
+2048581	קינסטון	US	Kinston
+727464	קונספסיון דל אורוגוואי	AR	Concepción del Uruguay
+2210265	קורדיל	US	Cordele
+1104739	קראסנוהראד	UA	Berestyn
+2087855	קיירו	US	Cairo	ג'ורג'יה
+873558	קושי	JP	Kōshi-shi
+679249	קלוצ'ה	HU	Kalocsa
+143813	קמברקה	RU	Kambarka
+545177	קינצלזאו	DE	Künzelsau
+1484530	קאנאוהה	US	Kaneohe
+388435	קולג' פארק	US	College Park	ג'ורג'יה
+569684	קירכהיין	DE	Kirchhain
+5569	קיירספה	DE	Kierspe
+1010199	קלארקסבורג	US	Clarksburg
+984605	קרמן	US	Kerman
+2235501	קרולבץ	UA	Krolevets
+973998	קילגור	US	Kilgore
+155122	קונדרובו	RU	Kondrovo
+30934	קונספסיון	PH	Concepcion
+586285	קנטון הצפונית	US	North Canton
+7266762	קראוות בני זייד		Qarawat Bani Zeid
+984538	קרוטושין	PL	Krotoszyn
+957089	קליר לייק	US	Clear Lake
+576395	קורנינג	US	Corning	ניו יורק
+835835	קרמרת'ן	GB	Carmarthen
+2496758	קירובסקה		Khrestivka
+745062	קרסטון	US	Creston
+375582	קרואטיה	HR	Labin
+1903180	קרול	US	Carroll
+2633179	קסר א-סיר		Qasr al-Sir
+145715	קוסאר	AZ	Qusar
+422197	קטאקורגן	UZ	Kattakurgan
+79322	קלוצ'בורק	PL	Kluczbork
+2321706	קינגסטון	GB	Kingston upon Thames
+974075	קוליוויל	US	Colleyville
+2121478	קסקלן	KZ	Kaskelen
+821321	קארמה	SD	Dongola
+157034	קרושבו	MK	Kruševo
+7266899	קריות		Qaryut
+376854	קרטאש	TR	Karataş
+956954	קאספי	GE	Kaspi
+1101382	קאלמונאי	LK	Kalmunai
+143722	קלטן	RU	Kaltan
+1000461	קאמין-קושירסקי	UA	Kamin-Kashyrskyi
+374636	קנט	US	Kennett	מיזורי
+62755	קוויט	PH	Kawit
+913420	קריית יואל	US	Kiryas Joel
+1268163	קולסרי	KZ	Kulsary
+1030194	קמפאנה	AR	Campana
+1658752	קוגון	UZ	Kagan
+983598	קליסטוגה	US	Calistoga
+2010938	קולומביה סיטי	US	Columbia City
+2005238	קוסיאוסקו	US	Kosciusko
+1099274	קלייטון	US	Clayton	קרוליינה הצפונית
+253851	קודיאקנל	IN	Kodaikanal
+613813	קוסג	HU	Kőszeg
+1005786	קאזנגה	AO	Cazenga
+982482	קוארו	US	Cuero
+1011016	קווארלי	GE	Kvareli
+2612280	קאטלהונג	ZA	Katlehong
+638592	קרסלבה	LV	Krāslava
+765594	קורווה	IR	Qorveh
+1108185	קולריין	GB	Coleraine
+505160	קייריץ	DE	Kyritz
+130069	קנאב	US	Kanab
+1363104	קנדייגואה	US	Canandaigua
+1007028	קוטג' גרוב	US	Cottage Grove
+688557	קראן-מונטנה	CH	Crans-Montana
+981520	קמרון	US	Cameron
+406227	קרנובט	BG	Karnobat
+22470	קירן	DE	Kirn
+1018723	קואטברידג'	GB	Coatbridge
+22937	קוסל	DE	Kusel
+659042	קורידלוס	GR	Korydallos
+996502	קליידבנק	GB	Clydebank
+1014171	קובינגטון	US	Covington	לואיזיאנה
+380987	קוקל	FR	Coquelles
+2915463	קידר		Kedar
+1022512	קרונגה	MW	Karonga
+578911	קנטון	US	Canton	אילינוי
+817286	קבר בני חסן	EG	Beni Hasan
+2248693	קראמורסל	TR	Karamürsel district
+756273	קרצג	HU	Karcag
+2916570	קלעת ג'דין		Khirbat Jiddin
+575306	קיירו	US	Cairo	אילינוי
+658230	קלם	LT	Kelmė
+1033978	קאנוויי איילנד	GB	Canvey Island
+606385	קויאנביאן	AU	Queanbeyan
+1011890	קולדה	SN	Kolda
+606126	קרפץ'	PL	Karpacz
+389860	קלוואריה זבז'ידובסקה	PL	Kalwaria Zebrzydowska
+954914	קריצ'ב	BY	Krychaw
+532613	קירכן	DE	Kirchen
+954130	קודובה–זדרוי	PL	Kudowa-Zdrój
+1133193	קואסטוויל	US	Coatesville
+517260	קניגסברג	DE	Königsberg in Bayern
+1048147	קמפונג צ'נאנג	KH	Kampong Chhnang
+646850	קישקורוש	HU	Kiskőrös
+769709	קיפיסיה	GR	Kifisia
+970371	קראולי	US	Crowley
+22957	קנדל	DE	Kandel
+2941325	קורבין	US	Corbin
+963038	קאקאני	BA	Kakanj
+779188	קובר פידי	AU	Coober Pedy
+2429670	קנטון	US	Canton	מסצ'וסטס
+835856	קורשן	LT	Kuršėnai
+756667	קרופינה	SK	Krupina
+674311	קישווארדה	HU	Kisvárda
+996730	קריצ'קו	KE	Kericho
+931656	קלרינדה	US	Clarinda
+138548	קייפ מיי	US	Cape May	ניו ג'רזי
+1028151	קרוסוויל	US	Crossville
+627970	קאילוה	US	Kailua-Kona
+614855	קישיאדוריס	LT	Kaišiadorys
+1107567	קולה		Qula
+976223	קמפונג תום	KH	Kampong Thom
+157461	קוסוב	UA	Kosiv
+339918	קאופרינג	DE	Kaufering
+7273003	קוסין		Qusin
+2028144	קרנסוויל	US	Kernersville
+269538	קובליאקי	UA	Kobeliaky
+909119	קרפילי	GB	Caerphilly
+153453	קירילוב	RU	Kirillov
+1026436	קאדיאן	IN	Qadian
+259497	קריניצה זדרוי	PL	Krynica-Zdrój
+1004085	קרייגבון	GB	Craigavon
+1569290	קודאהיי	US	Cudahy	ויסקונסין
+776499	קונסקיה	PL	Końskie
+956246	קווינסי, פלורידה	US	Quincy
+780330	קארבורו	US	Carrboro
+530197	קוזוויג	DE	Coswig
+837157	קובסנה	RO	Covasna
+1144372	קמדן	US	Camden	קרוליינה הדרומית
+1517030	קירטיפור	NP	Kirtipur
+503352	קרויט	DE	Kreuth
+424659	קלדון	CA	Caledon
+1020354	קאריקפרגוס	GB	Carrickfergus
+617032	קיבויה	RW	Kibuye
+957355	קירני	US	Kearney	מיזורי
+755090	קלינטון, מרילנד	US	Clinton
+26396	קלעה-י נאו	AF	Qala e Naw
+177572	קלייד	US	Clyde
+985656	קווארי	PL	Kowary
+1026291	קאנט	KG	Kant
+79539	קולומביאנה	US	Columbiana
+41855	קלאשו	PH	Calasiao
+378782	קלינטון	US	Clinton	אוקלהומה
+771781	קרפניסי	GR	Karpenisi
+640493	קמפנו	PL	Kępno
+940330	קלמבקה	GR	Kalabaka
+741400	קמברלי	GB	Camberley
+405120	קווארנה	BG	Kavarna
+937344	קלינקביצ׳י	BY	Kalinkavichy
+1143667	קאמברלנד	US	Cumberland
+2657702	קוטרי	PK	Kotri
+720028	קאין	IR	Qaen
+2400043	קסרוס	AR	Caseros
+1742139	קינגס מאונטיין	US	Kings Mountain
+148947	קרוסנו אורדז'נסקי	PL	Krosno Odrzańskie
+757225	קוספיקאה	MT	Cospicua
+7267910	קירה		Qira, Salfit
+1931279	קולבי	US	Colby
+310751	קוסייר	EG	El-Quseir
+629471	קישקונמאישה	HU	Kiskunmajsa
+389086	קרבונדייל	US	Carbondale
+403929	קולושקי	PL	Koluszki
+985687	קונסטנצ'ין-יז'יורנה	PL	Konstancin-Jeziorna
+1774403	קמבורן	GB	Camborne
+1914623	קרסקו	US	Cresco
+1020330	קאמיאנקה בוזקה	UA	Kamianka-Buzka
+527467	קולווין ביי	GB	Colwyn Bay
+1637478	קואראי	BR	Quaraí
+974733	קוואנה	US	Quanah
+830411	קרמנד	HU	Körmend
+13520833	קמיאנקה	UA	Kamianka
+66815	קלייטון	US	Clayton	אלבמה
+1022149	קנדירה	TR	Kandıra district
+588697	קדרון		Kidron
+996048	קולג'	US	College
+12958961	קוצ'ביה	SI	Kočevje
+956614	קמניץ	BY	Kamieniec
+1030509	קמבל ריבר	CA	Campbell River
+200937	קלצק	BY	Klyetsk
+982574	קריין	US	Crane
+1026633	קלטה אוליביה	AR	Caleta Olivia
+7003034	קציר		Katzir
+979151	קומרס	US	Commerce	טקסס
+990305	קאראקוצ'אן	TR	Karakoçan
+324934	קלובוצק	PL	Kłobuck
+603249	קלימוביץ'	BY	Klimavičy
+7266389	קלקס		Qalqas
+975928	קרוקט	US	Crockett
+546485	קאסלפורד	GB	Castleford
+688620	קירכדורף אן דר קרמס	AT	Kirchdorf an der Krems
+1012064	קרויזאווה	JP	Karuizawa
+842018	קרומפכי	SK	Krompachy
+1614791	קולנה	PL	Kolno
+1141046	קרוסבי	GB	Crosby
+97290671	קורייאת	SA	Qurayyat
+1004265	קומארנו	UA	Komarno
+783255	קאפובאר	HU	Kapuvár
+1341194	קואטר בורן	MU	Quatre Bornes
+507258	קיפפנברג	DE	Kipfenberg
+179259	קרובורו	GB	Crowborough
+2601326	קולוויל	US	Colville
+170730	קניה	BW	Kanye
+536567	קאלונדרה	AU	Caloundra
+511908	קובינגטון	US	Covington	וירג'יניה
+155102	קונצבו	RU	Kuntsevo District
+541209	קלינטון	US	Clinton	אינדיאנה
+579711	קרת'ג	US	Carthage
+997381	קופיצ'ינצה	UA	Kopychyntsi
+536312	קבז'יטו	AR	Caballito
+195410	קוסייר	SY	Al-Qusayr
+587765	קלית'ורפס	GB	Cleethorpes
+2430250	קלארקסטאון	US	Clarkstown
+1890228	קובינגטון	US	Covington	טנסי
+1926997	קורקורן	US	Corcoran	מינסוטה
+820024	קופישקיס	LT	Kupiškis
+149151	קוצמן	UA	Kitsman
+514165	קולוניה	FM	Kolonia
+990651	קוז'יניצה	PL	Kozienice
+1913996	קונקורדיה	US	Concordia
+106063	קלורינדה	AR	Clorinda
+1994665	קנבונק	US	Kennebunk
+208757	קרמואן	PH	Caramoan
+695227	קינדברג	AT	Kindberg
+1850973	קרטאו	KZ	Karatau
+568212	קוס	GR	Kos
+1007046	קנטון, אוהיו	US	Kenton
+952886	קארותרסוויל	US	Caruthersville
+505166	קייסהיים	DE	Kaisheim
+539604	קארניכפלד	DE	Kranichfeld
+405157	קוזלודוי	BG	Kozloduy
+1025799	קאריבה	ZW	Kariba
+774098	קז'ימייז' דולני	PL	Kazimierz Dolny
+2581527	קלאט	PK	Kalat
+2281103	קנילוורת'	GB	Kenilworth
+658046	קאפאה	US	Kapaʻa
+17980	קתרין	AU	Katherine
+991515	קנמור	CA	Canmore
+979382	קליירדון	US	Clarendon
+997398	קורץ	UA	Korets
+1013549	קנטון	US	Canton	דקוטה הדרומית
+656982	קנשטט	DE	Bad Cannstatt
+122788	קונקובו	RU	Konkovo District
+27163	קלאדובו	RS	Kladovo
+913399	קומבקונם	IN	Kudanthaiyan
+146659	קלפהאם	GB	Clapham
+166717	קרושוויצה	PL	Kruszwica
+1204099	קומונו	JP	Komono
+6783	קניגשטיין	DE	Königstein
+993714	קנורה	CA	Kenora
+981859	קלארקסוויל	US	Clarksville	טקסס
+945473	קזלו רודה	LT	Kazlų Rūda
+20079	קירכברג	DE	Kirchberg
+208296	קרומר	GB	Cromer
+2360885	קוזמינקי	RU	Kuzminki District
+1505746	קונל	US	Connell
+2366877	קופטבו	RU	Koptevo District
+917865	קילדאר	IE	Kildare
+587996	קאוז	GB	Cowes
+1977737	קראטובו	MK	Kratovo
+650660	קווסאי	UZ	Quvasoy
+218393	קרליבקה	UA	Karlivka
+991797	קולבושובה	PL	Kolbuszowa
+973112	קיטרי	US	Kittery
+69037	קולונז'-בלריב	CH	Collonge-Bellerive
+1023640	קינק-פיירוויו	US	Knik-Fairview
+79387	קמדן	US	Camden	אלבמה
+636133	קצנלבוגן	DE	Katzenelnbogen
+474850	קרילאטסקויה	RU	Krylatskoye District
+1126267	קונלסוויל	US	Connellsville
+200950	קופיל	BY	Kapyĺ
+607420	קונטיקט	US	Woodbury	קונטיקט
+1986523	קורנינג	US	Corning	איווה
+1107717	קולצ'סטר	US	Colchester
+1962471	קארדנאס	MX	Heroica Cárdenas
+1014367	קלראשי	MD	Călărași
+850992	קוסטשט	RO	Costești
+18651998	קוקדאלה	CN	Kokdala
+498582	קרל גוצקוב	DE	Gützkow
+575272	קארולטון	US	Carrollton
+2312679	קלביו	MX	Calvillo
+3459236	קוראם	US	Coram
+371354	קסטלאר	AR	Castelar
+1823735	קנאקר-זייטון	AM	Kanaker-Zeytun
+1044689	קרורה	VE	Carora
+1513976	קופוויל	US	Coupeville
+671522	קוסטינברוד	BG	Kostinbrod
+755958	קליימונט	US	Claymont
+3459193	קומאק	US	Commack
+776887	קורונגלה	LK	Kurunegala
+504132	קולמבורג	DE	Colmberg
+843018	קונסנטמיקלוש	HU	Kunszentmiklós
+722982	קוסון	UZ	Koson
+3885	קוראקווי	CL	Curacaví
+587152	קסונגו	CD	Kasongo
+2029051	קיל דוויל הילס	US	Kill Devil Hills
+1007418	קובורג	CA	Cobourg
+180758	קוטור וארוס	BA	Kotor Varoš
+79704	קליו	US	Clio
+1017358	קאוויאנג	PG	Kavieng
+56114	קינטרו	CL	Quintero
+1012122	קרול סיטי	US	Carol City
+508670	קישינה קריש	RO	Chișineu-Criș
+856309	קאניז'ה	RS	Kanjiža
+379160	קונסנטמארטון	HU	Kunszentmárton
+2080364	קונסט	GB	Consett
+3693997	קולונל סוארז	AR	Coronel Suárez
+8139321	קסר שירין	IR	Qasr-e Shirin
+1034417	קייפ אליזבת	US	Cape Elizabeth
+1283513	קומאסי	CI	Koumassi
+2960445	קמפאיינג פט	TH	Kamphaeng Phet
+2374438	קאנדיאג'אס	KZ	Kandyagash
+2409805	קטיולה	CI	Katiola
+855008	קצל	HU	Kecel
+1346830	קיורו	JP	Kōryō-chō
+854977	קרקאג'האזה	HU	Kerekegyháza
+1008765	קלית'רו	GB	Clitheroe
+2626343	קראסנוסלסקי ראיון	RU	Krasnoselsky District
+427769	קישבר	HU	Kisbér
+2469070	קירקבי	GB	Kirkby
+289328	קייבריאן	CU	Caibarién
+40393	קאבה	PH	Caba
+2354222	קראון הייטס	US	Crown Heights
+1009261	קארליאון	GB	Caerleon
+3843	קוייפויי	CL	Collipulli
+64831	קולה	TR	Kula
+975882	קויטמן	US	Quitman
+1135270	קוראלס	US	Corrales
+1203533	קנאמי	JP	Kannami
+200960	קרופקי	BY	Krupki
+855529	קישטלק	HU	Kistelek
+617647	קומנדדור	DO	Comendador
+911634	קישאויסאלאש	HU	Kisújszállás
+170715	קסנה	BW	Kasane
+668815	קייברן	BE	Quiévrain
+57121	קריסייר	CH	Crissier
+405731	קנז'ה	BG	Knezha
+862556	קליבאר	IR	Kaleybar
+2329622	קורמוק	SD	Kurmuk
+1247835	קינגסווד	GB	Kingswood
+917848	קלס	IE	Kells
+275810	קז'וואנה	RO	Cajvana
+988747	קנון ביץ'	US	Cannon Beach
+872664	קוריאה טאון	US	Koreatown
+3695624	קנדקוט	PK	Kandhkot
+1309107	קראטה	AU	Karratha
+1043575	קרמלו	UY	Carmelo
+671402	קריגלך	AT	Krieglach
+1013827	קילווינינג	GB	Kilwinning
+1204302	קאמיצ'י	JP	Kamiichi
+988663	קלודאווה	PL	Kłodawa
+1024656	קיל	SE	Kil
+2429681	קוהאסט	US	Cohasset
+3708	קלדרה	CL	Caldera
+2876630	קרוטון-און-הדסון	US	Croton-on-Hudson
+882907	קורוזל טאון	BZ	Corozal
+51408	קורניק	PL	Kórnik
+955589	קולוויל	GB	Coalville
+3736	קראווה	CL	Carahue
+991950	קארצ'ב	PL	Karczew
+1470791	קנאטספורד	GB	Knutsford
+933645	קונהדייש	HU	Kunhegyes
+303478	קרוור	CZ	Kravaře
+2224040	קוחקור-אתה	KG	Kochkor-Ata
+1000029	קרסליצ'ה	CZ	Kraslice
+241684	קוקרמות'	GB	Cockermouth
+176924	קנאנאה	MX	Heroica Ciudad de Cananea
+609368	קורגון טפה	UZ	Ķürgontepa
+927767	קנזינגטון	US	Kensington
+2152317	קסטריצ'ניצקי	BY	Kastrychnitski District
+1023324	קפריקאי	TR	Köprüköy
+1735290	קסומקנט	RU	Kasumkent
+1123806	קונספסיון	AR	Concepción
+524984	קאדי	MR	Kaédi
+2995584	קראקוש	IQ	Bakhdida
+3452755	קנמור	US	Kenmore
+146696	קנינגטון	GB	Kennington
+1963145	קוטלובקה	RU	Kotlovka District
+1741385	קילינגלי	US	Killingly
+970536	קוטראל קו	AR	Cutral Có
+1044392	קרוליינה ביץ'	US	Carolina Beach
+1129639	קוקסטאון	GB	Cookstown
+2364886	קורוסו קואטיה	AR	Goya
+1406641	קז'ימייז'ה ויילקה	PL	Kazimierza Wielka
+992776	קיבונגו	RW	Kibungo
+2506989	קאלאיה	NP	Kalaiya
+1530148	קטומבה	AU	Katoomba
+662868	קנגרה	IN	Kangra
+204957	קלנבורג	DK	Kalundborg
+1021748	קיבור	VE	Quíbor
+1996975	קטרהאם	GB	Caterham
+1025501	קפז'אטה	AR	Cafayate
+407249	קוקלן	BG	Kuklen
+2097797	קאסילדה	AR	Casilda
+1154058	קצאלטפקה	SV	Quezaltepeque
+1033861	קנטון	US	Canton	קונטיקט
+1280049	קטנא	SY	Qatana
+406822	קריצ'ים	BG	Krichim
+3710663	קינדרהוק	US	Kinderhook
+2223843	קומרס	US	Commerce Township	מישיגן
+1205184	קורי	JP	Koori
+1012395	קרנוסטי	GB	Carnoustie
+2463831	קולסדן	GB	Coulsdon
+5603262	קנטרה	EG	Al-Qantarah Gharb
+527318	קלאת-י ח'לג'י	AF	Qalat
+991363	קורנר ברוק	CA	Corner Brook
+1018505	קמבוסלאנג	GB	Cambuslang
+2625521	קטאפאנג	ID	Ketapang
+1003318	קות'ינג	LS	Quthing
+955115	קיראוסק	BY	Kirawsk
+3296036	קנסינגטון	US	Kensington
+278613	קלוס	AL	Klos
+1051957	קיימבה	EC	Cayambe
+954186	קמפבלטאון	AU	Campbelltown
+1023272	קראקויונלו	TR	Karakoyunlu
+958899	קרומה	AL	Krumë
+1018369	קוריברטון	GY	Corriverton
+124129	קלרקנוול	GB	Clerkenwell
+1139440	קרדיטון	GB	Crediton
+1124139	קונקורדיה	MX	Concordia
+999384	קיטרז	PL	Kietrz
+1742162	קינגסטון	US	Kingston	רוד איילנד
+1003267	קונייצפול	PL	Koniecpol
+407257	קוסטנץ	BG	Kostenets
+2919593	קנטאורה	VE	Cantaura
+1347536	קיסו	JP	Kiso
+406545	קובראט	BG	Kubrat
+1645575	קוסטלץ נאד אורליצי	CZ	Kostelec nad Orlicí
+2281643	קאלפי	IN	Kalpi
+1002766	קולצובו	RU	Koltsovo, Novosibirsk Oblast
+1963403	קאפוטניה	RU	Kapotnya District
+1958270	קוטלבה	UA	Kotelva
+122909	קריסטל פאלאס	GB	Crystal Palace
+150214	קילברן	GB	Kilburn
+679745	קוזמין	PL	Koźmin Wielkopolski
+971555	קניאדה דה גומס	AR	Cañada de Gómez
+305029	קטפורד	GB	Catford
+981365	קנוטייו	US	Canutillo
+1010328	קילסית'	GB	Kilsyth
+1190869	קאטיו	GW	Catió
+2630517	קרוהלה	BY	Kruhlaje
+654945	קלסו	GB	Kelso
+997029	קריולני	MD	Criuleni
+3625184	קוילאפן	MX	Cuilápam de Guerrero
+927794	קישנגאר	IN	Kishangarh
+1010287	קוג'וק	SS	Kuajok
+2878559	קדרייטה דה מונטס	MX	Cadereyta de Montes
+1669868	קוזלץ	UA	Kozelets
+3317346	קוטום	SD	Kutum
+2374484	קולין	GB	Colne
+1323405	קפסאבט	KE	Kapsabet
+4699596	קיירו	US	Cairo	ניו יורק
+1833112	קרואות'ורן	GB	Crowthorne
+3449107	קינגס פוינט	US	Kings Point
+669235	קורקינו	RU	Kurkino District	מוסקבה
+1888763	קודוק	SS	Kodok
+1018739	קליפאן	SE	Klippan
+4118337	קודסיא	SY	Qudsayya
+3303233	קולאשין	ME	Kolašin Municipality
+639666	קריף	GB	Crieff
+163479	קורדיי	KZ	Korday
+2007905	קמדן	US	Camden	מיין
+1095159	קישקונלצהאזה	HU	Kiskunlacháza
+2733536	קרונולה	AU	Cronulla
+3236687	קאסמה	PE	Casma
+70339	קולומבייר	CH	Colombier
+2534936	קיוואמבה	PE	Quillabamba
+13025	קורארווה	CL	Curarrehue
+2734822	קוניסברו	GB	Conisbrough
+368681	קורולבו	UA	Korolevo
+41992	קונגסור	SE	Kungsör
+47002	קרלטון	AU	Carlton	ויקטוריה
+1002580	קואדו	SL	Koidu
+3710260	קזנוביה	US	Cazenovia
+1185949	קריקרי	NZ	Kerikeri
+2630120	קרסטסי	RU	Kresttsy
+1068140	קסויס	EG	Xois
+1025869	קרליץ	BY	Kareličy
+1786728	קרסנוילסק	UA	Krasnoilsk
+1022447	קלקהיטון	GB	Cleckheaton
+1011603	קירימויר	GB	Kirriemuir
+1129877	קופרס טאון	BS	Coopers Town
+1738337	קלמנצי	UA	Kelmentsi
+933194	קואנקמה	MX	Cuencamé
+1740795	קיבחו	RW	Kibeho
+1232016	קססה	UG	Kasese
+1017369	קוקופו	PG	Kokopo
+1020576	קפילה דל מונטה	AR	Capilla del Monte
+2160826	קרנברוק	GB	Cranbrook
+5050133	קאסל היל	AU	Castle Hill
+2915712	קוג'י	AU	Coogee	ניו סאות' ויילס
+506848	קוסאמאלואפן	MX	Cosamaloapan
+1206640	קיקאי	JP	Kikai
+1475951	קוזובה	UA	Kozova
+9174369	קרסקובו	RU	Kraskovo
+2391279	קריז'ופיל	UA	Kryzhopil
+1071579	קיאיה	IT	Chiaia
+2989362	קז	RU	Kez
+149680	קוקפוסטרז	GB	Cockfosters
+1027634	קפוסקסינג	CA	Kapuskasing
+2491564	קניגזה	DE	Königsee
+147127	קינגסברי	GB	Kingsbury
+2681944	קרנלי	GB	Cranleigh
+1493180	קורופ	UA	Korop
+19807	קינגס לאנגלי	GB	Kings Langley
+2153507	קינגס קרוס	GB	Kings Cross
+1094630	קלאקאמס	US	Clackamas
+2088319	קאברה	IE	Cabra
+2446069	קנטרברי	US	Canterbury
+29969	קרטמינדה	DK	Kerteminde
+146364	קנטון	GB	Kenton
+1045948	קרטרטון	NZ	Carterton
+1129607	קוקהאם	GB	Cookham
+1619596	קמפסי	AU	Kempsey	ניו סאות' ויילס
+3710140	קורנוול	US	Cornwall
+3191685	קבוגה	RW	Kabuga
+2483897	קזרתי	GE	Kazreti
+427584	קורמה	BY	Karma
+260317	קאסלמיין	AU	Castlemaine
+1016743	קילברני	GB	Kilbirnie
+1112176	קולטס נק	US	Colts Neck
+3477020	קרל פלייס	US	Carle Place
+2376216	קליפטון	GB	Clifton
+1107295	קוחימר	CU	Cojímar
+4247181	קונדואקן	MX	Cunduacán
+147120	קנסל גרין	GB	Kensal Green
+992586	קורונל פרינגלס	AR	Coronel Pringles
+2630603	קרסנופוליה	BY	Krasnapollie
+123365	קנונבורי	GB	Canonbury
+2453477	קריבה אוזרו	UA	Kryve Ozero
+1320799	קברמטה	AU	Cabramatta
+929935	קופלי	US	Copley Township
+2916106	קנזינגטון	AU	Kensington
+1140962	קרוק	GB	Crook
+5041319	קרלינגפורד	AU	Carlingford
+985769	קורפ מולאן	GB	Corfe Mullen
+1966891	קרגסוק	RU	Kargasok
+1014394	קהנווק	CA	Kahnawake
+2269522	קילקוק	IE	Kilcock
+3024256	קוז'בניקובו, מחוז טומסק	RU	Kozhevnikovo
+3816849	קראטובו	RU	Kratovo
+2736123	קרלטון	GB	Carlton
+2975743	קינגספורד	AU	Kingsford
+540975	קמבריה	US	Cambria
+2313618	קודסל	GB	Codsall
+1013257	קוקנזי ופורט סטון	GB	Cockenzie and Port Seton
+6413404	קינגסתרופ	GB	Kingsthorpe
+5158754	קונקורד	AU	Concord
+2403918	קושיז'ה	CZ	Košíře
+3185775	קולחודופושי	MV	Kulhudhuffushi
+5192880	קלצ'ת	GB	Culcheth
+2022906	קומישאני	UA	Komyshany
+2595446	קוטמונדרה	AU	Cootamundra
+5189639	קרוידון	AU	Croydon	ויקטוריה
+1014545	קארדנן	GB	Cardenden
+3916095	קונגסברג	NO	Kongsberg
+1931613	קנייטון	AU	Kyneton
+6386381	קליוויל	AU	Kellyville
+7268587	קוויקרס היל	AU	Quakers Hill
+3460944	קורצ'ינה	PL	Korczyna
+2609993	קרלוס טחדור	AR	Carlos Tejedor
+2097405	קאנטיר	EG	Qantir
+4243331	קולה	US	Kula
+4209942	קאלין	UA	Kalini
+3509224	קרוצ'לאבי	CZ	Kročehlavy
+3198415	קוקומבו	CI	Kokumbo
+3005483	קרוידון	AU	Croydon	ניו סאות' ויילס
+2090239	קלישקיבצי	UA	Klishkivtsi
+5039632	קרינגבה	AU	Caringbah
+942696	קינגסטון	AU	Kingston	טסמניה
+2918802	קמפרדאון	AU	Camperdown
+5133138	קליפטון, נוטינגהאם	GB	Clifton
+657126	קוגרה	AU	Kogarah
+13359779	קאטו אכאיה	GR	Kato Achaia
+2428906	קינבר	GB	Kinver
+2267399	קרימפן אן דה לק	NL	Krimpen aan de Lek
+4218377	קאיאקנט	RU	Kayakent
+3005485	קרוידון פארק	AU	Croydon Park
+1424133	קיילור איסט	AU	Keilor East
+12912940	קונגסווינגר	NO	Kongsvinger
+3350503	קנטרברי	AU	Canterbury	ניו סאות' ויילס
+2992237	קונדל פארק	AU	Condell Park
+6272457	קינגסגרוב	AU	Kingsgrove
+5130164	קלייטון	GB	Clayton
+1109698	קולינגווד	AU	Collingwood
+6407286	קילרה	AU	Killara
+5050941	קזולה	AU	Casula
+763513	קרמורן	AU	Cremorne
+868112	קובאדין	RO	Cobadin
+5039633	קרינגבה סאות'	AU	Caringbah South
+1033731	קנטרברי	AU	Canterbury	ויקטוריה
+16898471	קמפינה	RO	Câmpina
+5133240	קליפטון היל	AU	Clifton Hill
+18385079	קרנג'	TT	Carenage
+5158902	קונקורד וסט	AU	Concord West
+5145966	קולרוי	AU	Collaroy
+16898098	קורטאה דה ארגס	RO	Curtea de Argeș
+5042941	קרלטון	AU	Carlton	ניו סאות' ויילס
+24016460	קלטיוד	ES	Calatayud
+5026863	קמריי	AU	Cammeray
+3437510	קינגסווד	AU	Kingswood
+16898097	קמפולונג	RO	Câmpulung
+3437549	קיימברידג' פארק	AU	Cambridge Park
+5182068	קריינברוק	AU	Cranebrook
+5054509	קופילד	AU	Caulfield
+6272013	קינגס לנגלי	AU	Kings Langley
+5015815	קברמטה וסט	AU	Cabramatta West
+5032520	קנלי הייטס	AU	Canley Heights
+5150359	קוליטון	AU	Colyton
+31553134	קורינטו	NI	Corinto
+5032521	קנלי וייל	AU	Canley Vale
+6392025	קנת'רסט	AU	Kenthurst
+5043042	קרלטון נורת'	AU	Carlton North
+7270795	קווינס פארק	AU	Queens Park
+16898543	קמפולונג מולדובנסק	RO	Câmpulung Moldovenesc
+6386382	קליוויל רידג'	AU	Kellyville Ridge
+31530163	קמואפה	NI	Camoapa
+5046010	קרמר	AU	Carramar
+14935456	קנגרו פוינט	AU	Kangaroo Point
+5187591	קרומר	AU	Cromer
+5166851	קוג'י	AU	Coogee	אוסטרליה המערבית
+3437520	קלרמונט מדוז	AU	Claremont Meadows
+31811680	קוקרה היל	NI	Kukra Hill
+5194962	קורנס היל	AU	Currans Hill
+31537369	קטרינה	NI	Catarina
+116145579	קיללי	NI	Quilalí
+142338560	קאמפו דה אטהריסאחה	NI	Campo de Aterrizaje
+142091927	קמילו אורטגה	NI	Camilo Ortega

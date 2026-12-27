@@ -1,0 +1,3673 @@
+90	باريس	FR	Paris
+64	برلين	DE	Berlin
+64	برلين	DE	Berlin		برلين المانيا
+1218	القدس		Jerusalem		بيت المقدس
+956	بكين	CN	Beijing
+406	إسطنبول	TR	Istanbul		بيزنطه
+2841	بوغوتا	CO	Bogotá
+656	سانت بطرسبرغ	RU	Saint Petersburg		بطرسبرغ
+656	سانت بطرسبرغ	RU	Saint Petersburg		بيتروغراد
+656	سانت بطرسبرغ	RU	Saint Petersburg		بتروغراد
+1486	بوينس آيرس	AR	Buenos Aires
+1861	بانكوك	TH	Bangkok
+1085	براغ	CZ	Prague
+3630	جاكرتا	ID	Jakarta		بيتافيا
+1530	بغداد	IQ	Baghdad
+1530	بغداد	IQ	Baghdad		بغداد مدينه
+1530	بغداد	IQ	Baghdad		بغداد الرشيد
+1781	بودابست	HU	Budapest
+9248	باكو	AZ	Baku
+1156	مومباي	IN	Mumbai		بومباي
+1492	برشلونة	ES	Barcelona
+19660	بوخارست	RO	Bucharest
+19660	بوخارست	RO	Bucharest		بوخاريست
+5806	مكة المكرمة	SA	Mecca		بلد الامين
+5806	مكة المكرمة	SA	Mecca		بكه
+2844	برازيليا	BR	Brasília
+3711	بلغراد	RS	Belgrade
+3711	بلغراد	RS	Belgrade		بلجراد
+3711	بلغراد	RS	Belgrade		بيلغراد
+641	البندقية	IT	Venice
+641	البندقية	IT	Venice		بندقيه مدينه
+641	البندقية	IT	Venice		بنادقه
+1780	براتيسلافا	SK	Bratislava
+3820	بيروت	LB	Beirut
+3820	بيروت	LB	Beirut		بيروت لبنان
+100	بوسطن	US	Boston
+100	بوسطن	US	Boston		بسطن
+18808	بيونغيانغ	KP	Pyongyang
+18808	بيونغيانغ	KP	Pyongyang		بيونغ يانغ
+70	برن	CH	Bern
+70	برن	CH	Bern		بيرن
+1519	أبو ظبي	AE	Abu Dhabi		بوظبي
+3926	بريتوريا	ZA	Pretoria
+9361	بيشكك	KG	Bishkek
+3703	باماكو	ML	Bamako
+3703	باماكو	ML	Bamako		بامكو
+1850	بنوم بنه	KH	Phnom Penh
+5776	بيت لحم		Bethlehem
+3183	برث	AU	Perth
+1355	بنغالور	IN	Bengaluru
+23564	بودغوريتسا	ME	Podgorica
+23564	بودغوريتسا	ME	Podgorica		بودغوريتشا
+23564	بودغوريتسا	ME	Podgorica		بودغوريكا
+23564	بودغوريتسا	ME	Podgorica		بدغورتسه
+3844	برازافيل	CG	Brazzaville
+1479	بوردو	FR	Bordeaux
+34932	بريزبان	AU	Brisbane
+34932	بريزبان	AU	Brisbane		بريزبن
+34932	بريزبان	AU	Brisbane		بريسبان
+11736	تيانجين	CN	Tianjin		بلديه تيانجين
+2656	باليرمو	IT	Palermo
+2656	باليرمو	IT	Palermo		بالرمو
+2656	باليرمو	IT	Palermo		بلرمه
+2656	باليرمو	IT	Palermo		بلرم
+3739	بيساو	GW	Bissau
+2256	برمنغهام	GB	Birmingham
+24879	بريمن	DE	Bremen
+7903	الدار البيضاء	MA	Casablanca		بيضاء
+3832	بنغي	CF	Bangui
+3832	بنغي	CF	Bangui		بانغي
+34261	بورت أو برانس	HT	Port-au-Prince
+34261	بورت أو برانس	HT	Port-au-Prince		بورتو برنس
+10686	بلفاست	GB	Belfast
+586	بون	DE	Bonn
+5092	بلتيمور	US	Baltimore
+5092	بلتيمور	US	Baltimore		بلطيمور
+5092	بلتيمور	US	Baltimore		بالتيمور
+3854	بوجومبورا	BI	Bujumbura
+16520	بوسان	KR	Busan
+3001	باراماريبو	SR	Paramaribo
+3799	بورتو نوفو	BJ	Porto-Novo
+25270	برشتينة	XK	Pristina
+23800	البلد	MT	Valletta
+36526	بورت مورسبي	PG	Port Moresby
+3751	برايا	CV	Praia
+9279	بندر سري بكاوان	BN	Bandar Seri Begawan
+3726	بانجول	GM	Banjul
+40738	بورصة	TR	Bursa
+40738	بورصة	TR	Bursa		بورسا
+40738	بورصة	TR	Bursa		بروسه
+40738	بورصة	TR	Bursa		بورصا
+40738	بورصة	TR	Bursa		بورصه الخضراء
+26793	برغن	NO	Bergen
+3929	بورت لويس	MU	Port Louis
+42800	بيلو هوريزونتي	BR	Belo Horizonte
+42800	بيلو هوريزونتي	BR	Belo Horizonte		بيلو هوروزنتي
+1342	بيتسبرغ	US	Pittsburgh	بنسيلفانيا
+13375	بيزا	IT	Pisa
+1538	بونه	IN	Pune
+1711	بوتسدام	DE	Potsdam
+14960	برنو	CZ	Brno
+23154	برستل	GB	Bristol
+23154	برستل	GB	Bristol		بريستول
+78	بازل	CH	Basel
+78	بازل	CH	Basel		باسل
+268	بوزنان	PL	Poznań
+6106	بورتلاند	US	Portland	أوريغن
+6106	بورتلاند	US	Portland	أوريغن	بورتلاند اوريغون
+915	بيرم	RU	Perm
+36433	بورتو	PT	Porto
+37701	بلومفونتين	ZA	Bloemfontein
+37701	بلومفونتين	ZA	Bloemfontein		بلويمفونتاين
+37701	بلومفونتين	ZA	Bloemfontein		بلومفونتاين
+34804	ألباكركي	US	Albuquerque
+34804	ألباكركي	US	Albuquerque		بوكركي نيومكسيكو
+34804	ألباكركي	US	Albuquerque		بوكركي
+34804	ألباكركي	US	Albuquerque		بكركي
+34804	ألباكركي	US	Albuquerque		بوكويركو نيومكسيكو
+34804	ألباكركي	US	Albuquerque		بيكيرك نيومكسيكو
+34804	ألباكركي	US	Albuquerque		بوكركه نيومكسيكو
+34804	ألباكركي	US	Albuquerque		بوكرك نيومكسيكو
+35775	بويسي	US	Boise
+35775	بويسي	US	Boise		بويز ايداهو
+35775	بويسي	US	Boise		بويزي ايداهو
+2386011	بوخوتنيتسا	PL	Bochotnica
+2386011	بوخوتنيتسا	PL	Bochotnica		بوتشوتنيكا
+19520	بودولسك	RU	Podolsk
+36168	بريدج تاون	BB	Bridgetown
+39450	أنكوريج	US	Anchorage		بلديه انكوراج
+41843	بئر السبع		Beersheba
+41843	بئر السبع		Beersheba		بيير شيبع
+41843	بئر السبع		Beersheba		بير سبع
+41843	بئر السبع		Beersheba		بيير شيفع
+41843	بئر السبع		Beersheba		بيير شيڤع
+41843	بئر السبع		Beersheba		بيير شڤع
+40269	بورتو أليغري	BR	Porto Alegre
+40269	بورتو أليغري	BR	Porto Alegre		بورتو الاجري
+40269	بورتو أليغري	BR	Porto Alegre		بورتو اليجري
+617	باذوة	IT	Padua
+28218	باتون روج	US	Baton Rouge
+18383	بروفيدنس	US	Providence	رود آيلاند
+18383	بروفيدنس	US	Providence	رود آيلاند	بروفيدنس رود ايلند
+18383	بروفيدنس	US	Providence	رود آيلاند	بروفيدينس رود ايلند
+80989	بوبال	IN	Bhopal
+3043	بلموبان	BZ	Belmopan
+80484	بتنة	IN	Patna
+80484	بتنة	IN	Patna		باتنا
+80484	بتنة	IN	Patna		بتنا
+37776	بيزنسون	FR	Besançon
+37776	بيزنسون	FR	Besançon		بزنصه
+37776	بيزنسون	FR	Besançon		بزنصون
+24861	ألباني	US	Albany	نيويورك
+39178	بورت أوف سبين	TT	Port of Spain
+10389	باندونغ	ID	Bandung
+5764	بخارى	UZ	Bukhara
+628	برغامو	IT	Bergamo
+628	برغامو	IT	Bergamo		بيرغامو
+628	برغامو	IT	Bergamo		برجامو
+37806	بورت فيلا	VU	Port Vila
+5684	بابل	IQ	Babylon
+2683	بارما	IT	Parma
+1113311	بيشاور	PK	Peshawar
+40435	بوفالو	US	Buffalo	نيويورك
+40435	بوفالو	US	Buffalo	نيويورك	بفالو
+37066	بيسمارك	US	Bismarck
+37066	بيسمارك	US	Bismarck		بيسمارك داكوتا الشماليه
+37066	بيسمارك	US	Bismarck		بسمارك داكوتا الشماليه
+37066	بيسمارك	US	Bismarck		بسمارك نورث داكوتا
+459	بلوفديف	BG	Plovdiv
+25475	باطوم	GE	Batumi
+25475	باطوم	GE	Batumi		باتومي
+12829733	بليم	BR	Belém
+2112	بيلفلد	DE	Bielefeld
+12411	بونتيفيدرا	ES	Pontevedra
+43453	بلزن	CZ	Plzeň
+43453	بلزن	CZ	Plzeň		بيلزن
+6526	بولزانو	IT	Bolzano
+6526	بولزانو	IT	Bolzano		بولسانو
+6526	بولزانو	IT	Bolzano		بولتسانو
+12193	بريست	FR	Brest
+12193	بريست	FR	Brest		برست
+2773	براونشفايغ	DE	Brunswick
+2773	براونشفايغ	DE	Brunswick		برونشوايغ
+2773	براونشفايغ	DE	Brunswick		برونشوايك
+79867	برمنغهام	US	Birmingham	ألاباما
+79867	برمنغهام	US	Birmingham	ألاباما	بيرمينغهام
+12994	بروج	BE	Bruges
+48195	البصرة	IQ	Basra
+190828	بتاح تكفا		Petah Tikva
+62823	بارانكيا	CO	Barranquilla
+62823	بارانكيا	CO	Barranquilla		بوابه الذهبيه لكولومبيا
+41252	بيدغوشتش	PL	Bydgoszcz
+2103	بوخوم	DE	Bochum
+6730	بربنية	FR	Perpignan
+6730	بربنية	FR	Perpignan		بيربينيا
+40747	بيير	US	Pierre
+40747	بيير	US	Pierre		بيير داكوتا الجنوبيه
+40747	بيير	US	Pierre		بيير ساوث داكوتا
+40747	بيير	US	Pierre		بيري داكوتا الجنوبيه
+171771	بوبانسوار	IN	Bhubaneswar
+72259	بورتسموث	GB	Portsmouth
+72259	بورتسموث	GB	Portsmouth		بورتسماوث
+6014	بارناول	RU	Barnaul
+43382	بليموث	GB	Plymouth
+2214	بسكوف	RU	Pskov
+761	بياويستوك	PL	Białystok
+40816	بنغازي	LY	Benghazi
+40816	بنغازي	LY	Benghazi		برنيق
+6616	بواتييه	FR	Poitiers
+13377	براتو	IT	Prato
+3323	بيلغورود	RU	Belgorod
+156747	بولتافا	UA	Poltava
+13329	بِيَشِنزة	IT	Piacenza
+13329	بِيَشِنزة	IT	Piacenza		بيتشنزا
+13329	بِيَشِنزة	IT	Piacenza		بياتشنزا
+45779	بيتش	HU	Pécs
+6509	برغاس	BG	Burgas
+6509	برغاس	BG	Burgas		برغوس
+22889	باث	GB	Bath
+41295	باستير	KN	Basseterre
+170244	بيرات	AL	Berat
+49256	بيكرسفيلد	US	Bakersfield
+25410	آلبورغ	DK	Aalborg
+140147	برست	BY	Brest
+1895	بيتروزوفودسك	RU	Petrozavodsk
+5540	بينزا	RU	Penza
+13496	إبرندس	IT	Brindisi		برينديزي
+2704	بسكارا	IT	Pescara
+82174	براشوف	RO	Brașov
+40844	بريدا	NL	Breda
+125434	بورت إليزابيث	ZA	Gqeberha
+125434	بورت إليزابيث	ZA	Gqeberha		بورت ايلزابيث
+208725	بات يام		Bat Yam
+3543	بُتِنسة	IT	Potenza
+3543	بُتِنسة	IT	Potenza		بوتنسا
+2971	بادربورن	DE	Paderborn
+134509	بورسعيد	EG	Port Said
+134509	بورسعيد	EG	Port Said		بور سعيد
+134509	بورسعيد	EG	Port Said		بور سعيد مدينه
+134509	بورسعيد	EG	Port Said		بورسعيد مدينه
+133123	بتراس	GR	Patras
+133123	بتراس	GR	Patras		باتراي
+133123	بتراس	GR	Patras		باتري اهيا
+133123	بتراس	GR	Patras		باتراس
+133123	بتراس	GR	Patras		بطراس
+51599	بونتا أريناس	CL	Punta Arenas
+36214	بويرتو مونت	CL	Puerto Montt
+42751	باليكير	FM	Palikir
+2801	بريانسك	RU	Bryansk
+4100	بادن بادن	DE	Baden-Baden
+37801	بالتسي	MD	Bălți
+49174	بريدجبورت	US	Bridgeport	كونيتيكت
+58976	بيرايوس	GR	Piraeus
+485176	باسادينا	US	Pasadena	كاليفورنيا
+485176	باسادينا	US	Pasadena	كاليفورنيا	باسادينا كاليفورنيا
+131127	بانيا لوكا	BA	Banja Luka
+131127	بانيا لوكا	BA	Banja Luka		بنيا لوكا
+131127	بانيا لوكا	BA	Banja Luka		بنيالوكا
+131127	بانيا لوكا	BA	Banja Luka		بانيالوكا
+182378	بوتراجاي	MY	Putrajaya
+131416	دربند	RU	Derbent		باب الابواب
+2706	بريمرهافن	DE	Bremerhaven
+3046	بفورتسهايم	DE	Pforzheim
+102365	بارنو	EE	Pärnu
+484678	بيركيلي	US	Berkeley
+484678	بيركيلي	US	Berkeley		بيركلي
+484678	بيركيلي	US	Berkeley		بيركيلي كاليفورنيا
+6934	بلاغوفيشتشينسك	RU	Blagoveshchensk
+10392	بيكاسي	ID	Bekasi
+170919	باتايا	TH	Pattaya
+152467	بني براك		Bnei Brak
+7951	بيتروبافلوفسك-كامتشاتسكي	RU	Petropavlovsk-Kamchatsky
+7951	بيتروبافلوفسك-كامتشاتسكي	RU	Petropavlovsk-Kamchatsky		بتروبافلوفسك كامتشاتسكي
+7951	بيتروبافلوفسك-كامتشاتسكي	RU	Petropavlovsk-Kamchatsky		بتروبافلوفسك كامشاتسكي
+173545	حماة	SY	Hama		بلد النواعير
+131491	برايتون	GB	Brighton
+7253	بادنغ	ID	Padang	سومطرة الغربية
+7253	بادنغ	ID	Padang	سومطرة الغربية	بادانغ
+187346	قسنطينة	DZ	Constantine		بلاد
+166304	بيلينغز	US	Billings
+49201	بورتلاند	US	Portland	مين
+49201	بورتلاند	US	Portland	مين	بورتلاند مين
+15679	بطليوس	ES	Badajoz
+15679	بطليوس	ES	Badajoz		باداخوز
+3936	بامبرغ	DE	Bamberg
+127856	بيفرلي هيلز	US	Beverly Hills
+127856	بيفرلي هيلز	US	Beverly Hills		بيفرلي هيلز كاليفورنيا
+172455	بولون-بيانكور	FR	Boulogne-Billancourt
+132671	بو	FR	Pau
+132671	بو	FR	Pau		بو فرنسا
+159835	بطمان	TR	Batman
+19316	بين هوا	VN	Biên Hòa
+22905	برادفورد	GB	Bradford
+131233	جنوب تاراوا	KI	South Tarawa		بايريكي
+15468	بادالونا	ES	Badalona
+4656	بولا	HR	Pula
+130800	بابيتي	FR	Papeete
+217432	بورت هاركورت	NG	Port Harcourt
+35784	البيضاء	LY	Al Bayda
+35784	البيضاء	LY	Al Bayda		بيضا ليتوريا
+51689	بلينو	US	Plano
+152449	بيت شيمش		Beit Shemesh
+47265	بالو ألتو	US	Palo Alto
+154814	بندر عباس	IR	Bandar Abbas
+154814	بندر عباس	IR	Bandar Abbas		بندرعباس
+3923	بايرويت	DE	Bayreuth
+188693	بلانتاير	MW	Blantyre
+4190	باساو	DE	Passau
+180233	بوري	FI	Pori
+1737	بريغنز	AT	Bregenz
+1737	بريغنز	AT	Bregenz		بريغينز
+172267	بدروم	TR	Bodrum
+7769	بيروبيجان	RU	Birobidzhan
+193250	بولاوايو	ZW	Bulawayo
+39561	بربانك	US	Burbank	كاليفورنيا
+39561	بربانك	US	Burbank	كاليفورنيا	بوربانك لوس انجليس
+39561	بربانك	US	Burbank	كاليفورنيا	بوربانك كاليفورنيا
+39561	بربانك	US	Burbank	كاليفورنيا	بوربانك لوس انجليس كاليفورنيا
+39561	بربانك	US	Burbank	كاليفورنيا	بوربانك
+170478	بورنموث	GB	Bournemouth
+45942	عنابة	DZ	Annaba		بونه
+144983	بانسكا بيستريتسا	SK	Banská Bystrica
+3117	بيرغيش غلادباخ	DE	Bergisch Gladbach
+3117	بيرغيش غلادباخ	DE	Bergisch Gladbach		برغش غلدباخ
+3117	بيرغيش غلادباخ	DE	Bergisch Gladbach		بيرجيش جلادباخ
+3117	بيرغيش غلادباخ	DE	Bergisch Gladbach		برغش غلادباخ
+14182	بنجرماسين	ID	Banjarmasin
+25304	بتشيلمو	CL	Pichilemu
+199723	بالي قصر	TR	Balıkesir
+160927	بلوة	FR	Blois
+160927	بلوة	FR	Blois		بلوا
+1719466	بانيفيزيس	LT	Panevėžys
+10393	بوكور	ID	Bogor
+35045	بوتوسي	BO	Potosí
+54880	بلنسية	VE	Valencia
+3069	بوتروب	DE	Bottrop
+3069	بوتروب	DE	Bottrop		بتتروب
+7786	بيكانبارو	ID	Pekanbaru
+58584	باودينغ	CN	Baoding
+160750	باتشوكا	MX	Pachuca
+179585	بلويشت	RO	Ploiești
+320704	بنين	NG	Benin City
+56037	برلين الشرقية	DD	East Berlin
+192517	بولدر	US	Boulder
+192517	بولدر	US	Boulder		بولدر كولورادو
+1034	بيال/بيان	CH	Biel/Bienne
+104557	بالاشيكا	RU	Balashikha
+172438	بيتربرة	GB	Peterborough
+157246	بوتلي	MK	Bitola
+157246	بوتلي	MK	Bitola		بيتولا
+26119	بريشوف	SK	Prešov
+6640	بوخارا	NP	Pokhara
+13470	برلت	IT	Barletta
+13470	برلت	IT	Barletta		بارليتا
+44198	برامبتون	CA	Brampton
+182159	بلخ	AF	Balkh
+486282	بافلودار	KZ	Pavlodar
+5779	بندة آجة	ID	Banda Aceh
+223920	بوانت-نوار	CG	Pointe-Noire
+243766	بوكارامانغا	CO	Bucaramanga
+172512	بورتو فاليو	BR	Porto Velho
+178835	بعلبك	LB	Baalbek
+569907	باوتو	CN	Baotou
+170377	بلاكبول	GB	Blackpool
+606564	بوكان	IR	Bukan
+178188	بيرسلافل-زالسكي	RU	Pereslavl-Zalessky
+4709	باركيسيميتو	VE	Barquisimeto
+174019	بيزييه	FR	Béziers
+208472	بنكل	TR	Bingöl
+181056	بوا فيستا	BR	Boa Vista
+41970	بياتيغورسك	RU	Pyatigorsk
+3931	براندنبورغ أن در هافل	DE	Brandenburg an der Havel
+200718	بيكانير	IN	Bikaner
+203476	بورت بلير	IN	Srivijayapuram
+180918	بافوس	CY	Paphos
+132732	براتسك	RU	Bratsk
+165420	بلفن	BG	Pleven
+31058	برلينغتون	US	Burlington
+31058	برلينغتون	US	Burlington		بورلينغتون فيرمونت
+106583	بييلسكو-بياوا	PL	Bielsko-Biała
+152368	بيسان		Beit She'an
+102350	بيطوم	PL	Bytom
+125378	بودونغ	CN	Pudong New Area
+165413	بايكونور	KZ	Baikonur
+165413	بايكونور	KZ	Baikonur		بيكونور
+64044	بيلينزونا	CH	Bellinzona
+44213	بارانا، انتري ريوس	AR	Paraná
+213026	بريلي	IN	Bareilly
+193367	بورفو	FI	Porvoo
+102667	بييسك	RU	Biysk
+214681	بنجيم	IN	Panaji
+214681	بنجيم	IN	Panaji		بانجيم
+187938	بيتيشت	RO	Pitești
+10103	باتام	ID	Batam
+14835	باوتسن		Bautzen
+14835	باوتسن		Bautzen		بوتسن
+138391	باترسون	US	Paterson	نيوجيرسي
+23443	بروفو	US	Provo
+51111	بيريرا	CO	Pereira
+188478	برايلا	RO	Brăila
+36989	باردوبيتسه	CZ	Pardubice
+18021	بييلا	IT	Biella
+158928	بوشهر	IR	Bushehr
+200951	بولو	TR	Bolu
+33342	بيلا تسيركفا	UA	Bila Tserkva
+184579	بولتن	GB	Bolton
+119219	بيمبري - تشينشواد	IN	Pimpri-Chinchwad
+222279	بوكافو	CD	Bukavu
+178993	بالماس	BR	Palmas
+14168	بونتياناك	ID	Pontianak
+26040	بوروس	SE	Borås
+207294	بابرويسك	BY	Babruysk
+207799	بوري	IN	Puri	أريسة
+488004	بالم سبرينغس	US	Palm Springs
+10737004	باكاو	RO	Bacău
+104712	إلبلنغ	PL	Elbląg
+200061	برزرين	XK	Prizren
+51693	براونزفيل	US	Brownsville	تكساس
+270176	بيلغام	IN	Belgaum
+158604	باغجه سراي		Bakhchysarai
+158604	باغجه سراي		Bakhchysarai		باختشيساراي
+189043	بتروبوليس	BR	Petrópolis
+188313	بلاكبرن	GB	Blackburn
+51678	باغو باغو	US	Pago Pago
+51678	باغو باغو	US	Pago Pago		باجو باجو
+208718	بورتسودان	SD	Port Sudan
+185280	بايا ماري	RO	Baia Mare
+214248	بنغيلا	AO	Benguela
+360069	بنغبو	CN	Bengbu
+184090	برسطن	GB	Preston
+706857	بخموت	UA	Bakhmut
+104725	بوتسك	PL	Płock
+233129	بيوريا	US	Peoria	إلينوي
+208473	برزيميسل	PL	Przemyśl
+214164	بالفيو	US	Bellevue
+131128	براوناو أم إن	AT	Braunau am Inn
+131128	براوناو أم إن	AT	Braunau am Inn		برونو ام ان
+318156	بهاولبور	PK	Bahawalpur
+6647	باتان	NP	Lalitpur
+223761	بوبوديولاسو	BF	Bobo-Dioulasso
+803986	بيت لاهيا		Beit Lahia
+271000	بواكي	CI	Bouaké
+74176	بيت حانون		Beit Hanoun
+8156	باندار لامبونج	ID	Bandar Lampung
+15826	بالو	ID	Palu
+311326	البيرة		Al-Bireh	محافظة رام الله والبيرة
+223966	بيورا	PE	Piura
+223154	بيشكوبي	AL	Peshkopi
+152578	بيتار عيليت		Beitar Illit
+178878	بيكيسكسابا	HU	Békéscsaba
+68579	بوتيان	CN	Putian
+29317	باغان	MM	Bagan
+675576	بويبلو	US	Pueblo
+26393	بوبراد	SK	Poprad
+208162	بتيالة	IN	Patiala
+59975	بجاية	DZ	Béjaïa
+760714	بهاجالبور	IN	Bhagalpur
+33292	بيرديانسك	UA	Berdiansk
+3952	بلاوين	DE	Plauen
+192176	بيندر، مولدوفيا	MD	Bender
+486306	بينساكولا	US	Pensacola
+242144	بهيلاي	IN	Bhilai
+404116	بينغدينغشان	CN	Pingdingshan
+185345	بوتي، جورجيا	GE	Poti
+174665	ألبا يوليا	RO	Alba Iulia
+203349	بول	GB	Poole
+44238	بوساداس، ميسيونيس	AR	Posadas
+83531	بدليس	TR	Bitlis
+189546	بنزرت	TN	Bizerte
+488379	بتروبافل	KZ	Petropavl
+128282	بومونت	US	Beaumont
+210365	بيهاي	CN	Beihai
+320015	باستو	CO	Pasto
+320792	باتا	GQ	Bata
+259253	بريدة	SA	Burayda
+178855	بوتوشاني	RO	Botoșani
+173277	بلاغويفغراد	BG	Blagoevgrad
+514796	باوجى	CN	Baoji
+75091	بنشي	CN	Benxi
+17856	بالارات	AU	Ballarat
+155557	بلوميناو	BR	Blumenau
+19313	باريساو	BY	Barysaw
+335135	بوبايان	CO	Popayán
+104560	بالاكوفو	RU	Balakovo
+486868	بومونا	US	Pomona	كاليفورنيا
+338844	باتنة	DZ	Batna
+106636	بم	IR	Bam
+204150	بينسك	BY	Pinsk
+211828	بابرت	TR	Bayburt
+211563	بيرا	MZ	Beira
+208006	بيله جك	TR	Bilecik
+54108	باهيا بلانكا	AR	Bahía Blanca
+244025	بورنبي	CA	Burnaby
+193806	بیرجند	IR	Birjand
+157032	بريليب	MK	Prilep
+488940	بالمديل	US	Palmdale
+1022488	برايتون أند هوف	GB	Brighton and Hove
+317946	بجنورد	IR	Bojnord
+14492	باليكبابان	ID	Balikpapan
+360769	بوتشو	CN	Bozhou
+490720	بيلوكسي	US	Biloxi
+748336	باتامبانج	KH	Battambang
+187205	بيستريتسا	RO	Bistrița
+208257	بيدفورد	GB	Bedford
+192508	بيرخن أوب زووم	NL	Bergen op Zoom
+331556	بوصاصو	SO	Bosaso
+507080	بويرتو أورداز	VE	Ciudad Guayana
+237655	بارانافيتشي	BY	Baranavichy
+497793	بنديجو	AU	Bendigo
+487801	باراكالدو	ES	Barakaldo
+51686	بيوريا	US	Peoria	أريزونا
+200797	بولوتسك	BY	Polatsak
+109188	بيلوتاس	BR	Pelotas
+747840	بريسال	BD	Barishal
+3636023	بيجابور	IN	Vijayapura
+695623	باريناس	VE	Barinas
+216990	البليدة	DZ	Blida
+8042	بنغكولو	ID	Bengkulu
+105035	بيسلان	RU	Beslan
+486319	بيجاي	CN	Bijie
+211811	بردور	TR	Burdur
+501715	بورت جنتيل	GA	Port-Gentil
+490385	بلومنغتون	US	Bloomington	إنديانا
+204434	بيخاتش	BA	Bihać
+203000	برث	GB	Perth
+3015863	بيرانشهر	IR	Piranshahr
+667749	بورت سانت لوسي	US	Port St. Lucie
+104649	باتايسك	RU	Bataysk
+404484	بويانغ	CN	Puyang
+176767	بود جايا	IN	Bodh Gaya
+273880	بيبو، أويتا	JP	Beppu
+29422	بوكا راتون	US	Boca Raton
+528432	بامندة	CM	Bamenda
+39583	بئر كركرة	MT	Birkirkara
+464699	بحر دار	ET	Bahir Dar
+270821	بعقوبة	IQ	Baqubah
+391221	برشلونة، فنزويلا	VE	Barcelona
+183113	بورا بورا	FR	Bora Bora
+241645	باورو	BR	Bauru
+373687	بينزهو	CN	Binzhou
+323986	برييدور	BA	Prijedor
+201404	بوزاو	RO	Buzău
+3917	بوخولت	DE	Bocholt
+571949	بايس	CN	Baise
+244139	بينار ديل ريو	CU	Pinar del Río
+285599	ألباني	US	Albany	جورجيا
+8179	بانغكال بينانغ	ID	Pangkal Pinang
+362865	بينغشيانغ	CN	Pingxiang
+4165	باد هومبورغ	DE	Bad Homburg vor der Höhe
+232842	بونو	PE	Puno
+430267	بيلينغام	US	Bellingham
+42099	بتشون	KR	Bucheon
+496576	بواشان	CN	Baoshan
+79931	بريسكوت	US	Prescott	أريزونا
+205432	بانتشيفو	RS	Pančevo
+75230	بانجين	CN	Panjin
+211805	برتين	TR	Bartın
+158004	بيوتركوف تريبونالسكي	PL	Piotrków Trybunalski
+105002	بيريزنيكي	RU	Berezniki
+671458	بومبانو سيتي	US	Pompano Beach
+14409	بالانغكارايا	ID	Palangka Raya
+841026	بروفاري	UA	Brovary
+241767	بلاسينثيا	ES	Plasencia
+533985	بينغليانغ	CN	Pingliang
+312759	بسكرة	DZ	Biskra
+92381	بايتشنغ	CN	Baicheng	جيلين
+370972	بيمبروك باينز	US	Pembroke Pines
+217071	بوكالبا	PE	Pucallpa
+488346	باد كيسينغن	DE	Bad Kissingen
+383622	باكسي	LA	Pāksē
+326295	بليموث	US	Plymouth	ماساتشوستس
+111739	بورتوبرنسس	PH	Puerto Princesa
+47772	باريلوتشي	AR	Bariloche
+5707	بيلوفار	HR	Bjelovar
+9954	بورميراند	NL	Purmerend
+1983186	بني سهيلا		Bani Suheila
+27007	برديوف	SK	Bardejov
+223917	بوما	CD	Boma
+241298	البنقلة	IT	Albenga
+42157	بوهانغ	KR	Pohang
+1013474	بوتشا، كيييفسكا	UA	Bucha
+191718	بربرة		Berbera
+486450	بادن	AT	Baden
+81856	بيفيرتون	US	Beaverton
+132931	بويناكسك	RU	Buynaksk
+330175	بيراسيكابا	BR	Piracicaba
+605157	بابل	IR	Babol
+394080	بني سويف	EG	Beni Suef
+132806	بوغولما	RU	Bugulma
+7059	بروخزال	DE	Bruchsal
+54212	بارنسلي	GB	Barnsley
+459495	بشكطاش	TR	Beşiktaş
+164380	بيت لحم	US	Bethlehem
+199762	بلخان آباد	TM	Balkanabat
+532981	بايين	CN	Baiyin
+605454	بروجرد	IR	Borujerd
+17189	باساي	PH	Pasay
+986984	برودنيك	PL	Prudnik
+242906	بونتا غروسا	BR	Ponta Grossa
+1624	باسيج	PH	Pasig
+694545	بولينغ غرين	US	Bowling Green	كنتاكي
+645725	بيواندي	IN	Bhiwandi
+237512	بلدة لوبن	PL	Lubin
+207801	بيلينا	BA	Bijeljina
+174237	بودفا	ME	Budva
+187945	بياترا نيامتس	RO	Piatra Neamț
+429063	بالاري	IN	Ballari
+799808	بافوسام	CM	Bafoussam
+213814	بينغامتون	US	Binghamton
+15906	بتوي	SI	Ptuj
+803990	بيت ساحور		Beit Sahour
+844430	بوكيت	TH	Phuket
+8247	بيراتناغار	NP	Biratnagar
+7047	باد كرويتسناخ	DE	Bad Kreuznach
+425415	بانتشيهوا	CN	Panzhihua
+571126	بايانور	CN	Bayannur
+5660	بالتييسك	RU	Baltiysk
+853258	بويرتو فالارتا	MX	Puerto Vallarta
+17182	باراناك	PH	Parañaque
+811144	باوتشي	NG	Bauchi
+843138	بهاكتابور	NP	Bhaktapur
+2047414	بالانغا	LT	Palanga
+185289	برنيك	BG	Pernik
+34183	باري	CA	Barrie
+490737	بلومنغتون	US	Bloomington	منيسوتا
+49193	بروكتون	US	Brockton
+178945	باتشونغ	CN	Bazhong
+237206	بافلوجراد	UA	Pavlohrad
+477148	بل خمري	AF	Pul-e Khomri
+672990	بيلهورود دنيستروفسكيي	UA	Bilhorod-Dnistrovskyi
+92348	بايشان	CN	Baishan
+6477	بيرنا	DE	Pirna
+800122	باغو	MM	Bago
+14849	بيرمازنز	DE	Pirmasens
+461773	بارويري	BR	Barueri
+184147	بروكوبيفسك	RU	Prokopyevsk
+186576	بزارجق	BG	Pazardzhik
+320007	بولافي	PL	Puławy
+569678	بوزيمان	US	Bozeman
+104991	بيردسك	RU	Berdsk
+638704	بشار	DZ	Béchar
+210885	بندر أنزلي	IR	Bandar-e Anzali
+42153	باجو	KR	Paju
+327012	بانجور	US	Bangor
+812589	بايون	US	Bayonne
+104735	بيلوغورسك	RU	Belogorsk
+1647167	بتنكوت	IN	Pathankot
+285879	بنغن أم رين	DE	Bingen am Rhein
+14872	بنسهايم	DE	Bensheim
+51695	باسادينا	US	Pasadena	تكساس
+467664	بوتي	US	Butte
+320729	بوكاتيلو	US	Pocatello
+33469	بون ما توت	VN	Buôn Ma Thuột
+209932	بيالا بودلاسكا	PL	Biała Podlaska
+461922	بيدر	IN	Bidar
+152593	باقة جت		Baqa-Jatt
+746820	باي سيتي	US	Bay City	ميشيغان
+104778	بيلوريتسك	RU	Beloretsk
+280491	باد تولتس	DE	Bad Tölz
+158799	بيردوشيف	UA	Berdychiv
+5323	بوريك	HR	Poreč
+639839	بيرياسلاف	UA	Pereiaslav
+755149	بريستول	US	Bristol	كونيتيكت
+709267	باردمان	IN	Bardhaman
+671288	بيند	US	Bend
+6931	بوبلينغين	DE	Böblingen
+34218	بورلينغتون	CA	Burlington
+835810	بروكن أرو	US	Broken Arrow
+212289	بالميرستون نورث	NZ	Palmerston North
+184322	بوشكينو	RU	Pushkino
+842143	بترولينا	BR	Petrolina
+79809	بارو	US	Utqiagvik
+214651	بندرمة	TR	Bandırma
+747444	بليسانتون	US	Pleasanton
+16069	بيبراخ أن در ريس	DE	Biberach an der Riß
+214495	باميان	AF	Bamyan
+42234	بوزولوك	RU	Buzuluk
+816809	بالم باي	US	Palm Bay
+178093	بكبسي	US	Poughkeepsie
+399976	بالم ديزرت	US	Palm Desert
+112657	بيخا		Peja
+803984	بيت جالا		Beit Yala
+2475182	برديس حنا-كركور		Pardes Hanna-Karkur
+639421	بودوتشيري	IN	Pondicherry
+499922	بورتو سيجورو	BR	Porto Seguro
+737636	بلفورد روكسو	BR	Belford Roxo
+577802	بلومنجتون	US	Bloomington	إلينوي
+494504	بلودنز	AT	Bludenz
+461513	بنجن	PL	Będzin
+709319	بطندا	IN	Bathinda
+49142	بروكلين	US	Brookline	ماساتشوستس
+115382	بايامو	CU	Bayamo
+737644	بيتيم	BR	Betim
+54341	بورلينغه	SE	Borlänge
+104564	بالاشوف	RU	Balashov
+49184	بيتسفيلد	US	Pittsfield	ماساتشوستس
+984542	بارادايس	US	Paradise
+115276	بار	ME	Bar
+104703	بيليبي	RU	Belebey
+208750	بريفيدزا	SK	Prievidza
+208110	بانسكا شتيفنيتسا	SK	Banská Štiavnica
+844016	باسكو	US	Pasco
+322828	برتشكو	BA	Brčko
+1000446	باكروفسك	UA	Pokrovsk
+1346536	بينينغ	CN	Puning
+272680	بصرى	SY	Bosra
+9300	بيرناو باي برلين	DE	Bernau bei Berlin
+1382	بيران	SI	Piran
+42154	بيونجتايك	KR	Pyeongtaek
+34111	بوتسالو	IT	Pozzallo
+860452	بيلاسبور	IN	Bilaspur
+342803	بورتسموث	US	Portsmouth	فرجينيا
+798382	بهوي	IN	Bhuj
+14938	برنبورغ	DE	Bernburg
+209096	بيرنلي	GB	Burnley
+760153	بهروش	IN	Bharuch
+336966	بنها	EG	Benha
+7977	بريوزيرسك	RU	Priozersk
+19157	بيرفورالسك	RU	Pervouralsk
+948448	برعو		Burao
+80012	باين بلاف	US	Pine Bluff
+815979	بيلفلاوير	US	Bellflower
+746718	بيركنهيد	GB	Birkenhead
+2916599	باقة الغربية		Baqa al-Gharbiyye
+817279	بني ملال	MA	Beni Mellal
+4113	بولهايم	DE	Pulheim
+737822	برغمة	TR	Bergama
+211870	بيزلي	GB	Paisley
+990716	بورتوفيخو	EC	Portoviejo
+7019	آلباشتاد	DE	Albstadt
+49200	بوتكيت	US	Pawtucket
+648298	بونيا	CD	Bunia
+146497	بيريهوفي	UA	Berehove
+7074	بينهبرغ	DE	Pinneberg
+3989	برغهايم	DE	Bergheim
+525618	بريزيدينت برودينت	BR	Presidente Prudente
+838762	بوينا بارك	US	Buena Park
+695556	بريان	US	Bryan
+720087	بيتالوما	US	Petaluma
+16145	باد هرسفلد	DE	Bad Hersfeld
+259893	بروك ان دير مور	AT	Bruck an der Mur
+11026	بيكالونغان	ID	Pekalongan
+51594	بوينتي آلتو	CL	Puente Alto
+598985	بجساراي	IN	Begusarai
+132832	بوديونوفسك	RU	Budyonnovsk
+805515	بلقاش	KZ	Balkhash
+45400	بورت أرثر	US	Port Arthur
+984677	بلانتيشن	US	Plantation
+73639	بوغراديك	AL	Pogradec
+830149	باريس	US	Paris	تكساس
+870103	باثين	MM	Pathein
+982550	بيرلاند	US	Pearland
+34180	برانتفورد	CA	Brantford
+1686	بوتوان	PH	Butuan
+335322	بوانت-آه-بيتر	FR	Pointe-à-Pitre
+158910	بوريسبيل	UA	Boryspil
+810998	باتل كريك	US	Battle Creek
+203344	باجا	HU	Baja
+847596	بونتياك	US	Pontiac	ميشيغان
+234178	بانجور	GB	Bangor
+630805	بنجكنت	TJ	Panjakent
+6850	باينه	DE	Peine
+1771762	بورنيا	IN	Purnia
+170433	باسيك	US	Passaic
+989988	بلايا ديل كارمن	MX	Playa del Carmen
+7248	بوكيتنغي	ID	Bukittinggi
+503852	باراناغوا	BR	Paranaguá
+584451	بيثيسدا	US	Bethesda
+470380	برشيروف	CZ	Přerov
+985592	بيرث أمبوي	US	Perth Amboy
+818364	بنتونفيل	US	Bentonville
+927173	بورتيرفيل	US	Porterville
+864128	بروكلن بارك	US	Brooklyn Park
+639674	بانفورا	BF	Banfora
+11450	بروبولينغو	ID	Probolinggo
+273114	بوزيغا	HR	Požega
+321074	بييشتاني	SK	Piešťany
+379509	بويرتو لا كروز	VE	Puerto La Cruz
+45114	بايده	EE	Paide
+4192	برغكامن	DE	Bergkamen
+487971	باد رايشنهال	DE	Bad Reichenhall
+525647	باسو فوندو	BR	Passo Fundo
+851292	برايا غراندي	BR	Praia Grande
+208209	بينزانس	GB	Penzance
+983609	بيرريس	US	Perris
+1918837	بوغرا	BD	Bogura
+582121	برادنتون	US	Bradenton
+281248	بيتسبورغ	US	Pittsburg	كاليفورنيا
+254165	بيشوفسهوفن	AT	Bischofshofen
+1094207	بلدية تشواني	ZA	City of Tshwane Metropolitan Municipality
+544733	برج بوعريريج	DZ	Bordj Bou Arréridj
+489911	برايزاخ	DE	Breisach
+490670	باد إمس	DE	Bad Ems
+695417	بريميرتون	US	Bremerton
+470445	بروستيوف	CZ	Prostějov
+623549	بويرتو دي لا كروث	ES	Puerto de la Cruz
+537214	برنتسلاو	DE	Prenzlau
+5758	باد آيبلينغ	DE	Bad Aibling
+202852	بليد	SI	Bled
+862711	بارما	US	Parma	أوهايو
+860210	برهامبور	IN	Brahmapur
+132698	بوريسوغليبسك	RU	Borisoglebsk
+559834	بهاراتبور	IN	Bharatpur
+329485	باركرسبورغ	US	Parkersburg
+949833	باوليستا	BR	Paulista
+278221	بيرتشسغادن	DE	Berchtesgaden
+179387	بيتشورا	RU	Pechora
+104559	بالاخنا	RU	Balakhna
+863890	بنيامينا-جفعت عدا		Binyamina-Giv'at Ada
+846426	برينتوود	US	Brentwood	كاليفورنيا
+54136	بيبودي	US	Peabody
+7036	برول	DE	Brühl
+4108	باد زالتسوفلن	DE	Bad Salzuflen
+5979	بيماتانغسياتار	ID	Pematangsiantar
+842869	برذعة	AZ	Barda
+548441	بورتغاليتي	ES	Portugalete
+804878	بالدوين بارك	US	Baldwin Park
+812646	باي تاون	US	Baytown
+158245	بيسك	CZ	Písek
+8252	بيرغونج	NP	Birgunj
+49191	بورتسموث	US	Portsmouth	نيوهامبشير
+652895	بيريستيري	GR	Peristeri
+1209404	با آن	MM	Hpa-An
+16015	بالينغن	DE	Balingen
+208352	بورجومي	GE	Borjomi
+808535	بارنستابل	US	Barnstable
+9536	باد دوبران	DE	Bad Doberan
+14868	بوكستهوده	DE	Buxtehude
+104717	بيلوفو	RU	Belovo
+63129	باكور	PH	Bacoor
+849292	بيدرو خوان كاباليرو	PY	Pedro Juan Caballero
+581478	بريتسلاف	CZ	Břeclav
+252949	برايتون	US	Brighton	كولورادو
+810196	باسينجستوك	GB	Basingstoke
+207408	بطس	HU	Vác
+514136	بيونغسونغ	KP	Pyongsong
+643040	بيليفيو	US	Bellevue	نبراسكا
+21169	بيتيو	SE	Piteå
+925925	باسيفيكا	US	Pacifica
+105133	بيرسك	RU	Birsk
+1568095	بونتا كانا	DO	Punta Cana
+2707	بيكوم	DE	Beckum
+14957	بابنبورغ	DE	Papenburg
+6858	باد أوينهاوزن	DE	Bad Oeynhausen
+79892	بلفيل	US	Belleville
+760146	بهيلوارة	IN	Bhilwara
+495428	برتن	DE	Bretten
+75961	بينان	PH	Biñan
+810963	باتيكالوا	LK	Batticaloa
+749170	بوشكار	IN	Pushkar
+540727	باواي	US	Poway
+5642	بريلون	DE	Brilon
+12434	باد هونيف	DE	Bad Honnef
+516817	ألباني	US	Albany	أوريغن
+2918596	بني نعيم		Bani Na'im
+986528	باكيي	US	Buckeye
+302612	بري	US	Brea
+105360	بور	RU	Bor
+49663	بالزرس	LI	Balzers
+63939	بادن	CH	Baden
+580182	برلنغتون	US	Burlington	آيوا
+522620	باد نوينار-آرفايلر	DE	Bad Neuenahr-Ahrweiler
+610463	بالم كوست	US	Palm Coast
+332310	بيليول	FR	Bailleul
+30599	بليكو	VN	Pleiku
+15774	بيلوريتشينسك	RU	Belorechensk
+841296	بشيبرام	CZ	Příbram
+854914	بهاتبارا	IN	Bhatpara
+104609	بارابينسك	RU	Barabinsk
+1028231	بسغات زئيف		Pisgat Ze'ev
+828706	بيكو ريفيرا	US	Pico Rivera
+79509	براتفيل	US	Prattville
+5954	بنجاي	ID	Binjai
+864130	بلاسينتيا	US	Placentia
+179407	بيتشوري	RU	Pechory
+936753	بليموث	US	Plymouth	منيسوتا
+204091	بالديسكي	EE	Paldiski
+986263	بالاكليا	UA	Balakliia
+177908	بافلوفسك بوساد	RU	Pavlovsky Posad
+945388	بولادلي	TR	Polatlı
+61942	باد مرغنتهايم	DE	Bad Mergentheim
+132714	بوروفيتشي	RU	Borovichi
+544890	بلينفيلد	US	Plainfield	نيوجيرسي
+805876	باليكتشي	KG	Balykchy
+256711	بنبري	AU	Bunbury
+814900	بيت جن		Beit Jann
+643207	بهبهان	IR	Behbahan
+927134	باراماونت	US	Paramount
+1000404	بريلوكي	UA	Pryluky
+393495	بلبيس	EG	Belbis
+813431	بيومونت	US	Beaumont
+893274	بور	SS	Bor
+1643864	بارنايبا	BR	Parnaíba
+7067	بيتيغهايم-بيسينغن	DE	Bietigheim-Bissingen
+184200	بروخالدني	RU	Prokhladny
+453	بوركن	DE	Borken
+179336	بويالوب	US	Puyallup
+54138	بيفرلي	US	Beverly	ماساتشوستس
+207470	بييلو بوليي	ME	Bijelo Polje
+11449	باسوروان	ID	Pasuruan
+15901	بوستوينا	SI	Postojna
+808797	بارا مانسا	BR	Barra Mansa
+14181	بنجاربارو	ID	Banjarbaru
+132829	بوغوروسلان	RU	Buguruslan
+896048	بوينتون	US	Boynton Beach
+499174	بارستاو	US	Barstow
+312209	بويا	CM	Buea
+30687	بونتاريناس	CR	Puntarenas
+79432	بولهيد سيتي	US	Bullhead City
+56069	بونتا دل إيستي	UY	Punta del Este
+815903	بوخنية	PL	Bochnia
+590205	برينس جورج، كولومبيا البريطانية	CA	Prince George
+548652	بينتو غونسالفيس، ريو غراندي دو سول	BR	Bento Gonçalves
+983540	بولمان	US	Pullman
+14947	باكنانغ	DE	Backnang
+9803	برونسوم	NL	Brunssum
+465104	برودي	UA	Brody
+877897	بوسير سيتي	US	Bossier City
+844878	بو	SL	Bo
+748028	بويرتو مادرين	AR	Puerto Madryn
+541435	بويرتو مالدونادو	PE	Puerto Maldonado
+5974	بادانغ	ID	Padangsidimpuan
+319787	بوفاجسكا بيستريتسا	SK	Považská Bystrica
+14954	بورتا فستفاليكا	DE	Porta Westfalica
+34227	بيلفيل	CA	Belleville
+211968	بازين	HR	Pazin
+1017948	بتلر	US	Butler	بنسيلفانيا
+382481	بودينغن	DE	Büdingen
+755142	باوي	US	Bowie	ماريلند
+496391	باد كروتسينغن	DE	Bad Krozingen
+876191	بيكسكيل	US	Peekskill
+273964	بيوسوليل	FR	Beausoleil
+973513	بالوسا	BR	Palhoça
+737925	بار	UA	Bar
+47822	بري	GB	Bury
+889588	بوديلسك	UA	Podilsk
+64087	بار	CH	Baar
+177839	بافلوفو	RU	Pavlovo
+2920214	بيت داغان		Beit Dagan
+45100	بولفا	EE	Põlva
+816099	بيلمونت	US	Belmont	كاليفورنيا
+16101	برينتري	US	Braintree
+470394	بينيشوف	CZ	Benešov
+104658	بيلايا كاليتفا	RU	Belaya Kalitva
+16105	باد ناوهايم	DE	Bad Nauheim
+796669	بهيواني	IN	Bhiwani
+556352	باد بيرمونت	DE	Bad Pyrmont
+465312	برزنو	SK	Brezno
+262669	بورغهاوزن	DE	Burghausen
+105023	بيريوزوفسكي، سفيردلوفسك أوبلاست	RU	Beryozovsky
+736061	باندوندو	CD	Bandundu
+986867	بورلينغامي	US	Burlingame
+211343	بلييفليا	ME	Pljevlja
+974642	بندامونهانغابا	BR	Pindamonhangaba
+185404	بوندابيرج	AU	Bundaberg
+498078	باد آرولزن	DE	Bad Arolsen
+104654	بيجيتسك	RU	Bezhetsk
+212381	بيرزيت		Birzeit
+818106	بينوني	ZA	Benoni
+926713	بارينتينس	BR	Parintins
+385825	باركر	US	Parker	كولورادو
+776930	بيتيربوروغ	CA	Peterborough
+827041	بيرون	CZ	Beroun
+1006240	بلكاد	IN	Palakkad
+991400	بويرتو باريوس	GT	Puerto Barrios
+204239	باريندريخت	NL	Barendrecht
+695411	بالم بيتش	US	Palm Beach
+794351	بيقوز	TR	Beykoz
+104374	بايماك	RU	Baymak
+995695	بويرتو كابيلو	VE	Puerto Cabello
+104345	بافلي	RU	Bavly
+1000222	بورت هورون	US	Port Huron
+659424	بيزينوك	SK	Pezinok
+576273	بارك ريدج	US	Park Ridge
+9093	بولاخ	CH	Bülach
+377736	بيل	US	Bell
+736586	بورنسفيل	US	Burnsville
+863461	بيمبو	CF	Bimbo
+793424	بيريجاني	UA	Berezhany
+654259	بوكوبا	TZ	Bukoba
+509324	بطنوس	TR	Patnos
+852591	بنما سيتي	US	Panama City
+516581	باوناتال	DE	Baunatal
+814748	بايليو	CN	Beiliu
+522459	باد هاغزبورغ	DE	Bad Harzburg
+119140	باخي، ريو غراندي دو سول	BR	Bagé
+213898	بروزة	GR	Preveza
+817216	باسوس دي كالداس	BR	Poços de Caldas
+68308	بيول	CH	Bulle
+11434	باتو	ID	Batu
+859362	بيغ سبرينغ	US	Big Spring
+895459	بولينغ غرين	US	Bowling Green	أوهايو
+704978	باثرست	AU	Bathurst
+79973	بيسمير	US	Bessemer
+994159	بالم بيتش غاردنز	US	Palm Beach Gardens
+913225	باسكاغولا	US	Pascagoula
+528941	بيتونيا		Beitunia
+638621	باهرايتش	IN	Bahraich
+16082	باد فيلبل	DE	Bad Vilbel
+897232	براغانكا باوليستا	BR	Bragança Paulista
+496050	باد زغهبرغ	DE	Bad Segeberg
+9811	بارله ناساو	NL	Baarle-Nassau
+890122	بولهراد	UA	Bolhrad
+105179	بلاغوفيشتشينسك، جمهورية باشكورتوستان	RU	Blagoveshchensk
+11441	بليتار	ID	Blitar
+258974	بيتبورغ	DE	Bitburg
+14892	بوخهولتس إن در نوردهايده	DE	Buchholz in der Nordheide
+986261	بارناميريم	BR	Parnamirim
+578072	بروين	US	Berwyn
+489806	بلدة ميلك	AT	Melk
+559010	بارشيم	DE	Parchim
+270734	بروكن هيل	AU	Broken Hill
+104538	باكسان	RU	Baksan
+68311	برغدورف	CH	Burgdorf
+605167	بوتشيفستروم	ZA	Potchefstroom
+874270	باجاديان	PH	Pagadian
+815720	بيل غاردينس	US	Bell Gardens
+311975	بوسطن	GB	Boston
+1384520	باريراس	BR	Barreiras
+944507	بيندلينتون	US	Pendleton
+10744	بورنا	DE	Borna
+754768	بارتيزانسكى	SK	Partizánske
+9997	بورنه، أوفرآيسل	NL	Borne
+892635	بونيتا سبرنغز	US	Bonita Springs
+182871	بوليفسكوي	RU	Polevskoy
+157525	بوريسلاف	UA	Boryslav
+1659768	بريانكا		Brianka
+498048	بيمبا	MZ	Pemba
+984377	بادوكا	US	Paducah
+817301	بنيسيا	US	Benicia
+6634626	بالي	IN	Pali
+984825	بورين	US	Burien
+525632	بورغ باي ماغدبورغ	DE	Burg
+704257	ألباني	AU	Albany
+22901	باد دوركهايم	DE	Bad Dürkheim
+64099	بروغ	CH	Brugg
+430939	بيت إيل		Beit El
+881140	بلين	US	Blaine	منيسوتا
+1088792	بلدة ليكوود	US	Lakewood
+15845	بيتونغ	ID	Bitung
+731805	بلدة جاور	PL	Jawor
+208200	براني	ME	Berane
+79374	بنتون	US	Benton	أركنساس
+949798	بوسو أليغري	BR	Pouso Alegre
+1625598	بوتوكاتو	BR	Botucatu
+462461	بور	RS	Bor
+740499	بيشوفتو	ET	Bishoftu
+783210	براكنيل	GB	Bracknell
+671892	بارو إنفورنس	GB	Barrow-in-Furness
+858801	بولدر سيتي	US	Boulder City
+865828	برنين كيبي	NG	Birnin Kebbi
+657734	بيرتوا	CM	Bertoua
+81717	بيشوفسفيردا	DE	Bischofswerda
+671480	ألباني	US	Albany	كاليفورنيا
+832387	بيتيندورف	US	Bettendorf
+730430	بيمدجي	US	Bemidji
+586179	بودن	SE	Boden
+310892	الباب	SY	al-Bab
+586710	بيفدين	UA	Pivdenne
+178090	بارتيزانسك	RU	Partizansk
+504579	باد فوريسهوفن	DE	Bad Wörishofen
+985301	بورت أورنج	US	Port Orange
+574332	بادبنتهايم	DE	Bad Bentheim
+934511	بابندريخت	NL	Papendrecht
+569680	بوتسباخ	DE	Butzbach
+648784	البيّض	DZ	El Bayadh
+11283	بوتوال	NP	Butwal
+809450	برتلسفيل	US	Bartlesville
+27918	باد رابناو	DE	Bad Rappenau
+586528	باسو روبليس	US	Paso Robles
+863330	بيلوهيرسك	UA	Bilohirsk
+132739	برونيتسي	RU	Bronnitsy
+712644	بارامولا	IN	Baramulla
+61432	براندون	CA	Brandon
+7263152	بيلوس	GR	Pylos
+2915758	بني عايش		Bnei Ayish
+82917	بفولندورف	DE	Pfullendorf
+1806100	باراوابيباس	BR	Parauapebas
+191099	بيتريتش	BG	Petrich
+492538	برغن آوف روغن	DE	Bergen auf Rügen
+521148	بوبارد	DE	Boppard
+518785	بوتمبو	CD	Butembo
+104545	بالابانوفو	RU	Balabanovo
+849497	البيرة	TR	Birecik
+1018144	بارل	ZA	Paarl
+263238	برونزويك	US	Brunswick	أوهايو
+516500	بفونغسشتات	DE	Pfungstadt
+319445	بيلجوراج	PL	Biłgoraj
+886915	بلايث	US	Blythe
+764754	باري سانت أدموندز	GB	Bury St Edmunds
+550032	بروكهيفن	US	Brookhaven
+2655774	البعينة		Bu'eine Nujeidat
+303046	بوثيل	US	Bothell
+950926	بليسانت هيل	US	Pleasant Hill
+522362	باد زكينغين	DE	Bad Säckingen
+146690	بريكستون	GB	Brixton
+505955	بلاوبويرن	DE	Blaubeuren
+772596	بفلوغرفيل	US	Pflugerville
+7261	باياكومبو	ID	Payakumbuh
+807311	بارباسينا	BR	Barbacena
+505534	بول	DE	Bühl
+2233290	بيفركريك	US	Beavercreek
+10391	بنجر	ID	Banjar
+320487	براغانسا	BR	Bragança
+736131	ألبلاسردام	NL	Alblasserdam
+720714	باكدشت	IR	Pakdasht
+852584	بورت أنجلوس	US	Port Angeles
+79940	بيج	US	Page
+482976	بريغهام سيتي	US	Brigham City
+744550	بيلتون	US	Belton	تكساس
+13765	بويغثيردا	ES	Puigcerdà
+42155	بوتشون	KR	Pocheon
+2467031	بئر المكسور		Bir al-Maksur
+2915001	البقيعة		Peki'in
+157035	بيوكهبورغ	DE	Bückeburg
+14128	بيما	ID	Bima
+628178	بوبفينغن	DE	Bopfingen
+984571	باتوس دي ميناس	BR	Patos de Minas
+246369	بيت فُورِيك		Beit Furik
+104764	بيلوزيرسك	RU	Belozersk
+916988	بريكاما	GM	Brikama
+27176	الباحة	SA	Al Bahah
+104367	بايكالسك	RU	Baykalsk
+242992	بهافا نجر	IN	Bhavnagar
+814594	بهشهر	IR	Behshahr
+105056	بيكين	RU	Bikin
+245292	بيدبورغ	DE	Bedburg
+810916	بطال غازي	TR	Battalgazi district
+812071	باي سيتي	US	Bay City	تكساس
+184346	بوشتشينو	RU	Pushchino
+799788	بافاتا	GW	Bafatá
+1719	بالانغا	PH	Balanga
+588338	باركلاند	US	Parkland	فلوريدا
+178105	بيفيك	RU	Pevek
+6852	بورنهايم	DE	Bornheim
+105342	بولشوي كامين	RU	Bolshoy Kamen
+51093	بينكو	CL	Penco
+184220	بوغاتشيوف	RU	Pugachyov
+816753	بيسني	TR	Besni
+104646	باريش	RU	Barysh
+16022	بارزينغهاوزن	DE	Barsinghausen
+960468	بابيليون	US	Papillion
+55378	بويرتو جواسيو	AR	Puerto Iguazú
+328104	بلانكنبرغ	BE	Blankenberge
+1444005	بلاكفوت	US	Blackfoot
+2533232	بديا		Biddya
+104354	باغراشينوفسك	RU	Bagrationovsk
+804035	برجي	LT	Biržai
+483219	بونتيفول	US	Bountiful
+1844446	بيرفوميسك	UA	Sokolohirsk
+16109	برامشه	DE	Bramsche
+862612	بوندي	IN	Bundi
+809009	باري	GB	Barry
+165662	إلبورخ	NL	Elburg
+998669	بلاتسبورغ	US	Plattsburgh
+285816	بلاكسبرغ	US	Blacksburg
+817269	بني	CD	Beni
+490319	بفافنهوفن أن در إلم	DE	Pfaffenhofen an der Ilm
+184193	بروتفينو	RU	Protvino
+498540	برلهبرغ	DE	Perleberg
+1001440	بيتيونفيل	HT	Pétion-Ville
+132846	بوينسك	RU	Buinsk
+805554	بالتا	UA	Balta
+797568	باباويو	EC	Babahoyo
+244230	بني وليد	LY	Bani Walid
+982477	بورت لافاكا	US	Port Lavaca
+58337	بانف	CA	Banff
+502662	باد زالتسونغن	DE	Bad Salzungen
+8133	برايوموليه	ID	Prabumulih
+525960	بلانكنبورغ	DE	Blankenburg
+1750870	بابيلون	US	Babylon
+913476	ألبرت ليا	US	Albert Lea
+956008	باولو أفونسو	BR	Paulo Afonso
+2651477	بسمة طبعون		Basmat Tab'un
+15236	بوكسيتوغورسك	RU	Boksitogorsk
+644663	بورتمور	JM	Portmore
+165131	باد موسكاو	DE	Bad Muskau
+807830	باربرتون	US	Barberton	أوهايو
+1016633	برلنغتون	US	Burlington	كارولاينا الشمالية
+2915523	بقعاثا		Buq'ata
+105223	بوغدانوفيتش	RU	Bogdanovich
+806903	بانينغ	US	Banning
+14636	باري باري	ID	Parepare
+81241	بايرسبرون	DE	Baiersbronn
+155226	باد أولدزلوه	DE	Bad Oldesloe
+967367	بانابو	PH	Panabo
+83190	باد زاولغاو	DE	Bad Saulgau
+386626	بيكرينغ	CA	Pickering
+83032	باد أوراخ	DE	Bad Urach
+927485	بليسرفيل	US	Placerville
+909993	برنتوود	GB	Brentwood
+806160	بانبوري	GB	Banbury
+374697	بريسكوت فالي	US	Prescott Valley
+522513	باد شوسنريد	DE	Bad Schussenried
+511964	بطرسبرغ	US	Petersburg
+814033	بيد	IN	Beed
+982448	بلينفيو	US	Plainview	تكساس
+4881423	بيت عوا		Beit Awwa
+497060	بلون	DE	Plön
+897435	برينرد	US	Brainerd
+737345	بوست فولز	US	Post Falls
+502646	باد فرديريش شال	DE	Bad Friedrichshall
+2191860	برشيد	MA	Berrechid
+976478	بامبا	US	Pampa
+650908	بوروكيرتو	ID	Purwokerto
+953449	بورلامار	VE	Porlamar
+2151669	بينيلاس بارك	US	Pinellas Park
+1249932	بهاولنجر	PK	Bahawalnagar
+42098	بوريونغ	KR	Boryeong
+329488	بروسكه	BR	Brusque
+913887	بريدجتون	US	Bridgeton
+671431	برينس ألبرت	CA	Prince Albert
+477142	بيتشي	RS	Bečej
+2890909	البعنة		Bi'ina
+49661	بلدية مورين	LI	Mauren
+546905	بسمل	TR	Bismil
+844028	بورلي	US	Burley
+104278	بابييفو	RU	Babaevo
+14495	بونتانغ	ID	Bontang
+263922	بانياس	SY	Baniyas
+26461	بغنيتس	DE	Pegnitz
+105284	بولغار	RU	Bolgar
+51596	بويرتو فاراس	CL	Puerto Varas
+898109	براندون	US	Brandon	فلوريدا
+379010	بلو سبرينغز	US	Blue Springs
+501875	بريمرفورده	DE	Bremervörde
+477170	باتشكا بالانكا	RS	Bačka Palanka
+709254	بتالا	IN	Batala
+193478	بودا	HU	Buda
+179252	بوخن	DE	Buchen
+685335	بورتسموث	US	Portsmouth	أوهايو
+185609	بيلفيدير	US	Belvidere
+182857	بترسهاغن	DE	Petershagen
+254801	بوبينغن	DE	Bobingen
+643430	بانه	IR	Baneh
+211318	بيتسوندا	GE	Bichvinta
+505665	برغن	DE	Bergen
+15378	باو باو	ID	Bau Bau
+994144	برونزويك	US	Brunswick	جورجيا
+104707	بيليف	RU	Belyov
+1788891	بينيايس	BR	Pinhais
+1637488	بارريتوس	BR	Barretos
+1020279	بونتو فيخو	VE	Punto Fijo
+544701	بربراتي	CF	Berbérati
+39779	باد موندر	DE	Bad Münder am Deister
+516462	باد فيلدونغن	DE	Bad Wildungen
+1856408	بيدراس نيغراس	MX	Piedras Negras
+501621	باد إيبورغ	DE	Bad Iburg
+908929	برينهام	US	Brenham
+1898112	بون	US	Boone	آيوا
+813745	بيكلي	US	Beckley
+254271	بنتزبرغ	DE	Penzberg
+938238	باتيرسون	US	Patterson	كاليفورنيا
+788794	بينبردج	US	Bainbridge
+204151	بلدة وودبريدج	US	Woodbridge Township
+3096621	برينتوود	US	Brentwood	تينيسي
+572052	بيرل سيتي	US	Pearl City
+951602	بورت دي بيه	HT	Port-de-Paix
+1650462	بروكينغز	US	Brookings	داكوتا الجنوبية
+2467256	بيتشتري سيتي	US	Peachtree City
+799805	بافرة	TR	Bafra
+666957	بورتاغ	US	Portage	إنديانا
+258481	بوخوف	SK	Púchov
+39785	باد زودن آن در تاونوس	DE	Bad Soden am Taunus
+917821	بريستول	US	Bristol	تينيسي
+1152219	بيكر سيتي	US	Baker City
+578328	بيكين	US	Pekin
+105298	بولوغويي	RU	Bologoye
+812892	بيكون	US	Beacon
+856938	بيدفورد	US	Biddeford	مين
+902878	براولي	US	Brawley
+746041	بيتروشاني	RO	Petroșani
+804117	بيانهونجور	MN	Bayankhongor
+981222	براونوود	US	Brownwood
+390096	بادولا	LK	Badulla
+79849	بالمر	US	Palmer	ألاسكا
+1027800	بوتسفيل	US	Pottsville
+493924	بازهفالك	DE	Pasewalk
+270656	بلونسك	PL	Płońsk
+331764	ألبوري	AU	Albury
+6497774	بريدجند	GB	Bridgend
+241450	باد مونستر آيفل	DE	Bad Münstereifel
+891175	بوياركا	UA	Boyarka
+139706	باني بت	IN	Panipat
+893092	بورمه		Borama
+10944	باد برلهبورغ	DE	Bad Berleburg
+1022946	بورتاغ	US	Portage	ميشيغان
+998726	بلاتين	US	Palatine
+177867	بافلوفسك، فورونيج أوبلاست	RU	Pavlovsk
+79386	باراغولد	US	Paragould
+179439	بيونيرسكي	RU	Pionersky
+803903	بينبريج آيلاند	US	Bainbridge Island
+463384	بولتشيزا	AL	Bulqizë
+515423	باد فالدزيه	DE	Bad Waldsee
+183145	بوتشيب	RU	Pochep
+184391	بيت-ياخ	RU	Pyt-Yakh
+105372	بورزيا	RU	Borzya
+530567	إلبي، إسبانيا	ES	Ibi
+1004048	بابنا	BD	Pabna
+1778752	بونكا سيتي	US	Ponca City
+68277	بيوشس سانت غالن	CH	Buchs
+79479	بلهام	US	Pelham
+25430	بادنويلر	DE	Badenweiler
+5542	بلتنبرغ	DE	Plettenberg
+615732	بروكلن	NL	Breukelen
+504513	باد بروكناو	DE	Bad Brückenau
+628172	باكو دو لوميار	BR	Paço do Lumiar
+2467005	بئيري		Be'eri
+890621	بونكور رجيس	GB	Bognor Regis
+643394	بندر تركمان	IR	Bandar Torkaman
+589277	باد ليبنفيردا	DE	Bad Liebenwerda
+813247	بياتريس	US	Beatrice
+516432	باد شفارتاو	DE	Bad Schwartau
+61825	بيزيغهايم	DE	Besigheim
+573230	بايلنغريس	DE	Beilngries
+1012455	ألبينا	US	Alpena
+181548	بوكروفسك	RU	Pokrovsk
+132855	باي	RU	Buy
+812759	باش قلعة	TR	Başkale district
+741876	بياسيتشنو	PL	Piaseczno
+79609	بريتشارد	US	Prichard
+628297	باجو	PH	Bago
+583931	باندو	JP	Bando
+713377	بينغتونغ	TW	Pingtung City
+82615	باربرينو فال دلسا	IT	Barberino Val d'Elsa
+629763	بينولي	US	Pinole
+732879	بغلان	AF	Baghlan
+79675	ألبيرتفيل	US	Albertville
+816137	بلويت	US	Beloit
+555618	بورغدورف	DE	Burgdorf
+1015773	بوريريوا	NZ	Porirua
+788753	بوينيتسى	SK	Bojnice
+7007	بيترفلد-فولفن	DE	Bitterfeld-Wolfen
+549849	بانوفتس ناد بيبرافو	SK	Bánovce nad Bebravou
+377601	بوا	BR	Poá
+983853	بورت هوينيمي	US	Port Hueneme
+813867	بيدفورد	US	Bedford	تكساس
+948149	بالوس فيرديس إستيتس	US	Palos Verdes Estates
+179372	بيتوشكي	RU	Petushki
+509566	بلاتلينغ	DE	Plattling
+570301	بيدمونت	US	Piedmont	كاليفورنيا
+9816	بيست، هولندا	NL	Best
+149144	باخماتش	UA	Bakhmach
+1380988	باتافيا	US	Batavia	نيويورك
+815783	بيلا فيستا	US	Bella Vista
+184095	بريمورسكو-أختارسك	RU	Primorsko-Akhtarsk
+5988644	بندرو	IQ	Pendro
+6419912	بوربندر	IN	Porbandar
+809451	بارتليت	US	Bartlett	تينيسي
+329437	بلجق	BG	Balchik
+821244	برلين	US	Berlin	نيوهامبشير
+805946	بمباري	CF	Bambari
+1998371	براندون	US	Brandon	مسيسيبي
+105235	بوغوروديتسك	RU	Bogoroditsk
+268619	بابا إسكي	TR	Babaeski
+14635	بالوبو	ID	Palopo
+794382	بك بازاري	TR	Beypazarı
+216307	بيرغوس	GR	Pyrgos
+978232	بيكوس	US	Pecos
+501639	براكة	DE	Brake
+150120	بلومزبري	GB	Bloomsbury
+4849622	بلعا		Bal'a
+117514	باسيفيك غروف	US	Pacific Grove
+981820	بورليسون	US	Burleson
+994280	برونتال	CZ	Bruntál
+139104	بروسار	CA	Brossard
+269523	بيراتين	UA	Pyriatyn
+132718	بوروفسك	RU	Borovsk
+504634	باد شتافلشتاين	DE	Bad Staffelstein
+516635	برونسبوتل	DE	Brunsbüttel
+102659	بيلوكوريخا	RU	Belokurikha
+105243	بوغورودسك	RU	Bogorodsk
+740800	باكس	HU	Paks
+849109	بوتشاتش	UA	Buchach
+499873	بورغفيدل	DE	Burgwedel
+105116	بيليبينو	RU	Bilibino
+850676	بلانسكو	CZ	Blansko
+502755	باد فيلدباد	DE	Bad Wildbad
+396512	بترينجا	HR	Petrinja
+523709	بليزكاستل	DE	Blieskastel
+182935	بوليارني	RU	Polyarny
+993458	بريور ليك	US	Prior Lake
+117181	البستان	TR	Elbistan
+53751	براكنهايم	DE	Brackenheim
+53081	بالر	PH	Baler
+518368	باد لانغنزالتسا	DE	Bad Langensalza
+482842	بليزانت غروف	US	Pleasant Grove
+1998349	بيارل	US	Pearl
+953543	بونتا غوردا	US	Punta Gorda
+2672826	بوجة	TR	Buca district
+152828	البوكمال	SY	Abu Kamal
+27907	بيتتشا	SK	Bytča
+265110	بوشلو	DE	Buchloe
+577829	بلو أيلاند	US	Blue Island
+242149	براكل	DE	Brakel
+105010	بيريوزوفسكي، كيميروفو أوبلاست	RU	Beryozovsky
+805392	بالوين	US	Ballwin
+967086	بوفالو غروف	US	Buffalo Grove
+178857	بيتروفسك	RU	Petrovsk
+812715	بایرام علی	TM	Baýramaly
+576876	باتافيا	US	Batavia	إلينوي
+105208	بلاغودارني	RU	Blagodarny
+104299	بابوشكين	RU	Mysovsk
+498256	باساكا	LV	Bauska
+544908	بوتلينغن	DE	Püttlingen
+525612	براونفلز	DE	Braunfels
+523642	باد بلتسيغ	DE	Bad Belzig
+891240	بوكي	GN	Boké
+168646	بلمبرغ	DE	Blomberg
+523987	باد برامشتيت	DE	Bad Bramstedt
+105323	بولخوف	RU	Bolkhov
+633004	باد زالتسدتفورت	DE	Bad Salzdetfurth
+290504	بيسكو	PE	Pisco
+79584	بيل سيتي	US	Pell City
+578150	بربانك	US	Burbank	إلينوي
+1637	بيرجيدورف	DE	Bergedorf
+155622	بيرنكاستل-كويز	DE	Bernkastel-Kues
+522349	باد ليبنتسل	DE	Bad Liebenzell
+516552	بابنهاوزن	DE	Babenhausen
+183404	بيورن	DE	Büren
+200894	بايسفايلر	DE	Baesweiler
+1924825	بيثاني	US	Bethany
+330678	برينفيلي	US	Prineville
+898857	برانسون	US	Branson
+929519	بروكلن سنتر	US	Brooklyn Center
+1273644	بيكين	SN	Pikine
+808532	بارنستيبل	GB	Barnstaple
+606294	بروم	AU	Broome
+183307	باد ليبشبرينغه	DE	Bad Lippspringe
+177280	باد أباخ	DE	Bad Abbach
+486570	باد غاندرسهايم	DE	Bad Gandersheim
+135970	بيلار	PY	Pilar
+80022	بيثل	US	Bethel	ألاسكا
+1966384	باتوس	BR	Patos
+104773	بيلومورسك	RU	Belomorsk
+623464	باد كوتستينغ	DE	Bad Kötzting
+127389	بيشهر	TR	Beyşehir
+606153	بورت ماكواري	AU	Port Macquarie
+3285145	البترون	LB	Batroun
+742835	بالما سوريانو	CU	Palma Soriano
+501865	باسوم	DE	Bassum
+491118	باد روداخ	DE	Bad Rodach
+988590	بروش غدانسكي	PL	Pruszcz Gdański
+985250	بايسون	US	Payson	أريزونا
+427655	باد فراينفالده	DE	Bad Freienwalde
+279629	بوكينغ	DE	Pocking
+1762823	بيدفورد	US	Bedford	إنديانا
+585790	بروكهافن	US	Brookhaven	مسيسيبي
+482993	بارك سيتي	US	Park City	يوتا
+805451	بيليمينا	GB	Ballymena
+1886688	بيرد	AM	Berd
+814163	بيفيل	US	Beeville
+8130	باغار عالم	ID	Pagar Alam
+904354	بريكنريدج	US	Breckenridge	كولورادو
+391747	بيومبا	RW	Byumba hospital
+183093	بورونايسك	RU	Poronaysk
+104530	باكال	RU	Bakal
+10976	برغنويشتات	DE	Bergneustadt
+482891	برايس	US	Price
+2623238	بير هداج		Bir Hadaj
+935482	بورت أوركارد	US	Port Orchard
+79720	بيسبي	US	Bisbee
+985579	باسوس، ميناس جيرايس	BR	Passos
+15301	بودبوروجيي	RU	Podporozhye
+5274	بالفه	DE	Balve
+1001339	بويرتو نتالز	CL	Puerto Natales
+105253	بوغوتول	RU	Bogotol
+311098	باد نوياشتات آن در زاله	DE	Bad Neustadt an der Saale
+386657	بيرو	US	Peru	إنديانا
+548807	بيرازاتيغي	AR	Berazategui
+1027734	بينغشيانغ، قوانغشي	CN	Pingxiang
+642856	برمت	AL	Përmet
+736905	بوتا	CD	Buta
+757855	بيوار	IN	Beawar
+890296	بويرن	US	Boerne
+1075057	بوتيفل	UA	Putyvl
+889930	بوهودوخيف	UA	Bohodukhiv
+79427	براينت	US	Bryant
+1979443	بلانت سيتي	US	Plant City
+941310	بيكسبي	US	Bixby
+217131	بوفتيا	RO	Buftea
+105215	بوبروف	RU	Bobrov
+998596	بيكوا	US	Piqua
+569636	بروخكوبل	DE	Bruchköbel
+998689	باينسفيل	US	Painesville
+105272	بودايبو	RU	Bodaybo
+1002205	بوفورد	US	Buford
+997351	بولوني	UA	Polonne
+82274	بلوشينغن	DE	Plochingen
+613246	براوة	SO	Barawa
+1807313	باكابال	BR	Bacabal
+810784	باث	US	Bath
+71095	بورغشتيت	DE	Burgstädt
+1004822	بومبا	CD	Bumba
+894012	برناوة	TR	Bornova district
+384264	بورلادينغن	DE	Burladingen
+105264	بوغوتشار	RU	Boguchar
+558512	باد كامبرغ	DE	Bad Camberg
+815891	بيل فونتين	US	Bellefontaine
+183106	بورخوف	RU	Porkhov
+1701099	بيلوند	DK	Billund
+863741	بيزين	JP	Bizen
+1026460	بوريرام	TH	Buri Ram
+81743	بولسنيتز	DE	Pulsnitz
+639476	بوركوف	UA	Pokrov
+986304	بالم سبرنغز	US	Palm Springs
+809580	بارتو	US	Bartow
+897320	براهمانباريا	BD	Brahmanbaria
+275863	بري	BE	Bree
+853012	بكسهيل	GB	Bexhill-on-Sea
+806478	بنجاسو	CF	Bangassou
+797036	بريبولييه	RS	Prijepolje
+245579	بورشايد	DE	Burscheid
+661540	البيني	US	Alpine	تكساس
+50886	بالنشتيت	DE	Ballenstedt
+184185	بروليتارسك	RU	Proletarsk
+643187	بابلسر	IR	Babolsar
+522541	باد شفالباخ	DE	Bad Schwalbach
+813376	بيافورت	US	Beaufort
+654019	بريبور	CZ	Příbor
+242195	باد دربورغ	DE	Bad Driburg
+744704	بلدية كيميارفي	FI	Kemijärvi
+1063053	باردستاون	US	Bardstown
+1249801	باكبتان	PK	Pakpattan
+2903283	بيت ليد		Beit Lid
+593324	برمنغهام	US	Birmingham	ميشيغان
+1004653	بازارجق	TR	Pazarcık
+570287	بيسمو بيتش	US	Pismo Beach
+79687	بيتسفيل	US	Batesville	أركنساس
+988147	بولانق	TR	Bulanık
+3180809	بيريا	US	Berea	كنتاكي
+574912	بونتياك	US	Pontiac	إلينوي
+859621	بيغا	TR	Biga
+368856	بولوهي	UA	Polohy
+1075852	بنما سيتي بيتش	US	Panama City Beach
+276746	باباتي	TZ	Babati
+1694	بايوجان	PH	Bayugan
+572615	بيزكو	DE	Beeskow
+163423	بايرسدورف	DE	Baiersdorf
+720064	بارس أباد	IR	Parsabad
+998647	بيريسبورغ	US	Perrysburg
+558530	بيبرا	DE	Bebra
+18863	برين أم كيمزيه	DE	Prien am Chiemsee
+482941	بايسون	US	Payson	يوتا
+755691	بوداورس	HU	Budaörs
+545359	بفاركيرشن	DE	Pfarrkirchen
+146557	بورشتين	UA	Burshtyn
+811130	باكاو	TL	Baucau
+325708	بسجوت		Psagot
+1913953	بيتسبرغ	US	Pittsburg	كانساس
+242098	بيفرونغن	DE	Beverungen
+668422	بيري	US	Perry	جورجيا
+505896	بورغاو	DE	Burgau
+374242	باد هيرنآلب	DE	Bad Herrenalb
+253284	باد غريسباخ	DE	Bad Griesbach im Rottal
+627144	بروسبريداد	PH	Prosperidad
+817271	بيباي	JP	Bibai
+798812	باداغري	NG	Badagry
+501636	باتنزن	DE	Pattensen
+589515	بورغلنغنفلد	DE	Burglengenfeld
+496489	باد بوخاو	DE	Bad Buchau
+15235	بيكاليوفو	RU	Pikalyovo
+321111	بريل سور رويا	FR	Breil-sur-Roya
+144856	بونهام	US	Bonham
+606268	بورت لينكولن	AU	Port Lincoln
+862041	بارو	BT	Paro
+104957	بيلويارسكي	RU	Beloyarsky
+892441	بونقور	TD	Bongor
+179464	بلافسك	RU	Plavsk
+988821	بورتاليس	US	Portales
+914015	بريدجووتر	GB	Bridgwater
+988952	بليموث	US	Plymouth	إنديانا
+815854	بل غليد	US	Belle Glade
+2777855	بيت سيرا		Beit Sira
+162079	بوخفيستنيفو	RU	Pokhvistnevo
+985486	باهرومب	US	Pahrump
+816096	بيلمونت	US	Belmont	ماساتشوستس
+535646	بلاوشتاين	DE	Blaustein
+1925098	بيكيرينغتون	US	Pickerington
+894513	بوسنجوة	CF	Bossangoa
+182918	بوليارنيي زوري	RU	Polyarnye Zori
+79855	بواز	US	Boaz
+892694	بيكايون	US	Picayune
+500171	بريتس	DE	Preetz
+953769	بولنيس	SE	Bollnäs
+509952	بريتسفالك	DE	Pritzwalk
+975601	بيريتون	US	Perryton
+573182	بتولمايذا	GR	Ptolemaida
+1022776	بورت شارلوت	US	Port Charlotte
+993453	بوسايروس	US	Bucyrus
+653420	بولنيسي	GE	Bolnisi
+955462	بوبلار بلوف	US	Poplar Bluff
+179495	بوفورينو	RU	Povorino
+1000073	بلهريموف	CZ	Pelhřimov
+657810	بوني ليك	US	Bonney Lake
+987142	بافلو	US	Buffalo
+760555	بيريزان	UA	Berezan
+18242285	بيروني	UZ	Beruniy
+576584	باريس	US	Paris	إلينوي
+571926	باد كونيغسهوفن	DE	Bad Königshofen im Grabfeld
+810678	باستروب	US	Bastrop	تكساس
+591896	بيلوبيليا	UA	Bilopillia
+79401	بليثفيل	US	Blytheville
+388620	بندر لنجة	IR	Bandar Lengeh
+276537	بورغارنيس	IS	Borgarnes
+593193	برهان بور	IN	Burhanpur
+929024	بروكفيلد	US	Brookfield	ويسكونسن
+82770	باد دورهايم	DE	Bad Dürrheim
+720683	برازجان	IR	Borazjan
+287459	بارتليت	US	Bartlett	إلينوي
+2915875	البصة		Al-Bassa
+865146	بريندريغار	NP	Birendranagar
+4119463	بروقين		Bruqin
+504022	بكسباخ	DE	Bexbach
+524974	بيورشتات	DE	Bürstadt
+501609	باد فالينغبوستل	DE	Bad Fallingbostel
+812113	باياوان	PH	Bayawan
+2009595	باركارينا	BR	Barcarena
+491535	باد فيمبفن	DE	Bad Wimpfen
+95091	بيرا	IT	Berra
+633601	بوزين، فوكوكا	JP	Buzen
+755844	بوتوماك	US	Potomac
+1084372	بليسنتفيل	US	Pleasantville
+863795	بينجرفيل	CI	Bingerville
+183345	باد فوننبرغ	DE	Bad Wünnenberg
+968236	بيلتون	US	Belton	ميزوري
+985259	بارلير	US	Parlier
+815570	بيلغراد	US	Belgrade
+810776	بيتسفيل	US	Batesville	مسيسيبي
+955907	بالاتكا	US	Palatka
+15307	بريمورسك	RU	Primorsk
+986013	بريسكيو إزلي	US	Presque Isle
+767752	برايان	US	Bryan
+195955	باكنغهام	GB	Buckingham
+71159	براند-إربيسدورف	DE	Brand-Erbisdorf
+130304	بويرتو كارينيو	CO	Puerto Carreño
+426807	باد بيرغتسابرن	DE	Bad Bergzabern
+52180	بريزيتشي	IT	Presicce
+14946	بيلربك	DE	Billerbeck
+1104739	بيريستين	UA	Berestyn
+105141	بيريوسينسك	RU	Biryusinsk
+2890367	بيت حيفر		Bat Hefer
+178238	بيستوفو	RU	Pestovo
+309505	باد لاوتربرغ	DE	Bad Lauterberg im Harz
+643326	بورت كوكويتلام، كولومبيا البريطانية	CA	Port Coquitlam
+505185	بوسنك	DE	Pößneck
+2349966	بروداتور	IN	Proddatur
+543792	بروسر	US	Prosser
+2898916	بَيتين		Beitin
+179525	بوكاتشي	RU	Pokachi
+541850	بيركنفلد	DE	Birkenfeld
+34047	بروكفيل	CA	Brockville
+594209	بينتولو	MY	Bintulu
+885991	بلوفيلد	US	Bluefield
+818897	بيريا	US	Berea	أوهايو
+671371	باييت	US	Payette
+810683	بات عاين		Bat Ayin
+79775	باي مينيتي	US	Bay Minette
+151876	باد فرانكنهاوزن		Bad Frankenhausen
+770518	بومرداس	DZ	Boumerdès
+126389805	البريج، غزة		Bureij
+179476	بلاست	RU	Plast
+327764	براخاتيتسه	CZ	Prachatice
+6303	باسكي	IT	Baschi
+799843	باجامويو	TZ	Bagamoyo
+812591	بيرقلي	TR	Bayraklı district
+817921	بينينغتون	US	Bennington
+6755	باد لاسفه	DE	Bad Laasphe
+181531	بوكروف	RU	Pokrov
+512111	بوار	CF	Bouar
+998587	بارما هايتس	US	Parma Heights
+708708	بندورف	DE	Bendorf
+2018726	بونفيل	US	Booneville	مسيسيبي
+810999	باتيل غراوند	US	Battle Ground
+506838	باد فورتساخ	DE	Bad Wurzach
+581187	بوجاق	TR	Bucak
+182938	برويسيش أولدندورف	DE	Preußisch Oldendorf
+499318	بريناي	LT	Prienai
+26357	بوغن	DE	Bogen
+879406	بياروزا	BY	Biaroza
+821023	بجين	AL	Peqin
+387411	بورغ كونشتات	DE	Burgkunstadt
+545290	بروكموهل	DE	Bruckmühl
+571940	بودلسدورف	DE	Büdelsdorf
+807939	بارسيلوس	BR	Barcelos
+1911269	برودفيو هايتس	US	Broadview Heights
+153260	باد غودزبرغ	DE	Bad Godesberg
+804712	بالش سبرينغز	US	Balch Springs
+183208	بريفولجسك	RU	Privolzhsk
+6406	باد شانداو	DE	Bad Schandau
+282824	بوسك، لفيفسكا	UA	Busk
+672964	برزاسنيسز	PL	Przasnysz
+3181341	باريس	US	Paris	كنتاكي
+544439	بيليتس	DE	Beelitz
+4702309	البرج		Al-Burj
+812890	بيتشوود	US	Beachwood	أوهايو
+989487	بريري فيليج	US	Prairie Village
+7258	باريامان	ID	Pariaman
+2550281	بلدة كلينتون	US	Clinton Township
+983453	بوفالو	US	Buffalo	وايومنغ
+149921	بارغتيهايد	DE	Bargteheide
+338581	ألبيا	US	Albia
+178870	بيتروفسك-زابايكالسكي	RU	Petrovsk-Zabaykalsky
+893055	بون	US	Boone	كارولاينا الشمالية
+1936339	بوهوسلاف	UA	Bohuslav
+995255	بورلينغتون	US	Burlington	ماساتشوستس
+543342	باد نندورف	DE	Bad Nenndorf
+430708	بيغ بير لاكي	US	Big Bear Lake
+1026627	باراتشينار	PK	Parachinar
+242953	بارنتروب	DE	Barntrup
+921239	بيريغامنيو	AR	Pergamino
+182892	بوليسك	RU	Polessk
+104660	بيلايا خولونيتسا	RU	Belaya Kholunitsa
+885619	بلو أش	US	Blue Ash
+105306	بولوتنويي	RU	Bolotnoye
+558569	باد بيفينسن	DE	Bad Bevensen
+506896	باد فوسينغ	DE	Bad Füssing
+934612	بوغوينو	BA	Bugojno
+257622	باندرا	IN	Bandra
+379121	باد كونيغ	DE	Bad König
+160879	بويتسنبورغ	DE	Boizenburg
+61851	بوكسبرغ	DE	Boxberg
+1630187	بروكينغز	US	Brookings	أوريغن
+1017325	باتيروس	PH	Pateros
+986631	بلينفيلد	US	Plainfield	إنديانا
+1778775	باي سانت لويس	US	Bay St. Louis
+132724	بورودينو	RU	Borodino
+1019207	باتاسكالا	US	Pataskala
+183183	بوشيخونيي	RU	Poshekhonye
+502921	باد فيسزيه	DE	Bad Wiessee
+2890011	بدوئيل		Peduel
+522992	براونلاغه	DE	Braunlage
+387183	باراديس	US	Paradise
+2892151	بوشر	OM	Bawshar
+1774419	بالا	TD	Pala
+525342	بنبروك	US	Benbrook
+1004432	البدندون	TR	Pozantı district
+569668	بلهايم	DE	Pohlheim
+148923	بورشتشيف	UA	Borshchiv
+1014231	باليو فاليرو	GR	Palaio Faliro
+503763	بابنهايم	DE	Pappenheim
+502269	بارك ماناساس	US	Manassas Park
+883831	بلنهيم	NZ	Blenheim
+4881450	بيت إمرين		Beit Imrin
+2914542	البروة		Al-Birwa
+773495	بيلاير	US	Bellaire
+516930	بارمشتيت	DE	Barmstedt
+827229	بيرشاد	UA	Bershad
+748325	بوفالو	US	Bluffton	إنديانا
+829317	بيريسلاف	UA	Beryslav
+6307	باد غوتلويبا-برغ غيسهوبل	DE	Bad Gottleuba-Berggießhübel
+2233834	بويل	US	Powell
+1138912	باترسي	GB	Battersea
+184361	بيتالوفو	RU	Pytalovo
+1001828	بورت تاونسند	US	Port Townsend
+720710	بناب	IR	Bonab
+921689	ألبيمارل	US	Albemarle
+139568	بلانفيل	CA	Blainville
+866414	بيسليج	PH	Bislig
+1012901	برهانية	TR	Burhaniye
+893159	بوتل	GB	Bootle
+4341198	بابنا سادار أوبازيلا	BD	Pabna Sadar Upazila
+917809	بريستول	US	Bristol	رود آيلاند
+958586	باراهونا	DO	Santa Cruz de Barahona
+676067	براينتري	GB	Braintree
+338696	بكوارة	IN	Phagwara
+244959	بارِلة-هِرتُوخ	BE	Baarle-Hertog
+1550922	بورلينغتون	US	Burlington City	نيوجيرسي
+812117	بايباي	PH	Baybay
+518392	باد دورنبرغ	DE	Bad Dürrenberg
+39822	بارديللو	IT	Bardello
+522430	باد فآيلنبآخ	DE	Bad Feilnbach
+3656	بوين	CL	Buin
+541726	باد برايزيغ	DE	Bad Breisig
+2612745	باريكت		Bareket
+928714	بروك بارك	US	Brook Park
+2415663	بيتوسكي	US	Petoskey
+2155798	بالميتو	US	Palmetto	فلوريدا
+4881435	بيت فجار		Beit Fajjar
+2648622	بولر	US	Pooler
+179454	بيتكيارانتا	RU	Pitkyaranta
+813866	بيدفورد	US	Bedford	أوهايو
+598667	بريا	CF	Bria
+10888	بورانو	IT	Porano
+963325	بونفيل	US	Boonville	ميزوري
+503392	بوكينم	DE	Bockenem
+27995	بانغويد	PH	Bangued
+149166	بوبروفيتسيا	UA	Bobrovytsia
+1133544	بلومسبورغ	US	Bloomsburg
+983750	براديس فالي	US	Paradise Valley
+12041	باد دوبن	DE	Bad Düben
+174132	بولان	PH	Bulan
+959797	بوليفار	US	Bolivar	ميزوري
+536634	بوتسو	DE	Bützow
+154462	بروكهافن	US	Brookhaven	جورجيا
+893540	بورجير	US	Borger
+2018240	بيتش غروف	US	Beech Grove
+183193	برافدينسك	RU	Pravdinsk
+4881453	بيت لقيا		Beit Liqya
+979916	بيرنت	US	Burnet
+676931	بويو	EC	Puyo
+812085	باي بوينت	US	Bay Point
+861873	بيليايفكا	UA	Biliaivka
+587435	بروكسفيل	US	Brooksville
+2884439	بارق	SA	Bareq
+1778791	بيلا	US	Pella
+850366	بونغو-أونو، أويتا	JP	Bungo-ōno-shi
+543583	بتسدورف	DE	Betzdorf
+572899	باشتانكا	UA	Bashtanka
+1018504	باريس	US	Paris	تينيسي
+3261052	بودر سبرينغز	US	Powder Springs
+18705	باجرام كوري	AL	Bajram Curri
+809657	بارون-اورت	MN	Baruun-Urt
+104569	بالي	RU	Baley
+11323	بريكرفلد	DE	Breckerfeld
+852658	بيشوب	US	Bishop
+519640	بروانسبدرا	DE	Braunsbedra
+720298	بندر غناوه	IR	Bandar Ganaveh
+148912	بورزنا	UA	Borzna
+104713	بيلينسكي	RU	Belinsky
+806916	بانو	PK	Bannu
+1903220	بليزانت هيل	US	Pleasant Hill	آيوا
+694109	بويرتو بكويريزو مورينو	EC	Puerto Baquerizo Moreno
+572075	برويبرغ	DE	Breuberg
+698465	باد رادكرسبيرغ	AT	Bad Radkersburg
+999905	بويلتون	US	Buellton
+79991	بيبي	US	Beebe
+574465	باد اورب	DE	Bad Orb
+82781	آلبيرسباخ	DE	Alpirsbach
+812092	بيه فيليج	US	Bay Village
+3360716	باك كريت	TH	Pak Kret
+904449	بيكسفيل	US	Brecksville	أوهايو
+476804	براونزفيل	US	Brownsville	تينيسي
+520011	برزنبروك	DE	Bersenbrück
+564821	باد زودن-آلندورف	DE	Bad Sooden-Allendorf
+161943	بارث ألمانيايا	DE	Barth
+759204	بهادراشالام	IN	Bhadrachalam
+61837	بونيغهايم	DE	Bönnigheim
+1144380	بلين	US	Blaine	واشنطن
+929401	بروكلين	US	Brooklyn	أوهايو
+10760	برانديس	DE	Brandis
+1374615	بيرك	US	Burke
+2094222	بارسونز	US	Parsons
+896199	بوزاوة	TR	Bozova
+79542	بليزنت غروف	US	Pleasant Grove
+178132	بيرفومايسك	RU	Pervomaysk
+149016	باتورين	UA	Baturyn
+15858	برجيتسي	SI	Brežice
+826112	بونخا	BT	Punakha
+521535	بآيسينبيرغ	DE	Peißenberg
+178703	بوندورف	DE	Bonndorf im Schwarzwald
+10739	باد لاوزيك	DE	Bad Lausick
+1588797	باوافل	CI	Bouaflé
+518432	باد بلنكنبورغ	DE	Bad Blankenburg
+2920289	بيت إسحاق-شاعر حيفر		Beit Yitzhak-Sha'ar Hefer
+2889484	بروخين		Brukhin
+892242	بيتال	US	Petal
+552554	بيدنكوبف	DE	Biedenkopf
+179486	بلييوس	RU	Plyos
+1199917	بورواكارتا	ID	Purwakarta
+2916272	بير توفيا		Be'er Tuvia
+985208	بونتوتوك	US	Pontotoc
+509925	بارسبرغ	DE	Parsberg
+386945	باباداغ	RO	Babadag
+15206022	برقة		Burqa, Ramallah
+991277	براونسبورغ	US	Brownsburg
+51590	بوكون	CL	Pucón
+2472136	بيغ رابيدز	US	Big Rapids
+139654	بيه كومو	CA	Baie-Comeau
+896138	بزدغان	TR	Bozdoğan district
+564988	بورتوروز	SI	Portorož
+1989793	بالاكن	AZ	Balakan
+890623	بوغو	PH	Bogo
+406222	باناغيوريشته	BG	Panagyurishte
+815399	بلان	TR	Belen
+822204	بيرناليلو	US	Bernalillo
+2777556	بيت حورون		Beit Horon
+980152	بورتلاند	US	Portland	تكساس
+58566	بودنفيردر	DE	Bodenwerder
+981849	براونفيلد	US	Brownfield
+2351983	بيلوزيرسكي		Bilozerske
+523975	باد لاوخشتيت	DE	Bad Lauchstädt
+1003910	بالو	TR	Palu
+1530936	بلدية سيدهارثاناجار	NP	Siddharthanagar
+2558902	بركان		Barkan
+971223	باكستون	GB	Buxton
+2002488	بوتو	US	Poteau
+79672	بينسون	US	Benson	أريزونا
+27177	بقيق	SA	Abqaiq
+80054	بوكاهونتاس	US	Pocahontas	أركنساس
+252320	بلينفيلد	DE	Pleinfeld
+755632	بير	US	Bear
+817140	بيليشت	AL	Bilisht
+964075	بلاسيدو دي كاسترو	BR	Plácido de Castro
+2486605	بروكفيلد	US	Brookfield	إلينوي
+829211	بيروالا	LK	Beruwala
+575061	بلانو	US	Plano
+183162	بوتشينوك	RU	Pochinok
+1857734	بيكسلي	US	Bexley
+504762	بوتينشتاين	DE	Pottenstein
+541860	باد زاكسا	DE	Bad Sachsa
+241978	بورغنترايش	DE	Borgentreich
+1428659	بيسكاتاواي	US	Piscataway
+639442	بيدهورودن	UA	Pidhorodnie
+1017208	بيورزاكو	AR	Burzaco
+1997297	بتروبولي	GR	Petroupoli
+398115	باكراتش	HR	Pakrac
+819103	بيريزيفكا	UA	Berezivka
+803712	بيجي	IQ	Baiji
+576257	بروسبيكت هايتس	US	Prospect Heights
+251897	بوإتميس	DE	Pöttmes
+2179848	برنستون	US	Princeton
+504528	باد برنيك إم فيشتلغبريغه	DE	Bad Berneck im Fichtelgebirge
+957345	برجتون	US	Bridgeton
+720596	بيجار	IR	Bijar
+2075675	بلفاست	US	Belfast
+482989	بيفر	US	Beaver
+2248715	بيغاديج	TR	Bigadiç district
+857281	بونغوتاكادا، أويتا	JP	Bungotakada
+2776841	بيت إلعزري		Beit Elazari
+1156982	بيدفورد ستايفسانت	US	Bedford–Stuyvesant
+578549	بالوس هيلز	US	Palos Hills
+1903195	بايبستون	US	Pipestone
+1065467	بيري	US	Perry	فلوريدا
+669178	بيلفيل	US	Bellville	تكساس
+81779	بروينلينغن	DE	Bräunlingen
+1752731	بيورغاوان	AM	Byureghavan
+810847	باتلي	GB	Batley
+2902477	بيت نَتيِف		Bayt Nattif
+2019260	بريور كريك	US	Pryor Creek
+46856	باد إلستر	DE	Bad Elster
+71145	بينيغ	DE	Penig
+917671	بريسباني	US	Brisbane
+206628	بيدفورد هايتس	US	Bedford Heights
+105315	بولوخوفو	RU	Bolokhovo
+616131	بويندي	CD	Boende
+820931	بيركلي	US	Berkley	ميشيغان
+979752	بوست	US	Post
+2997894	بوروديانكا، جوزنو-بانات	UA	Borodianka
+530185	باربي	DE	Barby
+816095	بلمونت	US	Belmont
+607332	بريستون	US	Preston	أيداهو
+755813	برونزويك	US	Brunswick	ماريلند
+937586	بالميتو باي	US	Palmetto Bay
+966306	بلاتسموث	US	Plattsmouth
+258028	بئر زبوجة	MT	Birżebbuġa
+218402	بالفي	LV	Balvi
+146542	بيريشين	UA	Perechyn
+178175	بيرسفت	RU	Peresvet
+260619	بورتاغ	US	Portage	ويسكونسن
+349995	بوكيوسون	US	Poquoson
+2076150	بالمر	US	Palmer	ماساتشوستس
+64665	بيرسفيلدن	CH	Birsfelden
+1015639	برينس روبيرت، كولومبيا البريطانية	CA	Prince Rupert
+2776340	بيت زايت		Beit Zayit
+482962	بلوفديل	US	Bluffdale
+3346753	باشخالي	BD	Banshkhali Upazila
+983765	بوهل	US	Buhl
+3287287	بينيفيلي	US	Pineville
+146595	بوليخيف	UA	Bolekhiv
+889888	بودمين	GB	Bodmin
+578625	بالوس هايتس	US	Palos Heights
+1656936	بريسدنس روكي ساينز بينيا	AR	Presidencia Roque Sáenz Peña
+79620	بريوتون	US	Brewton
+979446	بيرسال	US	Pearsall
+2045671	باكستر	US	Baxter
+1072210	بسيون	EG	Basyoun
+1006289	بل علم	AF	Pol-e Alam
+26071	باري	US	Barre
+752346	البرج	MT	Birgu
+148917	بارانيفكا	UA	Baranivka
+513956	بورغيبرآخ	DE	Burgebrach
+1920516	بازار	TR	Pazar	ولاية ريزة
+963395	بولسون	US	Polson
+1931425	بيغ ليك	US	Big Lake	منيسوتا
+39383	بودو	NO	Bodø
+576648	بيرو	US	Peru
+105150	بيريوخ	RU	Biryuch
+982452	بيتسبورغ	US	Pittsburg	تكساس
+82430	بلومبرغ	DE	Blumberg
+256985	بيشوفسفيزن	DE	Bischofswiesen
+4874907	بيت نُوبا		Bayt Nuba
+804149	بايينا باشتا	RS	Bajina Bašta
+1998364	برازيل	US	Brazil
+1786597	بيلار، مقاطعة بوينس آيرس	AR	Pilar
+809665	بارفينكوفي	UA	Barvinkove
+518466	برونزويك	US	Brunswick	مين
+184258	بوتشيج	RU	Puchezh
+2351777	بلوامة	IN	Pulwama
+620305	برسبير	US	Prosper
+2038428	باكسلي	US	Baxley
+949596	بارك فورست	US	Park Forest	إلينوي
+3286127	باينكريست	US	Pinecrest
+894325	بورجقة	TR	Borçka
+753325	بل أير ساوث	US	Bel Air South
+599897	بوجدور		Boujdour
+311543	باروت	DE	Baruth/Mark
+1640912	بلايموث	US	Plymouth
+16799	بوستباور هينغ	DE	Postbauer-Heng
+822196	برنال	AR	Bernal
+19797	بيشوب ستورتفورد	GB	Bishop's Stortford
+75504	بوكشة	RO	Bocșa
+79418	بريفيل	US	Berryville
+270297	بلدية جوينيس	CU	Güines
+759539	بيبور	IN	Beypore
+522557	باد شميدهبرغ	DE	Bad Schmiedeberg
+505704	بيدفورد	US	Bedford	فرجينيا
+574878	برينستون	US	Princeton	إلينوي
+881164	بلير	US	Blair
+2075665	بويرتو لمبيرا	HN	Puerto Lempira
+755020	بيكسفيل	US	Pikesville	ماريلند
+1144352	بورلينجتون	US	Burlington
+2855088	بايكسفيل	US	Pikeville
+177920	بالاسوفكا	RU	Pallasovka
+867166	بيرام	US	Byram
+818338	بينتون هاربور	US	Benton Harbor
+537885	باد غروند	DE	Bad Grund
+661260	بويسدورف	AT	Poysdorf
+3346134	بتية	BD	Patiya Upazila
+754583	بيل أير	US	Bel Air	ماريلند
+1023544	بارابو	US	Baraboo
+776261	بورت مودي	CA	Port Moody
+539185	بلانكنهاين	DE	Blankenhain
+263912	بيثل	US	Bethel	كونيتيكت
+740324	باكار	HR	Bakar
+526337	بيسمارك	DE	Bismark
+1016131	بورت واشنطن	US	Port Washington	ويسكونسن
+668462	بيريسو	AR	Berisso
+2043938	بيلاسوار	AZ	Bilasuvar
+642164	بيلقان	AZ	Beylagan
+913915	بريجفيو	US	Bridgeview
+565488	بركن	DE	Borken
+122892	بروملي	GB	Bromley
+976675	بورت جيرفيس	US	Port Jervis
+741830	بيرثود	US	Berthoud
+503273	بيشهوفين	DE	Bechhofen
+719781	بندر جاسك	IR	Jask
+1011882	بلدية غاوا	BF	Gaoua
+630334	باد بيركا	DE	Bad Berka
+6178257	بورنز	US	Burns
+2905332	بيت عور التحتا		Beit Ur al-Tahta
+81732	بيرنسدورف	DE	Bernsdorf
+597513	باتشكا توبولا	RS	Bačka Topola
+837035	بتوتونيكابان	GT	Totonicapán
+2037513	بورت تشيستير	US	Port Chester
+184225	بودوج	RU	Pudozh
+896218	بزياز	TR	Bozyazı district
+534491	باد مارينبرغ	DE	Bad Marienberg
+513400	بريمن	US	Bremen
+685357	بورت رويال	JM	Port Royal
+935519	بينتيكتون، كولومبيا البريطانية	CA	Penticton
+1925091	بورت كلينتون	US	Port Clinton
+639340	باندو، أوروغواي	UY	Pando
+984562	بلدية سانتا فيتوريا دو بلمار	BR	Santa Vitória do Palmar
+185555	بيرشتوناس	LT	Birštonas
+541832	باومهولدر	DE	Baumholder
+165134	برنشتات آوف دم آيغن	DE	Bernstadt auf dem Eigen
+454445	بوزانسيه	FR	Buzançais
+979409	بريور	US	Brewer
+591812	بورين، سومسكا	UA	Buryn
+503362	بيرباوم	DE	Pyrbaum
+1991268	بورفؤاد	EG	Port Fuad
+179361	بيتوخوفو	RU	Petukhovo (town), Kurgan Oblast
+522639	بفرايمد	DE	Pfreimd
+827047	بيروفو	MK	Berovo
+148910	بيريزني	UA	Berezne
+657637	بروغرسو، يوكاتان	MX	Progreso de Castro
+2249295	بوري	IN	Pauri	أوتاراخند
+509038	براوباخ	DE	Braubach
+502947	برسات	DE	Pressath
+504808	باوناخ	DE	Baunach
+1650615	بونيرس فيري	US	Bonners Ferry
+182906	بوليساييفو	RU	Polysayevo
+2799024	بونفيل	US	Boonville	إنديانا
+124840	باد زولتسا	DE	Bad Sulza
+523273	بخاراخ	DE	Bacharach
+591884	بوبرينيتس	UA	Bobrynets
+55598	بالايان	PH	Palayan
+2308188	بورسيل	US	Purcell
+543883	بيري	US	Perry	آيوا
+503014	بوينا فيستا	US	Buena Vista	فرجينيا
+2158697	بوكيت ميرتاجام	MY	Bukit Mertajam
+379043	بودا	US	Buda
+1982148	بازارك	AF	Bazarak
+2605671	باجيرهات	BD	Bagerhat Sadar Upazila
+2028837	بريفارد	US	Brevard
+80027	بطرسبورغ	US	Petersburg	ألاسكا
+1055838	بروكس	CA	Brooks
+815887	بلفونتين نيبورز	US	Bellefontaine Neighbors
+10773	بغاو	DE	Pegau
+616624	بريقانتاين	US	Brigantine
+2465220	باتني	GB	Putney
+520075	باد زوبرنهايم	DE	Bad Sobernheim
+2916760	بيتسرون		Bitzaron
+541693	بيشوفسهايم أن در رون	DE	Bischofsheim in der Rhön
+316259	بينامونغاجان	PH	Pinamungajan
+178152	بيرفوز	RU	Perevoz
+51083	بارال	CL	Parral
+4576750	بردسكن	IR	Bardaskan
+1876182	برشمبه	TR	Perşembe
+1029174	باول	US	Powell	وايومنغ
+641871	بارينغتون	US	Barrington	رود آيلاند
+934619	بري فينج	KH	Prey Veng
+505656	باد لوبنشتاين	DE	Bad Lobenstein
+537973	باد هونينغن	DE	Bad Hönningen
+2428259	بهكر	PK	Bhakkar
+620301	برينستون	US	Princeton	تكساس
+539671	بايلشتاين	DE	Beilstein
+225794	بورغهولتسهاوزن	DE	Borgholzhausen
+1807259	بورتلاند	US	Portland	إنديانا
+256278	باد هايلبريون	DE	Bad Heilbrunn
+899813	براتلبورو	US	Brattleboro
+3243593	بلافتون	US	Bluffton
+1637478	بلدية كواراي	BR	Quaraí
+525775	بيلفيل	US	Belleville	نيوجيرسي
+49421	باد سارو	DE	Bad Saarow
+3300932	برينتوود	US	Brentwood	نيويورك
+1570610	بيفر دام	US	Beaver Dam
+841411	بوسانسكا كروبا	BA	Bosanska Krupa
+815826	بيلبروك	US	Bellbrook
+1509552	بولسبو	US	Poulsbo
+642631	بوسلتون	AU	Busselton
+1011116	بورتولا فالي	US	Portola Valley
+1013528	برينتفورد	GB	Brentford
+522305	باد شتيبن	DE	Bad Steben
+955539	بيريفيل	US	Perryville
+1251087	بويرتو وليمز	CL	Puerto Williams
+885694	بلو إيرث	US	Blue Earth
+904390	بريكنريدج	US	Breckenridge	تكساس
+10953143	بيغم غنج	BD	Begumganj Upazila
+1921307	بنيان	TR	Bünyan
+806935	بانوفيتشي	BA	Banovići
+1410885	بولاسكي	US	Pulaski	تينيسي
+981872	برادي	US	Brady
+212086	بلومينغديل	US	Bloomingdale
+2736707	بارك سيتي	US	Park City	كانساس
+2365407	بلدة ووترفورد	US	Waterford
+695360	بالانا	RU	Palana
+3296010	برونيدال	US	Prunedale
+513654	بودنمايس	DE	Bodenmais
+69678	بلب	CH	Belp
+893554	بورغهولم	SE	Borgholm
+277068	بلوود	US	Bellwood
+904472	بريكون	GB	Brecon
+815964	بلفيو	US	Bellevue	أوهايو
+1992191	بيووكي	US	Pewaukee
+170711	بالابيه	BW	Palapye
+810672	باستروب	US	Bastrop	لويزيانا
+482412	بروفيدنس	US	Providence	يوتا
+899020	براسيلتون	US	Braselton
+3346618	بوالخالي	BD	Boalkhali Upazila
+854667	البشيرية	TR	Beşiri
+955151	بوتلر	US	Butler
+589058	باد بيرنباخ	DE	Bad Birnbach
+2502256	بغمان	AF	Paghman
+502636	بريكسنشتات	DE	Prichsenstadt
+10743	بولين	DE	Böhlen
+67398	بايك رود	US	Pike Road
+483030	بليزانت فيو	US	Pleasant View
+997462	بيرميشلياني	UA	Peremyshliany
+585620	بريمنتس	DE	Premnitz
+859014	بيغ ليك	US	Big Lake	تكساس
+858476	بريلي	LV	Preiļi
+2923758	براندون	US	Brandon	داكوتا الجنوبية
+20753	بريدشتيت	DE	Bredstedt
+575432	بنتون	US	Benton, Illinois	إلينوي
+867480	باس كريستيان	US	Pass Christian
+39711	باتاك	PH	Batac
+662409	برادفورد	US	Bradford
+1190876	برومزغروف	GB	Bromsgrove
+79213	بيدمونت	US	Piedmont	ألاباما
+4857377	بانيووانجي	ID	Banyuwangi
+1086210	بيتشوود	US	Beachwood	نيوجيرسي
+916314	باركر	US	Parker	أريزونا
+1022127	بورت ألبيرني، كولومبيا البريطانية	CA	Port Alberni
+80101	بيا ريدج	US	Pea Ridge	أركنساس
+1772588	بورتو والتر	BR	Porto Walter
+890366	بوغالوسا	US	Bogalusa
+2920112	بيت حلقياه		Beit Hilkia
+804339	بيكر	US	Baker	لويزيانا
+407570	بشترة	BG	Peshtera
+139248	بلدية ساكاتيكولوكا	SV	Zacatecoluca
+1869391	إلبيرتون	US	Elberton
+680984	بلزهيل	GB	Bellshill
+1752951	البيضاء	YE	Al Bayda'
+647142	بريوكس بريدج	US	Breaux Bridge
+806138	باناوي	PH	Banaue
+755602	باسادينا	US	Pasadena	ماريلند
+896940	بردفورد أون أفون	GB	Bradford-on-Avon
+599684	بونتون	US	Boonton Town
+4865923	بررا	BD	Barura Upazila
+2294847	بوسكورة	MA	Bouskoura
+210565	باركلاند	US	Parkland	واشنطن
+248251	باتشكي بيتروفاتس	RS	Bački Petrovac
+903241	براتسلاف	UA	Bratslav
+2346569	بايرون	US	Byron	منيسوتا
+2776835	بئر أورا		Be'er Ora
+2923146	برينستون	US	Princeton	كنتاكي
+572006	بوتبوس	DE	Putbus
+2191790	بيري	US	Perry	أوكلاهوما
+746968	بورتو , بيناسكو	MX	Puerto Peñasco
+885355	بلومفيلد هيلز	US	Bloomfield Hills
+79917	باريس	US	Paris	أركنساس
+939025	برلنغتون	US	Burlington	كولورادو
+2920461	بني درور		Bnei Dror
+251903	بيسستر	GB	Bicester
+3346608	باقر غنج، برشال	BD	Bakerganj Upazila
+4086488	بلدية بييلو بولي	ME	Bijelo Polje Municipality
+104984	بيلي	RU	Bely
+4431	باد كوستريتس	DE	Bad Köstritz
+574791	بايتس	DE	Peitz
+69734	باسرسدورف	CH	Bassersdorf
+1672375	بار هربور	US	Bar Harbor
+2797403	بولس فالي	US	Pauls Valley
+2154059	بل آيل	US	Belle Isle
+517311	بلايشاروده	DE	Bleicherode
+53887	بلاو آم زيه	DE	Plau am See
+669172	باناز	TR	Banaz
+277017	بنسنفيل	US	Bensenville
+965612	برينتوود	US	Brentwood	ميزوري
+967070	بيركلي	US	Berkeley	ميزوري
+15855	بوويتش	SI	Bovec
+656575	بروسارد	US	Broussard
+141924	بوشيفيل	CA	Boucherville
+46521	باديرنو ديل غرابا	IT	Paderno del Grappa
+1026270	بايتا	PE	Paita
+1017624	بورتاج لابريري	CA	Portage la Prairie
+175242	بولنغ غرين	US	Bowling Green
+814922	بيتبريدج	ZW	Beitbridge
+1779942	برن	US	Berne
+145355	بنت جبيل	LB	Bint Jbeil
+2917263	بيت عزرا		Beit Ezra
+502450	بورغبرنهايم	DE	Burgbernheim
+112615	بيرناو	DE	Bärnau
+182131	بتسنشتاين	DE	Betzenstein
+2298823	بلدة شيلبي تشارتر	US	Shelby Charter Township
+888701	بروجن	IR	Borujen
+2009839	ألبرتفيل	US	Albertville
+2228008	برينستون	US	Princeton	منيسوتا
+638841	بوركبورنت	US	Burkburnett
+184242	بوستوشكا	RU	Pustoshka
+892775	بونر سبرينغز	US	Bonner Springs
+2436255	بورت وينتورث	US	Port Wentworth
+682639	بونتشاتولا	US	Ponchatoula
+4904287	بريكنريدج	US	Breckenridge	منيسوتا
+947052	بيل فورش	US	Belle Fourche
+1991722	بروتشتيب	MK	Probištip
+2397414	بنتون	US	Benton	كنتاكي
+606988	برات	US	Pratt
+507051	بلدية كرانجسكا غورا	SI	Municipality of Kranjska Gora
+812731	بغلر	TR	Bağlar
+813981	بي كيف	US	Bee Cave
+754431	بروكسايد	US	Brookside
+2415307	بيتروفسكي	UA	Petrovo-Krasnosillia
+808937	بارينغتون	US	Barrington	إلينوي
+885396	بلومنجتون	US	Bloomington	كاليفورنيا
+809757	باسالت	US	Basalt
+2152074	باهوكي	US	Pahokee
+530225	باد ليبنشتاين	DE	Bad Liebenstein
+14201950	بوليغيروس	GR	Polygyros
+178322	بيتروف فال	RU	Petrov Val
+1130843	بيفير فولز	US	Beaver Falls
+1016628	برلنغتون	US	Burlington	كنتاكي
+552488	باتنبرغ	DE	Battenberg
+816011	بيلميد	US	Bellmead
+541642	بيزنتال	DE	Biesenthal
+12197874	برج العرب الجديدة	EG	New Borg El Arab
+1350362	بانلونغ	KH	Banlung
+2020432	بوبانزا	BI	Bubanza
+1943570	بارنسفيل	US	Barnesville
+504103	بريسيغ	DE	Pressig
+1927047	بيلي بلين	US	Belle Plaine	منيسوتا
+115481	ألباين	US	Alpine	يوتا
+625761	بانديبوري	IN	Bandipore
+1947638	بوندورانت	US	Bondurant
+135818	برزوفا بود برادلوم	SK	Brezová pod Bradlom
+403100	بلنيتسا زدري	PL	Polanica-Zdrój
+895880	بوي أباد	TR	Boyabat
+629006	بندل	IN	Bandel
+118524208	البيرة		Al-Bireh, Hebron	محافظة الخليل
+576156	باكستون	US	Paxton	إلينوي
+460971	بيتش	PL	Biecz
+754706	بل أير نورث	US	Bel Air North
+854934	بهاونا	PK	Bhawana
+79303	بينسون	US	Pinson	ألاباما
+1075086	بيمبروك	CA	Pembroke
+511363	بيلسينغ	DE	Pilsting
+862332	بندر كنغان	IR	Bandar Kangan
+2888719	بئروتايم		Be'erotayim
+807230	براخس	ES	Barajas
+2007316	بينتسفيل	US	Bennettsville
+1111957	بوسيا	KE	Busia
+80077	بيغوت	US	Piggott
+2332350	برينه	NO	Bryne
+174272	بلادينسبورغ	US	Bladensburg
+523895	بوتينو	US	Bottineau
+506244	بايرشزل	DE	Bayrischzell
+4846515	بيشتري كورنرز	US	Peachtree Corners
+976217	ألباني	US	Albany	تكساس
+994977	باغوسا سبرينغز	US	Pagosa Springs
+574886	بيتسفيلد	US	Pittsfield	إلينوي
+913618	برديج سيتي	US	Bridge City
+2117001	باولا	US	Paola
+285293	ببر بايك	US	Pepper Pike
+1150740	بوهوسكا	US	Pawhuska
+1924427	بارك رابيدز	US	Park Rapids
+2674278	بياس	TR	Payas
+925730	بروكن باو	US	Broken Bow
+662505	بلدة بيرل	DE	Perl
+4998815	بريسنج	BD	Burichong Upazila
+100013	بريمبيلا	IT	Brembilla
+816175	بيلبريه	US	Belpre
+754681	بيري هال	US	Perry Hall
+1947514	باموق أووة	TR	Pamukova district
+482813	بلين سيتي	US	Plain City
+111883	بودجو بيرني	IT	Poggio Berni
+542794	بيغ بير	US	Big Bear City
+284727	بلاندينغ	US	Blanding
+1914726	بولك سيتي	US	Polk City
+2165314	بلدية بوبانزا	BI	Commune of Bubanza
+541470	بيلا تسركفا	RS	Bela Crkva
+886899	بلايث	GB	Blyth
+1908426	برزدن	GB	Bearsden
+768714	بورتاداون	GB	Portadown
+1934251	بلاكلي	US	Blakely
+665011	بيدفورد	US	Bedford	ماساتشوستس
+506444	برتزفيلد	DE	Pretzfeld
+994352	بروش	US	Brush
+1014934	بورغس هيل	GB	Burgess Hill
+995014	بيمبروك بارك	US	Pembroke Park
+914000	بريدجنورث	GB	Bridgnorth
+1399190	بورت واشنطن	US	Port Washington	نيويورك
+815390	بيلين	US	Belen
+79610	بونفيل	US	Booneville	أركنساس
+503149	بلايشتاين	DE	Pleystein
+97290752	بيشة	SA	Bisha
+515596	بلدة ألندل	US	Allendale
+755039	باركفيل	US	Parkville	ماريلند
+812036	باوكو	GH	Bawku
+2788730	بيتسفيل	US	Batesville	إنديانا
+1914630	بلومفيلد	US	Bloomfield	آيوا
+684630	باتش، باتشكا الجنوبية	RS	Bač
+2152746	بوكس إلدر	US	Box Elder
+2604068	بلدية بار	ME	Bar Municipality
+891241	بول	TD	Bol
+861701	بلاسيتاس	CU	Placetas
+431631	بورت نيتشز	US	Port Neches
+1925076	بروكفيل	US	Brookville
+259694	بولتار	SK	Poltár
+79501	بريري غروف	US	Prairie Grove
+575496	بينكنيفيل	US	Pinckneyville
+142271	بوينت كلير	CA	Pointe-Claire
+506578	بيدوا	SO	Baidoa
+2548702	برادلي	US	Bradley
+2110162	بوربونايس	US	Bourbonnais
+79770	برينت	US	Brent
+951324	بني مزار	EG	Beni Mazar
+1970952	بن سليمان	MA	Benslimane
+2354480	بيليتسكي		Bilytske
+892613	بونيتا	US	Bonita
+806424	بانيس	CU	Banes
+384692	باي شور	US	Bay Shore
+880344	بلاك جاك	US	Black Jack
+818284	بانتيو	SS	Bentiu
+1851708	بلدة ويست بلومفيلد	US	West Bloomfield Township
+119542	بينهورست	US	Pinehurst	كارولاينا الشمالية
+2312737	بلفيو	US	Bellevue	كنتاكي
+2327553	ألبيون	US	Albion	ميشيغان
+123372	بكنهام	GB	Beckenham
+981108	بليزانتون	US	Pleasanton
+2114785	ألباين	US	Alpine	كاليفورنيا
+3345907	بنج بيبي	BD	Panchbibi Upazila
+2636596	بلجوة	TR	Balçova district
+506295	باد كارلسهافن	DE	Bad Karlshafen
+803679	باغجه سراي	TR	Bahçesaray
+2088015	باندون	US	Bandon
+911568	بريزا	BA	Breza
+3241314	بلانشارد	US	Blanchard
+3315681	بالما	MZ	Palma
+1953119	باسو دي لوس ليبريس	AR	Paso de los Libres
+956852	بوفالو	US	Buffalo	ميزوري
+2078145	بيغون فورغ	US	Pigeon Forge
+812906	بيكونسفيلد	GB	Beaconsfield
+961469	بليزانت هيل	US	Pleasant Hill	ميزوري
+885351	بلومفيلد	US	Bloomfield	نيو مكسيكو
+894606	بوسطنيا	US	Bostonia
+1004488	بالاندوكين	TR	Palandöken district
+2156646	بونيفاي	US	Bonifay
+1990254	بلاكيومين	US	Plaquemine
+2310735	بدفورد	US	Bedford
+4853794	بلدية بيراني	ME	Berane Municipality
+1491106	بور بويت	CI	Port-Bouët
+1023529	بلاتفيل	US	Platteville
+576162	بانا	US	Pana
+978511	بيكان غروف	US	Pecan Grove
+1133274	بيلفونتي	US	Bellefonte
+2950210	بلاكويل	US	Blackwell
+427792	بنارث	GB	Penarth
+1003598	بولدان	TR	Buldan district
+253123	بيشوفسغرون	DE	Bischofsgrün
+755109	بروكلين بارك	US	Brooklyn Park
+1086411	بارينغتون	US	Barrington	نيوجيرسي
+80078	بريسكوت	US	Prescott	أركنساس
+1018157	بورتسهيد	GB	Portishead
+537462	بني انصار	MA	Beni Ansar
+2901384	بيل أير	US	Bel Aire	كانساس
+812078	باي هاربور آيلاند	US	Bay Harbor Islands
+974325	بالمفيو	US	Palmview
+2153058	بوشنيل	US	Bushnell
+156565	بيلز	UA	Belz
+2666687	باسيهور	US	Basehor
+2671247	بور ريدج	US	Burr Ridge
+861248	بلندشهر	IN	Bulandshahr
+1086677	باتلر	US	Butler
+129989	باروان	US	Parowan
+2354644	بورتلاند	US	Portland	تينيسي
+79416	بالد نوب	US	Bald Knob
+1183864	بن هيلز	US	Penn Hills
+2054234	بيلفيديري	US	Belvedere
+735215	بلدة ميدلتاون	US	Middletown
+753926	بالينغر كريك	US	Ballenger Creek
+430773	بهارستان	IR	Baharestan
+575602	بارك سيتي	US	Park City	إلينوي
+749977	بارول	US	Parole
+1787188	بورتسموث	US	Portsmouth	رود آيلاند
+139474	بوابريان	CA	Boisbriand
+1376254	بيلي إس كروسروادس	US	Bailey's Crossroads
+1515537	براير	US	Brier
+607108	بالدوين	US	Baldwin
+374423	باركشتاين	DE	Parkstein
+482784	بيري	US	Perry	يوتا
+896185	بوزوم	CF	Bozoum
+908546	بورس	BE	Puurs
+803948	بيرد	US	Baird
+1014155	برايري دو شين	US	Prairie du Chien
+851790	بيفرلي	US	Beverly Hills	ميشيغان
+1185835	بيتستون	US	Pittston
+129976	بانغويتش	US	Panguitch
+1570359	بليموث	US	Plymouth	ويسكونسن
+513303	بفيفنهاوزن	DE	Pfeffenhausen
+815945	بيليفيو	US	Belleview	فلوريدا
+1663450	بورتلاند	AU	Portland
+753707	بلتسفيل	US	Beltsville
+2269703	برايتون	US	Brighton	ميشيغان
+799795	بافق	IR	Bafq
+80047	بريغهتون	US	Brighton
+1914614	بيلي بلين	US	Belle Plaine	آيوا
+926275	بورت رويال	US	Port Royal
+291321	ألبيون	US	Albion	إلينوي
+578603	بريدوود	US	Braidwood
+953562	بارك هيلز	US	Park Hills
+859439	بيغ تيمبر	US	Big Timber
+885364	بلدة بلومفيلد، مقاطعة أوكلاند	US	Bloomfield Township
+810794	باثغيت	GB	Bathgate
+4865016	بلدية نيكتسيتش	ME	Nikšić Municipality
+79594	برينكلي	US	Brinkley
+2544978	بوليفار	US	Bolivar	تينيسي
+792601	بلزوني	US	Belzoni
+1148057	بوميروي	US	Pomeroy
+3625575	بلدية برشتينة		Prishtina Municipality
+1020758	بلدية لوريتو	MX	Loreto
+819126	بيريستيتشكو	UA	Berestechko
+3299602	باكيسنوف	AZ	Bakikhanov
+79654	بريدجبورت	US	Bridgeport	ألاباما
+1960123	بيراما، أتيكي	GR	Perama
+1779576	بوخران	IN	Pokhran
+2413277	بلاك ماونتين	US	Black Mountain
+913153	بلدية هلتون	US	Houlton
+571968	باهيا هوندا	CU	Bahía Honda
+960219	باركفيل	US	Parkville	ميزوري
+751948	بوغدانتسي	MK	Bogdanci
+273680	بالاباغان	PH	Balabagan
+1363158	باكلي	US	Buckley
+1196877	براك	LY	Brak
+637647	باستو	HU	Pásztó
+258359	بروخوروفكا, أوبلاست بيلغورود	RU	Prokhorovka, Belgorod Oblast
+581096	بيردستاون	US	Beardstown
+2791141	بهلوال	PK	Bhalwal
+3317366	بلدية هرسك نوفي	ME	Herceg Novi Municipality
+913776	بريدجبورت	US	Bridgeport	تكساس
+1911242	بوكاهونتاس	US	Pocahontas	آيوا
+973057	برايري فيو	US	Prairie View
+799790	بافيا	CM	Bafia
+747388	برينستون	US	Princeton	فيرجينيا الغربية
+26713	با	FJ	Ba
+373582	بليخ	DE	Plech
+518513	بون تير	US	Bonne Terre
+2080375	بلبر	GB	Belper
+808981	باروس بلانكوس	UY	Barros Blancos
+1516909	بيليفو	US	Bellevue
+3345928	بيرمفور	BD	Birampur Upazila
+887556	بوردمان	US	Boardman
+671394	ألباخ	AT	Alpbach
+757043	بالوجي	LV	Baloži
+1016638	برلنغتون	US	Burlington	ويسكونسن
+958219	بمبروك	US	Pembroke
+1923402	بايرون	US	Byron	جورجيا
+955228	بيكر	US	Baker	مونتانا
+2438632	بومهن	IR	Bumahen
+522601	باد بيبرا	DE	Bad Bibra
+672629	بارنباخ	AT	Bärnbach
+1922592	بيدفورد	US	Bedford	آيوا
+2672774	بلدة ماكومب	US	Macomb Township
+1247815	بيترسفيلد	GB	Petersfield
+812617	بيرامج	TR	Bayramiç
+3663	بولنيس	CL	Bulnes
+982391	باركر	US	Parker	تكساس
+667828	بافانغ	CM	Bafang
+3344961	بخشي غنج	BD	Bakshiganj Upazila
+141542	بيكانكور	CA	Bécancour
+921326	بريكسهام	GB	Brixham
+2671206	بيتش بارك	US	Beach Park
+3346217	بتياغاتا	BD	Batiaghata Upazila
+1635196	بورت لوكو	SL	Port Loko
+964732	بلينتيوود	US	Plentywood
+2304224	بطرسبورغ	US	Petersburg	إنديانا
+789256	بالاتونالمادي	HU	Balatonalmádi
+1506861	باسيفيك	US	Pacific
+1025788	بينرين	GB	Penryn
+301266	بلونتستاون	US	Blountstown
+1948440	بشكدوزة	TR	Beşikdüzü
+1011844	باشتاد	SE	Båstad
+953892	بيفيلي	US	Pevely
+1647344	بلدية ساجاريجو	GE	Sagarejo Municipality
+384944	برانت	CA	County of Brant
+2432951	بيبريل	US	Pepperell
+2004387	بلدختر	IR	Pol-e Dokhtar
+1355074	بيهورو	JP	Bihoro
+966858	باتلفيلد	US	Battlefield
+2670796	باشسكلة	TR	Başiskele
+2150417	بلدينغ	US	Belding
+996786	بورت أورفورد	US	Port Orford
+982504	بورت إيزابيل	US	Port Isabel
+614184	برلين	US	Berlin	ماريلند
+75183	بتلر	US	Butler	ألاباما
+288160	بريفيليا	UA	Pryvillia
+79711	بايو لا باتر	US	Bayou La Batre
+4100822	بولاهات	BD	Bholahat Upazila
+720292	بندر ديلم	IR	Bandar Deylam
+735815	برنجافور	BA	Prnjavor
+603592	بونتا ألتا	AR	Punta Alta
+2536875	بيمبروك	US	Pembroke	ماساتشوستس
+175262	بورني	AU	Burnie
+614754	البئر الحلو	EH	Bir Lehlou
+711996	برنالة	IN	Barnala
+798839	بدايون	IN	Budaun
+2577678	بادجام	IN	Budgam
+635462	باد إندباخ	DE	Bad Endbach
+754376	بايك كريك	US	Pike Creek
+138841	بيل أوي	CA	Beloeil
+726961	بلدة هاميلتون	US	Hamilton Township
+1522393	بارما	US	Parma	أيداهو
+2005276	بورت جيبسون	US	Port Gibson
+1002672	بخار كند	TR	Buharkent
+1776179	باقر شهر	IR	Baqershahr
+264105	بالا	TR	Balâ
+868553	باليني	GR	Pallini
+2029607	بينفيل	US	Pineville
+1934074	بريت	US	Britt
+744546	بابايشطون	FR	Papaichton
+274037	بونا بايابوا	PH	Poona Bayabao
+1086818	بالميرا	US	Palmyra	نيوجيرسي
+289328	بلدية كاباريان	CU	Caibarién
+809787	باسارابياسكا	MD	Basarabeasca
+29689	بيدمونت	US	Piedmont	أوكلاهوما
+3083417	بايو كين	US	Bayou Cane
+863832	بينغلي	GB	Bingley
+2221815	بيلاديري	HT	Belladère
+2629400	برديس	IR	Pardis
+3476984	بلينفيو	US	Plainview	نيويورك
+3853920	بلدية بوكينانيانا	BI	Commune of Bukinanyana
+600504	بيوكانان	US	Buckhannon
+45888	بورغ شتارغارد	DE	Burg Stargard
+1343021	بلدة ناورا	AU	Nowra
+5154022	بلدية ماكامبا	BI	Commune of Makamba
+4453916	بلدية نيانزا لاك	BI	Commune of Nyanza-Lac
+990298	برتك	TR	Pertek
+4358680	باغستان	IR	Baghestan
+1637671	بيلايا	GR	Pylaia
+864999	بيراو	CF	Birao
+39480	بورثكاول	GB	Porthcawl
+508485	بالميتو	US	Palmetto	جورجيا
+7135454	برند	IR	Parand
+720560	بيشوا	IR	Pishva
+973984	براكيتفيل	US	Brackettville
+537852	بورسو	DE	Brüssow
+720608	باوه	IR	Paveh
+19258	برينياس	AL	Prrenjas
+191463	باتوان	PH	Batuan
+2088611	بانكس	US	Banks
+1916489	بريستون	US	Preston	منيسوتا
+661718	بيوتشين	RS	Beočin
+1015146	بويبت	KH	Poipet
+4078769	بارهاتا	BD	Barhatta Upazila
+2342090	برادفيو	US	Broadview
+2291270	بيلستانت برايري	US	Pleasant Prairie
+2052960	بريدجبورت	US	Bridgeport	فيرجينيا الغربية
+673772	بون أير	US	Bon Air
+753697	بينسفيل	US	Bennsville
+981181	بولفيرد	US	Bulverde
+383168	بثالتو	US	Bethalto
+1799624	بافت	IR	Baft
+629314	بولخ	DE	Polch
+928168	برونكسفيل	US	Bronxville
+3739214	بلدية بودفا	ME	Budva Municipality
+964417	بيكوليار	US	Peculiar
+314574	بسطن	PH	Boston
+829969	بيزليوديفكا، كاركيفسكا	UA	Bezliudivka
+657530	بيتسوكاي	JP	Betsukai
+922815	برودفيو بارك	US	Broadview Park
+1093360	برنستون ميدوز	US	Princeton Meadows
+2428263	باوا	CF	Paoua
+1630506	بروزاس	ES	Brozas
+883362	بونتا جوردا	BZ	Punta Gorda
+1508577	برايري ريدج	US	Prairie Ridge
+3305169	بلدية أولتسي	ME	Ulcinj Municipality
+2418224	بيلهام	US	Pelham	نيوهامبشير
+183296	بريغهاوس	GB	Brighouse
+609395	بايسون	UZ	Boysun
+1144537	بيثباج	US	Bethpage
+125495753	بئر عونة		Bir Onah
+921953	برواري	TR	Pervari
+880861	بلاكهيث، لندن	GB	Blackheath
+934294	باريس	US	Paris	مين
+142035	بيكونسفيلد	CA	Beaconsfield
+2915071	بوكاما	CD	Bukama
+979426	بوفالو	US	Buffalo	آيوا
+430313	بورتو كزافييه	BR	Porto Xavier
+19775	بوترز بار	GB	Potters Bar
+3853908	بلدية موجينا	BI	Commune of Mugina
+833668	بويز سيتي	US	Boise City
+2086324	بزكر	TR	Bozkır district
+929839	بروكشاير	US	Brookshire
+741594	بن يان	US	Penn Yan
+812557	بيقان	TR	Baykan
+2206371	برمودا دوناس	US	Bermuda Dunes
+776426	بوتشوفيتسه	CZ	Bučovice
+1890767	بيكشور روكز	US	Picture Rocks
+820175	بيرخسنهوك	NL	Bergschenhoek
+994245	بودوييفو		Podujeva
+579291	بيت الفقية	YE	Bayt al-Faqih
+958159	بيلهام	US	Pelham	نيويورك
+51076	بانجويبولي	CL	Panguipulli
+224781	بلدة مونرو	US	Monroe Township
+2159871	بردسير	IR	Bardsir
+51585	بوزو ألمونتي	CL	Pozo Almonte
+685452	بريوتوفو	RU	Priyutovo
+2232169	باغلي	US	Bagley
+2043944	بابك	AZ	Babek
+2083078	بير فالي سبرينغز	US	Bear Valley Springs
+1014278	بانوراما، ثيسالونيكي	GR	Panorama
+2161178	بندر غز	IR	Bandar-e Gaz
+1089086	براونز ميلس	US	Browns Mills
+769846	بشقند	UZ	Piskent
+225389	بروك فيلد	US	Brookfield
+3411169	بيابون	MM	Pyapon
+1909281	بويرتو آيسن	CL	Puerto Aysén
+2035614	بلو ريدج	US	Blue Ridge
+2507200	بلدية برزرين		Prizren Municipality
+973771	بينيتاس	US	Peñitas
+182327	بوليخني	GR	Polichni
+973724	باوي	US	Bowie	تكساس
+1021395	بيتربورو	US	Peterborough
+3299950	بلدية بليفليه	ME	Pljevlja Municipality
+1023124	بايتام	GA	Bitam
+1542741	بالميرس	BR	Palmares
+550592	البلدية الأولى	IT	Municipio I
+1020103	بلاهوفيشينسكي	UA	Blahovishchenske
+284308	بيل فيل	AR	Bell Ville
+580016	ألبينا	SR	Albina
+3273288	بيرل ريفر	US	Pearl River
+809428	بارتيسا	GY	Bartica
+1886737	بيلا فيستا	AR	Bella Vista
+2130058	بلوسوفر	GB	Bolsover
+2510445	بلطيم	EG	البرلس
+578225	بوتنر	US	Butner
+815782	بيلا يونيون	UY	Bella Unión
+589958	بولوك بينيس	US	Pollock Pines
+1016937	بوريلفيل	US	Burrillville
+1355491	بيي	JP	Biei
+375935	بربر	SD	Berber
+2671434	بلوير	US	Plover
+611161	بيلفوي	US	Bellevue
+1403187	بلدية فيليب كاريلو برتو	MX	Felipe Carrillo Puerto
+980386	باكليف	US	Bacliff
+995267	برين مار	US	Bryn Mawr
+2717320	بستان آباد	IR	Bostanabad
+866339	بيشوب أوكلاند	GB	Bishop Auckland
+1197824	بيليبت	IN	Pilibhit
+520858	باغالاكوت	IN	Bagalkot
+7180187	بليا	IN	Ballia
+3741507	بلدية دانيلوفغراد	ME	Danilovgrad Municipality
+116977430	بيت مقدوم		Beit Maqdum
+2908600	بوفا	GN	Boffa
+2995584	بغديدا	IQ	Bakhdida
+988558	باسين	US	Basin
+2056505	بونته فيردا بيتش	US	Ponte Vedra Beach
+529701	بورغفيندهايم	DE	Burgwindheim
+3709653	بيرينتون	US	Perinton
+1376704	بريدجواتر	US	Bridgewater
+2116642	بليمووث	US	Plymouth
+2210877	البلينا	EG	El-Balyana
+24017120	بلنسية	ES	City of Valencia
+539787	بيرولزهايم	DE	Markt Berolzheim
+2628384	بدرنالس	DO	Pedernales
+4841414	باغايصري	BD	Bagaichhari Upazila
+896424	بوينس	GB	Bo'ness
+810374	بسكيل	TR	Baskil district
+1376301	بولاسكي	US	Pulaski	فرجينيا
+4086832	بنغا	CD	Binga
+1376808	بورسيلفيل	US	Purcellville
+2430755	بليسانتفيل	US	Pleasantville
+3429934	بالامينر	IN	Palamaner
+643711	بمبور	IR	Bampur
+866347	بيشاب بريغز	GB	Bishopbriggs
+1084744	بومونا	US	Pomona	نيوجيرسي
+1274832	بروك هايلاند	US	Brook Highland
+2907220	بلو لاكي	US	Blue Lake
+1518011	باول	US	Paul	أيداهو
+1508497	بيرش باي	US	Birch Bay
+975939	باريت	US	Barrett
+382249	بوثا بوثي	LS	Butha-Buthe
+804598	بلدروز	IQ	Balad Ruz
+2365352	بالكارسي، مقاطعة بوينس آيرس	AR	Balcarce
+58128	بازرغان	IR	Bazargan
+1085173	بود لاك	US	Budd Lake
+2496764	باترسون	US	Patterson	لويزيانا
+2010201	باركر	US	Parker	كارولاينا الجنوبية
+693035	بونتون بيتش	US	Pontoon Beach
+2222550	بلدة أبينغتون	US	Abington Township
+2236866	بارجرسفيل	US	Bargersville
+815370	بلد وين	SO	Beledweyne
+2598790	بالية	TR	Balya district
+1004613	بوسخوف	TR	Posof
+103987	بيريز	PH	Perez
+2104746	بورت جفرسون	US	Port Jefferson
+997402	بوبا	GW	Buba
+1236193	بايانيا	GR	Paiania
+2995564	بنجكور	PK	Panjgur
+1569850	برلين	US	Berlin	ويسكونسن
+1672897	بيدلي	US	Pedley
+706520	بوزي	TW	Puzi City
+2565536	باليرمو	US	Palermo
+2892381	بايندر	TR	Bayındır
+888201	بهار	IR	Bahar
+162782	بورت أنطونيو	JM	Port Antonio
+2346859	براون دير	US	Brown Deer
+3709152	بينفيلد	US	Penfield
+753678	برانديواين	US	Brandywine
+1222265	براغدو	AR	Bragado
+810474	باسار	TG	Bassar
+552508	بيرفلدن	DE	Beerfelden
+2453742	بينر	GB	Pinner
+960540	بينغري	US	Pingree Grove
+263005	بانت ماكاسار	TL	Pante Macassar
+927849	بيني غرين	US	Piney Green
+608674	بلانالتو بارانا	BR	Planalto
+2671225	بركلي	US	Berkeley
+763787	باريشيفكا	UA	Baryshivska
+923541	بورتو ديسادو	AR	Puerto Deseado
+1376671	بول رن	US	Bull Run
+1516780	بلومير	US	Plummer
+1026219	بوناتا، بوليفيا	BO	Punata
+1868766	إلبرون	US	Elburn
+1365723	باثوم ثاني	TH	Pathum Thani
+132395	بيالا	BG	Byala
+274031	بيكونغ	PH	Picong
+853401	بيت الشباب	TR	Beytüşşebap
+2887669	بستك	IR	Bastak
+1369892	بيت ميدوز، كولومبيا البريطانية	CA	Pitt Meadows
+2792234	بريت هارت	US	Bret Harte
+2725024	بيله سوار	IR	Bilesuvar
+2572315	بالستون	US	Ballston Spa
+2620725	باغ ملك	IR	Bagh-e Malek
+2885504	بارانكيوراس	AR	Barranqueras
+2223843	بلدة كوميرك	US	Commerce Township
+1881588	بارتونفيل	US	Bartonville
+681802	بولاما	GW	Bolama
+1015967	بيلستون	GB	Bilston
+888971	بلدة بوكاس، بوكاس ديل تورو	PA	Bocas del Toro
+949907	بالانبور	IN	Palanpur
+297511	بانفل	IN	Panvel
+633664	بيلووزيورسكيي	RU	Beloozyorsky
+755052	بوليسفيل	US	Poolesville
+1802900	برانشيتا	BR	Pranchita
+1803627	باتو براغادو	BR	Pato Bragado
+2552416	بوسين	US	Posen
+141551	بينكورت	CA	Pincourt
+1401243	بارتينيت		Partenit
+2630693	بوئين زهرا	IR	Buin Zahra
+2598252	بارهيد	GB	Barrhead
+2376868	باولدن	US	Paulden
+833281	بوغاتيتش	RS	Bogatić
+862479	بندر دير	IR	Bandar Deyr
+1879293	بيل شاس	US	Belle Chasse
+139231	بيه سان بول	CA	Baie-Saint-Paul
+955668	بورتو سان جوليان	AR	Puerto San Julián
+753770	بريانس رود	US	Bryans Road
+2182554	بلدة أوكوتيبيك	HN	Ocotepeque
+1508146	باربرتون	US	Barberton	واشنطن
+852312	بوشتينو	UA	Bushtyno
+4881089	بيجياو	CN	Beijiao Town
+769908	بايتوق	UZ	Paytug
+1003559	برستويتش	GB	Prestwich
+2000138	بروغريسو	UY	Progreso
+831326	بيت لحم	ZA	Bethlehem
+3468957	بوهيميا	US	Bohemia
+867159	بخته آباد	UZ	Paxtaobod, Andijan Region
+2025941	بويلينغ سبرينغز ليك	US	Boiling Spring Lakes
+2556849	بل دشت	IR	Poldasht
+914040	بريدبورت	GB	Bridport
+2514944	بيكاب	GB	Bacup
+754958	بورتونسفيل	US	Burtonsville
+3554474	بيريا، ثيسالونيكي	GR	Peraia
+17895	بامسطن	AU	Palmerston
+2338831	بيفكي	GR	Pefki
+927096	بروملا	SE	Bromölla
+3305075	بلدية سيتينيي	ME	Old Royal Capital Cetinje
+1019922	بتركة	TR	Pütürge district
+2674237	برين	US	Prien
+1377350	بيميت هيلز	US	Pimmit Hills
+1375005	بيلوود	US	Bellwood
+3643258	بوكسبورو	US	Boxborough
+3452629	برياركليف مانور	US	Briarcliff Manor
+2447449	بلدية كوسوفو بولييه		Fushë Kosovë Municipality
+41890	بيزووتر	GB	Bayswater
+3814773	بقعة	UZ	Bo'ka
+1181692	بارك فورست	US	Park Forest Village	بنسيلفانيا
+804913	باليزينو	RU	Balezino
+2223832	بلدة تشيسترفيلد	US	Chesterfield Township
+731724	بوتليخ	RU	Botlikh
+664156	باسو دي لوس توروس	UY	Paso de los Toros
+3249151	بحرين	PK	Bahrain
+4859821	بلدية بلاف	ME	Plav Municipality
+1375124	بيغ ستون غاب	US	Big Stone Gap
+2001413	بوكلينجتون	GB	Pocklington
+539154	بيلول	ER	Beilul
+935863	بورتر	US	Porter
+141983	برومون	CA	Bromont
+2141268	بريدغ	US	Bridge City
+1920969	بلدة ميريديان تشارتر	US	Meridian Charter Township
+1019429	بدر	SN	Podor
+1021638	بورت ماثورين	MU	Port Mathurin
+7127461	باليتوا	MM	Paletwa
+593012	بيورا هايتس	US	Peoria Heights
+2539237	باكستون	US	Paxton	ماساتشوستس
+2446117	بورلينغتون	US	Burlington	كونيتيكت
+1972533	بابايورت	RU	Babayurt
+792199	بيلا بالانكا	RS	Bela Palanka
+940880	بروغريس	US	Progress
+2236090	بانكستاون	AU	Bankstown
+431990	بامبوس	MU	Bambous
+3313176	بيكيت ريدج	US	Beckett Ridge
+4866822	بعشيقة	IQ	Bashiqa
+2346899	بلدة غروس لي	US	Grosse Ile Township
+7195880	بينيروس	BR	Pinheiros District
+139109	بوأرنوا	CA	Beauharnois
+2055651	باسو دي كاراسكو	UY	Paso Carrasco
+1920976	بلدة جورجتاون	US	Georgetown Township
+2879328	بلدة مريون السفلى	US	Lower Merion Township
+2222368	بلدة بليموث	US	Plymouth Charter Township
+3346548	بلاسي	IN	Palashi
+2670995	بازار	TR	Pazar	ولاية توقاد
+761769	بايموك	RS	Bajmok
+893831	بوريسوفكا	RU	Borisovka, Borisovsky District, Belgorod Oblast
+972589	بريميرا	US	Primera
+674331	ألبرتسون	US	Albertson
+2304604	بسطن الجديدة	US	New Boston
+430415	باتشكي ياراك	RS	Bački Jarak
+576011	بولدر هيل	US	Boulder Hill
+2854511	بيري هايهتس	US	Perry Heights
+2877655	ببيلا	SY	Babbila
+1438931	باركسفيل، كولومبيا البريطانية	CA	Parksville
+1374553	بنسلي	US	Bensley
+2112814	بيشين	IR	Pishin
+974645	بريار	US	Briar
+5350647	البداري	EG	El Badari
+2428683	بيرث	CA	Perth
+605513	باركس	AU	Parkes
+117564	بن جواد	LY	Bin Jawad
+14823669	بلدية موتيمبوزي	BI	Commune Mutimbuzi
+4860893	بركل، رانغاماتي	BD	Barkal Upazila
+2629547	بيلوزيركا	UA	Bilozerka
+965585	بارنهارت	US	Barnhart
+1042129	باناتسكي كارلوفاتس	RS	Banatski Karlovac
+146732	بيكسلي حيث	GB	Bexleyheath
+591791	بانفيلد، بوينس آيرس	AR	Banfield
+653808	برداي	TD	Bardaï
+810807	باثرست	CA	Bathurst
+304844	بيسرت	RU	Bisert
+2924158	براي	GB	Bray
+2270574	بورتون	US	Burton
+3460279	بورت جيفيرسون ستيشن	US	Port Jefferson Station
+2428574	بيدستان	IR	Bidestan
+1763105	بارسيان	IR	Parsian
+25815	بلادوينسفيل	US	Baldwinsville
+3656386	بلدية جكاوة		Gjakova Municipality
+1976655	بريسكوت	GB	Prescot
+1931451	بلدة يوبسيلانتي	US	Ypsilanti Township
+404556	بلوفيلت	US	Blauvelt
+2443246	بيلوفودسك	UA	Bilovodsk
+1935682	بلخ، طاجيكستان	TJ	Balkh
+2221780	بلدة هاريسون	US	Harrison Township
+286563	بيغنونا	SN	Bignona
+994132	برونسويك	US	Brunswick
+2448591	بلاكروك	IE	Blackrock
+1502856	باركوود	US	Parkwood
+2841657	بلاكليك إستيتس	US	Blacklick Estates
+10996	بوشي	GB	Bushey
+634479	برميخو، بوليفيا	BO	Bermejo
+580140	باتشوغو	US	Patchogue
+3303233	بلدية كولاشين	ME	Kolašin Municipality
+1058293	بوزدياك	RU	Buzdyak
+3016777	بلدة دنفيل	US	Denville
+2575062	بيلدون	GB	Baildon
+2479829	بويلينغ سبرينغز	US	Boiling Springs
+890715	بوغوتشاني	RU	Boguchany
+806587	بانيا كوفيلياتشا	RS	Banja Koviljača
+1975641	بيليدجي	RU	Belidzhi
+1643334	بوغوفينيي	MK	Bogovinje
+970011	بيكان بلانتشن	US	Pecan Plantation
+3460582	بايبورت	US	Bayport
+2034045	بايله	NL	Beilen
+2594437	بولوبو	CD	Bolobo
+3657833	بلدية فوتشيترن		Vushtrri Municipality
+589347	بوسيليبو	IT	Posillipo
+816132	بيلويارسكيي، سفيردلوفسك	RU	Beloyarsky
+81444	بشرويه	IR	Boshruyeh
+2895604	بني يخلف	MA	Beni Yakhlef	عمالة المحمدية
+967392	بيغفورك	US	Bigfork
+2392673	بوغري، سريم	RU	Bugry
+1021562	باولي	US	Paoli
+2582559	بت جيلا	PK	Batkhela
+1857589	بورسلم	GB	Burslem
+888210	برندك	IR	Parandak
+23012952	بوقو	CM	Bogo
+2259191	برايت	US	Bright
+3452272	بلاينيدج	US	Plainedge
+2900018	بيت ياشوط	SY	Beit Yashout
+269222	بوكانان	LR	Buchanan
+1809024	بلتن	TD	Biltine
+797499	بارديرا	SO	Bardhere
+2467526	بوكنر	US	Buckner
+4902946	ببا	EG	Biba
+3242156	بايفيل	US	Bayville
+2415324	بندر خمير	IR	Bandar Khamir
+7207994	بوينت كوك	AU	Point Cook
+1365804	براتشين بوري	TH	Prachin Buri
+2598137	بنغكاليس	ID	Bengkalis City
+888371	باشت	IR	Basht
+141783	بورت كارتير	CA	Port-Cartier
+804946	بلهام، لندن	GB	Balham
+139019	بوا ديه فيليون	CA	Bois-des-Filion
+80818	بادرود	IR	Badrud
+1183705	باكستونيا	US	Paxtonia
+3313437	بورتاج ليكس	US	Portage Lakes
+896161	بوزقورت	TR	Bozkurt
+2297538	باليسا	UG	Pallisa
+2729181	بايرون سنتر	US	Byron Center
+946533	بلامستد	GB	Plumstead
+2737490	بندر بيلا	SO	Bayla
+2139658	باتسبرغ ليسفيل	US	Batesburg-Leesville
+888770	بلداجي	IR	Boldaji
+4362947	بيضا	IR	Beyza
+141385	بريفوست	CA	Prévost
+645979	بيمبروك	US	Pembroke	نيوهامبشير
+815245	بيلايا غلينا	RU	Belaya Glina
+2420909	بروات	IR	Baravat
+30520	بولاييف	KZ	Bulayevo
+733057	بوكيكو	NZ	Pukekohe
+1270755	باوند ريدج	US	Pound Ridge
+881088	بلاغوفيشتشينكا	RU	Blagoveshchenka
+663058	بوبلار غروف	US	Poplar Grove
+1836445	بلاسيتاس	US	Placitas
+1015063	بويتو	CD	Pweto
+3012768	بنش	SY	Binnish
+24943561	بناني، داكا	BD	Banani
+1931438	بلدة ساغيناو تشارتر	US	Saginaw Charter Township
+599678	بويل ريفر، كولومبيا البريطانية	CA	Powell River
+7205889	بليمبتون	GB	Plympton
+3452762	بيلهام مانور	US	Pelham Manor
+170254	بيرو	US	Peru	نيويورك
+3299782	بلدية مويكوفاتش	ME	Mojkovac Municipality
+2301825	بورخر	NL	Borger
+891585	بولشيي فيازيومي	RU	Bolshie Vyazyomy
+2637709	بئر كندوز		Bir Gandus
+2230206	بريدجبورت	US	Bridgeport	ميشيغان
+829797	بيزينتشوك	RU	Bezenchuk
+888259	بهمن	IR	Bahman
+12199525	بني سويف الجديدة	EG	New Beni Suef City
+3708544	بوستي	US	Busti
+63883	بييمونتي	US	Piedmont
+2391441	بيتشر	US	Beecher
+2717546	بلفيدير	US	Belvedere
+346327	بلدة آدا	US	Ada Township
+904902	بريدي	RU	Bredy
+3248338	بتغرام	PK	Battagram
+4754200	بلدة أندرسون	US	Anderson Township
+2455238	بستان	UZ	Bo‘ston
+3460883	بلو بوينت	US	Blue Point
+2091724	برونفيلدز	US	Brownfields
+2567960	بانج	TJ	Panj
+2415492	بارما	US	Parma	نيويورك
+6016214	بلدة إندبندنس	US	Independence Township
+1020830	بل سفيد	IR	Pol-e Sefid
+44080	بيريزنيك	RU	Bereznik
+2614187	بيربكران	IR	Pir Bakran
+639830	بوهورودتشاني	UA	Bohorodchany
+459773	بروتي فيري	GB	Broughty Ferry
+3472572	بحيرة موهيغان	US	Lake Mohegan
+7913183	بلدة فان بيورين تشارتر	US	Van Buren Charter Township
+3316569	بوينا فيستا	US	Buena Vista	ميشيغان
+667275	البير الجديد	MA	Bir Jdid
+5605018	بئر العبد	EG	Bir al-Abd
+895407	بوين	AU	Bowen
+854791	بهامو	MM	Bhamo
+1753980	بره سر	IR	Pareh Sar
+829880	بيسيساهار	NP	Besisahar
+1949370	بيتو	MX	Peto
+1772389	باورو	CF	Baoro
+4881865	بلايصري	BD	Belaichhari Upazila
+142313	بونت روج	CA	Pont-Rouge
+2726653	بوكويو	PE	Puquio
+2239914	بورتستيورت	GB	Portstewart
+4878233	بلدة بيفركريك	US	Beavercreek Township
+2567716	بينكويد	GB	Pencoed
+675683	بركة السبع	EG	Birket El Sab
+1279608	باكاسيامو	PE	Pacasmayo
+383736	بولونغو، باندوندو	CD	Bulungu
+2259685	بورنهم	GB	Burnham
+2594463	بتكين	TD	Bitkine
+820767	بيروزوفو	RU	Beryozovo
+1102117	باسنكوسو	CD	Basankusu
+2877638	بعقلين	LB	Baakleen
+4116057	بابنوسة	SD	Babanusa
+4075849	باكالي، باسكورتوستان	RU	Bakaly
+7102810	بلدة أوريون	US	Orion Township
+7195495	بينهورست	US	Pinehurst	ماساتشوستس
+2531632	باباغو	GR	Papagou
+780732	بوروفا، كيييفسكا	UA	Borova
+894944	بوعرك	MA	Bouarg
+720677	بسطام	IR	Bastam
+2668994	بيني	US	Piney	أركنساس
+1920410	بلدة بيدفورد	US	Bedford Township
+7059880	بلدة نورثفيل	US	Northville Charter Township
+880986	بلاكوود	GB	Blackwood
+878879	بيتشورا، بورجاتيجا	RU	Bichura
+2630607	بجستان	IR	Bajestan
+2923477	برادية	MA	Bradia
+1828823	بينفيلد	GB	Binfield
+2407921	بوئين و مياندشت	IR	Buin va Miandasht
+4882219	بلفاع	MA	Belfaa
+267054	بروسلي	GB	Broseley
+2003829	بروغريس	RU	Progress
+1747381	بوليكاسترو	GR	Polykastro
+7994977	بلدة وايت ليك	US	White Lake Township
+921641	بريوكوفيتسكايا	RU	Bryukhovetskaya
+2004382	بسيخيكو	GR	Palaio Psychiko
+2613894	باباحيدر	IR	Babaheydar
+424704	بورت كولبورن	CA	Port Colborne
+1020309	باكسان	LA	Pakxan
+2482800	بوكا	PG	Buka
+920156	باب تازة	MA	Bab Taza
+4094694	بورومليا، سومسكا	UA	Boromlia
+450547	بيلوهورودكا، كيييفسكا	UA	Bilogorodka
+2620419	بنارويه	IR	Banaruiyeh
+3792514	بولشوستيكينسكوي	RU	Bolsheustyikinskoye
+2450216	بهاباد	IR	Behabad
+1315847	بوزو كولورادو	PY	Pozo Colorado
+122241	بيغين هيل	GB	Biggin Hill
+508995	باسمنج	IR	Basmenj
+41822	بيرا، جيفريج	RU	Bira
+2427489	بيلوكوراكيني، لوهانسكا	UA	Bilokurakyne
+3460593	بايوود	US	Baywood
+5594322	بلدة غراند بلانك	US	Grand Blanc Township
+2891356	باتي، إثيوبيا	ET	Bati
+4926857	بليس كورنر	US	Bliss Corner
+5353808	إلبريدج	US	Elbridge
+4868956	بلدة باث	US	Bath Township	أوهايو
+7199483	بلدة بيتسفيلد تشارتر	US	Pittsfield Charter Township
+7972421	بلدة واشنطن	US	Washington Township
+5254590	بلدة دلتا تشارتر	US	Delta Charter Township
+2010649	بوروفا، كاركيفسكا	UA	Borova
+4244136	بلدة هولند تشارتر	US	Holland Charter Township
+2081104	بالاخاني		Balaxanı
+888197	بيرم	IR	Beyram
+806261	بندربان	BD	Bandarban
+2407244	بلايستو	GB	Plaistow
+2715598	بلدية فوسيفانجين	NO	Vossevangen
+3709168	باتيرسون	US	Patterson	نيويورك
+3045886	بيناردفيل	US	Pinardville
+2164623	بيوكا، ثيسالونيكي	GR	Pefka
+948813	بوكهام الكبرى	GB	Great Bookham
+755442	بلدة أثينز	US	Athens Township
+201104	بيردياوش	RU	Berdyaush
+141687	البردية	LY	Bardia
+1017376	بوبونديتا	PG	Popondetta
+1018693	باسير جودانج	MY	Pasir Gudang
+2909258	بوكورو	TD	Bokoro
+11698432	باولينغ	US	Pawling
+654351	بروكهافن	US	Brookhaven	فيرجينيا الغربية
+2450325	بلدية أسكينسيون	MX	Ascensión
+3316257	بيا ريدج	US	Pea Ridge	فيرجينيا الغربية
+1152701	بيتا	GN	Pita
+891579	بولشيريتشي، أومسك	RU	Bolsherechye
+2928812	بوتاجيرا	ET	Butajira
+1993266	بيجبولياك	RU	Bizhbulyak
+1401196	بوروغونتسي، ساها	RU	Borogontsy
+1982669	بورول	GB	Burwell
+2293896	بروتون، ميلتون كينس	GB	Broughton
+7242055	بريستونبانز	GB	Prestonpans
+2270548	بالميرا	US	Palmyra	نيويورك
+76939	باغ بهادران	IR	Bagh Bahadoran
+2474230	بقلان	TR	Baklan district
+2620788	بستان	IR	Bostan
+3344419	بلدة فلينت	US	Flint Township
+2262154	بونتلند	GB	Ponteland
+3473405	بروكبورت	US	Brockport
+4811070	باب انار	IR	Bab Anar
+2671099	باسيفتليك	TR	Başçiftlik district
+3709170	بيندلتون	US	Pendleton
+4101221	بيستريي إستوك	RU	Bystryy Istok
+2878806	بادو	TG	Badou
+501217	بلاغوييفو، كومي	RU	Blagoyevo
+168056	بندر سيراف	IR	Bandar Siraf
+2390494	بيرديجستياك	RU	Berdigestyakh
+862686	بلدة خارك	IR	Kharg
+12199838	بوحمام	MA	Bouhmame
+2012710	بالتاسي	RU	Baltaç
+1771423	بوكارانغا	CF	Bocaranga
+500034	بخت	UZ	Baxt
+3452317	بالدوين هاربور	US	Baldwin Harbor
+1970320	بوراييفو	RU	Burayevo
+3469009	بيل هافن	US	Belle Haven
+952273	بارك دلبلاتا	UY	Parque del Plata
+895361	بوفي ترايسي	GB	Bovey Tracey
+4080223	باشماكوفو، بينزا	RU	Bashmakovo
+2911612	بسطن	US	Boston
+994135	برونزويك	AU	Brunswick
+2058702	بريغ	GB	Brigg
+1073883	بلدة وانتج	US	Wantage Township
+810890	باتشاتسكيي، كيميروفو	RU	Bachatsky
+141415	براونسبرغ-تشاتام	CA	Brownsburg-Chatham
+2148082	برامبتون	GB	Brampton
+809783	بازارنيي كارابولاك	RU	Bazarnyy Karabulak
+5763389	برتو لوبيز	EC	Puerto López
+1980175	برينمور	GB	Brynmawr
+7200707	بلدة بلينفيلد	US	Plainfield Township
+1026312	بويرتو كيتو	EC	Puerto Quito
+4986327	بهرز	IQ	Buhriz
+2364410	برنزبول	GB	Perranzabuloe
+2216536	بروكلي	GB	Brockley
+760362	بهانورا	IN	Bhanowara
+2426143	بوريسوغليبسكي	RU	Borisoglebsky
+4089064	بوغاتيي سابي، تاتارستان	RU	Baylar Sabası
+5253743	بلدة دلهي تشارتر	US	Delhi Charter Township
+810732	بلدة باتافيا	US	Batavia Township
+139422	بوسفيل	CA	Beauceville
+4089935	بودا	BD	Boda
+153057	بالو	IR	Balu, West Azerbaijan
+1018529	بيكوفو	RU	Bykovo, Moscow Oblast	محافظة موسكو
+146427	ألبيرتون	GB	Alperton
+2530517	بورفيلد	GB	Burghfield
+3647862	بيكوفو	RU	Bykovo, Volgograd Oblast	فولغوغراد أوبلاست
+4085856	بيسونوفكا، بينزا	RU	Bessonovka
+4732001	بلدة ألندل تشارتر	US	Allendale Charter Township
+816299	بيليي يار، هانتي-مانسيجا	RU	Bely Yar
+4887904	بني مالك	MA	Beni Malek
+245747	بودوغوشتش، لينينغراد	RU	Budogoshch
+814450	بهبيت الحجارة	EG	Behbeit el-Hagara
+4116186	الباويطي	EG	Bawiti
+2614238	بهاران شهر	IR	Baharan Shahr
+4098214	بودي، كاركيفسكا	UA	Budy
+2414144	بومية	MA	Boumia
+795003	بيلكي، زاكارباتسكا	UA	Bilky
+1920455	بلدة فرنشتاون تشارتر	US	Frenchtown Charter Township
+2420257	باريز	IR	Pariz
+97291223	البكيرية	SA	Ral
+11004410	بيدرو كاربو	EC	Pedro Carbo
+1893448	بلدة باكنغهام	US	Buckingham Township
+2428507	باخرز	IR	Bakharz
+2092024	بيليكي، بولتافسكا	UA	Bilyky
+2435851	بومالن دادس	MA	Boumalne Dades
+2446166	بيريزنيهوفاتي، ميكولاييفسكا	UA	Bereznehuvate
+4900664	باجوال	PK	Bhagwal, Gujrat
+5668451	باجل	YE	Bajil
+2630044	بيلوغيريا	UA	Bilohiria
+7106657	بلدة أوشتمو	US	Oshtemo Township
+894127	بوروفسكيي، تجومين	RU	Borovskiy
+892238	بوندي	AU	Bondi
+1749630	بلدة أوكلاند تشارتر	US	Oakland Charter Township
+142516	برينسفيل	CA	Princeville
+4842547	بحارة أولاد عياد	MA	Bahhara Oulad Ayad
+3130855	بويرتو أرمويلس	PA	Puerto Armuelles
+726309	بلدة أشتابولا	US	Ashtabula Township
+5004490	بلدة بايرون	US	Byron Township
+2714234	بني عجان	ES	Beniaján
+5759224	بلدة هايلاند	US	Highland
+94910	بئر أم قرين	MR	Bir Moghrein
+2632275	بردستان	IR	Bardestan
+19426941	باغايفسكايا	RU	Bagayevskaya
+2470191	بالابيني، زابوريزكا	UA	Balabyne
+1657661	بوكانان	US	Buchanan
+12199513	بني سلمان	MA	Bni Selmane
+1753986	بازار جمعه	IR	Bazar Jomeh
+5644328	بلدة هامبورغ	US	Hamburg Township
+1973910	باتيريفو، كوفاسيجا	RU	Batyrevo
+2633273	بهنمير	IR	Bahnemir
+369355	بلدة دويلستاون	US	Doylestown Township
+10932594	بلدة توبا	CN	Duoba Town
+2907474	بني درار	MA	Bni Drar
+20695	بلدة نيوتاون	US	Newtown Township
+1027156	باسنلر	TR	Pasinler
+2629675	بروشنيف-أوسادا	UA	Broshniv-Osada
+7433951	بلدة سكيو	US	Scio Township
+810891	باتشي-يورت، سيسينيجا	RU	Bachi-Yurt
+4091509	بولشايا مورتا، كراسنوجارسك	RU	Bolshaya Murta
+867900	بريوكوفيتشي، لفيفسكا	UA	Bryukhovychi
+2895855	بني عياط	MA	Bni Ayat
+2407865	برف انبار	IR	Barf Anbar
+5946870	بلدة هورون تشارتر	US	Huron Charter Township
+4077187	بنك	IR	Bank
+2632219	بردخون	IR	Bord Khun
+4100355	بوتورلينو، نيزنيج نوفغورود	RU	Buturlino
+4361259	بنكث	GB	Penketh
+12199659	بني هلال	MA	Bni Hilal
+1981596	بيلويي، لوهانسكا	UA	Bile
+6709677	بلدة ليون	US	Lyon Township
+1965194	بولشوي بولبينو، برجانسك	RU	Bolshoye Polpino
+5048182	بلدة كاسكاد	US	Cascade Township
+7997101	بلدة غرين أوك	US	Green Oak Township
+5523119	بلدة غارفيلد	US	Garfield Township
+3709271	بريستول	US	Bristol	ويسكونسن
+7997283	بلدة كالامازو	US	Kalamazoo Township
+4092262	بولشوي بولدينو، نيزنيج نوفغورود	RU	Bolshoye Boldino
+5595006	بلدة غراند رابيدز تشارتر	US	Grand Rapids Charter Township
+3637855	بيلووموت	RU	Beloomut
+12199592	بني فراسن	MA	Bni Frassen
+532652	بوكدرة	MA	Bouguedra
+4923146	بلدة بلاكمان تشارتر	US	Blackman Charter Township
+2879290	باهيروفي، كريم		Baherove
+11077328	بايتشنغ	CN	Baicheng	سنجان
+2477613	باغلان	GB	Baglan
+5661733	البحراويين	MA	Al Bahraoyine
+183408	بيلويلا	AU	Biloela
+5674774	بلدة هارتلاند	US	Hartland Township
+1619424	ألبوريكينت	RU	Alburikent
+4074732	بغداد	UZ	Baghdad
+548071	بازيميني	KM	Bazimini
+15069753	بيلوي	NI	Bilwi
+4081840	بيلينكي، دونيتسكا	UA	Bilenke
+1921328	بلدة جاينز	US	Gaines Township	ميشيغان
+5532749	بلدة جينيسي	US	Genesee Township
+4949512	بولعوان	MA	Boulaouane
+5242026	بلدة دافيسون	US	Davison Township
+7581085	بلدة سبرينغفيلد	US	Springfield Township
+22928955	بويا عمر	MA	Bouya Omar
+3739755	بازارنيي ماتاكي، تاتارستان	RU	Bazarlı Mataq
+861922	بندر ريق	IR	Bandar Rig
+2120402	بوثيا	GR	Pothia
+816300	بيليي يار، هاكاسيجا	RU	Bely Yar
+7637900	بلدة سوميت	US	Summit Township
+4371604	بخشايش	IR	Bakhshayesh
+2374902	بيلايا بيريوزكا، برجانسك	RU	Belaya Beryozka
+7997174	بلدة برايتون	US	Brighton Township
+4923655	بلكن	GB	Blacon
+2929225	بزو	MA	Bzou
+4930997	بني بوزرة	MA	Bni Bouzra
+4955146	بردول، ميلتون كينس	GB	Bradwell
+7138110	بلدة بارك، مقاطعة أوتاوا	US	Park Township
+4868958	بلدة باث	US	Bath Township	ميشيغان
+995213	بورتونوود	GB	Burtonwood
+4092373	بولشوي موراشكينو	RU	Bolshoe Murashkino
+6020194	بني عبيد	EG	Beni Ebeid
+804605	بالاكايرفو	RU	Balakirevo
+93822	باييفو	RU	Bayevo
+3899034	بندلبري	GB	Pendlebury
+16015755	بوروفيكا	RU	Borovikha
+5594607	بلدة غراند هيفين تشارتر	US	Grand Haven Charter Township
+1920352	بلدة كومستوك	US	Comstock Township
+2378914	برنتون	GB	Barnton
+4949463	بوهودة	MA	Bouhouda
+3266287	بولشوي كوزينو، نيزنيج نوفغورود	RU	Bolshoye Kozino
+97291232	بدر	SA	Badr, Medina Province
+7707558	بلدة تكساس تشارتر	US	Texas Charter Township
+5533437	بلدة جنوا	US	Genoa Township
+459769	بنرات	DE	Benrath
+4095249	بوكان	RU	Bokhan
+467099	بلدة أمريكان	US	American Township
+589637	بلدة ميلفورد	US	Milford Township
+642275	بيرشيس	US	Purchase
+4363045	باغين	IR	Baghin
+1938203	بلدة ماونت موريس	US	Mount Morris Township
+2453553	براتسكي، ميكولاييفسكا	UA	Bratske
+1578938	بامبا ديل إنفيرنو	AR	Pampa del Infierno
+4724312	بلدة ألغوما	US	Algoma Township
+5882310	بلدة هولي	US	Holly Township
+4931006	بني منصور	MA	Bni Mansour
+12199675	بني وكيل	MA	Bni Oukil
+4735533	بلدة ألبين	US	Alpine Township
+4353575	بوروسوزيرو	RU	Porosozero
+4931010	بني رزين	MA	Bni Rzine
+4082471	بيلوزيريا	UA	Biloziria
+4868961	بلدة باث	US	Bath Township	أوهايو
+3637856	بيلوريتشينسكيي، إركوتسك	RU	Belorechensky, Irkutsk Oblast
+6526314	بلدة ليوني	US	Leoni Township
+4099670	بورلا	RU	Burla
+890368	بوغاندينسكيي	RU	Bogandinskiy
+1967539	بوغورودسكويي	RU	Bogorodskoe, Sergiyevo-Posadsky District
+4074644	بافتوغاي	RU	Bavtugay
+1967227	بوهدانيفكا، دنيبروبيتروفسكا	UA	Bohdanivka
+4777487	بلدة أنتويرب	US	Antwerp Township
+7638050	بلدة سومبتر	US	Sumpter Township
+5019410	بلدة كاليدونيا	US	Caledonia Township
+13640249	بولشايا غلوشيتسا	RU	Bolshaya Glushitsa, Samara Oblast
+27534251	بوغريبة	MA	Boughriba
+1013077	بورتو كريستو	ES	Porto Cristo
+2918803	بوتس بوينت	AU	Potts Point
+2005264	بلدة كارولتون	US	Carrollton Township
+4957103	بلدة براندون	US	Brandon Township
+141378	بليسيسفيل	CA	Plessisville
+12195563	باب مرزوقة	MA	Bab Marzouka
+4092075	بولشيي بيريزنيكي	RU	Bolshiye Berezniki
+14151616	بايني	CN	Baini Town
+12199442	بني تسيريس	MA	Bni Tsiriss
+2921701	بولنوار	MA	Boulanouare
+6550526	بلدة لينكولن تشارتر	US	Lincoln Charter Township
+2907473	بني تادجيت	MA	Bni Tadjite
+855265	بهمو	EG	Biahmu
+7643571	بلدة سوبريور	US	Superior Township
+1770176	بيدخت	IR	Bidokht
+7076284	بلدة أوكيولا	US	Oceola Township
+4094731	بورسكويي	RU	Borskoye
+7037020	بلدة نايلز تشارتر	US	Niles Charter Township
+975179	بلدة مونرو تشارتر	US	Monroe Charter Township
+2059003	بورن اند	GB	Bourne End
+3638330	بنتلي، يوركشاير الجنوبية	GB	Bentley
+1921196	بلدة زيلاند تشارتر	US	Zeeland Charter Township
+4930998	بني دركول	MA	Beni Darkoul
+2421298	بزمان	IR	Bazman
+4931014	بني سميح	MA	Bni Smih
+12200242	بومعيز	MA	Boumaiz
+5721442	بادكي	IR	Badaki
+4118567	بصر الحرير	SY	Busra al-Harir
+5471255	بلدة فورت غرتيوت	US	Fort Gratiot Township
+2883788	بركاني	KM	Barakani
+12198462	بشرى	JO	Bushra
+810782	بلدة باث	US	Bath Township	أوهايو
+114114	بدل أباد	IR	Badalabad
+7580626	بلدة سبرينغ ليك	US	Spring Lake Township
+6935920	بلدة موندي	US	Mundy Township
+12198740	بطيط	MA	Bitit
+4848546	بلدة بينبريدج	US	Bainbridge Township
+5244171	بلدة ديويت تشارتر	US	DeWitt Charter Township
+7124745	بايخان	PE	Paiján
+1942317	بني جميل	MA	Bni Gmil
+6942772	بلدة مسكيغون	US	Muskegon Township
+7570778	بلدة ساوثفيلد	US	Southfield Township
+3965581	بيرث الجنوبية	AU	South Perth
+97291156	البدائع	SA	Al Badayea
+7810246	بلدة تيتاباواسي	US	Tittabawassee Township
+16843631	بني وكيل اولاد امحند	MA	Bni Oukil Oulad M'Hand
+323084	بورت دي بولينسا	ES	Port de Pollença
+4931003	بني حسن	MA	Bni Hassane
+5506463	بلدة فرويتبورت تشارتر	US	Fruitport Charter Township
+140367266	الباوقة	SD	AlBauga
+12199532	بني شكدال	MA	Bni Chegdale
+5032799	بلدة كانون	US	Cannon Township
+4890547	بلدة بنتون تشارتر	US	Benton Charter Township
+6523193	بلدة لينوكس	US	Lenox Township
+11059248	بايان	CN	Bayan
+12184310	البدوزة	MA	El Beddouza
+807263	بارانتشينسكيي	RU	Baranchinskiy
+4494984	بلدية هالاتشو	MX	Halacho
+7861654	بلدة تيرون	US	Tyrone Township	ميشيغان
+2420788	بهرمان	IR	Bahreman
+7794534	بلدة توماس	US	Thomas Township
+980724	بلدة بانغور	US	Bangor Township
+27538807	بو أزمو	MA	Bou Azmou
+20385209	براشؤة	MA	Brachoua
+4949231	بوعروس	MA	Bouarouss
+5130024	بلدة كلايتون	US	Clay Township	ميشيغان
+20411580	بني زولي	MA	Bni Zoli
+1920436	بلدة برلين تشارتر	US	Berlin Charter Township
+4077181	باموت، سيسينيجا	RU	Bamut
+5327830	بلدة إيست باي	US	East Bay Township
+302201	بوعبوط	MA	Bouabout
+2908241	بوكا ديل ريو	VE	Boca del Río
+4931009	بني قلة	MA	Bni Quolla
+581142	البهنسا	EG	el-Bahnasa
+2892459	بيبوكمم	TD	Baïbokoum
+97291158	بلجرشي	SA	Baljurashi
+22097507	بقعاء	SA	Baq`a'
+4931000	بني ڭرفط	MA	Bni Garfett
+118974	برانزويك الشرقية	AU	Brunswick East
+2841284	بلدة ماريون	US	Marion Township
+4890443	بنتلي إست	AU	Bentleigh East
+3404556	بونتيكلون	GB	Pontyclun
+16952423	بني بويفرور	MA	Bni Bouifrour
+5347748	بلدة إغلستون	US	Egelston Township
+4931015	بني ياڭرين	MA	Bni Yagrine
+5211719	بلدة دالتون	US	Dalton Township
+2885485	بارانكاس	VE	Barrancas del Orinoco
+4092188	بولشيي وكي	RU	Bolshiye Uki
+1920343	بلدة دور	US	Dorr Township
+4086137	بيا	RU	Beya
+4978372	بلدة بروس	US	Bruce Township
+7913213	بلدة فان بورن	US	Van Buren Township
+4947670	بوستيري	KG	Bosteri
+4930987	بني أحمد الشرقية	MA	Bni Ahmed Cherqia
+764412	بيركدايل	GB	Birkdale
+1780063	بردول ابي	GB	Bradwell Abbey
+6900495	بلدة مونيتور	US	Monitor Township
+4930988	بني أحمد الغربية	MA	Bni Ahmed Gharbia
+115471966	بلوفيلدز	NI	Bluefields
+4924191	بلدة بلير	US	Blair Township
+4931011	بني صالح	MA	Bni Salah
+5167827	بلدة كوبر	US	Cooper Township
+12198937	بلاغياري	GR	Plagiari
+7680160	بلدة تلمادج	US	Tallmadge Township
+18380944	بايتون	CN	Beitun
+5443644	بلدة فنتون	US	Fenton Township
+4089839	بوغراد	RU	Bograd
+13640261	بولشايا تشيرنيغوفكا	RU	Bolshaya Chernigovka
+4966586	بلدة بريدجبورت تشارتر	US	Bridgeport Charter Township
+3414801	بابار غنج	NP	Babarganj
+4915563	بير الطالب	MA	Bir Taleb
+7589289	بلدة سانت جوزيف تشارتر	US	St. Joseph Charter Township
+603986	بلدة إيميت تشارتر	US	Emmett Charter Township
+6672856	بلدة لونغ ليك	US	Long Lake Township
+3335259	بيزوباسنويي، ستافروبول	RU	Bezopasnoye
+4949264	بوشابل	MA	Bouchabel
+4930995	بني بوفراح	MA	Bni Boufrah
+805379	بلدة بالفيل	US	Ballville Township
+1931334	بلدة سالم	US	Salem Township	ميشيغان
+3368805	باتيفيلكا	PE	Pativilca
+4091354	بولشايا إربا، كراسنوجارسك	RU	Bolshaya Irba
+6146211	بلدة جيمستاون تشارتر	US	Jamestown Charter Township
+4949269	بوشان	MA	Bouchane
+5548546	بلدة كيمبول	US	Kimball Township
+7928351	بلدة فيينا	US	Vienna Township
+10892108	باباو	CN	Zünmoxong
+3641687	بولشيي دفوري	RU	Bolshiye Dvory
+4092934	بولشوي تسارين، قلموقية	RU	Bolshoy Tsaryn
+1895413	بلدة بيفر	US	Beaver Township
+4930999	بني فغلوم	MA	Bni Faghloum
+4879119	بلدة بيدفورد تشارتر	US	Bedford Charter Township
+2887395	باسينديان	AU	Bassendean
+13640247	بوغاتويي	RU	Bogatoye
+848796	بلدة بورت هورون	US	Port Huron Township
+3643178	باوندز غرين	GB	Bounds Green
+2841271	بلدة أوبرن	US	Auburn Township
+4734814	بلدة ألبينا	US	Alpena Township
+7996217	بلدة يورك تشارتر	US	York Charter Township
+12195486	بئر طمطم	MA	Bir Tam Tam
+4930989	بني أحمد اموكزان	MA	Bni Ahmed Imoukzan
+7997016	بلدة لودي	US	Lodi Township
+4930994	بني بوشبت	MA	Bni Bouchibet
+4076058	باكسانيونوك	RU	Baksanyonok
+12184780	البيهو	EG	el-Bayahu
+9058905	بيناكاستيلو	ES	Peñacastillo
+1920367	بلدة بينفيلد تشارتر	US	Pennfield Charter Township
+580329	بلدة كولومبيا	US	Columbia Township
+4931004	بني خلوڭ	MA	Bni Khloug
+5103207	بردنجان	IR	Pardanjan
+20409024	بني فتح	MA	Bni Ftah
+4873337	باتوكو	CL	Batuco
+4088108	بليزهني-بيسوتشنويي، نيزنيج نوفغورود	RU	Blizhne-Pesochnoe
+5647740	بلدة هاندي	US	Handy Township
+4868576	باتانغ، مقاطعة باتانغ	CN	Xiaqiong Town
+12199427	بني امحمد سجلماسة	MA	Bni M'Hamed Sijelmassa
+7059403	بلدة نورثفيلد	US	Northfield Township
+4931007	بني وال	MA	Bni Oual
+4907297	بيكاء	IR	Bika
+960327	بلاتو، ساحل العاج	CI	Plateau
+7885492	بلدة يونيون تشارتر	US	Union Charter Township
+4816850	بلدة أتلس	US	Atlas Township
+12200072	بوعادل	MA	Bouadel
+5646319	بلدة هامبتون	US	Hampton Township
+830983	بلدية بيتانزوس	BO	Betanzos
+12199104	بلفيا	EG	Bilifiya
+4092732	بولشوي لوغ، إركوتسك	RU	Bolshoy Lug
+5825486	بفروئية	IR	Bafruiyeh
+7165408	بنيغرايغ	GB	Penygraig
+5314841	بلدة دندي	US	Dundee Township
+20407395	باب بودير	MA	Bab Boudir
+4084137	بيرديوزهيي، تجومين	RU	Berdyuzhye
+2911924	بوعنان	MA	Bouanane
+4996904	بولي	AU	Bulli
+2921480	بودينار	MA	Boudinar
+4950440	بوتفردة	MA	Boutferda
+7796311	بلدة ثورنابل	US	Thornapple Township
+22935639	البدع	SA	al-Bad'
+20416246	بوشاون	MA	Bouchaouene
+7996937	بلدة هويل	US	Howell Township
+7262364	بلدة بوتنام	US	Putnam Township
+12184505	البطالية	SA	Al-Bataliyah
+4083843	بينو-يورت، سيسينيجا	RU	Beno-Yurt
+4804481	بلدة آشلاند	US	Ash Township
+7432662	بلدة سكولكرافت	US	Schoolcraft Township
+20416263	بوشفاعة	MA	Bouchfaa
+5462928	بلدة فلاشينغ	US	Flushing Township
+2907468	بني بونصر	MA	Bni Bounsar
+4746057	بلدة أمهيرست	US	Amherst Township
+5178562	بلدة كورتلاند	US	Courtland Township
+13640271	بولشوي سوروكينو، تجومين	RU	Bolshoye Sorokino
+7330442	بلدة ريتشفيلد	US	Richfield Township
+6479188	بلدة ليكتون	US	Laketon Township
+830222	بيسكوربنايا	RU	Besskorbnaya
+4949788	بونعمان	MA	Bounaamane
+12199508	بني سعيد	MA	Bni Said
+4733769	بلدة ألمينا	US	Almena Township
+7330674	بلدة ريتشلاند	US	Richland Township
+5259631	بلدة دينتون	US	Denton Township
+12197977	برقاش	EG	Birqash
+4930992	بني عروس	MA	Bni Arouss
+451837	بلدة بينينسولا	US	Peninsula Township
+4855715	بني شداد	YE	Bani Shadad
+4076688	بالكي، زابوريزكا	UA	Balky
+4092632	بولشوي إستوك، سفيردلوفسك	RU	Bolshoy Istok
+4789432	بلدة أرجنتين	US	Argentine Township
+4820909	بلدة أوغوستا تشارتر	US	Augusta Charter Township
+4926027	بلدة بليندون	US	Blendon Township
+12198285	بيزضاض	MA	Bizdad
+16845914	برارحة	MA	Brarha
+4088840	بوبروفسكيي، سفيردلوفسك	RU	Bobrovskiy
+12200288	بوڭرڭوح	MA	Bouguargouh
+7996327	بلدة ليكتاون	US	Laketown Township
+7285178	بلدة رايسينفيل	US	Raisinville Township
+6029779	بلدة لانسينغ تشارتر	US	Lansing Charter Township
+7095082	بلدة أونتاوا	US	Ontwa Township
+2883627	باويط	EG	Bawit
+6965057	بلدة نابليون	US	Napoleon Township
+6797208	بلدة مايفيلد	US	Mayfield Township
+7573847	بلدة سبارتا	US	Sparta Township
+5025563	بلدة كامبريدج	US	Cambridge Township
+5602769	بلدة غرين ليك	US	Green Lake Township
+5268458	بلدة ديكستر	US	Dexter Township
+16766449	بوحلو	MA	Bouhlou
+7103798	بلدة أورونوكو تشارتر	US	Oronoko Charter Township
+12199611	بني لنث	MA	Bni Lent
+17107970	بالمر رانش	US	Palmer Ranch
+7978970	بلدة ويبستر	US	Webster Township
+7974515	بلدة ووترتاون	US	Watertown Township
+4876428	بلدة بير كريك	US	Bear Creek Township
+1938248	بلدة كلايد	US	Clyde Township
+12199676	بني وليد	MA	Bni Oulid
+4949212	بوعبوط أمدلان	MA	Bouabout Amdlane
+4684929	بلدة أدريان تشارتر	US	Adrian Charter Township
+7996140	بلدة بافيليون	US	Pavilion Township
+7353081	بلدة روبنسون	US	Robinson Township
+7161759	بلتون	GB	Pelton
+5733024	بالا بندر خيل	IR	Bala Bandar Kheyl
+2907475	بادا، سيتا	RU	Bada
+1920145	بلدة هوارد	US	Howard Township
+5470667	بلدة فورسيث	US	Forsyth Township
+4091488	بولشايا مارتينوفكا	RU	Bolshaya Martynovka
+6414222	بلدة كينروس تشارتر	US	Kinross Charter Township
+7580379	بلدة سبرينغ أربور	US	Spring Arbor Township
+12199521	بني سنوس	MA	Bni Snous
+4093488	بورغوستانسكايا، ستافروبول	RU	Borgustanskaya
+20416135	بوزروال	MA	Bouzeroual
+2484442	باسكوف	RO	Bascov
+6030075	بلدة ماديسون تشارتر	US	Madison Township
+4903092	بيلي هيل	CA	Bible Hill
+6519792	بلدة لايتون	US	Leighton Township
+1969776	بيريزانسكايا	RU	Berezanskaya
+4733921	بلدة ألمونت	US	Almont Township
+16843647	بني سيدال الجبل	MA	Bni Sidel Jbel
+1920306	بلدة تشوكولاي تشارتر	US	Chocolay Charter Township
+12197893	برج رشيد	EG	Burg Rashid
+4915695	بلدة بريتش رن	US	Birch Run Township
+5506453	بلدة فرويتلند	US	Fruitland Township
+2880694	البركة	ES	La Alberca
+4928275	بلومفيلد	US	Bloomfield Township	إنديانا
+9179457	برودواتر	GB	Broadwater
+4091291	بولشايا دزهالغا، ستافروبول	RU	Bolshaya Dzhalga
+7285136	بلدة رايسين تشارتر	US	Raisin Charter Township
+5517234	بلدة جاينز	US	Gaines Township	ميشيغان
+5553919	بلدة جرايلينغ	US	Grayling Township
+20414402	بني مطهر	MA	Bni Mathar
+4930990	بني عمارت	MA	Bni Ammart
+4985444	بلدة بوينا فيستا تشارتر	US	Buena Vista Charter Township
+4837221	باب تيوكا	MA	Bab Tiouka
+12199685	بني يخلف	MA	Bni Ykhlef	بني ملال-خنيفرة
+4930993	بني بشير	MA	Bni Bchir
+4928204	بلدة بلومر	US	Bloomer Township
+12184451	البسابسة	MA	El Bsabsa
+20416063	بوروس	MA	Bourrous
+4703525	البديع والقرفي	SA	Al Badi'
+7996285	بلدة كالوميت	US	Calumet Township
+4681296	بلدة أديسون	US	Addison Township
+2429446	ألبري الشرقية	AU	East Albury
+4062868	ألباتوفو، سيسينيجا	RU	Alpatovo
+5353669	بلدة إلبا	US	Elba Township
+4918124	بيشوبويرموث	GB	Bishopwearmouth
+5577588	بلدة غن بلين	US	Gun Plain Township
+4093716	بورينسكويي، ليبيك	RU	Borinskoye
+7073874	بلدة أوكفيلد	US	Oakfield Township
+7106443	بلدة أوسكودا	US	Oscoda Township
+7995887	بلدة وندسور تشارتر	US	Windsor Charter Township
+4948152	بلدة بوسطن	US	Boston Township
+7587593	بلدة سانت كلير	US	St. Clair Township
+4083347	بلتيرسكيه	RU	Beltirskoye
+5611493	بلدة غروفلاند	US	Groveland Township
+7109079	بلدة أوتسيغو	US	Otsego Township
+4841990	بلدة باغلي	US	Bagley Township
+12184731	البيبان	MA	El Bibane
+7156089	بلدة باو باو	US	Paw Paw Township
+4960459	بلدة برايتونغ	US	Breitung Township
+16838097	بركين	MA	Barkine
+4891283	برنطين	IR	Berentin
+5250919	بلدة ديرفيلد، مقاطعة لابير	US	Deerfield Township
+4841517	باغداها	NP	Bagdaha
+7101409	بلدة أوريغون	US	Oregon Township
+31509037	بونانسا	NI	Bonanza
+7783575	بلدة ثيتفورد	US	Thetford Township
+523938	بلدة موراي	US	Murray Township
+7958650	بلدة واباش	US	Wabash Township
+20414002	بني كيل	MA	Bni Guil
+7558828	بلدة سولون	US	Solon Township
+24013473	بونتا أومبريا	ES	Punta Umbría
+3642703	بورودينسكيي	RU	Borodinskiy
+6489608	بلدة لاركن تشارتر	US	Larkin Charter Township
+15254664	برودوكالماك	RU	Brodokalmakskoye
+7997086	بلدة لويل	US	Lowell Township
+4792511	بلدة أرمادا	US	Armada Township
+7996737	بلدة روز، مقاطعة أوكلاند	US	Rose Township
+4907548	بيلند	IR	Biland
+4095985	براتسكويي، سيسينيجا	RU	Bratskoye
+5597447	بلدة غراس ليك تشارتر	US	Grass Lake Charter Township
+23011785	بويزازارن إيحدادن	MA	Bouizazarene Ihadadene
+4077177	باماتيورت	RU	Bammatyurt
+1938261	بلدة مونتروز	US	Montrose Township
+12199678	بني ونجل تافراوت	MA	Bni Ounjel Tafraout
+6353370	بلدة كالكاسكا	US	Kalkaska Township
+7087217	بلدة أوليف، مقاطعة أوتاوا	US	Olive Township
+20415560	بومريم	MA	Boumerieme
+4081691	بيلغاتوي، سيسينيجا	RU	Belgatoy
+12199519	بني سمير	MA	Bni Smir
+12195491	بئر مزوي	MA	Bir Mezoui
+4091918	بولشيفيك	RU	Bolshevik
+12195763	باصونة	EG	Basuna
+7319674	بلدة رينولدز	US	Reynolds Township
+27534245	بودربالة	MA	Bouderbala
+16843652	بني سيدال لوطا	MA	Bni Sidel Louta
+7995962	بلدة يانكي سبرينغز	US	Yankee Springs Township
+5801573	بلوك	IR	Boluk
+2907466	بني خالد	MA	Bni Khaled
+7996522	بلدة وليمزتاون	US	Williamstown Township
+4956139	برامكوت	GB	Bramcote
+7230936	بلدة بورت شيلدون	US	Port Sheldon Township
+131674985	برج باجي مختار	DZ	Bordj Badji Mokhtar
+7404191	بلدة سالم	US	Salem Township	ميشيغان
+7375134	بلدة رويالتون	US	Royalton Township
+7996576	بلدة وليامز	US	Williams Township
+5147867	بلدة كولوما تشارتر	US	Coloma Charter Township
+7861650	بلدة تيرون	US	Tyrone Township	ميشيغان
+12199612	بني ليت	MA	Bni Leit
+4090555	بوكينو، ماكفا	RU	Bokino
+12199491	بني زرنتل	MA	Bni Zrantel
+5856805	بلدة إيست ريبوبليك	US	East Republic Township
+9039467	بلدة غلينوود	US	Glenwood Township
+4837073	باتيس	YE	Ba Tays
+25450467	بلدة نمر	SY	Namir, Jasim
+4078826	باريبينو	RU	Barybino
+118466202	البو عيثة	IQ	Albu Aitha
+4078626	بارسوكوفسكايا، ستافروبول	RU	Barsukovskaya
+8246154	بناء غلبون	ES	Benagalbón
+4083011	بيليي ستولبي	RU	Belyye Stolby
+142338388	بيو أمانيسير	NI	Bello Amanecer
+12198277	البزالية	LB	Toufiqiyeh
+138761686	باتاولا سور	NI	Batahóla Sur

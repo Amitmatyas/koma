@@ -1,0 +1,1792 @@
+334	Сингапур	SG	Singapore		азия в миниатюре
+1218	Иерусалим		Jerusalem		аль кудс
+1524	Афины	GR	Athens
+727	Амстердам	NL	Amsterdam
+1486	Буэнос-Айрес	AR	Buenos Aires		автономныи город буэнос аирес
+43387	Эдирне	TR	Edirne		адрианополь
+3640	Анкара	TR	Ankara
+14773	Макао	CN	Macau		аомынь
+3561	Алжир	DZ	Algiers
+3561	Алжир	DZ	Algiers		алжир город
+1520	Астана	KZ	Astana
+1520	Астана	KZ	Astana		акмола
+1520	Астана	KZ	Astana		акмолинск
+3624	Аддис-Абеба	ET	Addis Ababa
+3761	Аккра	GH	Accra
+23556	Атланта	US	Atlanta	Джорджия
+3805	Амман	JO	Amman
+3787	Абуджа	NG	Abuja
+1519	Абу-Даби	AE	Abu Dhabi
+1519	Абу-Даби	AE	Abu Dhabi		абу заби
+3861	Доха	QA	Doha		ад доха
+23438	Ашхабад	TM	Ashgabat
+23438	Ашхабад	TM	Ashgabat		ашгабад
+23438	Ашхабад	TM	Ashgabat		асхабад
+23438	Ашхабад	TM	Ashgabat		ашгабат
+23436	Эдинбург	GB	Edinburgh		алата кастра
+87	Александрия	EG	Alexandria
+87	Александрия	EG	Alexandria		александрия египет
+87	Александрия	EG	Alexandria		аль искандария
+6602	Страсбург	FR	Strasbourg		аргенторат
+2933	Асунсьон	PY	Asunción
+1863	Андорра-ла-Велья	AD	Andorra la Vella
+1863	Андорра-ла-Велья	AD	Andorra la Vella		андорра ла вьеха
+1515	Абиджан	CI	Abidjan
+3642	Асмэра	ER	Asmara
+3915	Антананариву	MG	Antananarivo
+5112	Аделаида	AU	Adelaide
+12892	Антверпен	BE	Antwerp
+883	Новосибирск	RU	Novosibirsk		александровскии
+35493	Алма-Ата	KZ	Almaty
+35493	Алма-Ата	KZ	Almaty		алма аты
+35493	Алма-Ата	KZ	Almaty		алмата
+35493	Алма-Ата	KZ	Almaty		алматы
+1070	Ахмадабад	IN	Ahmedabad
+41183	Алеппо	SY	Aleppo
+43070	Донецк	UA	Donetsk		александровка
+7525	Севастополь	UA	Sevastopol		ахтиар
+42941	Агра	IN	Agra
+38511	Турку	FI	Turku		або
+6487	Анталья	TR	Antalya
+6487	Анталья	TR	Antalya		анталия
+6487	Анталья	TR	Antalya		анталия город
+6487	Анталья	TR	Antalya		анталья город
+1017	Ахен	DE	Aachen
+34804	Альбукерке	US	Albuquerque
+34804	Альбукерке	US	Albuquerque		албукерке
+38545	Адана	TR	Adana
+168225	Хеврон		Hebron		аль халиль
+39450	Анкоридж	US	Anchorage
+171639	Ашдод		Ashdod
+171639	Ашдод		Ashdod		азот
+171639	Ашдод		Ashdod		аздод
+171639	Ашдод		Ashdod		асдод
+162442	Праяградж	IN	Prayagraj		аллахабад
+126084	Акко		Acre
+126084	Акко		Acre		аккон
+126084	Акко		Acre		акра
+126084	Акко		Acre		акка
+3927	Астрахань	RU	Astrakhan
+93338	Газиантеп	TR	Gaziantep		антеп
+93338	Газиантеп	TR	Gaziantep		аинтап
+36260	Апиа	WS	Apia
+157835	Запорожье	UA	Zaporizhzhia		александровск
+157835	Запорожье	UA	Zaporizhzhia		александровскии посад
+40811	Сухуми	GE	Sukhumi		акуа
+159610	Влёра	AL	Vlorë		авлона
+25319	Орхус	DK	Aarhus		архус
+25319	Орхус	DK	Aarhus		ааргус
+25319	Орхус	DK	Aarhus		аархус
+36405	Абердин	GB	Aberdeen
+36405	Абердин	GB	Aberdeen		абердон
+19566	Симферополь	UA	Simferopol		акмесджит
+19566	Симферополь	UA	Simferopol		акмечеть
+19566	Симферополь	UA	Simferopol		ак мечеть
+2749	Аугсбург	DE	Augsburg
+2749	Аугсбург	DE	Augsburg		аусбург
+38380	Анже	FR	Angers
+38380	Анже	FR	Angers		анжер
+48403	Амритсар	IN	Amritsar
+3612	Антофагаста	CL	Antofagasta
+60956	Ашкелон		Ashkelon
+60956	Ашкелон		Ashkelon		аскалон
+60956	Ашкелон		Ashkelon		аскалан
+205047	Иракский Курдистан	IQ	Kurdistan Region of Iraq		автономныи регион иракскии курдистан
+131694	Аден	YE	Aden
+156732	Херсон	UA	Kherson		александр шанц
+28271	Аннаполис	US	Annapolis
+28271	Аннаполис	US	Annapolis		аннаполь
+6397	Авиньон	FR	Avignon
+40104	Аяччо	FR	Ajaccio
+40104	Аяччо	FR	Ajaccio		аяччио
+80561	Антакья	TR	Antakya
+80561	Антакья	TR	Antakya		антиохия
+80561	Антакья	TR	Antakya		антиохия на оронте
+80561	Антакья	TR	Antakya		антиохия на дафне
+159273	Арекипа	PE	Arequipa
+3415	Анкона	IT	Ancona
+81398	Акапулько	MX	Acapulco
+81398	Акапулько	MX	Acapulco		акапулько де хуарес
+11959	Аликанте	ES	Alicante
+1310	Арнем	NL	Arnhem
+8757	Ла-Корунья	ES	A Coruña		а корунья
+49247	Анахайм	US	Anaheim
+132754	Эрбиль	IQ	Erbil		арбела
+83387	Диярбакыр	TR	Diyarbakır		амид
+1851	Архангельск	RU	Arkhangelsk
+47837	Эль-Аюн	MA	Laayoune		ааюн
+13378	Ареццо	IT	Arezzo
+170525	Агадир	MA	Agadir
+170244	Берат	AL	Berat		антипатрея
+25410	Ольборг	DK	Aalborg		аальборг
+170366	Ахваз	IR	Ahvaz
+170366	Ахваз	IR	Ahvaz		ахвас
+68744	Сямынь	CN	Xiamen		амои
+29888	Асуан	EG	Aswan
+29888	Асуан	EG	Aswan		асван
+29888	Асуан	EG	Aswan		ассуан
+13678	Агридженто	IT	Agrigento
+13678	Агридженто	IT	Agrigento		агригент
+13678	Агридженто	IT	Agrigento		агриженто
+170454	Агартала	IN	Agartala
+875	Абакан	RU	Abakan
+875	Абакан	RU	Abakan		абаканскии острог
+875	Абакан	RU	Abakan		ах тигеи
+122803	Эрзурум	TR	Erzurum		арзурум
+122803	Эрзурум	TR	Erzurum		арзрум
+17943	Арлингтон	US	Arlington	Техас
+2203	Арика	CL	Arica
+83178	Алмере	NL	Almere
+126898	Антиб	FR	Antibes
+126898	Антиб	FR	Antibes		антиполис
+126898	Антиб	FR	Antibes		антибы
+126898	Антиб	FR	Antibes		антиб мыс антиб жуан ле пен
+134514	Суэц	EG	Suez		ас суваис
+199500	Гюмри	AM	Gyumri		александрополь
+168193	Эн-Наджаф	IQ	Najaf		ан наджаф
+200713	Аурангабад	IN	Aurangabad	Махараштра
+50189	Анси	FR	Annecy
+6088	Алессандрия	IT	Alessandria
+163132	Акрон	US	Akron	Огайо
+200049	Аджмер	IN	Ajmer
+200049	Аджмер	IN	Ajmer		аджмир
+798	Ассен	NL	Assen
+130212	Секешфехервар	HU	Székesfehérvár		альба регия
+6122	Асти	IT	Asti
+170532	Амасья	TR	Amasya
+192379	Аиджал	IN	Aizawl
+192379	Аиджал	IN	Aizawl		аизаул
+82765	Ольштын	PL	Olsztyn		алленштаин
+82765	Ольштын	PL	Olsztyn		алленштеин
+171810	Аланья	TR	Alanya
+171810	Аланья	TR	Alanya		алания
+131329	Аррас	FR	Arras
+15688	Авила	ES	Ávila
+13486	Андрия	IT	Andria
+234600	Эль-Айн	AE	Al Ain		аль аин
+154814	Бендер-Аббас	IR	Bandar Abbas		аббас
+201832	Алигарх	IN	Aligarh
+180103	Ардебиль	IR	Ardabil
+477232	Актобе	KZ	Aktobe
+477232	Актобе	KZ	Aktobe		актюбинск
+477232	Актобе	KZ	Aktobe		актюбе
+477232	Актобе	KZ	Aktobe		ак тюбе
+170578	Аракажу	BR	Aracaju
+170578	Аракажу	BR	Aracaju		аракаху
+29042	Акюрейри	IS	Akureyri
+29042	Акюрейри	IS	Akureyri		акуреири
+146790	Аомори	JP	Aomori
+45942	Аннаба	DZ	Annaba
+182640	Эт-Таиф	SA	Ta'if		ат таиф
+182640	Эт-Таиф	SA	Ta'if		аль таиф
+200805	Агуаскальентес	MX	Aguascalientes
+485172	Анн-Арбор	US	Ann Arbor
+173591	Арад	RO	Arad
+487656	Андижан	UZ	Andijan
+487656	Андижан	UZ	Andijan		андиджан
+181962	Огаста	US	Augusta	Джорджия	аугуста
+126321	Айзенштадт	AT	Eisenstadt
+486913	Атырау	KZ	Atyrau
+180522	Акаба	JO	Aqaba
+180522	Акаба	JO	Aqaba		аэлана
+180522	Акаба	JO	Aqaba		аила
+168197	Адыяман	TR	Adıyaman
+4301	Аруша	TZ	Arusha
+166824	Афьонкарахисар	TR	Afyonkarahisar
+166824	Афьонкарахисар	TR	Afyonkarahisar		афьон карахисар
+198989	Актау	KZ	Aktau	Мангистауская область
+198989	Актау	KZ	Aktau	Мангистауская область	актаускии
+175323	Адапазары	TR	Adapazarı
+51691	Амарилло	US	Amarillo
+63049	Абадан	IR	Abadan
+170457	Айдын	TR	Aydın
+17139	Акита	JP	Akita
+14274	Арау	CH	Aarau
+14274	Арау	CH	Aarau		аарау
+152462	Афула		Afula
+182025	Аксарай	TR	Aksaray
+174341	Искендерун	TR	İskenderun		александретта
+29962	Асьют	EG	Asyut
+152473	Арад		Arad
+74957	Аньшань	CN	Anshan
+331078	Амоль	IR	Amol
+331078	Амоль	IR	Amol		амул
+88	Алегзандрия	US	Alexandria	Виргиния
+88	Алегзандрия	US	Alexandria	Виргиния	александрия
+324293	Аньян	CN	Anyang
+5832	Аксум	ET	Axum
+450625	Алитус	LT	Alytus
+203263	Атенс	US	Athens	Джорджия
+203263	Атенс	US	Athens	Джорджия	атенс кларк
+142811	Аллентаун	US	Allentown
+139564	Атлантик-Сити	US	Atlantic City
+3942	Ашаффенбург	DE	Aschaffenburg
+7070	Эйзенах	DE	Eisenach		аизенах
+7978	Анадырь	RU	Anadyr
+156974	Усти-над-Лабем	CZ	Ústí nad Labem		аусиг
+156974	Усти-над-Лабем	CZ	Ústí nad Labem		ауссиг
+360374	Аньцин	CN	Anqing
+486792	Аранхуэс	ES	Aranjuez
+486792	Аранхуэс	ES	Aranjuez		аранхуес
+103483	Альметьевск	RU	Almetyevsk
+15758	Анапа	RU	Anapa
+15767	Армавир	RU	Armavir
+202139	Асансол	IN	Asansol
+128295	Абилин	US	Abilene	Техас
+5724	Анурадхапура	LK	Anuradhapura
+103565	Ангарск	RU	Angarsk
+102762	Азов	RU	Azov
+199575	Агры	TR	Ağrı
+269899	Амравати	IN	Amravati
+200740	Асахикава	JP	Asahikawa
+13121	Алст	BE	Aalst
+9898	Амстелвен	NL	Amstelveen
+14859	Ансбах	DE	Ansbach
+186040	Айодхья	IN	Ayodhya
+467421	Американа	BR	Americana
+213318	Амагасаки	JP	Amagasaki
+193190	Фамагуста	CY	Famagusta		аммохостос
+206484	Абеокута	NG	Abeokuta
+17872	Алис-Спрингс	AU	Alice Springs
+202162	Аба	NG	Aba
+311326	аль-Бира		Al-Bireh
+530171	Аджман	AE	Ajman
+103789	Арзамас	RU	Arzamas
+42117	Ансан	KR	Ansan
+328518	Армения	CO	Armenia
+223517	Ахмеднагар	IN	Ahilyanagar
+104232	Ачинск	RU	Achinsk
+169310	Ариэль		Ariel
+174665	Алба-Юлия	RO	Alba Iulia
+15976	Альтенбург	DE	Altenburg
+7042	Амберг	DE	Amberg
+487679	Алькобендас	ES	Alcobendas
+3912	Арнсберг	DE	Arnsberg
+12886	Андерлехт	BE	Anderlecht
+18970	Амбон	ID	Ambon
+2722762	Алвар	IN	Alwar
+170315	Абботтабад	PK	Abbottabad
+68150	Альтдорф	CH	Altdorf
+68150	Альтдорф	CH	Altdorf		альторф
+193925	Армантьер	FR	Armentières
+190948	Абха	SA	Abha
+193445	Артвин	TR	Artvin
+213014	Акола	IN	Akola
+474868	Алор-Сетар	MY	Alor Setar
+223422	Анаполис	BR	Anápolis
+202188	Ардахан	TR	Ardahan
+675960	Арлон	BE	Arlon
+212773	Антигуа-Гуатемала	GT	Antigua Guatemala
+486149	Аньшунь	CN	Anshun
+496360	Айдахо-Фолс	US	Idaho Falls
+161144	Алчевск	UA	Alchevsk
+251231	Амштеттен	AT	Amstetten
+487977	Айова-Сити	US	Iowa City
+205842	Аспен	US	Aspen
+490744	Аламида	US	Alameda
+590849	Арвада	US	Arvada
+456624	Амбала	IN	Ambala
+46001	Алушта		Alushta
+209905	Акхисар	TR	Akhisar
+39560	Арташат	AM	Artashat
+170482	Аваруа	CK	Avarua
+103377	Александров	RU	Alexandrov
+42116	Андон	KR	Andong
+648501	Ашвилл	US	Asheville	Северная Каролина
+515846	Анькан	CN	Ankang
+203370	Аюттхая	TH	Phra Nakhon Si Ayutthaya
+583184	Анцирабе	MG	Antsirabe
+495357	Антиок	US	Antioch
+26406	Акаси	JP	Akashi
+202991	Адждабия	LY	Ajdabiya
+546010	Ани	TR	Ani
+241298	Альбенга	IT	Albenga
+423831	Акуре	NG	Akure
+647543	Арресифе	ES	Arrecife
+389711	Ацуги	JP	Atsugi
+485887	Ананиндеуа	BR	Ananindeua
+459711	Апаресида-ди-Гояния	BR	Aparecida de Goiânia
+760144	Анантапур	IN	Ananthapuram
+34615	Адрия	IT	Adria
+14839	Аурих	DE	Aurich
+271730	Абботсфорд	CA	Abbotsford
+210161	Амбато	EC	Ambato
+270806	Андзё	JP	Anjō
+213246	Алфен-ан-ден-Рейн	NL	Alphen aan den Rijn
+242587	Абеше	TD	Abéché
+126415	Айн-эль-Араб	SY	Aïn al-Arab
+237699	Аидзувакамацу	JP	Aizuwakamatsu
+467617	Аламогордо	US	Alamogordo
+504215	Аякучо	PE	Ayacucho
+755765	Ауаса	ET	Hawaasa
+490058	Андернах	DE	Andernach
+103661	Апатиты	RU	Apatity
+2829277	Аль-Шати		Al-Shati refugee camp
+103993	Артём	RU	Artyom
+15771	Армавир	AM	Armavir
+193452	Арма	GB	Armagh
+752681	Алхамбра	US	Alhambra
+39510	Аштарак	AM	Ashtarak
+256669	Альтэттинг	DE	Altötting
+94928	Аплтон	US	Appleton
+2568887	Аррабе		Arraba
+190847	Александруполис	GR	Alexandroupolis
+103212	Алапаевск	RU	Alapayevsk
+243859	Абико	JP	Abiko
+212546	Ахалцихе	GE	Akhaltsikhe
+104059	Асбест	RU	Asbest
+156734	Александрия	UA	Oleksandriia
+646834	Асака	JP	Asaka
+31493	Абовян	AM	Abovyan
+163888	Агео	JP	Ageo
+251678	Айхах	DE	Aichach
+16106	Айзенхюттенштадт	DE	Eisenhüttenstadt
+490665	Арнштадт	DE	Arnstadt
+1013471	Ахтырка	UA	Okhtyrka
+233808	Абердин	US	Aberdeen	штат Вашингтон
+374477	Асикага	JP	Ashikaga
+359955	Адо-Экити	NG	Ado Ekiti
+753642	Авельянеда	AR	Avellaneda	провинция Буэнос-Айрес
+626543	Араука	CO	Arauca
+103703	Аргун	RU	Argun
+103439	Алексин	RU	Aleksin
+103273	Алдан	RU	Aldan
+107398	Акранес	IS	Akranes
+588587	Аррах	IN	Arrah
+464763	Августов	PL	Augustów
+305640	Абасири	JP	Abashiri
+534536	Аркейдия	US	Arcadia	Калифорния
+7019	Альбштадт	DE	Albstadt
+494281	Адилабад	IN	Adilabad
+57944	Аннаберг-Буххольц	DE	Annaberg-Buchholz
+952186	Азор		Azor
+212494	Акисима	JP	Akishima
+191754	Андай	FR	Hendaye
+335023	Абу-Гош		Abu Ghosh
+2361176	Ар-Русайфа	JO	Russeifa
+138280	Алашехир	TR	Alaşehir
+626175	Арапирака	BR	Arapiraca
+191871	Асеновград	BG	Asenovgrad
+42120	Анян	KR	Anyang
+103255	Алатырь	RU	Alatyr
+1132	Ален	DE	Ahlen
+791673	Авдеевка	UA	Avdiivka
+12992	Ауденарде	BE	Oudenaarde
+42119	Ансон	KR	Anseong
+236713	Абердин	US	Aberdeen	Южная Дакота
+59623	Аль-Завайда		Az-Zawayda
+15762	Абинск	RU	Abinsk
+102737	Агидель	RU	Agidel
+252772	Айхштетт	DE	Eichstätt
+42114	Асан	KR	Asan
+103493	Амурск	RU	Amursk
+1630	Альтона	DE	Altona
+542966	Ангрен	UZ	Angren
+103850	Арсеньев	RU	Arsenyev
+103620	Анжеро-Судженск	RU	Anzhero-Sudzhensk
+102746	Агрыз	RU	Ägerce
+215238	Абанкай	PE	Abancay
+488513	Анклам	DE	Anklam
+102521	Адыгейск	RU	Adygeysk
+486991	Ашерслебен	DE	Aschersleben
+240480	Акируно	JP	Akiruno
+104201	Ахтубинск	RU	Akhtubinsk
+47244	Айнбек	DE	Einbeck
+747466	Апленд	US	Upland
+16104	Аренсбург	DE	Ahrensburg
+1814845	Аль-Карара		Al-Qarara
+49164	Амхерст	US	Amherst	Массачусетс
+395793	Агура-Хилс	US	Agoura Hills
+757398	Атлит		Atlit
+33147	Аллен	US	Allen
+1782406	Аподака	MX	Apodaca
+37104	Алахуэла	CR	Alajuela
+609028	Антрацит	UA	Antratsyt
+791766	Авка	NG	Awka
+2915935	Арара		Ar'ara
+189685	Абомей	BJ	Abomey
+626247	Араракуара	BR	Araraquara
+556989	Анкени	US	Ankeny
+103196	Алагир	RU	Alagir
+103176	Аксай	RU	Aksay	Ростовская область
+102755	Азнакаево	RU	Aznaqay
+208573	Арта	GR	Arta
+621372	Апл-Валли	US	Apple Valley	Калифорния
+19881964	Амаравати	IN	Amaravati	Андхра-Прадеш
+490724	Астория	US	Astoria	Орегон
+246590	Абу-Дис		Abu Dis
+192928	Абаде	IR	Abadeh
+79474	Аннистон	US	Anniston
+213154	Аберистуит	GB	Aberystwyth
+169974	Акшехир	TR	Akşehir
+255698	Абенсберг	DE	Abensberg
+95096	Ат	BE	Ath
+588817	Алмора	IN	Almora
+1003649	Алфаретта	US	Alpharetta
+491461	Андерсон	US	Anderson	Индиана
+738496	Асэб	ER	Assab
+985351	Алегзандрия	US	Alexandria	Луизиана
+354110	Аделанто	US	Adelanto
+948231	Алисо-Вьехо	US	Aliso Viejo
+1044225	Абенгуру	CI	Abengourou
+373824	Ахерн	DE	Achern
+269644	Айсай	JP	Aisai
+2572624	Абу-Снан		Abu Snan
+1141858	Аджлун	JO	Ajloun
+273442	Арсхот	BE	Aarschot
+39545	Алаверди	AM	Alaverdi
+14888	Ахаус	DE	Ahaus
+54743	Алингсос	SE	Alingsås
+1775244	Атлборо	US	Attleboro
+103676	Апрелевка	RU	Aprelevka
+688716	Армянск	RU	Armiansk
+626199	Аръар	SA	Arar
+753906	Атбара	SD	Atbarah
+5276	Альтена	DE	Altena
+444210	Алтуна	US	Altoona	Пенсильвания
+490689	Апольда	DE	Apolda
+631752	Аркейта	US	Arcata
+712567	Артигас	UY	Artigas
+653364	Атами	JP	Atami
+186935	Ауачапан	SV	Ahuachapán
+626835	Арасатуба	BR	Araçatuba
+986429	Алмалык	UZ	Olmaliq
+450726	Альцай	DE	Alzey
+725261	Ашфорд	GB	Ashford
+46736	Ардон	RU	Ardon
+794396	Азуса	US	Azusa
+68950	Айнзидельн	CH	Einsiedeln
+102603	Алейск	RU	Aleysk
+478456	Амстердам	US	Amsterdam
+1798750	Ананд	IN	Anand
+209929	Александрия	RO	Alexandria
+456737	Амбаттур	IN	Ambattur
+413747	Акаа	FI	Akaa
+584515	Амроха	IN	Amroha
+52519	Авильяно	IT	Avigliano
+249941	Агилас	ES	Águilas
+104262	Аша	RU	Asha
+340572	Ахмим	EG	Akhmim
+302268	Африн	SY	Afrin
+6238	Амелиа	IT	Amelia
+206872	Айка	HU	Ajka
+725562	Ашленд	US	Ashland	Кентукки
+257130	Ансфельден	AT	Ansfelden
+450100	Ашленд	US	Ashland	Орегон
+3608	Анголь	CL	Angol
+844968	Аннау	TM	Änew
+486543	Альфельд	DE	Alfeld
+11360899	Анантнаг	IN	Anantnag
+631265	Аллюен	FR	Halluin
+249830	Агуас-Линдас-ди-Гояс	BR	Águas Lindas de Goiás
+103694	Арамиль	RU	Aramil
+196236	Анджу	KP	Anju
+321381	Абингдон	GB	Abingdon-on-Thames
+15764	Апшеронск	RU	Apsheronsk
+424813	Ако	JP	Akō-shi
+2915541	Арара-ба-Негев		Ar'arat an-Naqab
+12055	Айленбург	DE	Eilenburg
+103406	Александровск-Сахалинский	RU	Alexandrovsk-Sakhalinsky
+842854	Али-Сабих	DJ	Ali Sabieh
+335021	Абу-Грейб	IQ	Abu Ghraib
+2088480	Амбикапур	IN	Ambikapur
+251181	Адрар	DZ	Adrar
+586057	Араша	BR	Araxá
+725514	Асия	JP	Ashiya	Хиого
+464598	Американ-Форк	US	American Fork
+485575	Анамур	TR	Anamur district
+997132	Арлингтон-Хайтс	US	Arlington Heights
+434285	Алтамира	BR	Altamira
+103115	Ак-Довурак	RU	Ak-Dovurak
+434355	Алтамонт-Спрингс	US	Altamonte Springs
+39504	Арарат	AM	Ararat
+755420	Атенс	US	Athens	Огайо
+625279	Арагуаина	BR	Araguaína
+103985	Арск	RU	Arça
+500111	Аруа	UG	Arua
+1637405	Атибая	BR	Atibaia
+338059	Акаригуа	VE	Acarigua
+64156	Арбон	CH	Arbon
+645855	Астара	IR	Astara
+704257	Албани	AU	Albany
+22050101	Алагоиньяс	BR	Alagoinhas
+103427	Алексеевка	RU	Alexeyevka	Белгородская область
+449593	Алворада	BR	Alvorada	Риу-Гранди-ду-Сул
+1615298	Абаэтетуба	BR	Abaetetuba
+424700	Акчакале	TR	Akçakale
+79439	Атенс	US	Athens	Алабама
+396807	Агринион	GR	Agrinio
+6992	Альсдорф	DE	Alsdorf
+735645	Атар	MR	Atar
+534667	Адзумино	JP	Azumino
+488314	Альсфельд	DE	Alsfeld
+450697	Альценау	DE	Alzenau
+30940	Альбер	FR	Albert
+1202476	Ампанг-Джая	MY	Ampang Jaya
+102682	Абдулино	RU	Abdulino
+102469	Абаза	RU	Abaza
+16143	Ахим	DE	Achim
+79829	Апачи-Джанкшен	US	Apache Junction
+266896	Астара	AZ	Astara
+540844	Агдам	AZ	Aghdam
+1637522	Арагуари	BR	Araguari
+104143	Аткарск	RU	Atkarsk
+792819	Аясе	JP	Ayase
+682981	Алтындаг	TR	Altındağ
+81905	Айзлинген	DE	Eislingen/Fils
+726287	Аштабьюла	US	Ashtabula
+981528	Алис	US	Alice
+621377	Апл-Валли	US	Apple Valley	Миннесота
+2473939	Абомей-Калави	BJ	Abomey-Calavi
+448047	Алупка		Alupka
+619686	Апопка	US	Apopka
+321292	Абилин	US	Abilene	Канзас
+79936	Алабастер	US	Alabaster
+736131	Алблассердам	NL	Alblasserdam
+654308	Арвика	SE	Arvika
+115006	Артемиса	CU	Artemisa
+319395	Абердин	US	Aberdeen	Мэриленд
+2088349	Айн-Бейда	DZ	Aïn Beïda
+1010247	Аламоса	US	Alamosa
+1983875	Агджабеди	AZ	Aghjabadi
+490906	Адони	IN	Adoni
+435295	Альтдорф-Нюрнберг	DE	Altdorf bei Nürnberg
+653827	Атаскадеро	US	Atascadero
+1973073	Атток	PK	Attock
+1150893	Андерсон	US	Anderson	Южная Каролина
+625554	Арал	CN	Aral
+451661	Ама	JP	Ama
+211463	Айос-Николаос	GR	Agios Nikolaos
+575780	Апингтон	ZA	Upington
+10887	Аттендорн	DE	Attendorn
+1155098	Артик	AM	Artik
+911727	Ахар	IR	Ahar
+526814	Артижа	US	Artesia	Калифорния
+694370	Аябэ	JP	Ayabe
+725573	Ашленд	US	Ashland	Огайо
+1761549	Араруама	BR	Araruama
+123067	Америкус	US	Americus
+500888	Ахалкалаки	GE	Akhalkalaki
+913476	Альберт-Ли	US	Albert Lea
+985230	Аллайанс	US	Alliance	Огайо
+606169	Армидейл	AU	Armidale
+698941	Аркалык	KZ	Arkalyk
+424661	Акчаабат	TR	Akçaabat
+637868	Асахи	JP	Asahi	Тиба
+208193	Аксбридж	US	Uxbridge
+595806	Атуотер	US	Atwater
+325124	Александрув-Куявский	PL	Aleksandrów Kujawski
+162489	Англтон	US	Angleton
+209270	Аппенцелль	CH	Appenzell
+126124	Атакпаме	TG	Atakpamé
+570044	Ансония	US	Ansonia
+664371	Александрув-Лодзинский	PL	Aleksandrów Łódzki
+463679	Американ-Каньон	US	American Canyon
+218928	Анциранана	MG	Antsiranana
+165450	Аральск	KZ	Aral
+580366	Арарас	BR	Araras
+104111	Асино	RU	Asino
+639640	Ардмор	US	Ardmore	Оклахома
+207105	Алёшки	UA	Oleshky
+790541	Авентура	US	Aventura
+1061665	Асаба	NG	Asaba
+1751219	Айслип	US	Islip
+39618	Апаран	AM	Aparan
+5981	Алавус	FI	Alavus
+1055866	Арлингтон	US	Arlington	штат Вашингтон
+333466	Анденн	BE	Andenne
+590550	Аурангабад	IN	Aurangabad	Бихар
+490066	Ангермюнде	DE	Angermünde
+995	Аппингедам	NL	Appingedam
+61621	Асперг	DE	Asperg
+6029	Акваспарта	IT	Acquasparta
+57948	Ауэ	DE	Aue
+68210	Адлисвиль	CH	Adliswil
+446314	Алтус	US	Altus
+1632	Аймсбюттель	DE	Eimsbüttel
+1646975	Арикемис	BR	Ariquemes
+695715	Авалон	US	Avalon
+753949	Атчисон	US	Atchison
+937598	Аммон	US	Ammon
+79663	Алегзандер-Сити	US	Alexander City
+104030	Артёмовский	RU	Artyomovsky	Свердловская область
+2090461	Арлингтон	US	Arlington	Массачусетс
+742227	Асис	BR	Assis
+538210	Алегзандрия	US	Alexandria	Миннесота
+1012455	Алпина	US	Alpena
+277674	Аазаз	SY	Azaz
+1924921	Аппер-Арлингтон	US	Upper Arlington
+79675	Альбертвилл	US	Albertville	Алабама
+82684	Айхталь	DE	Aichtal
+488373	Альтенкирхен	DE	Altenkirchen
+400362	Ахлат	TR	Ahlat
+567530	Анока	US	Anoka
+201127	Асбери-Парк	US	Asbury Park
+669660	Арбуга	SE	Arboga
+390466	Агано	JP	Agano
+406318	Аиои	JP	Aioi
+564234	Аннака	JP	Annaka
+275178	Айтос	BG	Aytos
+46843	Ауэрбах	DE	Auerbach	Саксония
+1794219	Аракрус	BR	Aracruz
+492833	Андовер	US	Andover	Миннесота
+152828	Абу-Кемаль	SY	Abu Kamal
+992348	Амарусион	GR	Marousi
+433701	Алтадина	US	Altadena
+2777705	Алей-Захав		Alei Zahav
+485583	Анан	JP	Anan
+257780	Альзергрунд	AT	Alsergrund
+1638385	Апукарана	BR	Apucarana
+373107	Авадзи	JP	Awaji
+180611	Аспейтиа	ES	Azpeitia
+1773313	Араукария	BR	Araucária
+755425	Атенс	US	Athens	Техас
+157967	Альтенштейг	DE	Altensteig
+791685	Авейль	SS	Aweil
+103747	Ардатов	RU	Ardatov	Мордовия
+452634	Амакуса	JP	Amakusa
+79468	Аркаделфия	US	Arkadelphia
+489765	Андалужа	US	Andalusia
+436724	Альтенберг	DE	Altenberg
+1650078	Алмиранти-Тамандаре	BR	Almirante Tamandaré
+444186	Алтуна	US	Altoona	Айова
+725046	Ашборо	US	Asheboro
+1650073	Арапонгас	BR	Arapongas
+643359	Абхар	IR	Abhar
+4670000	Ахарне	GR	Acharnes
+790415	Авенал	US	Avenal
+64727	Альшвиль	CH	Allschwil
+370619	Андовер	US	Andover	Массачусетс
+504553	Арнштайн	DE	Arnstein	Бавария
+211218	Аасиаат	GL	Aasiaat
+103604	Андреаполь	RU	Andreapol
+135975	Арегуа	PY	Areguá
+1983932	Агдаш	AZ	Agdash
+103826	Аркадак	RU	Arkadak
+6248	Арроне	IT	Arrone
+791587	Ава	JP	Awa
+393898	Агинское	RU	Aginskoye	Забайкальский край
+583910	Аш	CZ	Aš
+720402	Асаго	JP	Asago
+103390	Александровск	RU	Alexandrovsk
+1976493	Агстафа	AZ	Aghstafa
+83609	Актон	GB	Acton
+6291	Авильяно Умбро	IT	Avigliano Umbro
+661540	Алпайн	US	Alpine	Техас
+536569	Абреу-и-Лима	BR	Abreu e Lima
+2672649	Андише	IR	Andisheh
+509541	Андрус	US	Andrews
+103652	Анива	RU	Aniva
+413804	Акабира	JP	Akabira
+135212649	Агуалва-Касен	PT	Agualva-Cacém
+1996358	Амвросиевка		Amvrosiivka
+720625	Асакура	JP	Asakura
+1650708	Ангола	US	Angola
+675806	Арлит	NE	Arlit
+380096	Адуа	ET	Adwa
+411715	Айзкраукле	LV	Aizkraukle
+1054127	Андхой	AF	Andkhoy
+60977	Анджар	LB	Anjar
+261822	Абенберг	DE	Abenberg
+474051	Аморбах	DE	Amorbach
+3597	Анкуд	CL	Ancud
+44557	Аттард	MT	Attard
+626861	Арба-Мынч	ET	Arba Minch
+719051	Арциз	UA	Artsyz
+79683	Атмор	US	Atmore
+355435	Адельсхайм	DE	Adelsheim
+344933	Акуэрт	US	Acworth
+492805	Андовер	GB	Andover
+83682	Авеста	SE	Avesta
+626118	Арао	JP	Arao
+718108	Арыс	KZ	Arys
+984857	Андрыхув	PL	Andrychów
+1622949	Аккрингтон	GB	Accrington
+717684	Арвайхээр	MN	Arvaikheer
+483539	Анаконда	US	Anaconda
+407947	Аира	JP	Aira
+602688	Арнолд	US	Arnold
+548210	Алипурдуар	IN	Alipurduar
+1763534	Асайландия	BR	Açailândia
+397826	Агуадилья	US	Aguadilla
+5980	Алаярви	FI	Alajärvi
+174393	Алабель	PH	Alabel
+499594	Анс	BE	Ans
+1657547	Анамоса	US	Anamosa
+505459	Аулендорф	DE	Aulendorf
+523956	Ауэрбах	DE	Auerbach in der Oberpfalz	Бавария
+451529	Ам-Тиман	TD	Am Timan
+419392	Акитаката	JP	Akitakata
+446281	Альтурас	US	Alturas
+538623	Авара	JP	Awara
+63954	Ароза	CH	Arosa
+22953	Анвайлер-на-Трифельсе	DE	Annweiler am Trifels
+1897488	Анако	VE	Anaco
+730328	Асила	MA	Asilah
+322624	Абобо	CI	Abobo
+657843	Арида	JP	Arida
+756267	Атлантик	US	Atlantic
+475572	Апостолово	UA	Apostolove
+6067	Альвиано	IT	Alviano
+588720	Ардешен	TR	Ardeşen
+453502	Амами	JP	Amami
+2384142	Айт Меллул	MA	Ait Melloul
+725311	Асибецу	JP	Ashibetsu
+724730	Ашаиман	GH	Ashaiman
+383280	Афиким		Afikim
+790160	Аванос	TR	Avanos
+2380265	Аль-Джура		Al-Jura
+613795	Аньяма	CI	Anyama
+62158	Аах	DE	Aach
+982138	Атаскосита	US	Atascocita
+68290	Аффольтерн-на-Альбисе	CH	Affoltern am Albis
+558494	Аслар	DE	Aßlar
+505416	Аникщяй	LT	Anykščiai
+2065312	Арканзас-Сити	US	Arkansas City
+43162	Аламинос	PH	Alaminos
+291333	Алуксне	LV	Alūksne
+2869080	Атертон	US	Atherton
+338581	Албия	US	Albia
+46853	Адорф	DE	Adorf/Vogtl.
+2747921	Абу-Кринат		Abu Qrenat
+417825	Аки	JP	Aki	Коти
+2080938	Агбовиль	CI	Agboville
+685808	Асадабад	AF	Asadabad
+442339	Альтландсберг	DE	Altlandsberg
+415372	Акаива	JP	Akaiwa
+964529	Аллайанс	US	Alliance	Небраска
+2916873	Айн-Накуба		Ein Naqquba
+707902	Артижа	US	Artesia	Нью-Мексико
+947689	Акамбаро	MX	Acámbaro
+172597	Амран	YE	ʿAmrān
+653312	Архави	TR	Arhavi
+345120	Аджипаям	TR	Acıpayam
+646484	Алгона	US	Algona
+52108	Аккуарика-дель-Капо	IT	Acquarica del Capo
+486568	Айзенберг	DE	Eisenberg	Тюрингия
+1004236	Айронтон	US	Ironton
+372110	Апатин	RS	Apatin
+1983868	Ахсу	AZ	Aghsu
+1996418	Абингтон	US	Abington	Массачусетс
+2336677	Аплахуэ	BJ	Aplahoué
+1250201	Ахмадпур-Шарки	PK	Ahmedpur East
+6052	Аллерона	IT	Allerona
+6265	Аттильяно	IT	Attigliano
+921689	Албемарл	US	Albemarle
+7152	Амели-ле-Бен-Палальда	FR	Amélie-les-Bains-Palalda
+2889373	Авней-Хефец		Avnei Hefetz
+514250	Атлантик-Бич	US	Atlantic Beach
+496268	Анор	FR	Anor
+786758	Асогес	EC	Azogues
+353080	Аддисон	US	Addison
+389205	Алькантара	ES	Alcántara
+740236	Асэлла	ET	Assela
+57881	Айбеншток	DE	Eibenstock
+417523	Акети	CD	Aketi
+486603	Айзенберг	DE	Eisenberg	Рейнланд-Пфальц
+755791	Ати	TD	Ati
+795623	Ауд-Бейерланд	NL	Oud-Beijerland
+455458	Амасра	TR	Amasra
+990353	Асакути	JP	Asakuchi
+724884	Ашберн	US	Ashburn	Виргиния
+456842	Амбролаури	GE	Ambrolauri
+610268	Акчакоджа	TR	Akçakoca
+79806	Аббевилл	US	Abbeville	Алабама
+994809	Алегзандрия	US	Alexandria	Кентукки
+986384	Алег	MR	Aleg
+335716	Абу-Кебир	EG	Abu Kabir
+166002	Аппер-Хатт	NZ	Upper Hutt
+683141	Анню	BE	Hannut
+82781	Альпирсбах	DE	Alpirsbach
+1203361	Аоба	JP	Aoba-ku
+15732	Акуне	JP	Akune
+69768	Амрисвиль	CH	Amriswil
+911286	Аладаг	TR	Aladağ district
+306328	Аббевилл	US	Abbeville	Луизиана
+2745140	Алма	US	Alma	Мичиган
+53773	Альтентрептов	DE	Altentreptow
+483647	Анадарко	US	Anadarko
+2000929	Аргансуэла	ES	Arganzuela
+725594	Ашленд	US	Ashland	Висконсин
+643695	Аргостолион	GR	Argostoli
+121765	Астория	US	Astoria	Нью-Йорк
+733681	Асо	JP	Aso
+599716	Аликуиппа	US	Aliquippa
+1763240	Алту-Алегри	BR	Alto Alegre
+532102	Асоса	ET	Asosa
+163346	Артерн	DE	Artern
+103466	Алзамай	RU	Alzamay
+588625	Амалапурам	IN	Amalapuram
+27177	Абкайк	SA	Abqaiq
+626729	Арава	PG	Arawa
+454949	Амарапура	MM	Amarapura
+490413	Аннабург	DE	Annaburg
+3292481	Атенс	US	Athens	Теннесси
+953086	Акреландия	BR	Acrelândia
+521322	Абоисо	CI	Aboisso
+204361	Айос-Димитриос	GR	Agios Dimitrios
+519815	Арден-Хилс	US	Arden Hills
+1971402	Абаша	GE	Abasha
+2920035	Ахиэзер		Ahi'ezer
+783176	Абъек	IR	Abyek
+3552816	Аксбридж	GB	Uxbridge
+1020649	Айбак	AF	Aybak
+1674054	Айла-Виста	US	Isla Vista
+2191437	Аджигабул	AZ	Hajigabul
+1989375	Аббевилл	US	Abbeville	Южная Каролина
+266780	Арцберг	DE	Arzberg
+341107	Ахты	RU	Akhty
+183485	Аденау	DE	Adenau
+1153953	Асахи	JP	Asahi-ku	Канагава
+937292	Акахутла	SV	Acajutla
+777123	Аврора	US	Aurora
+985175	Алачуа	US	Alachua
+346006	Ада	RS	Ada
+630668	Арброт	GB	Arbroath
+489932	Альштедт	DE	Allstedt
+385233	Американ-Фолс	US	American Falls
+2845667	Альмон		Almon
+1637702	Альбертон	ZA	Alberton
+631415	Аркейдия	US	Arcadia	Флорида
+470481	Амфиса	GR	Amfissa
+794149	Ацтек	US	Aztec
+490960	Арендзе	DE	Arendsee
+981989	Аламо	US	Alamo	Техас
+2839248	Алоней-Абба		Alonei Abba
+79989	Адамсвилл	US	Adamsville
+1042308	Айоба	JP	Aoba-ku
+148909	Андрушёвка	UA	Andrushivka
+417336	Акен	DE	Aken
+378393	Асака	UZ	Asaka
+2106941	Айдабел	US	Idabel
+416835	Акбарпур	IN	Akbarpur
+79440	Альма	US	Alma
+219746	Адмиралтейский район	RU	Admiralteysky District
+757773	Ачхой-Мартан	RU	Achkhoy-Martan
+357101	Адди-Грат	ET	Adigrat
+328446	Алгонкин	US	Algonquin
+241598	Аламо	US	Alamo	Калифорния
+1913338	Аппер-Сандаски	US	Upper Sandusky
+1001990	Аббарес	FR	Abbaretz
+1635681	Альсасуа	ES	Altsasu – Alsasua
+2431335	Аран-и-Бидголь	IR	Aran va Bidgol
+679056	Армант	EG	Hermonthis
+612144	Атбасар	KZ	Atbasar
+609235	Антрим	GB	Antrim
+523939	Ау-ин-дер-Халлертау	DE	Au in der Hallertau
+204982	Анауак	US	Anahuac
+16207439	Абу-Талуль		Abu Talul
+793611	Азершехр	IR	Azarshahr
+393594	Айия-Параскеви	GR	Agia Paraskevi
+61939	Алленсбах	DE	Allensbach
+1002826	Алник	GB	Alnwick
+39897	Алано-ди-Пьяве	IT	Alano di Piave
+2351767	Аали	BH	A'ali
+442666	Альтманштайн	DE	Altmannstein
+48293	Альта-Грасия	AR	Alta Gracia
+486795	Айсфельд	DE	Eisfeld
+417000	Акдениз	TR	Akdeniz
+71090	Августусбург	DE	Augustusburg
+1920572	Альто-Амасонас	PE	Alto Amazonas Province
+998914	Алва	US	Alva
+851029	Алешд	RO	Aleșd
+433861	Алтай	MN	Altai
+622780	Аксу	KZ	Aksu
+351740	Адамс	US	Adams	Массачусетс
+141973	Альма	CA	Alma
+1878991	Ар-Расс	SA	Ar Rass
+1754403	Асис-Бразил	BR	Assis Brasil
+575361	Антиго	US	Antigo
+304827	Абай	KZ	Abay	Карагандинская область
+485891	Ананьев	UA	Ananiv
+2426928	Азрак	JO	Azraq
+63440	Асаминами	JP	Asaminami-ku
+22067014	Алмейрин	BR	Almeirim
+470188	Амершем	GB	Amersham
+3347415	Абхайнагар	BD	Abhaynagar Upazila	Джессор
+6401747	Абу Фалах		Khirbet Abu Falah
+183262	Альтенбекен	DE	Altenbeken
+258041	Айндлинг	DE	Aindling
+340566	Ахмета	GE	Akhmeta
+757401	Атлиско	MX	Atlixco
+424435	Акъязы	TR	Akyazı district
+1018574	Анехо	TG	Aného
+319369	Абердэр	GB	Aberdare
+1009331	Аллоа	GB	Alloa
+2159819	Алиабад	IR	Aliabad-e Katul
+69742	Арт	CH	Arth
+1646965	Амажари	BR	Amajari
+522404	Альбрук	DE	Albbruck
+354547	Аделебзен	DE	Adelebsen
+2613039	Ахисамах		Ahisamakh
+2776320	Ади		Adi
+666238	Ангьен	BE	Enghien
+137919	Абингдон	US	Abingdon	Виргиния
+794712	Агдере	AZ	Aghdara
+559296	Анна	US	Anna
+481834	Айбельштадт	DE	Eibelstadt
+2396088	Ашберн	US	Ashburn	Джорджия
+567912	Айелет ха-Шахар		Ayelet HaShahar
+373902	Амёнебург	DE	Amöneburg
+764830	Араклы	TR	Araklı district
+424674	Акчадаг	TR	Akçadağ district
+489009	Абэно-ку	JP	Abeno-ku
+583185	Айдынджык	TR	Aydıncık	Мерсин
+419544	Акжужт	MR	Akjoujt
+443815	Альтомюнстер	DE	Altomünster
+2843398	Аминадав		Aminadav
+284596	Айзенэрц	AT	Eisenerz
+397759	Агуа-Приета	MX	Agua Prieta
+754592	Атфих	EG	Atfih
+95011	Антуэн	BE	Antoing
+480421	Абонь	HU	Abony
+313689	Агнита	RO	Agnita
+2508961	Арлингтон	US	Arlington	Теннесси
+618086	Апату	FR	Apatou
+423505	Айеа	US	Aiea
+590361	Ауровиль	IN	Auroville
+2119751	Ашкале	TR	Aşkale
+659803	Аштон-андер-Лайн	GB	Ashton-under-Lyne
+578823	Альбертирша	HU	Albertirsa
+1761456	Алта-Флореста-д’Уэсти	BR	Alta Floresta d'Oeste
+2365272	Анвара	BD	Anwara Upazila
+975904	Абнуб	EG	Abnub
+528602	Андырын	TR	Andırın
+2350829	Артёмовск	UA	Kypuche
+953598	Айон	US	Ione
+1375477	Аннандейл	US	Annandale
+443039	Альтмюнстер	AT	Altmünster
+619101	Аполло-Бич	US	Apollo Beach
+435221	Альтдорф	DE	Altdorf
+278783	Ауб	DE	Aub
+15854	Айдовшчина	SI	Ajdovščina
+1793319	Аталая-ду-Норти	BR	Atalaia do Norte
+581647	Арлесхайм	CH	Arlesheim
+2327969	Алкоа	US	Alcoa
+2009839	Альбертвилл	US	Albertville	Миннесота
+357251	Адилджеваз	TR	Adilcevaz
+441016	Альтхофен	AT	Althofen
+609161	Абергавенни	GB	Abergavenny
+582608	Арнсторф	DE	Arnstorf
+4068438	Арайхазар	BD	Araihazar Upazila
+791387	Авриг	RO	Avrig
+344431	Актон	US	Acton
+54118	Асуль	AR	Azul
+202348	Ашингтон	GB	Ashington
+529282	Анений-Ной		Anenii Noi
+2618523	Абу-эль-Хасиб	IQ	Abu Al-Khaseeb
+1913925	Айола	US	Iola
+623678	Арабан	TR	Araban district
+3346701	Акхаура	BD	Akhaura Upazila
+562876	Анна-Полона	NL	Anna Paulowna
+2056427	Антони	US	Anthony
+2920046	Асерет		Aseret
+411723	Айзпуте	LV	Aizpute
+569952	Ансон	US	Anson
+757905	Аттапы	LA	Attapư̄
+3452472	Айрондеквойт	US	Irondequoit
+769537	Ахангаран	UZ	Okhangaron
+1859513	Акдагмадени	TR	Akdağmadeni
+359324	Адмонт	AT	Admont
+1270691	Адзопе	CI	Adzopé
+254501	Айденбах	DE	Aidenbach
+526757	Азамгарх	IN	Azamgarh
+2064433	Альмагро	AR	Almagro
+622760	Аксай	KZ	Aksay	Западно-Казахстанская область
+2320331	Араукита	CO	Arauquita
+579672	Абингдон	US	Abingdon	Иллинойс
+2443533	Айвис-Истейтс	US	Ives Estates
+490520	Айкуно-ку	JP	Ikuno-ku
+1203814	Ами	JP	Ami
+1367672	Аябака	PE	Ayabaca Province	Пьюра
+2478924	Алма	US	Alma	Джорджия
+2608027	Адамдигхи	BD	Adamdighi Upazila
+261216	Атнанг-Пуххайм	AT	Attnang-Puchheim
+862554	Абданан	IR	Abdanan
+491999	Андейк	NL	Andijk
+3345672	Атрай	BD	Atrai Upazila
+79396	Ашвилл	US	Ashville	Алабама
+1630535	Альдеануэва-де-ла-Вера	ES	Aldeanueva de la Vera
+626295	Арарат	AU	Ararat
+660716	Арнольдштайн	AT	Arnoldstein
+723329	Аскот	GB	Ascot
+588826	Амаркантак	IN	Amarkantak
+626670	Арауре	VE	Araure
+1362736	Ашленд	US	Ashland	Массачусетс
+576814	Алидо	US	Aledo
+2391391	Аягоз	KZ	Ayagoz
+304175	Аппер-Гранд-Лагун	US	Upper Grand Lagoon
+589163	Амрели	IN	Amreli
+1041779	Асао	JP	Asao-ku
+1945882	Александровск	UA	Oleksandrivsk
+509129	Айхендорф	DE	Eichendorf
+4072051	Атгхария	BD	Atgharia Upazila
+1014285	Александрия	GR	Alexandreia
+212896	Альбуэра	PH	Albuera
+2139924	Алтай	KZ	Altai
+611872	Абердин	US	Aberdeen	Айдахо
+1134346	Атцебетсу	JP	Atsubetsu-ku
+994821	Айда-Гров	US	Ida Grove
+2114785	Алпайн	US	Alpine	Калифорния
+1203267	Айкава	JP	Aikawa
+3509230	Аджаокута	NG	Ajaokuta
+307103	Абкауде	NL	Abcoude
+1672045	Айона	US	Iona
+617392	Апалачикола	US	Apalachicola
+67796	Ашленд	US	Ashland	Алабама
+2560090	Атол	US	Athol
+673953	Атока	US	Atoka
+632476	Арчдейл	US	Archdale
+1996519	Айия-Варвара	GR	Agia Varvara
+2323115	Амхерст	US	Amherst	Нью-Гэмпшир
+421618	Аксу	TR	Aksu
+2009604	Арадиппоу	CY	Aradhippou
+2087513	Аспропиргос	GR	Aspropyrgos
+506190	Арберг	DE	Arberg
+835128	Ауденбюрг	BE	Oudenburg
+12222260	Арура		'Arura
+4813647	Ати-Ривер	KE	Athi River
+489660	Андауайлас	PE	Andahuaylas
+793377	Айваджык	TR	Ayvacık
+434225	Альтамира	MX	Altamira
+2088514	Ано-Льосия	GR	Ano Liosia
+488270	Альслебен	DE	Alsleben
+1266796	Амбо	ET	Ambo
+581328	Аркола	US	Arcola
+1010506	Айдахо-Спрингс	US	Idaho Springs
+1131483	Аойу	JP	Aoi-ku
+357695	Аджаме	CI	Adjamé
+1630122	Алькуэскар	ES	Alcuéscar
+154455	Акрон	US	Akron	Колорадо
+861271	Асахи-ку	JP	Asahi Ward
+705180	Арсус	TR	Arsuz
+22659	Апак	FR	Apach
+706749	Аньнань	TW	Annan District
+1922420	Алтынова	TR	Altınova
+756137	Атланта	US	Atlanta	Техас
+3345171	Аккелпур	BD	Akkelpur Upazila
+291321	Албион	US	Albion	Иллинойс
+2435663	Алга		Alga
+2310089	Аллуез	US	Allouez
+447265	Алтынёзю	TR	Altınözü
+322437	Аблитас	ES	Ablitas
+3502865	Абу-Тиг	EG	Abutig
+16534658	Ауэзовский район	KZ	Auezov district
+626920	Арбат	RU	Arbat District
+473674	Амнатчарен	TH	Amnat Charoen
+618693	Аписако	MX	Apizaco
+671394	Альпбах	AT	Alpbach
+2572706	Ак-Кале	IR	Aqqala
+448370	Альварадо	MX	Alvarado
+614157	Ахтала	AM	Akhtala
+1355625	Ацута	JP	Atsuta-ku
+481427	Амуда	SY	Amoudah
+2604885	Альвеста	SE	Alvesta
+748753	Ахметский муниципалитет	GE	Akhmeta municipality
+548502	Анина	RO	Anina
+437595	Альтенштадт	DE	Altenstadt
+583542	Айхвальде	DE	Eichwalde
+1029650	Афак	IQ	Afak
+585438	Айселин	US	Iselin
+638539	Ардануч	TR	Ardanuç
+1851196	Ахалкалакский муниципалитет	GE	Akhalkalaki Municipality
+793493	Азалия-Парк	US	Azalea Park
+20694	Аппер-Дарби	US	Upper Darby Township
+1922399	Айбасты	TR	Aybastı
+2630350	Азад-Шехр	IR	Azadshahr
+3544378	Аньибилекру	CI	Agnibilékrou
+2552984	Аль-Кубба	LY	Al Qubbah
+632687	Арчер-Сити	US	Archer City
+2367414	Аэропорт	RU	Aeroport District
+2296329	Антлерс	US	Antlers
+1766143	Ашборн	IE	Ashbourne
+334510	Абтенау	AT	Abtenau
+2984767	Арифвала	PK	Arif Wala
+2367598	Алексеевский район	RU	Alexeyevsky District
+510617	Акташ	UZ	Oqtosh
+527626	Аралык	TR	Aralık
+622269	Аптос	US	Aptos
+383333	Афлао	GH	Aflao
+679166	Астен	AT	Asten
+967701	Алештар	IR	Aleshtar
+321784	Абья-Палуоя	EE	Abja-Paluoja
+2426530	Акушнет	US	Acushnet
+725586	Ашленд	US	Ashland	Виргиния
+395433	Акордат	ER	Agordat
+2513568	Ахалцихский муниципалитет	GE	Akhaltsikhe Municipality
+393693	Айи-Анарьири	GR	Agioi Anargyroi
+1276081	Атак	YE	Ataq
+951186	Ашмун	EG	Ashmoun
+63444	Асакита	JP	Asakita-ku
+668427	Арита	JP	Arita
+2366010	Академический район	RU	Akademichesky District	Москва
+492217	Андуани	MG	Andoany
+403537	Айхал	RU	Aykhal
+162933	Амальяс	GR	Amaliada
+472509	Амитивилл	US	Amityville
+631170	Аяш	TR	Ayaş
+4660870	Арария	IN	Araria
+4262671	Адлерский район	RU	Adlersky City District
+22067428	Арал-Морейра	BR	Aral Moreira
+5247247	Алашанькоу	CN	Alashankou
+582993	Амудалаваласа	IN	Amudalavalasa
+720557	Асайита	ET	Asaita
+15188471	Арьируполис	GR	Argyroupoli
+49279759	Арлингтон	US	Arlington	Виргиния
+16533574	Алмалинский район	KZ	Almaly District
+12528524	Алматинский район	KZ	Almaty District
+25922	Амион	LB	Amioun
+1156043	Аягава	JP	Ayagawa
+752838	Асод	HU	Aszód
+440718	Альтхайм	AT	Altheim
+384382	Айслинген	DE	Aislingen
+1958096	Ахурян	AM	Akhuryan
+79300	Аш-Флат	US	Ash Flat
+590143	Амбасамудрам	IN	Ambasamudram
+649647	Ач	HU	Ács
+530241	Ангтхонг	TH	Ang Thong
+508304	Айзенхайм	DE	Eisenheim
+2366768	Алтуфьевский район	RU	Altufyevsky District
+356811	Адди-Кэйих	ER	Adi Keyh
+2384286	Акаюкан	MX	Acayucan
+603163	Алькисар	CU	Alquízar
+721464	Асбери-Лейк	US	Asbury Lake
+22067430	Антониу-Жуан	BR	Antônio João
+3345651	Аштаграм	BD	Austagram Upazila	Дакка
+1346806	Айсё	JP	Aishō-chō
+4056250	Автозаводский район	RU	Avtozavodsky City District, District d'Avtozavodsky	Нижегородская область
+3632	Арауко	CL	Arauco
+640073	Ардроссан	GB	Ardrossan
+563067	Анна-Реджина	GY	Anna Regina
+477350	Амптхилл	GB	Ampthill
+1203868	Агуи	JP	Agui
+724923	Ашбертон	NZ	Ashburton
+4072242	Атпара	BD	Atpara Upazila
+2651599	Апасео-эль-Альто	MX	Apaseo el Alto
+331886	Абсберг	DE	Absberg
+622740	Акколь	KZ	Akkol
+168884	Асотин	US	Asotin
+490573	Ассомада	CV	Assomada
+583090	Аджаигарх	IN	Ajaigarh
+589709	Асифабад	IN	Asifabad
+580016	Албина	SR	Albina
+2380922	Айтеке-Би	KZ	Ayteke Bi
+995308	Алекрин	BR	Alecrim
+493437	Арнебург	DE	Arneburg
+4152258	Андалып	TM	Andalyp
+791636	Аваш	ET	Awash
+456784	Амбелокипи	GR	Ampelokipoi
+104010	Артёмовск	RU	Artyomovsk
+16533408	Алатауский район	KZ	Alatau district
+2450285	Акдепе	TM	Akdepe	Дашогузский велаят
+705884	Арта	DJ	Arta
+1206365	Айдзуми	JP	Aizumi
+1345889	Аридагава	JP	Aridagawa
+3602	Андакольо	CL	Andacollo
+251091	Атай	IE	Athy
+1752800	Аллегейни	US	Allegheny
+2246526	Акча	AF	Aqcha
+626165	Арапгир	TR	Arapgir
+63446	Аки	JP	Aki-ku	Хиросима
+674721	Айбисвальд	AT	Eibiswald
+749623	Адроге	AR	Adrogué
+242059	Андриевица	ME	Andrijevica
+719227	Арыджак	TR	Arıcak
+3646152	Абу-Куркас	EG	Abo Qorqas
+1822949	Аван	AM	Avan District
+793907	Азизие	TR	Ilıca
+3345140	Алфаданга	BD	Alfadanga Upazila
+2842496	Ам-Джерес	TD	Amdjarass
+2248722	Ахметли	TR	Ahmetli
+275997	Ардуд	RO	Ardud
+2513666	Абашский муниципалитет	GE	Abasha Municipality
+979357	Алверстон	GB	Ulverston
+3018561	Апелдорн	NL	Apeldoorn
+965037	Алмирос	GR	Almyros
+697577	Арнштайн	DE	Arnstein	Саксония-Анхальт
+1205357	Айдзумисато	JP	Aizumisato
+2272537	Абертиллери	GB	Abertillery
+3499673	Аджумани	UG	Adjumani
+1132213	Ардмор	US	Ardmore	Пенсильвания
+1802050	Алту-Алегри-дус-Паресис	BR	Alto Alegre dos Parecis
+2439710	Абу-Хамад	SD	Abu Hamad
+682015	Армения	SV	Armenia
+4165179	Абу-эль-Матамир	EG	Abu El Matamir
+4056243	Автозаводский район	RU	Avtozavodsky City District	Самарская область
+2222550	Абингтон	US	Abington Township	Пенсильвания
+405433	Аксаково	BG	Aksakovo
+276009	Амара	RO	Amara
+598905	Асахи	JP	Asahi	Миэ
+586263	Амапа	BR	Amapá
+250531	Аламос	MX	Álamos
+556617	Анкава	IQ	Ankawa
+1018490	Акфилд	GB	Uckfield
+971198	Альтштадт-Леэль	DE	Altstadt-Lehel
+383315	Афипский	RU	Afipsky
+1204988	Айдзубанге	JP	Aizubange
+432888	Альшожольца	HU	Alsózsolca
+711733	Акиха-ку	JP	Akiha-ku
+2627750	Ана	IQ	Anah
+22060164	Алворада	BR	Alvorada
+2045904	Айдаркен	KG	Aydarken
+643743	Аштиан	IR	Ashtian
+694780	Арнолд	GB	Arnold
+94683	Аджыгёль	TR	Acıgöl
+20241266	Аутлан-де-Наварро	MX	Autlán de Navarro
+492434	Андорф	AT	Andorf
+703607	Аньпин	TW	Anping District
+649838	Астон	GB	Aston
+980346	Айнан	JP	Ainan
+2634509	Абпахш	IR	Ab Pakhsh
+20217932	Арандас	MX	Arandas
+426385	Ашак	MT	Għaxaq
+421462	Аксеки	TR	Akseki
+420598	Акупе	CI	Akoupé
+424414	Акьяка	TR	Akyaka
+2597088	Акаки	ET	Akaki
+2991444	Абасоло	MX	Abasolo	Гуанахуато
+27353792	Абайский район	KZ	Abay District
+490892	Адра	IN	Adra
+460396	Амдерма	RU	Amderma
+793407	Айору	NE	Ayérou
+2190607	Ашборн	GB	Ashbourne
+2446968	Арселия	MX	Arcelia
+474384	Ампати	JP	Anpachi
+1347560	Адзигасава	JP	Ajigasawa
+747778	Атерстон	GB	Atherstone
+344513	Актопан	MX	Actopan	Идальго
+3366952	Алта	NO	Alta
+2670913	Арач	TR	Araç
+2388660	Алсаджер	GB	Alsager
+2258426	Анс-а-Питр	HT	Anse-à-Pitres
+490878	Абохар	IN	Abohar
+584008	Амбернатх	IN	Ambernath
+589108	Ашокнагар	IN	Ashoknagar
+792596	Аксминстер	GB	Axminster
+2630658	Ашхане	IR	Ashkhaneh
+141960	Актонвейл	CA	Acton Vale
+698806	Арпачай	TR	Arpaçay
+2670757	Алмус	TR	Almus
+94791	Аллегани	US	Allegany
+2462661	Алфетон	GB	Alfreton
+2382197	Адигенский муниципалитет	GE	Adigeni Municipality
+331384	Абреус	CU	Abreus
+753347	Атамбуа	ID	Atambua
+2279115	Атояк-де-Альварес	MX	Atoyac de Álvarez
+1010823	Азбат-эль-Бург	EG	Ezbet El Borg
+712334	Арти	RU	Arti
+19613159	Аль-Фарабийский район	KZ	Al-Farabi District
+4006479	Армстрон	GB	Urmston
+538476	Ауки	SB	Auki
+341115	Ахтырский	RU	Akhtyrskiy
+614441	Айос-Иоанис-Рендис	GR	Agios Ioannis Renti
+2448272	Альенде	MX	Allende
+1204470	Асахи	JP	Asahi	Тояма
+2779447	Атикисая	SV	Atiquizaya
+2651821	Акатлан-де-Осорио	MX	Acatlán de Osorio
+2990986	Апан	MX	Apan
+4064121	Амекамека-де-Хуарес	MX	Amecameca de Juárez
+2464159	Амбролаурский муниципалитет	GE	Ambrolauri Municipality
+1354084	Абира	JP	Abira
+1553175	Ачакачи	BO	Achacachi
+429995	Акапонета	MX	Acaponeta
+1018121	Айвибридж	GB	Ivybridge
+2720938	Анисок	GQ	Añisok
+889142	Ардаль	IR	Ardal
+674331	Альбертсон	US	Albertson
+2651855	Ахальпан	MX	Ajalpan
+4788771	Арека	ET	Areka
+512217	Асни	MA	Asni
+124281	Антинополь	EG	Antinoöpolis
+2557991	Аштон-ин-Мейкерфилд	GB	Ashton-in-Makerfield
+59564401	Ауэ—Бад-Шлема	DE	Aue-Bad Schlema
+2824381	Адьяке	CI	Adiaké
+2720261	Айстраджинлей	GB	Ystradgynlais
+1184620	Асикита	JP	Ashikita
+175596	Аюн-эль-Атрус	MR	Ayoun el Atrous
+965900	Арсланбоб	KG	Arstanbap
+1993744	Алат	UZ	Alat
+2349330	Алуджра	TR	Alucra
+564495	Аннан	GB	Annan
+1975526	Атлборо	GB	Attleborough
+888291	Абаде-Ташк	IR	Abadeh Tashk
+2215	Альто-дель-Кармен	CL	Alto del Carmen
+8208384	Альтакомулько-де-Фабела	MX	Atlacomulco de Fabela
+635862	Аэдо	AR	Haedo
+1615400	Амеронген	NL	Amerongen
+2651949	Ахочьяпан	MX	Axochiapan
+725518	Асия	JP	Ashiya	Фукуока
+2633198	Аббасабад	IR	Abbasabad
+1350822	Ая	JP	Aya
+568137	Алотау	PG	Alotau
+2084446	Арзев		Arzew
+744176	Арвандкенар	IR	Arvandkenar
+446192	Алтунхисар	TR	Altunhisar
+957478	Аютла-де-лос-Либрес	MX	Ayutla de los Libres
+2305733	Аспиндзский муниципалитет	GE	Aspindza Municipality
+649969	Алладалла	AU	Ulladulla
+1349353	Анамидзу	JP	Anamizu
+646699	Алдьё	HU	Algyő
+419720	Аккеси	JP	Akkeshi
+336006	Адажи	LV	Ādaži
+1948336	Агачёрен	TR	Ağaçören
+237625	Айлшэм	GB	Aylsham
+1868842	Аберкарн	GB	Abercarn
+4670451	Абу-аз-Зухур	SY	Abu al-Duhur
+1616240	Аксель	NL	Axel
+1184763	Асагири	JP	Asagiri
+153512	Алиндао	CF	Alindao
+632454	Архара	RU	Arkhara
+3606967	Ахери	IN	Aheri
+2667063	Айнтап	AM	Ayntap
+2706121	Арресифес	AR	Arrecifes
+4056242	Автозаводский район	RU	Avtozavodskiy Rayon	Татарстан
+1204671	Ага	JP	Aga
+755504	Атертон	GB	Atherton
+2549481	Аконибе	GQ	Akonibe
+689620	Армутлу	TR	Armutlu
+652393	Аргуван	TR	Arguvan
+1549798	Атлантида	UY	Atlántida
+861916	Аббер	IR	Ab Bar
+2447852	Аккурган	UZ	Akkurgan
+26338	Алей	LB	Aley
+500560	Афлу		Aflou
+2447743	Артеага	MX	Arteaga
+708441	Аньдин	TW	Anding District
+3131176	Амирджан	AZ	Əmircan, Baku
+2097419	Алакуртти		Alakurtti
+657852	Аридея	GR	Aridaia
+1204574	Акиота	JP	Akiota
+1979732	Антоновка	UA	Antonivka
+18586221	Ахалгорский муниципалитет	GE	Akhalgori Municipality
+2706897	Армадейл	GB	Armadale
+2638284	Асангаро	PE	Azángaro
+753057	Атабей	TR	Atabey
+643969	Аргаяш	RU	Argayash
+559317	Анна	RU	Anna
+2698815	Айос-Стефанос	GR	Agios Stefanos
+2222295	Ариндж	AM	Arinj
+27787563	Амека	MX	Ameca
+2169513	Алверстон	AU	Ulverstone
+889045	Агаджари	IR	Aghajari
+4055811	Авиастроительный район	RU	Aviastroitelny District
+708264	Алянь	TW	Alian District
+4063326	Аль-Харга	EG	El-Kharga Town
+777460	Арлеси	GB	Arlesey
+1205700	Асакава	JP	Asakawa
+3349760	Аткинсон	US	Atkinson
+433758	Альтаграсия де Оритуко	VE	Altagracia de Orituco
+792917	Айдынтепе	TR	Aydıntepe
+282729	Аудеркерк-ан-де-Амстел	NL	Ouderkerk aan de Amstel
+397990	Агуас-Кальентес	PE	Aguas Calientes
+960239	Аллада	BJ	Allada
+2159887	Анбарабад	IR	Anbarabad
+470509	Амга	RU	Amga
+1873736	Ахмат-Юрт	RU	Akhmat-Yurt
+2293656	Адлингтон	GB	Adlington
+1771952	Абсард	IR	Absard
+2651961	Атлатлаукан	MX	Atlatlahucan
+1350711	Амаги	JP	Amagi
+2588227	Аберавон	GB	Aberavon
+3429927	Армур	IN	Armoor
+3430115	Аванигадда	IN	Avanigadda
+2874885	Айдынджык	TR	Aydıncık	Йозгат
+434087	Алтайское	RU	Altayskoye
+742128	Ачагуас	VE	Achaguas
+3196726	Альбертслунн	DK	Albertslund
+2455410	Авсаллар	TR	Avsallar
+905459	Ардатов	RU	Ardatov	Нижегородская область
+626840	Арачиново	MK	Aračinovo
+2837875	Альен	AR	Allen
+794714	Агласун	TR	Ağlasun
+288287	Аль-Авамия	SA	Al-Awamiyah
+2045264	Актаныш	RU	Aqtanış
+2840741	Алепе	CI	Alépé
+1614461	Ассенделфт	NL	Assendelft
+4060480	Аламо	MX	Álamo
+1009558	Акимовка	UA	Yakymivka
+2867185	Ассини Мафиа	CI	Assinie-Mafia
+2473316	Алнаши	RU	Alnashi
+1150394	Алькаш	IQ	Alqosh
+1778101	Аттика	US	Attica
+4064550	Амунтай	ID	Amuntai
+1636626	Агаповка	RU	Agapovka
+2840765	Ам-Дам	TD	Am Dam
+3304459	Аберзихан	GB	Abersychan
+441380	Алтынкёпрю	IQ	Altun Kupri
+2831925	Албион	US	Albion	Нью-Йорк
+2701706	Ауденбос	NL	Oudenbosch
+2349598	Ат-Баши	KG	At-Bashi
+1019868	Аладжакая	TR	Alacakaya
+2470205	Адрасман	TJ	Adrasmon
+1046921	Аскарово	RU	Askarovo
+2859442	Арагуа-де-Барселона	VE	Aragua de Barcelona
+2670788	Аккышла	TR	Akkışla district
+305352	Абан	RU	Aban
+543997	Арнпрайор	CA	Arnprior
+253296	Александров Гай	RU	Alexandrov Gai
+1347249	Асахи	JP	Asahi	Ямагата
+2360416	Асьентос	MX	Real de Asientos
+752397	Асука	JP	Asuka
+2821769	Абу-Деиа	TD	Abou-Deïa
+4071940	Атакент	KZ	Atakent
+1203680	Андо	JP	Ando
+2074422	Айвер	GB	Iver
+2651604	Апасео-эль-Гранде	MX	Apaseo el Grande
+2651815	Актопан	MX	Actopan	Веракрус
+287401	Алексеевское	RU	Alexeyevskoye
+2775275	Ахихик	MX	Ajijic
+4179780	Алатау	KZ	Alatau
+1051697	Архангельское	RU	Arkhangelskoye	Башкортостан
+1110037	Агаро	ET	Agaro
+322917	Абонг-Мбанг	CM	Abong-Mbang
+1650406	Аббилейкс	IE	Abbeyleix
+589664	Анандпур Сахиб	IN	Anandpur Sahib
+2779422	Апанека	SV	Apaneca
+4059198	Академическое	RU	Akademitsheskoye Municipal Okrug
+1186253	Асёро	JP	Ashoro
+2472273	Аддис-Зэмэн	ET	Addis Zemen
+4059962	Аксубаево	RU	Aqsubay
+1452998	Аргос Орестикон	GR	Argos Orestiko
+2450325	Асенсьон	MX	Ascensión
+20241260	Атотонилько-эль-Альто	MX	Atotonilco el Alto
+4069454	Аркиван	AZ	Ərkivan
+416867	Акбулак	RU	Akbulak
+3404663	Аберкинон	GB	Abercynon
+671062	Арройито	AR	Arroyito
+2034206	Атяшево	RU	Atyashevo, Atyashevsky District, Republic of Mordovia
+2374956	Арбузинка	UA	Arbuzynka
+2643856	Александровское	RU	Alexandrovskoe	Ставропольский край
+790314	Аве-Мария	US	Ave Maria
+2861426	Аристобуло-дель-Валье	AR	Aristóbulo del Valle
+396559	Агрия	GR	Agria
+643718	Астане	IR	Astaneh
+1203279	Ати	JP	Achi
+2000279	Акуша	RU	Akusha
+81183	Арнемёйден	NL	Arnemuiden
+1240659	Александрия	GB	Alexandria
+791816	Автуры	RU	Avtury
+20210367	Арриага	MX	Arriaga
+4071858	Асыката	KZ	Asykata
+3425927	Аллагадда	IN	Allagadda
+3322627	Аталая	PE	Atalaya
+1969845	Амурзет	RU	Amurzet
+556388	Акпынар	TR	Akpınar
+447230	Алтынъяйла	TR	Altınyayla
+20025223	Агуа-Дульсе	MX	Agua Dulce
+5664448	Адра	SY	Adra
+2339006	Армторп	GB	Armthorpe
+4358220	Асландуз	IR	Aslan Duz
+20241200	Аматитан	MX	Amatitán
+950160	Аро	ES	Comarca de Haro
+2555402	Аскерн	GB	Askern
+434440	Альтар	MX	Altar
+384585	Арад	IR	Arad
+130022	Айранджи	TR	Ayrancı
+1764159	Абузейдабад	IR	Abuzeydabad
+14266432	Айхуа	CN	Aihua Town
+2667132	Арагацаван	AM	Aragatsavan
+353038	Аддис-Алем	ET	Addis Alem
+3792494	Акъяр	RU	Akyar
+4058903	Айн-Сифни	IQ	Ain Sifni
+888761	Алван	IR	Alvan
+1813041	Аненекуилько	MX	Anenecuilco
+862363	Абдан	IR	Abdan
+4741622	Атунтаки	EC	Atuntaqui
+4071310	Аскино	RU	Askino
+974987	Арройо-Секо	AR	Arroyo Seco
+764231	Асбэ-Тэфэри	ET	Chiro
+632440	Архангелос	GR	Archangelos, Rhodes
+542550	Ангостура	MX	Angostura
+734410	Азово	RU	Azovo
+6293252	Абу-Хаммад	EG	Abu Hammad
+2475251	Акора	PK	Akora Khattak
+4509464	Абай	KZ	Abay	Алматинская область
+3091189	Аддингстон	GB	Uddingston
+2016077	Асеманабад	IR	Asemanabad
+4063671	Альфредо-Бонфиль	MX	Alfredo V. Bonfil
+753344	Атамановка	RU	Atamanovka, Zabaykalsky Krai
+649852	Аливерион	GR	Aliveri
+585161	Аптон-бай-Честер	GB	Upton-by-Chester
+4059354	Акахете	MX	Acajete
+397422	Агрономия	AR	Agronomía
+709917	Алишань	TW	Alishan Township
+382076	Афанду	GR	Afantou
+2625048	Аве	IR	Avaj
+2066502	Аллерой	RU	Alleroy
+1968942	Анапская	RU	Anapskaya
+1233671	Аталанди	GR	Atalanti
+2600558	Айдемир	BG	Aydemir
+4059168	Академический район	RU	Akademicheskiy District	Свердловская область
+2523420	Абатское	RU	Abatskoye
+3678342	Арчиван	AZ	Archivan
+20251503	Альтотонга	MX	Altotonga
+1999866	Александровка	UA	Oleksandrivka	Кировоградская область
+4713869	Альдо-Бонси	AR	Aldo Bonzi
+1335200	Амбрен	CA	Embrun
+2532160	Анависос	GR	Anavyssos
+599649	Ашагы-Гюздек	AZ	Aşağı Güzdək
+16273400	Атамекен	KZ	Atameken	Мангистауская область
+2991526	Амакусак	MX	Amacuzac
+755507	Атертон	AU	Atherton
+1748890	Аскиз	RU	Askiz
+3651686	Алиабад	AZ	Əliabad
+1168902	Альтамирано	MX	Altamirano
+1962422	Аякучо	AR	Ayacucho
+4061840	Алексеевка	RU	Alexeyevka	Башкортостан
+1840716	Ай	GB	Eye
+20241191	Ауалулько-де-Меркадо	MX	Ahualulco de Mercado
+932398	Авельянеда	AR	Avellaneda	Санта-Фе
+2753561	Актогай		Aqtoghay
+4065578	Андреевка	UA	Andriivka, Balakliia Raion
+2582129	Авдон	RU	Avdon
+2950062	Александровское	RU	Alexandrovskoye	Новосибирская область
+8186545	Акансех	MX	Acanceh
+916922	Аптон	GB	Upton
+2627359	Апастово	RU	Apastovo
+2984657	Арнедо	ES	Comarca de Arnedo
+102309114	Авилес	ES	Avilés
+4801975	Ару	CD	Aru
+2832862	Алета-Уондо	ET	Aleta Wendo
+1771821	Аитапе	PG	Aitape
+704844	Арзгир	RU	Arzgir
+4061842	Алексеевка	RU	Alexeyevka, Kinel, Samara Oblast	Самарская область
+1619424	Альбурикент	RU	Alburikent
+1135193	Аниксис	GR	Anixi
+20250569	Акала	MX	Villa de Acala
+4072330	Атюрьево	RU	Atyuryevo
+2449516	Ахучитлан-дель-Прогресо	MX	Ajuchitlán del Progreso
+1613213	Ансти	GB	Anstey
+2319907	Аудеркерк-ан-ден-Эйссел	NL	Ouderkerk aan den IJssel
+387285	Аль	FR	Quartier des Halles
+745993	Абуде	CI	Aboudé
+2341564	Апхолланд	GB	Up Holland
+1072214	Алкино-2	RU	Alkino-2
+487563	Анатоли	GR	Anatoli
+2291815	Алхан-Кала	RU	Alkhan-Kala
+3631655	Ашукино	RU	Ashukino
+2384269	Аграрное		Ahrarne
+2012113	Артёмовский	RU	Artyomovsky, Irkutsk Oblast	Иркутская область
+888803	Акбарабад	IR	Akbarabad
+2393654	Армли	GB	Armley
+8076888	Анхель-Кабада	MX	Ángel R. Cabada
+4833457	Ашагы-Тала	AZ	Aşağı Tala
+2045425	Актюбинский	RU	Aqtübä
+20129704	Акатик	MX	Acatic
+438851	Арандис	NA	Arandis
+1847701	Адольфо-Гонсалес-Чавес	AR	Adolfo Gonzales Chaves
+4026903	Ахмедли	AZ	Ahmedli
+740455	Астон-кам-Огтон	GB	Aston cum Aughton
+4161723	Александрийское	UA	Oleksandriiske
+20220404	Акульцинго	MX	Acultzingo
+4073378	Ачит	RU	Achit
+3951524	Алят	AZ	Alat
+4057514	Аджамка	UA	Adzhamka
+12185628	аль-Джамалия	EG	Al-Jamāliyah
+389439	Авлон	GR	Avlonas
+3448684	Астраханка	KZ	Astrakhanka
+20224345	Альдама	MX	Aldama
+168807	Арманаз	SY	Armanaz
+593220	Алтен	NL	Aalten
+4067959	Апастла-де-Кастрехон	MX	Apaxtla de Castrejón
+443960	Алтона-Мидоуз	AU	Altona Meadows
+4784166	Араньяпратет	TH	Aranyaprathet
+4787326	Арчман	TM	Arçman
+7495774	Агинское	RU	Aginskoye	Красноярский край
+443946	Алтона	AU	Altona
+1490411	Аллистон	CA	Alliston
+20210241	Аматенанго-дель-Валье	MX	Amatenango del Valle
+4063506	Альменево	RU	Almenevo, Kurgan Oblast
+3413219	Ар-э-Метье	FR	Quartier des Arts-et-Métiers
+1965764	Архипо-Осиповка	RU	Arkhipo-Osipovka
+2397804	Армстронг	AR	Armstrong
+1973008	Анастасиевская	RU	Anastasievskaya
+4833444	Ашагы Гушчу	AZ	Aşağı Quşçu
+14124652	Ават	CN	Awat Town
+4055238	Абхайнагар	BD	Abhaynagar	Кхулна
+2311351	Аде	TD	Adé
+6449099	Абдурахмани Джами	TJ	Kuybyshevsk
+936737	Ахвар	YE	Ahwar
+20250580	Акапетауа	MX	Acapetahua
+8192621	Акиль	MX	Akil
+4068504	Аран	AZ	Aran, Yevlakh
+3656111	Александровка	UA	Oleksandrivka	Николаевская область
+4258296	Атамекен	KZ	Atameken	Павлодарская область
+49845394	Айотлан	MX	Ayotlán
+2821654	Абий-Адди	ET	Abiy Addi
+106610453	Алтын асыр	TM	Altyn asyr
+447844	Алумине	AR	Aluminé
+940887	Альберти	AR	Alberti
+1639867	Алвчерч	GB	Alvechurch
+14125184	Акто	CN	Akto
+3616196	Андреевка	RU	Andreyevka, Solnechnogorsky District, Moscow Oblast
+4056543	Агадырь	KZ	Aqadyr
+49280477	Авеллино	IT	Avellino
+2915428	Аннандейл	AU	Annandale
+4066204	Анзорей	RU	Anzorey
+2683528	Аркуль	RU	Arkul'
+20236943	Альмолоя-дель-Рио	MX	Almoloya del Río
+2821712	Абонгуа	CI	Abongoua
+2828134	Айн-Джанна	JO	Ain Janna
+24013291	Андухар	ES	Andújar
+1958893	Ангмеринг	GB	Angmering
+1010965	Али-Юрт	RU	Ali-Yurt
+4071211	Асекеево	RU	Asekeyevo
+4494984	Алачо	MX	Halacho
+4750735	Анадан	SY	Anadan
+3661563	Акмангит	UZ	Oqmang‘it
+4072347	Ауакатлан	MX	Ahuacatlán
+4063183	Алхан-Юрт	RU	Alkhan-Yurt
+18763683	Аоме	MX	Ahome
+4059822	Аксай	RU	Aksay	Дагестан
+3313591	Аламудун	KG	Alamüdün
+3015895	Андовер	US	Andover Township	Нью-Джерси
+15177743	Абала	ET	Abala
+4057307	Адамовка	RU	Adamovka, Adamovsky District, Orenburg Oblast
+12817724	Александровка	KG	Aleksandrovka
+59775092	Ан-дер-Шмюке	DE	An der Schmücke
+622736	Акмол		Akmol
+49846179	Акатлан-де-Хуарес	MX	Acatlán de Juárez
+4071446	Ассиновская	RU	Assinovskaya
+20135549	Аматлан-де-лос-Рейес	MX	Amatlán de los Reyes
+4054757	Абинское городское поселение	RU	Abinsky urban settlement
+292455	Ат-Тавила	YE	At Tawilah
+4732138	Аллертон	GB	Allerton
+979176	Абу-Хамизе	IR	Abu Homeyzeh
+1267144	Адмиралтейский округ	RU	Admiralteysky Municipal Okrug
+49857216	Атемахак-де-Брисуэла	MX	Atemajac de Brizuela
+4069827	Аромашево	RU	Aromashevo
+154530	Аппер-Мейкфилд	US	Upper Makefield Township
+4737550	Алур	IN	Alur
+20218000	Аютла	MX	Ayutla
+2130880	Аллертон-Байвотер	GB	Allerton Bywater
+2034325	Агалатово	RU	Agalatovo
+8202187	Анауак	MX	Anáhuac
+1973432	Архангельская	RU	Arkhangelskaya
+1061901	Акбердино	RU	Akberdino
+456781	Амбелон	GR	Ampelonas
+4065327	Анди	RU	Andi village
+737528	Аллестри	GB	Allestree
+6064762	Ас	NO	Ås
+13648627	Аксай	KZ	Aqsai	Алматинская область
+2224011	Андарак	KG	Andarak
+3156237	Айвенго, штат Виктория, Австралия	AU	Ivanhoe
+4506219	Азат	KZ	Azat
+27775065	Акакоягуа	MX	Acacoyagua
+4751218	Ананьево	KG	Ananyevo
+4506366	Ават	KZ	Avat
+2889728	Абу-Рудайс	EG	Abou Redis
+4509807	Акши	KZ	Aqshi
+2564732	Абербаргойд	GB	Aberbargoed
+3311329	Атояк	MX	Atoyac
+2829155	Ак-Суу	KG	Ak-Suu
+4748910	Амыдеря	TM	Amyderýa
+2885816	Антон-Лисардо	MX	Antón Lizardo
+12531259	Ачисай	KZ	Achisai
+720417	Акшукур	KZ	Akshukyr
+3851087	Абасоло	MX	Abasolo	Тамаулипас
+16488396	Альто-Лусеро	MX	Alto Lucero
+19835837	Ашинское городское поселение	RU	Ashinskoye urban settlement
+4072497	Аушигер	RU	Aushiger
+4060986	Александрийская	RU	Aleksandriyskaya
+4708354	Алар	AZ	Alar
+4723711	Альфредо Бакерисо Морено	EC	Alfredo Baquerizo Moreno
+4669333	Абрэм	GB	Abram
+2990936	Ахакуба	MX	Ajacuba
+4701297	Акиени	GA	Akiéni
+4065083	Ангауан	MX	Angahuan
+4065320	Анджиевский	RU	Andzhiyevskiy
+4068838	Аргудан	RU	Argudan
+30591665	Алипур	IN	Alipur	Западная Бенгалия
+13365417	Акутиха	RU	Akutikha
+4070915	Архонская	RU	Arkhonskaya
+4505606	Атамекен	KZ	Atameken	Жетысуская область
+535078	Акамбай	MX	Acambay de Ruíz Castañeda
+20139430	Атотонилькильо	MX	Atotonilquillo
+7499767	Актау	KZ	Aktau	Карагандинская область
+4808363	Асаль-эль-Вард	SY	Assal al-Ward
+4072053	Атекиса	MX	Atequiza
+2080085	Амламе	TG	Amlamé
+4763395	Англси	GB	Anglesey
+4068270	Аптекарский остров	RU	Aptekarsky Ostrov Municipal Okrug
+4071074	Арья	RU	Arya
+4817045	Атмакур	IN	Atmakur
+16273036	Аманкарагай		Amankaragay
+4066899	Ансалта	RU	Ansalta
+4061011	Александрия	RU	Aleksandriya
+14125397	Акчи	CN	Akqi
+4060309	Акчий	CN	Aqchi
+65434043	Астанабаба	TM	Astanababa
+2233282	Ап-Хатерли	GB	Up Hatherley
+4667857	Абингтон	GB	Abington
+13203515	Адмиралтейская слобода	RU	Bişbalta
+1998700	Атиталакия	MX	Atitalaquía
+4071910	Атажукино	RU	Atazhukino
+4793213	Атакишили	AZ	Atakişili
+4787878	Ардир	GB	Ardeer
+13648749	Аскар Токпанов	KZ	Askar Tokpanov
+4063184	Алхазурово	RU	Alkhazurovo
+4070649	Архангельское	RU	Arkhangelskoe	Ставропольский край
+14558614	Акжар	KZ	Aqzhar	Восточно-Казахстанская область
+20261220	Аяпа	MX	Ayapa
+1456280	Атотонилько-де-Тула	MX	Atotonilco de Tula
+13665184	Алтуд	RU	Altud
+4062868	Алпатово	RU	Alpatovo
+4781322	Аплкросс	AU	Applecross
+4066691	Аннинское городское поселение	RU	Anninskoye urban settlement
+12531027	Аухатты	KZ	Auqatty
+131625631	Аулеф	DZ	Aoulef
+2752956	Апрельск	RU	Aprelsk
+13359419	Айтей	KZ	Aitei
+2450443	Альмолойя	MX	Almoloya
+4061513	Александровское городское поселение	RU	Alexandrovskoye Urban Settlement
+4713822	Алдинга-Бич	AU	Aldinga Beach
+21193761	Акушинский сельсовет	RU	Akushinsky selsoviet
+4070445	Артёмовский	RU	Artyomovsky	Приморский край
+6644557	Агалатовское сельское поселение	RU	Agalatovskoye rural settlement
+121263814	Аифа	CF	Aïfa
+20923745	Альтиевский административный округ	RU	Al'tievskiy Gorodskoy Okrug
+4072790	Афонино	RU	Afonino
+24011269	Аловера	ES	Alovera
+4073357	Ачикулак	RU	Achikulak
+13648417	Аул имени Бактыбая Жолбарысулы	KZ	Baqtybai Jolbarysuly
+4060397	Алабушево	RU	Alabushevo
+4062218	Али-Бердуковский	RU	Ali-Berdukovsky
+603990	Адамс	US	Adams Township	Индиана
+4073756	Аютинский	RU	Ayutinskiy
+18764797	Алачково	RU	Alachkovo
+13651915	Алгети	GE	Algeti
+136913616	Акдаш	TM	Akdaş
+2604519	Аллентон	GB	Allenton
+30744809	Афагнан	TG	Afagnan
+1968851	Амбт-Делден	NL	Ambt Delden
+4056144	Авсюнино	RU	Avsyunino
+18396350	Акжал	KZ	Aqzhal
+16014564	Алово	RU	Alovo
+13666737	Аул Динмухамеда Кунаева	KZ	Dinmukhamed Kunaev
+97345648	Арбобхотун	TJ	Arbobkhotun
+20892799	Аргаяшское сельское поселение	RU	Argayashskoye rural settlement
+4066501	Анкудиновка	RU	Ankudinovka
+4740326	Амару	AU	Amaroo
+12531744	Акжар	KZ	Aqzhar	Туркестанская область
+10791550	Арепалли-Маппалла	IN	Muppalla
+123735607	Акояпа	NI	Acoyapa
+4062718	Алмазный	RU	Almazny
+5639285	Аркадия	US	Arcadia Township
+4062797	Алнашское сельское поселение	RU	Alnashi rural settlement
+65434026	Акдепе	TM	Akdepe	Ахалский велаят
+20719684	Анара	IN	Anara
+4827528	Авалон	NZ	Avalon
+19690723	Агачаул	RU	Agachaul
+137766152	Альтаграсия	NI	Altagracia
+55603647	Алипур	IN	Alipur	Западная Бенгалия
+4056640	Агаповское сельское поселение	RU	Agapovskoye rural settlement
+20084874	Амгинский наслег	RU	Amginsky Rural Okrug
+2884053	Алькериас	ES	Alquerías
+60616018	Алипур	IN	Alipur	Западная Бенгалия
+4054188	Абадзехское сельское поселение	RU	Abadzekhskoye rural settlement
+477539	Амрас	AT	Amras
+131674011	Аугрут	DZ	Aougrout
+141371231	Аугусто К. Сандино	NI	Augusto C. Sandino
+141685725	Абзам	AT	Absam
+4062216	Али-Бердуковское сельское поселение	RU	Ali-Berdukovskoye rural settlement

@@ -1,0 +1,2245 @@
+649	Москва	RU	Moscow
+649	Москва	RU	Moscow		москва город
+649	Москва	RU	Moscow		москва россия
+649	Москва	RU	Moscow		мск
+2807	Мадрид	ES	Madrid
+235	Монако	MC	Monaco
+1489	Мехико	MX	Mexico City
+1156	Мумбаи	IN	Mumbai
+1726	Мюнхен	DE	Munich
+5806	Мекка	SA	Mecca
+5806	Мекка	SA	Mecca		мекка эль мукаррама
+2280	Минск	BY	Minsk
+2280	Минск	BY	Minsk		менск
+490	Милан	IT	Milan
+14773	Макао	CN	Macau
+14773	Макао	CN	Macau		макъ као
+3141	Мельбурн	AU	Melbourne
+1461	Манила	PH	Manila
+1335	Монтевидео	UY	Montevideo
+340	Монреаль	CA	Montreal
+8652	Майами	US	Miami	Флорида
+8652	Майами	US	Miami	Флорида	маями
+8652	Майами	US	Miami	Флорида	маиями
+23482	Марсель	FR	Marseille
+23482	Марсель	FR	Marseille		массалия
+23482	Марсель	FR	Marseille		массилия
+18125	Манчестер	GB	Manchester
+2449	Могадишо	SO	Mogadishu
+36036	Львов	UA	Lviv		маленькии париж
+6022566	Монте-Агила	CL	Monte Águila
+1352	Ченнаи	IN	Chennai		мадрас
+3748	Монровия	LR	Monrovia
+3889	Мапуту	MZ	Maputo
+35484	Медина	SA	Medina
+35484	Медина	SA	Medina		мадина ан набави
+3882	Манама	BH	Manama
+3826	Маскат	OM	Muscat
+5831	Мелилья	ES	Melilla
+48278	Медельин	CO	Medellín
+3818	Малабо	GQ	Malabo
+3909	Масеру	LS	Maseru
+8851	Малага	ES	Málaga
+2211	Мальмё	SE	Malmö
+2211	Мальмё	SE	Malmö		мальме город
+9347	Мале	MV	Malé
+101625	Марракеш	MA	Marrakech
+101625	Марракеш	MA	Marrakech		маракеш
+101625	Марракеш	MA	Marrakech		марракеш эль гамра
+101625	Марракеш	MA	Marrakech		морокко
+36091	Миннеаполис	US	Minneapolis
+36091	Миннеаполис	US	Minneapolis		минеаполис
+6441	Монпелье	FR	Montpellier
+1720	Майнц	DE	Mainz
+16563	Мемфис	US	Memphis	Теннесси
+37836	Милуоки	US	Milwaukee	Висконсин
+915	Пермь	RU	Perm		молотов
+29364	Монтгомери	US	Montgomery	Алабама
+1733	Магдебург	DE	Magdeburg
+40236	Манаус	BR	Manaus
+121157	Мешхед	IR	Mashhad
+11720	Шэньян	CN	Shenyang		мукден
+3901	Морони	KM	Moroni
+13666	Мессина	IT	Messina
+3904	Мбабане	SZ	Mbabane
+37133	Мариуполь	UA	Mariupol
+37133	Мариуполь	UA	Mariupol		марик
+81033	Монтеррей	MX	Monterrey
+83317	Мосул	IQ	Mosul
+2119	Мангейм	DE	Mannheim
+2119	Мангейм	DE	Mannheim		мангеим город
+43788	Мадисон	US	Madison	Висконсин
+225641	Момбаса	KE	Mombasa
+48338	Кайсери	TR	Kayseri		мазака
+2742	Мюнстер	DE	Münster
+776965	Клайпеда	LT	Klaipėda		мемель
+5168	Махачкала	RU	Makhachkala
+5972	Медан	ID	Medan
+1309	Маастрихт	NL	Maastricht
+1763	Мурманск	RU	Murmansk
+22690	Мец	FR	Metz
+23551	Мерида	VE	Mérida
+279	Модена	IT	Modena
+6252	Монца	IT	Monza
+12919	Маджуро	MH	Majuro
+185518	Мандалай	MM	Mandalay
+79815	Мюлуз	FR	Mulhouse
+79815	Мюлуз	FR	Mulhouse		мюльхаузен
+14634	Макасар	ID	Makassar
+228405	Мадурай	IN	Madurai
+102397	Мишкольц	HU	Miskolc
+171632	Маракайбо	VE	Maracaibo
+10086	Майсур	IN	Mysore
+134291	Мерсин	TR	Mersin
+26426	Монтпилиер	US	Montpelier
+2758	Мёнхенгладбах	DE	Mönchengladbach
+154835	Могилёв	BY	Mahilyow
+154835	Могилёв	BY	Mahilyow		мoгилeв
+154835	Могилёв	BY	Mahilyow		мoгилeвъ
+154835	Могилёв	BY	Mahilyow		могилев на днепре
+3752	Майкоп	RU	Maykop
+49261	Меса	US	Mesa
+1010	Марибор	SI	Maribor
+1010	Марибор	SI	Maribor		марбург
+7968	Магадан	RU	Magadan
+178663	Мекнес	MA	Meknes
+160544	Ираклион	GR	Heraklion	Крит	мегало кастро
+199440	Мехикали	MX	Mexicali
+93347	Мостар	BA	Mostar
+130469	Мазари-Шариф	AF	Mazar-i-Sharif
+130469	Мазари-Шариф	AF	Mazar-i-Sharif		мезар и шериф
+130469	Мазари-Шариф	AF	Mazar-i-Sharif		мезари шариф
+130469	Мазари-Шариф	AF	Mazar-i-Sharif		мазари шериф
+130469	Мазари-Шариф	AF	Mazar-i-Sharif		мазар э шариф
+130469	Мазари-Шариф	AF	Mazar-i-Sharif		мазар и шериф
+130469	Мазари-Шариф	AF	Mazar-i-Sharif		мезари шериф
+130469	Мазари-Шариф	AF	Mazar-i-Sharif		мазори шариф
+130469	Мазари-Шариф	AF	Mazar-i-Sharif		мазар и шариф
+200237	Мератх	IN	Meerut
+200237	Мератх	IN	Meerut		мират
+200237	Мератх	IN	Meerut		мирут
+127041	Мангалур	IN	Mangaluru
+127041	Мангалур	IN	Mangaluru		мангалуру
+127041	Мангалур	IN	Mangaluru		мангалор
+79875	Мобил	US	Mobile
+165204	Мерида	MX	Mérida
+134703	Кахраманмараш	TR	Kahramanmaraş		мараш
+52607	Мар-дель-Плата	AR	Mar del Plata
+185453	Мултан	PK	Multan
+82500	Санкт-Пёльтен	AT	St. Pölten		матцерсдорф
+2899	Мюльхайм-ан-дер-Рур	DE	Mülheim an der Ruhr
+2899	Мюльхайм-ан-дер-Рур	DE	Mülheim an der Ruhr		мюльхаим на руре
+147089	Маниса	TR	Manisa
+147089	Маниса	TR	Manisa		магнесия у сипила
+44237	Мендоса	AR	Mendoza
+200252	Морелия	MX	Morelia
+50816	Миссиссога	CA	Mississauga
+61089	Малакка	MY	Malacca
+165995	Малатья	TR	Malatya
+165995	Малатья	TR	Malatya		мелитена
+165995	Малатья	TR	Malatya		мелитина
+83407	Монс	BE	Mons
+200022	Мацуяма	JP	Matsuyama
+34267	Мендзыжец-Подляский	PL	Międzyrzec Podlaski
+34267	Мендзыжец-Подляский	PL	Międzyrzec Podlaski		межиреч
+34267	Мендзыжец-Подляский	PL	Międzyrzec Podlaski		мендзыжец подласки
+34267	Мендзыжец-Подляский	PL	Międzyrzec Podlaski		мендвыжец подляски
+34267	Мендзыжец-Подляский	PL	Międzyrzec Podlaski		межиречье
+34267	Мендзыжец-Подляский	PL	Międzyrzec Podlaski		мендзиржец
+34267	Мендзыжец-Подляский	PL	Międzyrzec Podlaski		межеречье
+95449	Магнитогорск	RU	Magnitogorsk
+3132	Мёрс	DE	Moers
+48370	Манчестер	US	Manchester	Нью-Гэмпшир
+157246	Битола	MK	Bitola		монастир
+157246	Битола	MK	Bitola		манастир
+179830	Елгава	LV	Jelgava		митау
+179830	Елгава	LV	Jelgava		митава
+3869	Марбург	DE	Marburg
+171866	Мидлсбро	GB	Middlesbrough
+171866	Мидлсбро	GB	Middlesbrough		миддлсбро
+171866	Мидлсбро	GB	Middlesbrough		мидлсборо
+165867	Модиин-Маккабим-Реут		Modi'in-Maccabim-Re'ut
+200077	Мориока	JP	Morioka
+221436	Майдугури	NG	Maiduguri
+180083	Ментона	FR	Menton
+11445	Маланг	ID	Malang
+52101	Мидделбург	NL	Middelburg
+319660	Мбужи-Майи	CD	Mbuji-Mayi
+180215	Макапа	BR	Macapá
+204561	Модесто	US	Modesto
+131323	Мисурата	LY	Misrata
+162022	Мехелен	BE	Mechelen
+118995	Муш	TR	Muş
+187826	Мостолес	ES	Móstoles
+188022	Мардин	TR	Mardin
+38927	Маомин	CN	Maoming
+110218	Мванза	TZ	Mwanza
+15847	Манадо	ID	Manado
+69354	Монтрё	CH	Montreux
+131605	Мерано	IT	Merano
+157134	Макеевка	UA	Makiivka
+201613	Маэбаси	JP	Maebashi
+162677	Муром	RU	Murom
+23185	Мытищи	RU	Mytishchi
+332319	Мэкэле	ET	Mekele
+201516	Майами-Бич	US	Miami Beach
+170313	Мбомбела	ZA	Mbombela
+8738	Майсен	DE	Meissen
+8738	Майсен	DE	Meissen		меисен
+204308	Миядзаки	JP	Miyazaki
+59184	Мэйчжоу	CN	Meizhou
+235190	Манисалес	CO	Manizales
+204234	Милтон-Кинс	GB	Milton Keynes
+486860	Маунтин-Вью	US	Mountain View	Калифорния
+204249	Мито	JP	Mito
+190583	Миккели	FI	Mikkeli
+209908	Мармарис	TR	Marmaris
+193190	Фамагуста	CY	Famagusta		магоса
+13135	Мачерата	IT	Macerata
+33349	Мелитополь	UA	Melitopol
+168140	Модиин-Илит		GANEY MODIIN
+14825	Мемминген	DE	Memmingen
+426130	Мяньян	CN	Mianyang
+333928	Маракай	VE	Maracay
+19300	Мольфетта	IT	Molfetta
+330643	Морадабад	IN	Moradabad
+217646	Муданьцзян	CN	Mudanjiang
+5713	Мары	TM	Mary
+230932	Мингечевир	AZ	Mingachevir
+502272	Маале-Адумим		Ma'ale Adumim
+219656	Мейкон	US	Macon	Джорджия
+213324	Мацумото	JP	Matsumoto
+213180	Мейдстон	GB	Maidstone
+243319	Морогоро	TZ	Morogoro
+387047	Малибу	US	Malibu
+387047	Малибу	US	Malibu		малибу калифорния
+487689	Манас	KG	Manas
+207321	Мацуэ	JP	Matsue
+1508	Макати	PH	Makati
+194332	Можи-дас-Крузис	BR	Mogi das Cruzes
+189602	Мизула	US	Missoula
+5222	Магас	RU	Magas
+360235	Мааньшань	CN	Ma'anshan
+146820	Мальборк	PL	Malbork
+487201	Майнот	US	Minot
+494720	Морено-Валли	US	Moreno Valley
+180810	Мцхета	GE	Mtskheta
+842779	Матурин	VE	Maturín
+146363	Мост	CZ	Most
+1351046	Мариямполе	LT	Marijampolė
+487315	Монтерей	US	Monterey
+168337	Мигдаль-ха-Эмек		Migdal HaEmek
+272471	Матансас	CU	Matanzas
+335548	Мбея	TZ	Mbeya
+152385	Маалот-Таршиха		Ma'alot-Tarshiha
+27001	Мартин	SK	Martin
+211073	Матади	CD	Matadi
+221914	Мосамедиш	AO	Moçâmedes
+852725	Монтерия	CO	Montería
+211070	Мбандака	CD	Mbandaka
+105455	Миасс	RU	Miass
+51697	Мак-Кинни	US	McKinney
+146456	Мукачево	UA	Mukachevo
+210628	Матида	JP	Machida
+3846	Минден	DE	Minden
+14126	Матарам	ID	Mataram
+685941	Моламьяйн	MM	Mawlamyine
+621001	Маланже	AO	Malanje
+40194	Масатлан	MX	Mazatlán
+320943	Мацудо	JP	Matsudo
+208669	Маринга	BR	Maringá
+25462	Мёльнлюкке	SE	Mölnlycke
+457334	Монктон	CA	Moncton
+500189	Мбанза-Конго	AO	M'banza-Kongo
+216912	Мугла	TR	Muğla
+333074	Мунду	TD	Moundou
+605021	Мераге	IR	Maragheh
+158936	Минеральные Воды	RU	Mineralnye Vody
+721455	Майами-Гарденс	US	Miami Gardens
+215080	Мачала	EC	Machala
+210661	Мусасино	JP	Musashino
+1453196	Музаффарпур	IN	Muzaffarpur
+242885	Митака	JP	Mitaka
+191805	Млада-Болеслав	CZ	Mladá Boleslav
+74195	Менло-Парк	US	Menlo Park
+499189	Мерсед	US	Merced
+211055	Мафикенг	ZA	Mahikeng
+109949	Матола	MZ	Matola
+745168	Мирамар	US	Miramar
+261076	Маргилан	UZ	Margilan
+501766	Мерфрисборо	US	Murfreesboro
+51696	Мескит	US	Mesquite
+44016	Маркем	CA	Markham
+208715	Монастир	TN	Monastir
+165247	Мейвуд	US	Maywood	Иллинойс
+51698	Мак-Аллен	US	McAllen
+11994	Миранда-де-Эбро	ES	Miranda de Ebro
+14925	Мюльхаузен	DE	Mühlhausen/Thuringia
+1006303	Маймансингх	BD	Mymensingh
+128321	Мидленд	US	Midland	Техас
+81643	Манавгат	TR	Manavgat
+838787	Марриета	US	Murrieta
+487929	Милаццо	IT	Milazzo
+14945	Мерзебург	DE	Merseburg
+203675	Мажейкяй	LT	Mažeikiai
+163966	Митте	DE	Mitte	Берлин
+275635	Массауа	ER	Massawa
+637555	Монтего-Бей	JM	Montego Bay
+386487	Мозырь	BY	Mazyr
+845662	Мачилипатнам	IN	Machilipatnam
+189059	Митилини	GR	Mytilene
+601142	Масвинго	ZW	Masvingo
+664550	Маради	NE	Maradi
+20188	Мондови	IT	Mondovì
+68956	Мартиньи	CH	Martigny
+1006343	Мира-Бхаяндар	IN	Mira-Bhayandar
+158990	Минусинск	RU	Minusinsk
+461307	Музаффарабад	PK	Muzaffarabad
+159124	Мичуринск	RU	Michurinsk
+888908	Мирзапур	IN	Mirzapur-cum-Vindhyachal
+496667	Муроран	JP	Muroran
+580965	Малегаон	IN	Malegaon
+427097	Мэйшань	CN	Meishan
+487278	Майнинген	DE	Meiningen
+1062370	Мьичина	MM	Myitkyina
+849524	Мостаганем	DZ	Mostaganem
+335518	Мехабад	IR	Mahabad
+211227	Мопти	ML	Mopti
+3813	Марль	DE	Marl
+647417	Мохаммедия	MA	Mohammedia
+180775	Моленбек-Сен-Жан	BE	Molenbeek-Saint-Jean/Sint-Jans-Molenbeek
+46639	Моздок	RU	Mozdok
+506428	Мишен-Вьехо	US	Mission Viejo
+1025294	Мевасерет-Цион		Mevaseret Zion
+738353	Матаморос	MX	Matamoros	Тамаулипас
+271411	Малинди	KE	Malindi
+741793	Мицпе-Рамон		Mitzpe Ramon
+1085274	Меридиан	US	Meridian	Айдахо
+399322	Мутаре	ZW	Mutare
+739908	Мансанильо	MX	Manzanillo
+993859	Мардан	PK	Mardan
+990738	Манта	EC	Manta
+331300	Мауа	BR	Mauá
+927510	Милпитас	US	Milpitas
+36796	Мунгер	IN	Munger
+818824	Маруа	CM	Maroua
+986803	Мири	MY	Miri
+852684	Мариетта	US	Marietta	Джорджия
+848672	Маноквари	ID	Manokwari
+1774606	Мотихари	IN	Motihari
+309345	Меймене	AF	Maymana
+220145	Мускрон	BE	Mouscron
+499927	Москоу	US	Moscow
+460925	Михаловце	SK	Michalovce
+460835	Маругаме	JP	Marugame
+851000	Мадера	US	Madera
+17175	Марикина	PH	Marikina
+930847	Магар		Maghar
+835831	Маунт-Вернон	US	Mount Vernon	Нью-Йорк
+664503	Монтебелло	US	Montebello
+16258	Мальдонадо	UY	Maldonado
+836663	Медфорд	US	Medford	Орегон
+161595	Мысловице	PL	Myslowice, Silesian Voivodeship
+506439	Мартинес	US	Martinez	Калифорния
+994096	Макурди	NG	Makurdi
+731039	Мбарара	UG	Mbarara City
+460829	Мацусака	JP	Matsusaka
+670612	Мадждаль-Шамс		Majdal Shams
+272009	Макарска	HR	Makarska
+118152	Меридиан	US	Meridian	Миссисипи
+495730	Манзини	SZ	Manzini
+393829	Мерса-Матрух	EG	Marsa Matruh
+270500	Мухаррак	BH	Al-Muharraq
+159139	Можайск	RU	Mozhaysk
+685318	Мактан	PH	Mactan
+277965	Мёдлинг	AT	Mödling
+220049	Малакаль	SS	Malakal
+31356	Мингора	PK	Mingora
+206555	Маарду	EE	Maardu
+651906	Монтис-Кларус	BR	Montes Claros
+15977	Меппен	DE	Meppen
+495547	Минделу	CV	Mindelo
+54145	Медфорд	US	Medford	Массачусетс
+592338	Марави	PH	Marawi
+658861	Мелец	PL	Mielec
+200605	Мариго	FR	Marigot
+220121	Монтана	BG	Montana
+193420	Меркуря-Чук	RO	Miercurea Ciuc
+49192	Мидлтаун	US	Middletown	Коннектикут
+502216	Мзузу	MW	Mzuzu
+932981	Манси	US	Muncie
+515117	Маргао	IN	Margao
+4086	Менден	DE	Menden
+927213	Монтерей-Парк	US	Monterey Park
+638301	Мияконодзё	JP	Miyakonojō
+839805	Мертл-Бич	US	Myrtle Beach
+184864	Мегара	GR	Megara
+704371	Маккай	AU	Mackay
+42094	Мокпхо	KR	Mokpo
+54149	Молден	US	Malden
+16937	Муджа	IT	Muggia
+12443	Маркетт	US	Marquette
+17176	Мунтинлупа	PH	Muntinlupa
+737660	Марилия	BR	Marília
+2768828	Музаффарнагар	IN	Muzaffarnagar
+8861	Малабон	PH	Malabon
+271733	Моши	TZ	Moshi
+368241	Медисин-Хат	CA	Medicine Hat
+467498	Мангалия	RO	Mangalia
+668180	Муханга	RW	Muhanga
+54357	Мутала	SE	Motala
+16130	Мерциг	DE	Merzig
+694845	Мосоро	BR	Mossoró
+568610	Манхаттан-Бич	US	Manhattan Beach
+997469	Могилёв-Подольский	UA	Mohyliv-Podilskyi
+158751	Междуреченск	RU	Mezhdurechensk
+4105	Мербуш	DE	Meerbusch
+653478	Мисима	JP	Mishima
+11249	Мидтаун	US	Midtown Manhattan
+856841	Манхаттан	US	Manhattan
+159217	Мончегорск	RU	Monchegorsk
+853061	Мисато	JP	Misato	Сайтама
+157955	Малгобек	RU	Malgobek
+913243	Манкейто	US	Mankato
+91228	Монтериджони	IT	Monteriggioni
+572951	Мурэн	MN	Mörön
+743601	Мидьят	TR	Midyat
+15899	Мурска-Собота	SI	Murska Sobota
+750573	Майдзуру	JP	Maizuru
+1146939	Манбидж	SY	Manbij
+105477	Мирный	RU	Mirny	Якутия
+11017	Магеланг	ID	Magelang
+158798	Мелеуз	RU	Meleuz
+3079750	Магази		Maghazi Camp
+201203	Молодечно	BY	Maladzyechna
+952097	Маскигон	US	Muskegon
+331099	Мозамбик	MZ	Island of Mozambique
+170732	Маун	BW	Maun
+949779	Мелборн	US	Melbourne
+54220	Мериден	US	Meriden
+985515	Мидлтаун	US	Middletown	Огайо
+1889017	Мандауэ	PH	Mandaue
+755798	Милфорд	US	Milford	Коннектикут
+54189	Марлборо	US	Marlborough
+79987	Мадисон	US	Madison	Алабама
+31002	Мата-Уту	FR	Mata-Utu
+9085	Мандалуионг	PH	Mandaluyong
+374465	Медиаш	RO	Mediaș
+1949069	Мохали	IN	Mohali
+487328	Марктль	DE	Marktl
+52996	Маршалл	US	Marshall	Техас
+161961	Миргород	UA	Myrhorod
+983754	Морхед	US	Moorhead	Миннесота
+657428	Марка	SO	Merca
+665097	Миноо	JP	Minoh
+119284	Марцан-Хеллерсдорф	DE	Marzahn-Hellersdorf
+61890	Марбах-на-Неккаре	DE	Marbach am Neckar
+509818	Мараба	BR	Marabá
+983698	Мансфилд	US	Mansfield	Огайо
+23008	Мосбах	DE	Mosbach
+497130	Маасслёйс	NL	Maassluis
+320939	Мельник	CZ	Mělník
+609084	Морган-Хилл	US	Morgan Hill
+320798	Мохач	HU	Mohács
+948953	Миско	GT	Mixco
+1444028	Мейсон-Сити	US	Mason City
+994105	Минна	NG	Minna
+989282	Мичиган-Сити	US	Michigan City
+239877	Мишен	US	Mission	Техас
+695221	Маунт Абу	IN	Aburaj
+2180	Малолос	PH	Malolos
+643172	Месджеде-Солейман	IR	Masjed Soleyman
+924252	Миляс	TR	Milas
+986109	Мантика	US	Manteca
+970001	Мэрисвилл	US	Marysville	штат Вашингтон
+579736	Молин	US	Moline
+69401	Морж	CH	Morges
+5632	Мешеде	DE	Meschede
+208000	Махабалипурам	IN	Mamallapuram
+1914736	Мазкерет-Батья		Mazkeret Batya
+1525057	Малда	IN	Malda
+2777868	Маджд-аль-Крум		Majd al-Krum
+14878	Меттман	DE	Mettmann
+156990	Монмут	GB	Monmouth
+1070920	Мамуджу	ID	Mamuju
+12447537	Мидинипур	IN	Medinipur
+126661	Метери	US	Metairie
+917458	Мур	US	Moore
+335478	Мариб	YE	Marib
+3476276	Менифи	US	Menifee
+694154	Моригути	JP	Moriguchi
+841218	Маже	BR	Magé
+653636	Моргантаун	US	Morgantown
+170725	Молепололе	BW	Molepolole
+890671	Маньчжурия	CN	Manzhouli
+545707	Маскара	DZ	Mascara
+473250	Макаэ	BR	Macaé
+738250	Мело	UY	Melo
+207406	Мошонмадьяровар	HU	Mosonmagyaróvár
+728226	Мааррет-эн-Нууман	SY	Ma'arrat Nu'man
+200783	Моншау	DE	Monschau
+605209	Мелайер	IR	Malayer
+641992	Муцу	JP	Mutsu
+913495	Маршалтаун	US	Marshalltown
+54179	Метьюэн	US	Methuen
+68230	Мейрин	CH	Meyrin
+926988	Монровия	US	Monrovia
+523469	Марианске-Лазне	CZ	Mariánské Lázně
+618045	Маргит	GB	Margate
+762743	Марана	US	Marana
+1982137	Медеа	DZ	Médéa
+774952	Мацубара	JP	Matsubara
+1011497	Метула		Metula
+983741	Мейпл-Гров	US	Maple Grove
+159112	Михайловск	RU	Mikhaylovsk	Ставропольский край
+844914	Мерседес	UY	Mercedes
+685857	Меджидия	RO	Medgidia
+947115	Монро	US	Monroe	Луизиана
+1360304	Моунъюа	MM	Monywa
+604990	Мервдешт	IR	Marvdasht
+1191011	Ман	CI	Man
+820760	Михара	JP	Mihara
+1246119	Мейтар		Meitar
+6954	Мелле	DE	Melle
+962499	Морристаун	US	Morristown	Нью-Джерси
+238803	Мейденхед	GB	Maidenhead
+502486	Мобара	JP	Mobara
+646684	Мтвара	TZ	Mtwara
+847315	Мусома	TZ	Musoma
+2768192	Махбубнагар	IN	Mahabubnagar
+990691	Мишавока	US	Mishawaka
+2152404	Менемен	TR	Menemen
+1922283	Мехсана	IN	Mehsana
+991006	Минатитлан	MX	Minatitlán	Веракрус
+2917278	Маале-Ирон		Ma'ale Iron
+636209	Муфулира	ZM	Mufulira
+489806	Мельк	AT	Melk
+1065526	Мозес-Лейк	US	Moses Lake
+393498	Маллави	EG	Mallawi
+1017723	Маданапалле	IN	Madanapalle
+852693	Мак-Минвилл	US	McMinnville
+1015727	Мбале	UG	Mbale City
+543780	Ментор	US	Mentor
+990007	Монклова	MX	Monclova
+1020490	Мирпур-Хас	PK	Mirpur Khas
+1637446	Муриаэ	BR	Muriaé
+82881	Метцинген	DE	Metzingen
+610813	Марганец	UA	Marhanets
+158405	Мегион	RU	Megion
+853691	Монтклэр	US	Montclair	Калифорния
+7062	Монхайм-на-Рейне	DE	Monheim am Rhein
+524233	Маскоги	US	Muskogee
+390806	Мусасимураяма	JP	Musashimurayama
+482822	Марри	US	Murray	Юта
+1018163	Мьей	MM	Myeik
+511876	Манассас	US	Manassas
+983829	Мурпарк	US	Moorpark
+45872	Мирноград		Myrnohrad
+1832744	Муар	MY	Muar
+985298	Мидуэст-Сити	US	Midwest City
+866311	Маунт-Вернон	US	Mount Vernon	штат Вашингтон
+1006277	Мандья	IN	Mandya
+2001643	Масис	AM	Masis
+659905	Миколув	PL	Mikołów
+498060	Моока	JP	Mooka
+28419	Мандан	US	Mandan
+1019431	Мбур	SN	M'Bour
+541405	Местре	IT	Mestre
+923384	Миннетонка	US	Minnetonka
+737547	Мотеруэлл	GB	Motherwell
+1011108	Милбрей	US	Millbrae
+992289	Массиллон	US	Massillon
+1166791	Матрах	OM	Muttrah
+974040	Мансфилд	US	Mansfield	Техас
+502615	Мюльдорф-на-Инне	DE	Mühldorf am Inn
+277480	Маэ	IN	Mahé
+159149	Можга	RU	Mozhga
+59169	Му-и-Рана	NO	Mo i Rana
+1005953	Мидленд	US	Midland	Мичиган
+240504	Мако	HU	Makó
+39520	Моста	MT	Mosta
+158005	Малоярославец	RU	Maloyaroslavets
+162698	Мценск	RU	Mtsensk
+721024	Меренд	IR	Marand
+774998	Мейвуд	US	Maywood	Калифорния
+390588	Меткович	HR	Metković
+770336	Марнеули	GE	Marneuli
+115403	Мансанильо	CU	Manzanillo
+648071	Миньск-Мазовецки	PL	Mińsk Mazowiecki
+632991	Монтабаур	DE	Montabaur
+49771	Мариинск	RU	Mariinsk
+994436	Монтроз	US	Montrose
+14897	Майнталь	DE	Maintal
+2538472	Малард	IR	Malard
+31872	Мосбург-ан-дер-Изар	DE	Moosburg an der Isar
+1794732	Мараканау	BR	Maracanaú
+496401	Мисава	JP	Misawa
+868205	Минас	UY	Minas
+846413	Милл-Валли	US	Mill Valley
+105465	Мирный	RU	Mirny	Архангельская область
+1856	Малайбалай	PH	Malaybalay
+5645	Марсберг	DE	Marsberg
+259030	Мога	IN	Moga
+71170	Митвайда	DE	Mittweida
+631517	Мериван	IR	Marivan
+983868	Млава	PL	Mława
+158830	Мензелинск	RU	Menzelinsk
+79877	Марикопа	US	Maricopa	Аризона
+955933	Марион	US	Marion	Айова
+110989	Маасейк	BE	Maaseik
+705829	Милдьюра	AU	Mildura
+950966	Мэрисвилл	US	Marysville	Калифорния
+526822	Марзук	LY	Murzuk
+2055274	Мамак	TR	Mamak district
+846178	Мак-Ком	US	McComb
+508231	Марктредвиц	DE	Marktredwitz
+955896	Маскатин	US	Muscatine
+980055	Миссури-Сити	US	Missouri City
+516611	Майен	DE	Mayen
+1807947	Махештала	IN	Maheshtala
+386110	Минамата	JP	Minamata
+691052	Минаб	IR	Minab
+20083	Меране	DE	Meerane
+502981	Мияко	JP	Miyako	Ивате
+956172	Можи-Гуасу	BR	Mogi Guaçu
+753909	Манчестер	US	Manchester	Коннектикут
+495387	Масан	KR	Masan
+68283	Муртен	CH	Murten
+1519589	Маунтин-Хом	US	Mountain Home	Айдахо
+55737	Мабалакат	PH	Mabalacat
+824000	Минами-Альпс	JP	Minami-Alps
+985636	Марион	US	Marion	Огайо
+492868	Мюрццушлаг	AT	Mürzzuschlag
+10782	Марклеберг	DE	Markkleeberg
+54143	Мелроз	US	Melrose
+841979	Мансфидд	GB	Mansfield
+692745	Момбецу	JP	Monbetsu
+518579	Миндельхайм	DE	Mindelheim
+847037	Марика	BR	Maricá
+678437	Монтклэр	US	Montclair	Нью-Джерси
+12464	Меккенхайм	DE	Meckenheim
+868637	Маклсфилд	GB	Macclesfield
+64051	Монте	CH	Monthey
+644799	Монгу	ZM	Mongu
+1010216	Маунт-Плезант	US	Mount Pleasant	Южная Каролина
+269908	Марш-ан-Фамен	BE	Marche-en-Famenne
+606900	Мейтленд	AU	Maitland
+682544	Микулов	CZ	Mikulov
+505468	Мюльхайм	DE	Müllheim im Markgräflerland
+1885071	Милледжвилл	US	Milledgeville
+2337446	Маланвиль	BJ	Malanville
+573239	Маркдорф	DE	Markdorf
+127553	Миттенвальд	DE	Mittenwald
+2915771	Машхад		Mashhad
+756141	Мидлтаун	US	Middletown	Делавэр
+642094	Минамисома	JP	Minamisōma-shi
+498036	Мёльн	DE	Mölln
+49661	Маурен	LI	Mauren
+301627	Музаффаргарх	PK	Muzaffargarh
+498212	Мерсбург	DE	Meersburg
+857225	Морияма	JP	Moriyama
+660428	Мистельбах	AT	Mistelbach
+819603	Мунаката	JP	Munakata
+1015100	Моанда	GA	Moanda
+605033	Миандоаб	IR	Miandoab
+285672	Мойобамба	PE	Moyobamba
+752762	Мертир-Тидвил	GB	Merthyr Tydfil
+989468	Маргейт	US	Margate
+990856	Мэйплвуд	US	Maplewood
+668395	Массури	IN	Mussoorie
+691016	Муцамуду	KM	Mutsamudu
+651742	Минамиасигара	JP	Minamiashigara
+148997	Малин	UA	Malyn
+11447	Моджокерто	ID	Mojokerto
+986779	Мейсон	US	Mason
+606335	Маунт-Айза	AU	Mount Isa
+991010	Мерритт-Айленд	US	Merritt Island
+69041	Мендризио	CH	Mendrisio
+642810	Месолонгион	GR	Missolonghi
+850640	Муко	JP	Mukō-shi
+158872	Миллерово	RU	Millerovo
+1017594	Мерло	AR	Merlo
+42678	Макени	SL	Makeni
+739428	Милтон	US	Milton	Массачусетс
+339258	Моха	YE	Mocha
+1055861	Монро	US	Monroe	штат Вашингтон
+27437	Мёльндаль	SE	Mölndal
+212150	Марафон	GR	Marathon
+79814	Маунтин-Брук	US	Mountain Brook
+158816	Менделеевск	RU	Mendeleyevsk
+837464	Малацки	SK	Malacky
+840591	Миёси	JP	Miyoshi	Хиросима
+269157	Мисбах	DE	Miesbach
+304801	Мидлтаун	US	Middletown	Нью-Йорк
+502955	Марктобердорф	DE	Marktoberdorf
+998748	Маунт-Плезант	US	Mount Pleasant	Мичиган
+823886	Миура	JP	Miura
+31616	Маан	JO	Ma'an
+556095	Манфалут	EG	Manfalut
+1994656	Мак-Алестер	US	McAlester
+516517	Михельштадт	DE	Michelstadt
+849874	Мура	SE	Mora
+164458	Мехерних	DE	Mechernich
+55308	Маллингар	IE	Mullingar
+990706	Монтеро	BO	Montero
+213224	Менен	BE	Menen
+158357	Маркс	RU	Marks
+1019496	Мус-Джо	CA	Moose Jaw
+974323	Муранга	KE	Murang'a
+286068	Марион	US	Marion	Индиана
+130134	Моаб	US	Moab
+31238	Мики	JP	Miki	Хиого
+594122	Морага	US	Moraga
+575399	Марион	US	Marion	Иллинойс
+1088806	Милвилл	US	Millville
+254356	Мурнау-ам-Штаффельзе	DE	Murnau am Staffelsee
+697557	Майдлинг	AT	Meidling
+971498	Мэйхэкоу	CN	Meihekou
+753731	Масуда	JP	Masuda
+719537	Мустафакемальпаша	TR	Mustafakemalpaşa district
+80670	Мюлаккер	DE	Mühlacker
+984780	Мескита	BR	Mesquita
+158101	Мамоново	RU	Mamonovo
+158864	Микунь	RU	Mikun
+750989	Муйнак	UZ	Moynaq
+954095	Мерсер-Айленд	US	Mercer Island
+840608	Мория	JP	Moriya
+990973	Мэрисвилл	US	Marysville	Огайо
+525575	Мёссинген	DE	Mössingen
+576556	Мидори	JP	Midori	Гумма
+79562	Магнолия	US	Magnolia	Арканзас
+1814480	Мормугао	IN	Mormugao
+503661	Майнбург	DE	Mainburg
+956659	Масака	UG	Masaka
+536759	Манитовок	US	Manitowoc
+502681	Мильтенберг	DE	Miltenberg
+968392	Милуоки	US	Milwaukie	Орегон
+1019160	Монро	US	Monroe	Северная Каролина
+159501	Муравленко	RU	Muravlenko
+639902	Мюльхайм-на-Майне	DE	Mühlheim am Main
+1136307	Мецамор	AM	Metsamor
+605491	Морро-Бей	US	Morro Bay
+314686	Мати	PH	Mati
+932008	Марссен	NL	Maarssen
+995533	Монро	US	Monroe	Мичиган
+850524	Минамиуонума	JP	Minamiuonuma
+984364	Марри	US	Murray	Кентукки
+159081	Михайловка	RU	Mikhaylovka	Волгоградская область
+990883	Мэдисон	US	Madison	Индиана
+250832	Маттерсбург	AT	Mattersburg
+191651	Масбате	PH	Masbate City
+979251	Мадисон	US	Madison	Миссисипи
+873578	Митоё	JP	Mitoyo
+1094500	Мэривилл	US	Maryville	Теннесси
+158411	Медвежьегорск	RU	Medvezhyegorsk
+16007	Мёрфельден-Вальдорф	DE	Mörfelden-Walldorf
+8158	Метро	ID	Metro
+960167	Майлс-Сити	US	Miles City
+963138	Мак-Лейн	US	McLean
+527887	Медайна	US	Medina	Огайо
+1010194	Мартинсберг	US	Martinsburg
+693093	Мачакос	KE	Machakos
+482518	Мидвейл	US	Midvale
+158010	Мамадыш	RU	Mamadış
+731079	Мышкув	PL	Myszków
+525118	Машише	MZ	Maxixe
+856171	Муданья	TR	Mudanya
+1507087	Маунтлейк-Террас	US	Mountlake Terrace
+2350102	Майами	US	Miami	Оклахома
+995793	Маунт-Проспект	US	Mount Prospect
+284503	Мураками	JP	Murakami
+732851	Миовени	RO	Mioveni
+10830	Монтекастрилли	IT	Montecastrilli
+2075251	Мак-Доно	US	McDonough
+596044	Модра	SK	Modra
+52437	Мурано	IT	Murano
+720318	Маку	IR	Maku
+1795232	Марангуапи	BR	Maranguape
+80560	Маульбронн	DE	Maulbronn
+969880	Мвене-Диту	CD	Mwene-Ditu
+609487	Мессад	DZ	Messaâd
+2655013	Масаада		Mas'ade
+824020	Майбара	JP	Maibara
+2187	Мейкауайан	PH	Meycauayan
+42096	Мирян	KR	Miryang
+967746	Морон	AR	Morón
+160986	Мюнхберг	DE	Münchberg
+1986475	Маршалл	US	Marshall	Миннесота
+850527	Макинохара	JP	Makinohara
+995615	Моссел Бей	ZA	Mossel Bay
+506528	Марктайденфельд	DE	Marktheidenfeld
+1988986	Митчелл	US	Mitchell
+327348	Маунт-Гамбир	AU	Mount Gambier
+873521	Минамибосо	JP	Minamiboso
+1507307	Макилтио	US	Mukilteo
+745085	Мронгово	PL	Mrągowo
+1159185	Мангаунг	ZA	Mangaung Metropolitan Municipality
+2890424	Мазраа		Mazra'a
+79376	Маунтин-Хом	US	Mountain Home	Арканзас
+965679	Молдин	US	Mauldin
+782103	Мидзухо	JP	Mizuho	Гифу
+575389	Маком	US	Macomb	Иллинойс
+259283	Межев	FR	Megève
+577971	Маунт-Вернон	US	Mount Vernon	Иллинойс
+649650	Мицукэ	JP	Mitsuke
+5573	Майнерцхаген	DE	Meinerzhagen
+998575	Маунт-Вернон	US	Mount Vernon	Огайо
+1023781	Миёси	JP	Miyoshi	Айти
+948117	Мариестад	SE	Mariestad
+1252806	Манди-Бахауддин	PK	Mandi Bahauddin
+2189250	Мак-Ферсон	US	McPherson
+615821	Мьявади	MM	Myawaddy
+1077102	Мартинсвилл	US	Martinsville	Индиана
+989909	Мадисонвилл	US	Madisonville	Кентукки
+869004	Минамиавадзи	JP	Minami-Awaji
+2978509	Муридке	PK	Muridke
+2708817	Мево-Хорон		Mevo Horon
+125934	Маунт-Плезант	US	Mount Pleasant	Техас
+1805166	Маритуба	BR	Marituba
+57951	Мариенберг	DE	Marienberg
+1000346	Мокегуа	PE	Moquegua
+2027955	Морсвилл	US	Mooresville
+985482	Мариетта	US	Marietta	Огайо
+861230	Манива	JP	Maniwa
+1019408	Мерефа	UA	Merefa
+755600	Милфорд	US	Milford	Делавэр
+130242	Миту	CO	Mitú
+1010225	Мидвилл	US	Meadville
+857305	Минокамо	JP	Minokamo
+162761	Мышкин	RU	Myshkin
+1150751	Монро	US	Monroe	Джорджия
+1024669	Моанда	CD	Moanda
+159222	Морозовск	RU	Morozovsk
+957284	Мэривилл	US	Maryville	Миссури
+3100551	Моултри	US	Moultrie
+571922	Мюннерштадт	DE	Münnerstadt
+105503	Мыски	RU	Myski
+931560	Майрипоран	BR	Mairiporã
+82724	Месскирх	DE	Meßkirch
+993897	Майамисберг	US	Miamisburg
+13896	Маркгрёнинген	DE	Markgröningen
+615877	Мочуди	BW	Mochudi
+68261	Майлен	CH	Meilen
+552495	Мельзунген	DE	Melsungen
+157945	Малая Вишера	RU	Malaya Vishera
+654812	Мариахильф	AT	Mariahilf
+698064	Манпхо	KP	Manpo
+39783	Мель	IT	Mel
+54748	Мерста	SE	Märsta
+746670	Муила	GA	Mouila
+2330995	Морристаун	US	Morristown	Теннесси
+1615800	Марки	PL	Marki
+158731	Межгорье	RU	Mezhgorye
+279642	Мёко	JP	Myōkō
+1650626	Монмут	US	Monmouth	Орегон
+2656942	Мейблтон	US	Mableton
+949739	Мак-Киспорт	US	McKeesport
+51032	Мелипилья	CL	Melipilla
+1021031	Моргантон	US	Morganton
+557809	Мюнзинген	DE	Münsingen
+606594	Мэриленд-Хайтс	US	Maryland Heights
+252731	Маргаретен	AT	Margareten
+19701	Минамикюсю	JP	Minamikyushu
+857828	Мима	JP	Mima
+988204	Мейпл-Валли	US	Maple Valley
+1007064	Мейпл-Хайтс	US	Maple Heights
+170717	Могодитшане	BW	Mogoditshane
+963309	Маршфилд	US	Marshfield	Миссури
+1003724	Меномони	US	Menomonie
+264201	Мариацелль	AT	Mariazell
+2430900	Мохаммадшахр	IR	Mohammadshahr
+158424	Медногорск	RU	Mednogorsk
+42095	Мунгён	KR	Mungyeong
+825818	Масьяф	SY	Masyaf
+79261	Марион	US	Marion	Арканзас
+10770	Маркранштедт	DE	Markranstädt
+549140	Меррилвилл	US	Merrillville
+25952	Майский	RU	Maysky	Кабардино-Балкария
+688781	Мортсел	BE	Mortsel
+178652	Мексико	US	Mexico
+1000878	Мурадие	TR	Muradiye district
+425057	Милтон	CA	Milton
+83443	Манали	IN	Manali
+506072	Мёмбрис	DE	Mömbris
+13360574	Матара	LK	Matara
+3260721	Милтон	US	Milton	Джорджия
+158114	Мантурово	RU	Manturovo
+3307925	Мианвали	PK	Mianwali
+39603	Мартуни	AM	Martuni
+506599	Мунстер	DE	Munster, Lower Saxony
+79694	Малверн	US	Malvern
+1021527	Метачен	US	Metuchen
+2670975	Меликгази	TR	Melikgazi district
+1016981	Минерал-Уэлс	US	Mineral Wells
+1019356	Мэндэфэра	ER	Mendefera
+27416	Марблхед	US	Marblehead
+391599	Мпанда	TZ	Mpanda
+1882183	Мааган-Михаэль		Ma'agan Michael
+2372404	Мейфилд-Хайтс	US	Mayfield Heights
+1496283	Морено	AR	Moreno
+478393	Мейсвилл	US	Maysville
+81768	Мурхардт	DE	Murrhardt
+39549	Мегри	AM	Meghri
+1913775	Монтиселло	US	Monticello	Миннесота
+334041	Мадрас	US	Madras
+2525875	Мустанг	US	Mustang
+755979	Меллиха	MT	Mellieħa
+749885	Мине	JP	Mine
+576304	Моррис	US	Morris	Иллинойс
+714636	Миякодзима	JP	Miyakojima
+2238005	Молодогвардейск	UA	Otamanivka
+1012364	Мейфилд	US	Mayfield
+574811	Миттенвальде	DE	Mittenwalde
+990431	Миявака	JP	Miyawaka
+954882	Маршалл	US	Marshall	Миссури
+961380	Моберли	US	Moberly
+720392	Миане	IR	Mianeh
+853821	Мидзунами	JP	Mizunami
+325436	Мархтренк	AT	Marchtrenk
+377975	Мэриборо	AU	Maryborough	Квинсленд
+934149	Меру	KE	Meru
+995006	Майами-Лейкс	US	Miami Lakes
+3857885	Милфорд	US	Milford	Массачусетс
+69765	Мури-Берн	CH	Muri bei Bern
+1431633	Маунт-Клеменс	US	Mount Clemens
+2776900	Мицпе-Йерихо		Mitzpe Yeriho
+1958703	Маундс-Вью	US	Mounds View
+664115	Мейбод	IR	Meybod
+1683958	Мадаба	JO	Madaba
+2028173	Матьюс	US	Matthews
+10919	Медебах	DE	Medebach
+613167	Маунт-Плезант	US	Mount Pleasant	Айова
+1020714	Мелроз-Парк	US	Melrose Park
+598553	Мадисон	US	Madison	Коннектикут
+1938721	Мишмар-ха-Эмек		Mishmar HaEmek
+2349502	Минеола	US	Mineola
+69030	Мюнхенштайн	CH	Münchenstein
+16740	Мейпл-Ридж	CA	Maple Ridge
+586048	Мадона	LV	Madona
+270112	Московский район	RU	Moskovsky District, Saint Petersburg	Санкт-Петербург
+502269	Манассас-Парк	US	Manassas Park
+252494	Майтинген	DE	Meitingen
+986302	Монтевидео	US	Montevideo
+1829357	Милкрик	US	Millcreek
+997069	Манса	ZM	Mansa
+844047	Мотосу	JP	Motosu
+990371	Миёси	JP	Miyoshi	Токусима
+837460	Миява	SK	Myjava
+720048	Мешгиншехр	IR	Meshginshahr
+2916182	Мигдаль		Migdal
+538915	Мьёльбю	SE	Mjölby
+2776759	Мидрешет Бен-Гурион		Midreshet Ben-Gurion
+846351	Миядзу	JP	Miyazu
+1019991	Марондера	ZW	Marondera
+167858	Младеновац	RS	Mladenovac City Municipality
+1017673	Мадинат-Иса	BH	Isa Town
+504447	Мёкмюль	DE	Möckmühl
+4293913	Маймансингх-Садар	BD	Mymensingh Sadar Upazila
+990910	Маунт-Дора	US	Mount Dora
+552464	Маркт-Швабен	DE	Markt Schwaben
+195931	Манди	IN	Mandi
+1786045	Мао	TD	Mao
+431889	Мурото	JP	Muroto
+773238	Милагро	EC	Milagro
+10862	Монтелеоне-д'Орвьето	IT	Monteleone d'Orvieto
+502240	Мартинсвилл	US	Martinsville	Виргиния
+159071	Михайлов	RU	Mikhaylov
+867106	Мотомия	JP	Motomiya
+990376	Минамисимабара	JP	Minamishimabara
+955441	Манчестер	US	Manchester	Миссури
+310895	Меядин	SY	Mayadin
+1013700	Маринетт	US	Marinette
+1517595	Миддлтон	US	Middleton	Айдахо
+1013379	Мафетенг	LS	Mafeteng
+850465	Мацуура	JP	Matsuura
+980109	Монаханс	US	Monahans
+1641083	Марри-Бридж	AU	Murray Bridge
+79567	Мина	US	Mena
+141921	Мирабель	CA	Mirabel
+552523	Мелльрихштадт	DE	Mellrichstadt
+577638	Монмут	US	Monmouth	Иллинойс
+494606	Мунчхон	KP	Munchon
+158775	Мезень	RU	Mezen'
+961951	Мак-Кук	US	McCook
+740804	Маалула	SY	Maaloula
+94637	Мут	TR	Mut
+15754	Минамисацума	JP	Minamisatsuma
+10842	Монтеккьо	IT	Montecchio
+962936	Милтон	US	Milton	Флорида
+1020419	Мадисон	US	Madison	Южная Дакота
+522651	Марктбрайт	DE	Marktbreit
+518356	Мойзельвиц	DE	Meuselwitz
+1367930	Мезитли	TR	Mezitli
+79548	Момелл	US	Maumelle
+2106597	Медоу-Вудс	US	Meadow Woods
+79419	Монтиселло	US	Monticello	Арканзас
+498545	Мельдорф	DE	Meldorf
+1890257	Мангоче	MW	Mangochi
+2030900	Минт-Хилл	US	Mint Hill
+575379	Мерфисборо	US	Murphysboro
+1657590	Манчестер	US	Manchester	Айова
+304036	Метрополис	US	Metropolis
+79496	Монровилл	US	Monroeville
+605054	Мурау	AT	Murau
+578373	Монтиселло	US	Monticello	Иллинойс
+911020	Моньки	PL	Mońki
+337123	Мит-Гамр	EG	Mit Ghamr
+158788	Меленки	RU	Melenki
+990465	Мияма	JP	Miyama
+861279	Мимасака	JP	Mimasaka
+66191	Муттенц	CH	Muttenz
+502926	Мансфельд	DE	Mansfeld
+985279	Моркам	GB	Morecambe
+252036	Манхинг	DE	Manching
+933638	Мезёкёвешд	HU	Mezőkövesd
+69783	Мюнзинген	CH	Münsingen
+10852	Монтефранко	IT	Montefranco
+639241	Мендзыжеч	PL	Międzyrzecz
+1772621	Мансиу-Лима	BR	Mâncio Lima
+515661	Месштеттен	DE	Meßstetten
+515163	Мундеркинген	DE	Munderkingen
+15528101	Мирьялагуда	IN	Miryalaguda
+753289	Мала-Страна	CZ	Malá Strana
+513161	Маркт-Индерсдорф	DE	Markt Indersdorf
+534442	Меммельсдорф	DE	Memmelsdorf
+548493	Макурадзаки	JP	Makurazaki
+250866	Максхютте-Хайдхоф	DE	Maxhütte-Haidhof
+937499	Малкара	TR	Malkara
+701651	Мяоли	TW	Miaoli City
+2752205	Минден	US	Minden
+1025387	Маасин	PH	Maasin
+1026818	Мишмар-ха-Негев		Mishmar HaNegev
+1004755	Моми	US	Maumee
+853835	Мино	JP	Mino
+1992845	Мендота-Хайтс	US	Mendota Heights
+1208413	Макминвил	US	McMinnville
+1978797	Мурино	RU	Murino
+613306	Мехеллат	IR	Mahallat
+2573916	Манса	IN	Mansa
+858008	Мураяма	JP	Murayama
+593435	Мбаики	CF	Mbaïki
+79222	Моррилтон	US	Morrilton
+520064	Моринген	DE	Moringen
+988140	Марина-дель-Рей	US	Marina del Rey
+482504	Мейплтон	US	Mapleton
+158393	Мглин	RU	Mglin
+1503514	Муратпаша	TR	Muratpaşa
+956893	Малаппурам	IN	Malappuram
+1570626	Менаша	US	Menasha
+987133	Монтесано	US	Montesano
+202498	Мюнхеберг	DE	Müncheberg
+2206740	Миддлсборо	US	Middlesboro
+935810	Майданшахр	AF	Maidan Shar
+1019382	Мекуон	US	Mequon
+2028159	Моррисвилл	US	Morrisville
+10858	Монтегаббьоне	IT	Montegabbione
+578686	Медзилаборце	SK	Medzilaborce
+158336	Мариинский Посад	RU	Mariinsky Posad
+253371	Миттертайх	DE	Mitterteich
+1002583	Макоку	GA	Makokou
+842976	Матесалька	HU	Mátészalka
+50872	Мёккерн	DE	Möckern
+2579925	Мирпур	PK	Mirpur
+973519	Манстер	US	Munster
+304916	Майнлёйс	DE	Mainleus
+1772613	Марешал-Тауматургу	BR	Marechal Thaumaturgo
+830638	Морфу	CY	Morphou
+1012255	Манчестер	US	Manchester	Теннесси
+736785	Морпет	GB	Morpeth
+1787576	Меномони-Фолс	US	Menomonee Falls
+201173	Марьина Горка	BY	Marjina Horka
+1018313	Мартинс-Ферри	US	Martins Ferry
+2729559	Манисти	US	Manistee
+4280268	Манда	BD	Manda Upazila
+168965	Моа	CU	Moa
+55597	Муньос	PH	Muñoz
+2635319	Меномини	US	Menominee
+1924160	Моррис	US	Morris	Миннесота
+744167	Мстиславль	BY	Mscislaŭ
+159261	Московский	RU	Moskovsky	Москва
+534571	Марсаскала	MT	Marsaskala
+500080	Мойковац	ME	Mojkovac	Мойковац
+157961	Малмыж	RU	Malmyzh
+842318	Микаса	JP	Mikasa
+2662991	Мансехра	PK	Mansehra
+684290	Мон-Сен-Мартен	FR	Mont-Saint-Martin
+1798671	Метепек	MX	Metepec
+2507175	Мандевилль	US	Mandeville
+595542	Манджера	AU	Mandurah
+9948	Мёйден	NL	Muiden
+158437	Медынь	RU	Medyn
+1337703	Матлок	GB	Matlock
+1011062	Молдон	GB	Maldon
+1117116	Метрополия Бордо	FR	Bordeaux Métropole
+325924	Маале-Михмас		Ma'ale Mikhmas
+829051	Молдова-Ноуэ	RO	Moldova Nouă
+931859	Мебин	US	Mebane
+33204	Монгкай	VN	Móng Cái
+130158	Манти	US	Manti
+157938	Макушино	RU	Makushino
+2030238	Маунт-Холли	US	Mount Holly	Северная Каролина
+539528	Марлборо	GB	Marlborough
+631590	Маунт-Эри	US	Mount Airy	Северная Каролина
+1006179	Монро	US	Monroe	Висконсин
+991055	Милфорд-Хэйвен	GB	Milford Haven
+570085	Мендиг	DE	Mendig
+512116	Масаллы	AZ	Masally
+12047	Мюгельн	DE	Mügeln
+3182166	Маунт-Стерлинг	US	Mount Sterling
+2003096	Милилани	US	Mililani
+668214	Майрхофен	AT	Mayrhofen
+701428	Магун	TW	Magong City
+257244	Миттерзилль	AT	Mittersill
+2017682	Монклоа-Аравака	ES	Moncloa-Aravaca
+506289	Марктлёйтен	DE	Marktleuthen
+41043	Мальджессо	IT	Malgesso
+1020314	Маяри	CU	Mayarí
+975797	Мидзухо	JP	Mizuho	Токио
+585187	Мсида	MT	Msida
+82279	Менген	DE	Mengen
+654729	Макуокета	US	Maquoketa
+1904491	Морхед	US	Morehead	Кентукки
+979362	Мерседес	US	Mercedes
+579017	Маркем	US	Markham
+2410306	Марнеульский муниципалитет	GE	Marneuli Municipality
+575526	Маунт-Кармел	US	Mount Carmel
+1021427	Морган-Сити	US	Morgan City
+95122	Мильярино	IT	Migliarino
+823721	Мегалополис	GR	Megalopoli
+2414159	Маршфилд	US	Marshfield	Массачусетс
+159097	Михайловск	RU	Mikhaylovsk	Свердловская область
+2006076	Муйинга	BI	Muyinga
+159134	Могоча	RU	Mogocha
+2195634	Маршалл	US	Marshall	Мичиган
+558577	Мюльхайм-Керлих	DE	Mülheim-Kärlich
+1569608	Меррилл	US	Merrill
+951268	Минуф	EG	Menouf
+149596	Мена	UA	Mena
+570892	Мюнценберг	DE	Münzenberg
+1016922	Мянття-Вилппула	FI	Mänttä-Vilppula
+2780056	Мартин	US	Martin
+37718	Масселборо	GB	Musselburgh
+2003833	Марешал-Кандиду-Рондон	BR	Marechal Cândido Rondon
+2237531	Махасамунд	IN	Mahasamund
+1020108	Мостиска	UA	Mostyska
+2272678	Монтиселло	US	Monticello	Индиана
+982441	Марлин	US	Marlin
+575288	Маренго	US	Marengo	Иллинойс
+397720	Мали-Лошинь	HR	Mali Lošinj
+170301	Мюльберг	DE	Mühlberg/Elbe
+1000971	Мрконич-Град	BA	Mrkonjić Grad
+1924806	Марианна	US	Marianna	Флорида
+588919	Молалла	US	Molalla
+1772688	Мануэл-Урбану	BR	Manoel Urbano
+985363	Маккленни	US	Macclenny
+107488	Мамбурао	PH	Mamburao
+422283	Милянувек	PL	Milanówek
+975754	Мадисонвилл	US	Madisonville	Техас
+2562082	Матарийя	EG	Matarieh
+749320	Монор	HU	Monor
+1020110	Мумиас	KE	Mumias
+2751231	Мишен	US	Mission	Канзас
+159041	Миньяр	RU	Minyar
+3345733	Махадевпур	BD	Mohadevpur Upazila
+2462776	Мпанда	BI	Commune of Mpanda
+985638	Мармара Эреглиси	TR	Marmaraereğlisi
+623323	Малверн	GB	Malvern
+949915	Мандера	KE	Mandera
+1924308	Матомидай	US	Mahtomedi
+1004646	Мазыдагы	TR	Mazıdağı
+876166	Мариенталь	NA	Mariental
+658855	Маутхаузен	AT	Mauthausen
+356518	Мамбахао	PH	Mambajao
+2228269	Медайна	US	Medina	Миннесота
+1937317	Мадейра	US	Madeira
+157990	Малоархангельск	RU	Maloarkhangelsk
+1017362	Маунт-Хаген	PG	Mount Hagen
+275579	Меринг	DE	Mering
+2920170	Мерхавия		Merhavia
+985343	Монте-Серено	US	Monte Sereno
+157930	Макаров	RU	Makarov
+1017554	Монте-Гранде	AR	Monte Grande
+1155209	Мидори	JP	Midori-ku	Айти
+1951627	Муби	NG	Mubi
+522056	Маленте	DE	Malente
+593157	Мурфатлар	RO	Murfatlar
+747140	Маихар	IN	Maihar
+684535	Мейнард	US	Maynard
+254974	Маркт-Эрльбах	DE	Markt Erlbach
+3117688	Майпу	AR	Maipú
+640453	Мыслибуж	PL	Myślibórz
+1026402	Меулабох	ID	Meulaboh
+2218105	Миллингтон	US	Millington
+157936	Макарьев	RU	Makaryev
+3347128	Муктагачха	BD	Muktagachha Upazila	Маймансингх
+998655	Морейн	US	Moraine
+1613499	Маралик	AM	Maralik
+670009	Мариа-Энцерсдорф	AT	Maria Enzersdorf
+2890190	Мефальсим		Mefalsim
+2917281	Менахемия		Menahemia
+2625558	Митино	RU	Mitino District
+94970	Монтевельо	IT	Monteveglio
+846440	Молдава-над-Бодвоу	SK	Moldava nad Bodvou
+766465	Миловице	CZ	Milovice
+1958176	Марьино	RU	Maryino District
+1008912	Монтесито	US	Montecito
+1154649	Минами	JP	Minami-ku	Киото
+20291	Мальхов	DE	Malchow
+1153982	Минами	JP	Minami-ku	Канагава
+1023619	Магданлы	TM	Magdanly
+1018321	Маунт-Плезант	US	Mount Pleasant	Нью-Йорк
+1516548	Малад-Сити	US	Malad City
+1781692	Мамаронек	US	Mamaroneck
+158848	Мещовск	RU	Meshchovsk
+982501	Мьюлшу	US	Muleshoe
+1132419	Минами-ку	JP	Minami-ku	Фукуока
+20320	Миров	DE	Mirow
+2357116	Майами-Шорс	US	Miami Shores
+1666876	Мзимба	MW	Mzimba
+991268	Мамураси	AL	Mamurras
+2235493	Мироновка	UA	Myronivka
+95124	Мильяро	IT	Migliaro
+959528	Морон	CU	Morón
+505803	Меттен	DE	Metten
+16915	Мачали	CL	Machalí
+781921	Марсашлокк	MT	Marsaxlokk
+46875	Маркнойкирхен	DE	Markneukirchen
+963370	Молта	US	Malta
+79582	Марианна	US	Marianna	Арканзас
+2614185	Мазор		Mazor
+2238330	Монкс-Корнер	US	Moncks Corner
+95114	Масса-Фискалья	IT	Massa Fiscaglia
+1000078	Моравска-Тршебова	CZ	Moravská Třebová
+255385	Мястко	PL	Miastko
+130063	Монтиселло	US	Monticello	Юта
+505054	Марктродах	DE	Marktrodach
+954079	Массапекуа	US	Massapequa
+69126	Мёлин	CH	Möhlin
+325550	Мысленице	PL	Myślenice
+162640	Мураши	RU	Murashi
+2412514	Маунт-Киско	US	Mount Kisco
+261440	Маллерсдорф-Пфаффенберг	DE	Mallersdorf-Pfaffenberg
+129992	Морган	US	Morgan
+2130062	Мартинес	US	Martinez	Джорджия
+50957	Мальхин	DE	Malchin
+241655	Мариенмюнстер	DE	Marienmünster
+2920036	Михморет		Mikhmoret
+520103	Майзенхайм	DE	Meisenheim
+2233852	Милфорд	US	Milford	Огайо
+4274372	Мадхупур	BD	Madhupur Upazila
+1004510	Мпика	ZM	Mpika
+3347222	Мадарипур-Садар	BD	Madaripur Sadar Upazila
+2074305	Маунт-Вернон	US	Mount Vernon	Индиана
+1375703	Меканиксвилл	US	Mechanicsville
+116170766	Мадрид-сити	ES	Madrid city
+967361	Мейкон	US	Macon	Миссури
+2415358	Моспино		Mospyne
+1027041	Мерседес	AR	Mercedes	провинция Буэнос-Айрес
+3349629	Махешкхали	BD	Maheshkhali Upazila
+987106	Маунт-Шаста	US	Mount Shasta
+1191195	Молд	GB	Mold
+580412	Мэдисон	US	Madison	Джорджия
+477955	Мщонув	PL	Mszczonów
+1962172	Матаморос	MX	Matamoros	Коауила
+1155280	Мейто	JP	Meitō-ku
+973781	Мелисса	US	Melissa
+1032064	Масента	GN	Macenta
+64627	Меннедорф	CH	Männedorf
+1207982	Минато-ку	JP	Minato-ku	Айти
+2266624	Мэрримек	US	Merrimack
+938562	Мачка	TR	Maçka
+4307576	Муншигандж-Садар	BD	Munshiganj Sadar Upazila
+2745116	Маскигон-Хайтс	US	Muskegon Heights
+754601	Маунт-Рейнир	US	Mount Rainier
+1569760	Маршфилд	US	Marshfield	Висконсин
+570153	Малмсбери	GB	Malmesbury
+504861	Майнбернхайм	DE	Mainbernheim
+325627	Могильно	PL	Mogilno
+159240	Мосальск	RU	Mosalsk
+937718	Мансфилд	US	Mansfield	Коннектикут
+576804	Мэрэшешти	RO	Mărășești
+139725	Моронг	PL	Morąg
+753693	Милсборо	US	Millsboro
+530212	Мюхельн	DE	Mücheln
+1203373	Мидори	JP	Midori-ku	Канагава
+680963	Мор	HU	Mór
+717933	Милич	PL	Milicz
+737830	Мизил	RO	Mizil
+503515	Марктлёйгаст	DE	Marktleugast
+982507	Марфа	US	Marfa
+983871	Макув-Мазовецкий	PL	Maków Mazowiecki
+3347758	Мирзапур	BD	Mirzapur Upazila
+1155291	Морийама	JP	Moriyama-ku
+490581	Миякодзима-ку	JP	Miyakojima Ward
+79240	Моултон	US	Moulton
+142004	Мейгог	CA	Magog
+542799	Марне	DE	Marne
+79498	Маунтин-Вью	US	Mountain View	Арканзас
+1904351	Маренго	US	Marengo	Айова
+661502	Маттигхофен	AT	Mattighofen
+999498	Манга	BF	Manga
+979971	Мемфис	US	Memphis	Техас
+1354910	Мибу	JP	Mibu
+754852	Мидл-Ривер	US	Middle River
+1017743	Мукдахан	TH	Mukdahan
+2778355	Месиллат-Цийон		Mesilat Zion
+2920567	Моца-Илит		Motza Illit
+339986	Майиладутхураи	IN	Mayiladuthurai
+1154570	Минума	JP	Minuma-ku
+79706	Марион	US	Marion	Алабама
+2369466	Мусоро	TD	Moussoro
+179290	Мартвили	GE	Martvili
+1859663	Мазабука	ZM	Mazabuka
+2877380	Мирамар	MX	Miramar
+142082	Мон-Трамблан	CA	Mont-Tremblant
+509522	Меркендорф	DE	Merkendorf
+485211	Мидуэй	US	Midway
+1540498	Матале	LK	Matale
+3345771	Маникгандж-Садар	BD	Manikgonj Sadar Upazila
+1822985	Малатия-Себастия	AM	Malatia-Sebastia District
+3345221	Муксудпур	BD	Muksudpur Upazila
+4305039	Моханпур	BD	Mohanpur Upazila
+1187804	Медия	US	Media
+156592	Моршин	UA	Morshyn
+32525	Мейплвуд	US	Maplewood
+1186680	Монессен	US	Monessen
+2229027	Милака	US	Milaca
+2361821	Маундсвилл	US	Moundsville
+3345307	Меландаха	BD	Melandaha Upazila
+1815489	Милбанк	US	Milbank
+2087713	Морви	IN	Morbi
+1011051	Местиа	GE	Mestia
+2025450	Маунд	US	Mound
+1280127	Маннар	LK	Mannar
+985630	Мецовон	GR	Metsovo
+754801	Монтгомери-Виллидж	US	Montgomery Village
+1375384	Маунт-Вернон	US	Mount Vernon	Виргиния
+2076109	Мораталас	ES	Moratalaz
+2415851	Медфилд	US	Medfield
+753062	Монтандр	FR	Montendre
+1207957	Мидзуно	JP	Mizuho-ku
+1883198	Мадава	NE	Madaoua
+1186932	Маунт-Лебанон	US	Mt. Lebanon
+1075859	Михама-ку	JP	Mihama-ku
+1017769	Мнихово-Градиште	CZ	Mnichovo Hradiště
+3344942	Мадаргандж	BD	Madarganj Upazila
+219820	Монастырище	UA	Monastyryshche
+974965	Мьинджан	MM	Myingyan
+50968	Мосина	PL	Mosina
+3236167	Мачикес	VE	Machiques
+63442	Минами	JP	Minami-ku	Хиросима
+843009	Марцали	HU	Marcali
+3323858	Морден	GB	Morden
+185238	Миёси	JP	Miyoshi	Сайтама
+935711	Маргейт-Сити	US	Margate City
+1816684	Мариара	VE	Mariara
+1210731	Махасаракхам	TH	Maha Sarakham
+69071	Мюнхенбуксе	CH	Münchenbuchsee
+1043355	Миагино	JP	Miyagino-ku
+506228	Митвиц	DE	Mitwitz
+958685	Мосты	BY	Masty
+532167	Мальберг	DE	Mahlberg
+202393	Мана	FR	Mana
+526539	Монгомо	GQ	Mongomo
+575397	Мэдисон	US	Madison	Иллинойс
+575426	Мак-Лейнсборо	US	McLeansboro
+575631	Моменс	US	Momence
+1014554	Макас	EC	Macas
+62784	Мендез	PH	Mendez
+842021	Муствеэ	EE	Mustvee
+680497	Марксвилл	US	Marksville
+1134027	Минами	JP	Minami-ku	Хоккайдо
+267431	Марса	MT	Marsa
+148615	Мендзыздрое	PL	Międzyzdroje
+1025661	Мусина	ZA	Musina
+753395	Маунт-Эри	US	Mount Airy	Мэриленд
+81440	Мобареке	IR	Mobarakeh
+324927	Мехув	PL	Miechów
+957530	Молетай	LT	Molėtai
+1365114	Минато-ку	JP	Minato-ku	Осака
+4301880	Монохарди	BD	Monohardi Upazila
+926492	Мидори-ку	JP	Midori-ku
+735215	Мидлтаун	US	Middletown	Нью-Джерси
+748485	Морнингсайд-Хайтс	US	Morningside Heights
+1012392	Мидлбери	US	Middlebury
+842961	Мезёберень	HU	Mezőberény
+2536810	Мидлборо	US	Middleborough
+720410	Мехран	IR	Mehran
+1022503	Монастыриска	UA	Monastyryska
+1424514	Марион	US	Marion	Южная Каролина
+2266679	Мцхетский муниципалитет	GE	Mtskheta Municipality
+1898719	Миртл-Гров	US	Myrtle Grove
+2229019	Мус-Лейк	US	Moose Lake
+1018423	Мелтон-Мобрей	GB	Melton Mowbray
+2430889	Махдашт	IR	Mahdasht
+969257	Мак-Грегор	US	McGregor	Техас
+3345778	Мадхукхали	BD	Madhukhali Upazila
+1042680	Минами-ку	JP	Minami-ku	Окаяма
+1020217	Майнхед	GB	Minehead
+862511	Махмудабад	IR	Mahmudabad
+956464	Микашевичи	BY	Mikashevichy
+1006629	Молочанск	UA	Molochansk
+591872	Малая Виска	UA	Mala Vyska
+587388	Могельнице	CZ	Mohelnice
+2446258	Монро	US	Monroe	Коннектикут
+1155286	Минами	JP	Minami-ku	Айти
+1971302	Мадингу	CG	Madingou
+2097028	Мекка	US	Mecca
+1021179	Морли	GB	Morley
+26713	Мба	FJ	Ba
+1760981	Микко	US	Micco
+720942	Менджиль	IR	Manjil
+1898531	Монтвилл	US	Montville	Коннектикут
+2709339	Мбуда	CM	Mbouda
+51034	Монте-Патрия	CL	Monte Patria
+1635175	Мауа	US	Mahwah
+1346925	Масико	JP	Mashiko
+201218	Мядель	BY	Miadziel
+3091429	Макала	CD	Makala
+2501764	Мдик	MA	M'diq
+1235894	Мелкшем	GB	Melksham
+1807660	Мандевилл	JM	Mandeville
+502965	Марктстефт	DE	Marktsteft
+2271504	Мидлберг	US	Middleburg
+1913353	Мадисон	US	Madison	Миннесота
+731325	Мшана-Дольна	PL	Mszana Dolna
+2672774	Маком	US	Macomb Township	Мичиган
+155317	Миясиро	JP	Miyashiro
+656579	Малорита	BY	Malaryta
+1014108	Мбала	ZM	Mbala
+2002953	Микер	US	Meeker
+1911096	Монтезума	US	Montezuma
+1677956	Майкетия	VE	Maiquetía
+142029	Матейн	CA	Matane
+1022789	Мьюнисинг	US	Munising
+984159	Марикопа	US	Maricopa	Калифорния
+1783539	Мерседес	AR	Mercedes	Корриентес
+2425873	Макавао	US	Makawao
+2569076	Марч	GB	March
+955473	Мэдисон	US	Madison	Небраска
+139406	Мон-Сент-Илер	CA	Mont-Saint-Hilaire
+649514	Модьород	HU	Mogyoród
+503067	Марктцойльн	DE	Marktzeuln
+425586	Милбери	US	Millbury
+1911294	Маунт-Эйр	US	Mount Ayr
+1966875	Мадисонвилл	US	Madisonville	Теннесси
+2152301	Московский район	BY	Maskowski District
+1362117	Мосимбоа-да-Прая	MZ	Mocímboa da Praia
+2582611	Монгар	BT	Mongar
+2195934	Магнолия	US	Magnolia	Миссисипи
+2892204	Меррик	US	Merrick
+326952	Мурско-Средишче	HR	Mursko Središće
+2498357	Масакори	TD	Massakory
+973900	Мексия	US	Mexia
+406500	Мездра	BG	Mezdra
+540513	Милберн	US	Millburn
+967446	Мудурну	TR	Mudurnu
+2718241	Мину-Дешт	IR	Minudasht
+79459	Мельбурн	US	Melbourne
+1520560	Мечинагар	NP	Mechinagar Municipality
+1348913	Мирамиши	CA	Miramichi
+2622887	Марьина Роща	RU	Maryina Roshcha District
+2396842	Марипоса	US	Mariposa
+761439	Моравски-Крумлов	CZ	Moravský Krumlov
+775888	Минамисанрику	JP	Minamisanriku
+783570	Маркет Харборо	GB	Market Harborough
+24226	Мунго	SR	Moengo
+888964	Мехриз	IR	Mehriz
+3295955	Мадера-Эйкерс	US	Madera Acres
+1992999	Манго	US	Mango
+2028875	Марион	US	Marion	Северная Каролина
+266841	Миоры	BY	Miory
+1709128	Марсабит	KE	Marsabit
+2243637	Маэстег	GB	Maesteg
+283023	Маглод	HU	Maglód
+116883	Марктшелленберг	DE	Marktschellenberg
+2198771	Мэгуреле	RO	Măgurele
+556484	Мендзыхуд	PL	Międzychód
+1085095	Манчестер Тауншип	US	Manchester Township
+420303	Монтроз	GB	Montrose
+4305037	Мохангандж	BD	Mohanganj Upazila	Нетрокона
+2626320	Мещанский район	RU	Meshchansky District
+1816961	Махан	IR	Mahan
+3319094	Монте-Чинголо	AR	Monte Chingolo
+1018209	Мургаб	TJ	Murghob
+507144	Муллайтиву	LK	Mullaitivu
+1005268	Мпумаланга	ZA	Mpumalanga
+1014493	Монтекристи	EC	Monte Cristi
+651788	Мястечко-Слёнске	PL	Miasteczko Śląskie
+644327	Мотеги	JP	Motegi
+2236929	Маили	US	Māili
+975522	Менард	US	Menard
+533164	Миллинген-ан-де-Рейн	NL	Millingen aan de Rijn
+1958011	Моксвилл	US	Mocksville
+1020338	Мальяна	TL	Maliana
+1928372	Мира Лома	US	Mira Loma
+1625556	Мулльшё	SE	Mullsjö
+661415	Михельдорф	AT	Micheldorf in Oberösterreich
+2290700	Метаморфосис	GR	Metamorfosi
+1354799	Морояма	JP	Moroyama
+4540228	Масазыр	AZ	Masazır
+782591	Мальборо	US	Marlboro
+2536948	Медуэй	US	Medway
+1015011	Милевско	CZ	Milevsko
+4166063	Мадинат-эс-Садат	EG	Sadat City
+1346975	Минова	JP	Minowa
+946769	Морахалом	HU	Mórahalom
+1088603	Мейс-Лендинг	US	Mays Landing
+1020224	Мурри	PK	Murree
+4274256	Мадан	BD	Madan Upazila
+963829	Михэйлешти	RO	Mihăilești
+2708658	Моколо	CM	Mokolo
+1773458	Мохаммадийе	IR	Mohammadiyeh
+1350953	Масаки	JP	Masaki
+575470	Маунт-Карролл	US	Mount Carroll
+1963027	Можайский район	RU	Mozhaysky District
+1346963	Мацубуси	JP	Matsubushi
+1348269	Михару	JP	Miharu
+2267729	Митьяна	UG	Mityana
+1345518	Минаками	JP	Minakami
+1827283	Магага	EG	Maghagha
+1206076	Масики	JP	Mashiki
+1371625	Мимс	US	Mims
+2430932	Мешкиндешт	IR	Meshkin Dasht
+1027573	Мутки	TR	Mutki
+851998	Мушёэн	NO	Mosjøen
+851001	Мэчин	RO	Măcin
+502806	Марктграйц	DE	Marktgraitz
+3101080	Мелвилл	US	Melville
+855032	Мезёковачхаза	HU	Mezőkovácsháza
+1025621	Мобае	CF	Mobaye
+2588359	Макаха	US	Mākaha
+1645063	Майлан	US	Milan
+1019956	Моравске-Будеёвице	CZ	Moravské Budějovice
+1888230	Мамфе	CM	Mamfe
+264512	Миддлтон	US	Middleton	Массачусетс
+504662	Марктшоргаст	DE	Marktschorgast
+286148	Манхассет	US	Manhasset
+994894	Мидлтаун	US	Middletown	Пенсильвания
+540895	Монго	TD	Mongo
+957326	Магуэ	MM	Magway
+1982155	Мехтарлам	AF	Mihtarlam
+1351707	Мияки	JP	Miyaki
+991525	Майами	US	Miami	Аризона
+224781	Монро	US	Monroe Township	Нью-Джерси
+2977109	Моро	PK	Moro
+2511190	Мартвильский муниципалитет	GE	Martvili Municipality
+2715420	Масал	IR	Masal
+2287009	Медулла	US	Medulla
+3473861	Маунтин-Хаус	US	Mountain House
+405784	Момчилград	BG	Momchilgrad
+2977263	Мвека	CD	Mweka
+1360369	Монзе	ZM	Monze
+1584311	Малиналько	MX	Malinalco
+1944901	Монки-Бей	MW	Monkey Bay
+657748	Манчестер-бай-те-Си	US	Manchester-by-the-Sea
+1845607	Маркс	US	Marks
+72337	Моруэлл	AU	Morwell
+51036	Мульчен	CL	Mulchén
+1295841	Меликан	IR	Malekan
+550592	Муниципий I	IT	Municipio I
+933424	Миндсент	HU	Mindszent
+1950648	Маунт-Перл	CA	Mount Pearl
+973084	Меридиан	US	Meridian	Техас
+2473795	Маньяс	TR	Manyas district
+432255	Монтиселло	US	Monticello	Нью-Йорк
+1907120	Масинди	UG	Masindi
+2341879	Маралал	KE	Maralal
+1203258	Мейва	JP	Meiwa	Миэ
+1051730	Муджур	TR	Mucur
+1349377	Мисато	JP	Misato	Акита
+3497234	Мотовилихинский район	RU	Motovilikhinsky City District
+927936	Масбре	NL	Maasbree
+170724	Махалапье	BW	Mahalapye
+1349082	Мацусима	JP	Matsushima
+1818943	Мохалес-Хук	LS	Mohale's Hoek
+596662	Менгерскирхен	DE	Mengerskirchen
+545384	Мидоу-Лейкс	US	Meadow Lakes
+888688	Мехдишехр	IR	Mahdishahr
+2447764	Матиас-Ромеро	MX	Matías Romero
+539787	Маркт-Берольцхайм	DE	Markt Berolzheim
+576690	Маркет-Драйтон	GB	Market Drayton
+304803	Мезочат	HU	Mezőcsát
+3132444	Мариди	SS	Maridi
+2081132	Мемфис	US	Memphis	Флорида
+508998	Марлоу	GB	Marlow
+3345291	Митхамайн	BD	Mithamain Upazila
+3451927	Массапекуа-Парк	US	Massapequa Park
+2537220	Метапан	SV	Metapán
+987175	Марупе	LV	Mārupe
+599533	Мубарек	UZ	Muborak
+668187	Моминьи	BE	Momignies
+1084401	Мурстаун-Ленола	US	Moorestown-Lenola
+624678	Монтгомери	US	Montgomery	Нью-Йорк
+1072657	Маунт-Лорел	US	Mount Laurel
+16928	Мехильонес	CL	Mejillones
+3196710	Матана	BI	Matana Commune
+33180	Монтагью	US	Montague
+1205980	Мики	JP	Miki	Кагава
+1932505	Мигори	KE	Migori
+936639	Маунт-Холли	US	Mount Holly	Нью-Джерси
+4026905	Маштага	AZ	Mashtagha
+2289881	Мунду-Нову	BR	Mundo Novo
+1203828	Михама	JP	Mihama	Айти
+2003711	Марилус	BR	Mariluz
+1639483	Маркарюд	SE	Markaryd
+2669251	Мэривилл	US	Maryville	Иллинойс
+16481966	Муниципий VII	IT	Municipio VII
+1000373	Мандалговь	MN	Mandalgovi
+1814470	Махоба	IN	Mahoba
+2287173	Майнпури	IN	Mainpuri
+1027210	Мосхатон	GR	Moschato
+1204123	Миёта	JP	Miyota
+2429075	Мирамар-Бич	US	Miramar Beach
+2229417	Манторвилл	US	Mantorville
+522347	Мак-Грегор	US	McGregor	Флорида
+1045113	Моджи	JP	Moji-ku
+1019303	Мордрехт	NL	Moordrecht
+1392195	Манго	TG	Mango
+170830	Масунга	BW	Masunga
+640925	Митаке	JP	Mitake
+1986207	Моба	CD	Moba
+1350204	Манно	JP	Mannō-chō
+2351948	Мольендо	PE	Mollendo
+723619	Массена	US	Massena
+2234250	Мундра	IN	Mundra
+2734841	Молтби	GB	Maltby
+1963190	Москворечье-Сабурово	RU	Moskvorechye-Saburovo District
+1886651	Малаховка	RU	Malakhovka
+166829	Меркуря-Ниражулуй	RO	Miercurea Nirajului
+1204435	Минобу	JP	Minobu
+773041	Мейфлауэр-Виллидж	US	Mayflower Village
+2736117	Мидлвич	GB	Middlewich
+1350098	Мидзумаки	JP	Mizumaki
+1203589	Минамитита	JP	Minamichita
+1301336	Мирфилд	GB	Mirfield
+16481977	Муниципий X	IT	Municipio X
+1026043	Мардакян	AZ	Mardakan
+3544447	Мангит	UZ	Mang‘it
+2367627	Марфино	RU	Marfino District
+610589	Миллис	US	Millis
+1210509	Макубецу	JP	Makubetsu
+2641614	Макаров	UA	Makariv
+605127	Моролеон	MX	Moroleón
+1951431	Мэгхал	GB	Maghull
+25659	Мардж-Уюн	LB	Marjayoun
+713803	Миньсюн	TW	Minsyong Township
+3113320	Малмсбери	ZA	Malmesbury
+1572516	Магдалена-де-Кино	MX	Magdalena de Kino
+1291379	Махеборг	MU	Mahébourg
+16481961	Муниципий VI	IT	Municipio VI
+261418	Межгорье	UA	Mizhhirya
+640981	Мэрипорт	GB	Maryport
+769821	Мимата	JP	Mimata
+1784846	Морена	IN	Morena
+753993	Митчелвилл	US	Mitchellville
+915051	Модржице	CZ	Modřice
+1223916	Мастертон	NZ	Masterton
+1286083	Макамба	BI	Makamba
+141946	Монманьи	CA	Montmagny
+4243044	Милилани-Маука	US	Mililani Mauka
+1633172	Менемени	GR	Menemeni
+12241857	Мадинат Зайед	AE	Madinat Zayed
+75434	Мухрада	SY	Mharda
+16481953	Муниципий V	IT	Municipio V
+743005	Мэхонгсон	TH	Mae Hong Son
+4287636	Медеуский район		Medeu district
+3505459	Малон	US	Malone
+557529	Мурамвья	BI	Muramvya
+1358900	Мисаки	JP	Misaki	Осака
+2346154	Мисантла	MX	Misantla
+1355846	Майлуу-Суу	KG	Mailuu-Suu
+149229	Мимонь	CZ	Mimoň
+1205284	Мисато	JP	Misato	Мияги
+685775	Марумори	JP	Marumori
+1013428	Мокотлонг	LS	Mokhotlong
+51003	Мурована-Гослина	PL	Murowana Goślina
+1019392	Макинск	KZ	Makinsk
+1015330	Мерич	TR	Meriç
+579689	Морден	CA	Morden
+1024687	Медведево	RU	Medvedevo
+957486	Мармара	TR	Marmara district
+4311575	Миан-Чанну	PK	Mian Channu
+451850	Мусумба	CD	Musumba
+888206	Мамунийе	IR	Mamuniyeh
+1470987	Малеркотла	IN	Malerkotla
+1373794	Марион	US	Marion	Виргиния
+3290197	Маркори	CI	Marcory
+1186428	Монтгомеривилл	US	Montgomeryville
+3016629	Маналапан	US	Manalapan Township
+924129	Мисато	JP	Misato	Сайтама
+1205383	Митане	JP	Mitane
+1854188	Марафелт	GB	Magherafelt
+16003470	Муниципий III	IT	Municipio III
+239017	Магаллуф	ES	Magaluf
+1345571	Мори	JP	Mori	Сидзуока
+16923	Мария-Элена	CL	María Elena
+785258	Мали-Иджёш	RS	Mali Iđoš
+2427117	Мнишек-под-Брди	CZ	Mníšek pod Brdy
+1018542	Мусабейли	TR	Musabeyli
+2338797	Мелисия	GR	Melissia
+3260005	Макат	KZ	Makat
+2539175	Мендон	US	Mendon
+1892158	Мапуцве	LS	Maputsoe
+1920969	Меридиан	US	Meridian Charter Township	Мичиган
+691739	Матамата	NZ	Matamata
+509716	Мэнли	AU	Manly
+1962453	Макуспана	MX	Macuspana
+16482002	Муниципий XIV	IT	Municipio XIV
+2552430	Мейдли	GB	Madeley
+944292	Мотуль-де-Каррильо-Пуэрто	MX	Motul
+270290	Мадруга	CU	Madruga
+2423640	Мехмудабад-Немуне	IR	Mahmudabad Nemuneh
+1347404	Минамиминова	JP	Minamiminowa
+992747	Мампонг	GH	Mampong
+276004	Мурджени	RO	Murgeni
+16481947	Муниципий IX	IT	Municipio IX
+1210480	Мемуро	JP	Memuro
+1010639	Маунт-Баркер	AU	Mount Barker
+1949329	Московский район	RU	Moskovsky Administrative District	Калининградская область
+1205928	Мотобу	JP	Motobu
+2916618	Монро	US	Monroe	Нью-Йорк
+1374364	Мацумаэ	JP	Matsumae
+1923693	Малангва	NP	Malangawa
+1335832	Майма	RU	Mayma
+4304267	Московский район	RU	Moskovsky City District, Nizhny Novgorod	Нижегородская область
+1073965	Маунт-Олив	US	Mount Olive Township
+1187152	Мукава	JP	Mukawa
+3498842	Матаи	EG	Matai
+16003516	Муниципий IV	IT	Municipio IV
+658207	Мелья	CU	Mella
+2528138	Миндживан	AZ	Mincivan
+1206010	Мацусиге	JP	Matsushige
+888790	Молласани	IR	Mollasani
+222825	Мацукава	JP	Matsukawa	Нагано
+4304269	Московский район	RU	Moskovskiy Rayon, Cheboksary	Чувашия
+20251740	Мельчор-Мускис	MX	Ciudad Melchor Múzquiz
+3306408	Мирпур-Матхело	PK	Mirpur Mathelo
+2414172	Марион	US	Marion	Массачусетс
+25247574	Манконо	CI	Mankono
+16494134	Муниципий II	IT	Municipio II
+1205058	Минамиайдзу	JP	Minamiaizu
+122744	Мэйда-Вэйл	GB	Maida Vale
+2719327	Мюсен	NO	Mysen
+765820	Монте-Касерос	AR	Monte Caseros
+1023313	Мазгирт	TR	Mazgirt
+3470455	Медайна	US	Medina	Нью-Йорк
+599114	Мёнстерос	SE	Mönsterås
+2483031	Монтвилл	US	Montville	Нью-Джерси
+1615373	Маасбрахт	NL	Maasbracht
+1345966	Минабе	JP	Minabe
+256060	Муншигандж	BD	Munshiganj
+1347526	Минамиэтидзен	JP	Minami-Echizen
+16482005	Муниципий XV	IT	Municipio XV
+706732	Мадоу	TW	Madou District
+957375	Мерседис	BR	Mercedes
+1206868	Мияко	JP	Miyako	Фукуока
+1926518	Мга	RU	Mga
+1151582	Матам	SN	Matam
+1951490	Мьяу-У	MM	Mrauk U
+16481986	Муниципий XI	IT	Municipio XI
+1953784	Мурмаши	RU	Murmashi
+81276	Монниккендам	NL	Monnickendam
+429741	Морант-Бей	JM	Morant Bay
+1949551	Мостовской	RU	Mostovskoy, Krasnodar Krai
+768083	Муцудзава	JP	Mutsuzawa
+1420012	Моэ	AU	Moe
+1345365	Минано	JP	Minano
+1156100	Мисаки	JP	Misaki	Окаяма
+1111031	Минамиисе	JP	Minamiise
+1800611	Монтегю	ZA	Montagu
+1280822	Макув-Подхаляньский	PL	Maków Podhalański
+3015360	Медфорд	US	Medford	Нью-Джерси
+3175104	Мэтту	ET	Metu
+4282080	Маркова	RU	Markova
+1354319	Мори	JP	Mori	Хоккайдо
+1011873	Манатуту	TL	Manatuto
+2370269	Макфарленд	US	McFarland
+3461670	Мидл Айленд	US	Middle Island
+16925	Мария-Пинто	CL	María Pinto
+1203179	Михо	JP	Miho
+16481992	Муниципий XII	IT	Municipio XII
+2613953	Мейманд	IR	Meymand
+206345	Массандра		Massandra
+6721179	Маарет-Мисрин	SY	Maarrat Misrin
+1944828	Монино	RU	Monino
+141420	Маривиль	CA	Marieville
+2490962	Местийский муниципалитет	GE	Mestia Municipality
+572000	Мкуши	ZM	Mkushi
+711693	Минами-ку	JP	Minami-ku	Ниигата
+6732721	Махабубабад	IN	Mahabubabad
+706754	Мэйнун	TW	Meinong District
+16481997	Муниципий XIII	IT	Municipio XIII
+1956313	Мвинилунга	ZM	Mwinilunga
+1440437	Меджитёзю	TR	Mecitözü
+385569	Менуджан	IR	Manujan
+2450807	Мервест	IR	Marvast
+912758	Магдагачи	RU	Magdagachi
+3847075	Мархамат	UZ	Marhamat
+613441	Миддельфарт	DK	Middelfart
+2283203	Мхоу	IN	Mhow
+1203799	Михама	JP	Mihama	Миэ
+16495467	Муниципий VIII	IT	Municipio VIII
+1438673	Милнгай	GB	Milngavie
+284348	Мексборо	GB	Mexborough
+1029774	Мургул	TR	Murgul
+1348209	Могами	JP	Mogami
+3286489	Маноно	CD	Manono
+1014310	Маневичи	UA	Manevychi
+629384	Михама	JP	Mihama	Фукуи
+1203274	Мейва	JP	Meiwa	Гумма
+1016881	Маркос-Хуарес	AR	Marcos Juárez
+374245	Морумби	BR	Morumbi
+888074	Масири	IR	Masiri
+1535327	Мосман	AU	Mosman
+141717	Мон-Жоли	CA	Mont-Joli
+1347432	Мурата	JP	Murata
+3246442	Митхи	PK	Mithi
+280506	Малтон	GB	Malton
+1907375	Массагет	TD	Massaguet
+1042511	Мигара	JP	Mihara-ku
+4277416	Малая Токмачка	UA	Mala Tokmachka
+1925129	Маникгандж	BD	Manikganj
+12716720	Мандал	NO	Mandal
+4304266	Московский район	RU	Moscow city district	Татарстан
+2469852	Маунтин-Эш	GB	Mountain Ash
+991680	Мар-де-Ахо	AR	Mar de Ajó
+2916103	Маскот	AU	Mascot
+987748	Малахайд	IE	Malahide
+709989	Майляо	TW	Mailiao Township
+1072712	Мурстаун	US	Moorestown
+3299782	Мойковац	ME	Mojkovac Municipality
+1202786	Манадзуру	JP	Manazuru
+708728	Минцзянь	TW	Mingjian Township
+4304232	Московский район	RU	Moskovsky District	Рязанская область
+4291595	Металлургический район	RU	Metallurgicheskii District
+6783303	Масиси	CD	Masisi
+270310	Мелена-дель-Сур	CU	Melena del Sur
+1202796	Мацуда	JP	Matsuda
+3460520	Магопак	US	Mahopac
+74033	Маргарет-Ривер	AU	Margaret River
+1700135	Мидхерст	GB	Midhurst
+4304268	Московский район	RU	Moskovsky City District, Tver	Тверская область
+1368576	Мансоа	GW	Mansôa
+959501	Мияда	JP	Miyada
+1073940	Моррис Тауншип	US	Morris Township
+1208526	Мифуне	JP	Mifune
+975788	Морки	RU	Morki
+1886040	Махагуа	CU	Majagua
+3951505	Мамед Эмин Расулзаде	AZ	Mammad Amin Rasulzade
+3831503	Матушкино	RU	Matushkino District
+1019407	Михайловка	UA	Mykhailivka
+939769	Маслянино	RU	Maslyanino
+1904228	Мелфорт	CA	Melfort
+2084065	Магарамкент	RU	DAÚD
+1716776	Мирджаве	IR	Mirjaveh
+751418	Мануэль-Тамес	CU	Manuel Tames
+2415228	Мерианедж	IR	Maryanaj
+938271	Метил	GB	Methil
+2240567	Мосс-Сайд	GB	Moss Side
+2361002	Молжаниновский район	RU	Molzhaninovsky District
+1203741	Минамиидзу	JP	Minamiizu
+1203513	Мияке	JP	Miyake
+2737155	Мелтэм	GB	Meltham
+20250866	Мараватио-де-Окампо	MX	Maravatío de Ocampo
+4198351	Муара Эним	ID	Muara Enim
+1018882	Мерзорг	SR	Meerzorg
+1347453	Микава	JP	Mikawa
+1631680	Маркет-Вейтон	GB	Market Weighton
+1924337	Месягутово	RU	Mesyagutovo
+1014625	Мухаммед	MA	M'Hamid El Ghizlane
+6902293	Монро	US	Monroe Township	Нью-Джерси
+4382582	Марриквилл	AU	Marrickville
+1346934	Магнитка	RU	Magnitka
+613847	Моссли	GB	Mossley
+2116833	Мокорито	MX	Mocorito
+14331791	Маба	CN	Maba Town
+1204524	Мацукава	JP	Matsukawa	Нагано
+2438584	Мехрабад	IR	Mehrdasht
+30534	Мамлютка		Mamlyut
+2658207	Млинов	UA	Mlyniv
+4139824	Магтымгулы	TM	Magtymguly
+3284970	Мамедкала	RU	Mamedkala
+1003332	Муррисбург	ZA	Moorreesburg
+1892048	Мапими	MX	Mapimí
+1948991	Мошково	RU	Moshkovo
+1073787	Миддл-Тауншип	US	Middle Township
+1382440	Мандали	IQ	Mandali
+3866443	Мотосинтла-де-Мендоса	MX	Motozintla de Mendoza
+1234789	Мидсомер-Нортон	GB	Midsomer Norton
+1350969	Минамитане	JP	Minamitane
+1208563	Минамиосуми	JP	Minamiōsumi-chō
+862350	Мианруд	IR	Mianrud
+2407837	Мемеган	IR	Mamqan
+3109029	Мицамиули	KM	Mitsamiouli
+794063	Малишево	XK	Malishevë Municipality
+766021	Моро	US	Moreau
+828526	Мервилламба	AU	Murwillumbah
+59819	Маджи	AU	Mudgee
+1349021	Мамурогава	JP	Mamurogawa
+1156186	Мисаса	JP	Misasa
+1921811	Мерке	KZ	Merki	Жамбылская область
+2628817	Молочный	RU	Molochny
+1020745	Масамитла	MX	Mazamitla
+4292682	Миасское	RU	Miasskoye
+1926446	Мелборн	GB	Melbourn	Великобритания
+597458	Мабарума		Mabaruma
+1677434	Мей-Пен	JM	May Pen
+1009179	Мояле		Moyale
+2353893	Муктадия	IQ	Muqdadiyah
+2447269	Мадера	MX	Madera
+1022734	Меленци	RS	Melenci
+1943221	Мокшан	RU	Mokshan
+187859	Мори	AU	Moree
+368740	Миллом	GB	Millom
+2617085	Мохр	IR	Mohr
+406809	Малышева	RU	Malysheva
+674749	Мисато	JP	Misato	Кумамото
+609390	Минстер	GB	Minster
+2064670	Малая Пурга	RU	Malaya Purga
+2000119	Машкану	MX	Maxcanú
+1948575	Моррристаун	US	Morristown
+2391321	Маньковка	UA	Mankivka
+1337651	Марш-Харбор	BS	Marsh Harbour
+2290035	Манлио-Фабио-Альтамирано	MX	Manlio Fabio Altamirano
+2981190	Мекхе	SN	Meckhe
+1351153	Минами	JP	Minami	Токусима
+4275082	Майский	RU	Maysky	Белгородская область
+1771026	Мун Тауншип	US	Moon Township
+1952591	Мамблс	GB	The Mumbles
+14281188	Мабай	CN	Mabai Town
+969825	Монгумба	CF	Mongoumba
+1076917	Мишкино	RU	Mishkino	Башкортостан
+1850360	Маркет-Дипинг	GB	Market Deeping
+4288843	Межозёрный	RU	Mezhozyorny
+2673443	Мегхрадж	IN	Meghraj
+4280256	Мангуш	UA	Manhush
+39137	Мецимотлхаба	BW	Metsimotlhaba
+3276135	Маджалис	RU	Madzhalis
+1203565	Михама	JP	Mihama	Вакаяма
+666498	Мейдрехт	NL	Mijdrecht
+290569	Меловое	UA	Milove
+2620898	Миладжерд	IR	Milajerd
+4274933	Майна	RU	Mayna
+638946	Мангистау	KZ	Mangistau
+599374	Мачулищи	BY	Mačuliščy
+707772	Мито	TW	Mituo District
+258845	Михайловское	RU	Mikhaylovskoye, Altai Krai	Алтайский край
+2560293	Мхлуме	SZ	Mhlume
+953723	Мортерос	AR	Morteros
+4307927	Мургап	TM	Murgap
+915662	Марковка	UA	Markivka
+1221589	Минчинхэмптон	GB	Minchinhampton
+4305009	Мохаджеран	IR	Mohajeran
+718400	Мэйшань	TW	Meishan Township
+2223358	Масы	KG	Ması
+4307096	Мундыбаш	RU	Mundybash
+1067769	Мраково	RU	Mrakovo
+2621588	Ман	CN	Mangshi Town
+2546007	Мохсоголлох	RU	Mokhsogollokh
+1027060	Мари-Турек	RU	Mari-Turek
+4308064	Муринское городское поселение	RU	Murinsky urban settlement
+4122081	Мехробод	TJ	Mehrobod
+12245024	Меллит	SD	Mellit
+1999815	Мурованые Куриловцы	UA	Murovani Kurylivtsi
+2706037	Мама	RU	Mama
+3179174	Монифиф	GB	Monifieth
+3430279	Медчал	IN	Medchal
+378711	Малошуйка	RU	Maloshuyka
+3416802	Мадакасира	IN	Madakasira
+849090	Междуреченский	RU	Mezhdurechensky
+3842266	Мадеван-э-Олиа	IR	Madavan-e Olya
+4165205	Мутубис	EG	Metoubes
+1027065	Менделеево	RU	Mendeleyevo
+3315058	Мининьян	CI	Minignan
+3490542	Модржаны	CZ	Modřany
+4276056	Максатиха	RU	Maksatikha
+4277906	Малиновка	UA	Malynivka
+20145219	Марфиль	MX	Marfil
+1134852	Маркопулон	GR	Markopoulo Mesogaias
+1622488	Марстон-Грин	GB	Marston Green
+1904178	Медоу-Лейк	CA	Meadow Lake
+1453938	Мильково	RU	Milkovo, Kamchatka Krai
+4297601	Михайловка	RU	Mikhaylovka	Приморский край
+1899775	Марьяновка	RU	Maryanovka
+3867455	Мурыгино	RU	Murygino
+3845187	Мапастепек	MX	Mapastepec
+3254670	Минатитлан	MX	Minatitlán	Колима
+3348229	Макусани	PE	Macusani
+4280028	Мамонтово	RU	Mamontovo
+4122080	Муминабад	TJ	Mu'minobod
+6899470	Монгбвалу	CD	Mongbwalu
+913292	Моямба	SL	Moyamba
+1204017	Мацудзаки	JP	Matsuzaki
+2359181	Муа	TO	Muʻa
+708020	Маньчжоу	TW	Manjhou township
+1014561	Мэриборо	AU	Maryborough	Виктория
+4276832	Малая Даниловка	UA	Mala Danylivka
+4304958	Мотыгино	RU	Motygino, Krasnoyarsk Krai
+2040011	Молодёжное		Molodizhne
+15779389	Манкент	KZ	Mankent
+4371143	Мохаммедъяр	IR	Mohammadyar
+1615982	Милнроу	GB	Milnrow
+3305771	Менди	ET	Mendi
+2621304	Мемулан	IR	Mamulan
+514089	Маттенхоф-Вайссенбюль	CH	Mattenhof-Weissenbühl
+2817215	Медвёдовская	RU	Medvyodovskaya
+2629429	Махнешан	IR	Mah Neshan
+883803	Митте	DE	Mitte	Нижняя Саксония
+3418988	Муммидиварам	IN	Mummidivaram
+1884191	Магистральный	RU	Magistralny
+111669	Межевая	UA	Mezhova
+1612169	Маунтсоррел	GB	Mountsorrel
+1184681	Минамиасо	JP	Minamiaso
+14215956	Мут	EG	Mut
+2310605	Мирина	GR	Myrina
+4284566	Матвеев-Курган	RU	Matveev Kurgan
+1894520	Мариба	AU	Mareeba
+2637935	Манджилао	US	Mangilao
+631325	Мьер	MX	Ciudad Mier
+1586921	Муни-Пондс	AU	Moonee Ponds
+1070741	Мариинский	RU	Mariinsky
+4306916	Мулловка	RU	Mullovka
+3306491	Мерримбула	AU	Merimbula
+4309425	Мырзакент	KZ	Myrzakent
+3701926	Мокроус	RU	Mokrous
+3133261	Мэфэм	GB	Meopham
+4302346	Моранба	AU	Moranbah
+1016694	Мире	GR	Moires
+80810	Мейме	IR	Meymeh
+707766	Мацзя	TW	Majia Township
+27768580	Масатан	MX	Mazatán
+1949291	Москалёнки	RU	Moskalenki
+3428812	Могалтхур	IN	Mogalthur
+1997424	Муна	MX	Muna
+993913	Малкиня-Гурна	PL	Małkinia Górna
+4297635	Михайловка	RU	Mikhaylovka	Башкортостан
+1011449	Магдалиновка	UA	Mahdalynivka
+22030523	Мак-Рей — Хелина	US	McRae-Helena
+4275183	Майя	RU	Mayya
+4308911	Мухах	AZ	Muxax
+852674	Маркело	NL	Markelo
+3303708	Макмарстервилл	CA	McMasterville
+6024554	Мит-Сильсиль	EG	Mit Salsil
+1280266	Михнево	RU	Mikhnevo
+4810120	Мирабад	IR	Mirabad
+18671878	Мануэль-Добладо	MX	Ciudad Manuel Doblado
+13664111	Масанчи	KZ	Masanchi
+3503097	Маркона	PE	San Juan de Marcona
+2072354	Маяки	UA	Maiaky
+1953795	Муромцево	RU	Muromtsevo
+515240	Макуто	VE	Macuto
+4294102	Миндяк	RU	Mindyak
+1799536	Мельниково	RU	Melnikovo
+1780393	Монгомонг Тото-Майте	US	Mongmong-Toto-Maite
+6748057	Мандиана	GN	Mandiana
+1952168	Мулино	RU	Mulino
+6772452	Марпл	GB	Marple
+14283094	Мохан	CN	Mohan Town
+6933362	Муджун	TJ	Mujum
+4278606	Малые Дербеты	RU	Malye Derbety
+522012	Монастеревин	IE	Monasterevin
+4299929	Мойынкум	KZ	Moiynkum
+6725827	Макультепек	MX	Macultepec
+4295789	Мирное	UA	Myrne
+3865976	Морвант	TT	Morvant
+80822	Мензерийе	IR	Manzariyeh
+489458	Мотуэка	NZ	Motueka
+503652	Мальвинас-Архентинас	AR	Malvinas Argentinas	Кордова
+2564651	Молога		Mologa
+3646259	Махинджаури	GE	Makhinjauri
+4280155	Манас	RU	Manas
+1999520	Маркелия	MX	Marquelia
+2623877	Михле	CZ	Michle
+6734014	Махин	SY	Mahin
+3856338	Михайловка	RU	Mikhaylovka, Irkutsk Oblast	Иркутская область
+2916164	Маленькая Венеция	GB	Little Venice
+4275095	Майский	RU	Maysky, Khabarovsk Krai	Хабаровский край
+6752062	Мантхани	IN	Manthani
+20247052	Маскота	MX	Mascota
+4308913	Мухен	RU	Mukhen
+4542816	Мамедли	AZ	Mammadli
+6860386	Маабар	YE	Ma‘bar
+12286651	Миконос	GR	Mykonos
+4284469	Матай	KZ	Matay
+20148488	Мигель-Аумада	MX	Miguel Ahumada
+4298469	Мишкино	RU	Mishkino	Курганская область
+3015231	Мысхако	RU	Myskhako
+6809683	Мехнатобод	TJ	Mehnatobod
+1436787	Маамба	ZM	Maamba
+50007275	Магдалена	MX	Magdalena
+4303908	Московская застава	RU	Moskovskaya Zastava Municipal Okrug
+14098341	Манасы	CN	Manas
+4288683	Межевой	RU	Mezhevoy
+6747541	Манчестер	US	Manchester Township	Пенсильвания
+2025245	Марчвуд	GB	Marchwood
+4274825	Майкаин	KZ	Maykaiyn
+4275071	Майская горка	RU	Mayskaya Gorka Territorial Okrug
+441541	Мартон	GB	Marton	Мидлсбро
+1939928	Миттагонг	AU	Mittagong
+666079	Мальтахёэ	NA	Maltahöhe
+963052	Медногорский	RU	Mednogorsky
+3859659	Мишелёвка	RU	Mishelyovka
+4308449	Муслюмово	RU	Muslyumovo
+6400267	Мирзо Ризо	TJ	Mirzo Rizo
+10816931	Мистек	CZ	Místek
+4541886	Мехдиабад	AZ	Mehdiabad
+6914424	Мортдейл	AU	Mortdale
+908006	Мариенбург	SR	Mariënburg
+12874064	Месини	GR	Messini
+3843701	Макундучи	TZ	Makunduchi
+1932237	Молтон	GB	Moulton
+14192672	Матаджене	TD	Matadjana
+3655872	Межирич	UA	Mezhyrich
+3844238	Манаха	YE	Manakhah
+4275056	Майртуп	RU	Mayrtup
+4505846	Мухаметжан Туймебаева	KZ	Muhametjan Tuymebaev
+12246176	Мурек	SY	Morek
+737278	Малиновое Озеро	RU	Malinovoye Ozero
+4296362	Мисайлово	RU	Misailovo
+4295847	Мирный	RU	Mirny	Самарская область
+59207767	Мюнстер-Хильтруп	DE	Münster-Hiltrup
+2681548	Мидденбемстер	NL	Middenbeemster
+4282187	Марковское муниципальное образование	RU	Markovskoye Municipal Formation
+4279765	Мамаевцы	UA	Mamaivtsi
+5791498	Мортезагерд	IR	Morteza Gerd
+2439358	Мартлсшем	GB	Martlesham
+6912471	Морджим	IN	Morjim
+3850824	Маслова Пристань	RU	Maslova Pristan'
+4307054	Мумра	RU	Mumra, Astrakhan Oblast
+4295762	Мирное		Myrne
+24009571	Марторель	ES	Martorell
+3286541	Мансфилд	AU	Mansfield
+2499972	Мартон	GB	Murton	Дарем
+3862887	Мордово	RU	Mordovo
+3305032	Мельфи	TD	Melfi
+3853449	Мишам	GB	Measham
+2865695	Марклёвице'	PL	Marklowice
+2613865	Мешкат	IR	Meshkat
+6896102	Молскрофт	GB	Molescroft
+3266300	Малое Козино	RU	Maloe Kozino
+3514250	Майор-Буратович	AR	Mayor Buratovich
+1951532	Мсамбвени	KE	Msambweni
+4308998	Мухрани	GE	Mukhrani
+14045476	Макэтан	CN	Magitang
+3868800	Мучкапский	RU	Muchkapsky
+9027232	Мальвинас-Архентинас	AR	Malvinas Argentinas, Almirante Brown	провинция Буэнос-Айрес
+4293264	Микуличин	UA	Mykulychyn
+3490702	Малешице	CZ	Malešice
+2321518	Мар-дель-Тую	AR	Mar del Tuyú
+4305354	Мошны	UA	Moshny
+10794737	Морелос	MX	Morelos
+4301176	Молчаново	RU	Molchanovo
+3854183	Мелехово	RU	Melekhovo
+4291261	Мескер-Юрт	RU	Mesker-Yurt
+6916985	Мостон	GB	Moston
+4275242	Маканчи	KZ	Maqanshy
+4283667	Марьянская	RU	Maryanskaya
+6740728	Малаба	KE	Malaba
+3561868	Макрохорион	GR	Makrochori
+1943146	Мойынты	KZ	Moyynty
+6794461	Моусон Лейкс	AU	Mawson Lakes
+2441209	Мидлтон-он-Си	GB	Middleton-on-Sea
+4293645	Миловка	RU	Milovka
+4120922	Мугань	AZ	Mughan
+4274925	Майминское сельское поселение	RU	Mayminskoye rural settlement
+4274918	Маймаксанский округ	RU	Maymaksansky Territorial Okrug
+4294067	Мингрельская	RU	Mingrelskaya
+3285554	Мандури	TG	Mandouri
+3413201	Монне	FR	Quartier de la Monnaie
+442075	Мартон	NZ	Marton
+4300874	Молоково	RU	Molokovo
+4276716	Малая Белозёрка	UA	Mala Bilozerka
+6922977	Маунт-Плезант	US	Mount Pleasant Township	Индиана
+6732359	Магор	GB	Magor
+2689444	Малианьо	ES	Maliaño
+5810545	Министро-Ривадавия	AR	Ministro Rivadavia
+6819482	Мерион-Стейшен	US	Merion Station
+24012726	Мехорада-дель-Кампо	ES	Mejorada del Campo
+2012599	Монетный	RU	Monetnyj, Sverdlovsk Oblast
+24011707	Монтилья	ES	Montilla
+4292483	Мешково-Погорелово	UA	Mishkovo-Pohorilove
+3853955	Мегет	RU	Meget
+925441	Монро	US	Monroe Township	Огайо
+6728317	Маднур	IN	Madnur
+6518335	Михановичи	BY	Michanavičy
+27825543	Мисмалоя	MX	Mismaloya
+4505612	Малыбай	KZ	Malybay
+4300132	Мокроусово	RU	Mokrousovo, Kurgan Oblast
+3543656	Мастура	SA	Mastoorah
+6921777	Маунт-Лоули	AU	Mount Lawley
+6726200	Мадала	IN	Madala
+4297694	Михайловская	RU	Mikhaylovskaya
+12285546	Маджари	MK	Madžari
+794116	Мамуша	XK	Mamusha Municipality
+3866124	Мосман Парк	AU	Mosman Park
+1943710	Молочное	RU	Molochnoye
+4309025	Муцалаул	RU	Mutsalaul
+4297813	Михайловское	RU	Mikhaylovskoye	Северная Осетия
+16017022	Мамоны	RU	Mamony
+4277995	Малка	RU	Malka
+4300799	Молодёжный	KZ	Molodezhny
+3306637	Мэрса-Фатма	ER	Mersa Fatma
+4283520	Марьинская	RU	Marinskaya
+16329065	Мандра	GR	Mandra
+4286517	Мгинское городское поселение	RU	Mginskoye urban settlement
+6819866	Мермайд-Уотерс	AU	Mermaid Waters
+20270643	Мекатлан	MX	Mecatlán
+3859800	Модбери	AU	Modbury
+1617943	Мурендс	GB	Moorends
+764818	Малое Исаково	RU	Lauth
+4292444	Мечётинская	RU	Mechetinskaya
+20247053	Матансильяс	MX	San Isidro Matancillas
+6935204	Мулуг	IN	Mulug
+4275134	Майское	RU	Mayskoe
+6745046	Мэлверн	AU	Malvern
+32139417	Мара	SA	Marāt
+4305730	Мугреевский	RU	Mugreevsky
+4292684	Миатли	RU	Miatli
+4304365	Московское	RU	Moskovskoe
+6782827	Масбро	GB	Masbrough
+4282979	Марусино	RU	Marusino
+4282483	Мартан-Чу	RU	Martan-Chu
+1883669	Мафра	AU	Maffra
+4275096	Майский	RU	Mayskiy	Ростовская область
+3287233	Мапире	VE	Mapire
+6900631	Монк-Хеслден	GB	Monk Hesleden
+6842044	Мидлтон Сент-Джордж	GB	Middleton St George
+4280170	Манаскент	RU	Manaskent
+2742124	Муниципальный округ № 78	RU	Municipal Okrug 78
+4274138	Маго	RU	Mago
+4285717	Махкеты	RU	Makhkety
+52564	Малое Верево	RU	Maloe Verevo
+4284032	Масловка	RU	Maslovka
+50010870	Мескала	MX	Mezcala de la Asunción
+4303134	Морозовское городское поселение	RU	Morozovskoye urban settlement
+18790401	Мирный	RU	Mirny
+13990383	Маи	CN	Ma'ngê
+4280844	Манычское	RU	Manychskoye
+4276839	Малая Джалга	RU	Malaya Dzhalga
+20969453	Мамер	LU	Mamer
+16021916	Масельгская	RU	Maselgskaya
+142092101	Мануэль Фернандес	NI	Manuel Fernández
+23978171	Муниципальное образование городского поселения «Нижний Одес»	RU	Nizhny Odes
+6898218	Монаш	AU	Monash
+29861745	Миршакар	TJ	Mirsaid Mirshakar Jamoat
+2228410	Мидлтон	GB	Middleton
+4284589	Матвеевка	UA	Matviyivka
+131334237	Матеаре	NI	Mateare
+13643789	Медвежьи Озёра	RU	Medvezhyi Ozyora
+25693528	Магарамкентский сельсовет	RU	Magaramkentsky selsoviet
+19836294	Мглинское городское поселение	RU	Mglinskoe urban settlement
+28523025	Московский	RU	Moskovskiy	Тюменская область
+137659952	Матигуас	NI	Matiguás
+18590376	Мичуринское сельское поселение	RU	Michurinskoe Rural Settlement
+22696401	Малпаисильо	NI	Malpaisillo
+6860752	Милсон	NZ	Milson
+19649288	Мещерино	RU	Mescherino
+141958678	Монимбо де Арриба	NI	Monimbó de Arriba
+4278129	Малодербетовское сельское муниципальное образование	RU	Maloderbetovskoye rural municipal division
+23978132	Муниципальное образование сельского поселения «Корткерос»	RU	Kortkeros
+141958677	Монимбо де Абахо	NI	Monimbó de Abajo
+138756255	Мемориаль Сандино	NI	Memorial Sandino
+116037171	Мулукуку	NI	Mulukukú
+141779842	Мехинли	TM	Mehinli
+2494365	Марьинка		Marinka

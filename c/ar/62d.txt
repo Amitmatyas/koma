@@ -1,0 +1,122 @@
+41621	حيفا		Haifa
+1361	حيدر آباد	IN	Hyderabad
+41183	حلب	SY	Aleppo
+168225	الخليل		Hebron		حبرون
+131301	حمص	SY	Homs
+45313	هراة	AF	Herat		حيرات
+192213	حولون		Holon
+178663	مكناس	MA	Meknes		حاضره الاسماعيليه
+173545	حماة	SY	Hama
+1640079	حيدر آباد	PK	Hyderabad
+168197	حصن منصور	TR	Adıyaman
+270041	الحديدة	YE	Al Hudaydah
+206895	حكاري	TR	Hakkâri
+243846	الحلة	IQ	Hillah
+154607	حي اليهود وارسو	PL	Warsaw Ghetto
+311321	الحسكة	SY	Hasakah
+675568	حائل	SA	Ha'il
+199547	حران	TR	Harran
+2574933	حلحول		Halhul
+771345	حلوان	EG	Helwan
+1772825	حصار	IN	Hisar
+2891177	حريش		Harish
+605544	حلبجة	IQ	Halabja
+1638374	حورة		Hura
+310350	الحسيمة	MA	Al Hoceima
+2588837	حتسور هجليليت		Hatzor HaGlilit
+27400	حفر الباطن	SA	Hafar Al-Batin
+2898928	حُوارة		Huwara
+192146	الحرية	BR	Liberdade District
+2655024	حرفيش		Hurfeish
+1253663	حافظ آباد	PK	Hafizabad
+5948939	حوسان		Husan
+655771	حصار	TJ	Hisor
+2777697	حشمونائيم		Hashmonaim
+4119467	حارس		Haris
+258838	حلفتي	TR	Halfeti
+2890400	حلميش		Halamish
+1770704	حجة	YE	Hajjah
+990319	حلوان، تركيا	TR	Hilvan district
+944368	حديثة	IQ	Haditha
+2191437	حاجي قبول	AZ	Hajigabul
+2920470	حيروت		Herut
+301427	حتساف		Hatzav
+1020642	حيمانة	TR	Haymana
+343001	حمرون	MT	Ħamrun
+1949403	حاجي بور	IN	Hajipur
+756957	حصن كيفا	TR	Hasankeyf
+2777981	حينانيت		Hinanit
+490592	حي تينوجي	JP	Tennōji Ward
+649908	حاسي بحبح	DZ	Hassi Bahbah
+734966	حيميد		Hemed
+2903557	حَجّة		Hajjah
+1666876	حي مزيمبا	MW	Mzimba
+10436033	حي مدينة بروما	SE	Bromma city district
+249175	الحوطة	YE	Lahij
+770233	حتا، دبي	AE	Hatta
+2671132	حوضة	TR	Havza	ولاية سمسون
+655279	حوضة	TR	Havsa	ولاية أدرنة
+3347752	حاجي غنج، بنغلاديش	BD	Haziganj Upazila
+4495149	حلواغات	BD	Haluaghat Upazila
+2013262	حرستا	SY	Harasta
+1822816	الحجر الأسود	SY	Al-Hajar al-Aswad
+1015916	حديبو	YE	Hadibu
+2416719	حوران	TR	Havran
+569538	حي نانتون	TW	Nantun District
+2378015	حي لينغير	KZ	Lenger
+598676	حررطيري	SO	Harardhere
+97446756	حتا		Hatta, Hebron
+4120519	الحوية	SA	Al Hawiyah
+71037	حسن أبدال	PK	Hasan Abdal
+888725	الحويزة	IR	Hoveyzeh
+2438575	حميديا	IR	Hamidiya
+888408	حميدية	IR	Hamidiyeh
+771907	حارم	SY	Harem
+1025104	حضرو	TR	Hazro
+2350519	الحي	IQ	Al-Hay
+736588	الحاج بكتاش	TR	Hacıbektaş
+1022517	حي نتشيو	MW	Ntcheu
+548805	الحيبة	EG	El Hiba
+4703973	الحامول	EG	Al Hamool
+2038689	الحزم	YE	Al Hazm
+3696209	الحصن	JO	Al Husn
+1017160	حودر	SO	Hudur
+2363471	حربيل	MA	Harbil
+3141700	حرارة	MA	Ahrara
+1027180	حافيك	TR	Hafik
+12207232	حدائق حلوان	EG	Hadayek Helwan
+1939876	حي نسانجي	MW	Nsanje
+3110195	الحمرا	ET	Humera
+2614193	حبيب أباد	IR	Habibabad
+12209102	حوزية	MA	Haouzia
+5949897	الحسينية	EG	Husseiniya
+2431952	حر	IR	Horr
+80821	حنا	IR	Hana
+4703980	الحوافات	MA	Al Haouafate
+2368779	حدادة	MA	Haddada
+2829341	حوطة سدير	SA	H̨awţah Sudayr
+5653413	الحقلانية	IQ	Haqlaniyah
+4495294	حمام العليل	IQ	Hamam al-Alil
+2224286	حي راميتشاب	NP	Ramechhap
+3783625	حصة	IR	Hasseh
+5871229	حسياء	SY	Hisyah
+1584114	حوزة	EH	Haouza
+20399008	حصيا	MA	H'Ssyia
+12209795	حيش	SY	Hish
+2435042	حاسي بركان	MA	Hassi Berkane
+12206894	حاضر	SY	Al-Hadher
+20384841	الحمام	MA	El Hammam
+97291597	حقل	SA	Haql
+4874879	حي بيت بوس	YE	Bayt Baws
+428943	الحصن	YE	Al Hisn
+16892062	حلبون	SY	Halboun
+23048600	الحائر	SA	Al Hair
+12209794	حيس، الحديدة	YE	Hays
+97291790	الحناكية	SA	Al Hinakiyah
+15227178	حوث	YE	Huth
+3125792	الحاج قدور	MA	Hadj Kaddour
+1570226	حالة عمار	SA	Halat Ammar
+12186704	الحمام، بني سويف	EG	al-Hammam
+12185893	الحائط	SA	Al Hayit
+97294649	حبونا	SA	Hubuna
+12186261	الحرانية	EG	al-Harraniya

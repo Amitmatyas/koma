@@ -1,0 +1,244 @@
+1520	Астана	KZ	Astana		целиноград
+72	Цюрих	CH	Zurich
+914	Волгоград	RU	Volgograd		царицын
+16666	Нанкин	CN	Nanjing		цзинши
+16666	Нанкин	CN	Nanjing		цзянькан
+43196	Цинциннати	US	Cincinnati
+43196	Цинциннати	US	Cincinnati		цинцинати
+170322	Циндао	CN	Qingdao
+40811	Сухуми	GE	Sukhumi		цхуми
+40811	Сухуми	GE	Sukhumi		цхум
+170247	Цзинань	CN	Jinan
+48338	Кайсери	TR	Kayseri		цезарея
+48338	Кайсери	TR	Kayseri		цезарея каппадокииская
+82070	Сур	LB	Tyre		цор
+79863	Цхинвали	GE	Tskhinvali
+5449	Йошкар-Ола	RU	Yoshkar-Ola		царевококшаиск
+187346	Константина	DZ	Constantine		цирта
+188336	Цфат		Safed
+68695	Цюаньчжоу	CN	Quanzhou
+205922	Цицикар	CN	Qiqihar
+239143	Цзюлун	CN	Kowloon
+59132	Цзянмэнь	CN	Jiangmen
+3778	Цвиккау	DE	Zwickau
+28994	Цзуньи	CN	Zunyi
+198370	Цзыбо	CN	Zibo
+372791	Цзинин	CN	Jining
+71247	Цзинчжоу	CN	Jingzhou
+216077	Цзюцзян	CN	Jiujiang
+68144	Цуг	CH	Zug
+1012	Целе	SI	Celje
+58560	Циньхуандао	CN	Qinhuangdao
+58178	Цзясин	CN	Jiaxing
+58695	Цанчжоу	CN	Cangzhou
+58210	Цзиньхуа	CN	Jinhua
+3933	Целле	DE	Celle
+26323	Цзеян	CN	Jieyang
+173338	Цетине	ME	Cetinje	Республика Черногория
+203027	Цу	JP	Tsu
+28996	Цзиньчжоу	CN	Jinzhou
+496405	Цюйцзин	CN	Qujing
+59213	Цинъюань	CN	Qingyuan
+29003	Цзямусы	CN	Jiamusi
+34405	Цзиндэчжэнь	CN	Jingdezhen
+404429	Цзяоцзо	CN	Jiaozuo
+147187	Цзаочжуан	CN	Zaozhuang
+363262	Цзиань	CN	Ji'an	Цзянси
+29015	Цзыгун	CN	Zigong
+28979	Цзиси	CN	Jixi
+533432	Цзюцюань	CN	Jiuquan
+71323	Цзинмэнь	CN	Jingmen
+273863	Цукуба	JP	Tsukuba
+571766	Циньчжоу	CN	Qinzhou
+249996	Цзилун	TW	Keelung
+73045	Цзиньчжун	CN	Jinzhong
+533764	Цинъян	CN	Qingyang
+72990	Цзиньчэн	CN	Jincheng	Шаньси
+58235	Цюйчжоу	CN	Quzhou
+349979	Цитайхэ	CN	Qitaihe
+16017	Цвайбрюккен	DE	Zweibrücken
+532560	Цзяюйгуань	CN	Jiayuguan City
+207030	Цзыян	CN	Ziyang
+321197	Цешин	PL	Cieszyn
+107582	Цесис	LV	Cēsis
+532776	Цзиньчан	CN	Jinchang	Ганьсу
+16087	Цайц	DE	Zeitz
+27494	Церматт	CH	Zermatt
+249995	Цзяи	TW	Chiayi City
+157200	Циттау	DE	Zittau
+1094207	Цване	ZA	City of Tshwane Metropolitan Municipality
+653446	Цутиура	JP	Tsuchiura
+745051	Цеханув	PL	Ciechanów
+734416	Цуруока	JP	Tsuruoka
+997623	Цзиюань	CN	Jiyuan
+841125	Цуяма	JP	Tsuyama
+214948	Цеглед	HU	Cegléd
+187572	Целль-ам-Зе	AT	Zell am See
+63986	Цофинген	CH	Zofingen
+155981	Цербст	DE	Zerbst
+847581	Цуруга	JP	Tsuruga
+816736	Цусима	JP	Tsushima	Айти
+5398	Цюльпих	DE	Zülpich
+226884	Цоссен	DE	Zossen
+72977	Цирндорф	DE	Zirndorf
+571051	Цубаме	JP	Tsubame
+869027	Цуругасима	JP	Tsurugashima
+227156	Цхалтубо	GE	Tsqaltubo
+529834	Цэцэрлэг	MN	Tsetserleg
+639467	Цумеб	NA	Tsumeb
+994203	Цазин	BA	Cazin
+244506	Цветль-Нидерэстеррайх	AT	Zwettl
+1016720	Цзиань	CN	Ji'an	Гирин
+372517	Цугару	JP	Tsugaru
+218691	Цолликон	CH	Zollikon
+197637	Цимлянск	RU	Tsimlyansk
+197625	Цивильск	RU	Tsivilsk
+747362	Цуру	JP	Tsuru
+62268	Цойленрода-Трибес	DE	Zeulenroda-Triebes
+58002	Цвёниц	DE	Zwönitz
+877254	Цукубамирай	JP	Tsukubamirai
+184481	Цеденик	DE	Zehdenick
+163091	Цвизель	DE	Zwiesel
+187636	Целла-Мелис	DE	Zella-Mehlis
+184873	Цайль-на-Майне	DE	Zeil am Main
+985659	Цехоцинек	PL	Ciechocinek
+187544	Целль-на-Хармерсбахе	DE	Zell am Harmersbach
+991032	Цусима	JP	Tsushima	Нагасаки
+61618	Целль	DE	Zell im Wiesental	Баден-Вюртемберг
+3559631	Цада	CY	Tsada
+189268	Цельтвег	AT	Zeltweg
+197045	Цефен	DE	Zeven
+397626	Цриквеница	HR	Crikvenica
+1202820	Цуруми	JP	Tsurumi-ku
+271014	Центральный район	RU	Tsentralny District	Санкт-Петербург
+18730	Церрик	AL	Cërrik
+840580	Цукуми	JP	Tsukumi
+230860	Цусмарсхаузен	DE	Zusmarshausen
+10779	Цвенкау	DE	Zwenkau
+148091	Царрентин-на-Шальзе	DE	Zarrentin am Schaalsee
+145127	Цалка	GE	Tsalka
+2060202	Цевие	TG	Tsévié
+247868	Цёрбиг	DE	Zörbig
+140342	Цахкадзор	AM	Tsaghkadzor
+147332	Цапфендорф	DE	Zapfendorf
+843035	Целльдёмёльк	HU	Celldömölk
+244821	Цвингенберг	DE	Zwingenberg
+423441	Цэндэрей	RO	Țăndărei
+145472	Цамбана	IT	Zambana
+189058	Целлинген	DE	Zellingen
+42755	Цело-Сурригоне	IT	Zelo Surrigone
+2096486	Циолковский	RU	Tsiolkovsky
+2909379	Циппори		Tzippori
+206000	Цирль	AT	Zirl
+490526	Цуруми-ку	JP	Tsurumi-ku
+147938	Царево	BG	Tsarevo
+718014	Цзоин	TW	Zuoying District
+1649287	Цируанумандиди	MG	Tsiroanomandidy
+199094	Циренберг	DE	Zierenberg
+708408	Цаотунь	TW	Caotun Township
+31614	Целль	DE	Zell im Fichtelgebirge	Бавария
+1892810	Цхалтубский муниципалитет	GE	Tsqaltubo Municipality
+508433	Царицыно	RU	Tsaritsyno District
+206085	Цистерсдорф	AT	Zistersdorf
+69675	Цолликофен	CH	Zollikofen
+432014	Цубата	JP	Tsubata
+706539	Цзиньмынь	TW	Jincheng Township
+712894	Цяньчжэнь	TW	Cianjhen District
+1574289	Цинцунцан	MX	Tzintzuntzan
+569614	Циншуй	TW	Qingshui District
+2084341	Центральный район	RU	Tsentralny City District	Краснодарский край
+2475606	Цаленджихский муниципалитет	GE	Tsalenjikha Municipality
+2358964	Цурута	JP	Tsuruta
+217990	Цнори	GE	Tsnori
+2238147	Цалкский муниципалитет	GE	Tsalka Municipality
+1003318	Цгутинг	LS	Quthing
+143401	Цана-Эльстер	DE	Zahna-Elster
+2023936	Центральный район	BY	Tsentralny District
+710023	Цзяли	TW	Jiali District
+640586	Цувано	JP	Tsuwano
+4504268	Центральный административный округ	RU	Tsentralny Administrative Okrug
+706720	Цзяоси	TW	Jiaoxi Township
+708216	Цяотоу	TW	Ciaotou District
+190725	Центральный район	RU	Tsentralny Administrative District	Калининградская область
+4504288	Центральный округ	RU	Tsentralniy okrug
+4504351	Центральный район	RU	Tsentralny District	Новосибирская область
+706704	Цицзинь	TW	Cijin District
+4504354	Центральный район	RU	Tsentralny District	Кемеровская область
+712942	Цишань	TW	Cishan District
+570104	Цзиньшань	TW	Jinshan District
+6311390	Цзюньань	CN	Jun'an Town
+4504353	Центральный район	RU	Tsentralny Rayon	Татарстан
+4504359	Центральный район	RU	Tsentralny City District	Самарская область
+228211	Цуффенхаузен	DE	Zuffenhausen
+14413849	Цзычэн	CN	Zicheng
+1709322	Центенери	ZW	Centenary District
+2489909	Цагерский муниципалитет	GE	Tsageri Municipality
+707851	Цзыгуань	TW	Zihguan District
+1203321	Цумагои	JP	Tsumagoi
+4504352	Центральный район	RU	Tsentralny City District	Алтайский край
+706572	Цзянцзюнь	TW	Jiangjyun District
+708677	Цигу	TW	Cigu District
+1204292	Цунан	JP	Tsunan
+1206005	Цуруги	JP	Tsurugi
+4504347	Центральный район	RU	Tsentralny District	Волгоградская область
+1205974	Цуно	JP	Tsuno	Миядзаки
+2636211	Цовинар	AM	Tsovinar
+11113457	Цяотоу	CN	Qiaotou Town
+713047	Цзяньши	TW	Jianshi Township
+32362081	Центральный район	RU	Tsentralny District
+713090	Цедин	TW	Cieding District
+4504363	Центральный район	RU	Tsentralny District	Забайкальский край
+710249	Цытун	TW	Cihtong Township
+4504348	Центральный район	RU	Tsentralny District	Воронежская область
+148126	Царичанка	UA	Tsarychanka
+708391	Цзицзи	TW	Jiji Township
+14280544	Цзянна	CN	Jiangna Town
+4504350	Центральный район	RU	Tsentralny District	Красноярский край
+713742	Цюнлинь	TW	Qionglin Township
+4504360	Центральный территориальный округ	RU	Central District
+11073110	Цябуця	CN	Qabqa
+10882440	Цзинпин	CN	Jingping Town
+13914060	Цинчуань	CN	Qingquan Town
+4505924	Цитбальче	MX	Dzitbalché
+708182	Цзюжу	TW	Jiuru Township
+708094	Цзядун	TW	Jiadong Township
+14279699	Цзиньпин	CN	Jinhe Town
+10917147	Цзицян	CN	Jiqiang
+14262838	Цзиндун	CN	JInping Town
+4506164	Цумань	UA	Tsuman
+4503012	Цаган Аман	RU	Tsagan Aman
+4505870	Циркуны	UA	Tsyrkuny
+1156308	Цуно	JP	Tsuno	Коти
+4504358	Центральный район	RU	Tsentralnyy District, Tver	Тверская область
+713767	Цзаоцяо	TW	Zaoqiao Township
+2017117	Цзыкэтань	CN	Zigortan
+3335216	Целина	RU	Tselina
+14285163	Цыбыху	CN	Cibihu Town
+25425535	Цимоль	MX	Tzimol
+4503745	Целинное	RU	Tselinnoye, Altai Krai	Алтайский край
+11089370	Цзиньчан	CN	Jinchang Town	Шаньси
+769304	церковный приход Кемптон	US	Campton Township
+227092	Цоци-Юрт	RU	Tsotsin-Yurt
+1044023	Царникава	LV	Carnikava
+6154436	Цукакаб	MX	Tzucacab
+14249605	Цуйхуа	CN	Cuihua Town
+3915294	Цхнети	GE	Tskneti
+715951	Цзясянь	TW	Jiasian District
+5319753	Цицантун	MX	Dzidzantún
+14043666	Цзиши	CN	Jishi Town
+4503746	Целинное	RU	Tselinnoye, Kurgan Oblast	Курганская область
+4710924	Церовани	GE	Tserovani
+4505512	Цибанобалка	RU	Tsibanobalka
+14163508	Цинхэ	CN	Qinghe Town
+14101413	Цзинхэ	CN	Jinghe
+5815455	Цилам-Гонсалес	MX	Dzilam González
+5815421	Цан	MX	Dzan
+21843676	Цивильское городское поселение	RU	Tsivilskoye urban settlement
+11145375	Цзэцюй	CN	Zêqu
+4503862	Цементный	RU	Cement
+10900753	Цзяцзепочжангэ	CN	Gyaijêpozhanggê
+10917385	Цзимай	CN	Gyümai
+4684330	Цигломенский округ	RU	Tsiglomensky Territorial Okrug
+736891	Цинкота	HU	Cinkota
+4504204	Центральное сельское поселение	RU	Tsentralny rural settlement
+4503011	Цаганаманское сельское муниципальное образование	RU	Tsaganamanskoye rural municipal division

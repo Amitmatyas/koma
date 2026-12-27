@@ -1,0 +1,2045 @@
+334	سنغافورة	SG	Singapore
+2887	سانتياغو	CL	Santiago
+656	سانت بطرسبرغ	RU	Saint Petersburg
+656	سانت بطرسبرغ	RU	Saint Petersburg		سان بطرسبرغ
+656	سانت بطرسبرغ	RU	Saint Petersburg		سان بطرسبورغ
+656	سانت بطرسبرغ	RU	Saint Petersburg		سانت بطرسبورغ
+1754	ستوكهولم	SE	Stockholm
+3130	سيدني	AU	Sydney
+8684	سول	KR	Seoul
+8684	سول	KR	Seoul		سيول
+8684	سول	KR	Seoul		سييول
+8684	سول	KR	Seoul		سول تكبيولشي
+174	ساو باولو	BR	São Paulo
+174	ساو باولو	BR	São Paulo		ساو بولو
+174	ساو باولو	BR	São Paulo		ساوباولو
+174	ساو باولو	BR	São Paulo		سان باولو
+62	سان فرانسيسكو	US	San Francisco
+11194	سراييفو	BA	Sarajevo
+11194	سراييفو	BA	Sarajevo		سراي بوسنه
+384	إسكوبية	MK	Skopje		سكوبيه
+5083	سياتل	US	Seattle
+6602	ستراسبورغ	FR	Strasbourg
+39420	سوتشي	RU	Sochi
+18013	ساكرامنتو	US	Sacramento
+18013	ساكرامنتو	US	Sacramento		سكرامنتو
+37951	سابورو	JP	Sapporo
+16552	سان دييغو	US	San Diego	كاليفورنيا
+34820	سانتو دومينغو	DO	Santo Domingo
+34820	سانتو دومينغو	DO	Santo Domingo		سانت دومينغو
+34820	سانتو دومينغو	DO	Santo Domingo		سان دمنجو
+34820	سانتو دومينغو	DO	Santo Domingo		سانتو دومنجو
+975	سان أنطونيو	US	San Antonio
+975	سان أنطونيو	US	San Antonio		سان انتونيو تكساس
+975	سان أنطونيو	US	San Antonio		سان انطونيو تكساس
+16553	سان خوسيه	US	San Jose
+17151	سالونيك	GR	Thessaloniki
+23337	سولت ليك سيتي	US	Salt Lake City
+34713	سالزبورغ	AT	Salzburg
+34713	سالزبورغ	AT	Salzburg		سالزبرغ
+34713	سالزبورغ	AT	Salzburg		سالتسبرغ
+34713	سالزبورغ	AT	Salzburg		سالزبورج
+7525	سيفاستوبول	UA	Sevastopol
+5332	ساراتوف	RU	Saratov
+2907	سوكري	BO	Sucre
+5753	سمرقند	UZ	Samarkand
+5823	سبتة	ES	Ceuta
+3070	سان خوسيه	CR	San José
+3110	سان سلفادور	SV	San Salvador
+36947	سالفادور	BR	Salvador
+894	سامارا	RU	Samara
+38022	سانت لويس	US	St. Louis	ميزوري
+38022	سانت لويس	US	St. Louis	ميزوري	سان لويس
+38022	سانت لويس	US	St. Louis	ميزوري	سينت لويس
+376749	جاتجام	BD	Chittagong		سدكاوان
+11462	سورابايا	ID	Surabaya
+28848	سانت بول	US	Saint Paul
+28848	سانت بول	US	Saint Paul		سينت بول مينيسوتا
+28848	سانت بول	US	Saint Paul		سانت بول مينسوتا
+28848	سانت بول	US	Saint Paul		سانت پول مينسوتا
+28848	سانت بول	US	Saint Paul		سينت بول
+28848	سانت بول	US	Saint Paul		سانت باول
+43196	سينسيناتي	US	Cincinnati
+38807	سوفا	FJ	Suva
+38807	سوفا	FJ	Suva		سيوفا
+28515	سبرينغفيلد	US	Springfield	إلينوي
+28515	سبرينغفيلد	US	Springfield	إلينوي	سبرينج فيلد الينوي
+28515	سبرينغفيلد	US	Springfield	إلينوي	سپرنگفيلد الينوي
+28515	سبرينغفيلد	US	Springfield	إلينوي	سبرنغفيلد الينوي
+28515	سبرينغفيلد	US	Springfield	إلينوي	سبرينغفيلد الينوي
+3932	ساو تومي	ST	São Tomé
+38555	سانتا فيه	US	Santa Fe
+38555	سانتا فيه	US	Santa Fe		سانتا فه نيو مكسيكو
+1724	ساربروكن	DE	Saarbrücken
+43509	غواياكيل	EC	Guayaquil		سانتياغو دي غواياكيول
+51103	كالي	CO	Cali		سانتياغو دي كالي
+40811	سوخومي	GE	Sukhumi
+4629	سورت	IN	Surat
+46747	سنداي	JP	Sendai
+46747	سنداي	JP	Sendai		سندايي
+46747	سنداي	JP	Sendai		سينداي
+46747	سنداي	JP	Sendai		سنداي مياغي
+46747	سنداي	JP	Sendai		سيندايي
+46747	سنداي	JP	Sendai		سينداي مياغي
+5196	غروزني	RU	Grozny		سيسينيجا
+19566	سيمفروبول	UA	Simferopol
+2337	سمولينسك	RU	Smolensk
+42622	سوجو	CN	Suzhou
+42622	سوجو	CN	Suzhou		سوتشو
+41963	سري جاياواردنابورا كوتي	LK	Sri Jayawardenepura Kotte
+36262	سانت جونز	AG	St. John's
+36262	سانت جونز	AG	St. John's		سانت جونز انتيغوا وبربودا
+42716	سانت إتيان	FR	Saint-Étienne
+42716	سانت إتيان	FR	Saint-Étienne		سانت اتيين
+2751	سيينا	IT	Siena
+2751	سيينا	IT	Siena		سنقليليه
+43919	سايلم	US	Salem
+43919	سايلم	US	Salem		ساليم اوريغون
+79848	ساوثهامبتون	GB	Southampton
+79848	ساوثهامبتون	GB	Southampton		ساوثمبتون
+41211	سان خوان	US	San Juan	بورتوريكو
+1848	مدينة سان مارينو	SM	San Marino		سان مارينو المدينه
+41547	سانت جورجز	GD	St. George's
+13670	سرقوسة	IT	Syracuse
+13670	سرقوسة	IT	Syracuse		سيراقوسه
+13670	سرقوسة	IT	Syracuse		سيراكوز
+1663	أسبالطو	HR	Split		سبليت
+134635	سايتاما	JP	Saitama
+134635	سايتاما	JP	Saitama		ساييتاما
+81581	سيجد	HU	Szeged
+81581	سيجد	HU	Szeged		سكدين
+81581	سيجد	HU	Szeged		سيغد
+147402	سابوبان، خاليسكو	MX	Zapopan
+170688	سانتا كروز دي لا سييرا	BO	Santa Cruz de la Sierra
+1083	سلرنو	IT	Salerno
+1083	سلرنو	IT	Salerno		ساليرنو
+170115	سري نكر	IN	Srinagar
+170115	سري نكر	IN	Srinagar		سرينغر
+170115	سري نكر	IN	Srinagar		سري نغر
+5343	سارانسك	RU	Saransk
+23157	سومرست	GB	Somerset
+23157	سومرست	GB	Somerset		سومرستشير
+13629	سَسارة	IT	Sassari
+13629	سَسارة	IT	Sassari		ساساري
+160450	سمسون	TR	Samsun
+160450	سمسون	TR	Samsun		سامسون
+11025	سمارانغ	ID	Semarang
+83324	سيبيو	RO	Sibiu
+23051	سونزي	GB	Swansea
+26590	سيوداد خواريز	MX	Ciudad Juárez
+5206	ستافروبول	RU	Stavropol
+41278	أولسان	KR	Ulsan		سان مدينه حاضره
+47045	سان ديني	FR	Saint-Denis
+2766547	سرتوخنبوس	NL	's-Hertogenbosch
+2766547	سرتوخنبوس	NL	's-Hertogenbosch		سيرتوخيمبوس
+49244	سانتا آنا	US	Santa Ana
+47164	سانتا مونيكا	US	Santa Monica
+134514	السويس	EG	Suez
+49236	سانت بيترسبرغ	US	St. Petersburg
+49236	سانت بيترسبرغ	US	St. Petersburg		سانت بيترسبرغ فلوريدا
+81882	سانتوس	BR	Santos
+159288	سانتا باربارا	US	Santa Barbara
+28441	ساو لويز	BR	São Luís
+156752	سومي	UA	Sumy
+20714	سوون	KR	Suwon
+20714	سوون	KR	Suwon		سوون مدينه
+117040	سانتياغو دي كوبا	CU	Santiago de Cuba
+2143	سيكتيفكار	RU	Syktyvkar
+6088	ألساندريا	IT	Alessandria
+83786	شيملا	IN	Shimla		سيملا
+187346	قسنطينة	DZ	Constantine		سيرتا
+131335	سو فولز	US	Sioux Falls
+131335	سو فولز	US	Sioux Falls		سايوكس فال داكوتا الجنوبيه
+131335	سو فولز	US	Sioux Falls		سايوكس فالز داكوتا الجنوبيه
+131335	سو فولز	US	Sioux Falls		سايوكس فالز
+10566	ساسكاتون	CA	Saskatoon
+37792	سانت تروند	BE	Sint-Truiden
+15684	شقوبية	ES	Segovia	قـشتالة وليون	سيجوفيا
+107401	سيواس	TR	Sivas
+107401	سيواس	TR	Sivas		سيفاس
+107401	سيواس	TR	Sivas		سبسطيه تركيا
+107401	سيواس	TR	Sivas		سيواس تركيا
+179833	سومقاييت	AZ	Sumgait
+2082	سانت جونز	CA	St. John's
+128069	سيراكيوز	US	Syracuse	نيويورك
+128069	سيراكيوز	US	Syracuse	نيويورك	سيراكيوز نيويورك
+130212	سيكشفهيرفار	HU	Székesfehérvár
+82500	سانت بولتن	AT	St. Pölten
+13320	سفونة	IT	Savona
+13320	سفونة	IT	Savona		سافونا
+170047	سامراء	IQ	Samarra
+170047	سامراء	IQ	Samarra		سر من راي
+170047	سامراء	IQ	Samarra		سامراي
+25607	سانت غالن	CH	St. Gallen
+187805	سبوكين	US	Spokane
+83813	سافانا	US	Savannah	جورجيا
+486168	سان برناردينو	US	San Bernardino
+105060	سوسنوفييتس	PL	Sosnowiec
+105060	سوسنوفييتس	PL	Sosnowiec		سوسنوفييتش
+134902	ستوك أون ترينت	GB	Stoke-on-Trent
+134902	ستوك أون ترينت	GB	Stoke-on-Trent		ستوك اون ترنت
+49158	سبرينغفيلد	US	Springfield	ماساتشوستس
+209016	سانتا مارتا	CO	Santa Marta
+204271	سان لويس بوتوسي	MX	San Luis Potosí
+36307	سالتا	AR	Salta
+49240	ستوكتون	US	Stockton
+49221	سكوتسديل	US	Scottsdale
+68136	سيون	CH	Sion
+54898	سان كريستوبال دي لا لاغونا	ES	San Cristóbal de La Laguna
+191204	السليمانية	IQ	Sulaymaniyah
+53077	سالتيو	MX	Saltillo
+44255	سان ميغيل دي توكومان	AR	San Miguel de Tucumán
+123196	سديروت		Sderot
+12258	ساباديل	ES	Sabadell
+11711	سيام ريب	KH	Siem Reap
+152027	سان نازير	FR	Saint-Nazaire
+160642	ساليسبري	GB	Salisbury
+160642	ساليسبري	GB	Salisbury		ساليسبري انجلترا
+188304	سندرلاند	GB	Sunderland
+61944	سيماي	KZ	Semey
+44244	سانتا في	AR	Santa Fe
+486439	سيدار رابيدز	US	Cedar Rapids
+168843	ساري	IR	Sari
+193428	ساكاي	JP	Sakai	محافظة أوساكا
+159260	سانتا كلارا	US	Santa Clara	كاليفورنيا
+4803	سوراكارتا	ID	Surakarta
+183002	سورغوت	RU	Surgut
+599416	سينوب	TR	Sinop
+237847	سولابور	IN	Solapur
+209779	ساغاميهارا، كاناغاوا	JP	Sagamihara
+466046	سلا	MA	Salé
+271395	سكرانتون	US	Scranton
+181276	سولنوك	HU	Szolnok
+272093	سنندج	IR	Sanandaj
+466221	سلهت	BD	Sylhet
+135615	سبرينغفيلد	US	Springfield	ميزوري
+49169	ستامفورد	US	Stamford
+192235	سيوداد ديل استي	PY	Ciudad del Este
+51679	سايبان	US	Saipan
+486877	ساوث بند	US	South Bend
+14499	ساماريندا	ID	Samarinda
+319804	سانيا	CN	Sanya
+185084	سعرد	TR	Siirt
+274584	سان بيدرو سولا	HN	San Pedro Sula
+488125	ساليناس	US	Salinas
+170287	سوبتيتسا	RS	Subotica
+196489	سترليتاماك	RU	Sterlitamak
+68965	سولوتورن	CH	Solothurn
+68965	سولوتورن	CH	Solothurn		سولوثورن
+348972	سقز	IR	Saqqez
+643883	سيالكوت	PK	Sialkot
+19344	سان بيدرو دي لا باز	CL	San Pedro de la Paz
+13121	الست	BE	Aalst
+160483	خيوس	GR	Chios		ساقز
+26476	سوندسفال	SE	Sundsvall
+200942	سويندون	GB	Swindon
+217426	سويتو	ZA	Soweto
+33581	سلوفيانسك	UA	Sloviansk
+191652	سانت أندري	BR	Santo André
+6494	سالخارد	RU	Salekhard
+44253	سانتياغو ديل استيرو	AR	Santiago del Estero
+9863	سالم	IN	Salem
+184403	ساو برناردو دو كامبو	BR	São Bernardo do Campo
+196486	ستاري اوسكول	RU	Stary Oskol
+42108	سيونغنام	KR	Seongnam
+211590	سانتا كلارا	CU	Santa Clara
+244004	سطيف	DZ	Sétif
+44241	سان خوان، الأرجنتين	AR	San Juan
+156882	ساموس	GR	Samos
+58695	سانغتشو	CN	Cangzhou
+190005	سينفويغوس	CU	Cienfuegos
+491132	سانتا كلاريتا	US	Santa Clarita
+190499	سفرودفنسك	RU	Severodvinsk
+212991	سانتا روسا	US	Santa Rosa
+185332	ساتو ماري	RO	Satu Mare
+162413	سرت	LY	Sirte
+54140	سالم	US	Salem	ماساتشوستس
+242895	سَهَارَنبور	IN	Saharanpur
+189288	ستراتفورد	GB	Stratford-upon-Avon
+273779	سانت لويس	SN	Saint-Louis
+147738	ساينت هيلير	JE	Saint Helier
+178385	سليفن	BG	Sliven
+46400	سجاوة	RO	Suceava
+188901	سوروكابا	BR	Sorocaba
+10126	سيرانغ	ID	Serang
+208459	سانيفال	US	Sunnyvale
+26906	سيوداد بوليفار	VE	Ciudad Bolívar
+210307	سيوداد نيزاهوال كويوتل	MX	Ciudad Nezahualcóyotl
+83114	سان غونتشالو	BR	São Gonçalo
+92689	سوبوت	PL	Sopot
+173338	ستنيي	ME	Cetinje
+193722	سرغيايف بوساد	RU	Sergiyev Posad
+203995	ساوثند أون سي	GB	Southend-on-Sea
+6157	سينايوكي	FI	Seinäjoki
+193443	سالافات	RU	Salavat
+191642	ساو جوزيه دوس كامبوس	BR	São José dos Campos
+335506	سالتو	UY	Salto
+390583	سوري، كولومبيا البريطانية	CA	Surrey
+15757	سوزدال	RU	Suzdal
+20929	سيجونغ	KR	Sejong
+194067	سربوخوف	RU	Serpukhov
+105048	سووبسك	PL	Słupsk
+360643	سوزو	CN	Suzhou
+209766	ساغا	JP	Saga
+193821	سومور	FR	Saumur
+12245	ستانلي	FK	Stanley
+5087	سيليجري	IN	Siliguri
+56134	سالامانكا	CL	Salamanca
+26518	سودرتاليا	SE	Södertälje
+92297	سينبينغ	CN	Siping
+4686	سلافونسكي برود	HR	Slavonski Brod
+159232	سانتا كروز	US	Santa Cruz
+44217	سان سلفادور دي خوخوي	AR	San Salvador de Jujuy
+192181	ساو جوزية دو ريو بريتو	BR	São José do Rio Preto
+249994	سين شو	TW	Hsinchu City
+68614	سامينغ	CN	Sanming
+211907	سلاو	GB	Slough
+79804	سيتكا	US	Sitka
+168330	سخنين		Sakhnin
+57787	سوتشيان	CN	Suqian
+236083	سووالكي	PL	Suwałki
+739664	سانتا آنا مونيسباليتي	SV	Santa Ana
+204709	سخيدام	NL	Schiedam
+160584	سفرودونتسك	UA	Siverskodonetsk
+169943	سان ماتيو	US	San Mateo
+331661	سيوداد فكتوريا	MX	Ciudad Victoria
+243293	سيكوندي تاكورادي	GH	Sekondi-Takoradi
+487988	سانت أوغسطين	US	St. Augustine
+2219	سيزران	RU	Syzran
+106268	ستارغارد	PL	Stargard
+18655	ستوكبورت	GB	Stockport
+349985	سويهوا	CN	Suihua
+5647	سوفتسك	RU	Sovetsk
+217568	سيريكوندا	GM	Serekunda
+489255	سو سيتي	US	Sioux City
+68986	سان موريتز	CH	St. Moritz
+847610	سرمبن	MY	Seremban
+192119	سيساك	HR	Sisak
+323414	سيمي فالي	US	Simi Valley
+491540	ساراسوتا	US	Sarasota
+404636	سانمنشيا	CN	Sanmenxia
+2292517	سكيكدة	DZ	Skikda
+193226	سارنده	AL	Sarandë
+1134454	سانتا آنا دي كورو	VE	Coro
+868631	سكھر	PK	Sukkur
+156243	سينويجو	KP	Sinuiju
+13127	سينت نيكلاس	BE	Sint-Niklaas
+189769	سالجوتارجان	HU	Salgótarján
+852276	سيدي بلعباس	DZ	Sidi Bel Abbès
+328000	ساسيبو	JP	Sasebo
+319813	سيدلس	PL	Siedlce
+653510	سويتا	JP	Suita
+426644	سوينينغ	CN	Suining
+14950	سينسهايم	DE	Sinsheim
+828357	سن شاين كوست	AU	Sunshine Coast
+855997	سركودا	PK	Sargodha
+740833	سانتا ماريا، ريو غراندي دو سول	BR	Santa Maria
+193898	سفيرومورسك	RU	Severomorsk
+71401	سويزهو	CN	Suizhou
+6226	سانت ألبانز	GB	St Albans
+44162	سان فرناندو ديل فالي دي كاتاماركا	AR	San Fernando del Valle de Catamarca
+316887	سن بول ريونيون	FR	Saint-Paul
+10395	سيربون	ID	Cirebon
+59698	سواكوبموند	NA	Swakopmund
+207311	سوزوكا	JP	Suzuka
+182428	سيليسترا	BG	Silistra
+210987	سالو	FI	Salo
+333476	سيغو	ML	Ségou
+722827	سيكاسو	ML	Sikasso
+203403	سانت جون، كندا	CA	Saint John
+1972013	سلفيت		Salfit
+49012	سان لويس أوبيسبو	US	San Luis Obispo
+51687	سوربرايز	US	Surprise
+249884	سان بيير	FR	Saint-Pierre	ريونيون
+876876	سوبانغ جايا	MY	Subang Jaya
+193177	سدمارة	PL	Sandomierz
+331380	سكنيكتادي	US	Schenectady
+643953	سانتا ماريا	US	Santa Maria
+189761	سكشرد	HU	Szekszárd
+139229	ساغينيه	CA	Saguenay
+820235	سان كريستوبال	VE	San Cristóbal
+272254	ساو فيسنتي	BR	São Vicente
+196384	سولكامسك	RU	Solikamsk
+126805	سانت كاثرينز	CA	St. Catharines
+927243	ستيرلينغ هايتس	US	Sterling Heights
+201729	سانوك	PL	Sanok
+52472	سانت جورج	US	St. George
+211629	سباركس	US	Sparks
+189295	سيروف	RU	Serov
+44243	سان لويس	AR	San Luis
+202422	سالاميس	GR	Salamis Island
+47952	سالفورد	GB	Salford
+92364	سونغيوان	CN	Songyuan
+196479	ستارايا روسا	RU	Staraya Russa
+672458	سان ميغيل	SV	San Miguel
+683512	سافونلينا	FI	Savonlinna
+388108	سوهاج	EG	Sohag
+925598	سان أنجيلو	US	San Angelo
+845720	سانكتي سبريتوس	CU	Sancti Spíritus
+190002	سلايغو	IE	Sligo
+158923	ستري	UA	Stryi
+319959	سان لورون دي ماروني	FR	Saint-Laurent-du-Maroni
+137203	سانداكان	MY	Sandakan
+194037	سيراين	BE	Seraing
+22642	سرغومين	FR	Sarreguemines
+745120	سانت جوزيف	US	St. Joseph	ميزوري
+204475	سومبور	RS	Sombor
+659450	سانتاريم	BR	Santarém
+194338	ساو كارلوس	BR	São Carlos
+914884	ساندي سبرينغز	US	Sandy Springs
+750443	سافانخت	LA	Kaysone Phomvihane
+54344	سكيلفتيا	SE	Skellefteå
+193909	سيفرسك	RU	Seversk
+185678	سان بيير	FR	Saint-Pierre	سان بيير وميكلون
+667738	سان برونو	US	San Bruno
+202362	سفنتو جيورجي	RO	Sfântu Gheorghe
+851034	سان ليندرو	US	San Leandro
+631915	سان رافاييل	US	San Rafael
+39526	سليمة	MT	Sliema
+79724	سبرينغدل	US	Springdale
+21180	سيلكيبورج	DK	Silkeborg
+180775	سينت-يانس-مولينبيك	BE	Molenbeek-Saint-Jean/Sint-Jans-Molenbeek
+40325	سبرينغفيلد	US	Springfield	أوهايو
+174262	سان بيتر بورت	GG	Saint Peter Port
+506411	سان ماركوس	US	San Marcos	كاليفورنيا
+487500	سبيتال دراو	AT	Spittal an der Drau
+193522	ساروف	RU	Sarov
+79941	سلما	US	Selma
+765553	سبزوار	IR	Sabzevar
+609831	سان بيدرو	CI	San-Pédro
+193505	سارابول	RU	Sarapul
+743521	سكاربورو	GB	Scarborough
+505807	ساريوون	KP	Sariwon
+206957	سيرس	GR	Serres
+49199	سومرفيل	US	Somerville
+734442	سوكا	JP	Sōka-shi
+337636	سان سباستيان سير لوار	FR	Saint-Sébastien-sur-Loire
+54756	ساندفيكن	SE	Sandviken
+63964	سارنين	CH	Sarnen
+688275	ساو ليوبولدو	BR	São Leopoldo
+207748	سيلاما	EE	Sillamäe
+650630	سليقية	TR	Silifke
+459690	ساو جواو دي ميريتي	BR	São João de Meriti
+605472	سان رامون	US	San Ramon
+153647	سانت هلنز	GB	St Helens
+5460	ستيلينبوش	ZA	Stellenbosch
+478818	ساو خوسيه دوس بينيايس	BR	São José dos Pinhais
+26837	سورونغ	ID	Sorong
+7830	سوداق		Sudak
+387322	سينتينيال	US	Centennial
+337530	سار	TD	Sarh
+107582	سسيس	LV	Cēsis
+48814	ستروميكا	MK	Strumica
+867586	السلط	JO	Salt
+780534	سومبي	AO	Sumbe
+39865	سپه	BE	Spa
+10397	سوكابومي	ID	Sukabumi
+914055	سان نيكولاس دي لوس غارزا	MX	San Nicolás de los Garza
+719	ساغيناو	US	Saginaw
+63931	ستانس	CH	Stans
+44215	سانتا روزا	AR	Santa Rosa
+1768653	السموع		as-Samu
+927537	سيرا	BR	Serra
+982353	سان ماركوس	US	San Marcos	تكساس
+838772	سوث غيت	US	South Gate
+311099	السويداء	SY	Suwayda
+675070	سان كليمينتي	US	San Clemente
+837093	ستاخانوف	UA	Kadiivka
+207074	سلاتينا	RO	Slatina
+15335	سوسنوفاي بور	RU	Sosnovy Bor
+196498	ستوبينو	RU	Stupino
+79891	سييرا فيستا	US	Sierra Vista
+2448062	سلوان		Silwan
+967648	ساو كايتانو دو سول	BR	São Caetano do Sul
+944769	سيلشار	IN	Silchar
+765518	ساوة	IR	Saveh
+736834	سانت كلاود	US	St. Cloud
+70231	سلافوتيتش	UA	Slavutych
+499493	سيتو، آيتشي	JP	Seto
+3183470	سيغتونا	SE	Sigtuna
+1015654	سانتو دومينغو	EC	Santo Domingo
+486985	سالزفيدل	DE	Salzwedel
+463165	سو ساينت ماري	CA	Sault Ste. Marie
+768506	سكود	TR	Söğüt
+504690	ساكاتا، ياماغاتا	JP	Sakata
+201243	سلوتسك	BY	Slutsk
+15640	سان خوان ديسباي	ES	Sant Joan Despí
+216897	سويرك	TR	Siverek
+487212	سيدار سيتي	US	Cedar City
+863576	سلونيم	BY	Slonim
+1043513	سينسليخو	CO	Sincelejo
+194438	سيباي	RU	Sibay
+196397	سورتافالا	RU	Sortavala
+19795	ستيفينيدج	GB	Stevenage
+755566	سالزبوري	US	Salisbury
+681340	سيوداد أوبريجون	MX	Ciudad Obregón
+498011	ساكورا	JP	Sakura
+40268	سبرينغفيلد	US	Springfield	أوريغن
+738748	سيتوي	MM	Sittwe
+578221	سيسيرو	US	Cicero	إلينوي
+773432	سانت تشارلز	US	St. Charles	ميزوري
+685224	سايبريس	US	Cypress
+201393	ساليهورسك	BY	Salihorsk
+193636	سفوبودني	RU	Svobodny
+72704	سودجا	RU	Sudzha
+27469	سكاكا	SA	Sakakah
+462840	سبيشسكا نوفا فيس	SK	Spišská Nová Ves
+156053	سربرنيتسا	BA	Srebrenica
+2734	سكرينفيتسه	PL	Skierniewice
+503146	ستاروغراد غرانسكي	PL	Starogard Gdański
+768007	ساوثهافن	US	Southaven
+523778	ساهيوال	PK	Sahiwal
+658402	سيتروس هيايتس	US	Citrus Heights
+183228	سالفيلدن	AT	Saalfelden am Steinernen Meer
+580649	سيلايا	MX	Celaya
+737670	سوزانو	BR	Suzano
+488545	سبايكينيسه	NL	Spijkenisse
+429215	سنغالي	IN	Sangli
+938739	سان لورينزو	PY	San Lorenzo
+575316	سيرريتوس	US	Cerritos
+196386	سولنتشنوغورسك	RU	Solnechnogorsk
+342428	سوفولك	US	Suffolk
+840951	سورات ثاني	TH	Surat Thani
+173813	ستانفورد	US	Stanford
+1048700	سيبو	MY	Sibu
+51878	سان فيتو دي نورماني	IT	San Vito dei Normanni
+927122	سووث سان فرانسيسكو	US	South San Francisco
+193662	سفيروبايكالسك	RU	Severobaykalsk
+23070	سنيك	NL	Sneek
+397343	سوليهل	GB	Solihull
+213296	سينايا	RO	Sinaia
+794813	سونجيا	TZ	Songea
+465698	سيغولدا	LV	Sigulda
+10124	سيليغون	ID	Cilegon
+55740	سان فرناندو، الفلبين	PH	San Fernando
+195662	سلافيانسك-نا-كوباني	RU	Slavyansk-na-Kubani
+42113	سيهيونغ	KR	Siheung
+673275	سودو	ET	Wolaita Sodo
+18207676	سيهانوكفيل	KH	Sihanoukville
+753891	سان ميغيل دي الليندي	MX	San Miguel de Allende
+318404	سيلفاسا	IN	Silvassa
+750679	السماوة	IQ	Samawah
+923780	سان جوان كابيسترانو	US	San Juan Capistrano
+161970	ساكي		Saky
+953437	سان غابريل	US	San Gabriel
+192888	سموليان	BG	Smolyan
+499047	سادو	JP	Sado
+633945	ساجيو	JP	Saijo
+605224	سيرجان	IR	Sirjan
+115465	سييغو دي افيلا	CU	Ciego de Ávila
+14169	سينغكوانغ	ID	Singkawang
+200709	سلوبيش	PL	Słubice
+34106	سارنيا	CA	Sarnia
+247248	سنبل	IN	Sambhal
+80041	سيدونا	US	Sedona
+214948	سغليد	HU	Cegléd
+502250	ستونتون	US	Staunton
+42103	سوغوبو	KR	Seogwipo
+846939	سبانيش تاون	JM	Spanish Town
+181550	سلايوديانكا	RU	Slyudyanka
+207736	سنت أندروز	GB	St Andrews
+193473	سالسك	RU	Salsk
+11021	سالاتيغا	ID	Salatiga
+390798	سانتاندري	HU	Szentendre
+406037	سونياتي	GH	Sunyani
+917836	سروج	TR	Suruç
+1140136	سيوداد دي لا باز	GQ	Ciudad de la Paz
+988065	سبوكان فالي	US	Spokane Valley
+927163	ساراتوغا	US	Saratoga	كاليفورنيا
+646912	سانو، توتشيغي	JP	Sano
+1861984	سيبرانغ بيراي	MY	Seberang Perai
+976955	سكردو	PK	Skardu
+577891	سانت لويس الشرقية	US	East St. Louis
+755741	سيلفر سبرينغ	US	Silver Spring
+869403	سيوداد دي لا كوستا	UY	Ciudad de la Costa
+751140	ستالووا وولا	PL	Stalowa Wola
+923845	سان ديماس	US	San Dimas
+173849	ساو خوسيه	BR	São José
+852714	ستيلووتر	US	Stillwater	أوكلاهوما
+582212	سيدار فولز	US	Cedar Falls
+52470	ساندي	US	Sandy	يوتا
+770470	ستاركفيل	US	Starkville
+824009	ساياما	JP	Sayama
+1650620	سالينا	US	Salina
+15471	سان أدريان دي بيزوس	ES	Sant Adrià de Besòs
+846406	سان فيرناندو	US	San Fernando
+818019	سطات	MA	Settat
+773325	سبارتانبرغ	US	Spartanburg
+1801321	سلمنكا	MX	Salamanca
+581562	ساتارا	IN	Satara
+15918	سلوفينج غرادتس	SI	Slovenj Gradec
+141977	سان جان سور ريشليو	CA	Saint-Jean-sur-Richelieu
+671757	سيركاكولم	IN	Srikakulam
+923799	سانتي	US	Santee
+845097	سوكودي	TG	Sokodé
+196357	سنجينسك	RU	Snezhinsk
+320519	سيناكي	GE	Senaki
+215723	سلوبوزيا	RO	Slobozia
+593039	سيل بيتش	US	Seal Beach
+1013537	سنغاراجا	ID	Singaraja
+490883	سري جانجانجر	IN	Sri Ganganagar
+847607	ساندا، هيوغو	JP	Sanda
+156858	ستروغا	MK	Struga
+745074	سرادية	PL	Sieradz
+988159	ساوثفيلد	US	Southfield
+1144357	ساراتوغا سبرينغس	US	Saratoga Springs
+115323	سومباوانغا	TZ	Sumbawanga
+208260	سان بول دي فينس	FR	Saint-Paul-de-Vence
+876176	سلجوق	TR	Selçuk
+629584	سوسانفيلي	US	Susanville
+990764	سان فرناندو دي أبوري	VE	San Fernando de Apure
+390587	ساموبور	HR	Samobor
+15309	سرتولوفو	RU	Sertolovo
+991435	سيوداد ديل كارمن	MX	Ciudad del Carmen
+495821	سوكو	JP	Saku
+383234	سان كارلوس	US	San Carlos
+781510	سانتا كروز دو سول	BR	Santa Cruz do Sul
+680596	سان بيدرو دي ماكوريس	DO	San Pedro de Macorís
+56136	سان برناردو	CL	San Bernardo
+106909	سترينغنس	SE	Strängnäs
+208098	سيسيميوت	GL	Sisimiut
+219595	سميلا	UA	Smila
+841226	سيتي لاغواس	BR	Sete Lagoas
+850869	سان مارينو	US	San Marino
+985265	سان جاسينتو	US	San Jacinto
+1011435	سفيتلوفودسك	UA	Svitlovodsk
+611867	سنار	SD	Sengs
+496431	ساكايميناتو	JP	Sakaiminato
+983863	سان بابلو	US	San Pablo
+852581	سووث باسادينا	US	South Pasadena
+786770	سانفورد	US	Sanford	فلوريدا
+984577	سوبريور	US	Superior	ويسكونسن
+39625	سوان	AM	Sevan
+942135	سوماري	BR	Sumaré
+42112	سون تشون	KR	Suncheon
+192898	سيلفوس	IS	Selfoss
+513727	سامتريديا	GE	Samtredia
+749283	سان خوان ديل مونتي	PH	San Juan
+463937	سانت توماس	US	Saint Thomas
+1949422	ساهارسا	IN	Saharsa
+80018	سان لويس	US	San Luis
+23044	سان رافائيل	AR	San Rafael
+15720	ساتسوماسينداي	JP	Satsumasendai
+980040	سيدار بارك	US	Cedar Park
+1006367	ساو خوسيه دي ريبامار	BR	São José de Ribamar
+39551	سيسيان	AM	Sisian
+1023712	سان فرناندو، ترينيداد وتوباغو	TT	San Fernando
+15311	سلانتسي	RU	Slantsy
+193595	سفتلوغورسك	RU	Svetlogorsk
+983849	ستانتون	US	Stanton	كاليفورنيا
+828729	ساوساليتو	US	Sausalito
+850344	ساكودو	JP	Sakado
+193580	سايانوغورسك	RU	Sayanogorsk
+73022	سيتارد	NL	Sittard
+510413	سولانا	PE	Sullana
+1010203	سمتر	US	Sumter
+76010	سانتا روزا	PH	Santa Rosa
+377965	سان نيكولاس دي لوس آرويوس	AR	San Nicolás de los Arroyos
+988741	سانت لويس بارك	US	St. Louis Park
+196415	سوسنغورسك	RU	Sosnogorsk
+864675	سان خوسيه ديل غوافياري	CO	San José del Guaviare
+750760	سليدريخت	NL	Sliedrecht
+942122	سابوكايا دو سول	BR	Sapucaia do Sul
+324394	سارناث	IN	Sarnath
+605521	ستارا لوبوفنا	SK	Stará Ľubovňa
+992507	سبرينغ فالي	US	Spring Valley	نيفادا
+6992	آلسدورف	DE	Alsdorf	شمال الراين-وستفاليا
+817273	سانجو	JP	Sanjō-shi
+524349	سيحان	TR	Seyhan
+488314	آلسفلد	DE	Alsfeld
+975549	سيغوين	US	Seguin
+868647	ساوثبورت	GB	Southport
+11592	سونوما	US	Sonoma
+40584	سان فرناندو	PH	San Fernando
+988919	ستايتسبورو	US	Statesboro
+127026	ساكوراي	JP	Sakurai
+795595	سونغكلا	TH	Songkhla
+193082	سفيشتوف	BG	Svishtov
+822559	سولفانغ	US	Solvang
+482552	سبانيش فورك	US	Spanish Fork
+986634	سولت سانت ماري	US	Sault Ste. Marie
+2028813	ساليسبري	US	Salisbury
+594171	سيريس	US	Ceres
+5984	سيبولغا	ID	Sibolga
+983747	سانتا باربرا دي أويستي	BR	Santa Bárbara d'Oeste
+1243772	سمنود	EG	Samannud
+250485	سوتشاتشيفسكي	PL	Sochaczew
+16938	سان دورليجو ديلا فالي	IT	San Dorligo della Valle
+196483	ستارودوب	RU	Starodub
+42105	سيوسان	KR	Seosan
+840957	السويدية	TR	Samandağ
+503818	سوكورو	US	Socorro	نيو مكسيكو
+1963483	سيوداد لوبيز ماتيوس	MX	Ciudad López Mateos
+180192	سينوب	BR	Sinop
+989418	ستوكتون أون تيز	GB	Stockton-on-Tees
+965754	سان فيليبي، فنزويلا	VE	San Felipe
+985348	سانتا باولا	US	Santa Paula
+1798241	سانتا كاترينا	MX	Santa Catarina
+1022954	سانت كلير شورز	US	St. Clair Shores
+847598	ساباي، فوكوي	JP	Sabae
+251022	سانت جوهان إم بونجاو	AT	St Johann im Pongau
+873536	سوجا	JP	Sōja-shi
+482879	سبرينغفيل	US	Springville
+193569	ساتكا	RU	Satka
+1815367	سيرامبور	IN	Serampore
+526318	سانتانا دي بارنايبا	BR	Santana de Parnaíba
+988209	ساماميش	US	Sammamish
+983602	سووث لاك تاهوي	US	South Lake Tahoe
+685509	سانتياغو دي فيراغواس	PA	Santiago de Veraguas
+669979	سان جليان	MT	St. Julian's
+1000927	سوكال	UA	Sokal
+592526	سفيون		Savyon
+69484	سبيز	CH	Spiez
+723246	سانتا تكلا، السلفادور	SV	Santa Tecla
+857202	سانوكي، كاغاوا	JP	Sanuki
+4531	السلطانية	IR	Soltaniyeh
+1012854	سوك	TR	Söke
+646847	سوديغوارا	JP	Sodegaura
+819664	سوكاغاوا	JP	Sukagawa
+990342	ساكاي، فوكوي	JP	Sakai
+42163	سانغجو	KR	Sangju
+196374	سوفتسكايا غافان	RU	Sovetskaya Gavan
+79709	سيرسي	US	Searcy
+917693	سانتانا دو ليفرامينتو	BR	Santana do Livramento
+193575	سافونوفو	RU	Safonovo
+855059	ساكايدي، كاغاوا	JP	Sakaide
+2898808	السيلة الحارثية		Silat al-Harithiya
+1012881	سلوبي	TR	Silopi
+966486	سيداليا	US	Sedalia
+76001	سان بابلو	PH	San Pablo
+868700	سنتراليا	US	Centralia
+640798	سينيلتيكوف	UA	Synelnykove
+1020659	سنجان	TR	Sincan district
+608207	ساندوسكي	US	Sandusky
+5665	سفتلي	RU	Svetly
+847546	سايكي، أويتا	JP	Saiki
+196446	سابسك-دالني	RU	Spassk-Dalny
+983593	سيلما	US	Selma	كاليفورنيا
+754788	سنينا	SK	Snina
+958676	سميرنا	US	Smyrna	جورجيا
+986325	سفاجا	EG	Safaga
+993749	سنرايز مانور	US	Sunrise Manor
+917540	سيتي أوف كوميرسي	US	Commerce
+146551	سفاليافا	UA	Svaliava
+1764163	سانتو أنطونيو دي جيسوس	BR	Santo Antônio de Jesus
+216978	سيني، كرواتيا	HR	Sinj
+462985	سوانيز	BE	Soignies
+331566	ساندانسكي	BG	Sandanski
+986900	سيسيدي	US	Seaside
+271925	سوزوبول	BG	Sozopol
+643878	سيتسو	JP	Settsu
+28031	سفينبورغ	DK	Svendborg
+862658	ستيلووتر	US	Stillwater	منيسوتا
+694840	سائو غابريل دا كاشويرا	BR	São Gabriel da Cachoeira
+985072	سيتاك	US	SeaTac
+990163	سترلينغ	US	Sterling
+861239	سانيو-أونودا	JP	Sanʼyō-Onoda
+987345	ستاروبيلسك	UA	Starobilsk
+152748	سانت فيث	BE	Sankt Vith
+984721	ستيمبوت سبرينغز	US	Steamboat Springs
+79577	سكوتسبورو	US	Scottsboro
+1944489	سان بيدرو جارزا غارسيا	MX	San Pedro Garza García
+196525	سوسومان	RU	Susuman
+986432	ستوبنفيل	US	Steubenville
+873528	سانمو	JP	Sanmu
+985256	سوليداد	US	Soledad
+765806	سلماس	IR	Salmas
+196378	سوكول	RU	Sokol
+553956	ستيتسفيل	US	Statesville
+995727	ساكابا	BO	Sacaba
+26065	ساوث برلنغتون	US	South Burlington
+576937	ستاري قرم	UA	Staryi Krym
+942235	سانتا لوزيا، ميناس جيرايس	BR	Santa Luzia
+54522	سترونجولي	IT	Strongoli
+1000642	سوميت	US	Summit	نيوجيرسي
+180082	سترجفوي	RU	Strezhevoy
+948045	سانتا ف سبرينغس	US	Santa Fe Springs
+715946	سون تشون	KP	Sunchon
+1100303	سيغيري	GN	Siguiri
+1649301	ساريبول	AF	Sar-e Pol
+7395483	سا با	VN	Sa Pa
+259466	سينج	HR	Senj
+179841	سيوداد اكونا	MX	Ciudad Acuña
+681999	سان فرانسيسكو دي ماكوريس	DO	San Francisco de Macorís
+928701	سانت كلود	US	St. Cloud
+15306	سفتوغورسك	RU	Svetogorsk
+674320	سيرو دي باسكو	PE	Cerro de Pasco
+985536	سكوكي	US	Skokie
+2909143	سنجل		Sinjil
+369628	ساموتو، هيوغو	JP	Sumoto
+846338	سوا	JP	Suwa
+981525	ستيفنفيل	US	Stephenville
+50180	سانتياغو	PH	Santiago
+855634	سيرووي	BW	Serowe
+914860	ساهوريتا	US	Sahuarita
+79477	سيلاكاوغا	US	Sylacauga
+194670	سكوبين	RU	Skopin
+105520	سميليوكي	RU	Semiluki
+10895	سان جيميني	IT	San Gemini
+193906	سفيرويرالسك	RU	Severouralsk
+1796467	ساو لورينكو دا ماتا	BR	São Lourenço da Mata
+215177	سكاجن	DK	Skagen
+79767	سافورد	US	Safford
+860647	سكي غيفو	JP	Seki
+1014248	سونسوناتي، السلفادور	SV	Sonsonate
+1645080	سيمويس فيلهو	BR	Simões Filho
+750407	سينيتسا	SK	Senica
+750224	ستراكونيتسه	CZ	Strakonice
+755698	سفيتافي	CZ	Svitavy
+651744	ساندفيكا	NO	Sandvika
+978175	سولفر سبرينغز	US	Sulphur Springs
+979796	سنايدر	US	Snyder
+1763574	ساو ماتيوس	BR	São Mateus
+3240318	سابولبا	US	Sapulpa
+2321558	سبرينغ هيل	US	Spring Hill	فلوريدا
+193586	سايانسك	RU	Sajanshk
+1797298	سرسا	IN	Sirsa
+204087	سويسون سيتي	US	Suisun City
+383278	سولانا بيتش	US	Solana Beach
+193604	سفتلوغراد	RU	Svetlograd
+732986	سالاسبليس	LV	Salaspils
+1994845	سانتانا	BR	Santana
+1754389	سينا مادويرا	BR	Sena Madureira
+823955	ساغاي، ياماغاتا	JP	Sagae
+985365	سيوداد ماديرو	MX	Ciudad Madero
+196392	سوروتشينسك	RU	Sorochinsk
+986314	سترونغسفيل	US	Strongsville
+983435	سان خوسيه دي مايو	UY	San José de Mayo
+996433	سميرنا	US	Smyrna	تينيسي
+1020484	ساتباييف		Satpayev
+983845	سووث إل مونتي	US	South El Monte
+79919	سيوارد	US	Seward	ألاسكا
+80092	سنتر بوينت	US	Center Point
+1044814	سانيسايد	US	Sunnyside
+134678	سان أندريس	CO	San Andrés
+174427	سانجر	US	Sanger
+1000166	ساوث بورتلاند	US	South Portland
+1020696	سيالي	PH	Silay
+939389	سكارا	SE	Skara
+838809	سينان	JP	Sennan
+1251234	ساديكاباد	PK	Sadiqabad
+1013249	سيكاوكوس	US	Secaucus
+985526	سيلفر سيتي	US	Silver City
+727383	سوكولوف	CZ	Sokolov
+868971	ساتي	JP	Satte
+141263	سيليبي-فيكوي	BW	Selebi-Phikwe
+991209	ستيفنز بوينت	US	Stevens Point
+939127	سانت ألبرت	CA	St. Albert
+257780	ألسرغروند	AT	Alsergrund
+932261	سيدني	CA	Sydney
+502230	سالم	US	Salem	فرجينيا
+39678	ستيبانافان	AM	Stepanavan
+42109	سوكوتشو	KR	Sokcho
+75621	سَلَمِيِّة	SY	Salamiyah
+193557	ساسوفو	RU	Sasovo
+696456	سوما	JP	Sōma-shi
+842810	السمارة		Smara
+1007079	ستو	US	Stow	أوهايو
+988156	سليدل	US	Slidell
+648732	سانت ديفيدز	GB	St Davids
+988744	ستيوارت	US	Stuart
+462766	سولان	IN	Solan
+10907	سترونكوني	IT	Stroncone
+196531	سيسرت	RU	Sysert
+467020	سوسبيل	FR	Sospel
+852772	سيرينسيستر	GB	Cirencester
+457820	سانجات	FR	Sangatte
+981346	سبرينغ	US	Spring
+5787	سابانغ	ID	Sabang
+913220	ساندبوينت	US	Sandpoint
+193922	سغجا	RU	Segezha
+482618	ساراتوغا سبرينغز	US	Saratoga Springs
+194693	سلافغورود	RU	Slavgorod
+732433	ساجور		Sajur
+932699	سان ميغيليتو	PA	San Miguelito District
+1640261	سالينا كروز	MX	Salina Cruz
+740756	ستراتفورد	CA	Stratford
+1650613	سانت هيلين	US	St. Helens
+973729	ساوثلايك	US	Southlake
+1594054	سميثتاون	US	Smithtown
+385327	ساو بورخا	BR	São Borja
+847577	سوسونو	JP	Susono
+724182	سانت ايفيس	GB	St Ives
+953567	سونورا	US	Sonora	كاليفورنيا
+2018200	سانفورد	US	Sanford	مين
+42102	سامتشوك	KR	Samcheok
+1022733	سيل	GB	Sale
+42100	ساتشيون	KR	Sacheon
+2631643	ساوثهامبتون	US	Southampton
+2022913	سانفورد	US	Sanford	كارولاينا الشمالية
+2414524	سفاتوفو	UA	Svatove
+850461	سوزاكا	JP	Suzaka
+2898957	سيلَة الظَھْر		Silat adh Dhahr
+976904	سيدار هيل	US	Cedar Hill
+1998315	سيمور	US	Seymour	إنديانا
+986174	سيباستيان	US	Sebastian
+988276	ساليدا	US	Salida
+196402	سوسنوفوبورسك	RU	Sosnovoborsk
+1442470	سانتونيا	ES	Santoña
+871209	سولويزي	ZM	Solwezi
+998626	سيدني	US	Sidney	أوهايو
+194623	سيم، تشيليابينسك أوبلاست	RU	Sim
+196359	سوبينكا	RU	Sobinka
+981845	سويتواتر	US	Sweetwater	تكساس
+751154	سوساكي، كوتشي	JP	Susaki
+1001891	ساكو	US	Saco
+584473	إلسترفيردا	DE	Elsterwerda
+754790	سينتس	SK	Senec
+959484	سكوتسبلوف	US	Scottsbluff
+598266	سكوتس فالي	US	Scotts Valley
+575126	سينتراليا	US	Centralia
+1001927	ساستاملا	FI	Sastamala
+79475	سوميرتون	US	Somerton
+696394	ساكورا، توتشيغي	JP	Sakura
+837478	سابينوف	SK	Sabinov
+482405	سيراكيوز	US	Syracuse	يوتا
+153331	سينغيدا	TZ	Singida
+193724	سلافكوف أو برنا	CZ	Slavkov u Brna
+132189	سان مارك	HT	Saint-Marc
+54273	سنترال فولز	US	Central Falls
+955690	سنجار	IQ	Sinjar
+196377	سوفتسكاي، أوكروغ خانتي-مانسي الذاتية	RU	Sovetsky
+33418	سوك ترانج	VN	Sóc Trăng
+1018173	ساجينغ	MM	Sagaing
+70598	سكفيرا	UA	Skvyra
+141724	سان جيروم	CA	Saint-Jérôme
+1495814	سبرينغ هيل	US	Spring Hill	تينيسي
+196481	ستاريتسا	RU	Staritsa
+432099	سيكامور	US	Sycamore
+174026	سيررا مادري	US	Sierra Madre
+194048	سردوبسك	RU	Serdobsk
+951436	سيليدوفي		Selydove
+984597	سان أنسيلمو	US	San Anselmo
+995718	سان كارلوس، فنزويلا	VE	San Carlos
+1114083	ساوثبريدج	US	Southbridge
+1002537	سيوداد فاليس	MX	H. Ayuntamiento de Ciudad Valles
+846877	سيمبوكو، أكيتا	JP	Semboku
+80016	سايلوم سبرينغز	US	Siloam Springs
+578481	سانت تشارلز	US	St. Charles	إلينوي
+59831	سترويتل	RU	Stroitel
+196507	سودوغدا	RU	Sudogda
+2225836	ساسون	TR	Sason
+858382	سوو	JP	Sō
+661707	ستوربريدج	GB	Stourbridge
+194648	سكوفورودينو	RU	Skovorodino
+3346357	ساندفور صدر	BD	Chandpur Sadar Upazila
+2220501	ساند سبرينغ	US	Sand Springs
+2045683	سافاغ	US	Savage
+2155447	سيمبسونفيل	US	Simpsonville
+746839	سودرهامن	SE	Söderhamn
+56135	سان أنطونيو	CL	San Antonio, Chile
+919402	ساليم	US	Salem
+7263	سواهلونتو	ID	Sawahlunto
+985349	سيغنال هيل	US	Signal Hill
+1007037	سيركلفيل	US	Circleville
+655258	سوكومو، كوتشي	JP	Sukumo
+1004734	سبرينغبورو	US	Springboro
+79259	سارالاند	US	Saraland
+2466841	سان خوستو، بوينس آيرس	AR	San Justo
+196387	سول-إيلتسك	RU	Sol-Iletsk
+1024736	سويفنهي	CN	Suifenhe
+1994826	سالتو	BR	Salto
+1903286	سبنسر	US	Spencer	آيوا
+1025390	سان كارلوس	PH	San Carlos
+650810	سولفور	US	Sulphur	لويزيانا
+100943	سربولة	IT	Sorbolo
+510840	ستورم ليك	US	Storm Lake
+744247	سالدوس	LV	Saldus
+119706	ساوثغيت	US	Southgate
+10901	سان فينانزو	IT	San Venanzo
+1516815	ستار	US	Star
+387463	سفيبودزين	PL	Świebodzin
+819620	سييو	JP	Seiyo
+373542	سكدوار	HU	Szigetvár
+939838	سيفينواكس	GB	Sevenoaks
+387861	سيلينا	US	Celina
+2168431	سيفيرفيل	US	Sevierville
+877169	ساساياما، هيوغو	JP	Tamba-Sasayama
+858367	سوسا	JP	Sōsa-shi
+195683	سلوبودسكوي	RU	Slobodskoy
+1937304	سانتا ريتا	BR	Santa Rita
+982395	ستافورد	US	Stafford
+1003641	ساوث سانت بول	US	South St. Paul
+9869	سون آن بروخل	NL	Son en Breugel
+1144389	سانت ماثيوز	US	St. Matthews
+978968	سولون	US	Solon
+2674097	سلجوقلي	TR	Selçuklu
+196466	سريدنورالسك	RU	Sredneuralsk
+2910964	سلامة		Sallama
+959409	ستريتسبورو	US	Streetsboro
+926146	ساندويتش	US	Sandwich	ماساتشوستس
+952992	سيفتي هاربور	US	Safety Harbor
+668631	سبيلبرغ	AT	Spielberg
+568764	سبيرفيش	US	Spearfish
+196528	سوخوي لوغ	RU	Sukhoy Log
+1587131	سوبري	CI	Soubré
+1020674	سامال	PH	Samal
+120783	سالم	US	Salem	إلينوي
+507147	سوناغاوا	JP	Sunagawa
+2155162	سيمينول	US	Seminole	فلوريدا
+196358	سنجنوغورسك	RU	Snezhnogorsk
+898727	سولفسبوري	SE	Sölvesborg
+961229	سيكستون	US	Sikeston
+328647	سولينا	RO	Sulina
+141873	سان هياسنت	CA	Saint-Hyacinthe
+2777713	سولم		Sulam
+187807	سان فرناندو	CL	San Fernando
+691691	سيتوتشي	JP	Setouchi	أوكاياما
+529928	إلسنبورغ	DE	Ilsenburg
+2300959	سكيرديل	US	Scarsdale
+50991	سوارجدج	PL	Swarzędz
+531275	ساوث وايتير	US	South Whittier
+7123	سورزيه	CH	Sursee
+141699	سات إيل	CA	Sept-Îles
+3260995	ستوكبريدج	US	Stockbridge
+429676	سيريد	SK	Sereď
+985173	سيبرينغ	US	Sebring
+7424625	سرطة		Sarta
+1639930	سنيلفيل	US	Snellville
+578314	ستيرلينغ	US	Sterling	إلينوي
+1502468	سيدرو-والي	US	Sedro-Woolley
+196369	سوفتسك، كيروف أوبلاست	RU	Sovetsk
+1773521	سلامنكا	ES	Salamanca
+125733	ست. هيلينا	US	St. Helena
+990350	ساكوراغاوا	JP	Sakuragawa
+2189505	سانسكي موست	BA	Sanski Most
+943290	سينشند	MN	Sainshand
+1374678	سنترفيل	US	Centreville	فرجينيا
+374458	سترتفورد	GB	Stretford
+939964	سخيربنزيل	NL	Scherpenzeel
+966911	ساوث سيوكس سيتي	US	South Sioux City
+1416753	سترة	BH	Sitra
+1000227	سومرسوورث	US	Somersworth
+79945	سبانيش فورت	US	Spanish Fort
+1911131	سارتيل	US	Sartell
+482869	ساوث سالت لاك	US	South Salt Lake
+632361	سيدي إفني	MA	Sidi Ifni
+196390	سولتسي	RU	Soltsy
+926559	سبرينغفيلد	US	Springfield	فرجينيا
+15916	سيجانا	SI	Sežana
+196464	سريدنكوليمسك	RU	Srednekolymsk
+386862	سيلفانيا	US	Sylvania
+588999	سنترال بوينت	US	Central Point
+989280	ستورجيس	US	Sturgis
+185323	سبرينغفيلد	US	Springfield	تينيسي
+193930	سلتسو	RU	Seltso
+1763694	سويداد لينيال	ES	Ciudad Lineal
+55599	سان خوسيه، الفلبين	PH	San Jose
+193941	سميكاراكورسك	RU	Semikarakorsk
+7266	سولوك	ID	Solok
+95139	سانت أغوستينو	IT	Sant'Agostino
+208389	سبها	LY	Sabha
+196520	سوروفيكينو	RU	Surovikino
+782928	ستوبافا	SK	Stupava
+1009996	سبرينغديل	US	Springdale
+79816	سانت جونز	US	St. Johns	أريزونا
+4418748	سيدي بنور	MA	Sidi Bennour
+1858545	سواني	US	Suwanee
+1006586	سان سيتي	US	Sun City
+2030615	ستيبنوغورسك		Stepnogorsk
+850479	سايتو، ميازاكي	JP	Saito
+745005	سوتشا بسكيتسكا	PL	Sucha Beskidzka
+187802	سان فيليبي	CL	San Felipe
+970802	سجيناو	US	Saginaw
+1898089	سنترفيل	US	Centerville	آيوا
+196526	سوخينيتشي	RU	Sukhinichi
+193641	سبج	RU	Sebezh
+980190	سيبولو	US	Cibolo
+2154827	ساوث ميامي	US	South Miami
+606357	سيسنوك	AU	Cessnock
+1002908	سنلاند بارك	US	Sunland Park
+478036	سخونهوفن	NL	Schoonhoven
+1025065	سليبي هالو	US	Sleepy Hollow
+993515	سوك رابيدز	US	Sauk Rapids
+552464	سوق شفابن	DE	Markt Schwaben
+374692	سانتاكوين	US	Santaquin
+947304	سامرفيل	US	Summerville
+247240	سفاتي جور	SK	Svätý Jur
+15917	سلوفينيسكا بيستريسا	SI	Slovenska Bistrica
+750413	ستروبكوف	SK	Stropkov
+2141024	سوروتي	UG	Soroti
+1909193	ساوث إوكليد	US	South Euclid
+765536	سرخس	IR	Sarakhs
+1001941	سان خوسيه دي لاس لاخاس	CU	San José de las Lajas
+833845	سفيدنيك	SK	Svidník
+196516	سوراج	RU	Surazh
+193631	سفيرسك	RU	Svirsk
+2038082	سانت مايكل	US	St. Michael
+79250	ساوثسايد	US	Southside
+193917	سفسك	RU	Sevsk
+193936	سميونوف	RU	Semyonov
+196476	ستارايا كوبافنا	RU	Staraya Kupavna
+755736	سميرنا	US	Smyrna	ديلاوير
+9867	سينت أوداروده	NL	Sint-Oedenrode
+981827	سان بنيتو	US	San Benito
+79436	سنترتون	US	Centerton
+1650230	سانت أندريو	ES	Sant Andreu
+196501	سوفوروف	RU	Suvorov
+2416599	ساندي	US	Sandy	أوريغن
+3495356	سابيله	NG	Sapele
+1446379	ستريموود	US	Streamwood
+985549	سيتيا	GR	Sitia
+862516	سردشت	IR	Sardasht
+615975	سكاغواي	US	Skagway
+194030	سرغاتش	RU	Sergach
+1084242	سومرز بوينت	US	Somers Point
+284242	سانيبل	US	Sanibel
+985264	سيباستوبول	US	Sebastopol
+15320	سياستروي	RU	Syasstroy
+483235	سنترفيل	US	Centerville	يوتا
+196533	سيتشيوفكا	RU	Sychyovka
+1000951	سنوكوالمي	US	Snoqualmie
+2303714	سومرست	US	Somerset	كنتاكي
+620327	ساتشس	US	Sachse
+954300	سانتا روزا دي كوبان	HN	Santa Rosa de Copán
+196497	سترونينو	RU	Strunino
+537778	سبيشسكه بودهرايده	SK	Spišské Podhradie
+366907	سفيتي نيكولا	MK	Sveti Nikole
+2075643	إلسورث	US	Ellsworth
+79393	سولدوتنا	US	Soldotna
+930262	سالا	SE	Sala
+464913	سيدادي فيلها	CV	Cidade Velha
+502024	سيمينول	US	Seminole	تكساس
+1967802	سان ميغيل، بوينس آيرس	AR	San Miguel
+2107439	ساتيلايت بيتش	US	Satellite Beach
+2156221	سبرينغفيلد	US	Springfield	فلوريدا
+581862	سان خوان	US	San Juan	تكساس
+921619	سانت ماريز	US	St. Marys	جورجيا
+404614	ساوث هولاند	US	South Holland
+755663	سيفورد	US	Seaford	ديلاوير
+587746	سرات	RO	Siret
+1787527	ساغي	PH	Sagay
+2151592	ساوث دايتونا	US	South Daytona
+1000056	سوشيتسا	CZ	Sušice
+196380	سولغالتش	RU	Soligalich
+2375175	سنترفيل	US	Centerville	أوهايو
+999004	سريبرنيك	BA	Srebrenik
+577816	سترتور	US	Streator
+1503540	ساوث هيل	US	South Hill	واشنطن
+2089594	سيدي قاسم	MA	Sidi Kacem
+9864	سخايندل	NL	Schijndel
+586448	ساساندرا	CI	Sassandra
+889549	سنيهوريفكا	UA	Snihurivka
+2276394	سكوتسبورغ	US	Scottsburg
+2320876	سيئون	YE	Seiyun
+7592	سونغاي بنوه	ID	Sungai Penuh
+135983	سالتو ديل غوايرا	PY	Saltos del Guairá
+2624434	سيسايد	US	Seaside
+571215	سواكن	SD	Suakin
+2073595	سيناتوبيا	US	Senatobia
+81070	إلسهوفن	DE	Ilshofen
+482387	سميثفيلد	US	Smithfield	يوتا
+520267	سايكاي	JP	Saikai
+6603	ستيينفورد	FR	Steenvoorde
+528416	سانت أنتوني	US	St. Anthony	أيداهو
+79650	سنتر	US	Centre	ألاباما
+947107	سلاه	US	Selah
+976464	سيغوفيل	US	Seagoville
+1020649	سمنكان	AF	Aybak
+994954	سوبريور	US	Superior	كولورادو
+10859501	ستونغ ترينغ	KH	Stung Treng
+755156	سيفيرن	US	Severn
+846345	سوزو، إيشيكاوا	JP	Suzu
+979579	سوكورو	US	Socorro	تكساس
+148990	سنوفسك		Snovsk
+1023550	ساوث ميلووكي	US	South Milwaukee
+956932	ساجاريجو	GE	Sagarejo
+194708	سلافسك	RU	Slavsk
+608394	سشويلير	US	Schuyler
+966224	سيوارد	US	Seward	نبراسكا
+966516	سيدني	US	Sidney	نبراسكا
+79893	ساوث توكسون	US	South Tucson
+1948344	سماو	TR	Simav district
+947353	سيلفرتون	US	Silverton
+57200	سانت بيتي بيتش	US	St. Pete Beach
+795401	سبرينغ فالي	US	Spring Valley	نيويورك
+2523774	سفري حصار	TR	Seferihisar district
+931178	سالم	US	Salem	إنديانا
+3346765	سيتاكندو	BD	Sitakunda Upazila
+959533	سيدني	US	Sidney	مونتانا
+996590	سوك سنتر	US	Sauk Centre
+1931467	سانت بيتر	US	St. Peter
+782857	سيانجوجو	RW	Cyangugu
+2901023	ستونهام	US	Stoneham
+971700	ستاري غراد، بلغراد	RS	Stari Grad City Municipality
+2321929	سوبور	IN	Sopore
+2984962	ساليسو	US	Sallisaw
+2180831	سويتواتر	US	Sweetwater	فلوريدا
+642783	ساينت ماريس	US	St. Marys
+765671	سراوان	IR	Saravan
+864655	سرحد أباد	TM	Serhetabat
+991263	سلاتينا	HR	Slatina
+142010	سوريل، تريسي	CA	Sorel‐Tracy
+196399	سوسنسكاي	RU	Sosensky
+1515461	سباناواي	US	Spanaway
+2359952	سيدي سليمان	MA	Sidi Slimane
+2283714	سانتا باربارا، هندوراس	HN	Santa Bárbara
+572040	ساوث أمبوي	US	South Amboy
+957506	سانت آن	US	St. Ann
+3887802	سنترال سيتي	US	Central
+5789	سوبولوسالام	ID	Subulussalam
+582447	سانت ماريز	US	St. Marys	بنسيلفانيا
+977059	سانتا في	US	Santa Fe
+575774	السفيرة	SY	Al-Safira
+852318	سفيت	SK	Svit
+989683	سبيريت ليك	US	Spirit Lake
+194001	سنغيلي	RU	Sengiley
+79253	سنترفيل	US	Centreville	ألاباما
+863240	سراب	IR	Sarab
+193704	سان برياك سور مير	FR	Saint-Briac-sur-Mer
+488965	سونغدو	KR	Songdo
+193652	سفيرو-كوريلسك	RU	Severo-Kurilsk
+1505974	سنوهوميش	US	Snohomish
+163507	ساوث كينغستاون	US	South Kingstown
+1321832	ساكيو-كو	JP	Sakyō-ku
+1000136	سبيد واي	US	Speedway
+482408	سيدار هيلز	US	Cedar Hills	يوتا
+2353496	سردينابودا	UA	Seredyna-Buda
+15919	سلوفنيسكه كونجيتسه	SI	Slovenske Konjice
+693140	سانتا كروز ديل كويتشي	GT	Santa Cruz del Quiché
+2372425	سيفن هيلز	US	Seven Hills
+1517173	سودا سبرينغ	US	Soda Springs
+1516936	سالمون	US	Salmon
+980545	ساوث هيوستن	US	South Houston
+994957	سويت هوم	US	Sweet Home
+979468	سيبروك	US	Seabrook
+3348614	سرائل	BD	Sarail Upazila
+196443	سابسك، بينزا أوبلاست	RU	Spassk
+512771	ستارا تورا	SK	Stará Turá
+5998871	سنورس	EG	Sinnuris
+165482	سميثفيلد	US	Smithfield	كارولاينا الشمالية
+196514	سويارفي	RU	Suoyarvi
+1514115	سيكيم	US	Sequim
+2987563	سا ديك	VN	Sa Đéc
+79552	ساتسوما	US	Satsuma
+3348568	سوقريا	BD	Chakaria Upazila
+196388	سولفيتشغودسك	RU	Solvychegodsk
+755102	سيفيرنا بارك	US	Severna Park
+1510183	سومنر	US	Sumner
+141505	سانت أوستاش	CA	Saint-Eustache
+849441	سانت جون	US	Saint John
+966660	سكاربوروغ	TT	Scarborough
+858607	ستراين	NL	Strijen
+765582	سربل ذهاب	IR	Sarpol-e Zahab
+2114103	سوينسبورغ	US	Swainsboro
+23958347	ساور	BD	Savar
+1757529	ساوث سان جوزيه هيلز	US	South San Jose Hills
+1088317	سالم	US	Salem	نيوجيرسي
+1084176	سومرست	US	Somerset	نيوجيرسي
+1012351	سوثيرلين	US	Sutherlin
+1012644	سنو فلاك	US	Snowflake
+2498438	ساوث ليون	US	South Lyon
+1023655	سالاما	GT	Salamá
+2164117	سان إيسيدرو، بوينس آيرس	AR	San Isidro
+2668403	إلسيب	US	Alsip
+1962063	سيلاو	MX	Silao
+590828	سبرينغ فالي	US	Spring Valley	كاليفورنيا
+1933076	سيوكس سنتر	US	Sioux Center
+1376559	ستوني بروك	US	Stony Brook
+2431762	سعوة		Mulada
+2361658	سانغولكوي	EC	Sangolquí
+429430	سيمي	GR	Symi
+949535	سان فرانسيسكو	AR	San Francisco
+2321266	ساندباك	GB	Sandbach
+1024100	سن سيتي ويست	US	Sun City West
+1020087	سفياتوهيرسك	UA	Sviatohirsk
+2890345	سلعيت		Sal'it
+1703483	ساران	KZ	Saran
+2047919	ستارك	US	Starke
+1949410	سيسارام	IN	Sasaram
+3414556	سلاغيلس	DK	Slagelse
+1570402	ستوتون	US	Stoughton
+1002177	ستونهيفن	GB	Stonehaven
+183329	سافرون والدن	GB	Saffron Walden
+842228	سانغويسا	ES	Sangüesa/Zangoza
+483292	سالم	US	Salem	يوتا
+950924	سمالوط	EG	Samalut
+196469	سريتنسك	RU	Sretensk
+1515408	سيلفردال	US	Silverdale
+2060202	سيفييه	TG	Tsévié
+979844	سينتون	US	Sinton
+984831	سودرشوبينغ	SE	Söderköping
+135864	سانتا إيلينا	EC	Santa Elena
+1626044	سيتينغبورن	GB	Sittingbourne
+196435	سباس-دمينسك	RU	Spas-Demensk
+966017	سميثفيل	US	Smithville	ميزوري
+1027115	سيبالاي	PH	Sipalay
+1962272	سيتاكوارو	MX	Zitácuaro
+1094372	سان فيسنتي، السلفادور	SV	San Vicente
+681708	سنتر	US	Center	تكساس
+979834	سان دييغو	US	San Diego	تكساس
+1569582	سبارتا	US	Sparta
+7646990	سروح		Suruh
+888309	سوسنغرد	IR	Susangerd
+1007917	سيمينول	US	Seminole	أوكلاهوما
+3348344	سعد الله فور	BD	Sadullapur Upazila
+31990	سان سابا	US	San Saba
+768	سوبيتار	HR	Supetar
+2056675	ساوث تشارلستون	US	South Charleston
+591591	سدبري	US	Sudbury
+1924137	سانت جوزيف	US	St. Joseph	منيسوتا
+2665241	سوابي	PK	Swabi
+1380435	سالامانكا	US	Salamanca
+20728762	سوسية		Susya, Har Hebron
+55573	سان ليوناردو	PH	San Leonardo
+957490	سوليفان	US	Sullivan	ميزوري
+2028106	ساوثرين بينيس	US	Southern Pines
+33334	سيكار	IN	Sikar
+677952	سان فلوران	FR	Saint-Florent
+241125	سوبرانتسى	SK	Sobrance
+3287278	سودي ديزي	US	Soddy-Daisy
+2339581	ستورغيس	US	Sturgis
+982510	سونورا	US	Sonora	تكساس
+513757	سن فالي	US	Sun Valley
+2002499	ساير	US	Sayre
+604516	سنكوتارد	HU	Szentgotthárd
+2205508	سانت جوزيف	US	St. Joseph	ميشيغان
+1823298	سانت جيمس	US	St. James	منيسوتا
+1523372	سانت سيمونز	US	St. Simons
+1023257	سويليندام	ZA	Swellendam
+527846	سلبي	GB	Selby
+746329	سيبيتوكي	BI	Cibitoke
+483249	سانتا كلارا	US	Santa Clara	يوتا
+1962248	سيوداد هيدالغو	MX	Ciudad Hidalgo
+80029	سميثس ستيشن	US	Smiths Station
+7342161	ساتكانيا	BD	Satkania Upazila
+1026976	سالي	AU	Sale
+620310	سيلنيا	US	Celina
+739308	سينتي	CG	Sibiti
+194020	سرافيموفتش	RU	Serafimovich
+195686	السلفادور	PH	El Salvador
+3493021	سبنسر	US	Spencer	ماساتشوستس
+1013456	سبروس غرووف	CA	Spruce Grove
+2372872	ستروثرز	US	Struthers
+5241708	سان تان فالي	US	San Tan Valley
+1927062	سبرينغ ليك بارك	US	Spring Lake Park
+929946	سان ميغيل دي كوزوميل	MX	San Miguel de Cozumel
+1257603	سوتير كريك	US	Sutter Creek
+998621	ساينت كليرسفيل	US	St. Clairsville
+39507	سان جوان	MT	San Ġwann
+3239732	سولفور	US	Sulphur	أوكلاهوما
+304478	سوليفان	US	Sullivan	إنديانا
+649874	السانية	DZ	Es Senia
+1023559	ستورغون باي	US	Sturgeon Bay
+16897309	سليمان باشا	TR	Süleymanpaşa
+51494	سولانو	PH	Solano
+397733	سلوني	HR	Slunj
+46859	إلستربرغ	DE	Elsterberg
+187974	سانتا خوانا	CL	Santa Juana
+1147163	سايبرجايا	MY	Cyberjaya
+1001696	سيليبريشن	US	Celebration
+2371380	سان أندرياس	US	San Andreas
+619937	سويفت كورنت	CA	Swift Current
+1862368	ساينت أوغستين بيتش	US	St. Augustine Beach
+2773268	سكابوس	US	Scappoose
+575273	سيلفيس	US	Silvis
+196458	سابسك-ريازانسكاي	RU	Spassk-Ryazansky
+1772719	سانتا روسا دو بوروس	BR	Santa Rosa do Purus
+196373	سوفتسك، تولا أوبلاست	RU	Sovetsk
+981911	سيلما	US	Selma	تكساس
+374670	سان كارلوس، أوروغواي	UY	San Carlos
+1000182	ساندستون	US	Sandstone
+2477380	إلسمير	US	Elsmere
+2283301	سبرينغ كريك	US	Spring Creek
+1019915	سوري حصار	TR	Sivrihisar district
+2601028	ستانوود	US	Stanwood
+1022802	سانت جونز	US	St. Johns	ميشيغان
+40212	سبرينغفيلد	US	Springfield	فيرمونت
+1010479	سنجك	TR	Sincik
+79480	سيترونيل	US	Citronelle
+1853778	سالين	US	Saline
+54119	سان بيدرو	AR	San Pedro
+1987082	سانت مارتنفيل	US	St. Martinville
+953490	سيوداد أوجيدا	VE	Ciudad Ojeda
+1052560	سيداربورغ	US	Cedarburg
+1011964	سرمانة	TR	Sürmene
+755400	إلسمر	US	Elsmere
+142039	سالبيري دي فاليفيلد	CA	Salaberry-de-Valleyfield
+985711	سومينوه-كو	JP	Suminoe-ku
+577352	ساندويتش	US	Sandwich	إلينوي
+847336	سيتسوفس	SK	Sečovce
+649075	سبيرمان	US	Spearman
+1020263	سان بيدرو دي خوخوي	AR	San Pedro de Jujuy
+2488555	ساراندي	AR	Sarandí
+196522	سورسك	RU	Sursk
+575509	ستاونتون	US	Staunton
+1112096	سمرلين ساوث	US	Summerlin South
+2018774	ستيتون	US	Stayton
+1071779	ساوارا-كو	JP	Sawara-ku
+1185203	سبالدينغ	GB	Spalding
+2335680	سنسانتبيكي	SV	Sensuntepeque
+1926959	سانت فرنسيس	US	St. Francis	منيسوتا
+1155010	سوما-كو	JP	Suma-ku
+2674024	سويت	US	Summit
+1008737	سيميلي	CZ	Semily
+1342787	ساموكاوا	JP	Samukawa
+754862	ساوث لوريل	US	South Laurel
+985702	سومييوشي-كو	JP	Sumiyoshi-ku
+1724848	سميل	IQ	Semel
+583775	ستيوارتفيل	US	Stewartville
+483278	ساوث ويبر	US	South Weber
+282822	سانت أنتوني	US	St. Anthony	منيسوتا
+2795652	سيلفستر	US	Sylvester
+3345271	سرشاباري	BD	Sarishabari Upazila
+581082	سبرينغ فالي	US	Spring Valley	إلينوي
+1927024	سانت بول بارك	US	St. Paul Park
+2286520	سيفيرانس	US	Severance
+986180	سبرينغفيلد	US	Springfield	كنتاكي
+143227	سان جورجس	CA	Saint-Georges
+2785870	سيدار ميل	US	Cedar Mill
+2579218	ساوث إلغين	US	South Elgin
+1153579	سايواي-كو	JP	Saiwai-ku
+2679162	سينيكا	US	Seneca
+982012	سانغر	US	Sanger
+1709669	سان خوان دي لوس لاغوس	MX	San Juan de los Lagos
+1144348	ساوث باسادينا	US	South Pasadena
+1153930	سيا-كو	JP	Seya-ku
+2252920	سيدار ليك	US	Cedar Lake
+731606	سان جورج، غويانا الفرنسية	FR	Saint-Georges
+2206702	سبرينغفيلد	US	Springfield	جورجيا
+1640242	سيفورد	GB	Seaford
+1877325	سافانا	US	Savannah	تينيسي
+123627	ستبني	GB	Stepney
+13139252	ساموت براكان	TH	Samut Prakan
+1025794	سومرست	US	Somerset	بنسيلفانيا
+1757279	سيبوت	CF	Sibut
+585420	سانتا فينيرا	MT	Santa Venera
+1027898	سميثفيلد	US	Smithfield	رود آيلاند
+2432482	سنترفيل	US	Centerville	جورجيا
+1012203	سنتر سيتي	US	Central City
+1284453	سيبسجار	IN	Sivasagar
+1006355	ساكر	IN	Sagar
+577281	ساوث بلويت	US	South Beloit
+488270	آلسليبن	DE	Alsleben
+193455	سالاير	RU	Salair
+1510736	سالمون كريك	US	Salmon Creek
+2073622	ستون ماونتن	US	Stone Mountain
+605059	سبيشسكا بيلا	SK	Spišská Belá
+3346694	سوناغازي	BD	Sonagazi Upazila
+613472	سن ليكس	US	Sun Lakes
+1913425	سيبلي	US	Sibley
+1207067	سورين	TH	Surin
+610649	سانتا روزا	US	Santa Rosa
+389382	سافوي	US	Savoy
+4526616	سريوردي	BD	Sreebardi Upazila
+1027004	سانتا ريتا، فنزويلا	VE	Santa Rita
+356368	سيغما	PH	Sigma
+1946253	سانت إغناس	US	St. Ignace
+3964916	سنقر	IR	Sonqor
+1375109	سميثفيلد	US	Smithfield	فرجينيا
+2073541	سراي أوكي	TR	Sarayönü district
+3056724	سيوسيت	US	Syosset
+1345351	سوغيتو	JP	Sugito
+1261704	ساكس	US	Saks
+196400	سوسنوفكا	RU	Sosnovka
+2023995	سواك فيليج	US	Sauk Village
+973116	ستانتون	US	Stanton	تكساس
+142064	سان كونستانت	CA	Saint-Constant
+995752	سان اغناسيو دي فيلاسكو	BO	San Ignacio de Velasco
+966006	سافانا	US	Savannah	ميزوري
+166302	ستورز	US	Storrs
+1093479	سان انطونيو، باراغواي	PY	San Antonio
+2246527	سيركل بينس	US	Circle Pines
+2226992	سيرجنت بلوف	US	Sergeant Bluff
+979939	سيمور	US	Seymour	تكساس
+285323	ستينز	GB	Staines-upon-Thames
+4408049	سافاهار	BD	Sapahar Upazila
+2558498	ساندرفيل	US	Sandersville
+855717	سيسوفون	KH	Serei Saophoan
+765487	سروستان	IR	Sarvestan
+1026284	ساليناس	EC	Salinas
+3346057	سندنايش	BD	Chandanaish Upazila
+3344934	ستلماري	BD	Chitalmari Upazila
+49337	سانتا آنا	PH	Santa Ana
+955969	سون فالي	US	Sun Valley
+1042630	سوروغا-كو	JP	Suruga-ku
+991036	سان جوان باوتيستا، سان بينيتو، كاليفورنيا	US	San Juan Bautista
+1903425	ساك سيتي	US	Sac City
+1017572	ساوث بيند	US	South Bend
+376269	سبانيش سبرينغز	US	Spanish Springs
+676241	سيغارتسكيرشن	AT	Sieghartskirchen
+1637062	ستافروبولي	GR	Stavroupoli
+2019719	سيميشليا	MD	Cimișlia
+1891939	سليفورد	GB	Sleaford
+370254	سيوداد دي لا بلاتا	UY	Ciudad del Plata
+264818	سانشا	CN	Sansha
+1014607	سانت جوهانسبوري	US	St. Johnsbury
+1153916	ساكاي-كو	JP	Sakae-ku
+498968	سيدادي دي سبارجوس	CV	Espargos
+2427389	سنتر لاين	US	Center Line
+73718	سايكي-كو	JP	Saeki-ku
+982803	ستراتفورد	US	Stratford
+968335	سانت روبرت	US	St. Robert
+2539627	سكياتوك	US	Skiatook
+1776167	سرخه	IR	Sorkheh
+2024555	سبرينغ لاك	US	Spring Lake
+3459283	سنترال آيسلب	US	Central Islip
+1359220	ساموت ساخون	TH	Samut Sakhon
+124780	سياي	PH	Siay
+3459299	سينتيريتش	US	Centereach
+863058	سمرسايد، كندا	CA	Summerside
+919908	سجاوي	MT	Siġġiewi
+212802	سلطان مستورا	PH	Sultan Mastura
+3046589	سانت لويس	US	St. Louis	ميشيغان
+1021683	سيكييس	GR	Sykies
+142072	سان لن لاورنتايدس	CA	Saint-Lin–Laurentides
+142156	سانت جولي	CA	Sainte-Julie
+994379	ستيرلينغ	US	Sterling	فرجينيا
+2668495	ستيغر	US	Steger
+2734171	سكوت	US	Scott
+2384358	ساواش تبه	TR	Savaştepe district
+2889137	سيلدن	US	Selden
+2710676	سانت ألبانز	US	St. Albans	فيرجينيا الغربية
+1019904	سراي	TR	Saray
+2001652	سانت فرنسيس	US	St. Francis	ويسكونسن
+1018239	سيلكيرك	CA	Selkirk
+568249	سلادكوفيتسوفو	SK	Sládkovičovo
+2905623	سويتواتر	US	Sweetwater	تينيسي
+500666	سيحون	UZ	Sirdaryo
+974536	سينكو رانش	US	Cinco Ranch
+2453259	ساربيتون	GB	Surbiton
+2321750	سبرينغفيلد	US	Springfield	ميشيغان
+356338	سابيان	PH	Sapian
+142087	سانت تيريز	CA	Sainte-Thérèse
+142426	سان لازار	CA	Saint-Lazare
+1894082	سان أنطونيو أويستي	AR	San Antonio Oeste
+1505643	سلطان	US	Sultan
+979980	سوكورو، سانتاندر	CO	Socorro
+1062270	ساكورا-كو	JP	Sakura-ku
+1568157	سانت جيمس	US	St. James	نيويورك
+2145339	سميثفيل	US	Smithville	تينيسي
+1203237	سيكا	JP	Seika
+3139238	ساتون، لندن	GB	Sutton
+954162	سيلسبي	US	Silsbee
+548878	سلاتون	US	Slaton
+939236	سبرينغفيلد	US	Springfield	كولورادو
+664716	سور	TR	Sur
+980553	سيلي	US	Sealy
+922701	سيتابور	IN	Sitapur
+3500883	سالامينا	GR	Salamina
+2364933	ساوث سان غابرييل	US	South San Gabriel
+985616	سيفخو	SE	Sävsjö
+514457	ستيفنسون	US	Stevenson
+2189258	سانت اندروز	US	St. Andrews
+1895761	سراقب	SY	Saraqib
+1089300	سبرينغدال	US	Springdale	نيوجيرسي
+969396	سان فرانسيسكو غوتيرا	SV	San Francisco Gotera
+2450798	سيجنال ماونتن	US	Signal Mountain
+2280675	سياهكل	IR	Siahkal
+3469089	سايفيل	US	Sayville
+139437	سان لامبرت	CA	Saint-Lambert
+1398653	ستاليبريدج	GB	Stalybridge
+31219	سيسيرو	US	Cicero	نيويورك
+2174376	سيدار هيلز	US	Cedar Hills	أوريغن
+2119187	سوتون إن أشفيلد	GB	Sutton in Ashfield
+2691345	سوكاستي	US	Socastee
+4358682	سهند	IR	Sahand
+2600411	سينويا	US	Senoia
+1001897	سان أنطونيو دي بالي	GQ	San Antonio de Palé
+1787559	سانت ألبانز	US	Saint Albans	فيرمونت
+981860	ستيرلينغ سيتي	US	Sterling City
+1507851	ستيلاكوم	US	Steilacoom
+427600	سيكيغاهارا	JP	Sekigahara
+981781	سنيفيل	US	Sunnyvale
+581164	سمرفيلد	US	Summerfield
+559801	سان كريستوبال	CU	San Cristóbal
+142190	سانت كاثرين	CA	Sainte-Catherine
+1968465	سانيكيلي	LR	Sanniquellie
+2919487	سانت جبرايل	US	St. Gabriel
+2744182	سيهات	SA	Saihat
+981914	سناسوم بارك	US	Sansom Park
+2300140	سيتيكي	SZ	Siteki
+3308397	سيوستان	PK	Sehwan
+1014103	سرين حصار	TR	Serinhisar
+158432	ستوتشوف	CZ	Stochov
+840823	ساولكراستي	LV	Saulkrasti
+1027550	سليم	TR	Selim
+2190705	سنترال	US	Central
+2718234	سميرم	IR	Semirom
+81175	ستينويك	NL	Steenwijk
+426341	سالتون	US	Salton City
+142333	سان برونو دي مونترافلي	CA	Saint-Bruno-de-Montarville
+2588491	سرخس	TM	Sarahs
+2081638	ستيتشني	US	Stickney
+852883	سكون	GB	Scone
+1185729	سترودسبورغ	US	Stroudsburg
+13060024	سدهيرغانج	BD	Siddhirganj thana
+3472806	سانت لوسيا، فنزويلا	VE	El Rosario de Soapire
+1925191	ساماستيبور	IN	Samastipur
+1023553	ستيرلينغ	US	Sterling	ماساتشوستس
+990771	سالتسجوبادن	SE	Saltsjöbaden
+2407286	سردرود	IR	Sardrud
+1373937	ساوث بوسطن	US	South Boston
+3451999	سيفورد	US	Seaford	نيويورك
+3287732	سيليرسبورغ	US	Sellersburg
+969154	إلسا	US	Elsa
+31926034	سرقسطة	ES	Zaragoza
+3010939	سالمون آرم، كولومبيا البريطانية	CA	Salmon Arm
+1920412	سان فرانسيسكو سولانو	AR	San Francisco Solano
+1203337	ساكاي	JP	Sakai	إيباراكي
+1936982	سانت كلير	US	St. Clair
+2148571	سوهام	GB	Soham
+1027608	ساوث لبنان	US	South Lebanon
+730546	ساتسوما	JP	Satsuma
+2026441	سلمي	US	Selma
+1750378	ساندي	GB	Sandy
+1202754	ساكاي	JP	Sakae	محافظة تشيبا
+38648	سيسيرو	US	Cicero	إنديانا
+1203139	سانغو	JP	Sangō
+2575698	سرتي	US	Crete
+305508	سفانا لامار	JM	Savanna-la-Mar
+3273919	سوفرن	US	Suffern
+3236446	سيتشورا	PE	Sechura
+541348	ساوث سي	GB	Southsea
+5124156	سيوداد ماديرو	AR	Ciudad Madero
+59086	سوفا ريكا		Suva Reka
+2536927	سيكنك	US	Seekonk
+2617802	سانبوري	US	Sunbury
+1374853	سبوتسيلفانيا كورتهووس	US	Spotsylvania Courthouse
+1027124	ستك مندويل	GB	Stoke Mandeville
+1009003	ستاري ميستو	CZ	Staré Město
+1615386	ساسنهايم	NL	Sassenheim
+2024154	سيلير	US	Siler City
+1913522	سيدني	US	Sidney	آيوا
+378879	سيدو شريف	PK	Saidu Sharif
+1858565	سلطان حصار	TR	Sultanhisar
+2265487	سايمور	US	Seymour
+2152085	ساوثوست رانشز	US	Southwest Ranches
+142170	سان باسيلي لي جراند	CA	Saint-Basile-le-Grand
+2358935	سانوه	JP	Sannohe
+754646	ساوث كينسينغتون	US	South Kensington
+1014315	سانت لوسيا	UY	Santa Lucía
+1348962	ساكاكي	JP	Sakaki
+187961	سانتا باربارا	CL	Santa Bárbara
+3292703	ساجرتيس	US	Saugerties
+1206130	ساساغوري	JP	Sasaguri
+1805309	ساوث بارينغتون	US	South Barrington
+141492	سانت آن دس بلينيز	CA	Sainte-Anne-des-Plaines
+255780	سينجرولي	IN	Singrauli
+1756357	سيشيك	ZM	Sesheke
+942842	سميتشوف	CZ	Smíchov
+1155044	ساتوشو	JP	Satosho
+10296798	سية جشمة	IR	Siah Cheshmeh
+2323239	سيلفر سبرينغز	US	Silver Springs
+1374873	سيفين كورنيرس	US	Seven Corners
+1349563	سيرا	JP	Sera
+1829014	سبرينغ غروف	US	Spring Grove
+2449737	ستون	GB	Stone
+970166	سكينيك أوكس	US	Scenic Oaks
+2345990	سيهام	GB	Seaham
+3709805	ساوثولد	US	Southold
+2474275	سورامي	GE	Surami
+2651377	سان فيليبة	MX	San Felipe
+755246	ستيفنسفيل	US	Stevensville
+1640231	سانتا روزاليا	MX	Santa Rosalía
+3452058	ساوث فارمينغدال	US	South Farmingdale
+368320	سامبورونديون	EC	Samborondón
+1004686	ساندنشان	NO	Sandnessjøen
+141738	سانت أغات دي مون	CA	Sainte-Agathe-des-Monts
+1897942	السميدية	BG	Simitli
+2461509	ستانزبري بارك	US	Stansbury Park
+1373665	ستراسبورغ	US	Strasburg
+3545567	سانتا كروز	PH	Santa Cruz
+888754	سوريان	IR	Bavanat
+1504136	سوميت	US	Summit	واشنطن
+570355	سانزاهي	TW	Sanzhi District
+1928157	ستيرلينغ	US	Sterling	ألاسكا
+1853969	سان فيسينتي دي كانيتي	PE	San Vicente de Cañete
+3111100	سبرينغز	US	Springs
+304278	سارندرنجر	IN	Surendranagar
+956340	سابينغتون	US	Sappington
+142436	سانت مارت سور لو لاك	CA	Sainte-Marthe-sur-le-Lac
+2295295	ساوثوود أكرس	US	Southwood Acres
+1351062	ساكا	JP	Saka
+1205588	سوه	JP	Sue
+2776537	سيفين أوكس	US	Seven Oaks
+1036505	سيتانا	JP	Setana
+1643816	سالدانها	ZA	Saldanha
+650393	سانت روز	US	St. Rose
+2530693	سنمونوروم	KH	Senmonorom
+2462665	سكيتوت	US	Scituate
+3091420	سيمسبوري سنتر	US	Simsbury Center
+550498	ستو	US	Stowe	فيرمونت
+7405416	سلمان باك	IQ	Salman Pak
+3345117	سر بدراسن	BD	Charbhadrasan Upazila
+2601700	سانتا تيريزا	US	Santa Teresa
+7396478	سبزباغ	BD	Sabujbagh Thana
+2560184	ساوثهام	GB	Southam
+761408	سبرينغز	ZA	Springs
+2441398	سنكرور	IN	Sangrur
+2717832	سباتا	GR	Spata
+511729	سانتورس	US	Santurce
+280853	سلوان	MA	Selouane
+2708896	سانت مارتن	US	St. Martin
+2307472	سان بورخا	BO	San Borja
+142102	سان أوغوستن دي ديماروس	CA	Saint-Augustin-de-Desmaures
+1205034	سوأوشيما	JP	Suō-ōshima-chō
+2674090	سلندي	TR	Selendi
+2024197	سانت ستيفنز	US	St. Stephens
+1508156	سودين فالي	US	Sudden Valley
+2646550	سوميت بارك	US	Summit Park
+2143101	سان خوسيه دي تشيكيتوس	BO	San José de Chiquitos
+1052557	سيدارهورست	US	Cedarhurst
+753629	سبرينغدال	US	Springdale	ماريلند
+1025776	سانت اغنس	GB	St Agnes
+1020602	سكوتيا	US	Scotia
+1347655	سوتوغاهاما	JP	Sotogahama
+2575363	سوينتون	GB	Swinton
+1857610	سميديابكن	SE	Smedjebacken
+1937212	سنركند	TR	Senirkent district
+20390194	سيدي يحيى زعير	MA	Sidi Yahya Zaer
+2243048	ساسكس	US	Sussex
+3474752	سيان، أمانة العاصمة	YE	Sayyan
+582712	سواي	TL	Suai
+1641810	سيريبرينيي برودي	RU	Serebryanye Prudy
+141652	سانت ماري	CA	Sainte-Marie
+3460300	ساوث هانتينغتون	US	South Huntington
+141584	سان كولومبان	CA	Saint-Colomban
+990510	سانت أندرو دي بالومار	ES	Sant Andreu de Palomar
+991291	سكندراي		Skënderaj
+1184480	سايو	JP	Sayo
+928543	سوريجة	TR	Sivrice
+2143410	ساوث كليفلاند	US	South Cleveland
+2024732	سيلفر لاك	US	Silver Lake
+142560	سانت أديل	CA	Sainte-Adèle
+3483299	سيدي الطيبي	MA	Sidi Taibi
+986763	السقيلبية	SY	Al-Suqaylabiyah
+4759	السعيدية	MA	Saïdia
+569090	سينانغا	ZM	Senanga
+2568748	سانتا إلينا دي وايرن	VE	Santa Elena de Uairén
+143360	سان سوفور	CA	Saint-Sauveur
+1203700	ساكوهو	JP	Sakuho
+1086752	ستراثمور	US	Strathmore
+2280835	سيافونغا	ZM	Siavonga
+1245502	السلوم	EG	Sallum
+1204293	سيرو	JP	Seiro
+2476184	سانتس	ES	Sants
+7568983	ساوث يارموث	US	South Yarmouth
+2053494	السخنة	SY	Al-Sukhnah
+3448869	سي كليف	US	Sea Cliff
+2022557	ستوكسدال	US	Stokesdale
+2023378	سوميلز	US	Sawmills
+619440	سافوسافو	FJ	Savusavu
+3461948	ساوث لوكبورت	US	South Lockport
+2449561	سانتياغو تيانغيستنكو	MX	Santiago Tianguistenco
+2027223	سانت جيمس	US	St. James	كارولاينا الشمالية
+1753385	سنغر	IR	Sangar
+386653	سادلبروك	US	Saddlebrooke
+7414682	سان لورينزو، إكوادور	EC	San Lorenzo
+2415433	سرابلة	IR	Sarableh
+992775	سان بيدرو دي الكانتارا	ES	San Pedro de Alcántara
+544242	سودا	GR	Souda
+1498128	سلقين	SY	Salqin
+1205751	ساكاوا	JP	Sakawa
+141511	سان فيليسيان	CA	Saint-Félicien
+888424	سامان	IR	Saman
+7508668	سيدي بيبي	MA	Sidi Bibi
+2031463	سانتو تومي	AR	Santo Tomé
+981360	سان ليون	US	San Leon
+5600822	السنطة	EG	El Santa
+4121964	سامانيان	TJ	Somoniyon
+2429147	سرايان	IR	Sarayan
+390530	سيدني، كولومبيا البريطانية	CA	Sidney
+1002144	ساوثبورت، كوينزلاند	AU	Southport
+2551392	ساوث هافن	US	South Haven
+2022344	سوانانوا	US	Swannanoa
+1972771	ستورتيفانت	US	Sturtevant
+1010137	سليبابي	MR	Sélibaby
+3462028	سنتر موريشيس	US	Center Moriches
+81086	ساس فان خنت	NL	Sas van Gent
+1018794	سيديروكاسترو	GR	Sidirokastro
+1195159	سكيدرا	GR	Skydra
+787279	ستوني ستافورد	GB	Stony Stratford
+2538840	سولفاي	US	Solvay
+25463425	سعادة	MA	Saâda
+7616121	ستي فاطمة	MA	Sti Fadma
+1068140	سخا	EG	Xois
+2617065	سعادت شهر	IR	Saadat Shahr
+3461366	سوند بيتش	US	Sound Beach
+1120978	سوتاوبوا	TG	Sotouboua
+2152012	سوستون	GB	Sawston
+1156548	سيتوتشي	JP	Setouchi	كاغوشيما
+81028	سده لنجان	IR	Sedeh Lenjan
+3483152	سيدي عبد الله غيات	MA	Sidi Abdallah Ghiat
+2432859	سلينغر	US	Slinger
+1572971	سيد غازي	TR	Seyitgazi
+2654892	سالي	SN	Saly
+3265279	سلحب	SY	Salhab
+533476	سي سخت	IR	Sisakht
+2221968	سوميكو	US	Suamico
+12217644	سيدي حجاج واد حصار	MA	Sidi Hajjaj Oued Hassar
+2617493	سرعين	IR	Sareyn
+719564	سيمين شهر	IR	Siminshahr
+3452249	ساوث فالي ستريم	US	South Valley Stream
+2613878	سورشجان	IR	Sureshjan
+2624792	سنجان	IR	Senjan
+591900	سوبريجوورث	GB	Sawbridgeworth
+123219	سبيتالفيلدز	GB	Spitalfields
+1247777	ساوث مولتون	GB	South Molton
+667610	سينغيلتون	AU	Singleton
+3460197	ساوث هيل	US	South Hill	نيويورك
+2119344	سينترفيل	US	Centerville
+7399585	الساحل أولاد أحريز	MA	Sahel Oulad H'Riz
+97291345	السليل	SA	As-Sulayyil
+2305496	ساكب	JO	Sakib
+142097	سان ريموند	CA	Saint-Raymond
+2403040	سوران	IR	Suran
+3452024	سيرينغتاون	US	Searingtown
+2633224	سلمان شهر	IR	Salman Shahr
+26720	سيغاتوكا	FJ	Sigatoka
+4120554	سقبا	SY	Saqba
+3461439	سنتربورت	US	Centerport
+7419262	سانتا باربرا ديل زوليا	VE	Santa Bárbara del Zulia
+745811	سان فرناندو	MX	San Fernando
+203050	سونجار	AO	Cuangar
+4120861	ساراي	AZ	Saray
+24695054	سانت سامسون	GG	Saint Sampson
+608400	سلوفينوسربسك	UA	Slovianoserbsk
+1771053	سنغان	IR	Sangan
+3405481	سيدي إسماعيل	MA	Sidi Smail
+2509609	سونتشاليز	AR	Sunchales
+530885	ستوك غيفورد	GB	Stoke Gifford
+2369044	سيدي محمد لحمر	MA	Sidi Mohamed Lahmar
+4417399	سيريبرايانسك	KZ	Serebryansk
+1709560	سيدان	IR	Seyyedan
+1169573	سيد المختار	MA	Sid L'Mokhtar
+3057885	ساتيبو	PE	Satipo
+3483204	سيدي بوقنادل	MA	Bouknadel
+889017	سرف أباد	IR	Sarvabad
+2642428	سان شارلز بورومي	CA	Saint-Charles-Borromée
+2224562	ساراكتاش	RU	Saraktash
+598446	ساكاهوجي	JP	Sakahogi
+2843234	ساوث هوكسيت	US	South Hooksett
+518097	سرطوكة	US	Saratoga
+3392954	سيندوس، ثيسالونيكي	GR	Sindos
+2651188	ساوسيللو	MX	Saucillo
+1780998	سونينغدل	GB	Sunningdale
+23992498	سانتاندير	ES	Santander City
+430812	سان ميشيل	BE	Sint-Michiels
+2146886	سانت استفن اين برنل	GB	St Stephen-in-Brannel
+1205805	سويدا	JP	Soeda
+2429190	سربيشة	IR	Sarbisheh
+12217698	سيدي علي بن حمدوش	MA	Sidi Ali Ben Hamdouche
+2610892	سعد آباد	IR	Sadabad
+2627731	سهرورد	IR	Sohrevard
+7600294	ستنتونبوري	GB	Stantonbury
+2633297	سرخ رود	IR	Sorkhrud
+2621745	سغنيتي	ER	Segeneiti
+3054408	سيمكو	CA	Simcoe
+3450375	سونكووك	US	Suncook
+1861963	سولوساراي	TR	Sulusaray
+2187271	سدجلي	GB	Sedgley
+348992	سريش أباد	IR	Serishabad
+3461735	سان آمابل	CA	Saint-Amable
+2620766	سيريك	IR	Sirik
+2224962	سومرز	US	Somers
+3492087	سوجين شورز	CA	Saugeen Shores
+2502342	سوتري	GB	Sawtry
+934017	سينكتام	IN	Singtam
+12215261	سانية بركيك	MA	Saniat Berguig
+2427424	سورك	IR	Surak
+7508639	سيدي الكامل	MA	Sidi Al Kamel
+983021	ساندي هوك	US	Sandy Hook
+2421146	سغز أباد	IR	Sagezabad
+1888183	سالم	US	Salem Lakes	ويسكونسن
+1009247	سميذرز، كولومبيا البريطانية	CA	Smithers
+4116601	سميث إنيسمور ليكفيلد	CA	Selwyn
+5601237	ساحل سليم	EG	Sahel Selim
+2915698	سري هيلز	AU	Surry Hills
+2629440	سجاس	IR	Sojas
+677249	سياتيستا	GR	Siatista
+7565985	ساوث أمهيرست	US	South Amherst
+3793428	ستريليباشيفو	RU	Sterlibashevo
+3483271	سيدي موسى المجدوب	MA	Sidi Moussa El Majdoub
+12217709	سيدي عيسى بن علي	MA	Sidi Aissa Ben Ali
+888966	سفيد دشت	IR	Sefiddasht
+719081	سرخنكلاته	IR	Sarkhon Kalateh
+1771102	سلامي	IR	Salami
+821890	ستوكتون هيث	GB	Stockton Heath
+1645039	سرمين	SY	Sarmin
+4405656	سان غبريل	EC	San Gabriel
+1072776	ساوثامبتون	US	Southampton Township
+25454428	السويهلة	MA	Souihla
+14544612	سولنتونا	SE	Sollentuna
+984769	ستكنتشورتش	GB	Stokenchurch
+281844	سان خافيير	BO	San Javier
+2056073	سابامير	NL	Sappemeer
+3491585	سوق الخميس دادس	MA	Khemis Dades
+3483233	سيدي حجاج	MA	Sidi Hajjaj
+3965520	ساوث ملبورن	AU	South Melbourne
+302613	ستك بغس	GB	Stoke Poges
+12217677	سيدي عابد	MA	Sidi Abed, El Jadida
+2620427	سوزا	IR	Suza
+3110104	سيما	KM	Sima
+4440073	ستاروبالتاشيفو	RU	Starobaltachevo
+985689	سيمور	AU	Seymour
+952999	سوق ثلاثاء الغرب	MA	Souk Tlet El Gharb
+12217195	سوالم طريفية	MA	Soualem Trifiya
+2108379	سان كليمنتي ديل تويو	AR	San Clemente del Tuyú
+5124140	سيوداد كاناتلان	MX	Canatlán
+12215290	سباع روادي	MA	Sebaa Rouadi
+1784539	سان رامون	UY	San Ramón
+3469561	سالل	TD	Salal
+3483181	سيدي علال التازي	MA	Sidi Allal Tazi
+15277645	سيدي يعقوب	MA	Sidi Yacoub
+1746019	ستيتلر	CA	Stettler
+1764096	سفيد شهر	IR	Sefidshahr
+3482552	السهول	MA	Shoul
+7416166	ساندرستد	GB	Sanderstead
+3483238	سيدي جابر	MA	Sidi Jaber
+7508818	سيدي سليمان مول الكيفان	MA	Sidi Slimane Moul Al Kifane
+20383603	سكورة أهل الوسط	MA	Skoura Ahl El Oust
+1768817	سوق	IR	Suq
+20389806	سيدي شيكر	MA	Sidi Chiker
+3486986	سميمو	MA	Smimou
+7508691	سيدي بوموسى	MA	Sidi Boumoussa
+1770170	سفيدسنغ	IR	Sefid Sang
+1003362	سترسدال	ZA	Citrusdal
+12217710	سيدي عيسى بن سليمان	MA	Sidi Aissa Ben Slimane
+3492590	ساوث بروس بينيسولا	CA	South Bruce Peninsula
+17019366	سيدي يوسف بن أحمد	MA	Sidi Youssef Ben Ahmed
+1204648	سيكيكاوا	JP	Sekikawa
+1771074	سلطان أباد	IR	Soltanabad
+7508686	سيدي بوبكر الحاج	MA	Sidi Boubker El Haj
+7399580	الساحل	MA	Sahel
+2264395	سدمنت الجبل	EG	Sidmant el-Gebel
+4408597	ساري آسيا	UZ	Sariosiyo
+7508814	سيدي رضوان	MA	Sidi Redouane
+7508798	سيدي موسى الحمري	MA	Sidi Moussa Lhamri
+20389756	سيدي تيجي	MA	Sidi Ettiji
+3483305	سيدي الزوين	MA	Sidi Zouine
+11072583	سيانغ	CN	Siyang Town
+20390084	سيدي لامين	MA	Sidi Lamine
+4370822	سيس	IR	Sis
+7508687	سيدي بوخالف	MA	Sidi Boulkhalf
+7640600	سونينغهيل	GB	Sunninghill
+7508765	سيدي محمد بن الحسن	MA	Sidi M'Hamed Ben Lahcen
+20389573	سيدي الغندور	MA	Sidi El Ghandour
+12217651	سيدي حمادي	MA	Sidi Hammadi
+7508634	سيدي أحمد أو عمرو	MA	Sidi Ahmed Ou Amar
+6802800	سوق الطلبة	MA	Souk Tolba
+3976501	سوبياكو	AU	Subiaco
+2607258	سودجان	IR	Sudjan
+7508752	سيدي لعروسي	MA	Sidi Laaroussi
+10866312	سانجيانغ، مقاطعة ليانان	CN	Sanjiang
+137660346	سيوداد ساندينو	NI	Ciudad Sandino
+3483176	سدي علي بورقبة	MA	Sidi Ali Bourakba
+23992326	سان فرناندو دي هيناريس	ES	San Fernando de Henares
+20389839	سيدي عبد الرزاق	MA	Sidi Abderrazak
+7508655	سيدي اعمر الحاضي	MA	Sidi Ameur Al Hadi
+7508743	سيدي إسحاق	MA	Sidi Ishaq
+22932867	سيدي المخفي	MA	Sidi El Makhfi	فاس-مكناس
+7403730	سالافيري	PE	Salaverry
+7508659	سيدي عزوز	MA	Sidi Azzouz
+1026207	سكون	AU	Scone
+12217742	سيدي يحيى بني زروال	MA	Sidi Yahya Bni Zeroual
+4118554	سحم الجولان	SY	Saham al-Jawlan
+7508712	سيدي دحمان	MA	Sidi Dahmane
+12216968	سنباط	EG	Sunbat
+20421098	السبيعات	MA	Esbiaat
+12217604	سيدي العايدي	MA	Sidi El Aidi
+12217738	سيدي وساي	MA	Sidi Ouassay
+2412329	سكرستون	GB	Sacriston
+12217681	سيدي عبد الكريم	MA	Sidi Abdelkrim
+15277627	سيدي علي بلقاسم	MA	Sidi Ali Belkassem
+12217704	سيدي عياد	MA	Sidi Aayad
+12217603	سيدي العابد	MA	Sidi El Abed
+3915278	سيدي بوصبر	MA	Sidi Bousber
+3887961	سكاربورو	US	Oak Hill
+12217610	سيدي المكي	MA	Sidi El Mekki
+3483237	سيدي حرازم	MA	Sidi Harazem
+25454408	سيدي موسى بن علي	MA	Sidi Moussa Ben Ali
+3399883	سيفن ماور	GB	Cefn Mawr
+25454385	سوق أحد الغربية	MA	Had Al Gharbia
+2386484	سارينا	AU	Sarina
+17019247	سيدي أحمد الشريف	MA	Sidi Ahmed Cherif
+7448318	سلفات	MA	Selfat
+7508605	سيدي عبد الله الخياط	MA	Sidi Abdallah Al Khayat
+7508696	سيدي بوتميم	MA	Sidi Boutmim
+7508724	سيدي غانم	MA	Sidi Ghanem, Chichaoua Province	مراكش-آسفي
+7536484	سكورة مداز	MA	Skoura M'Daz
+920433	ساراتوغا	US	Saratoga	ويسكونسن
+3429989	سانثاماغولورو	IN	Santhamaguluru
+20389557	سيدي الحطاب	MA	Sidi El Hattab
+20389853	سيدي عبد الله	MA	Sidi Abdallah
+20389789	سيدي داود	MA	Sidi Daoud
+7442829	سبت سايس	MA	Sebt Saiss
+12217613	سيدي امحمد اخديم	MA	Sidi M'Hamed Akhdim
+11131837	سيدي بورجا	MA	Sidi Borja
+3504675	سانتا كلارا ديل مار	AR	Santa Clara del Mar
+12215323	سبت لوداية	MA	Sebt Loudaya
+12217722	سيدي محمد بن رحال	MA	Sidi Mohammed Ben Rahal
+12217590	سيدي احمد أو موسى	MA	Sidi Ahmed Ou Moussa
+3483246	سيدي لحسن	MA	Sidi Lahsen
+20390160	سيدي موسى	MA	Sidi Moussa
+3070692	سان لويس دي لا لوما	MX	San Luis de la Loma
+7508695	سيدي بوطيب	MA	Sidi Boutayeb
+7508692	سيدي بوسحاب	MA	Sidi Boushab
+7508627	سيدي عبد المومن	MA	Sidi Abdelmoumen
+12217585	سيدي أحمد الخدير	MA	Sidi Ahmed El Khadir
+7508660	سيدي بدهاج	MA	Sidi Badhaj
+12188727	السڭامنة	MA	Sgamna
+20389964	سيدي علي لبراحلة	MA	Sidi Ali Labrahla
+7536479	سكورة الحدرة	MA	Skoura Lhadra
+11220738	سيدي واعزيز	MA	Sidi Ouaaziz
+20389699	سيدي بوالاعلام	MA	Sidi Boulaalam
+12217598	سيدي الذهبي	MA	Sidi Dahbi
+12217180	سوادة، المنيا	EG	Sawada
+17019364	سيدي عيسى الركراكي	MA	Sidi Aissa Regragui
+7399963	السعيدات	MA	Saidate
+12217609	سيدي المخفي	MA	Sidi Mokhfi	إقليم تاونات
+12217374	سوق اقديم	MA	Souk Kdim
+7508698	سيدي بوزيد الركراكي	MA	Sidi Bouzid Arragragui
+12217679	سيدي عبد الخالق	MA	Sidi Abdelkhaleq
+7449253	سمكت	MA	Semguet
+20390017	سيدي عيسى	MA	Sidi Aissa
+20381232	سبت آيت رحو	MA	Sebt Ait Rahou
+7508764	سيدي امحمد الشلح	MA	Sidi M'Hamed Chelh
+7508739	سيدي احساين	MA	Sidi Hsaine
+12217597	سيدي الحاج امحمد	MA	Sidi Haj M'Hamed
+7508604	سيدي عبد الله البوشواري	MA	Sidi Abdallah El Bouchouari
+12217645	سيدي حساين أو علي	MA	Sidi H'Saine Ou Ali
+20389544	سيدي الجزولي	MA	Sidi El Jazouli
+7508621	سيدي أحمد بنعيسى	MA	Sidi Ahmed Benaissa
+12217620	سيدي بطاش	MA	Sidi Bettache
+12074730	سوفاديس، كارديتسا	GR	Sofades
+3483165	سيدي أحمد	MA	Sidi Ahmed
+20416059	السفلات	MA	Es-Sfalat
+20389512	سيدي أحمد السايح	MA	Sidi Ahmed Essayeh
+20389914	سيدي علي الكراتي	MA	Sidi Ali El Korati
+7508609	سيدي عبد جليل	MA	Sidi Abdeljalil
+943310	سيدي عدّي	MA	Sidi Addi
+20390177	سيدي يحيى أو ساعد	MA	Sidi Yahya Ou Saad
+20389883	سيدي علال المصدر	MA	Sidi Allal Lamsadder
+7508681	سيدي بوبكر	MA	Sidi Boubker
+32188864	ساجر	SA	Sajer
+7508767	سيدي امحمد دليل	MA	Sidi M'Hamed Dalil
+7595547	سانت توماس	GB	St Thomas
+31540229	سيباكو	NI	Sébaco
+7427017	سوتشي	GB	Sauchie
+5864917	سروك	IR	Servak
+7442827	سبت النابور	MA	Sebt Ennabour
+12217474	سي احساين بن عبد الرحمان	MA	Si Hsaien Ben Abderrahmane
+12188712	السيفة	MA	Sifa
+142338420	سان خوداس	NI	San Judas
+3483209	سيدي بوزيد	MA	Sidi Bouzid
+12199460	سوق بني حرشان	MA	Bni Harchen
+12217687	سيدي عبد الله أو بلعيد	MA	Sidi Abdallah Ou Belaid
+21053651	سان كارلوس	NI	San Carlos
+97292084	سراة عبيدة	SA	Sarat Ubaida
+21053615	سيونا	NI	Siuna
+4803006	السديرة	SA	As Sudayrah, Makkah
+12217731	سيدي موسى لمهاية	MA	Sidi Moussa Lemhaya
+31513084	سانتو توماس	NI	Santo Tomás
+12188222	الساحل الشمالي	MA	Sahel Chamali
+10866839	سانجياوسنغ	CN	Karsursum
+116789170	سمرة	IQ	Samrah
+31526959	سوموتيو	NI	Somotillo
+14048011	سايلايتانغ	CN	Sêraitang
+131561439	سان رافاييل ديل سور	NI	San Rafael del Sur
+124962150	سان خوان ديل سور	NI	San Juan del Sur
+31504830	سان خورخي	NI	San Jorge
+114348122	سان إيسيدرو	NI	San Isidro
+142091935	سييرا مايسترا	NI	Sierra Maestra
+138756520	سانتا روسا	NI	Santa Rosa
+139505449	سيوداديلا سان مارتين	NI	Ciudadela San Martín

@@ -1,0 +1,1557 @@
+649	Москва	RU	Moscow		третии рим
+1490	Токио	JP	Tokyo
+1490	Токио	JP	Tokyo		токио то
+1490	Токио	JP	Tokyo		токе
+1490	Токио	JP	Tokyo		токе то
+19689	Тирана	AL	Tirana
+3616	Тегеран	IR	Tehran
+3616	Тегеран	IR	Tehran		техран
+172	Торонто	CA	Toronto
+994	Тбилиси	GE	Tbilisi
+994	Тбилиси	GE	Tbilisi		тифлис
+33935	Тель-Авив		Tel Aviv
+33935	Тель-Авив		Tel Aviv		тель авив яффо
+1770	Таллин	EE	Tallinn
+1770	Таллин	EE	Tallinn		таллинн
+1867	Тайбэй	TW	Taipei
+1867	Тайбэй	TW	Taipei		таи пак
+1867	Тайбэй	TW	Taipei		таихоку
+269	Ташкент	UZ	Tashkent
+269	Ташкент	UZ	Tashkent		тошкент
+3579	Триполи	LY	Tripoli
+3572	Тунис	TN	Tunis
+23564	Подгорица	ME	Podgorica	Подгорица	титоград
+495	Турин	IT	Turin
+173474	Велико-Тырново	BG	Veliko Tarnovo		тырново
+7880	Тулуза	FR	Toulouse
+11736	Тяньцзинь	CN	Tianjin
+11736	Тяньцзинь	CN	Tianjin		тянь цзинь
+900	Казань	RU	Kazan		третья столица россии
+37100	Окленд	NZ	Auckland		тамаки макаурау
+40840	Тампере	FI	Tampere
+40840	Тампере	FI	Tampere		таммерфорс
+3238	Тегусигальпа	HN	Tegucigalpa
+9270	Тхимпху	BT	Thimphu
+1829	Калининград	RU	Kaliningrad		твангсте
+17151	Салоники	GR	Thessaloniki		терма
+38511	Турку	FI	Turku
+911	Уфа	RU	Ufa		три шурупа
+80053	Тебриз	IR	Tabriz
+80053	Тебриз	IR	Tabriz		табриз
+80053	Тебриз	IR	Tabriz		тавриз
+37043	Таллахасси	US	Tallahassee
+906	Челябинск	RU	Chelyabinsk		танкоград
+546	Триест	IT	Trieste
+126148	Танжер	MA	Tangier
+126148	Танжер	MA	Tangier		тингис
+41057	Топика	US	Topeka
+124739	Тихуана	MX	Tijuana
+49255	Тампа	US	Tampa
+18575	Тусон	US	Tucson
+45301	Трабзон	TR	Trabzon
+45301	Трабзон	TR	Trabzon		трапезунт
+45301	Трабзон	TR	Trabzon		трапизон
+45301	Трабзон	TR	Trabzon		трапезунд
+45301	Трабзон	TR	Trabzon		требизонд
+13972	Тарту	EE	Tartu
+3138	Трир	DE	Trier
+25804	Тронхейм	NO	Trondheim
+25804	Тронхейм	NO	Trondheim		трондхеим
+25804	Тронхейм	NO	Trondheim		трондхаим
+25804	Тронхейм	NO	Trondheim		трондгеим
+13498	Таранто	IT	Taranto
+20927	Тэгу	KR	Daegu
+459	Пловдив	BG	Plovdiv		тримонтии
+25330	Трентон	US	Trenton	Нью-Джерси
+9427	Томбукту	ML	Timbuktu
+9427	Томбукту	ML	Timbuktu		тимбукту
+976	Томск	RU	Tomsk
+167715	Тривандрам	IN	Thiruvananthapuram
+167715	Тривандрам	IN	Thiruvananthapuram		тривандрум
+167715	Тривандрам	IN	Thiruvananthapuram		тхируванантапурам
+167715	Тривандрам	IN	Thiruvananthapuram		тируванантапурам
+288	Тур	FR	Tours
+83404	Тимишоара	RO	Timișoara
+83404	Тимишоара	RO	Timișoara		темешвар
+5815	Тюмень	RU	Tyumen
+151920	Тверия		Tiberias
+151920	Тверия		Tiberias		тиверия
+151920	Тверия		Tiberias		тивериада
+151920	Тверия		Tiberias		табарие
+151920	Тверия		Tiberias		табариие
+44989	Талса	US	Tulsa
+72778	Тайюань	CN	Taiyuan
+2288	Тверь	RU	Tver
+132572	Тирасполь	MD	Tiraspol
+132572	Тирасполь	MD	Tiraspol		тиришполя
+3806	Тюбинген	DE	Tübingen
+20921	Тэджон	KR	Daejeon
+2770	Тула	RU	Tula
+1341	Тольятти	RU	Tolyatti
+82128	Темуко	CL	Temuco
+170616	Тиба	JP	Chiba
+170616	Тиба	JP	Chiba		тиба тиба
+214173	Трухильо	PE	Trujillo
+10704	Торсхавн	FO	Tórshavn
+8621	Терни	IT	Terni
+47554	Торунь	PL	Toruń
+47554	Торунь	PL	Toruń		торн
+5475	Тревизо	IT	Treviso
+156743	Тернополь	UA	Ternopil
+156743	Тернополь	UA	Ternopil		тарнополь
+199797	Такома	US	Tacoma
+245023	Тайчжун	TW	Taichung
+170513	Таганрог	RU	Taganrog
+26430	Тилбург	NL	Tilburg
+3544	Тамбов	RU	Tambov
+140631	Тайнань	TW	Tainan
+39971	Джела	IT	Gela		терранова
+49239	Толидо	US	Toledo
+168954	Триполи	LB	Tripoli
+13939	Тарраса	ES	Terrassa
+13939	Тарраса	ES	Terrassa		терраса
+82500	Санкт-Пёльтен	AT	St. Pölten		тоифельхоф
+131233	Южная Тарава	KI	South Tarawa		тарава
+185157	Тетуан	MA	Tétouan
+58422	Таншань	CN	Tangshan
+207749	Тхане	IN	Thane
+165341	Терезина	BR	Teresina
+134287	Тарсус	TR	Tarsus
+207754	Тируччираппалли	IN	Tiruchirappalli
+207754	Тируччираппалли	IN	Tiruchirappalli		тричи
+207754	Тируччираппалли	IN	Tiruchirappalli		тиручирапалли
+207754	Тируччираппалли	IN	Tiruchirappalli		тиручи
+209034	Толука-де-Лердо	MX	Toluca
+7769	Биробиджан	RU	Birobidzhan		тихонькая
+7769	Биробиджан	RU	Birobidzhan		тихонькая станция
+13695	Теночтитлан	MX	Tenochtitlan
+36175	Тханьхоа	VN	Thanh Hóa
+182640	Эт-Таиф	SA	Ta'if		таиф
+41997	Талькауано	CL	Talcahuano
+10127	Тангеранг	ID	Tangerang
+7859	Южно-Сахалинск	RU	Yuzhno-Sakhalinsk		тоиохара
+7859	Южно-Сахалинск	RU	Yuzhno-Sakhalinsk		тоехара
+165444	Тикрит	IQ	Tikrit
+170457	Айдын	TR	Aydın		траллы
+174684	Тузла	BA	Tuzla
+183651	Токат	TR	Tokat
+182481	Туркуэн	FR	Tourcoing
+182481	Туркуэн	FR	Tourcoing		туркуун
+40626	Таклобан	PH	Tacloban
+486545	Тараз	KZ	Taraz
+985531	Тулькарм		Tulkarm
+28516	Тарнобжег	PL	Tarnobrzeg
+28516	Тарнобжег	PL	Tarnobrzeg		тарнобржег
+168782	Тобольск	RU	Tobolsk
+244232	Табук	SA	Tabuk
+26175	Трнава	SK	Trnava
+26175	Трнава	SK	Trnava		тырнау
+26175	Трнава	SK	Trnava		тырнава
+68978	Тун	CH	Thun
+68978	Тун	CH	Thun		тюн
+204266	Тояма	JP	Toyama
+182009	Текирдаг	TR	Tekirdağ
+4469	Талька	CL	Talca
+173219	Турне	BE	Tournai
+173219	Турне	BE	Tournai		турнэ
+200707	Такамацу	JP	Takamatsu
+180803	Труро	GB	Truro
+180803	Труро	GB	Truro		труру
+201117	Тоёта	JP	Toyota
+79580	Таскалуса	US	Tuscaloosa
+168668	Добрич	BG	Dobrich		толбухин
+11977	Тыхы	PL	Tychy
+487684	Туркменабад	TM	Türkmenabat
+466216	Таиз	YE	Ta'izz
+868527	Турфан	CN	Turpan
+202158	Хямеэнлинна	FI	Hämeenlinna		тавастехус
+202158	Хямеэнлинна	FI	Hämeenlinna		тавастгус
+58273	Тайчжоу	CN	Taizhou	Чжэцзян
+106281	Тарнув	PL	Tarnów
+207309	Токусима	JP	Tokushima
+145002	Тренчин	SK	Trenčín
+115256	Таоюань	TW	Taoyuan
+51685	Темпе	US	Tempe
+217681	Тайань	CN	Tai'an
+848638	Туркестан	KZ	Turkistan
+186349	Тыргу-Муреш	RO	Târgu Mureș
+336438	Такасаки	JP	Takasaki
+491102	Талдыкорган	KZ	Taldykorgan
+190021	Таунсвилл	AU	Townsville
+187821	Татабанья	HU	Tatabánya
+57931	Тайчжоу	CN	Taizhou	Цзянсу
+217040	Тамале	GH	Tamale
+163798	Триссур	IN	Thrissur
+271771	Танта	EG	Tanta
+200731	Тоттори	JP	Tottori
+54339	Тролльхеттан	SE	Trollhättan
+207972	Тепик	MX	Tepic
+207429	Тустла-Гутьеррес	MX	Tuxtla Gutiérrez
+157024	Тетово	MK	Tetovo
+386991	Торреон	MX	Torreón
+207756	Тауранга	NZ	Tauranga
+491879	Термез	UZ	Termez
+182092	Тобрук	LY	Tobruk
+11585	Тулча	RO	Tulcea
+489197	Торранс	US	Torrance
+9966	Тексел	NL	Texel
+168176	Тамра		Tamra	Северный округ
+1436816	Тирупати	IN	Tirupati
+178067	Туамасина	MG	Toamasina
+1022481	Тайбе		Taibe	Центральный округ
+41496	Танджавур	IN	Thanjavur
+272795	Такна	PE	Tacna
+336431	Тоёхаси	JP	Toyohashi
+196702	Туапсе	RU	Tuapse
+167594	Тира		Tira
+2486	Тарава	KI	Tarawa
+202195	Тунджели	TR	Tunceli
+146342	Теплице	CZ	Teplice
+533157	Тяньшуй	CN	Tianshui
+488987	Туркменбаши	TM	Türkmenbaşy
+185134	Тлемсен	DZ	Tlemcen
+10128	Тангеранг-Селатан	ID	South Tangerang
+168215	Тират-Кармель		Tirat Carmel
+10399	Тасикмалая	ID	Tasikmalaya
+34116	Тандер-Бей	CA	Thunder Bay
+208447	Таузанд-Окс	US	Thousand Oaks
+44012	Труа-Ривьер	CA	Trois-Rivières
+170540	Таубате	BR	Taubaté
+360326	Тунлин	CN	Tongling
+1643	Тагиг	PH	Taguig
+188673	Тырговиште	RO	Târgoviște
+275919	Тубас		Tubas
+273014	Тампико	MX	Tampico
+210667	Тёфу	JP	Chōfu
+570884	Тунляо	CN	Tongliao
+477238	Талукан	AF	Taloqan
+236744	Тунха	CO	Tunja
+15336	Тихвин	RU	Tikhvin
+213248	Тирунелвели	IN	Tirunelveli
+467479	Тоёнака	JP	Toyonaka
+159818	Травник	BA	Travnik
+579761	Торнтон	US	Thornton
+667727	Тьюпело	US	Tupelo
+152902	Танга	TZ	Tanga
+838785	Темекьюла	US	Temecula
+165857	Токородзава	JP	Tokorozawa
+155277	Тлакепаке	MX	Tlaquepaque
+985583	Триндади	BR	Trindade
+75268	Телин	CN	Tieling
+1001104	Темиртау	KZ	Temirtau
+492478	Терре-Хот	US	Terre Haute
+335423	Такацуки	JP	Takatsuki
+499169	Тайлер	US	Tyler
+486235	Тунжэнь	CN	Tongren
+494693	Торрелавега	ES	Torrelavega
+191015	Тракай	LT	Trakai
+269634	Татикава	JP	Tachikawa
+10104	Танджунгпинанг	ID	Tanjungpinang
+209009	Телави	GE	Telavi
+193409	Триполис	GR	Tripoli
+205792	Таманрассет	DZ	Tamanrasset
+478302	Тувумба	AU	Toowoomba
+189161	Трогир	HR	Trogir
+12062	Торгау	DE	Torgau
+202357	Тыргу-Жиу	RO	Târgu Jiu
+600301	Трой	US	Troy	Нью-Йорк
+323873	Тринкомали	LK	Trincomalee
+823967	Такарадзука	JP	Takarazuka
+474697	Тчев	PL	Tczew
+984603	Тибьюрон	US	Tiburon
+244747	Тудела	ES	Tudela
+329833	Тарновске-Гуры	PL	Tarnowskie Góry
+92324	Тунхуа	CN	Tonghua
+633911	Тигасаки	JP	Chigasaki
+213263	Тама	JP	Tama	Токио
+390413	Томакомай	JP	Tomakomai
+1075566	Таунджи	MM	Taunggyi
+214843	Типаза	DZ	Tipaza
+270704	Тршебич	CZ	Třebíč
+600693	Тиес	SN	Thiès
+657072	Туба	SN	Touba
+502988	Такаока	JP	Takaoka
+207467	Трикала	GR	Trikala
+845619	Тонтон	GB	Taunton
+514608	Тунчуань	CN	Tongchuan
+389495	Тоёкава	JP	Toyokawa
+209055	Торки	GB	Torquay
+565568	Тиарет	DZ	Tiaret
+26943	Треллеборг	SE	Trelleborg
+2222616	Тельшяй	LT	Telšiai
+35004	Тариха	BO	Tarija
+193721	Табор	CZ	Tábor
+1000336	Тандиль	AR	Tandil
+26581	Тхайнгуен	VN	Thái Nguyên
+34986	Тринидад	BO	Trinidad
+3900	Тросдорф	DE	Troisdorf
+40868	Тирано	IT	Tirano
+548384	Туин-Фолс	US	Twin Falls
+690052	Требине	BA	Trebinje
+643112	Табора	TZ	Tabora
+157994	Томашув-Мазовецки	PL	Tomaszów Mazowiecki
+854333	Токмак	KG	Tokmok
+984575	Тебесса	DZ	Tébessa
+622594	Такаяма	JP	Takayama	Гифу
+190113	Тонгерен	BE	Tongeren
+242497	Трамбле-ан-Франс	FR	Tremblay-en-France
+732001	Труймясто	PL	Tricity
+11027	Тегал	ID	Tegal
+271783	Тюрнхаут	BE	Turnhout
+489810	Тульн-ан-дер-Донау	AT	Tulln an der Donau
+427075	Темпл	US	Temple
+158106	Темпельхоф-Шёнеберг	DE	Tempelhof-Schöneberg
+174916	Тартус	SY	Tartus
+917513	Тастин	US	Tustin
+388242	Тете	MZ	Tete
+953409	Трейси	US	Tracy
+253119	Траунштайн	DE	Traunstein
+260176	Траун	AT	Traun
+1018167	Тавой	MM	Dawei
+328510	Тиндуф	DZ	Tindouf
+990271	Трой	US	Troy	Мичиган
+185114	Тырговиште	BG	Targovishte
+576938	Телфорд	GB	Telford
+193787	Таураге	LT	Tauragė
+196705	Туймазы	RU	Tuymazy
+5285	Тарлак	PH	Tarlac City
+912475	Тексас-Сити	US	Texas City
+127506	Таунтон	US	Taunton
+27212	Татта	PK	Thatta
+833016	Такуарембо	UY	Tacuarembó
+79718	Таскиги	US	Tuskegee
+44830	Тотиги	JP	Tochigi
+79438	Тексаркана	US	Texarkana
+513537	Танчхон	KP	Tanchon
+161945	Торренте	ES	Torrent
+1009276	Трелью	AR	Trelew
+846582	Туэнтинайн-Палмс	US	Twentynine Palms
+196729	Тында	RU	Tynda
+15987	Тутлинген	DE	Tuttlingen
+693237	Титосе	JP	Chitose
+320950	Трутнов	CZ	Trutnov
+503375	Тоттенем	GB	Tottenham
+643955	Талас	KG	Talas
+852515	Туггурт	DZ	Touggourt
+823874	Тода	JP	Toda
+158089	Трептов-Кёпеник	DE	Treptow-Köpenick
+1011205	Терлок	US	Turlock
+842261	Теуакан	MX	Tehuacán
+726143	Тема	GH	Tema
+827640	Тумбес	PE	Tumbes
+196694	Троицк	RU	Troitsk	Челябинская область
+622620	Токай	JP	Tōkai-shi	Айти
+209683	Токонамэ	JP	Tokoname
+196594	Тайшет	RU	Tayshet
+490928	Тондабаяси	JP	Tondabayashi
+574469	Таза	MA	Taza
+157440	Трускавец	UA	Truskavets
+14501	Таракан	ID	Tarakan
+750423	Топольчани	SK	Topoľčany
+841231	Табоан-да-Серра	BR	Taboão da Serra
+622836	Терезополис	BR	Teresópolis
+223469	Тиват	ME	Tivat	Тиват
+986102	Тршинец	CZ	Třinec
+696388	Тоёока	JP	Toyooka	Хиого
+819689	Тадзими	JP	Tajimi
+506323	Теттнанг	DE	Tettnang
+2304754	Тель-Монд		Tel Mond
+223496	Тирю	JP	Chiryū-shi
+17396881	Тургутлу	TR	Turgutlu
+8011202	Трбовле	SI	Trbovlje
+196654	Тимашёвск	RU	Timashyovsk
+210598	Танис	EG	Tanis
+456550	Тинен	BE	Tienen
+616562	Туларе	US	Tulare
+755151	Торрингтон	US	Torrington	Коннектикут
+1826	Тагбиларан	PH	Tagbilaran
+689987	Тласкала-де-Хикотенкатль	MX	Tlaxcala de Xicoténcatl
+927933	Тарапото	PE	Tarapoto
+196724	Тутаев	RU	Tutayev
+638312	Ториде	JP	Toride
+162084	Торез		Chystiakove
+15337	Тосно	RU	Tosno
+1021162	Тезпур	IN	Tezpur
+864144	Темпл-Сити	US	Temple City
+636935	Тукумс	LV	Tukums
+988225	Тапачула-де-Кордова-и-Ордоньес	MX	Tapachula de Córdova y Ordóñez
+22067368	Трес-Лагоас	BR	Três Lagoas
+990427	Талль-Афар	IQ	Tal Afar
+1444136	Тайгард	US	Tigard
+162830	Тируваннамалай	IN	Tiruvannamalai
+1798559	Тонала	MX	Tonalá	Халиско
+921201	Тамарак	US	Tamarac
+495826	Тита	JP	Chita
+646818	Товада	JP	Towada
+2416525	Торецк		Toretsk
+982421	Те-Вудлендс	US	The Woodlands
+501891	Тахара	JP	Tahara
+2915766	Туран		Tur'an
+983779	Тайтусвилл	US	Titusville
+647079	Титибу	JP	Chichibu
+15759	Темрюк	RU	Temryuk
+19151	Тернате	ID	Ternate
+572512	Тельтов	DE	Teltow
+2200	Тугегарао	PH	Tuguegarao
+646755	Татеяма	JP	Tateyama
+5987	Танджунгбалай	ID	Tanjungbalai
+49654	Тризен	LI	Triesen
+1000511	Тонк	IN	Tonk
+736809	Талекуа	US	Tahlequah
+482937	Туэле	US	Tooele
+1756617	Тонги	BD	Tongi
+824122	Туй	ES	Tui
+196658	Тихорецк	RU	Tikhoretsk
+713381	Тайдун	TW	Taitung City
+506402	Траки	US	Truckee
+54337	Тебю	SE	Täby
+196607	Тара	RU	Tara
+694322	Тикусей	JP	Chikusei
+42092	Тондучхон	KR	Dongducheon
+213358	Трали	IE	Tralee
+995163	Тавау	MY	Tawau
+725168	Тагум	PH	Tagum
+1507493	Тамуотер	US	Tumwater
+79606	Таскамбия	US	Tuscumbia
+820972	Таджура	DJ	Tadjoura
+842286	Такикава	JP	Takikawa
+139190	Тербон	CA	Terrebonne
+5989	Тебингтинги	ID	Tebing Tinggi
+844140	Тикусино	JP	Chikushino
+765528	Торбете-Хейдерие	IR	Torbat-e Heydarieh
+282335	Тейшейра-ди-Фрейтас	BR	Teixeira de Freitas
+196709	Тулун	RU	Tulun
+2977093	Турбат	PK	Turbat
+877122	Тахуа	NE	Tahoua	Тахуа
+256301	Требишов	SK	Trebišov
+2249428	Тинсукия	IN	Tinsukia
+52475	Тэйлорсвилл	US	Taylorsville
+49651	Тризенберг	LI	Triesenberg
+316500	Талисей	PH	Talisay	Центральные Висайи
+74198	Тринидад	US	Trinidad
+196616	Таруса	RU	Tarusa
+659950	Трайскирхен	AT	Traiskirchen
+179757	Тикума	JP	Chikuma
+304266	Танабе	JP	Tanabe
+984544	Траверс-Сити	US	Traverse City
+519157	Темплин	DE	Templin
+637913	Тогане	JP	Tōgane-shi
+760235	Токмак	UA	Tokmak
+82873	Таварнелле-Валь-ди-Пеза	IT	Tavarnelle Val di Pesa
+35747	Туихоа	VN	Tuy Hòa
+694317	Тёси	JP	Chōshi
+988136	Тейлор	US	Taylor	Мичиган
+860674	Тосу	JP	Tosu
+606706	Тростянец	UA	Trostianets	Сумская область
+858016	Татебаяси	JP	Tatebayashi
+941980	Ткибули	GE	Tkibuli
+63160	Тресе-Мартирес	PH	Trece Martires
+1022909	Тяньчан	CN	Tianchang
+989606	Тумшук	CN	Tumxuk
+660015	Тельфс	AT	Telfs
+985271	Те-Далс	US	The Dalles
+48562	Торопец	RU	Toropets
+1087213	Томс-Ривер	US	Toms River
+505504	Титизее-Нойштадт	DE	Titisee-Neustadt
+924132	Турек	PL	Turek
+844423	Теятеяненг	LS	Teyateyaneng
+2789	Тельгте	DE	Telgte
+329768	Тата	HU	Tata
+704864	Тамуэрт	GB	Tamworth
+2137	Тотьма	RU	Totma
+385779	Тендо	JP	Tendō-shi
+653355	Тагадзё	JP	Tagajo
+265647	Троубридж	GB	Trowbridge
+42152	Тхонъён	KR	Tongyeong
+762727	Тарудант	MA	Taroudant
+473463	Трой	US	Troy	Огайо
+50382	Тондэмунгу	KR	Dongdaemun District
+877813	Тайпоу	CN	Tai Po District
+200934	Томе	CL	Tomé
+858369	Токамати	JP	Tōkamachi-shi
+1815730	Тубаран	BR	Tubarão
+752113	Тулькан	EC	Tulcán
+22060342	Табатинга	BR	Tabatinga
+1012862	Татван	TR	Tatvan
+857218	Такаиси	JP	Takaishi
+505529	Троссинген	DE	Trossingen
+648709	Турсунзаде	TJ	Tursunzoda
+838660	Тино	JP	Chino
+696401	Томе	JP	Tome
+861610	Тамана	JP	Tamana
+42089	Танджин	KR	Dangjin
+502196	Тэнри	JP	Tenri
+1762839	Туалатин	US	Tualatin
+877190	Тацуно	JP	Tatsuno	Хиого
+990095	Таско-де-Аларкон	MX	Taxco de Alarcón
+196537	Тавда	RU	Tavda
+373804	Тельч	CZ	Telč
+1637552	Теофилу-Отони	BR	Teófilo Otoni
+1018921	Текоа		Tekoa
+196732	Тырныауз	RU	Tyrnyauz
+79975	Талладига	US	Talladega
+911009	Томашув-Любельский	PL	Tomaszów Lubelski
+692857	Томисато	JP	Tomisato
+79873	Тумстон	US	Tombstone
+646766	Тоно	JP	Tono
+647103	Тарпон-Спрингс	US	Tarpon Springs
+526568	Тауланару	MG	Tôlanaro
+977305	Тамбакунда	SN	Tambacounda
+715975	Таоюань	TW	Taoyuan District	Таоюань
+79862	Трой	US	Troy	Алабама
+754271	Такома-Парк	US	Takoma Park
+873835	Томиока	JP	Tomioka
+1017101	Тимон	BR	Timon
+42093	Тонхэ	KR	Donghae City
+936316	Тан-Тан	MA	Tan-Tan
+196599	Талдом	RU	Taldom
+1580709	Тембиса	ZA	Thembisa
+931667	Тайбе		Taybeh, Ramallah	Рамалла и эль-Бира
+869037	Такасаго	JP	Takasago
+975816	Те-Колони	US	The Colony
+506460	Тале	DE	Thale
+765715	Торбете-Джам	IR	Torbat-e Jam
+1795613	Татуи	BR	Tatuí
+755615	Таусон	US	Towson
+817280	Тоёакэ	JP	Toyoake
+61724	Таубербишофсхайм	DE	Tauberbischofsheim
+1983850	Теджен	TM	Tejen
+526760	Тонами	JP	Tonami
+847332	Токи	JP	Toki
+257379	Траунройт	DE	Traunreut
+659984	Терниц	AT	Ternitz
+1344820	Тели	CN	Tieli
+715931	Токчхон	KP	Tokchon
+196622	Татарск	RU	Tatarsk
+2729512	Тифтон	US	Tifton
+196686	Трёхгорный	RU	Tryokhgorny
+1143278	Твикнем	GB	Twickenham
+191097	Тахов	CZ	Tachov
+851855	Троян	BG	Troyan
+1929712	Тенали	IN	Tenali
+196711	Туринск	RU	Turinsk
+36497	Тхайбинь	VN	Thái Bình
+205436	Тиршенройт	DE	Tirschenreuth
+196691	Троицк	RU	Troitsk	Москва
+196643	Тейково	RU	Teykovo
+79691	Трасвилл	US	Trussville
+1018701	Тхакхэк	LA	Thakhèk
+989293	Таринкот	AF	Tarinkot
+830390	Трейнта-и-Трес	UY	Treinta y Tres
+991310	Тимминс	CA	Timmins
+997084	Турмеро	VE	Turmero
+1434796	Тамворт	AU	Tamworth
+1635606	Темара	MA	Temara
+991387	Тинек	US	Teaneck
+990934	Тиффин	US	Tiffin
+316527	Толедо	PH	Toledo
+42150	Тхэбэк	KR	Taebaek
+770447	Тисемсильт	DZ	Tissemsilt
+35925	Табук	PH	Tabuk
+2612754	Тальмон		Talmon
+997568	Тульчин	UA	Tulchyn
+83271	Триберг	DE	Triberg im Schwarzwald
+498565	Тангермюнде	DE	Tangermünde
+631186	Томасвилл	US	Thomasville	Северная Каролина
+1706	Табако	PH	Tabaco
+1338527	Таоюань	CN	Taoyuan County
+862508	Тринидад	UY	Trinidad
+270535	Ткварчели	GE	Tqvarcheli
+68959	Тальвиль	CH	Thalwil
+196700	Трубчевск	RU	Trubchevsk
+569664	Таунусштайн	DE	Taunusstein
+816734	Такахама	JP	Takahama	Айти
+734400	Тамура	JP	Tamura
+196629	Таштагол	RU	Tashtagol
+163570	Тёнисфорст	DE	Tönisvorst
+850335	Тамано	JP	Tamano
+877220	Такео	JP	Takeo
+1776774	Толеду	BR	Toledo
+1761214	Тинли-Парк	US	Tinley Park
+963410	Трой	US	Troy	Миссури
+851675	Такахаси	JP	Takahashi
+819629	Тоба	JP	Toba
+371446	Томигусуку	JP	Tomigusuku
+650577	Тапа	EE	Tapa
+1141799	Тексоко	MX	Texcoco de Mora
+504812	Торнеш	DE	Tornesch
+321091	Талламор	IE	Tullamore
+146516	Тячев	UA	Tiachiv
+850332	Тагава	JP	Tagawa
+179007	Тукупита	VE	Tucupita
+500895	Тикси	RU	Tiksi
+431254	Туинсберг	US	Twinsburg
+877196	Тамба	JP	Tamba
+723584	Талара	PE	Talara
+431932	Трут-ор-Консекуэнсес	US	Truth or Consequences
+847764	Текила	MX	Tequila
+589616	Тика	KE	Thika
+1192860	Томасвилл	US	Thomasville	Джорджия
+31644	Тростберг	DE	Trostberg
+330899	Тинь	FR	Tignes
+851163	Тоса	JP	Tosa
+1020773	Текате	MX	Tecate
+196592	Тайга	RU	Tayga
+41562	Тутикорин	IN	Thoothukudi
+1730	Танауан	PH	Tanauan
+374432	Тукуруи	BR	Tucuruí
+83715	Тумба	SE	Tumba
+181745	Текленбург	DE	Tecklenburg
+876315	Таос	US	Taos
+236609	Тенд	FR	Tende
+845794	Такасима	JP	Takashima
+196669	Томмот	RU	Tommot
+63154	Тагайтай	PH	Tagaytay
+1287698	Тондо	PH	Tondo
+520405	Талси	LV	Talsi
+520428	Такахаги	JP	Takahagi
+141796	Тюри	EE	Türi
+95142	Трезигалло	IT	Tresigallo
+81631	Тепелена	AL	Tepelena
+755134	Трамбулл	US	Trumbull
+2152335	Таварес	US	Tavares
+12050	Тауха	DE	Taucha
+601137	Тикуго	JP	Chikugo
+1209391	Татон	MM	Thaton
+2306321	Тангайл	BD	Tangail
+279537	Те-Виллиджис	US	The Villages
+877169	Тамба-Сасаяма	JP	Tamba-Sasayama
+132412	Тоон	JP	Tōon-shi
+188192	Токопилья	CL	Tocopilla
+270633	Тору	BE	Torhout
+196637	Теберда	RU	Teberda
+200500	Такехара	JP	Takehara
+68201	Тоне	CH	Thônex
+32005019	Тхудык	VN	Thủ Đức
+3294005	Таун-н-Кантри	US	Town 'n' Country
+196651	Тетюши	RU	Täteş
+740477	Тультитлан-де-Марьяно-Эскобедо	MX	Tultitlán de Mariano Escobedo
+2329701	Таурирт	MA	Taourirt
+497549	Тюбиз	BE	Tubize
+608156	Талин	AM	Talin
+373214	Тяудок	VN	Châu Đốc
+503418	Твистринген	DE	Twistringen
+1165100	Туаре-сюр-Луар	FR	Thouaré-sur-Loire
+840859	Томи	JP	Tōmi-shi
+1193412	Тауннгу	MM	Taungoo
+2336339	Тадпатри	IN	Tadipatri
+1905161	Тепоцотлан	MX	Tepotzotlán
+196649	Терек	RU	Terek
+6811409	Таллуза		Talluza
+61733	Тамм	DE	Tamm
+764687	Тилламук	US	Tillamook
+196675	Топки	RU	Topki
+686167	Тшебиня	PL	Trzebinia
+1013317	Тибодо	US	Thibodaux
+621925	Тенкодого	BF	Tenkodogo
+836527	Тируппур	IN	Tiruppur
+2397257	Таупо	NZ	Taupō
+655078	Такестан	IR	Takestan
+952118	Тальха	EG	Talkha
+964069	Течиман	GH	Techiman
+1027120	Талисей	PH	Talisay
+2581787	Токкоа	US	Toccoa
+372120	Тучэн	TW	Tucheng District
+767820	Тебес	IR	Tabas
+651811	Тилт	BE	Tielt
+1014010	Тарим	YE	Tarim
+266156	Таннхаузен	DE	Thannhausen
+851419	Турнов	CZ	Turnov
+2155610	Тамайами	US	Tamiami
+602729	Темиско	MX	Temixco
+877266	Тайнай	JP	Tainai
+147380	Тенчинек	PL	Tenczynek
+196611	Тарко-Сале	RU	Tarko-Sale
+570213	Турну-Мэгуреле	RO	Turnu Măgurele
+237250	Тетфорд	GB	Thetford
+983611	Тафт	US	Taft
+574421	Терновка	UA	Ternivka
+426942	Траутдейл	US	Troutdale
+992173	Трухильо	HN	Trujillo
+2428996	Те-Хаммокс	US	The Hammocks
+1020091	Теребовля	UA	Terebovlia
+260130	Тегернзе	DE	Tegernsee
+505158	Титмонинг	DE	Tittmoning
+40468	Трикиана	IT	Trichiana
+21018	Тённинг	DE	Tönning
+196660	Тогучин	RU	Toguchin
+668262	Тависток	GB	Tavistock
+931645	Тарборо	US	Tarboro
+1016574	Тимару	NZ	Timaru
+196645	Темников	RU	Temnikov
+936183	Тонбридж	GB	Tonbridge
+636832	Тиф-Ривер-Фолс	US	Thief River Falls
+993676	Тюркоглу	TR	Türkoğlu district
+218897	Тересполь	PL	Terespol
+1020535	Трухильо	VE	Trujillo
+850508	Такета	JP	Taketa
+249022	Траралгон	AU	Traralgon
+50859	Тангерхютте	DE	Tangerhütte
+981995	Тейлор	US	Taylor	Техас
+6756328	Тель-Цион		Tel Zion
+104113	Тайябас	PH	Tayabas
+547676	Трентон	US	Trenton	Мичиган
+256375	Тёгинг-на-Инне	DE	Töging am Inn
+1755020	Тайнмут	GB	Tynemouth
+877177	Таку	JP	Taku
+70602	Тетиев	UA	Tetiiv
+681864	Тайзендорф	DE	Teisendorf
+598741	Ташир	AM	Tashir
+979784	Террелл	US	Terrell
+523489	Терезин	CZ	Terezín
+876485	Тюо-ку	JP	Chūō-ku	Осака
+196603	Талица	RU	Talitsa
+155674	Тандаг	PH	Tandag
+889566	Теплодар	UA	Teplodar
+986001	Тукумкари	US	Tucumcari
+573115	Тосасимидзу	JP	Tosashimizu
+570114	Треббин	DE	Trebbin
+1014322	Транг	TH	Trang
+173575	Такуронг	PH	Tacurong
+666049	Тюо	JP	Chūō-shi
+1014481	Туписа	BO	Tupiza
+819514	Тырва	EE	Tõrva
+288413	Тапольца	HU	Tapolca
+219593	Тальное	UA	Talne
+196710	Туран	RU	Turan
+932234	Турка	UA	Turka
+766617	Текаб	IR	Takab
+2576041	Туни	IN	Tuni
+675834	Трофайах	AT	Trofaiach
+1062602	Теши	GH	Teshie
+2271093	Таджура	LY	Tajura
+1380722	Тонаванда	US	Tonawanda
+1205932	Такидзава	JP	Takizawa
+255479	Тосья	TR	Tosya
+104092	Тиаонг	PH	Tiaong
+669186	Тюэн	BE	Thuin
+912235	Топлица	RO	Toplița
+1079635	Тюо-ку	JP	Chūō-ku	Хоккайдо
+608181	Тируваллур	IN	Tiruvallur
+578486	Тейлорвилл	US	Taylorville
+625078	Тройенбрицен	DE	Treuenbrietzen
+2235626	Тадепаллигудем	IN	Tadepalligudem
+1442461	Талаюэла	ES	Talayuela
+82285	Трохтельфинген	DE	Trochtelfingen
+996077	Тиреболу	TR	Tirebolu
+527361	Тальмессинг	DE	Thalmässing
+1195207	Такео	KH	Takéo
+988195	Торрингтон	US	Torrington	Вайоминг
+325652	Тиниан	US	Tinian
+847591	Тарумидзу	JP	Tarumizu
+1134225	Тойохира	JP	Toyohira-ku
+717942	Тшебница	PL	Trzebnica
+1027623	Турткуль	UZ	Tortkul
+1773540	Тетуан	ES	Tetuán
+325910	Тухоля	PL	Tuchola
+61665	Тодтнау	DE	Todtnau
+507731	Тойблиц	DE	Teublitz
+957313	Ту-Риверс	US	Two Rivers
+582209	Токай	HU	Tokaj
+994312	Тена	EC	Tena
+2374079	Трентон	US	Trenton	Огайо
+526576	Терсо	GB	Thurso
+7799960	Тель-Таанек		Ti'inik
+2916649	Тель Адашим		Tel Adashim
+765561	Тонкабон	IR	Tonekabon
+2944558	Томбва	AO	Tômbwa
+988403	Транос	SE	Tranås
+524038	Тотсука	JP	Totsuka-ku
+2738191	Телл-Сити	US	Tell City
+540919	Трабен-Трарбах	DE	Traben-Trarbach
+1619095	Текоман	MX	Tecomán
+596012	Темперлей	AR	Temperley
+65380	Тараща	UA	Tarashcha
+837035	Тотоникапан	GT	Totonicapán
+79898	Толсон	US	Tolleson
+571822	Таль	AT	Thal
+8245	Тарандт	DE	Tharandt
+2856170	Томастон	US	Thomaston	Джорджия
+188038	Талаганте	CL	Talagante
+2305621	Тхонбури	TH	Thon Buri
+942798	Таганский район	RU	Tagansky District
+773312	Тршебонь	CZ	Třeboň
+196747	Тюкалинск	RU	Tyukalinsk
+490592	Тэннодзи-ку	JP	Tennōji Ward
+1641728	Тельюрайд	US	Telluride
+2437966	Темерлох	MY	Temerloh
+326142	Тшебятув	PL	Trzebiatów
+1075869	Тюо-ку	JP	Chūō-ku	Тиба
+860307	Тенес	DZ	Ténès
+1004555	Тавас	TR	Tavas district
+2784008	Томсон	US	Thomson	Джорджия
+7697359	Телл		Tell, Nablus
+2306513	Торослар	TR	Toroslar
+756593	Тыргу-Нямц	RO	Târgu Neamț
+507077	Турнау	DE	Thurnau
+2302162	Талгар		Talgar
+765739	Туйсеркан	IR	Tuyserkan
+2268790	Тертер	AZ	Tartar
+577139	Таскола	US	Tuscola
+532555	Тренчьянске Теплице	SK	Trenčianske Teplice
+1250417	Тандо-Аллахъяр	PK	Tando Allahyar
+2659599	Тоба-Тек-Сингх	PK	Toba Tek Singh
+1948357	Тавшанлы	TR	Tavşanlı
+994988	Типтон	US	Tipton	Индиана
+1132074	Тю:о:	JP	Chūō-ku
+585043	Танн	DE	Tann
+1207951	Тикуса	JP	Chikusa-ku
+744001	Таршин	MT	Tarxien
+757041	Тиджикжа	MR	Tidjikja
+1205173	Томия	JP	Tomiya
+1021588	Тьюксбери	US	Tewksbury
+20249102	Тепатитлан-де-Морелос	MX	Tepatitlán de Morelos
+4451072	Тангайл-Садар	BD	Tangail Sadar Upazila
+840986	Тёрёксентмиклош	HU	Törökszentmiklós
+541750	Тиммендорфер-Штранд	DE	Timmendorfer Strand
+993483	Ту-Харборс	US	Two Harbors
+1026084	Товуз	AZ	Tovuz
+326814	Тайо	IT	Taio
+3240968	Те-Виллидж	US	The Village
+1026274	Таголоан	PH	Tagoloan
+669681	Тамсвег	AT	Tamsweg
+1249952	Тандо-Адам	PK	Tando Adam Khan
+161513	Тишнов	CZ	Tišnov
+713758	Тоуфэнь	TW	Toufen City
+1000871	Тузлуджа	TR	Tuzluca
+531311	Тинмут	GB	Teignmouth
+1010995	Талнах	RU	Talnakh
+859785	Тлоквенг	BW	Tlokweng
+1156273	Тюо-ку	JP	Chūō-ku	Фукуока
+903792	Тлакотальпан	MX	Tlacotalpan
+556266	Тыргу-Окна	RO	Târgu Ocna
+571970	Торгелов	DE	Torgelow
+934785	Тшцянка	PL	Trzcianka
+2614842	Тират-Йехуда		Tirat Yehuda
+375097	Тисауйварош	HU	Tiszaújváros
+20999	Тоструп	DK	Taastrup
+938457	Тадмор	SY	Tadmur
+841603	Тисакечке	HU	Tiszakécske
+135647	Турчьянске Теплице	SK	Turčianske Teplice
+637298	Тивертон	GB	Tiverton
+517967	Титлинг	DE	Tittling
+4463323	Тришал	BD	Trishal Upazila
+405136	Трявна	BG	Tryavna
+991295	Томпсон	CA	Thompson
+546754	Треффурт	DE	Treffurt
+302907	Тирхауптен	DE	Thierhaupten
+520054	Тенген	DE	Tengen
+404939	Тутракан	BG	Tutrakan
+1160249	Туфле	FR	Toufflers
+534715	Тойхерн	DE	Teuchern
+849566	Тен-Бур	NL	Ten Boer
+903177	Тисафюред	HU	Tiszafüred
+2501786	Тифлет	MA	Tiflet
+760227	Таврийск	UA	Tavriysk
+736775	Торонто	US	Toronto
+2429105	Те-Кроссингс	US	The Crossings
+59814	Таал	PH	Taal
+1020341	Тарритаун	US	Tarrytown
+482628	Тремонтон	US	Tremonton
+1076769	Тама	JP	Tama-ku	Канагава
+645748	Тетеров	DE	Teterow
+508851	Трифенштайн	DE	Triefenstein
+386888	Тыргу-Лэпуш	RO	Târgu Lăpuș
+4451283	Таноре	BD	Tanore Upazila
+4451915	Тараш	BD	Tarash Upazila
+1078806	Таруми	JP	Tarumi-ku
+2566481	Тануку	IN	Tanuku
+964707	Трентон	US	Trenton	Миссури
+701634	Тайбао	TW	Taibao City
+6154758	Туспам-де-Родригес-Кано	MX	Túxpam de Rodríguez Cano
+2006121	Тараклия	MD	Taraclia
+843021	Тольна	HU	Tolna
+569608	Тайпин	TW	Taiping District
+1759366	Тарма	PE	Tarma
+46909	Тройен	DE	Treuen
+552257	Тюркхайм	DE	Türkheim
+1076736	Такатцу	JP	Takatsu-ku
+2139799	Тасиилак	GL	Tasiilaq
+1043331	Тайхаку	JP	Taihaku-ku
+305159	Трайсмауэр	AT	Traismauer
+406081	Тетевен	BG	Teteven
+24910870	Табу	CI	Tabou
+1155245	Темпаку	JP	Tenpaku-ku
+1925245	Типтон	US	Tipton	Айова
+983889	Тидахольм	SE	Tidaholm
+1963160	Тёплый Стан	RU	Tyoply Stan District
+1025654	Тхохояндоу	ZA	Thohoyandou
+756578	Тыргу-Фрумос	RO	Târgu Frumos
+912224	Текиргёл	RO	Techirghiol
+1026304	Тэтчхэм	GB	Thatcham
+748777	Тинтеджел	GB	Tintagel
+1953364	Телавский муниципалитет	GE	Telavi Municipality
+1010278	Торит	SS	Torit
+2228759	Тико	CM	Tiko
+909291	Торналя	SK	Tornaľa
+1004480	Туфанбейли	TR	Tufanbeyli
+1000717	Тьюксбери	GB	Tewkesbury
+2308752	Туба	CI	Touba
+3223979	Тённер	DK	Tønder
+1918024	Толедо	US	Toledo
+13221	Тезу	IN	Tezu
+19153	Тидорские острова	ID	Tidore Islands
+278017	Тисавашвари	HU	Tiszavasvári
+2463798	Текумсе	US	Tecumseh
+755596	Термонт	US	Thurmont
+1020393	Термополис	US	Thermopolis
+512101	Тэтчер	US	Thatcher
+144792	Топанга	US	Topanga
+614236	Тафреш	IR	Tafresh
+754640	Тонитаун	US	Taneytown
+265050	Того	JP	Tōgō-chō
+2283488	Таш-Кумыр	KG	Tash-Kömür
+1027996	Тивертон	US	Tiverton
+941451	Тыкоцин	PL	Tykocin
+588907	Тайби-Айленд	US	Tybee Island
+57993	Тальхайм	DE	Thalheim
+668701	Тэшнад	RO	Tășnad
+502604	Тойшниц	DE	Teuschnitz
+998961	Томиславград	BA	Tomislavgrad
+867592	Таба	EG	Taba
+106115	Тартагаль	AR	Tartagal
+2401684	Тонотосасса	US	Thonotosassa
+217067	Тайбад	IR	Taybad
+2665536	Терджан	TR	Tercan
+720922	Тандур	IN	Tandur
+1020785	Тепостлан	MX	Tepoztlán
+2269248	Тангиета	BJ	Tanguiéta
+550561	Трифтерн	DE	Triftern
+2152875	Трентон	US	Trenton	Флорида
+982084	Тахока	US	Tahoka
+609713	Топраккале	TR	Toprakkale
+505732	Тирсхайм	DE	Thiersheim
+2007973	Талула	US	Tallulah
+913356	Токуито	VE	Tocuyito
+787466	Тутсвилл	US	Titusville
+2085590	Тисимин	MX	Tizimín
+1553931	Тхени	IN	Theni Allinagaram
+405749	Тринидад	PH	Trinidad
+891781	Тера	NE	Téra
+1766076	Тулсипур	NP	Tulsipur
+2302185	Текели		Tekeli
+1345531	Таруи	JP	Tarui
+1194394	Тохоку	JP	Tohoku
+4456718	Тетулия	BD	Tetulia Upazila
+54033	Трента	IT	Trenta
+2397239	Тонгипара	BD	Tungipara Upazila
+1203600	Тамамура	JP	Tamamura
+996691	Туам	IE	Tuam
+1020288	Тикипайя	BO	Tiquipaya
+1013162	Туба-Сити	US	Tuba City
+711787	Тюо-ку	JP	Chūō-ku	Ниигата
+739444	Тополовени	RO	Topoloveni
+1517139	Тинакильо	VE	Tinaquillo
+156588	Тысменица	UA	Tysmenytsia
+956048	Таунсенд	US	Townsend
+570501	Тайшань	TW	Taishan District
+648859	Таканедзава	JP	Takanezawa
+1976231	Тержола	GE	Terjola
+1023307	Ташлычай	TR	Taşlıçay
+277408	Тулум	MX	Tulum
+1351759	Тятан	JP	Chatan
+157457	Тлумач	UA	Tlumach
+570027	Тайсё-ку	JP	Taishō-ku
+1023784	Токай	JP	Tōkai-mura	Ибараки
+1840900	Три-Лейкс	US	Three Lakes
+2010407	Теквеста	US	Tequesta
+1647779	Токтогул	KG	Toktogul
+2365771	Тимирязевский район	RU	Timiryazevsky District
+1203232	Такетоё	JP	Taketoyo
+2446447	Тлапа-де-Комонфорт	MX	Tlapa de Comonfort
+1007106	Тотнес	GB	Totnes
+3695618	Тандо-Мухаммад-Хан	PK	Tando Muhammad Khan
+75732	Тихань	HU	Tihany
+1204086	Тоин	JP	Tōin-chō
+916987	Тёкёль	HU	Tököl
+4460478	Тонгибари	BD	Tongibari Upazila
+999899	Тршешть	CZ	Třešť
+679428	Тэлмачу	RO	Tălmaciu
+1963109	Тропарёво-Никулино	RU	Troparyovo-Nikulino District
+280364	Титу	RO	Titu
+1499762	Тансен	NP	Tansen
+815541	Тин-над-Влтавоу	CZ	Týn nad Vltavou
+65543	Таль	CH	Thal
+645567	Тёрёкбалинт	HU	Törökbálint
+645014	Туркеве	HU	Túrkeve
+964666	Тзанеен	ZA	Tzaneen
+1004551	Тортум	TR	Tortum
+997040	Тура	RU	Tura
+670189	Татэяма	JP	Tateyama
+607625	Тамаши	HU	Tamási
+252814	Таос-Пуэбло	US	Taos Pueblo
+1962285	Тлахомулько-де-Суньига	MX	Tlajomulco de Zuñiga
+403941	Тушин	PL	Tuszyn
+224673	Тия	ET	Tiya
+1357346	Тадоцу	JP	Tadotsu
+1022930	Тояко	JP	Tōyako-chō
+21343766	Таврово	RU	Tavrovo
+62321	Туманян	AM	Tumanyan
+1023281	Текман	TR	Tekman
+282540	Томпсон-Фолс	US	Thompson Falls
+1347504	Тацуно	JP	Tatsuno	Нагано
+1348675	Тобецу	JP	Tobetsu
+2096879	Таунг	ZA	Taung
+954343	Толочин	BY	Talachyn
+1861898	Титао	BF	Titao
+167974	Тариба	VE	Táriba
+979927	Ташкурган	CN	Tashkorgan
+1064032	Тура	HU	Tura
+1021167	Трун	GB	Troon
+2548730	Таунат	MA	Taounate
+1684337	Типтон	GB	Tipton
+3347718	Тарайл	BD	Tarail Upazila
+946893	Теюш	RO	Teiuș
+981401	Тейз-Вэлли	US	Teays Valley
+10999	Тринг	GB	Tring
+1023319	Тут	TR	Tut
+2571366	Тринити	US	Trinity
+749842	Торреоргас	ES	Torreorgaz
+951239	Тахиаташ	UZ	Taxiatosh
+772103	Такахата	JP	Takahata
+592480	Тыргу-Бужор	RO	Târgu Bujor
+396526	Триль	HR	Trilj
+1327770	Тодморден	GB	Todmorden
+1852569	Тинец-над-Сазавоу	CZ	Týnec nad Sázavou
+1072679	Тикудзен	JP	Chikuzen
+20244371	Тулансинго	MX	Tulancingo
+666521	Тыргу-Кэрбунешти	RO	Târgu Cărbunești
+1963126	Текстильщики	RU	Tekstilshchiki District
+1155186	Тайси	JP	Taishi	Хиого
+1195439	Тимро	SE	Timrå
+1013189	Трстеник	RS	Trstenik
+2305767	Толланд	US	Tolland
+660532	Тиерп	SE	Tierp
+1922294	Тухув	PL	Tuchów
+2605379	Тлальпухауа	MX	Tlalpujahua de Rayón
+2374974	Тержольский муниципалитет	GE	Terjola Municipality
+7697511	Телль-Рифъат	SY	Tell Rifaat
+753961	Терривилл	US	Terryville
+1203159	Таварамото	JP	Tawaramoto
+4466184	Турксибский район	KZ	Turksib District
+2569107	Таучестер	GB	Towcester
+937008	Тоткомлош	HU	Tótkomlós
+24341	Телль-Калах	SY	Talkalakh
+2583846	Тимергара	PK	Timergara
+1008152	Тистед	DK	Thisted
+1543632	Тари	AU	Taree
+1352491	Тоёно	JP	Toyono
+569753	Таньцзы	TW	Tanzi District
+1659926	Тикапур	NP	Tikapur
+1371016	Тондж	SS	Tonj
+677506	Тальхайм-Вельс	AT	Thalheim bei Wels
+2281721	Теддингтон	GB	Teddington
+1205377	Тайва	JP	Taiwa
+1002696	Тшемешно	PL	Trzemeszno
+950532	Тирнавос	GR	Tyrnavos
+383306	Тисмана	RO	Tismana
+1729157	Танайна	US	Tanaina
+7708625	Тесьютлан	MX	Teziutlán
+933714	Тамунинг	US	Tamuning
+1203963	Таки	JP	Taki
+155946	Тубод	PH	Tubod
+1347139	Тадаока	JP	Tadaoka
+188142	Тьерра-Амарилья	CL	Tierra Amarilla
+538037	Трудеринг-Рием	DE	Trudering-Riem
+2041269	Торпойнт	GB	Torpoint
+1880859	Текаш	MX	Tekax
+688579	Тальгау	AT	Thalgau
+677833	Трептов	DE	Treptow
+458136	Талькирхен-Оберзендлинг-Форстенрид-Фюрстенрид-Зольн	DE	Thalkirchen-Obersendling-Forstenried-Fürstenried-Solln
+1385112	Тарки	RU	Tarki
+30901	Тефт	IR	Taft
+835000	Тутин	RS	Tutin
+1997462	Тикуль	MX	Ticul
+1349486	Тоносё	JP	Tonoshō-chō	Кагава
+1203324	Тоне	JP	Tone
+1205851	Тогицу	JP	Togitsu
+1018156	Трианда	GR	Ialysos
+1808502	Трейл	CA	Trail
+493643	Трешвиль	CI	Treichville
+349367	Ташкент	TR	Taşkent
+648432	ТИЛБУРИ	GB	Tilbury
+264679	Тренке-Лаукен	AR	Trenque Lauquen
+42328401	Тромсё	NO	Tromsø
+1234779	Торнбери	GB	Thornbury
+641130	Триоле	MU	Triolet
+1153620	Тивауан	SN	Tivaouane
+615233	Тисалёк	HU	Tiszalök
+1017565	Тибру	SE	Tibro
+672700	Территория Арканзас	US	Arkansas Territory
+930102	Тэуци-Мэгерэуш	RO	Tăuții-Măgherăuș
+542915	Тимелькам	AT	Timelkam
+1281616	Туспан	MX	Tuxpan
+1024906	Табманберг	LR	Tubmanburg
+1852528	Требеховице-под-Оребем	CZ	Třebechovice pod Orebem
+2094727	Тейм	GB	Thame
+3451014	Тернер	US	Turner
+1149819	Трашиганг	BT	Trashigang
+1826232	Тлущ	PL	Tłuszcz
+1818778	Тультепек	MX	Tultepec
+587348	Тамаки	JP	Tamaki
+652078	Торнаби-он-Тис	GB	Thornaby-on-Tees
+2123194	Торнтон-Хит	GB	Thornton Heath
+2302136	Топсфилд	US	Topsfield
+118901	Так	TH	Tak
+188170	Тильтиль	CL	Tiltil
+1529978	Тредегар	GB	Tredegar
+35362	Тайынша	KZ	Tajynsha
+14208650	Таксимо	RU	Taksimo
+3532934	Тумоди	CI	Toumodi
+1954407	Тетрицкаройский муниципалитет	GE	Tetritsqaro Municipality
+188049	Тальталь	CL	Taltal
+3090648	Тшела	CD	Tshela
+2605521	Танк	PK	Tank
+1021037	Террейс	CA	Terrace
+2007466	Томбус	BR	Tombos
+2464144	Тимбер-Пайнс	US	Timber Pines
+606344	Твид-Хедс	AU	Tweed Heads
+1345562	Тоёяма	JP	Toyoyama
+27255	Турайф	SA	Turaifah
+1342834	Тоносё	JP	Tōnoshō-machi	Тиба
+2656511	Теносике-де-Пино-Суарес	MX	Tenosique de Pino Suárez
+643716	Торн	GB	Thorne
+858143	Тобата	JP	Tobata-ku
+3518087	Тенгрела	CI	Tengréla
+2605394	Тепесала	MX	Tepezalá
+3738564	Тиват	ME	Tivat Municipality
+1350249	Тобе	JP	Tobe
+1962159	Тантоюка	MX	Tantoyuca
+1005419	Твардогура	PL	Twardogóra
+862734	Тагуаско	CU	Taguasco
+1206737	Таканабе	JP	Takanabe
+2353469	Турбов	UA	Turbiv
+2311253	Таррафал	CV	Tarrafal
+1025836	Томилино	RU	Tomilino
+1202807	Тако	JP	Tako
+1155253	Така	JP	Taka
+149105	Танвальд	CZ	Tanvald
+1347129	Тадзири	JP	Tajiri
+2317343	Танакпур	IN	Tanakpur
+1155858	Танагура	JP	Tanagura
+995439	Тарква	GH	Tarkwa
+647051	Теленешть	MD	Telenești
+2420673	Торкабе	IR	Torqabeh
+1023773	Тиёда	JP	Chiyoda
+2212773	Ткибульский муниципалитет	GE	Tqibuli Municipality
+1921334	Теокальтиче	MX	Teocaltiche
+3542009	Тумеремо	VE	Tumeremo
+650227	Таварга	LY	Tawergha
+940866	Три-Окс	US	Three Oaks
+777028	Таба-Цека	LS	Thaba-Tseka
+15107685	Тонала	MX	Tonalá	Чьяпас
+1019315	Тргове-Свины	CZ	Trhové Sviny
+784467	Тадкастер	GB	Tadcaster
+2570555	Те-Медоуз	US	The Meadows
+1287416	Трне	HR	Trnje
+1350985	Токуносима	JP	Tokunoshima
+2559640	Темплтон	US	Templeton
+4461850	Тракторозаводский район	RU	Traktorozavodskii District	Челябинская область
+2622157	Торетам	KZ	Toretam
+2633350	Тиран	IR	Tiran
+7694134	Тадеф	SY	Tedef
+1347173	Тайси	JP	Taishi	Осака
+2448156	Тистла-де-Герреро	MX	Tixtla de Guerrero
+1263963	Томпсон	US	Thompson
+767443	Тамань	RU	Taman
+16628333	Тесистан	MX	San Francisco Tesistán
+2466650	Теотиуакан-де-Ариста	MX	Teotihuacán de Arista
+1203136	Такамори	JP	Takamori	Нагано
+2604992	Тлайякапан	MX	Tlayacapan
+1248924	Тетбери	GB	Tetbury
+2406502	Торнтон	GB	Thornton
+251027	Токигава	JP	Tokigawa
+1205014	Табусе	JP	Tabuse
+3458895	Телль-Биса	SY	Talbiseh
+1072651	Тикудзё	JP	Chikujō-machi
+706299	Тоучэн	TW	Toucheng Township
+1561061	Томастон	US	Thomaston	Коннектикут
+1203194	Тёнан	JP	Chōnan-machi
+1234735	Тидворф	GB	Tidworth
+983681	Тумелилла	SE	Tomelilla
+2734231	Тиручанур	IN	Tiruchanur
+2002875	Тиниште-над-Орличи	CZ	Týniště nad Orlicí
+773052	Тэдли	GB	Tadley
+1803162	Тирадентис-ду-Сул	BR	Tiradentes do Sul
+1350939	Такатихо	JP	Takachiho
+1283898	Такуба	SV	Tacuba
+12711544	Тьяссале	CI	Tiassalé
+1675800	Теколутла	MX	Tecolutla
+614560	Тендерден	GB	Tenterden
+1568232	Таврос	GR	Tavros
+984417	Тбилисская	RU	Tbilisskaya
+722993	Туракурган	UZ	To‘raqo‘rg‘on
+3175338	Тала	MX	Tala
+2002665	Тула-де-Альенде	MX	Tula de Allende
+1346895	Татесина	JP	Tateshina
+2121265	Торп-Сент-Эндрю	GB	Thorpe St Andrew
+7828837	Туге	GN	Tougué
+1025964	Трат	TH	Trat
+2717301	Торкеман	IR	Torkamanchay
+641274	Тирск	GB	Thirsk
+4120104	Тафас	SY	Tafas
+1054967	Тирлянский	RU	Tirlyan
+1349071	Такахама	JP	Takahama	Фукуи
+1202647	Тёсей	JP	Chōsei-mura
+1852454	Тршемошна	CZ	Třemošná
+4461849	Тракторозаводский район	RU	Traktorozavodsky District	Волгоградская область
+1774391	Твайфорд	GB	Twyford
+2266583	Тараклы	TR	Taraklı district
+726992	Торки	AU	Torquay
+1155155	Тагами	JP	Tagami
+1186781	Тапиосентмартон	HU	Tápiószentmárton
+1348693	Такасу	JP	Takasu
+932423	Тина	JP	China
+1203189	Тайки	JP	Taiki	Миэ
+1349115	Такаяма	JP	Takayama	Нагано
+405445	Твырдица	BG	Tvarditsa
+888188	Тазехабад	IR	Tazehabad
+1093435	Тересва	UA	Teresva
+1156212	Тидзу	JP	Chizu
+1092820	Тобати	PY	Tobatí
+7862481	Туркменгала	TM	Türkmengala
+1019522	Тегелен	NL	Tegelen
+2270558	Тапальпа	MX	Tapalpa
+713026	Тунсяо	TW	Tongxiao Township
+736493	Товарково	RU	Tovarkovo
+2586447	Тианетский муниципалитет	GE	Tianeti Municipality
+1205864	Татиараи	JP	Tachiarai
+3265279	Телль-Сальхаб	SY	Salhab
+2047922	Торбеево	RU	Torbeyevo
+2651781	Тлальтисапан	MX	Tlaltizapán
+2437339	Тьебиссу	CI	Tiébissou
+1011336	Транент	GB	Tranent
+905428	Тучково	RU	Tuchkovo
+841143	Тымовское	RU	Tymovskoye
+784389	Трэпстон	GB	Thrapston
+1658489	Тодос-Сантос	MX	Todos Santos
+2528080	Таблигбо	TG	Tabligbo
+2361392	Тутинг	GB	Tooting
+3174463	Тамасула-де-Гордьяно	MX	Tamazula de Gordiano
+4464920	Тугулым	RU	Tugulym
+1642670	Тархуна	LY	Tarhuna
+715660	Тяньвэй	TW	Tianwei Township
+550073	Триандрия	GR	Triandria
+1206942	Тара	JP	Tara
+19824930	Тласко	MX	Tlaxco
+1635802	Триндади	ST	Trindade
+1202681	Такатори	JP	Takatori
+4407951	Теапа	MX	Santiago de Teapa
+201979	Тальменка	RU	Talmenka
+427595	Тепалькатепек	MX	Tepalcatepec
+1357085	Тома	JP	Toma
+712972	Таймали	TW	Taimali Township
+27767826	Теописка	MX	Teopisca
+2652196	Тетела-дель-Волькан	MX	Tetela del Volcán
+10968790	Тенабо	MX	Tenabo
+967910	Тахитотфалу	HU	Tahitótfalu
+937037	Тоёсато	JP	Toyosato
+986232	Томаровка	RU	Tomarovka
+708809	Туку	TW	Tuku Township
+939974	Тяжинский	RU	Tyazhinsky
+1346747	Тага	JP	Taga
+1784710	Транкерас	UY	Tranqueras
+4453847	Текпан-де-Галеана	MX	Técpan de Galeana
+1420679	Тазовский	RU	Tazovsky
+4464543	Трусовский район	RU	Trusovsky district
+2144010	Тиоло	MW	Thyolo
+4452304	Тасбогет	KZ	Tasboget
+1186104	Тесикага	JP	Teshikaga
+1207825	Тороро	UG	Tororo
+2341728	Тарн-Таран-Сахиб	IN	Tarn Taran Sahib
+2601948	Термал	TR	Termal
+1208553	Тацуго	JP	Tatsugō-chō
+1026039	Терекли-Мектеб	RU	Terekli-Mekteb
+2627787	Троицко-Печорск	RU	Troitsko-Pechorsk
+1996528	Турийск	UA	Turiisk
+1025607	Тьюмут	AU	Tumut
+3418963	Тирувуру	IN	Tiruvuru
+2522343	Тунапуна	TT	Tunapuna
+2641624	Томашполь	UA	Tomashpil
+4467246	Тьерра-Колорада	MX	Tierra Colorada
+651412	Троицкая	RU	Troitskaya	Ингушетия
+2651272	Тариморо	MX	Tarimoro
+2637331	Теофиполь	UA	Teofipol
+4358556	Тазешехр	IR	Tazeh Shahr
+1206617	Такахару	JP	Takaharu
+80814	Тальхунче	IR	Talkhuncheh
+698050	Тунло	TW	Tongluo Township
+1616876	Тилдсли	GB	Tyldesley
+25247807	Танда	CI	Tanda
+302872	Триоки	GB	Treorchy
+1021756	Тульский	RU	Tulsky
+4468180	Тёткино	RU	Tyotkino
+1184676	Такамори	JP	Takamori	Кумамото
+2024266	Тоцкое	RU	Totskoye
+7823763	Тонирефейл	GB	Tonyrefail
+20232353	Тепеака	MX	Tepeaca
+4450545	Таловая	RU	Talovaya
+710226	Тайси	TW	Taihsi Township
+7689761	Тайбет-эль-Имам	SY	Hama,Taybat al-Imam
+44545	Тоёока	JP	Toyooka	Нагано
+1357479	Тайки	JP	Taiki	Хоккайдо
+932150	Тесудж	IR	Tasuj
+1184655	Тараги	JP	Taragi
+2006438	Темсаман	MA	Temsamane
+2473433	Теплик	UA	Teplyk
+2991829	Танджунг	ID	Tanjung
+4459655	Толбазы	RU	Tolbazy
+2655761	Тамуин	MX	Tamuín
+2376441	Тлюстенхабль	RU	Tlyustenkhabl
+4463595	Троицкое	UA	Troitske	Луганская область
+20249052	Текалитлан	MX	Tecalitlán
+4355569	Троицкое	RU	Troitskoe	Калмыкия
+514211	Турочак	RU	Turochak
+2541893	Токсово	RU	Toksovo
+4460926	Топчиха	RU	Topchikha
+1203855	Томика	JP	Tomika
+22914819	Тьерра-Бланка	MX	Tierra Blanca
+3305471	Темпоаль-де-Санчес	MX	Tempoal de Sánchez
+1205448	Тамакава	JP	Tamakawa
+112685	Токороа	NZ	Tokoroa
+2299094	Тикхил	GB	Tickhill
+658796	Тейверхэм	GB	Taverham
+2449363	Тамьяуа	MX	Tamiahua
+1810079	Трудовое	RU	Trudovoye
+4463615	Троицкое	RU	Troitskoye, Troitsky District, Altai Krai	Алтайский край
+4452616	Татищево	RU	Tatishchevo
+20288999	Тисапан-эль-Альто	MX	Tizapán el Alto
+2035515	Тлальнепантла	MX	Tlalnepantla
+6976593	Тоттингтон	GB	Tottington
+7687248	Тасил	SY	Tasil
+1203939	Такаги	JP	Takagi
+7856500	Тураба	SA	Turubah
+2651266	Тлапеуала	MX	Tlapehuala
+1055360	Тукан	RU	Tukan
+992759	Те Авамуту	NZ	Te Awamutu
+283547	Томаковка	UA	Tomakivka
+2652490	Тингамбато	MX	Tingambato
+1691479	Темс	NZ	Thames
+1019843	Тростянец	UA	Trostianets	Винницкая область
+1937242	Тульбах	ZA	Tulbagh
+51020	Тайцы	RU	Taytsy
+2096693	Тала	UY	Tala
+2397653	Таврическое	RU	Tavricheskoye
+590052	Тополобампо	MX	Topolobampo
+7684607	Тапьялес	AR	Tapiales
+6698235	Толстой-Юрт	RU	Tolstoy-Yurt
+990954	Тулеплё	CI	Toulépleu
+10922559	Тансин	CN	Tangxing Town
+7687142	Тасеево	RU	Taseyevo
+4459684	Толе Би	KZ	Töle bï
+2779405	Турин	SV	Turín
+20232220	Текамачалько	MX	Tecamachalco
+1205567	Тэнъэй	JP	Ten-ei
+2144907	Толуорт	GB	Tolworth
+12750439	Тузи	ME	Tuzi Municipality
+2342731	Типтри	GB	Tiptree
+27767714	Тила	MX	Tila
+4459029	Тлальтенанго-де-Санчес-Роман	MX	Tlaltenango de Sánchez Román
+3991815	Тисуль	RU	Tisul'
+954764	Темс-Диттон	GB	Thames Ditton
+3515778	Тарумовка	RU	Tarumovka
+4453841	Текнаф	BD	Teknaf
+2443083	Турак	AU	Toorak
+4120103	Тувваль	SA	Thuwal
+4467426	Тюльган	RU	Tyulgan, Tyulgansky Settlement Council, Tyulgansky District, Orenburg Oblast
+2462767	Тимбаки	GR	Tympaki
+7702054	Теренозек	KZ	Terenozek
+713762	Тайань	TW	Tai-an Township
+4466429	Турунтаево	RU	Turuntaevo
+4450837	Тамбовка	RU	Tambovka
+1610489	Телскоумб	GB	Telscombe
+4453032	Ташлак	UZ	Toshloq
+2607265	Таканек	IR	Taqanak
+1727968	Тарарирас	UY	Tarariras
+1999963	Тишкокоб	MX	Tixkokob
+513016	Тепеапулько	MX	Tepeapulco
+20249244	Тототлан	MX	Tototlán
+7837902	Трихеберт	GB	Treherbert
+1616642	Таркрофт	GB	Thurcroft
+2277346	Тракомакедонес	GR	Thrakomakedones
+7675325	Тагтабазар	TM	Tagtabazar
+20236641	Тлакилтенанго	MX	Tlaquiltenango
+6563648	Телль-Аран	SY	Tell Aran
+739955	Тургенево	RU	Turgenevo, Republic of Mordovia
+4450198	Такотальпа	MX	Tacotalpa
+2096039	Толедо	UY	Toledo
+20219676	Тустла-Чико	MX	Tuxtla Chico
+891719	Тинчлик	UZ	Tinchlik
+3427840	Танкот	NP	Thankot
+2689111	Текун-Уман	GT	Ciudad Tecún Umán
+20249027	Тальпа-де-Альенде	MX	Talpa de Allende
+55664364	Турсунзода	TJ	Mirzo Tursunzoda
+1967652	Тахтамукай	RU	Takhtamukay
+3982643	Тельма	RU	Telma
+4453846	Текох	MX	Tecoh
+4455678	Тереньга	RU	Terenga
+2651312	Тарандакуао	MX	Tarandacuao
+1612201	Тормастон	GB	Thurmaston
+4454607	Тенге	KZ	Tenge
+20286756	Теколотлан	MX	Tecolotlán
+713751	Тоуу	TW	Touwu Township
+3991171	Тишла	EH	Tichla
+998517	Тсогни	GA	Tsogni
+26216202	Тиелу	CN	Tielu
+4458465	Тихвинское городское поселение	RU	Tikhvinskoye urban settlement
+3980033	Тацинская	RU	Tatsinskiy
+4000979	Тужа	RU	Tuzha
+20264795	Темоак	MX	Temoac
+3992258	Токарёвка	RU	Tokaryovka
+1749755	Теплоозёрск	RU	Teploozyorsk
+3404051	Трехарис	GB	Treharris
+1825566	Тейкли	GB	Takeley
+1606498	Тургень	KZ	Turgen
+4457301	Тим	RU	Tim
+3555863	Трилοфοс	GR	Trilofos
+3980236	Тайтурка	RU	Tayturka
+10827540	Томатлан	MX	Tomatlán
+2389867	Тарлетон	GB	Tarleton
+20289664	Тонатико	MX	Tonatico
+51807	Тарново-Подгурне	PL	Tarnowo Podgórne
+10943079	Тодянь	CN	Tuodian Town
+4465387	Тумботино	RU	Tumbotino
+3993831	Торкалеки	IR	Torkalaki
+13647376	Туздыбастау	KZ	Tuzdybastau
+3983094	Темиртау	RU	Temirtau
+4461423	Тосненское городское поселение	RU	Tosnenskoye urban settlement
+4467521	Тюменцево	RU	Tyumentsevo
+4466097	Турки	RU	Turki
+7861654	Тайрон	US	Tyrone Township
+2395977	Троицкий	RU	Troitsky	Челябинская область
+4467346	Тюбе	RU	Tyube
+13424648	Троицкое	UA	Troitske	Одесская область
+948629	Топар	KZ	Topar
+2466266	Талавери	GE	Talaveri
+13640155	Тюхтет	RU	Tyukhtet
+891880	Талимарджан	UZ	Tallimarjon
+131573214	Типитапа	NI	Tipitapa
+16708944	Тюлькубас	KZ	Tülkibas
+3519142	Тетеринген	NL	Teteringen
+7838962	Тревербин	GB	Treverbyn
+4455460	Тербуны	RU	Terbuny
+10914461	Тайчэн	CN	Taicheng Town
+20231159	Тлатлаукитепек	MX	Tlatlauquitepec
+4453073	Таштып	RU	Tashtyp
+12160816	Терны	UA	Terny
+16016194	Тыгда	RU	Tygda
+4450770	Тамала	RU	Tamala
+708212	Тяньляо	TW	Tianliao District
+27767794	Тапилула	MX	Tapilula
+2198810	Тол	FM	Tol
+3334768	Труновское	RU	Trunovskoe
+32382	Тимирязево	KZ	Timiryazevo
+55868696	Теруэль	ES	Teruel City
+6139522	Теабо	MX	Teabo
+4459311	Тогул	RU	Togul
+5649946	Текит	MX	Tekit
+2987407	Трн	BA	Trn
+4453661	Тевриз	RU	Tevriz
+4460528	Тонкино	RU	Tonkino
+2613286	Таманредё	SR	Tamanredjo
+153067	Тоцкое Второе	RU	Totskoye Vtoroye
+14141893	Текес	CN	Tekes Town
+4451868	Тарасовский	RU	Tarasovsky
+4462278	Требухов	UA	Trebukhiv
+2604977	Тенанго-дель-Айре	MX	Tenango del Aire
+3428157	Тупран	IN	Tupran
+7838973	Триветин	GB	Trevethin
+4494091	Теректы	KZ	Terekti
+6140944	Темосон	MX	Temozón
+13640246	Ташла	RU	Tashla
+4463491	Троицкий	RU	Troitskiy	Белгородская область
+844598	Тафтаназ	SY	Taftanaz
+442095	Тимотес	VE	Timotes
+7800857	Тиденхэм	GB	Tidenham
+4452111	Таромское	UA	Taromske
+1047817	Тобол	KZ	Tobyl
+549925	Трудобеликовский	RU	Trudobelikovsky
+20287513	Тепехи-де-Родригес	MX	Tepexi de Rodríguez
+15279391	Тэрлунджени	RO	Tărlungeni
+1814220	Толука-Лейк	US	Toluca Lake
+4465830	Тургояк	RU	Turgoyak
+20245531	Темаш	MX	Temax
+11076082	Толу	CN	Toli
+4465276	Тума	RU	Tuma
+2089934	Тарасовцы	UA	Tarasivtsi
+18202965	Тавровское сельское поселение	RU	Tavrovskoye rural settlement
+4454306	Тельмановское городское поселение	RU	Telmana city
+2455034	Троицкое	RU	Troitskoye, Khabarovsk Krai	Хабаровский край
+3246585	Тиккакоски	FI	Tikkakoski
+598203	Терновская	RU	Ternovskaya
+16017376	Тайжина	RU	Tayzhina
+4468172	Тёсово-Нетыльский	RU	Tyosovo-Netylsky
+4463429	Троицкая	RU	Troitskaya	Краснодарский край
+20924792	Толмачёво	RU	Tolmachyovo
+4454446	Темиргоевская	RU	Temirgoevskaya
+3277505	Темижбекская	RU	Temizhbekskaya
+4451574	Тарановка	UA	Taranivka
+4449454	Тавричанка	RU	Tavrichanka
+4463425	Троицк	RU	Troitsk, Mordovia	Мордовия
+4465003	Туим	RU	Tuim
+3996925	Товарковский	RU	Tovarkovskiy
+939632	Трушены	MD	Trușeni
+6140262	Техуихтла	MX	Tehuixtla
+4459026	Тлакотепек	MX	Tlacotepec
+5556931	Тис	IR	Tis
+4464363	Трудовое		Trudove
+4121877	Тавильдара	TJ	Tavildara
+131696790	Тимимун	DZ	Timimoun
+5401058	Тишпеуаль	MX	Tixpéhual
+4457440	Тимирязевское	RU	Timiryazevskoe
+4458787	Тихосуко	MX	Tihosuco
+20232218	Текали-де-Эррера	MX	Tecali de Herrera
+478218	Треворест	GB	Treforest
+3069819	Такаригуа	TT	Tacarigua
+4467123	Тырма	RU	Tyrma
+16704951	Таукент		Taukent
+13636409	Тинской	RU	Tinskoy
+12831359	Таш-Дёбё	KG	Tash-Dobo
+7844935	Троед-э-риу	GB	Troed-y-rhiw
+12566860	Туймекент	KZ	Tuimekent
+12203518	Туна-эль-Гебель	EG	Tuna el-Gebel
+7843890	Трипурарам	IN	Thripuraram
+16707079	Тортколь	KZ	Tortkul
+4463634	Троицкое сельское поселение	RU	Troitskoye rural municipal division
+12504165	Тубеи	ID	Tubei
+1917113	Томсон	US	Thomson Township	Миннесота
+4463610	Троицкое	RU	Troitskoe	Сахалинская область
+6138509	Тамчен	MX	Tamchén
+4460898	Топтерек	CN	Topterek
+18590471	Талицы	RU	Talitsy
+28483030	Терезе	RU	Tereze
+4450796	Таманское сельское поселение	RU	Taman rural settlement
+13651880	Томарлы	KZ	Tomarly
+21159692	Троицкое	RU	Troitskoe	Омская область
+4452420	Татарка	RU	Tatarka
+4452085	Тарногское сельское поселение	RU	Tarnogskii rural settlement
+3530396	Тохун	TG	Tohoun
+7808125	Тингальпа	AU	Tingalpa
+16143392	Тополево	RU	Topolevo
+15918901	Тогус	KZ	Togus
+4464299	Трудармейский	RU	Trudarmeyskiy
+51022	Таицкое городское поселение	RU	Taitskoye urban settlement
+18804070	Троицкое	RU	Troitskoye	Московская область
+16133260	Таёжный	RU	Tayozhny
+19856739	Томари	JP	Tomari
+18803700	Тимофеевка	RU	Timofeevka
+16014748	Тимашево	RU	Timashevo
+4459629	Токсовское городское поселение	RU	Toksovskoye urban settlement
+60334410	Тоҷикистон	TJ	Tojikiston
+4459054	Тлюстенхабльское городское поселение	RU	Tlyustenkhablskoye urban settlement
+16017597	Таёжное	RU	Tayozhnoye
+4450576	Таловый	RU	Talovyy
+26631135	Туртас	RU	Turtas
+16708628	Турочакское сельское поселение	RU	Turochakskoye rural settlement
+4452848	Тахта	RU	Takhta
+137659772	Тикуантепе	NI	Ticuantepe
+4464919	Тугулук	RU	Tuguluk
+14488089	Терезинское сельское поселение	RU	Terezinskoye rural settlement
+20398592	Туруба	SA	Turubah
+4449331	Табунский сельсовет	RU	Tabunsky Village Council
+4459801	Толмачёвское городское поселение	RU	Tolmachyovskoye urban settlement
+19836755	Травниковское сельское поселение	RU	Travnikovskoye rural settlement
+19836756	Тимирязевское сельское поселение	RU	Timiryazevskoe rural settlement
+132126265	Тилулин	DZ	Tilouline
+131693851	Тинеркук	DZ	Tinerkouk
+31550581	Теустепе	NI	Teustepe

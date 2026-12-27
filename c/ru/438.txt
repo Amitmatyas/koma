@@ -1,0 +1,782 @@
+1218	Иерусалим		Jerusalem
+1218	Иерусалим		Jerusalem		иерушала
+1780	Братислава	SK	Bratislava		истрополис
+1404	Итерзен	DE	Uetersen
+34647	Йоханнесбург	ZA	Johannesburg	Гаутенг
+34647	Йоханнесбург	ZA	Johannesburg	Гаутенг	иоганнесбург
+34647	Йоханнесбург	ZA	Johannesburg	Гаутенг	иоханесбург
+1362	Исламабад	PK	Islamabad
+23430	Улан-Батор	MN	Ulaanbaatar		их хүрээ
+87	Александрия	EG	Alexandria		искандерия
+87	Александрия	EG	Alexandria		искандария
+38283	Иокогама	JP	Yokohama
+38283	Иокогама	JP	Yokohama		иокогама канагава
+38283	Иокогама	JP	Yokohama		иокохама канагава
+38283	Иокогама	JP	Yokohama		иокохама
+35997	Измир	TR	İzmir
+6346	Индианаполис	US	Indianapolis
+25287	Гётеборг	SE	Gothenburg		иотебор
+25287	Гётеборг	SE	Gothenburg		иетебор
+42053	Исфахан	IR	Isfahan
+42053	Исфахан	IR	Isfahan		испагань
+42053	Исфахан	IR	Isfahan		исфаган
+1735	Инсбрук	AT	Innsbruck
+6576	Иркутск	RU	Irkutsk
+171639	Ашдод		Ashdod		исдуд
+20934	Инчхон	KR	Incheon
+162442	Праяградж	IN	Prayagraj		илахабад
+79857	Конья	TR	Konya	Конья	икониум
+79857	Конья	TR	Konya	Конья	иконии
+79857	Конья	TR	Konya	Конья	икония
+79857	Конья	TR	Konya	Конья	иконион
+42462	Йорк	GB	York
+5687	Иерихон		Jericho
+205047	Иракский Курдистан	IQ	Kurdistan Region of Iraq
+66616	Индаур	IN	Indore
+66616	Индаур	IN	Indore		индор
+132754	Эрбиль	IQ	Erbil		ирбиль
+5426	Ижевск	RU	Izhevsk
+5426	Ижевск	RU	Izhevsk		ижкар
+3150	Йена	DE	Jena
+3004	Ингольштадт	DE	Ingolstadt
+45779	Печ	HU	Pécs		ипек
+2630	Иваново	RU	Ivanovo
+2630	Иваново	RU	Ivanovo		иваново вознесенск
+160544	Ираклион	GR	Heraklion	Крит
+156726	Ивано-Франковск		Ivano-Frankivsk
+182394	Йезд	IR	Yazd
+134620	Йювяскюля	FI	Jyväskylä
+211243	Иньчуань	CN	Yinchuan
+5449	Йошкар-Ола	RU	Yoshkar-Ola
+14440	Икике	CL	Iquique
+183298	Ибадан	NG	Ibadan
+186237	Йоэнсуу	FI	Joensuu
+129649	Измит	TR	İzmit
+25415	Йёнчёпинг	SE	Jönköping
+25415	Йёнчёпинг	SE	Jönköping		иенкепинг
+25415	Йёнчёпинг	SE	Jönköping		иончепинг
+208097	Импхал	IN	Imphal
+271619	Ипох	MY	Ipoh
+160493	Инвернесс	GB	Inverness
+49219	Ирвайн	US	Irvine
+49219	Ирвайн	US	Irvine		ирвин
+49219	Ирвайн	US	Irvine		ирвин калифорния
+49219	Ирвайн	US	Irvine		ирвин город сша
+128114	Йонкерс	US	Yonkers
+13318	Империя	IT	Imperia
+184775	Ипсуич	GB	Ipswich
+184775	Ипсуич	GB	Ipswich		ипсвич город в англии
+184775	Ипсуич	GB	Ipswich		ипсвич
+2061	Йеллоунайф	CA	Yellowknife
+174341	Искендерун	TR	İskenderun
+174341	Искендерун	TR	İskenderun		искендерон
+50195	Имола	IT	Imola
+483331	Ыгдыр	TR	Iğdır		игдир
+193289	Икитос	PE	Iquitos
+41128	Итанагар	IN	Itanagar
+51690	Ирвинг	US	Irving
+194165	Ирбид	JO	Irbid
+217156	Исмаилия	EG	Ismailia
+71266	Ичан	CN	Yichang
+743218	Ионава	LT	Jonava
+102728	Ипр	BE	Ypres
+102728	Ипр	BE	Ypres		иперн
+200578	Йокосука	JP	Yokosuka
+222755	Ибаге	CO	Ibagué
+209537	Ист-Лондон	ZA	East London
+621549	Инглвуд	US	Inglewood	Калифорния
+2030	Икалуит	CA	Iqaluit
+427265	Ибинь	CN	Yibin
+504657	Идлиб	SY	Idlib
+217125	Изник	TR	İznik
+75150	Инкоу	CN	Yingkou
+24603	Индепенденс	US	Independence	Миссури
+208262	Истборн	GB	Eastbourne
+217346	Итака	US	Ithaca
+210292	Йозгат	TR	Yozgat
+416669	Иян	CN	Yiyang
+587085	Илорин	NG	Ilorin
+147739	Измаил	UA	Izmail
+1130	Изерлон	DE	Iserlohn
+167582	Йокнеам-Илит		Yokneam Illit
+143376	Ишимбай	RU	Ishimbay
+183111	Йиглава	CZ	Jihlava
+270810	Итиномия	JP	Ichinomiya	Айти
+18459	Йонъин	KR	Yongin
+544003	Изюм	UA	Izium
+26410	Йоккаити	JP	Yokkaichi
+209785	Итикава	JP	Ichikawa	Тиба
+473914	Ивиса	ES	Ibiza
+13661	Иглезиас	IT	Iglesias
+274384	Иваки	JP	Iwaki
+363326	Ичунь	CN	Yichun	Цзянси
+459787	Илоило	PH	Iloilo City
+499470	Илам	IR	Ilam
+71727	Ирпень	UA	Irpin
+209176	Или	GB	Ely
+862519	Исламшехр	IR	Eslamshahr
+349976	Ичунь	CN	Yichun	Хэйлунцзян
+239107	Идфу	EG	Edfu
+838789	Индио	US	Indio
+328067	Исэ	JP	Ise
+211020	Иматра	FI	Imatra
+816845	Ирапуато	MX	Irapuato
+328596	Исэсаки	JP	Isesaki
+825166	Идзумо	JP	Izumo
+31805	Инверкаргилл	NZ	Invercargill
+493518	Йорба-Линда	US	Yorba Linda
+1948533	Йехуд-Моноссон		Yehud-Monosson
+329797	Ивакуни	JP	Iwakuni
+320964	Йонаго	JP	Yonago
+840712	Ика	PE	Ica
+207881	Итихара	JP	Ichihara
+62367	Иджеван	AM	Ijevan
+504755	Императрис	BR	Imperatriz
+270814	Исиномаки	JP	Ishinomaki
+373705	Ильеус	BR	Ilhéus
+9824	Ироду	IN	Erode
+159548	Ингельхайм-ам-Райн	DE	Ingelheim am Rhein
+141666	Избербаш	RU	Izberbash
+461020	Имабари	JP	Imabari
+343973	Инегёль	TR	İnegöl
+187471	Итака	GR	Ithaca
+330202	Итакуакесетуба	BR	Itaquaquecetuba
+363076	Интань	CN	Yingtan
+63946	Ивердон-ле-Бен	CH	Yverdon-les-Bains
+1000887	Йехуд		Yehud
+335444	Итами	JP	Itami
+386651	Ивата	JP	Iwata
+180084	Ифе	NG	Ile Ife
+143334	Ишим	RU	Ishim
+205929	Ильменау	DE	Ilmenau
+1024647	Икеджа	NG	Ikeja
+16119	Идар-Оберштайн	DE	Idar-Oberstein
+28287	Истад	SE	Ystad
+99648	Ибб	YE	Ibb
+211059	Йыхви	EE	Jõhvi
+328605	Иидзука	JP	Iizuka
+502403	Ибараки	JP	Ibaraki	Осака
+994114	Йола	NG	Yola
+42125	Йосу	KR	Yeosu
+460750	Итабуна	BR	Itabuna
+378821	Иновроцлав	PL	Inowrocław
+15256	Ивангород	RU	Ivangorod
+68103	Интерлакен	CH	Interlaken
+16073	Итцехо	DE	Itzehoe
+1687708	Йерухам		Yeruham
+821105	Йорк	US	York	Пенсильвания
+332952	Иберлинген	DE	Überlingen
+318314	Ипатинга	BR	Ipatinga
+141538	Ивантеевка	RU	Ivanteyevka	Московская область
+328610	Икома	JP	Ikoma
+693264	Ивамидзава	JP	Iwamizawa
+193350	Итумбиара	BR	Itumbiara
+191047	Илулиссат	GL	Ilulissat
+503411	Инуяма	JP	Inuyama
+389562	Инадзава	JP	Inazawa
+988515	Ист-Ориндж	US	East Orange
+946384	Ибарра	EC	Ibarra
+696412	Идзуми	JP	Izumi	Осака
+143297	Истра	RU	Istra
+4175	Иббенбюрен	DE	Ibbenbüren
+842713	Итажаи	BR	Itajaí
+390817	Итиносеки	JP	Ichinoseki
+317847	Инаги	JP	Inagi
+654226	Ист-Килбрайд	GB	East Kilbride
+817965	Икеда	JP	Ikeda	Осака
+748533	Ийсалми	FI	Iisalmi
+460820	Ига	JP	Iga
+42137	Иксан	KR	Iksan
+106896	Исафьордюр	IS	Ísafjörður
+616650	Индаятуба	BR	Indaiatuba
+936510	Истаравшан	TJ	Istaravshan
+1130484	Истапалука	MX	Ixtapaluca
+696925	Ирума	JP	Iruma
+142996	Инта	RU	Inta
+15877	Изола	SI	Izola
+143079	Ирбит	RU	Irbit
+42136	Ичхон	KR	Icheon
+583818	Ичокарейнджи	IN	Ichalkaranji
+734520	Исехара	JP	Isehara
+957653	Иту	BR	Itu
+496479	Йокоте	JP	Yokote
+984361	Инид	US	Enid
+285488	Илиган	PH	Iligan
+577891	Ист-Сент-Луис	US	East St. Louis
+734378	Йонедзава	JP	Yonezawa
+143274	Искитим	RU	Iskitim
+735609	Иринга	TZ	Iringa
+982486	Игл-Пасс	US	Eagle Pass
+596469	Исахая	JP	Isahaya
+1028091	Индэ	CN	Yingde
+605002	Имамшехр	IR	Shahrud
+40251	Иссакуа	US	Issaquah
+2915526	Иксал		Iksal
+841244	Итабораи	BR	Itaboraí
+955510	Итапеви	BR	Itapevi
+271090	Ирсон	FR	Hirson
+525659	Идштайн	DE	Idstein
+936730	Иган	US	Eagan
+693221	Исикари	JP	Ishikari
+871265	Ист-Лансинг	US	East Lansing
+695330	Исфара	TJ	Isfara
+721163	Ито	JP	Ito
+15989	Ильцен	DE	Uelzen
+637901	Индзай	JP	Inzai
+430308	Изе	IR	Izeh
+117513	Йыгева	EE	Jõgeva
+15875	Идрия	SI	Idrija
+988697	Ист-Пало-Алто	US	East Palo Alto
+1020261	Игуэй	DO	Higüey
+2915647	Ибилин		I'billin
+429373	Йоцукайдо	JP	Yotsukaidō-shi
+1021681	Ипсиланти	US	Ypsilanti	Мичиган
+985558	Иден-Прери	US	Eden Prairie
+8194	Илава	PL	Iława
+852018	Идзумисано	JP	Izumisano
+942071	Итапетининга	BR	Itapetininga
+607167	Игуала-де-ла-Индепенденсия	MX	Iguala de la Independencia
+1710	Изабела	PH	Isabela
+2890836	Исфия		Isfiya
+899873	Исиро	CD	Isiro
+642696	Йямся	FI	Jämsä
+599694	Ист-Чикаго	US	East Chicago
+841129	Иида	JP	Iida
+1516870	Игл	US	Eagle	Айдахо
+42126	Йонджу	KR	Yeongju
+490714	Индиан-Уэлс	US	Indian Wells
+125163	Ислингтон	GB	Islington
+1056542	Истон	US	Easton	Пенсильвания
+1010094	Ипьялес	CO	Ipiales
+1009253	Ипсуич	AU	Ipswich
+857266	Имари	JP	Imari
+860662	Итоман	JP	Itoman
+656603	Йичин	CZ	Jičín
+3046621	Иствейл	US	Eastvale
+50257	Йоджу	KR	Yeoju
+456577	Иньямбане	MZ	Inhambane
+21185	Йёрринг	DK	Hjørring
+1751207	Ибирите	BR	Ibirité
+486541	Йютербог	DE	Jüterbog
+54268	Ист-Провиденс	US	East Providence
+851411	Имидзу	JP	Imizu
+2933940	Ист-Пойнт	US	East Point
+926662	Итапесерика-да-Серра	BR	Itapecerica da Serra
+873546	Йосикава	JP	Yoshikawa
+550110	Йовил	GB	Yeovil
+754618	Ист-Хартфорд	US	East Hartford
+2915756	Илут		Ilut
+643687	Ираншехр	IR	Iranshahr
+1638413	Итабира	BR	Itabira
+503295	Иллертиссен	DE	Illertissen
+648275	Ивакура	JP	Iwakura
+763595	Илеша	NG	Ilesa
+368929	Йиндржихув-Градец	CZ	Jindřichův Hradec
+773065	Итатиба	BR	Itatiba
+957763	Идайна	US	Edina
+506278	Имменштадт-им-Альгой	DE	Immenstadt im Allgäu
+15734	Идзуми	JP	Izumi	Кагосима
+730437	Итагуаи	BR	Itaguaí
+628877	Итауна	BR	Itaúna
+213874	Игуменица	GR	Igoumenitsa
+985268	Инвер-Гров-Хайтс	US	Inver Grove Heights
+946270	Интернашенал-Фолс	US	International Falls
+254107	Имст	AT	Imst
+1797985	Итапипока	BR	Itapipoca
+841029	Изяслав	UA	Iziaslav
+530567	Иби	ES	Ibi
+840888	Ина	JP	Ina	Нагано
+4595546	Идиль	TR	İdil
+863758	Идзунокуни	JP	Izunokuni
+143247	Исилькуль	RU	Isilkul
+873553	Идзумиоцу	JP	Izumiotsu
+141697	Изобильный	RU	Izobilny
+1675245	Итаперуна	BR	Itaperuna
+819658	Исиока	JP	Ishioka
+141578	Ивдель	RU	Ivdel
+1673881	Исейин	NG	Iseyin
+986640	Индианола	US	Indianola	Айова
+42128	Йончхон	KR	Yeongcheon
+838366	Исигаки	JP	Ishigaki
+19712	Ибусуки	JP	Ibusuki
+1043326	Ист-Виллидж	US	East Village
+1011145	Итосима	JP	Itoshima
+655734	Итайтуба	BR	Itaituba
+867711	Индианола	US	Indianola	Миссисипи
+840834	Исуми	JP	Isumi
+281817	Инабе	JP	Inabe
+513446	Исни	DE	Isny im Allgäu
+857208	Итоигава	JP	Itoigawa
+309341	Инджия	RS	Inđija
+1985848	Индепенденс	US	Independence	Кентукки
+696840	Идзу	JP	Izu
+2915143	Иммануэль		Immanuel
+282948	Иду	CN	Yidu
+1756328	Итиютаба	BR	Ituiutaba
+518203	Иванума	JP	Iwanuma
+483165	Игл-Маунтин	US	Eagle Mountain
+680926	Икот-Экпене	NG	Ikot Ekpene
+225376	Ибри	OM	Ibri
+392337	Изегем	BE	Izegem
+2598734	Йылдырым	TR	Yıldırım district
+592500	Йосиногава	JP	Yoshinogawa
+141814	Инза	RU	Inza
+1787619	Игарасу	BR	Igarassu
+731069	Истли	GB	Eastleigh
+1513207	Инамкло	US	Enumclaw
+204966	Ибах-Паленберг	DE	Übach-Palenberg
+255416	Йюхен	DE	Jüchen
+754306	Истон	US	Easton	Мэриленд
+838675	Инасики	JP	Inashiki
+579623	Иваде	JP	Iwade
+840598	Итако	JP	Itako
+26019	Йенбай	VN	Yên Bái
+83726	Илинг	GB	Ealing
+1988974	Истгемптон	US	Easthampton
+574900	Йорквилл	US	Yorkville
+848403	Илебо	CD	Ilebo
+838678	Иё	JP	Iyo
+503202	Ихенхаузен	DE	Ichenhausen
+943652	Инонго	CD	Inongo
+1001887	Ифран	MA	Ifrane
+863754	Ибара	JP	Ibara
+1904322	Индепенденс	US	Independence	Канзас
+1904594	Исли	US	Easley
+752183	Инкерман		Inkerman
+56566	Иба	PH	Iba
+131850	Ипиль	PH	Ipil
+143052	Ипатово	RU	Ipatovo
+141606	Игарка	RU	Igarka
+200602	Иссельбург	DE	Isselburg
+529928	Ильзенбург	DE	Ilsenburg
+64873	Ильнау-Эффретикон	CH	Illnau-Effretikon
+175903	Искья-Кастро	IT	Ischia di Castro
+278447	Ибс-на-Дунае	AT	Ybbs an der Donau
+525588	Истлейк	US	Eastlake
+1025095	Йейт	GB	Yate
+755413	Ист-Хейвен	US	East Haven
+2205	Ирига	PH	Iriga
+771214	Идальго-дель-Парраль	MX	Hidalgo del Parral
+2415345	Иловайск		Ilovaisk
+344115	Ислахие	TR	İslahiye
+142009	Инсар	RU	Insar
+861519	Ики	JP	Iki
+938412	Иерапетра	GR	Ierapetra
+256778	Йозефштадт	AT	Josefstadt
+2028087	Индиан-Трейл	US	Indian Trail
+720689	Исламабаде-Герб	IR	Eslamabad-e Gharb
+2639602	Йесуд-ха-Маала		Yesud HaMa'ala
+640740	Иллизи	DZ	Illizi
+343879	Имамоглу	TR	İmamoğlu
+2561180	Йоро	HN	Yoro
+15725	Итикикусикино	JP	Ichikikushikino
+851097	Иияма	JP	Iiyama
+998893	Ист-Ливерпул	US	East Liverpool
+998878	Ист-Кливленд	US	East Cleveland
+1675212	Итамар		Itamar
+554771	Йессен	DE	Jessen
+83621	Иланский	RU	Ilansky
+1086351	Ист-Брансуик	US	East Brunswick
+656815	Йорк	US	York	Небраска
+680842	Илань	TW	Yilan City
+1901226	Ист-Гранд-Форкс	US	East Grand Forks
+146474	Иршава	UA	Irshava
+149201	Ичня	UA	Ichnia
+994766	Индиан-Харбор-Бич	US	Indian Harbour Beach
+743247	Инвернес	US	Inverness
+670929	Игл	US	Eagle	Колорадо
+173428	Исулан	PH	Isulan
+2026633	Ист-Медоу	US	East Meadow
+1086276	Ирвингтон	US	Irvington
+1996815	Имишли	AZ	Imishli
+5882	Илок	HR	Ilok
+69690	Иттиген	CH	Ittigen
+2469271	Иониа	US	Ionia
+1283521	Иден	US	Eden
+502741	Ипхофен	DE	Iphofen
+2916570	Йехиам		Khirbat Jiddin
+1020292	Исиоло	KE	Isiolo
+1884002	Ист-Бетел	US	East Bethel
+847715	Ионишкис	LT	Joniškis
+598110	Индепенденс	US	Independence	Айова
+2700395	Исидро-Касанова	AR	Isidro Casanova
+81070	Ильсхофен	DE	Ilshofen
+1470529	Йопугон	CI	Yopougon
+932248	Ильинцы	UA	Illintsi
+615244	Итусайнго	AR	Ituzaingó
+14434	Ильяпель	CL	Illapel
+1142926	Импфондо	CG	Impfondo
+1025593	Ист-Хэм	GB	East Ham
+1010015	Итонтон	US	Eatonton
+1252788	Ист-Сан-Габриэль	US	East San Gabriel
+1000148	Итон	US	Eaton
+2355924	Индепенденс	US	Independence	Орегон
+1997239	Ильюполис	GR	Ilioupoli
+1924957	Ист-Палестайн	US	East Palestine
+1660142	Иммокали	US	Immokalee
+397656	Имотски	HR	Imotski
+1004000	Инглвуд	US	Englewood	Флорида
+2148072	Исмаиллы	AZ	Ismayilli
+530090	Йерихов	DE	Jerichow
+994372	Ист-Хамптон	US	East Hampton	Нью-Йорк
+509666	Ингельфинген	DE	Ingelfingen
+7215022	Ишварди	BD	Ishwardi Upazila
+1675026	Итахари	NP	Itahari
+585963	Ившем	GB	Evesham
+344021	Ипсала	TR	İpsala district
+506700	Иккермюнде	DE	Ueckermünde
+2890709	Йокнеам		Yokneam Moshava
+2076202	Йорк	US	York	Южная Каролина
+2464022	Иджипт-Лейк-Лето	US	Egypt Lake-Leto
+502705	Игенсдорф	DE	Igensdorf
+405712	Ихтиман	BG	Ihtiman
+379233	Икаруга	JP	Ikaruga
+2432500	Ишпеминг	US	Ishpeming
+1008686	Иванчице	CZ	Ivančice
+617407	Итон	GB	Eton
+587173	Ивацевичи	BY	Ivatsevichy
+1750103	Итаки	BR	Itaqui
+3048500	Идах	NG	Idah
+385706	Иванич-Град	HR	Ivanić-Grad
+57903	Йохангеоргенштадт	DE	Johanngeorgenstadt
+1278280	Истмен	US	Eastman
+1000341	Ило	PE	Ilo
+326970	Иванец	HR	Ivanec
+15736	Иса	JP	Isa
+514934	Или	US	Ely
+181389	Йештеттен	DE	Jestetten
+344093	Искилип	TR	İskilip
+376786	Ипсуич	US	Ipswich
+668227	Йенбах	AT	Jenbach
+985297	Йерингтон	US	Yerington
+1075905	Инагэ-ку	JP	Inage-ku
+637482	Ишер	GB	Esher
+1021614	Ираклион	GR	Irakleio	Аттика
+658218	Игналина	LT	Ignalina
+1838999	Ист-Гранд-Рапидс	US	East Grand Rapids
+1203386	Идзуми	JP	Izumi-ku	Канагава
+753922	Ист-Хамптон	US	East Hampton	Коннектикут
+2179932	Йомра	TR	Yomra district
+481564	Илава	SK	Ilava
+1962248	Идальго	MX	Ciudad Hidalgo
+999257	Ист-Гринуич	US	East Greenwich
+1141223	Исого	JP	Isogo-ku
+149097	Йирков	CZ	Jirkov
+570052	Имменхаузен	DE	Immenhausen
+981858	Истленд	US	Eastland
+956207	Иваново	BY	Ivanava
+1924167	Исанти	US	Isanti
+185798	Имелин	PL	Imielin
+1020951	Илкли	GB	Ilkley
+4205545	Ишваргандж	BD	Ishwarganj Upazila
+838033	Индрамаю	ID	Indramayu
+2988951	Идку	EG	Idku
+1942086	Индепенденс	US	Independence	Огайо
+2098201	Ист-Лейк-Ориент-Парк	US	East Lake-Orient Park
+57908	Йёштадт	DE	Jöhstadt
+321279	Иллоккортоормиут	GL	Ittoqqortoormiit
+3347805	Ислампур	BD	Islampur Upazila
+797423	Иванков	UA	Ivankiv
+1639696	Йорктон	CA	Yorkton
+338686	Инувик	CA	Inuvik
+517653	Иллинген	DE	Illingen
+1093448	Ита	PY	Itá
+2418423	Истон	US	Easton	Массачусетс
+516297	Ингэ	TW	Yingge District
+1277887	Ист-Гринстед	GB	East Grinstead
+753029	Икшкиле	LV	Ikšķile
+1514630	Иона	US	Iona
+3335533	Йокмокк	SE	Jokkmokk
+1012278	Иука	US	Iuka
+1203390	Ибараки	JP	Ibaraki	Ибараки
+304451	Ирмо	US	Irmo
+14445	Исла-де-Майпо	CL	Isla de Maipo
+2030224	Илон	US	Elon
+282654	Инеболу	TR	İnebolu
+1184508	Иватцуки	JP	Iwatsuki-ku
+738777	Ивье	BY	Iŭje
+682226	Исалько	SV	Izalco
+984171	Ирвиндейл	US	Irwindale
+835227	Инеу	RO	Ineu
+915773	Ина	JP	Ina	Сайтама
+961604	Йории	JP	Yorii
+2302480	Ист-Лонгмедоу	US	East Longmeadow
+2686100	Исукар-де-Матаморос	MX	Izúcar de Matamoros
+1043338	Изуми	JP	Izumi-ku
+3709365	Истчестер	US	Eastchester
+127882	Изен	DE	Isen
+1011921	Йилдызели	TR	Yıldızeli
+292769	Инторсура-Бузэулуй	RO	Întorsura Buzăului
+3709801	Йорктаун	US	Yorktown	Нью-Йорк
+2043354	Йорктаун	US	Yorktown	Индиана
+1018429	Илфракомб	GB	Ilfracombe
+992256	Йитион	GR	Gytheio
+1348748	Йоити	JP	Yoichi
+1786374	Ирасема	BR	Iracema
+1020762	Исамаль	MX	Izamal
+963439	Империал	US	Imperial
+2414060	Исиа	CI	Issia
+3459309	Ист-Нортпорт	US	East Northport
+772211	Интрамурос	PH	Intramuros
+3345179	Итна	BD	Itna Upazila
+514407	Йорданув	PL	Jordanów
+343776	Илич	TR	İliç
+1017537	Инверари	GB	Inverurie
+1021277	Икаст	DK	Ikast
+755250	Ист-Уинсор	US	East Windsor	Коннектикут
+2061067	Илкестон	GB	Ilkeston
+1277933	Ист-Ла-Мирада	US	East Whittier
+5991613	Игбохо	NG	Igboho
+595033	Итапиранга	BR	Itapiranga
+153814	Йоро	JP	Yōrō-chō
+952228	Иччапурам	IN	Ichchapuram
+1203260	Йокосибахикари	JP	Yokoshibahikari
+669633	Инавасиро	JP	Inawashiro
+2987376	Итен	KE	Iten
+1155194	Инами	JP	Inami	Хиого
+785669	Истпорт	US	Eastport
+933467	Иллё	HU	Üllő
+507125	Йетли	GB	Yateley
+1347574	Итаянаги	JP	Itayanagi
+973994	Йомитан	JP	Yomitan
+1203599	Икеда	JP	Ikeda	Гифу
+79465	Йеллвилл	US	Yellville
+1676159	Изра	SY	Izra
+2323126	Йорк	US	York	Мэн
+1203602	Итиномия	JP	Ichinomiya	Тиба
+1803946	Итайпуландия	BR	Itaipulândia
+344273	Испир	TR	İspir
+405797	Исперих	BG	Isperih
+3459226	Ист-Патчог	US	East Patchogue
+2303096	Истхем	US	Eastham
+1155267	Инагава	JP	Inagawa
+13071	Ихуэлас	CL	Hijuelas
+2717436	Ипане	PY	Ypané
+1206590	Ино	JP	Ino
+1072737	Ившем	US	Evesham Township
+2323099	Истон	US	Easton	Коннектикут
+2598753	Ивринди	TR	İvrindi district
+4119097	Иссер	DZ	Issers
+1205335	Исикава	JP	Ishikawa
+3845161	Илобу	NG	Ilobu
+1655182	Ин-Геззам	DZ	In Guezzam
+979371	Йокум	US	Yoakum
+291729	Иколу-э-Бенгу	AO	Ícolo e Bengo
+292759	Инсурэцей	RO	Însurăței
+1154580	Йосиока	JP	Yoshioka
+658739	Игис	CH	Igis
+1205943	Исии	JP	Ishii
+627878	Ижак	HU	Izsák
+368796	Йилемнице	CZ	Jilemnice
+1203259	Йосано	JP	Yosano
+1204046	Ибигава	JP	Ibigawa
+1021557	Йиславед	SE	Gislaved
+1203731	Йосино	JP	Yoshino
+2586305	Ист-Энд	US	East End
+2736112	Иствуд	GB	Eastwood
+2185315	Инвуд	US	Inwood
+584851	Инвернесс-Хайлендс-Саут	US	Inverness Highlands South
+2428878	Индиан-Ривер-Истейтс	US	Indian River Estates
+2375771	Индиантаун	US	Indiantown
+1202789	Йосида	JP	Yoshida
+669350	Йона	CH	Jona
+1277891	Ист-Хаддам	US	East Haddam
+1204453	Итикавамисато	JP	Ichikawamisato
+1351158	Йонабару	JP	Yonabaru
+854956	Ибрань	HU	Ibrány
+1354481	Иванай	JP	Iwanai
+1203771	Итакура	JP	Itakura
+1206915	Йосиногари	JP	Yoshinogari
+250663	Ирбин	SY	Arbin
+577654	Итикай	JP	Ichikai
+2710605	Илион	US	Ilion
+4200942	Индустриальный район	RU	Industrialny City District	Пермский край
+1206018	Ивате	JP	Iwate
+1019335	Йилове-у-Праги	CZ	Jílové u Prahy
+1414257	Игра	RU	Igra
+1559732	Йётене	SE	Götene
+2189137	Йирга-Алем	ET	Irgalem
+1350904	Итано	JP	Itano
+543313	Йосими	JP	Yoshimi
+1111355	Ильский	RU	Ilsky
+1203688	Итикава	JP	Ichikawa	Хиого
+522462	Иидзима	JP	Iijima
+772034	Иидзуна	JP	Iizuna
+1013574	Иммингхэм	GB	Immingham
+2370894	Йёмбёль	SN	Yeumbeul Arrondissement
+1661246	Индиан-Хилс	US	Indian Hills
+720662	Изед-Хаст	IR	Izadkhast
+1205998	Итинохе	JP	Ichinohe
+1204048	Икеда	JP	Ikeda	Нагано
+1851053	Йёрпеланн	NO	Jørpeland
+1026722	Ипиранга	BR	Ipiranga District
+281925	Ивами	JP	Iwami-chō
+3793336	Иглино	RU	Iglino
+2391218	Истиклол	TJ	Istiqlol
+2833269	Инёню	TR	İnönü
+4200934	Индустриальный район	RU	Industrialny City District	Алтайский край
+4200937	Индустриальный район	RU	Industrialny District	Хабаровский край
+1069219	Ирём	HU	Üröm
+2673990	Инджесу	TR	İncesu
+928820	Имакане	JP	Imakane
+1002841	Иваница	RS	Ivanjica
+1345277	Йокодзе	JP	Yokoze
+4200935	Индустриальный район	RU	Industrialny District	Удмуртия
+1407133	Иноземцево	RU	Inozemtsevo
+1203097	Иде	JP	Ide
+1009627	Инверелл	AU	Inverell
+1247779	Илминстер	GB	Ilminster
+1206399	Иката	JP	Ikata
+3196979	Исхой	DK	Ishøj
+684442	Иваидзуми	JP	Iwaizumi
+2594467	Идиофа	CD	Idiofa
+3462105	Ист-Моричес	US	East Moriches
+3016087	Ист-Уинсор	US	East Windsor Township	Нью-Джерси
+928162	Итарси	IN	Itarsi
+4197238	Иволгинск	RU	Ivolginsk
+1016311	Идендерри	IE	Edenderry
+1205986	Исен	JP	Isen
+1026224	Ивиргарзам	BO	Ivirgarzama
+2043104	Исток		Istog Municipality
+2249195	Ирлэм	GB	Irlam
+1362354	Инакадате	JP	Inakadate
+797869	Иштыхан	UZ	Ishtikhon
+3096038	Инглби-Барвик	GB	Ingleby Barwick
+2283708	Итамбе	BR	Itambé
+3132425	Йироль	SS	Yirol
+2670748	Икиздере	TR	İkizdere
+1676038	Ивановка	KG	Ivanovka
+3259794	Индерборский		Inderbor
+47045335	Имени Сапармурата Туркменбаши	TM	Saparmyrat Türkmenbaşy
+1674278	Излучинск	RU	Izluchinsk
+2428110	Иппи	CF	Ippy
+2482473	Йиго	US	Yigo
+2613888	Иманшехр	IR	Imanshahr
+3626628	Ишеевка	RU	Isheevka
+2532052	Имитос	GR	Ymittos
+2614282	Идж	IR	Ij
+1023764	Иецава	LV	Iecava
+690795	Иннисфейл	AU	Innisfail
+2987335	Ист-Коуз	GB	East Cowes
+149654	Ист-Финчли	GB	East Finchley
+2098901	Йеппун	AU	Yeppoon
+1009832	Иннисфейл	CA	Innisfail
+1847208	Иртлингборо	GB	Irthlingborough
+1959746	Ибреси	RU	Ibresi
+913494	Ишкашим	TJ	Ishkoshim
+669677	Иваничи	UA	Ivanychi
+3469038	Ист-Куог	US	East Quogue
+1644681	Инской	RU	Inskoy
+1357667	Икеда	JP	Ikeda	Хоккайдо
+1203734	Инами	JP	Inami	Вакаяма
+1054889	Инзер	RU	Inzer
+279149	Йосика	JP	Yoshika
+11066207	Илун	CN	Yilong Town
+670101	Имам-Сахиб	AF	Imam Sahib
+1347383	Ииде	JP	Iide
+20148028	Истапа	MX	Ixtapa	Халиско
+4199081	Икряное	RU	Ikryanoye
+779842	Инненштадт I	DE	Frankfurt-Innenstadt I
+1061871	Исянгулово	RU	Isyangulovo
+1472027	Истебна	PL	Istebna
+1110788	Иловля	RU	Ilovlya
+718371	Ичжу	TW	Yizhu Township
+3797591	Инс-ин-Мейкерфилд	GB	Ince-in-Makerfield
+200643	Ивня	RU	Ivnya
+594706	Ингерсолл	CA	Ingersoll
+681695	Иллоган	GB	Illogan
+1205793	Йоситоми	JP	Yoshitomi
+14096482	Иши	CN	Yishi Town
+3308449	Идальготитлан	MX	Hidalgotitlán
+1155676	Идзумидзаки	JP	Izumizaki
+3149573	Имсуан	MA	Imsouane
+1208544	Итода	JP	Itoda
+287136	Имиас	CU	Imías
+4203114	Иргиз	KZ	Yrgyz
+1047734	Иртышск	KZ	Ertis
+1702583	Йокела	FI	Jokela
+774684	Ильинский	RU	Ilyinsky	Московская область
+831428	Ильница	UA	Ilnytsya
+1021898	Ингейтстоун	GB	Ingatestone
+6004235	Имлиль	MA	Imlil
+1664007	Иннере Штадт	CH	Inner City
+4197720	Игрим	RU	Igrim
+1675276	Итежи-Тежи	ZM	Itezhi Tezhi
+4204016	Исла	MX	Isla
+3046528	Ист-Нейплс	US	East Naples
+1966050	Ивот	RU	Ivot
+4204355	Истлан-де-лос-Эрворес	MX	Ixtlán de los Hervores
+20258362	Исла-Агуада	MX	Isla Aguada
+4846214	Икинджи Нюгеди	AZ	İkinci Nügədi
+2205145	Инхеньеро-Якобаччи	AR	Ingeniero Jacobacci
+12075386	Исфисор	TJ	Isfisor
+2652172	Иршанск	UA	Irshansk
+1658650	Ильинка	RU	Ilyinka
+1019884	Ивано-Франково	UA	Ivano-Frankove
+4199219	Илек	RU	Ilek
+714241	Иза		Iza
+27769253	Истапа	MX	Ixtapa	Чьяпас
+2749355	Измайловское	RU	Izmaylovskoye Municipal Okrug
+1807493	Исл-Лик	GB	East Leake
+3920430	Исакогорский округ	RU	Isakogorsky Territorial Okrug
+589558	Икша	RU	Iksha
+99390	Ивановка	RU	Ivanovka	Амурская область
+1674786	Исетское	RU	Isetskoye, Tyumen Oblast
+50824	Ивановка	UA	Ivanivka
+2991598	Имурис	MX	Ímuris
+20284017	Истлауакан-де-лос-Мембрильос	MX	Ixtlahuacán de los Membrillos
+1674980	Известковый	RU	Izvestkovy
+4196589	Ивановская	RU	Stanitsa Ivanovskaya
+3801025	Инжавино	RU	Inzhavino
+4199671	Ильиногорск	RU	Ilyinogorsk
+13640134	Идринское	RU	Idrinskoye
+373540	Ибсток	GB	Ibstock
+27769251	Истакомитан	MX	Ixtacomitán
+1610804	Ист-Престон	GB	East Preston
+1514907	Икакос	CU	Hicacos Peninsula
+1612831	Исингтон-Колири	GB	Easington Colliery
+20238448	Исла-Мухерес	MX	Isla Mujeres
+4203471	Ирша	RU	Irsha
+2949953	Ильинский	RU	Ilyinsky	Пермский край
+4204035	Исламей	RU	Islamey
+4196813	Ивантеевка	RU	Ivanteevka	Саратовская область
+20148111	Истлауакан-дель-Рио	MX	Ixtlahuacán del Río
+8059804	Истрад	GB	Ystrad
+13640146	Ирбейское	RU	Irbeyskoe
+24017507	Ильескас	ES	Illescas
+5325228	Игл-Ривер	US	Eagle River
+5328922	Ист-Мейтленд	AU	East Maitland
+2244887	Истфилд	GB	Eastfield
+6896355	Имени Молланепеса	TM	Mollanepes
+3717659	Ист-Фримантл	AU	East Fremantle
+4200495	Инарки	RU	Inarki
+5328633	Ист-Хантигдон	US	East Huntingdon Township
+1013032	Йинонице	CZ	Jinonice
+18778320	Ивановка	RU	Ivanovka	Оренбургская область
+3732997	Исламабад	IR	Jondishapur
+8052239	Йенги-Имам	IR	Yengi Emam
+5328632	Ист-Хансбери	GB	East Hunsbury
+12181932	Ихсим	SY	Ihsim
+13220130	Иргели	KZ	Irgeli
+11711693	Иллингворт	GB	Illingworth
+13108096	Иттербю	SE	Ytterby
+4196744	Ивановское	RU	Ivanovskoe	Ставропольский край
+4196734	Ивановское	RU	Ivanovskoye	Курская область
+4199185	Иласхан-Юрт	RU	Ilaskhan-Yurt
+19836320	Ивангородское городское поселение	RU	Ivangorodskoye urban settlement
+4204211	Исправная	RU	Ispravnaya
+4201059	Инзерский сельсовет	RU	Inzersky selsoviet
+18408306	Иволгинское сельское поселение	RU	Ivolginskoye rural settlement
+11683998	Исноту	VE	Isnotú, Trujillo, Venezuela
+12546712	Ибата	KZ	Ibaata
+2837543	Ильинская	RU	Ilyinskaya
+16656480	Исфиджаб	KZ	Isfidjab
+4205722	Ишхой-Юрт	RU	Ishkhoy-Yurt
+6032899	Ингол	GB	Ingol
+12688308	Иторчи	TJ	Itorchi
+11110151	Их-Цайдам	CN	Qaidam Town
+27507016	Ильинское	RU	Ilyinskoe
+4205680	Ишня	RU	Ishnya
+4197276	Ивотское городское поселение	RU	Ivotskoe Urban Settlement
+4197971	Идрица	RU	Idritsa
+4204212	Исправненское сельское поселение	RU	Ispravnenskoye rural settlement

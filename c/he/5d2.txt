@@ -1,0 +1,779 @@
+3630	ג'קרטה	ID	Jakarta
+3630	ג'קרטה	ID	Jakarta		גקארטה
+3630	ג'קרטה	ID	Jakarta		גאקארטה
+1410	גיברלטר	GB	Gibraltar
+16572	גואנגג'ואו	CN	Guangzhou
+16572	גואנגג'ואו	CN	Guangzhou		גואנגואו
+16572	גואנגג'ואו	CN	Guangzhou		גואנגזו
+9022	גוודלחרה	MX	Guadalajara
+1449	ג'נובה	IT	Genoa
+4093	גלאזגו	GB	Glasgow
+374365	ג'דה	SA	Jeddah
+1792	גדנסק	PL	Gdańsk
+25287	גטבורג	SE	Gothenburg
+25287	גטבורג	SE	Gothenburg		גוטנבורג
+25287	גטבורג	SE	Gothenburg		גוטבורג
+25287	גטבורג	SE	Gothenburg		גטנבורג
+1555	גואטמלה סיטי	GT	Guatemala City
+30340	ג'נגג'ואו	CN	Zhengzhou
+3919	גאבורונה	BW	Gaborone
+3919	גאבורונה	BW	Gaborone		גבורונה
+3919	גאבורונה	BW	Gaborone		גברון
+3919	גאבורונה	BW	Gaborone		גאבורון
+66485	ג'איפור	IN	Jaipur
+1947	ג'ובה	SS	Juba
+3604	ג'יבוטי	DJ	Djibouti
+13298	גראץ	AT	Graz
+1296	גנט	BE	Ghent
+16568	ג'קסונוויל	US	Jacksonville	פלורידה
+10717	ג'ורג'טאון	GY	Georgetown
+1289	גרנובל	FR	Grenoble
+28198	ג'קסון	US	Jackson	מיסיסיפי
+81788	גיזה	EG	Giza
+93338	גזיאנטפ	TR	Gaziantep
+43509	גואיאקיל	EC	Guayaquil
+43509	גואיאקיל	EC	Guayaquil		גוויאקיל
+43509	גואיאקיל	EC	Guayaquil		גואיקיל
+5196	גרוזני	RU	Grozny
+170247	ג'ינאן	CN	Jinan
+3033	גטינגן	DE	Göttingen
+28180	ג'פרסון סיטי	US	Jefferson City
+2765	גלזנקירכן	DE	Gelsenkirchen
+192271	גווי-יאנג	CN	Guiyang
+83189	גויאניה	BR	Goiânia
+83189	גויאניה	BR	Goiânia		גואיאניה
+199605	גוואהטי	IN	Guwahati
+385	גדיניה	PL	Gdynia
+181376	גרודנו	BY	Hrodna
+181376	גרודנו	BY	Hrodna		גרודנה
+181376	גרודנו	BY	Hrodna		גרודנא
+131290	גנג'ה	AZ	Ganja
+131290	גנג'ה	AZ	Ganja		גיינדגה
+131290	גנג'ה	AZ	Ganja		גאנגה
+200019	ג'ודפור	IN	Jodhpur
+134494	גיור	HU	Győr
+158467	גוואליור	IN	Gwalior
+140075	גולד קוסט	AU	Gold Coast
+140075	גולד קוסט	AU	Gold Coast		גולד קוסט קווינסלנד
+140075	גולד קוסט	AU	Gold Coast		גולד קוסט אוסטרליה
+140075	גולד קוסט	AU	Gold Coast		גולדי קיצור
+231318	ג'והור באהרו	MY	Johor Bahru
+26339	ג'רזי סיטי	US	Jersey City
+189633	גווילין	CN	Guilin
+93358	אוראדיה	RO	Oradea		גראסיוארדיין
+93358	אוראדיה	RO	Oradea		גרוסוורדין
+93358	אוראדיה	RO	Oradea		גרוסורדין
+93358	אוראדיה	RO	Oradea		גרויסוורדיין
+199500	גיומרי	AM	Gyumri
+173690	ג'ירוקסטרה	AL	Gjirokastër
+167551	גיטגה	BI	Gitega
+39971	ג'לה	IT	Gela
+3852	וורמס	DE	Worms		גרמייזא
+186141	גנגטוק	IN	Gangtok
+200054	ג'אמשדפור	IN	Jamshedpur
+200878	ג'בלפור	IN	Jabalpur
+374748	ג'נין		Jenin
+3750	גרה	DE	Gera
+61092	ג'ורג' טאון	MY	George Town
+129610	גולוויי	IE	Galway
+11910	גנדינגאר	IN	Gandhinagar
+184587	גרנד ראפידס	US	Grand Rapids	מישיגן
+59095	ג'והאי	CN	Zhuhai
+170996	גאלאץ	RO	Galați
+170996	גאלאץ	RO	Galați		גלצי
+170996	גאלאץ	RO	Galați		גאלאצי
+170996	גאלאץ	RO	Galați		גאלאטץ
+170996	גאלאץ	RO	Galați		גלץ
+170996	גאלאץ	RO	Galați		גלאץ
+170996	גאלאץ	RO	Galați		גאלץ
+170996	גאלאץ	RO	Galați		גאלצי
+170497	גלוסטר	GB	Gloucester
+33377	ג'לאנדהאר	IN	Jalandhar
+485716	גלנדייל	US	Glendale	קליפורניה
+187284	ע'רדקה	EG	Hurghada		גרדקה
+49238	גרינסבורו	US	Greensboro
+486913	אטיראו	KZ	Atyrau		גורייב
+187861	וולונגונג	AU	Wollongong		גונג קיצור
+51682	גלנדייל	US	Glendale	אריזונה
+45798	גיפו	JP	Gifu
+1015472	ג'באליה		Jabalia
+105084	גליביצה	PL	Gliwice
+243322	גוג'ראנוואלה	PK	Gujranwala
+19583	גורי	GE	Gori
+59223	ג'ונגשאן	CN	Zhongshan
+92277	ג'ילין	CN	Jilin City
+242995	ג'האנסי	IN	Jhansi
+27860	ג'איאפורה	ID	Jayapura
+184409	גווארוליוס	BR	Guarulhos
+188155	גורגאן	IR	Gorgan
+59132	ג'יאנגמן	CN	Jiangmen
+28516	טרנובז'ג	PL	Tarnobrzeg		גיקוב
+204381	גומה	CD	Goma
+72125	ג'וליאנו אין קמפניה	IT	Giugliano in Campania
+183303	ג'לאלאבאד	AF	Jalalabad
+47430	גרין ביי	US	Green Bay
+6596	גוריציה	IT	Gorizia
+6596	גוריציה	IT	Gorizia		גוריציאה
+3120966	גונטור	IN	Guntur
+152413	גבעתיים		Givatayim
+59144	ג'אנג'יאנג	CN	Zhanjiang
+255455	ג'אמו	IN	Jammu
+33345	יבפטוריה		Yevpatoriya		גוזלווא
+238508	גורגאון	IN	Gurgaon
+184116	גארי	US	Gary
+4098	גרייפסוואלד	DE	Greifswald
+51432	גנייזנו	PL	Gniezno
+51432	גנייזנו	PL	Gniezno		גניזן
+51432	גנייזנו	PL	Gniezno		גנייזן
+4077	גרליץ	DE	Görlitz
+363166	גאנג'ואו	CN	Ganzhou
+185156	גואנטנמו	CU	Guantánamo
+68814	ג'אנגג'ואו	CN	Zhangzhou
+231765	ג'ילונג	AU	Geelong
+1154	ג'מנגאר	IN	Jamnagar
+104731	גוז'וב ויילקופולסקי	PL	Gorzów Wielkopolski
+6025	גורנו-אלטאיסק	RU	Gorno-Altaysk
+141844	גאטינו	CA	Gatineau
+59164	ג'אוצ'ינג	CN	Zhaoqing
+3896	גוסלאר	DE	Goslar
+487999	גיינסוויל	US	Gainesville	פלורידה
+44811	גגרה	GE	Gagra
+372791	ג'ינינג	CN	Jining
+5584396	גוראקפור	IN	Gorakhpur
+49274	גרלנד	US	Garland
+7436	גטצ'ינה	RU	Gatchina
+71247	ג'ינגג'ואו	CN	Jingzhou
+216077	ג'יוג'יאנג	CN	Jiujiang
+206116	גבזה	TR	Gebze
+201095	גירסון	TR	Giresun
+58650	ג'אנגג'יאקואו	CN	Zhangjiakou
+197379	ג'אנגג'יאג'יה	CN	Zhangjiajie
+3874	גיסן	DE	Giessen
+58178	ג'יאשינג	CN	Jiaxing
+135744	גלווסטון	US	Galveston
+218861	גונדר	ET	Gondar
+1020637	ג'הרום	IR	Jahrom
+61306	גואנחואטו	MX	Guanajuato
+58210	ג'ינחווה	CN	Jinhua
+42140	ג'אונג'ו	KR	Jeonju
+321079	ג'וס	NG	Jos
+26323	ג'יה-יאנג	CN	Jieyang
+127043	גרמיש-פרטנקירכן	DE	Garmisch-Partenkirchen
+198266	ג'וג'ואו	CN	Zhuzhou
+6986	גותה	DE	Gotha
+57958	ג'נג'יאנג	CN	Zhenjiang
+319366	גאלה	LK	Galle
+40345	ג'ולייט	US	Joliet
+198061	ג'ואוקואו	CN	Zhoukou
+7578	ג'אמבי	ID	Jambi
+51684	גילברט	US	Gilbert
+28996	ג'ינג'ואו	CN	Jinzhou
+198240	ג'ומאדיין	CN	Zhumadian
+487689	ג'לאל-אבאד	KG	Manas
+51694	גרנד פריירי	US	Grand Prairie
+29003	ג'יאמוסה	CN	Jiamusi
+157915	גארואה	CM	Garoua
+11864	ג'ונאגדה	IN	Junagadh
+215277	ג'פנה	LK	Jaffna
+3771	גיטרסלו	DE	Gütersloh
+34405	ג'ינגדג'ן	CN	Jingdezhen
+197519	ג'אוטונג	CN	Zhaotong
+404429	ג'יאודזוו	CN	Jiaozuo
+50054	גארדן גרוב	US	Garden Grove
+197402	ג'אנג-יה	CN	Zhangye
+571808	גוויגאנג	CN	Guigang
+185346	ג'ייהאן	TR	Ceyhan
+152641	גבעת שמואל		Giv'at Shmuel
+172996	ג'ורג' טאון	KY	George Town
+34144	גרנד פורקס	US	Grand Forks
+490587	גולפפורט	US	Gulfport
+154607	גטו ורשה	PL	Warsaw Ghetto
+15775	גלנדז'יק	RU	Gelendzhik
+242898	ג'איסלמר	IN	Jaisalmer
+363262	ג'י'אן	CN	Ji'an
+180131	גברובו	BG	Gabrovo
+28979	ג'ישי	CN	Jixi
+533432	ג'יוצ'ו'אן	CN	Jiuquan
+63912	גלרוס	CH	Glarus
+4072	גפינגן	DE	Göppingen
+71323	ג'ינגמן	CN	Jingmen
+501709	ג'ינג'ה	UG	Jinja
+58324	ג'ואושאן	CN	Zhoushan
+179385	גריניץ'	GB	Greenwich
+216372	גייטסהד	GB	Gateshead
+249996	ג'ילונג	TW	Keelung
+123511	גרודז'ונדז	PL	Grudziądz
+73045	ג'ינג'ונג	CN	Jinzhong
+66013	גלוגוב	PL	Głogów
+2460416	גזיפור סיטי	BD	Gazipur
+609024	גילגיט	PK	Gilgit
+72990	ג'ינצ'נג	CN	Jincheng
+427367	גואנג-אן	CN	Guang'an
+61455	ג'ונסבורו	US	Jonesboro	ארקנסו
+426237	גואנג-יו'אן	CN	Guangyuan
+94274	גרילי	US	Greeley
+42056	גנגניונג	KR	Gangneung
+30951	ג'לגאון	IN	Jalgaon
+504114	גואלף	CA	Guelph
+134433	גלזוב	RU	Glazov
+466190	גרייט פולס	US	Great Falls
+574192	גרינוויל	US	Greenville	קרוליינה הדרומית
+921505	גדרה		Gedera
+430449	גמונדן	AT	Gmunden
+214303	גימיסאנה	TR	Gümüşhane
+213465	גילדפורד	GB	Guildford
+167744	גריפיצה	PL	Gryfice
+989903	גראנד ג'נקשן	US	Grand Junction
+134693	גודרמס	RU	Gudermes
+27430	ג'ובייל	SA	Jubail
+740832	ג'זקזגן	KZ	Jezkazgan
+919040	ג'ילט	US	Gillette
+202351	ג'יורג'יו	RO	Giurgiu
+14525	גורונטלו	ID	Gorontalo
+317865	ג'ופלין	US	Joplin
+161978	ג'נקוי	UA	Dzhankoi
+81844	גרשם	US	Gresham
+2369607	גבעת זאב		Giv'at Ze'ev
+30970	ג'יימסטאון	SH	Jamestown
+16147	גיסטרו	DE	Güstrow
+3905	גלדבק	DE	Gladbeck
+186142	גארדבאיר	IS	Garðabær
+821363	ג'יזרה	TR	Cizre
+582289	ג'ואצו	JP	Jōetsu-shi
+34112	גוסטביה	FR	Gustavia
+461826	גרנד איילנד	US	Grand Island	נברסקה
+532560	ג'יה-יו'גוואן	CN	Jiayuguan City
+217831	גרינוק	GB	Greenock
+134735	גוס-חרוסטלני	RU	Gus-Khrustalny
+489685	גינצבורג	DE	Günzburg
+399316	גוורו	ZW	Gweru
+216907	גליבולו	TR	Gelibolu
+837097	גילרוי	US	Gilroy
+42080	גימפו	KR	Gimpo
+581379	גולו	UG	Gulu City
+755763	ג'יג'יגה	ET	Jijiga
+532776	ג'ינצ'אנג	CN	Jinchang
+157058	גוסטיבר	MK	Gostivar
+10780	גרימה	DE	Grimma
+604625	גו-יו'אן	CN	Guyuan
+26155	ג'וניה	LB	Jounieh
+4181	גומרסבאך	DE	Gummersbach
+249995	ג'יאיי	TW	Chiayi City
+1025475	ג'ואנפור	IN	Jaunpur
+42057	גאוג'י	KR	Geoje
+42075	גונפו	KR	Gunpo
+31565	ג'רש	JO	Jerash
+752719	גייתרסבורג	US	Gaithersburg
+42144	ג'ינג'ו	KR	Jinju
+197922	ג'ונג-ויי	CN	Zhongwei
+846409	גרדנה	US	Gardena
+474651	ג'קובה	XK	Gjakova
+582922	גראן-בסאם	CI	Grand-Bassam
+333559	גרנוויל	FR	Granville
+1989904	גרינוויל	US	Greenville	קרוליינה הצפונית
+54614	ג'ויה טאורו	IT	Gioia Tauro
+580533	גוואדאר	PK	Gwadar
+1975291	גונבאד-י קאבוס	IR	Gonbad-e Kavus
+27660	ג'יזאן	SA	Jizan
+5663	גוסב	RU	Gusev
+609649	גוליסטן	UZ	Guliston
+79389	גדסדן	US	Gadsden
+49202	גריניץ'	US	Greenwich
+179406	גרימסבי	GB	Grimsby
+494733	גלנהאוזן	DE	Gelnhausen
+943775	גסטוניה	US	Gastonia
+851041	גלנדורה	US	Glendora
+997623	ג'י-יו'אן	CN	Jiyuan
+770571	ג'ונסון סיטי	US	Johnson City	טנסי
+651051	ג'יינסוויל	US	Gainesville	ג'ורג'יה
+242593	גודאותה	GE	Gudauta
+924849	גן יבנה		Gan-Yavne
+739808	גילאן	XK	Gjilan
+378649	ג'נקפור	NP	Janakpurdham
+319276	גוספיץ'	HR	Gospić
+852550	גונאיב	HT	Gonaïves
+985409	ג'קסון	US	Jackson	טנסי
+385341	ג'ימה	ET	Jimma
+1775128	גומס פלסיו	MX	Gómez Palacio
+983543	גולדן	US	Golden
+609871	גלמה	DZ	Guelma
+977206	ג'פרסונוויל	US	Jeffersonville
+782574	גיילסברג	US	Galesburg
+988112	גרינוויל	US	Greenville	מיסיסיפי
+14898	גרמרינג	DE	Germering
+764601	ג׳סר א־זרקא		Jisr az-Zarqa
+209988	גדלה	HU	Gödöllő
+858250	גולמוד	CN	Golmud
+11331	גוולסברג	DE	Gevelsberg
+613180	ג'דיידה-מכר		Jadeidi-Makr
+257536	ג'נסוויל	US	Janesville
+143405	גראנטס פאס	US	Grants Pass
+14917	גרפן	DE	Greven
+20071	גלאשאו	DE	Glauchau
+42071	גורי	KR	Guri
+47585	גארדה	IT	Garda
+845717	גאריסה	KE	Garissa
+983861	ג'יימסטאון	US	Jamestown
+976490	גרינוויל	US	Greenville	טקסס
+927455	גלנווד ספרינגס	US	Glenwood Springs
+592065	גינוואן	JP	Ginowan
+502710	גרייץ	DE	Greiz
+694550	גטיסבורג	US	Gettysburg
+42078	גימצ'ון	KR	Gimcheon
+494747	גובן	DE	Guben
+16006	גוך	DE	Goch
+264620	גרכינג ליד מינכן	DE	Garching bei München
+175923	ג'בלה	SY	Gabala
+318961	ג'קובו	HR	Đakovo
+830631	גיסאניי	RW	Gisenyi
+2915655	ג'לג'וליה		Jaljulia
+986369	ג'קסונוויל, קרוליינה הצפונית	US	Jacksonville
+5668	גברדייסק	RU	Gvardeysk
+233467	גיזברן	NZ	Gisborne
+49156	גלוסטר	US	Gloucester	מסצ'וסטס
+16024	גלדרן	DE	Geldern
+8714	גרוסנהיין	DE	Großenhain
+610238	ג'ילינגהאם	GB	Gillingham
+642900	גרנד פריירי	CA	Grande Prairie
+68248	גרנשן	CH	Grenchen
+237253	גרייט ירמות'	GB	Great Yarmouth
+80836	גייסלינגן אן דר שטייגה	DE	Geislingen an der Steige
+983840	גולטה	US	Goleta
+18592055	גנגיונאה	CI	Gagnoa
+209983	ג'נג'ש	HU	Gyöngyös
+986329	ג'ופיטר	US	Jupiter
+134663	גריאזי	RU	Gryazi
+658437	גקצ'אדה	TR	Imbros
+6924	גרונאו	DE	Gronau	נורדריין-וסטפאליה
+1191460	ג'ונס קריק	US	Johns Creek
+223927	גמבלו	BE	Gembloux
+370456	ג'ורג'	ZA	George
+22629	גרמרסהיים	DE	Germersheim
+866311	גבעת ורנון	US	Mount Vernon
+720007	ג'ירופת	IR	Jiroft
+464454	גיל	BE	Geel
+1359997	גונג-יי	CN	Gongyi
+1688300	ג'סור	BD	Jashore
+311309	גניינה	SD	Geneina
+905157	גוארטינגטה	BR	Guaratinguetá
+877247	ג'ורג'טאון	US	Georgetown	קנטקי
+985521	גואיימס	MX	Heroica Guaymas
+267439	גוארפארי	BR	Guarapari
+185216	גרייפוויין	US	Grapevine
+467632	גרדז	AF	Gardez
+1017696	ג'קובבאד	PK	Jacobabad
+377277	גליקשטאדט	DE	Glückstadt
+205050	גיילנקירכן	DE	Geilenkirchen
+504058	גורז'דה	BA	Goražde
+503640	גוצנהאוזן	DE	Gunzenhausen
+936263	גוספורט	GB	Gosport
+1070763	ג'ונסטאון	US	Johnstown
+61843	גרלינגן	DE	Gerlingen
+1527236	ג׳ש		Jish
+367400	גולדסבורו	US	Goldsboro
+2629477	גולסתאן	IR	Golestan
+1778780	גרינווד, אינדיאנה	US	Greenwood
+134707	גורייבסק	RU	Guryevsk
+1012372	גריפין	US	Griffin
+547710	גינגן אן דר ברנץ	DE	Giengen an der Brenz
+676689	גרייבסנד	GB	Gravesend
+2911762	ג'ת		Jatt
+771575	גרניונס	BR	Garanhuns
+984374	ג'קסון	US	Jackson	מישיגן
+656603	גיצ'ין	CZ	Jičín
+749187	ג'ירגה	EG	Girga
+553907	גואה העתיקה	IN	Old Goa
+79688	ג'קסונויל	US	Jacksonville
+504451	גגנאו	DE	Gaggenau
+157061	גבגליה	MK	Gevgelija
+922959	גליפאדה	GR	Glyfada
+176907	גראניט סיטי	US	Granite City
+134371	גאי	RU	Gai
+494786	גנגואדו	KR	Ganghwa Island
+834337	גראס ואלי	US	Grass Valley
+16078	גיאורגסמריינהוטה	DE	Georgsmarienhütte
+1052658	ג'יימסטאון, צפון דקוטה	US	Jamestown
+460767	גלנטה	SK	Galanta
+590713	גרוב סיטי	US	Grove City
+846683	גרנת'ם	GB	Grantham
+115998	גורנה אוריאחוביצה	BG	Gorna Oryahovitsa
+871285	ג'קסון	US	Jackson	ויומינג
+577853	ג'קסונוויל	US	Jacksonville	אילינוי
+979889	ג'ונסוויל	US	Gainesville
+2601777	ג׳וליס		Julis
+210891	גלסטונברי	GB	Glastonbury
+1006668	גלן קוב	US	Glen Cove
+986376	גרינווד	US	Greenwood
+605267	ג'רלדטון	AU	Geraldton
+42064	גוואצ'און	KR	Gwacheon
+851149	ג'וסו	JP	Jōsō-shi
+1781699	ג'נקשן סיטי	US	Junction City
+64004	גרינדלוולד	CH	Grindelwald
+909146	גודאלמינג	GB	Godalming
+134375	גאליץ'	RU	Galich
+1530924	גרינפילד	US	Greenfield
+985543	גרנאדה	US	Grenada
+134315	גברילוב-ים	RU	Gavrilov-Yam
+42141	ג'ונגאופ	KR	Jeongeup
+62606729	גבעת חרסינה		Givat Harsina
+755901	גרמנטאון	US	Germantown	מרילנד
+1379621	גלן פולז	US	Glens Falls
+1065459	גרייט בנד	US	Great Bend
+79766	ג'ספר	US	Jasper
+494617	גליקסבורג	DE	Glücksburg
+943351	גלנרות'ס	GB	Glenrothes
+244347	גורה	SN	Gorée
+79823	גלוב	US	Globe
+765552	גונזלס	US	Gonzales
+1189982	גודוי קרוס	AR	Godoy Cruz
+947521	גורליצה	PL	Gorlice
+819639	גרו	JP	Gero
+1924937	גהאנה	US	Gahanna
+251689	גרוס-גראו	DE	Groß-Gerau
+505495	גנגנבאך	DE	Gengenbach
+958781	גרנד ראפידס	US	Grand Rapids	מינסוטה
+180731	גרדיסקה	BA	Gradiška
+1531184	גלנוויו	US	Glenview
+605235	גולברן	AU	Goulburn
+236673	גאלי	GE	Gali
+81811	גיילדורף	DE	Gaildorf
+49662	גמפרין	LI	Gamprin
+182877	גרינפילד, ויסקונסין	US	Greenfield
+868848	גולדן ואלי	US	Golden Valley
+2267472	ג'בע		Jaba
+259272	גרגז'דאי	LT	Gargždai
+844779	גאזיפשה	TR	Gazipaşa
+588898	ג'רמנטאון	US	Germantown	טנסי
+52585	גואלגואיצ'ו	AR	Gualeguaychú
+141903	גאספה	CA	Gaspé
+734974	גרינסבורג	US	Greensburg	פנסילבניה
+777577	גאת'רי	US	Guthrie
+924078	גרודז'יסק מזובייצקי	PL	Grodzisk Mazowiecki
+10385027	גרוטון	US	Groton	קונטיקט
+476835	גבעת ברנר		Givat Brenner
+216982	גרבנה	GR	Grevena
+336204	גרייבו	PL	Grajewo
+1920861	גאימון	US	Guymon
+705699	גלדסטון	AU	Gladstone
+2890575	גבע בנימין		Geva Binyamin
+763080	גרינוויל	US	Greenville	אוהיו
+457141	גוצה דלצ'ב	BG	Gotse Delchev
+79362	גרינוויל	US	Greenville	אלבמה
+991532	גרייס	GB	Grays
+755587	ג'ורג'טאון	US	Georgetown	דלאוור
+960005	גרנדוויו	US	Grandview
+929022	גיניסטה	GR	Giannitsa
+1010273	גארני	AM	Garni
+1007032	גרפילד הייטס	US	Garfield Heights
+37149	גשטאט	CH	Gstaad
+571992	גרימן	DE	Grimmen
+134366	גאדג'ייבו	RU	Gadzhiyevo
+1013454	ג'ולפה	AZ	Julfa
+472822	גרינדאוויק	IS	Grindavík
+200640	גשר	DE	Gescher
+2018766	גרינסבורג	US	Greensburg	אינדיאנה
+522469	גרינברג	DE	Grünberg
+6192257	ג'יפנה		Jifna
+798765	ג'סר א-שורור	SY	Jisr ash-Shughur
+837170	גורה הומורולוי	RO	Gura Humorului
+220090	גרינוולד	DE	Grünwald
+549864	גרדן	DE	Gehrden
+201659	גוטו	JP	Goto
+1762833	גלאזגו	US	Glasgow
+422286	גוסטין	PL	Gostyń
+514509	גרונאו	DE	Gronau	סקסוניה התחתונה
+6696	גלאסהוטה	DE	Glashütte
+602571	גוג'ו	JP	Gojō
+847572	גובו	JP	Gobō-shi
+325251	גולוב-דובז'ין	PL	Golub-Dobrzyń
+1015891	גאבו	GW	Gabu
+6314948	ג'ורת א-שמעה		Jurat ash-Sham'a
+2028273	גארנר	US	Garner
+195531	ג'רמאנא	SY	Jaramana
+753857	גילפורד	US	Guilford
+6202746	ג'ינסאפוט		Jinsafut
+1903250	גרינל	US	Grinnell
+1320403	ג'מייקה	US	Jamaica
+1380511	גלוברסוויל	US	Gloversville
+52829	גרודז'יסק ויילקופולסקי	PL	Grodzisk Wielkopolski
+1023649	גפני	US	Gaffney
+6203219	ג'ית		Jit, Qalqilya
+583896	גרבולין	PL	Garwolin
+134651	גראיבורון	RU	Grayvoron
+22956	גרינשטדט	DE	Grünstadt
+978924	גרהם	US	Graham
+517353	גרבסמוהלן	DE	Grevesmühlen
+665502	ג'בל עלי	AE	Jebel Ali
+2616818	גמפאהה	LK	Gampaha
+1007911	גרינקאסל	US	Greencastle
+277066	גרני	US	Gurnee
+69600	גרוייר	CH	Gruyères
+1447290	גהוראהי	NP	Ghorahi
+1002631	גרינוויל	US	Greeneville	טנסי
+748191	גרנטה	US	Gretna
+545727	גראנטס	US	Grants
+1530761	גלן אלין	US	Glen Ellyn
+1025587	גרפטון	AU	Grafton
+2896581	ג'מאעין		Jamma'in
+955640	גלזגו	US	Glasgow
+50880	גומרן	DE	Gommern
+6302406	ג'ודידה		Judeida
+1026062	גורזוף		Hurzuf
+1377991	ג'ונסטון	US	Johnstown	ניו יורק
+720421	גולפאיגאן	IR	Golpayegan
+134519	גורודוביקובסק	RU	Gorodovikovsk
+2561339	גרסיאס	HN	Gracias
+1010960	גארדאבאני	GE	Gardabani
+963493	גרגר	TR	Gerger
+782155	ג'רו	GB	Jarrow
+1011748	גיג הרבור	US	Gig Harbor
+685644	ג'קסנוויל	US	Jacksonville
+2777262	גן נר		Gan Ner
+576219	גרינוויל	US	Greenville	אילינוי
+988944	גרין קוב ספרינגס	US	Green Cove Springs
+279823	גיסינג	AT	Güssing
+2330467	גרסיף	MA	Guercif
+605113	גוספורד	AU	Gosford
+6644461	גוש טלמונים		Gush Talmonim
+14217100	גריפית', ניו סאות' ויילס	AU	Griffith
+983735	גוסטינין	PL	Gostynin
+2184242	ג'קסון	US	Jackson	ג'ורג'יה
+577903	גלינה	US	Galena
+2777945	גבעון החדשה		Giv'on HaHadasha
+871555	גרוס-אנצרסדורף	AT	Groß-Enzersdorf
+671293	גמינד	AT	Gmünd
+986336	גרוטפונטיין	NA	Grootfontein
+867358	גלובנו	PL	Głowno
+373077	גרפנהיישן	DE	Gräfenhainichen
+1065531	ג'קסון, מיניסוטה	US	Jackson
+2701184	גילת		Gilat
+391461	גרוייץ	PL	Grójec
+719781	ג'אסכ	IR	Jask
+28220814	גני מודיעין		Ganei Modi'in
+55862	גוז'ה	AR	Goya
+753943	גלסטונבורי	US	Glastonbury
+982465	גילמר	US	Gilmer
+753010	גובלנה	LV	Gulbene
+1017952	גרצ'אניצה	BA	Gračanica
+2777301	גבעת אבני		Giv'at Avni
+134512	גורודישצ'ה	RU	Gorodishche
+625091	גרנסהיים	DE	Gernsheim
+1578769	גואטפה	CO	Guatapé
+2445461	ג'ונאר	IN	Junnar
+195843	גראהם	US	Graham
+2709827	גרידלי	US	Gridley
+2889845	גבעת יערים		Giv'at Ye'arim
+71117	גרוסכירמה	DE	Großschirma
+83199	גראברון	DE	Gerabronn
+947414	גולדאפ	PL	Gołdap
+585627	גראנזי	DE	Gransee
+746395	גורה	PL	Góra
+967324	גלנדייב	US	Glendive
+560940	גדרן	DE	Gedern
+133831014	גוש יקיר		Gush Yakir
+593629	גראופן	CZ	Krupka
+2009152	גבעתי		Giv'ati
+3139514	גונזאלס	US	Gonzales
+6710593	גרמה	TR	Göreme
+731333	גולף בריז	US	Gulf Breeze
+739452	גרדן סיטי	US	Garden City
+583110	גוגונו	BJ	Gogounou
+219869	גורודישצ'ה	UA	Horodyshche
+2888533	גשר הזיו		Gesher HaZiv
+962841	גלנווד, איווה	US	Glenwood
+2890834	גבעת אלה		Givat Ela
+7189221	גבעת עדה		Givat Ada
+256996	גריסקירכן	AT	Grieskirchen
+859319	גנזי	BW	Ghanzi
+1003831	ג'יפסום	US	Gypsum
+2666920	גרייסלייק	US	Grayslake
+721046	גונאבד	IR	Gonabad
+383912	גלוסופ	GB	Glossop
+125604	גאיישט	RO	Găești
+136431544	גוש מעון-כרמל		Gush Ma'on-Carmel
+720079	ג'ולפה	IR	Jolfa
+342186	ג'ורג'באץ	HR	Đurđevac
+1991013	גרינוויל	US	Greenville	קנטקי
+5617890	גולשאן	PK	Gulshan Town
+639519	גינסהיים-גוסטפסבורג	DE	Ginsheim-Gustavsburg
+2916651	גבעת חיים איחוד		Givat Haim
+757049	גרובין	LV	Grobiņa
+3776991	גרוטון	US	Groton	מסצ'וסטס
+498192	גורוקה	PG	Goroka
+2287316	ג'ראדה	MA	Jerada
+1017756	גולובינסקי ראיון	RU	Golovinsky District
+954114	גלובוקי	BY	Hlybokaye
+2375999	ג'נסן ביץ'	US	Jensen Beach
+288082	גיינסבורו	GB	Gainsborough
+1065556	גולד ביץ'	US	Gold Beach
+260708	גרבנשטיין	DE	Grebenstein
+2613825	גמזו		Gimzo
+966965	גלנדייל	US	Glendale	מיזורי
+1004312	גרליאבה	LT	Garliava
+732300	גיומנדרד	HU	Gyomaendrőd
+1149502	ג'ראבלוס	SY	Jarabulus
+950639	גריגישקיס	LT	Grigiškės
+604258	גד	HU	Göd
+2713022	ג'קסון	US	Jackson	ניו ג'רזי
+49317	גונזגה	PH	Gonzaga
+865586	גלקאיו	SO	Galkayo
+678425	גלוצ'ולאזי	PL	Głuchołazy
+2888988	גבעות בר		Giv'ot Bar
+661877	גונטרמסדורף	AT	Guntramsdorf
+15870	גרוסופלייה	SI	Grosuplje
+2776856	גבע כרמל		Geva Carmel
+226000	ג'ימבוליה, רומניה	RO	Jimbolia
+1144518	גרייט ברינגטון	US	Great Barrington
+4116040	גשמי	SY	Jasim
+990669	גריבוב	PL	Grybów
+1026903	ג'ייגאון	IN	Jaigaon
+2890311	גילון		Gilon
+942395	גרנד איילנד	US	Grand Island	ניו יורק
+368233	ג'ונסטון	US	Johnston	רוד איילנד
+25910	ג'זין	LB	Jezzine
+842028	גלניצה	SK	Gelnica
+2482588	גלנקו	US	Glencoe
+1557796	גוואנדה	ZW	Gwanda
+536826	גרבוב	DE	Grabow
+2352148	גורנבוי	AZ	Goranboy
+2919998	גן יאשיה		Gan Yoshiya
+1023511	גרפטון	US	Grafton
+985642	גורה קלוואריה	PL	Góra Kalwaria
+1924412	גלנווד	US	Glenwood	מינסוטה
+629629	גלון	DE	Glonn
+1703404	ג'ונסבורו	US	Jonesborough	טנסי
+1869357	גרוס פויינט	US	Grosse Pointe
+2889893	גבעת חיים מאוחד		Givat Haim Meuhad
+938017	גרייסטון	IE	Greystones
+1004503	גוזליורט	TR	Güzelyurt
+1913499	גותרי סנטר	US	Guthrie Center
+706539	ג'ינצ'נג	TW	Jincheng Township
+1046268	ג'נטס	KZ	Zhanatas
+52602	גואלגואי	AR	Gualeguay
+2193397	גרינדייל	US	Greendale
+2636411	גלדרופ	NL	Geldrop
+70635	גלרוס נורד	CH	Glarus Nord
+2024144	גלוסטר	US	Gloucester Township	ניו ג'רזי
+1016935	גיפנוק	GB	Giffnock
+2349434	גלנווד	US	Glenwood	אילינוי
+617845	גראנגמאוט	GB	Grangemouth
+1522211	גיאגינסקאיה	RU	Giaginskaya
+954748	גלוגובק	PL	Głogówek
+1765809	גולארייה	NP	Gulariya
+3619316	גרנו	DK	Grenaa
+2292609	גלודני		Glodeni
+2240072	ג'ונסטון	GB	Johnstone
+1018872	גלנו	TL	Gleno
+2005439	גלו	AR	Glew, Buenos Aires
+3476975	ג'ריקו	US	Jericho
+1025309	גלוגוב מלופולסקי	PL	Głogów Małopolski
+405390	גנרל טושבו	BG	General Toshevo
+688534	גונסקירכן	AT	Gunskirchen
+1962788	גגארינסקי ראיון	RU	Gagarinsky District
+3116994	גרו איסלט	LC	Gros Islet
+745257	גנדר	CA	Gander
+3452979	ג'ונסון סיטי	US	Johnson City	ניו יורק
+405736	גלבובו	BG	Galabovo
+1021557	גיסלאבד	SE	Gislaved
+290366	גיוראויבראט	HU	Győrújbarát
+197930	ג'ונגשינג	TW	Zhongxing New Village
+1016925	גלאשילס	GB	Galashiels
+20809757	גוקרנשוור	NP	Gokarneshwor
+1022899	גרינוויל	LR	Greenville
+83475	גרינפורד	GB	Greenford
+325732	גטאייה	RO	Gătaia
+937901	גרייבנהרסט	CA	Gravenhurst
+24908046	ג'אגאייאפטה	IN	Jaggayyapeta
+279871	גאוריפור	IN	Gauripur
+389397	גבקובובו	SK	Gabčíkovo
+363310	גאלווי טאונשיפ	US	Galloway Township
+2299854	גראמבלינג	US	Grambling
+952490	גיסבורו	GB	Guisborough
+10950572	גושן	US	Goshen
+2330916	גנרל חוסה דה סן מרטין	AR	General José de San Martín
+683441	גולצ'ה	KG	Gülchö
+740050	גאור	NP	Gaur
+123581296	גרינוויל	US	Greenville	ויסקונסין
+1017613	גרנד צ'וט	US	Grand Chute
+2476794	גימרי	RU	Gimry
+1236908	גיזו	SB	Gizo
+117712	ג'אדו	LY	Jadu
+149684	גולדרס גרין	GB	Golders Green
+534166	גראן-ברבי	CI	Grand-Béréby
+80825	גז	IR	Gaz
+2671161	גונאיסו	TR	Güneysu
+957163	גררו נגרו	MX	Guerrero Negro
+1026845	גמלסטד	SE	Gammelstaden
+993721	ג'רמיסטון	ZA	Germiston
+3110186	ג'ינקה	ET	Jinka
+2372542	גנט	US	Ghent
+31916723	גרנדה	ES	Granada city
+1021805	ג'אפו	CN	Zhapu Town
+597409	גור, ניו זילנד	NZ	Gore
+1021013	ג'עאר	YE	Jaʿār
+2741540	גורסיינון	GB	Gorseinon
+3103735	ג'ורג'טאון	CA	Georgetown
+2388452	גוספורת'	GB	Gosforth
+5594127	גרנדרו באיגוריה	AR	Granadero Baigorria
+2100648	גוברנדור וירסורו	AR	Gobernador Virasoro
+924098	גורני ואקוף	BA	Gornji Vakuf-Uskoplje
+32510020	גרוסברייטנבאך	DE	Großbreitenbach
+1554825	גונדה	AU	Gunnedah
+948813	גרייט בוקהאם	GB	Great Bookham
+3710642	גרדינר	US	Gardiner
+3111649	גולמימה	MA	Goulmima
+2652157	גרוסולובה	UA	Velyka Mykhailivka
+2249573	גרבטלה	IT	Garbatella
+10913612	גוטאו	CN	Gutao
+3110720	גודלנדס	MU	Goodlands
+60654	גיפג'ק	TM	Gypjak
+5597359	גרפנהול	GB	Grappenhall
+1983221	גלנפילד	GB	Glenfield
+1009515	גלן אינס	AU	Glen Innes
+3108678	גלן איריס	AU	Glen Iris
+3115965	גרייט נק	US	Great Neck
+1942855	גודמייס	GB	Goodmayes
+8965042	גרינוויל	US	Greenville	ניו יורק
+5596852	גרנוויל	AU	Granville
+5568632	גלנמור פארק	AU	Glenmore Park
+985219	גלדסוויל	AU	Gladesville
+961164	גונזנהיים	DE	Gonsenheim
+1009833	גורברידג'	GB	Gorebridge
+12059082	גרינאקר	AU	Greenacre
+3111760	גוראמה	MA	Gourrama
+1375396	גלנגורמלי	GB	Glengormley
+146412	ג'יפסי היל	GB	Gipsy Hill
+180858	ג'וני	AU	Junee
+3105416	גידולה	ET	Gidole
+2296779	גליב	AU	Glebe
+122353	גריזבי	GB	Greasby
+2777835	גבעת שוטרז	GB	Shooter's Hill
+5568504	גלנפילד	AU	Glenfield
+5569441	גלנווד	AU	Glenwood
+5568502	גלנפילד	NZ	Glenfield
+2634063	גילדרסאם	GB	Gildersome
+5615788	גילפורד	AU	Guildford
+12729518	גרייסטיינס	AU	Greystanes
+5584750	גורדון	AU	Gordon
+3437574	גירווין	AU	Girraween
+5568187	גלנברוק	AU	Glenbrook
+5603358	גרין ואלי	AU	Green Valley
+5568559	גלנהייבן	AU	Sydney, New South Wales, Australia
+5604822	גריניץ'	AU	Greenwich
+1013032	ג'ינוניס	CZ	Jinonice
+3643362	גורבאלב	GB	Gorbals
+16898195	גרלה	RO	Gherla
+5546819	ג'ורג'ס הול	AU	Georges Hall
+24016799	גרניקה-לומו	ES	Gernika-Lumo
+5568410	גלנדנינג	AU	Glendenning
+5614177	גרניצו	ES	Guarnizo
+30026318	גוביו	IT	Gubbio
+6176572	ג'ג'ור	IN	Jejur
+18085805	ג'ורדן ספרינגס	AU	Jordan Springs
+5606966	גרגורי הילס	AU	Gregory Hills
+24014367	גרנה	ES	Gerena
+30026267	גואלדו טדינו	IT	Gualdo Tadino
+6147880	ג'מיסונטאון	AU	Jamisontown
+5603981	גרינפילד פארק	AU	Greenfield Park
+5567468	גלדסווד הילס	AU	Gledswood Hills
+4132923	גרבנמכר	LU	Grevenmacher

@@ -1,0 +1,1423 @@
+64	ברלין	DE	Berlin
+956	בייג'ינג	CN	Beijing
+2841	בוגוטה	CO	Bogotá
+2841	בוגוטה	CO	Bogotá		בוגותה
+1486	בואנוס איירס	AR	Buenos Aires
+1861	בנגקוק	TH	Bangkok
+1861	בנגקוק	TH	Bangkok		בנקוק
+1861	בנגקוק	TH	Bangkok		באנגקוק
+1530	בגדאד	IQ	Baghdad
+1530	בגדאד	IQ	Baghdad		בגדד
+1781	בודפשט	HU	Budapest
+9248	באקו	AZ	Baku
+9248	באקו	AZ	Baku		בקו
+1492	ברצלונה	ES	Barcelona
+19660	בוקרשט	RO	Bucharest
+19660	בוקרשט	RO	Bucharest		בוקורשטי
+19660	בוקרשט	RO	Bucharest		בוקרסט
+1761	דבלין	IE	Dublin		בלה קלייה
+2844	ברזיליה	BR	Brasília
+3711	בלגרד	RS	Belgrade
+3711	בלגרד	RS	Belgrade		בלגראד
+239	בריסל	BE	Brussels
+1780	ברטיסלאבה	SK	Bratislava
+1780	ברטיסלאבה	SK	Bratislava		ברטיסלבה
+1780	ברטיסלאבה	SK	Bratislava		בראטיסלבה
+3820	ביירות	LB	Beirut
+3820	ביירות	LB	Beirut		בירות
+100	בוסטון	US	Boston
+3114	קנברה	AU	Canberra		בארה קיצור
+3114	קנברה	AU	Canberra		ברה קיצור
+70	ברן	CH	Bern
+9361	בישקק	KG	Bishkek
+3703	במקו	ML	Bamako
+5776	בית לחם		Bethlehem
+5776	בית לחם		Bethlehem		בית לחם יהודה
+1355	בנגלור	IN	Bengaluru
+1355	בנגלור	IN	Bengaluru		באנגלור
+1355	בנגלור	IN	Bengaluru		בנגאלור
+1355	בנגלור	IN	Bengaluru		בנגלורו
+3844	ברזוויל	CG	Brazzaville
+1479	בורדו	FR	Bordeaux
+34932	בריזבן	AU	Brisbane
+34932	בריזבן	AU	Brisbane		בריסביין
+34932	בריזבן	AU	Brisbane		בריסבן
+34932	בריזבן	AU	Brisbane		בריזביין
+34932	בריזבן	AU	Brisbane		בריזי קיצור
+34932	בריזבן	AU	Brisbane		בריסי קיצור
+34932	בריזבן	AU	Brisbane		בריזבן קווינסלנד
+34932	בריזבן	AU	Brisbane		בריזבן אוסטרליה
+3739	ביסאו	GW	Bissau
+2256	ברמינגהאם	GB	Birmingham
+24879	ברמן	DE	Bremen
+3832	בנגי	CF	Bangui
+10686	בלפסט	GB	Belfast
+1799	ורוצלב	PL	Wrocław		ברסלאו
+586	בון	DE	Bonn	נורדריין-וסטפאליה
+5092	בולטימור	US	Baltimore
+3854	בוג'ומבורה	BI	Bujumbura
+16520	פוסאן	KR	Busan		בוסן
+16520	פוסאן	KR	Busan		בוסאן
+9279	בנדר סרי בגוואן	BN	Bandar Seri Begawan
+3726	בנג'ול	GM	Banjul
+40738	בורסה	TR	Bursa
+40738	בורסה	TR	Bursa		ברוסה
+26793	ברגן	NO	Bergen
+42800	בלו הוריזונטה	BR	Belo Horizonte
+42800	בלו הוריזונטה	BR	Belo Horizonte		בלו הוריזונצה
+42800	בלו הוריזונטה	BR	Belo Horizonte		בלו הוריזונטי
+14960	ברנו	CZ	Brno
+14960	ברנו	CZ	Brno		ברין
+23154	בריסטול	GB	Bristol	בריסטול
+78	בזל	CH	Basel
+78	בזל	CH	Basel		באזל
+79980	ואראנסי	IN	Varanasi		בנארס
+37701	בלומפונטיין	ZA	Bloemfontein
+35775	בויסי	US	Boise	איידהו
+35775	בויסי	US	Boise	איידהו	בויזי
+35775	בויסי	US	Boise	איידהו	בוייזי
+35775	בויסי	US	Boise	איידהו	בוייסי
+2386011	בוכוטניצה	PL	Bochotnica
+36168	ברידג'טאון	BB	Bridgetown
+41843	באר שבע		Beersheba
+28218	באטון רוז'	US	Baton Rouge
+28218	באטון רוז'	US	Baton Rouge		באטון רוג
+80989	בופאל	IN	Bhopal
+80989	בופאל	IN	Bhopal		בהופאל
+3043	בלמופן	BZ	Belmopan
+37776	בזאנסון	FR	Besançon
+37776	בזאנסון	FR	Besançon		בזנסון
+37776	בזאנסון	FR	Besançon		באזנסון
+10389	באנדונג	ID	Bandung
+5764	בוכרה	UZ	Bukhara
+628	ברגמו	IT	Bergamo
+5684	בבל	IQ	Babylon
+40435	באפלו	US	Buffalo	ניו יורק
+40435	באפלו	US	Buffalo	ניו יורק	בפאלו
+40435	באפלו	US	Buffalo	ניו יורק	באפאלו
+37066	ביסמרק	US	Bismarck
+25475	בתומי	GE	Batumi
+25475	בתומי	GE	Batumi		בתוס
+25475	בתומי	GE	Batumi		בטומי
+25475	בתומי	GE	Batumi		בתום
+25475	בתומי	GE	Batumi		בטום
+25475	בתומי	GE	Batumi		בטיס
+25475	בתומי	GE	Batumi		בתיס
+25475	בתומי	GE	Batumi		באטומי
+12829733	בלם	BR	Belém
+2112	בילפלד	DE	Bielefeld
+6526	בולצנו	IT	Bolzano
+12193	ברסט	FR	Brest
+2773	בראונשווייג	DE	Brunswick
+79867	ברמינגהאם	US	Birmingham	אלבמה
+79867	ברמינגהאם	US	Birmingham	אלבמה	בירמינגהאם
+12994	ברוז'	BE	Bruges
+48195	בצרה	IQ	Basra
+48195	בצרה	IQ	Basra		בצרה עיראק
+62823	ברנקייה	CO	Barranquilla
+62823	ברנקייה	CO	Barranquilla		ברנקיה
+41252	בידגושץ'	PL	Bydgoszcz
+41252	בידגושץ'	PL	Bydgoszcz		ברומברג
+2103	בוכום	DE	Bochum
+171771	בובנשוואר	IN	Bhubaneswar
+6014	ברנאול	RU	Barnaul
+761	ביאליסטוק	PL	Białystok
+40816	בנגאזי	LY	Benghazi
+40816	בנגאזי	LY	Benghazi		בנגזי
+40816	בנגאזי	LY	Benghazi		בנעאזי
+3323	בלגורוד	RU	Belgorod
+6509	בורגס	BG	Burgas
+22889	באת'	GB	Bath
+41295	באסטר	KN	Basseterre
+41295	באסטר	KN	Basseterre		בסטר
+170244	בראט	AL	Berat
+49256	בייקרספילד	US	Bakersfield
+140147	ברסט	BY	Brest
+140147	ברסט	BY	Brest		בריסק
+140147	ברסט	BY	Brest		ברסט ליטובסק
+13496	ברינדיזי	IT	Brindisi
+82174	בראשוב	RO	Brașov
+82174	בראשוב	RO	Brașov		ברשוב
+82070	צוֹר	LB	Tyre		בתולת בת צידון
+40844	ברדה	NL	Breda
+208725	בת ים		Bat Yam
+2801	בריאנסק	RU	Bryansk
+4100	באדן-באדן	DE	Baden-Baden
+37801	בלץ	MD	Bălți
+37801	בלץ	MD	Bălți		בעלץ
+37801	בלץ	MD	Bălți		בלצי
+37801	בלץ	MD	Bălți		בלץ מולדובה
+49174	ברידג'פורט	US	Bridgeport
+131127	באניה לוקה	BA	Banja Luka
+131127	באניה לוקה	BA	Banja Luka		בנייה לוקה
+2706	ברמרהאפן	DE	Bremerhaven
+484678	ברקלי	US	Berkeley	קליפורניה
+6934	בלאגובשצ'נסק	RU	Blagoveshchensk
+10392	בקאסי	ID	Bekasi
+152467	בני ברק		Bnei Brak
+131491	ברייטון	GB	Brighton
+12172	בזל-שטאדט	CH	Canton of Basel-Stadt
+166304	בילינגס	US	Billings
+15679	בדחוס	ES	Badajoz	Province of Badajoz
+3936	במברג	DE	Bamberg
+127856	בוורלי הילס	US	Beverly Hills	קליפורניה
+127856	בוורלי הילס	US	Beverly Hills	קליפורניה	בברלי הילס
+127856	בוורלי הילס	US	Beverly Hills	קליפורניה	בוורלי הילס קליפורניה
+172455	בולון-ביאנקור	FR	Boulogne-Billancourt
+159835	בטמן	TR	Batman
+19316	ביין הואה	VN	Biên Hòa
+22905	ברדפורד	GB	Bradford
+15468	בדאלונה	ES	Badalona
+15468	בדאלונה	ES	Badalona		בדלונה
+15468	בדאלונה	ES	Badalona		באדאלונה
+15468	בדאלונה	ES	Badalona		באדלונה
+35784	אל-ביידא	LY	Al Bayda		ביידא
+152449	בית שמש		Beit Shemesh
+154814	בנדר עבאס	IR	Bandar Abbas
+154814	בנדר עבאס	IR	Bandar Abbas		בנדר א עבאס
+3923	ביירוית	DE	Bayreuth
+188693	בלנטייר	MW	Blantyre
+1737	ברגנץ	AT	Bregenz
+172267	בודרום	TR	Bodrum
+7769	בירוביג'ן	RU	Birobidzhan
+193250	בולאוואיו	ZW	Bulawayo
+39561	ברבנק	US	Burbank
+39561	ברבנק	US	Burbank		בורבנק
+170478	בורנמות'	GB	Bournemouth
+144983	באנסקה ביסטריצה	SK	Banská Bystrica
+3117	ברגיש גלאדבאך	DE	Bergisch Gladbach
+14182	בנג'ארמסין	ID	Banjarmasin
+199723	בלקסיר	TR	Balıkesir
+160927	בלואה	FR	Blois
+10393	בוגור	ID	Bogor
+3069	בוטרופ	DE	Bottrop
+58584	באודינג	CN	Baoding
+320704	בנין סיטי	NG	Benin City
+56037	ברלין המזרחית	DD	East Berlin
+192517	בולדר	US	Boulder
+1034	ביל/ביין	CH	Biel/Bienne
+104557	בלאשיחה	RU	Balashikha
+157246	ביטולה	MK	Bitola
+13470	בארלטה	IT	Barletta
+44198	ברמפטון	CA	Brampton
+182159	בלח'	AF	Balkh
+108223	בליז סיטי	BZ	Belize City
+5779	בנדה אצ'ה	ID	Banda Aceh
+243766	בוקרמנגה	CO	Bucaramanga
+178835	בעלבכ	LB	Baalbek
+178835	בעלבכ	LB	Baalbek		בעל בק
+178835	בעלבכ	LB	Baalbek		בעלבק
+569907	באוטואו	CN	Baotou
+170377	בלקפול	GB	Blackpool
+606564	בוכאן	IR	Bukan
+606564	בוכאן	IR	Bukan		בוקאן
+4709	ברקיסימטו	VE	Barquisimeto
+174019	בזייה	FR	Béziers
+174019	בזייה	FR	Béziers		בדרש
+208472	בינגל	TR	Bingöl
+181056	בואה ויסטה	BR	Boa Vista
+3931	ברנדנבורג	DE	Brandenburg an der Havel
+200718	ביקאנר	IN	Bikaner
+132732	בראטסק	RU	Bratsk
+31058	ברלינגטון	US	Burlington	ורמונט
+106583	ביילסקו-ביאלה	PL	Bielsko-Biała
+106583	ביילסקו-ביאלה	PL	Bielsko-Biała		בייליץ
+106583	ביילסקו-ביאלה	PL	Bielsko-Biała		בילסקו ביאלא
+106583	ביילסקו-ביאלה	PL	Bielsko-Biała		בילסקו
+106583	ביילסקו-ביאלה	PL	Bielsko-Biała		ביליץ
+106583	ביילסקו-ביאלה	PL	Bielsko-Biała		בילסקו ביאלה
+152368	בית שאן		Beit She'an
+102350	ביטום	PL	Bytom
+102350	ביטום	PL	Bytom		בויטן
+165413	בייקונור	KZ	Baikonur
+165413	בייקונור	KZ	Baikonur		באיקונור
+64044	בלינצונה	CH	Bellinzona
+64044	בלינצונה	CH	Bellinzona		בלינזונה
+213026	ברוולי	IN	Bareilly
+102667	בייסק	RU	Biysk
+10103	בטאם	ID	Batam
+14835	באוצן		Bautzen
+188478	בראילה	RO	Brăila
+18021	ביאלה	IT	Biella
+158928	בושהר	IR	Bushehr
+200951	בולו	TR	Bolu
+33342	בילה צרקווה	UA	Bila Tserkva
+184579	בולטון	GB	Bolton
+222279	בוקאבו	CD	Bukavu
+26040	בורוס	SE	Borås
+207294	בוברויסק	BY	Babruysk
+10737004	בקאו	RO	Bacău
+51693	בראונסוויל	US	Brownsville
+270176	בלגאום	IN	Belgaum
+33408	באק נינג	VN	Bắc Ninh
+158604	בחצ'יסאראי		Bakhchysarai
+188313	בלקברן	GB	Blackburn	אנגליה
+185280	באיה מארה	RO	Baia Mare
+360069	בנגבו	CN	Bengbu
+706857	באחמוט	UA	Bakhmut
+214164	בלוויו	US	Bellevue	וושינגטון
+131128	בראונאו אם אין	AT	Braunau am Inn
+318156	בהאוולפור	PK	Bahawalpur
+223761	בובו-דיאולסו	BF	Bobo-Dioulasso
+803986	בית לאהיא		Beit Lahia
+271000	בואקה	CI	Bouaké
+74176	בית חאנון		Beit Hanoun
+8156	בנדר למפונג	ID	Bandar Lampung
+152578	ביתר עילית		Beitar Illit
+178878	בקשצ'בה	HU	Békéscsaba
+29317	באגאן	MM	Bagan
+59975	בג'איה	DZ	Béjaïa
+760714	בגלפור	IN	Bhagalpur
+33292	ברדיאנסק	UA	Berdiansk
+83531	ביטליס	TR	Bitlis
+189546	ביזרטה	TN	Bizerte
+128282	בומונט	US	Beaumont
+210365	בייהאי	CN	Beihai
+320792	באטה	GQ	Bata
+259253	בוריידה	SA	Burayda
+178855	בוטושאן	RO	Botoșani
+173277	בלגואבגרד	BG	Blagoevgrad
+514796	באוג'י	CN	Baoji
+75091	בנשי	CN	Benxi
+17856	בלארט	AU	Ballarat
+155557	בלומנאו	BR	Blumenau
+19313	בוריסוב	BY	Barysaw
+104560	בלקובו	RU	Balakovo
+338844	באתנה	DZ	Batna
+106636	בם	IR	Bam
+211828	בייברוט	TR	Bayburt
+211563	ביירה	MZ	Beira
+208006	בילג'יק	TR	Bilecik
+54108	באיה בלנקה	AR	Bahía Blanca
+244025	ברנבי	CA	Burnaby
+193806	בירג'נד	IR	Birjand
+1022488	ברייטון והוב	GB	Brighton and Hove
+317946	בוג'נורד	IR	Bojnord
+14492	באליקפאפאן	ID	Balikpapan
+360769	בוג'ואו	CN	Bozhou
+490720	בילוקסי	US	Biloxi
+748336	באטאמבאנג	KH	Battambang
+187205	ביסטריצה	RO	Bistrița
+208257	בדפורד	GB	Bedford
+192508	ברגן אופ זום	NL	Bergen op Zoom
+331556	בוסאסו	SO	Bosaso
+237655	ברנוביץ'	BY	Baranavichy
+497793	בנדיגו	AU	Bendigo
+487801	ברקלדו	ES	Barakaldo
+747840	בורישל	BD	Barishal
+3636023	ביג'פור	IN	Vijayapura
+695623	ברינס	VE	Barinas
+216990	בלידה	DZ	Blida
+8042	בנגקולו	ID	Bengkulu
+105035	בסלאן	RU	Beslan
+486319	ביג'יה	CN	Bijie
+490385	בלומינגטון	US	Bloomington	אינדיאנה
+204434	ביחאץ'	BA	Bihać
+176767	בוד גאיה	IN	Bodh Gaya
+273880	בפו	JP	Beppu
+29422	בוקה רטון	US	Boca Raton
+528432	במנדה	CM	Bamenda
+39583	בירקירקארה	MT	Birkirkara
+464699	בהר דר	ET	Bahir Dar
+270821	בעקובה	IQ	Baqubah
+391221	ברצלונה	VE	Barcelona
+183113	בורה בורה	FR	Bora Bora
+241645	באורו	BR	Bauru
+373687	בינג'ואו	CN	Binzhou
+201404	בוזאו	RO	Buzău
+3917	בוכהולט	DE	Bocholt
+456624	באמבאלה	IN	Ambala
+571949	באיסה	CN	Baise
+4165	באד הומבורג	DE	Bad Homburg vor der Höhe
+430267	בלינגהאם	US	Bellingham
+42099	בוצ'ון	KR	Bucheon
+496576	באושאן	CN	Baoshan
+105002	ברזניקי	RU	Berezniki
+841026	ברובארי	UA	Brovary
+648567	בוח'תר	TJ	Bokhtar
+312759	ביסקרה	DZ	Biskra
+92381	באיצ'נג	CN	Baicheng
+488346	באד קיסינגן	DE	Bad Kissingen
+47772	בארילוצ'ה	AR	Bariloche
+5707	ביילובאר	HR	Bjelovar
+1983186	בני סוהילה		Bani Suheila
+27007	ברדיוב	SK	Bardejov
+223917	בומה	CD	Boma
+1013474	בוצ'ה	UA	Bucha
+191718	ברברה		Berbera
+486450	באדן	AT	Baden
+81856	ביברטון	US	Beaverton
+132931	בוינקסק	RU	Buynaksk
+605157	באבול	IR	Babol
+394080	בני סוויף	EG	Beni Suef
+132806	בוגולמה	RU	Bugulma
+7059	ברוכזאל	DE	Bruchsal
+54212	בארנסלי	GB	Barnsley
+459495	בשיקטש	TR	Beşiktaş
+164380	בת'להם	US	Bethlehem
+199762	בלקנאבאט	TM	Balkanabat
+532981	באי-יין	CN	Baiyin
+605454	בורוג'רד	IR	Borujerd
+694545	באולינג גרין, קנטקי	US	Bowling Green
+207801	ביילינה	BA	Bijeljina
+174237	בודווה	ME	Budva
+429063	בלארי	IN	Ballari
+799808	בפוסם	CM	Bafoussam
+213814	בינגהמטון	US	Binghamton
+803990	בית סאחור		Beit Sahour
+8247	בירטנגר	NP	Biratnagar
+7047	באד קרויצנך	DE	Bad Kreuznach
+571126	באיין-נור	CN	Bayannur
+5660	בלטייסק	RU	Baltiysk
+811144	באוצ'י	NG	Bauchi
+843138	בהקטפור	NP	Bhaktapur
+216649	באזילדון	GB	Basildon
+34183	בארי	CA	Barrie
+490737	בלומינגטון	US	Bloomington	מינסוטה
+49193	ברוקטון	US	Brockton
+178945	באג'ונג	CN	Bazhong
+92348	באישאן	CN	Baishan
+800122	באגו	MM	Bago
+461773	ברוארי	BR	Barueri
+569678	בוזמן	US	Bozeman
+104991	ברדסק	RU	Berdsk
+638704	בשאר	DZ	Béchar
+210885	בנדר אנזלי	IR	Bandar-e Anzali
+327012	בנגור	US	Bangor
+812589	בייון	US	Bayonne
+104735	בלוגורסק	RU	Belogorsk
+285879	בינגן על הריין	DE	Bingen am Rhein
+14872	בנסהיים	DE	Bensheim
+467664	ביוט	US	Butte
+33469	בואון מה טואוט	VN	Buôn Ma Thuột
+209932	ביאלה פודלסקה	PL	Biała Podlaska
+152593	באקה-ג'ת		Baqa-Jatt
+746820	ביי סיטי	US	Bay City
+492819	ברומפילד	US	Broomfield
+104778	בלורצק	RU	Beloretsk
+280491	באד טלץ	DE	Bad Tölz
+158799	ברדיצ'ב	UA	Berdychiv
+755149	בריסטול	US	Bristol	קונטיקט
+671288	בנד	US	Bend
+6931	בבלינגן	DE	Böblingen
+34218	ברלינגטון	CA	Burlington
+835810	ברוקן ארו	US	Broken Arrow
+152802	בוכנוואלד	DE	Buchenwald concentration camp
+16069	ביבראך אן דר ריס	DE	Biberach an der Riß
+214495	באמיאן	AF	Bamyan
+42234	בוזולוק	RU	Buzuluk
+803984	בית ג'אלא		Beit Yala
+737636	בלפורד רוקסו	BR	Belford Roxo
+577802	בלומינגטון	US	Bloomington	אילינוי
+494504	בלודנץ	AT	Bludenz
+461513	בנדין	PL	Będzin
+49142	ברוקליין	US	Brookline
+115382	ביאמו	CU	Bayamo
+54341	בורלנייה	SE	Borlänge
+115276	בר	ME	Bar
+208110	באנסקה שטיאווניצה	SK	Banská Štiavnica
+322828	ברצ'קו	BA	Brčko
+272680	בוסרה	SY	Bosra
+9300	ברנאו שליד ברלין	DE	Bernau bei Berlin
+250220	בהרטפור	NP	Bharatpur
+798382	בהוג'	IN	Bhuj
+14938	ברנבורג	DE	Bernburg
+209096	ברנלי	GB	Burnley
+760153	ברואך	IN	Bharuch
+336966	בנהא	EG	Benha
+948448	בוראו		Burao
+815979	בלפלאואר	US	Bellflower
+746718	בירקנהד	GB	Birkenhead
+2916599	באקה אל-גרבייה		Baqa al-Gharbiyye
+817279	בני מלאל	MA	Beni Mellal
+737822	ברגאמה	TR	Bergama
+157992	בלחטוב	PL	Bełchatów
+2880573	בלאטה		Balata
+648298	בוניה	CD	Bunia
+146497	ברהובה	UA	Berehove
+3989	ברגהיים	DE	Bergheim
+838762	בואנה פארק	US	Buena Park
+695556	בריאן	US	Bryan	טקסס
+16145	באד הרצפלד	DE	Bad Hersfeld
+259893	ברוק אן דר מורה	AT	Bruck an der Mur
+132832	בודיונובסק	RU	Budyonnovsk
+34180	ברנטפורד	CA	Brantford
+1686	בוטואן	PH	Butuan
+158910	בוריספיל	UA	Boryspil
+810998	באטל קריק	US	Battle Creek
+203344	באיה	HU	Baja
+234178	בנגור	GB	Bangor	ויילס
+7248	בוקיטינגי	ID	Bukittinggi
+584451	בת'סדה	US	Bethesda
+818364	בנטונוויל	US	Bentonville
+864128	ברוקלין פארק	US	Brooklyn Park
+639674	באנפורה	BF	Banfora
+487971	באד רייכנהאל	DE	Bad Reichenhall
+1918837	בוגרה	BD	Bogura
+582121	ברדנטון	US	Bradenton
+544733	בורג' אבו ארג'	DZ	Bordj Bou Arréridj
+489911	ברייזאך	DE	Breisach
+490670	באד אמס	DE	Bad Ems
+695417	ברמרטון	US	Bremerton
+5758	באד אבילינג	DE	Bad Aibling
+202852	בלד	SI	Bled
+132698	בוריסוגלבסק	RU	Borisoglebsk
+559834	בהרטפור	IN	Bharatpur
+214640	בז'ג	PL	Brzeg
+278221	ברכטסגאדן	DE	Berchtesgaden
+863890	בנימינה-גבעת עדה		Binyamina-Giv'at Ada
+846426	ברנטווד	US	Brentwood	קליפורניה
+7036	בריהל	DE	Brühl
+4108	באד זולזפלן	DE	Bad Salzuflen
+842869	ברדה, אזרבייג'ן	AZ	Barda
+804878	בולדווין פארק	US	Baldwin Park
+812646	בייטאון	US	Baytown
+8252	בירגאנג'	NP	Birgunj
+208352	בורג'ומי	GE	Borjomi
+808535	בארנסטבל	US	Barnstable
+14868	בוקסטנהודה	DE	Buxtehude
+34021	בסטון	BE	Bastogne
+252949	ברייטון	US	Brighton
+810196	בייסינגסטוק	GB	Basingstoke
+643040	בלוויו	US	Bellevue	נברסקה
+105133	בירסק	RU	Birsk
+2707	בקום	DE	Beckum
+6858	באד הויינהאוזן	DE	Bad Oeynhausen
+79892	בלוויל	US	Belleville	אילינוי
+810963	בטיקלואה	LK	Batticaloa
+5642	ברילון	DE	Brilon
+12434	באד הונף	DE	Bad Honnef
+2918596	בני נעים		Bani Na'im
+105360	בור	RU	Bor
+49663	בלצרס	LI	Balzers
+63939	באדן	CH	Baden
+580182	ברלינגטון, איווה	US	Burlington
+522620	באד נוינאר-ארוויילר	DE	Bad Neuenahr-Ahrweiler
+5954	בינג'אי	ID	Binjai
+256711	בנברי	AU	Bunbury
+814900	בית ג׳ן		Beit Jann
+643207	בהבהאן	IR	Behbahan
+393495	בילביס	EG	Belbis
+156828	בולסלבייץ	PL	Bolesławiec
+641098	באלסור	IN	Balasore
+598016	בלנאריו קמבוריו	BR	Balneário Camboriú
+893274	בור	SS	Bor
+7067	ביטגהיים - ביסינגן	DE	Bietigheim-Bissingen
+453	בורקן	DE	Borken
+54138	בוורלי	US	Beverly
+207470	ביילו פולה	ME	Bijelo Polje
+132829	בוגורוסולן	RU	Buguruslan
+896048	בוינטון ביץ'	US	Boynton Beach
+499174	ברסטו	US	Barstow
+312209	בואאה	CM	Buea
+79432	בולהד סיטי	US	Bullhead City
+815903	בוכניה	PL	Bochnia
+548652	בנטו גונסלבס	BR	Bento Gonçalves
+14947	בקנא	DE	Backnang
+478031	בטקן	KG	Batken
+465104	ברודי	UA	Brody
+877897	בוז'ר סיטי	US	Bossier City
+844878	בו	SL	Bo
+34227	בלוויל	CA	Belleville
+1017948	באטלר	US	Butler	פנסילבניה
+382481	בידינגן	DE	Büdingen
+755142	בואי, מרילנד	US	Bowie
+496391	באד קרוצינגן	DE	Bad Krozingen
+273964	בוסוליי	FR	Beausoleil
+737925	באר	UA	Bar
+47822	בורי	GB	Bury
+64087	באר	CH	Baar
+2920214	בית דגן		Beit Dagan
+16101	בריינטרי	US	Braintree
+470394	בנשוב	CZ	Benešov
+104658	בלאייה קליטבה	RU	Belaya Kalitva
+16105	באד נויהיים	DE	Bad Nauheim
+556352	באד פירמונט	DE	Bad Pyrmont
+262669	בורגהאוזן	DE	Burghausen
+736061	בנדונדו	CD	Bandundu
+986867	ברלינגיים	US	Burlingame
+185404	בונדברג	AU	Bundaberg
+498078	באד ארולזן	DE	Bad Arolsen
+104654	בזצ'ק	RU	Bezhetsk
+212381	ביר זית		Birzeit
+818106	באנוני	ZA	Benoni
+827041	ברון	CZ	Beroun
+204239	ברנדרכט	NL	Barendrecht
+794351	בייקוז	TR	Beykoz
+9093	בילאך	CH	Bülach
+736586	ברנסוויל	US	Burnsville
+863461	בימבו	CF	Bimbo
+7021	בינדה	DE	Bünde
+242407	ברינכן	BE	Beringen
+793424	בז'ז'ני	UA	Berezhany
+654259	בוקבה	TZ	Bukoba
+522459	באד הרצבורג	DE	Bad Harzburg
+119140	בז'ה	BR	Bagé
+806551	בנגור	GB	Bangor	צפון אירלנד
+68308	בולו	CH	Bulle
+11434	באטו	ID	Batu
+895459	באולינג גרין	US	Bowling Green
+704978	באת'הרסט	AU	Bathurst
+79973	בסמר	US	Bessemer
+528941	ביתוניא		Beitunia
+496050	באד זגברג	DE	Bad Segeberg
+9811	בארלה נסאו	NL	Baarle-Nassau
+890122	בולהרד	UA	Bolhrad
+258974	ביטבורג	DE	Bitburg
+14892	בוכהולץ	DE	Buchholz in der Nordheide
+578072	ברווין	US	Berwyn
+270734	ברוקן היל	AU	Broken Hill
+104538	בקסאן	RU	Baksan
+68311	בורגדורף	CH	Burgdorf
+311975	בוסטון, לינקולנשייר	GB	Boston
+1384520	בריירס	BR	Barreiras
+10744	בורנה	DE	Borna
+9997	בורנה	NL	Borne
+892635	בוניטה ספרינגס	US	Bonita Springs
+157525	בוריסלב	UA	Boryslav
+1659768	בריאנקה		Brianka
+504678	בריק על הטוויד	GB	Berwick-upon-Tweed
+161919	ביאלוגארד	PL	Białogard
+817301	בניסיה	US	Benicia
+525632	בורג	DE	Burg
+22901	באד דירקהיים	DE	Bad Dürkheim
+64099	ברוג	CH	Brugg
+430939	בית אל		Beit El
+208200	בראן	ME	Berane
+462461	בור	RS	Bor
+783210	ברקנל	GB	Bracknell
+671892	בארו-אין-פרנס	GB	Barrow-in-Furness
+858801	בולדר סיטי	US	Boulder City
+657734	ברטואה	CM	Bertoua
+81717	בישופסוורדה	DE	Bischofswerda
+832387	בטנדורף	US	Bettendorf
+730430	במידג'י	US	Bemidji
+586179	בודן	SE	Boden
+574332	באד בטנהיים	DE	Bad Bentheim
+569680	בוצבך	DE	Butzbach
+11283	בוטוואל	NP	Butwal
+809450	באטרלסוויל	US	Bartlesville
+863330	בילוהירסק	UA	Bilohirsk
+712644	בראמולה	IN	Baramulla
+61432	ברנדון	CA	Brandon
+2915758	בני עי״ש		Bnei Ayish
+753075	ברצלונה/סאנטס-מונז'ואיק	ES	Sants-Montjuïc
+492538	ברגן אאוף ריגן	DE	Bergen auf Rügen
+405426	בוטבגרד	BG	Botevgrad
+521148	בופארד	DE	Boppard
+319445	בילגוריי	PL	Biłgoraj
+886915	בלית'	US	Blythe
+764754	בורי סט. אדמונדס	GB	Bury St Edmunds
+550032	ברוקהיבן	US	Brookhaven
+2655774	בועיינה-נוג'ידאת		Bu'eine Nujeidat
+303046	בות'ל	US	Bothell
+146690	בריקסטון	GB	Brixton
+857331	ביילבה	PL	Bielawa
+505955	בלאוברן	DE	Blaubeuren
+505534	ביהל	DE	Bühl
+4939409	בולגטאנגה	GH	Bolgatanga
+496401	בסיס חיל האוויר מיסאווה	JP	Misawa
+241898	בליצן	BE	Bilzen
+744550	בלטון	US	Belton	טקסס
+2467031	ביר אל-מכסור		Bir al-Maksur
+157035	ביקבורג	DE	Bückeburg
+14128	בימה	ID	Bima
+628178	בופפינגן	DE	Bopfingen
+246369	בית פוריכ		Beit Furik
+104764	בלאוזרסק	RU	Belozersk
+916988	בריקמה	GM	Brikama
+19588497	בירת מצרים החדשה	EG	The New Capital
+242992	בהבנגר	IN	Bhavnagar
+814594	בשהאהר	IR	Behshahr
+245292	בדבורג	DE	Bedburg
+812071	ביי סיטי, טקסס	US	Bay City
+799788	באפאטה	GW	Bafatá
+6852	בורנהיים	DE	Bornheim
+104646	בריש	RU	Barysh
+2533232	בידיה		Biddya
+104354	בגרטיונובסק	RU	Bagrationovsk
+804035	בירז'	LT	Biržai
+483219	באונטיפול	US	Bountiful
+16109	בראמשה	DE	Bramsche
+809009	בארי	GB	Barry
+285816	בלאקסבורג, וירג'יניה	US	Blacksburg
+368883	בית אריה-עופרים		Beit Aryeh-Ofarim
+805554	באלטה	UA	Balta
+983652	במפרץ חצי הירח	US	Half Moon Bay
+58337	באנף	CA	Banff
+502662	באד סלצונגן	DE	Bad Salzungen
+525960	בלאנקנבורג	DE	Blankenburg
+1750870	בבילון	US	Babylon
+2651477	בסמת טבעון		Basmat Tab'un
+15236	בוקסיטוגורסק	RU	Boksitogorsk
+165131	באד מוסקאו	DE	Bad Muskau
+807830	ברברטון	US	Barberton
+1016633	ברלינגטון	US	Burlington	קרוליינה הצפונית
+2915523	בוקעאתא		Buq'ata
+806903	בנינג	US	Banning
+81241	באיירסבורן	DE	Baiersbronn
+155226	באד אולדסלו	DE	Bad Oldesloe
+680743	בלטונפירד	HU	Balatonfüred
+83190	באד זאולגאו	DE	Bad Saulgau
+83032	באד אוראך	DE	Bad Urach
+690030	ברודניצה	PL	Brodnica
+909993	ברנטווד	GB	Brentwood
+254835	באד גאסטיין	AT	Bad Gastein
+806160	בנבורי	GB	Banbury
+2890539	בסמ"ה		Basma
+852697	ברצלונה/גרסיה	ES	Gràcia
+4881423	בית עווא		Beit Awwa
+913887	ברידג'טון	US	Bridgeton
+477142	בצ'יי	RS	Bečej
+2890909	בענה		Bi'ina
+844028	בורלי	US	Burley
+263922	בניאס	SY	Baniyas
+898109	ברנדון	US	Brandon
+815053	בקאבאד	UZ	Bekobod
+477170	באצ'קה פאלאנקה	RS	Bačka Palanka
+193478	בודה	HU	Buda
+179252	בוכן	DE	Buchen
+643430	באנה	IR	Baneh
+211318	ביצ'ווינתה	GE	Bichvinta
+505665	ברגן	DE	Bergen
+994144	ברונסוויק	US	Brunswick	ג'ורג'יה
+104707	בליוב	RU	Belyov
+544701	ברבראטי	CF	Berbérati
+516462	באד וילדונגן	DE	Bad Wildungen
+501621	באד איבורג	DE	Bad Iburg
+908929	ברנהם	US	Brenham
+1898112	בון	US	Boone
+813745	בקלי	US	Beckley
+3096621	ברנטווד	US	Brentwood	טנסי
+1650462	ברוקינגס	US	Brookings
+917821	בריסטול	US	Bristol	טנסי
+1152219	בייקר סיטי	US	Baker City
+105298	בולוגויה	RU	Bologoye
+812892	ביקון	US	Beacon
+804117	באיינחונגור	MN	Bayankhongor
+390096	בדולה	LK	Badulla
+6497774	ברידג'אנד	GB	Bridgend
+891175	בויארקה	UA	Boyarka
+893092	בוראמה		Borama
+10944	באד ברלבורג	DE	Bad Berleburg
+803903	ביינברידג' איילנד	US	Bainbridge Island
+463384	בולקיזה	AL	Bulqizë
+772940	בנדר-י אמאם חומייני	IR	Bandar Imam Khomeini
+515423	באד ואלדזה	DE	Bad Waldsee
+850714	ביילסק פודלסקי	PL	Bielsk Podlaski
+68277	בוכס	CH	Buchs
+25430	באדנויילר	DE	Badenweiler
+615732	ברוקלין, הולנד	NL	Breukelen
+504513	באד בריקנאו	DE	Bad Brückenau
+2467005	בארי		Be'eri
+890621	בוגנור רג'יס	GB	Bognor Regis
+1000597	בורטון על הטרנט	GB	Burton upon Trent
+643394	בנדר טורכמן	IR	Bandar Torkaman
+813247	ביאטריס	US	Beatrice
+516432	באד שווארטאו	DE	Bad Schwartau
+2200458	באניקוארה	BJ	Banikoara
+391159	בנסקו	BG	Bansko
+132855	בוי	RU	Buy
+816137	בלוי	US	Beloit
+555618	בורגדורף	DE	Burgdorf
+851718	בוורלי	GB	Beverley
+788753	בויניצה	SK	Bojnice
+7007	ביטרפלד-וולפן	DE	Bitterfeld-Wolfen
+549849	באנובצה נאד בבראבואו	SK	Bánovce nad Bebravou
+813867	בדפורד, טקסס	US	Bedford
+149144	בכמץ'	UA	Bakhmach
+329437	בלצ'יק	BG	Balchik
+821244	ברלין	US	Berlin
+805946	במבארי	CF	Bambari
+268619	באבאסקי	TR	Babaeski
+150120	בלומסברי	GB	Bloomsbury
+4849622	בלעא		Bal'a
+981820	ברלסון	US	Burleson
+994280	ברונטל	CZ	Bruntál
+132718	בורובסק	RU	Borovsk
+849109	בוצ'אץ'	UA	Buchach
+850676	בלנסקו	CZ	Blansko
+502755	באד וילדבאד	DE	Bad Wildbad
+209782	בורשה	RO	Borșa
+53751	ברקנהיים, וירטמברג	DE	Brackenheim
+518368	בד לאנגנזאלצה	DE	Bad Langensalza
+27907	ביטצ'ה	SK	Bytča
+577829	בלו איילנד	US	Blue Island
+673418	בונדיי ביץ'	AU	Bondi Beach
+242149	בראקל	DE	Brakel
+812715	באיראמאלי	TM	Baýramaly
+576876	בטוויה	US	Batavia
+498256	באוסקה	LV	Bauska
+525612	בראונפלס	DE	Braunfels
+891240	בוקה	GN	Boké
+168646	בלומברג	DE	Blomberg
+105323	בולחוב	RU	Bolkhov
+155622	ברנקסטל-קויז	DE	Bernkastel-Kues
+183404	בירן, וסטפאליה	DE	Büren
+898857	ברנסון	US	Branson
+929519	ברוקלין סנטר	US	Brooklyn Center
+808532	ברנסטפייל	GB	Barnstaple
+606294	ברום	AU	Broome
+177280	באד אבאך	DE	Bad Abbach
+486570	באד גנדרסהיים	DE	Bad Gandersheim
+80022	בת'אל	US	Bethel	אלסקה
+623464	באד קוטצטינג	DE	Bad Kötzting
+3285145	בתרון	LB	Batroun
+798800	באד ויסלאו	AT	Bad Vöslau
+501865	באסום	DE	Bassum
+491118	באד רודאך	DE	Bad Rodach
+427655	באד פריינוואלדה	DE	Bad Freienwalde
+585790	ברוקהייבן	US	Brookhaven
+805451	באלמינה	GB	Ballymena
+904354	ברקנרידג'	US	Breckenridge	קולורדו
+2623238	ביר הדאג׳		Bir Hadaj
+79720	ביסבי	US	Bisbee
+5274	באלווה	DE	Balve
+311098	באד נוישטאדט אן דר זאלה	DE	Bad Neustadt an der Saale
+890296	ברני	US	Boerne
+889930	בוגודוכוב	UA	Bohodukhiv
+217131	בופטאה	RO	Buftea
+1813001	באלסס	BR	Balsas
+1002205	ביופורד	US	Buford
+810784	באת'	US	Bath	מיין
+693513	ברסחאט	BE	Brasschaat
+105264	בוגוצ׳ר	RU	Boguchar
+1701099	בילונד	DK	Billund
+1026460	בורי ראם	TH	Buri Ram
+809580	בארטו	US	Bartow
+275863	ברי	BE	Bree
+853012	בקסהיל	GB	Bexhill-on-Sea
+50886	בלנשטת	DE	Ballenstedt
+522541	באד שוואלבאך	DE	Bad Schwalbach
+813376	ביופורט	US	Beaufort
+242195	באד דריבורג	DE	Bad Driburg
+1063053	בארדסטון, קנטקי	US	Bardstown
+2903283	בית ליד		Beit Lid
+593324	ברמינגהאם	US	Birmingham	מישיגן
+3180809	בריה	US	Berea
+276746	בבאטי	TZ	Babati
+163423	באיירסדורף	DE	Baiersdorf
+1619845	ביילונדו	AO	Bailundo
+146557	בורשטין	UA	Burshtyn
+811130	באוקאו	TL	Baucau
+505896	בורגאו	DE	Burgau
+496489	בוכאו	DE	Bad Buchau
+914015	ברידג'ווטר	GB	Bridgwater
+2777855	בית סירא		Beit Sira
+816096	בלמונט	US	Belmont
+894513	בוסנגואה	CF	Bossangoa
+953769	בולנס	SE	Bollnäs
+653420	בולניסי	GE	Bolnisi
+987142	באפלו	US	Buffalo	מינסוטה
+18242285	בירוני	UZ	Beruniy
+591896	בילופיליה	UA	Bilopillia
+388620	בנדר לנגה	IR	Bandar Lengeh
+276537	בורגרנס	IS	Borgarnes
+593193	בורהנפור	IN	Burhanpur
+929024	ברוקפילד	US	Brookfield	ויסקונסין
+720683	בוראזג'אן	IR	Borazjan
+865146	בירנדרנגר	NP	Birendranagar
+4119463	בורוקין		Bruqin
+524974	בירשטאדט	DE	Bürstadt
+501609	באד פולינגבוסטל	DE	Bad Fallingbostel
+863795	בינגרוויל	CI	Bingerville
+557809	בוטנהאוזן	DE	Münsingen
+968236	בלטון	US	Belton	מיזורי
+1447167	בהימדאטה	NP	Bhimdatta
+326577	ביטוב	PL	Bytów
+767752	בריאן	US	Bryan	אוהיו
+195955	בקינגהאם	GB	Buckingham
+71159	ברנד-ארביסדורף	DE	Brand-Erbisdorf
+426807	באד ברגצאברן	DE	Bad Bergzabern
+2890367	בת חפר		Bat Hefer
+1767926	בנג'מין קונסטנט	BR	Benjamin Constant
+2898916	ביתין		Beitin
+541850	בירקנפלד	DE	Birkenfeld
+34047	ברוקוויל	CA	Brockville
+885991	בלופילד	US	Bluefield
+818897	בריאה	US	Berea
+810683	בת עין		Bat Ayin
+79775	ביי מינט	US	Bay Minette
+151876	באד פרנקנהאוזן		Bad Frankenhausen
+770518	בומרדס	DZ	Boumerdès
+799843	בגמויו	TZ	Bagamoyo
+817921	בנינגטון	US	Bennington
+36219	בורייקה	LY	Brega
+256782	בוסקו-זדרוי	PL	Busko-Zdrój
+879406	ברזה קרטוסקה	BY	Biaroza
+387411	בורגקונשטאדט	DE	Burgkunstadt
+153260	באד גודסברג	DE	Bad Godesberg
+6406	באד שנדאו	DE	Bad Schandau
+265655	בריגיטנאו	AT	Brigittenau
+282824	בוסק	UA	Busk
+892276	בונדוקו	CI	Bondoukou
+812890	ביצ'ווד	US	Beachwood
+1936339	בוגוסלב	UA	Bohuslav
+995255	ברלינגטון	US	Burlington	מסצ'וסטס
+430708	ביג בר לייק	US	Big Bear Lake
+789233	בלשגיארמט	HU	Balassagyarmat
+934612	בוגוינו	BA	Bugojno
+257622	בנדרה	IN	Bandra
+379121	באד קניג	DE	Bad König
+1778775	ביי סנט לואיס	US	Bay St. Louis
+502921	באד וייסי	DE	Bad Wiessee
+522992	בראונלאגה	DE	Braunlage
+2086280	ברידג'ווטר	US	Bridgewater	מסצ'וסטס
+148923	בורשצ'יב	UA	Borshchiv
+4881450	בית אימרין		Beit Imrin
+740810	בקש	HU	Békés
+1267640	בנגקוק/דוסיט	TH	Dusit
+827229	ברשד	UA	Bershad
+748325	בלאפטון	US	Bluffton
+829317	בריסלב	UA	Beryslav
+1138912	בטרסי	GB	Battersea
+756585	בוחוש	RO	Buhuși
+871405	ברון אם גבירגה	AT	Brunn am Gebirge
+893159	בוטל	GB	Bootle
+917809	בריסטול	US	Bristol	רוד איילנד
+676067	בריינטרי	GB	Braintree
+244959	בארלה הרטוג	BE	Baarle-Hertog
+1550922	ברלינגטון	US	Burlington City	ניו ג'רזי
+756649	ביילשט	RO	Băilești
+522430	באד פיילנבאך	DE	Bad Feilnbach
+3656	בואין	CL	Buin
+541726	באד ברייזיג	DE	Bad Breisig
+2612745	ברקת		Bareket
+4881435	בית פג'אר		Beit Fajjar
+813866	בדפורד	US	Bedford	אוהיו
+598667	בריה	CF	Bria
+963325	בונוויל	US	Boonville
+661329	ברוק שעל הלייתה	AT	Bruck an der Leitha
+1133544	בלומסברג	US	Bloomsburg
+2900562	בית אלפא		Beit Alfa
+536634	ביצוב	DE	Bützow
+893540	בורגר	US	Borger
+2018240	ביץ' גרוב	US	Beech Grove
+4881453	בית ליקיא		Beit Liqya
+587435	ברוקסוויל	US	Brooksville
+18705	בייראם צורי	AL	Bajram Curri
+104569	בליי	RU	Baley
+324917	בז'זיני	PL	Brzeziny
+852658	בישוף	US	Bishop
+806916	באנו	PK	Bannu
+698465	באד רדקרסבורג	AT	Bad Radkersburg
+812092	ביי וילג'	US	Bay Village
+954948	ביחוב	BY	Bychaŭ
+564821	באד זודן-אלנדורף	DE	Bad Sooden-Allendorf
+61837	בונגהיים	DE	Bönnigheim
+1144380	בליין	US	Blaine
+929401	ברוקלין	US	Brooklyn
+15858	ברז'יצה	SI	Brežice
+178703	בונדורף	DE	Bonndorf im Schwarzwald
+10739	בד לאוזיק	DE	Bad Lausick
+1588797	בואפלה	CI	Bouaflé
+518432	באד בלקנבורג	DE	Bad Blankenburg
+2920289	בית יצחק-שער חפר		Beit Yitzhak-Sha'ar Hefer
+2889484	ברוכין		Brukhin
+461313	בורל	AL	Burrel
+2916272	באר טוביה		Be'er Tuvia
+386945	בבדאג	RO	Babadag
+15206022	בורקה		Burqa, Ramallah
+991277	בראונסבורג	US	Brownsburg
+139654	ביי קומו	CA	Baie-Comeau
+815399	ביילן	TR	Belen
+822204	ברנאליאו	US	Bernalillo
+2777556	בית חורון		Beit Horon
+58566	בודנורדר	DE	Bodenwerder
+813337	בו-באסין רוז-איל	MU	Beau Bassin-Rose Hill
+789510	בלמזויוורוש	HU	Balmazújváros
+2558902	ברקן		Barkan
+971223	באקסטון	GB	Buxton
+2916680	בצרה		Batzra
+1857734	בקסלי	US	Bexley
+804282	בלנאפון	GB	Blaenavon
+324884	בז'סקו	PL	Brzesko
+803712	באיג'י	IQ	Baiji
+842912	בודקסי	HU	Budakeszi
+720596	ביג'אר	IR	Bijar
+2075675	בלפסט	US	Belfast
+2248715	ביגדיץ'	TR	Bigadiç district
+2776841	בית אלעזרי		Beit Elazari
+1156982	בדפורד-סטייבסנט	US	Bedford–Stuyvesant
+671445	באד הופגאסטיין	AT	Bad Hofgastein
+810847	בטלי	GB	Batley
+2902477	בית נטיף		Bayt Nattif
+46856	באד אלסטר	DE	Bad Elster
+616131	בואנדה	CD	Boende
+820931	ברקלי	US	Berkley	מישיגן
+2997894	בורודיאנקה	UA	Borodianka
+258028	בירזבוג'ה	MT	Birżebbuġa
+218402	בלבי	LV	Balvi
+863727	בינדורה	ZW	Bindura
+2776340	בית זית		Beit Zayit
+252674	באד גויזרן	AT	Bad Goisern am Hallstättersee
+146595	בולחוב	UA	Bolekhiv
+889888	בודמין	GB	Bodmin
+648622	בלומפילד	US	Bloomfield	ניו ג'רזי
+123438	בוגטיניה	PL	Bogatynia
+1072210	באסיון	EG	Basyoun
+752346	בירגו	MT	Birgu
+148917	ברניבקה	UA	Baranivka
+793405	ברטיואויפאלו	HU	Berettyóújfalu
+39383	בודה	NO	Bodø
+186168	באד רוטנפלד	DE	Bad Rothenfelde
+256985	בישופויסן	DE	Bischofswiesen
+4874907	בית נובא		Bayt Nuba
+804149	באינה באשטה	RS	Bajina Bašta
+1998364	ברזיל	US	Brazil
+518466	ברונסוויק	US	Brunswick	מיין
+599897	בוז'דור		Boujdour
+311543	ברוט	DE	Baruth/Mark
+822196	ברנל	AR	Bernal
+19797	בישופס סטורטפורד	GB	Bishop's Stortford
+818338	בנטון הארבור	US	Benton Harbor
+2890244	בית השיטה		Beit HaShita
+754583	בל אייר	US	Bel Air
+1023544	באראבו	US	Baraboo
+894440	בוסקוביץ	CZ	Boskovice
+263912	בתאל	US	Bethel	קונטיקט
+740324	באקאר	HR	Bakar
+898468	ברנדיס נאד לאבם - סטארה בולסלב	CZ	Brandýs nad Labem-Stará Boleslav
+642164	ביילגאן	AZ	Beylagan
+913915	ברידג'וויו	US	Bridgeview
+122892	ברומלי	GB	Bromley
+503273	בכהופן	DE	Bechhofen
+2905332	בית עור א-תחתא		Beit Ur al-Tahta
+64139	ברמגארטן	CH	Bremgarten
+597513	באצ'קה טופולה	RS	Bačka Topola
+185555	בירשטונאס	LT	Birštonas
+19784	ברקהמסטד	GB	Berkhamsted
+377720	בארקינג, לונדון	GB	Barking
+148910	ברזנה	UA	Berezne
+794200	בקליאן	RO	Beclean
+251065	באד אסוזה	AT	Bad Aussee
+523273	בכרך	DE	Bacharach
+628623	ברסלב	BY	Braslaw
+591884	בוברינץ	UA	Bobrynets
+1982148	בזאראק	AF	Bazarak
+2028837	ברוורד	US	Brevard
+2916760	ביצרון		Bitzaron
+539671	ביילשטיין	DE	Beilstein
+899813	ברטלבורו	US	Brattleboro
+525775	בלוויל	US	Belleville	ניו ג'רזי
+49421	בד סארוב	DE	Bad Saarow
+1570610	ביבר דאם	US	Beaver Dam
+815826	בלברוק	US	Bellbrook
+642631	בסלטון	AU	Busselton
+990653	ברור חיל		Bror Hayil
+1013528	ברנטפורד	GB	Brentford
+885694	בלו ארת'	US	Blue Earth
+904390	ברקנרידג'	US	Breckenridge	טקסס
+41807	בולינאו	PH	Bolinao
+277068	בלווד	US	Bellwood
+904472	ברקון	GB	Brecon
+810672	בסטרופ	US	Bastrop
+2776813	בית חשמונאי		Beit Hashmonay
+955151	באטלר	US	Butler	מיזורי
+808344	ברלינכן	PL	Barlinek
+2888735	בוסתן הגליל		Bustan HaGalil
+662409	בראדפורד	US	Bradford
+1190876	ברומסגרוב	GB	Bromsgrove
+4857377	בניוואנגי	ID	Banyuwangi
+2890692	בחן		Bahan
+379050	באד קוהלגרוב	DE	Bad Kohlgrub
+40313	באואנג	PH	Bauang
+2920112	בית חלקיה		Beit Hilkia
+384721	באלינה	IE	Ballina
+890709	בוגושוב–גורצה	PL	Boguszów-Gorce
+680984	בלשיל	GB	Bellshill
+399038	בלישצ'ה	HR	Belišće
+2900566	בית יהושע		Beit Yehoshua
+647142	ברו ברידג'	US	Breaux Bridge
+806138	בנאווה	PH	Banaue
+302711	באנג ראק	TH	Bang Rak
+896940	ברדפורד און אייבון	GB	Bradford-on-Avon
+248251	באצ'קי פטרובאץ	RS	Bački Petrovac
+903241	ברסלב	UA	Bratslav
+2776835	באר אורה		Be'er Ora
+885355	בלומפילד הילס	US	Bloomfield Hills
+405280	בית קמה		Beit Kama
+2920461	בני דרור		Bnei Dror
+4431	באד קסטריץ	DE	Bad Köstritz
+1672375	בר הרבור	US	Bar Harbor
+141924	בוצ'רוויל	CA	Boucherville
+938477	בני ציון		Bnei Zion
+145355	בינת ג'בייל	LB	Bint Jbeil
+2917263	בית עזרא		Beit Ezra
+112615	ברנאו	DE	Bärnau
+4904287	ברקנרידג', מינסוטה	US	Breckenridge
+862832	בילריקי	GB	Billericay
+530225	באד ליבנשטיין	DE	Bad Liebenstein
+1130843	ביוור פולס	US	Beaver Falls
+653797	בז'וזוב	PL	Brzozów
+135818	ברזובה פוד בראדלום	SK	Brezová pod Bradlom
+2776346	בני ראם		Bnei Re'em
+460971	בייץ'	PL	Biecz
+2612861	בית עריף		Beit Arif
+2367665	ביבירבו	RU	Bibirevo District
+2888719	בארותיים		Be'erotayim
+2332350	ברינה	NO	Bryne
+174272	בלדנסבורג	US	Bladensburg
+1669860	בסמאני	RU	Basmanny District
+3599	ביצ'קה	HU	Bicske
+527391	ברידלינגטון	GB	Bridlington
+542675	בלומפילד	US	Bloomfield	קונטיקט
+922739	ברודסטיירס	GB	Broadstairs
+1963119	בוטובו הדרומית	RU	Yuzhnoye Butovo District
+541470	בלה צרקווה	RS	Bela Crkva
+886899	בלית'	GB	Blyth
+1908426	בירזדן	GB	Bearsden
+665011	בדפורד	US	Bedford	מסצ'וסטס
+97290752	בישה	SA	Bisha
+684630	באץ'	RS	Bač
+834567	בונהאד	HU	Bonyhád
+2916645	בורגתא		Burgata
+2110162	בורבונה	US	Bourbonnais
+813552	בבינגטון	GB	Bebington
+566620	באבנהאוזן	DE	Babenhausen
+790370	בארץ'	HU	Barcs
+853746	באטונטרניה	HU	Bátonyterenye
+384692	ביי שור	US	Bay Shore
+818284	בנטיו	SS	Bentiu
+861772	בילצ'ה	BA	Bileća
+2777183	בר יוחאי		Bar Yohai
+123372	בקנהאם	GB	Beckenham
+799920	בר'דתי	GE	Baghdati
+812906	ביקונספילד	GB	Beaconsfield
+2310735	בדפורד	US	Bedford	ניו המפשייר
+259086	באד האל	AT	Bad Hall
+2890084	בית גמליאל		Beit Gamliel
+1133274	בלפונטה	US	Bellefonte
+695767	בוזט	HR	Buzet
+2019727	בריצ'ן	MD	Briceni
+156565	בלז	UA	Belz
+587948	בן זכאי		Ben Zakai
+991022	ביסטשיצה קלודזקה	PL	Bystrzyca Kłodzka
+2054234	בלוודיר	US	Belvedere
+430773	בהארסטן	IR	Baharestan
+6480370	באר גנים		Be'er Ganim
+2890063	ברכיה		Berekhya
+607108	באלדווין	US	Baldwin
+851790	בוורלי הילס	US	Beverly Hills	מישיגן
+54752	בו	SE	Boo
+753707	בלטסוויל	US	Beltsville
+2269703	ברייטון, מישיגן	US	Brighton
+608376	בלוניה	PL	Błonie
+1015409	בילובץ	CZ	Bílovec
+405228	ביאלה סלאטינה	BG	Byala Slatina
+201186	ביסקופיץ	PL	Biskupiec
+859439	ביג טימבר	US	Big Timber
+885364	בלומפילד	US	Bloomfield Township	מישיגן
+810794	באת'גייט	GB	Bathgate
+814121	ביסטון, שבנוטינגהמשייר	GB	Beeston
+819126	ברסטצ'קה	UA	Berestechko
+2413277	בלק מאונטן	US	Black Mountain
+571968	באייה אונדה	CU	Bahía Honda
+1196877	ברק	LY	Brak
+799790	באפיה	CM	Bafia
+425824	בסקודניקובסקי ראיון	RU	Beskudnikovsky District
+260522	באצ'למאש	HU	Bácsalmás
+2080375	בלפר	GB	Belper
+407314	ברקוביצה	BG	Berkovitsa
+200833	ברזינו	BY	Byerazino
+755699	בלקאן	HU	Balkány
+855976	ביאלובז'גי	PL	Białobrzegi
+806249	בנדה דל ריו סאלי	AR	Banda del Río Salí
+667828	בפנג	CM	Bafang
+1018597	ביירון ביי	AU	Byron Bay
+39271	באקארה	PH	Bacarra
+921326	בריקסהאם	GB	Brixham
+6640244	בני דקלים		Bnei Dekalim
+789256	בלטונאלמאדי	HU	Balatonalmádi
+127159	בלצ'לי	GB	Bletchley
+2910328	בונואה	CI	Bonoua
+225100	ביקאז	RO	Bicaz
+1011844	בוסטאד	SE	Båstad
+614184	ברלין, מרילנד	US	Berlin
+853623	באטאסק	HU	Bátaszék
+175262	בורני	AU	Burnie
+614754	ביר להלו	EH	Bir Lehlou
+798839	בודאון	IN	Budaun
+941061	ביסטריצה פוד הוסטינם	CZ	Bystřice pod Hostýnem
+2367552	באבושקינסקי	RU	Babushkinsky District
+985661	ברווינוב	PL	Brwinów
+809787	בסרבסקה	MD	Basarabeasca
+556484	בירנבאום	PL	Międzychód
+863832	בינגלי	GB	Bingley
+2224167	ביגלסווייד	GB	Biggleswade
+864999	ביראו	CF	Birao
+813962	בדוורת'	GB	Bedworth
+1963176	ביריולובו המזרחית	RU	Biryulyovo Vostochnoye District
+503894	בורגפרפך	DE	Burgpreppach
+405236	בלנה	BG	Belene
+655818	בוזיאש	RO	Buziaș
+2223229	בורן	GB	Bourne
+928168	ברונקסוויל	US	Bronxville
+673185	באטורי	CM	Batouri
+850935	בודקלאס	HU	Budakalász
+1144537	בת'פייג'	US	Bethpage
+125495753	ביר עונה		Bir Onah
+1247822	בארנהאם-און-סי	GB	Burnham-on-Sea  and Highbridge
+69507	בודרי	CH	Boudry
+2362908	בוטרסקי ראיון	RU	Butyrsky District
+789261	בלטונבוגלאר	HU	Balatonboglár
+880861	בלקהית'	GB	Blackheath
+955729	בודה-קושלבו	BY	Buda-Kašaliova
+142035	ביקונספילד	CA	Beaconsfield
+2915071	בוקמה	CD	Bukama
+851806	בוורלי הילס	US	Beverly Hills	פלורידה
+833668	בויסי	US	Boise City	אוקלהומה
+1963171	בוטובו הצפונית	RU	Severnoye Butovo District
+816673	בנלה	AU	Benalla
+862891	בילינגהאם	GB	Billingham
+776426	בוצ'וביצה	CZ	Bučovice
+820857	ברקלי הייטס	US	Berkeley Heights
+3708873	בת'לם	US	Bethlehem
+1963015	בראטייבו	RU	Brateyevo District
+650715	ביינאו	KZ	Beyneu
+895029	בוז'עד	MA	Bejaeed
+2161178	בנדר-י גז	IR	Bandar-e Gaz
+225389	ברוקפילד	US	Brookfield	קונטיקט
+887147	בלנדוס	IS	Blönduós
+1023124	ביטאם	GA	Bitam
+329707	בוגנהאוזן	DE	Bogenhausen
+284308	בל ויל	AR	Bell Ville
+854624	בלז'יצה	PL	Bełżyce
+809428	ברטיקה	GY	Bartica
+286964	באראן	BY	Baran
+2510445	באלטים	EG	البرلس
+806817	באנקיה, הרפובליקה העממית הבולגרית	BG	Bankya
+1355491	ביאיי	JP	Biei
+995267	ברין מאוור	US	Bryn Mawr
+866339	בישופ אוקלנד	GB	Bishop Auckland
+7180187	באליה	IN	Ballia
+116977430	בית מקדום		Beit Maqdum
+737593	באטל	GB	Battle
+2908600	בופה	GN	Boffa
+1376704	ברידג'ווטר	US	Bridgewater	וירג'יניה
+644530	בלנדפורד פורום	GB	Blandford Forum
+680964	באראג'אס	AR	Barracas
+1963002	ביריולובו המערבית	RU	Biryulyovo Zapadnoye District
+866347	בישופבריגס	GB	Bishopbriggs
+2907220	בלו לייק	US	Blue Lake
+815370	בלדוויין	SO	Beledweyne
+2630527	ביאליניצ'י	BY	Bialynichy
+2485680	בדפורד	US	Bedford	ניו יורק
+810474	בסאר	TG	Bassar
+1000367	בוקו-זאו	AO	Buco-Zau
+2626875	בגובוי	RU	Begovoy District
+132395	ביאלה	BG	Byala
+2887669	בָּסתָכּ	IR	Bastak
+2725024	בילה-סוואר	IR	Bilesuvar
+8239616	באדג'ר	US	Badger
+681802	בולאמה	GW	Bolama
+861837	בית'ור	IN	Bithoor
+1015967	בילסטון	GB	Bilston
+888971	בוקאס דל טורו	PA	Bocas del Toro
+612328	בלרמפור	IN	Balrampur
+268245	ברהידה	HU	Berhida
+404811	בוז'ורישטה	BG	Bozhurishte
+766594	ביודלי	GB	Bewdley
+798042	בולונגור	UZ	Bulungur
+805405	באליקאסל	GB	Ballycastle
+2598252	בארהד	GB	Barrhead
+122607	באו	GB	Bow
+2664179	ברגווד	GB	Bargoed
+852312	בושטינה	UA	Bushtyno
+831326	בת'להם	ZA	Bethlehem
+4216448	בלקטאון	AU	Blacktown
+914040	ברידפורט	GB	Bridport
+712521	בסאוואקליאן	IN	Basavakalyan
+58270	בנברידג'	GB	Banbridge
+41890	בייזווטר	GB	Bayswater
+992481	ברומוב-בילניצה	CZ	Brumov-Bylnice
+804913	בלזינו	RU	Balezino
+731724	בוטליך	RU	Botlikh
+781775	בוסיריס	EG	Busiris
+2236090	בנקסטאון	AU	Bankstown
+791287	בטאיניצה	RS	Batajnica
+4866822	בעשיקה	IQ	Bashiqa
+761769	באימוק	RS	Bajmok
+2280322	בנסטד	GB	Banstead
+10860283	בורדוז'ני	RO	Broșteni
+4868877	באת'	US	Bath	ניו יורק
+831455	בתיו	KI	Betio
+146732	בקסלייהיט	GB	Bexleyheath
+806906	בנוקבורן	GB	Bannockburn
+2001429	ברנוולד	NL	Barneveld
+591791	באנפילד	AR	Banfield
+810807	בת'רסט	CA	Bathurst
+2247131	בולינגטון	GB	Bollington
+25815	בולדווינסוויל	US	Baldwinsville
+1033593	ביישינקוביץ	BY	Beshankovichy
+286563	ביגנונה	SN	Bignona
+405825	בלוסלאב	BG	Beloslav
+2448591	בלקרוק	IE	Blackrock
+10996	בושי	GB	Bushey
+806587	באניה קוויליאצ'ה	RS	Banja Koviljača
+1975641	בלידז'י	RU	Belidzhi
+881708	בלנטייר, דרום לנרקשייר	GB	Blantyre
+2034045	ביילן	NL	Beilen
+81444	בושרויה	IR	Boshruyeh
+1857589	בורסלם	GB	Burslem
+2900018	בית ישואות	SY	Beit Yashout
+269222	ביוקנן	LR	Buchanan
+3242156	בייוויל	US	Bayville
+805450	באלימני	GB	Ballymoney
+816163	בלובודסקוי	KG	Belovodskoye
+1011521	ברנטיסלנד	GB	Burntisland
+4942522	בוניריג	GB	Bonnyrigg
+2318528	באראדרו	AR	Baradero
+804946	בלהאם	GB	Balham
+45848	ברצ'ין	GB	Brechin
+524851	בנקו וייחו דל כרמן	BZ	Benque Viejo del Carmen
+3012768	בינש	SY	Binnish
+805403	בליקלייר	GB	Ballyclare
+2637709	ביר גנדוז		Bir Gandus
+1016707	בלקברן	GB	Blackburn	וסט לות'יאן
+806177	בנצ'ורי	GB	Banchory
+851614	בוגיי	HU	Bugyi
+934213	בלן	AR	Belén
+1374564	בסיס חיל הנחתים קוונטיקו	US	Marine Corps Base Quantico
+817275	בני שיכר	MA	Tangier
+639830	בוהורודצ'אני	UA	Bohorodchany
+1248930	בישופ'ס ולטהאם	GB	Bishop's Waltham
+459773	ברוטי פרי	GB	Broughty Ferry
+5605018	ביר אל-עבד	EG	Bir al-Abd
+4383991	באלוול	GB	Bulwell
+1460634	בז'וסטוביצה ויילקה	BY	Vialikaja Bierastavica
+885631	בלו בל	US	Blue Bell
+3417728	בקטון	GB	Beckton
+2877638	בעקלין	LB	Baakleen
+4873530	באולקהאם הילס	AU	Baulkham Hills
+880986	בלאקווד	GB	Blackwood
+865872	בריסטול	GB	Birstall	Kirklees
+1828823	בינפילד	GB	Binfield
+267054	ברוסליי	GB	Broseley
+4078100	ברגוזין	RU	Barguzin
+865949	ביראן	CU	Birán
+41822	בירה	RU	Bira
+805401	בליבופיי	IE	Ballybofey
+999708	באקי	GB	Buckie
+3505731	בסיס פורט לואיס	US	Fort Lewis
+709939	בעיירת האקסי	TW	Huxi Township
+829245	ברוויק	AU	Berwick
+141687	ברדיה	LY	Bardia
+891579	בולשרצ'י	RU	Bolsherechye
+31912880	בדחוס	ES	Badajoz city	אקסטרמדורה
+858539	ביג בנד	SZ	Big Bend
+3473405	ברוקפורט	US	Brockport
+950797	בג'ינדירס	SY	Jandairis
+4101221	ביסטרי איסטוק	RU	Bystryy Istok
+4950318	בורנוויל	GB	Bournville
+895361	בובי טרייסי	GB	Bovey Tracey
+994135	ברנזוויק	AU	Brunswick
+2058702	בריג	GB	Brigg
+2348677	באוראל	AU	Bowral
+2161108	ברמהול	GB	Bramhall
+2216536	ברוקליי	GB	Brockley
+187892	בריג אלן	GB	Bridge of Allan
+892243	בונדיי ג'נקשן	AU	Bondi Junction
+4089935	בודה	BD	Boda
+891636	בולטון	CA	Bolton
+2736509	בורנייג'	GB	Burnage
+2922719	באומנויל	CA	Bowmanville
+2630044	בילוהיריה	UA	Bilohiria
+892238	בונדיי	AU	Bondi
+865021	בירצ'ינגטון על הים	GB	Birchington
+894057	בורוניה	AU	Boronia
+4917406	בישופס קליב	GB	Bishop's Cleeve
+17399831	בלמור	US	Bellmore	ניו יורק
+5097602	בצ'ילנגה	ZM	Chilanga
+25512	בסקול	KZ	Beskol
+1061925	ברווד	AU	Burwood	ניו סאות' ויילס
+805854	באלווין נורת', ויקטוריה	AU	Balwyn North
+2976045	בוטאני	AU	Botany
+4437783	בדינגטון	GB	Beddington
+2881464	בלמיין	AU	Balmain
+915776	ברייטון	AU	Brighton
+3709589	ברטון	US	Barton
+712753	באישה	TW	Baisha Township
+378216	בגה	AU	Bega
+2477613	באגלן, פורט טלבוט	GB	Baglan
+548268	ברוקוורת', גלוסטרשייר	GB	Brockworth
+15069753	בילוי	NI	Bilwi
+3473094	בל מיד	US	Belle Mead
+4093370	בונהיל	GB	Bonhill
+1773759	בות'וול	GB	Bothwell
+880723	בלקברן	AU	Blackburn
+2925857	ברודסטון	GB	Broadstone
+281242	בקסלי	AU	Bexley
+31913595	בנידורם	ES	Benidorm
+2629132	בנדז'ון	CM	Bandjoun
+3634315	בארקינגסייד	GB	Barkingside
+459769	בנראת	DE	Benrath
+16898617	ברלאד	RO	Bârlad
+19772	ברדלט	GB	Radlett
+646329	בסקינג רידג'	US	Basking Ridge
+2915372	ברונטי	AU	Bronte
+4919142	ביטון	GB	Bitton
+2918388	בלוויו היל	AU	Bellevue Hill
+477216	באיה קינו	MX	Bahía de Kino
+3246381	ביספאם	GB	Bispham
+2059003	בורן אנד	GB	Bourne End
+24012772	בואדייה דל מונטה	ES	Boadilla del Monte
+4490010	בוהצ'יו	DO	Bohechío
+4951523	בוקס היל	AU	Box Hill	ויקטוריה
+4118567	בוסרה אל-חריר	SY	Busra al-Harir
+4947611	בוסלי פארק	AU	Bossley Park
+12198462	בושרה	JO	Bushra
+4950774	באודן	GB	Bowdon
+19926	בובינגדון	GB	Bovingdon
+4853147	באלווין, ויקטוריה	AU	Balwyn
+13367422	בבראפ	TM	Babaarap
+4890443	בנטלי איסט	AU	Bentleigh East
+4850804	בלגולה	AU	Balgowlah
+2896858	בראלה	AU	Berala
+115471966	בלופילדס	NI	Bluefields
+2906288	בלקסלנד	AU	Blaxland
+4884453	בלמור	AU	Belmore
+4967581	ברייטון-לה-סנדס	AU	Brighton-Le-Sands
+957632	ברילנדס	GB	Berrylands
+5001054	ברווד	AU	Burwood	ויקטוריה
+123380	ברומלי קומון	GB	Bromley Common
+2887395	באסנדין	AU	Bassendean
+1548087	בורגוודל	DE	Großburgwedel
+4879718	ביקרופט	AU	Beecroft
+2887295	באס היל	AU	Bass Hill
+4091084	בולשבו	RU	Bolshevo
+1072951	בוורלי הילס	AU	Beverly Hills
+4884668	בלרוז	AU	Belrose
+4882676	בלגרייב	GB	Belgrave
+4875940	ביקון היל	AU	Beacon Hill
+4882371	בלפילד	AU	Belfield
+3635466	ברטון און סי	GB	Barton on Sea
+2907475	בדה	RU	Bada
+4923090	בלאקליי	GB	Blackley
+812898	ביקונספילד	AU	Beaconsfield
+4091488	בולשאיה מרטינובקה	RU	Bolshaya Martynovka
+2923454	ברדברי	AU	Bradbury
+4924569	בלייקהרסט	AU	Blakehurst
+4877564	באומונט הילס	AU	Beaumont Hills
+4882079	בלקונן	AU	Belconnen
+31509037	בוננסה	NI	Bonanza
+4849747	בלקלווה	AU	Balaclava
+24013418	ברבסטרו	ES	Barbastro city
+4942523	בוניריג	AU	Bonnyrigg
+4924044	בלייר את'ול	AU	Blair Athol
+8247049	ברטמיראנס	ES	Bertamiráns
+4883381	בלה ויסטה	AU	Bella Vista
+4974716	ברוקלין	NZ	Brooklyn
+4894664	ברוורה הייטס	AU	Berowra Heights
+24014192	בחאר	ES	Béjar
+4977003	ברוס	AU	Bruce
+16898115	ביוש	RO	Beiuș
+4951524	בוקס היל	AU	Box Hill	ניו סאות' ויילס
+4942526	בוניריג הייטס	AU	Bonnyrigg Heights
+4855528	בנגור	AU	Bangor
+4926460	בליי פארק	AU	Bligh Park
+142338388	ביו אמנסר	NI	Bello Amanecer
+28224546	ברדיה	AU	Bardia
+24012625	בנלמאדנה	ES	Benalmádena
+4876020	ביקונספילד, אוסטרליה המערבית	AU	Beaconsfield
+138761686	בטאולה סור	NI	Batahóla Sur

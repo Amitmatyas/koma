@@ -1,0 +1,656 @@
+1297	شيكاغو	US	Chicago
+8686	شانغهاي	CN	Shanghai
+8686	شانغهاي	CN	Shanghai		شنغهاي
+3766	دمشق	SY	Damascus		شام
+269	طشقند	UZ	Tashkent		شاش
+1022	شتوتغارت	DE	Stuttgart
+5826	شيان	CN	Xi'an	شنشي
+15174	شينزين	CN	Shenzhen
+393	شتشيتشين	PL	Szczecin
+393	شتشيتشين	PL	Szczecin		شتتين
+393	شتشيتشين	PL	Szczecin		شتيتين
+376749	جاتجام	BD	Chittagong		شيتاغونغ
+376749	جاتجام	BD	Chittagong		شيتاجونج
+11720	شنيانغ	CN	Shenyang
+16565	شارلوت	US	Charlotte	كارولاينا الشمالية
+6397066	شيراز	IR	Shiraz
+43433	شَنديغار	IN	Chandigarh
+43433	شَنديغار	IN	Chandigarh		شانديغار
+42448	شفيلد	GB	Sheffield
+42448	شفيلد	GB	Sheffield		شيفيلد
+39042	شايان	US	Cheyenne
+39042	شايان	US	Cheyenne		شيان وايومنگ
+39042	شايان	US	Cheyenne		شيان وايومنغ
+58401	شيجياتشوانغ	CN	Shijiazhuang
+1709	شفيرين	DE	Schwerin
+485496	شيمكنت	KZ	Shymkent
+68744	شيامن	CN	Xiamen
+52028	تشيانغ مي	TH	Chiang Mai		شيانغ مي
+69060	شينينغ	CN	Xining
+59100	شانتو	CN	Shantou
+289693	الشارقة	AE	Sharjah
+174691	شيزوكا	JP	Shizuoka
+174691	شيزوكا	JP	Shizuoka		شيزواوكا
+81046	شارلوروا	BE	Charleroi
+83786	شيملا	IN	Shimla
+134712	شياولياي	LT	Šiauliai
+15684	شقوبية	ES	Segovia	قـشتالة وليون
+131638	إشقودرة	AL	Shkodër		شكودر
+207752	شيلونغ	IN	Shillong
+207752	شيلونغ	IN	Shillong		شيلونج
+57719	شوزهو	CN	Xuzhou
+83236	شاموني	FR	Chamonix-Mont-Blanc
+83236	شاموني	FR	Chamonix-Mont-Blanc		شامونيكس
+83236	شاموني	FR	Chamonix-Mont-Blanc		شامونكس
+9009	شافهاوزن	CH	Schaffhausen
+80517	شريفبورت	US	Shreveport
+4065	شترالزوند	DE	Stralsund
+4065	شترالزوند	DE	Stralsund		شترالسوند
+644	شرم الشيخ	EG	Sharm el-Sheikh
+206900	جوروم	TR	Çorum		شوروم
+569766	شهرسبز	UZ	Shahrisabz
+168648	شوبرون	HU	Sopron
+234783	شكي	AZ	Shaki
+5326	تشيركيسك	RU	Cherkessk		شركسك
+2127	شارلوت تاون	CA	Charlottetown
+129677	تشيرنوبل	UA	Chernobyl		شيرنوبل
+59227	شاوزو	CN	Chaozhou
+500033	شاه عالم	MY	Shah Alam
+5917	شاطئ هنتنغتون	US	Huntington Beach
+3549	شيبينيك	HR	Šibenik
+58675	شنغد	CN	Chengde
+59107	شاوغوان	CN	Shaoguan
+42666	شاوكسينج	CN	Shaoxing
+71284	شيانغيانغ	CN	Xiangyang
+497341	شيانيانغ	CN	Xianyang
+58576	شينغتاي	CN	Xingtai
+45197	شفينتوخوفيتسه	PL	Świętochłowice
+45197	شفينتوخوفيتسه	PL	Świętochłowice		شفينتوخوفيتسن
+404873	شينيانج	CN	Xinyang
+203308	شيمونوسكي	JP	Shimonoseki
+185066	شوليه	FR	Cholet
+404362	شينشيانغ	CN	Xinxiang
+143782	شمال لاس فيغاس	US	North Las Vegas
+404817	شانغكيو	CN	Shangqiu
+71227	شيان	CN	Shiyan	خوبي
+114045	شوزو	CN	Chuzhou	آنهوي
+215755	شيانغتان	CN	Xiangtan
+363479	شانغراو	CN	Shangrao
+4126	شفاينفورت	DE	Schweinfurt
+51681	شارلوت أمالي	VI	Charlotte Amalie
+990657	شفا عمرو		Shefa-Amr
+181830	شومن	BG	Shumen
+194531	شاويانغ	CN	Shaoyang
+459553	شيتومال	MX	Chetumal
+201970	شرزبرة	GB	Shrewsbury
+269960	شبرا الخيمة	EG	Shobra Elkhema
+59189	شانوي	CN	Shanwei
+386649	شهركرد	IR	Shahr-e Kord
+131495	شرناق	TR	Şırnak
+206988	شلتنهام	GB	Cheltenham
+360942	شانشانغ	CN	Xuancheng
+268873	شاطئ نيوبورت	US	Newport Beach
+71373	شياننينغ	CN	Xianning
+49657	شان ، ليختنشتاين	LI	Schaan
+198206	شاختاي	RU	Shakhty
+572231	شانغزو	CN	Chongzuo
+73119	شينتشو	CN	Xinzhou
+139473	شيربروك	CA	Sherbrooke
+1211183	شيغاتسي	CN	Shigatse
+198369	شتشايولكوفو	RU	Shchyolkovo
+68155	شويز	CH	Schwyz
+360870	شيزو	CN	Chizhou
+838954	شبرغان	AF	Sheberghan
+2762100	شمال نيقوسيا	CY	North Nicosia
+123766	شارلوتسفيل	US	Charlottesville
+6949	شتاده	DE	Stade
+42148	شونشيون	KR	Chuncheon
+241116	شيروان	AZ	Shirvan
+501661	شلسفيغ	DE	Schleswig
+349973	شوانغياشان	CN	Shuangyashan
+4037	شفايبيش غموند	DE	Schwäbisch Gmünd
+192518	شبام	YE	Shibam
+158095	شارلوتنبورج فلمسدورف	DE	Charlottenburg-Wilmersdorf
+518431	شيمبوتي	PE	Chimbote
+14889	شفاباخ	DE	Schwabach
+515983	شانغلو	CN	Shangluo
+362959	شينيو	CN	Xinyu
+848680	شيهيزي	CN	Shihezi
+14910	شفايبيش هال	DE	Schwäbisch Hall
+10394	شيماهي	ID	Cimahi
+147243	شتيب	MK	Štip
+849561	الشلف	DZ	Chlef
+73020	شوزو	CN	Shuozhou	شانشي
+944395	شاريكار	AF	Charikar
+849535	شرق بايزيد	TR	Doğubayazıt
+7082	شتندال	DE	Stendal
+388224	شماخى	AZ	Shamakhi
+158903	شوشا	AZ	Shusha
+158083	شبانداو	DE	Spandau
+4068	شتولبرغ	DE	Stolberg	شمال الراين-وستفاليا
+93340	شوجر لاند	US	Sugar Land
+387396	شويدنكتسا	PL	Świdnica
+249995	شيا يي	TW	Chiayi City
+61936	شتارنبرغ	DE	Starnberg
+304448	شوهام		Shoham
+676778	شفشاون	MA	Chefchaouen
+3765	شيغوانتي	CL	Chiguayante
+198155	شادرينسك	RU	Shadrinsk
+198358	شوايا	RU	Shuya
+1000454	شوستاكا	UA	Shostka
+972756	شيخوبورا	PK	Sheikhupura
+638509	شيمويو	MZ	Chimoio
+604385	شيزويشان	CN	Shizuishan
+583485	شفاتس	AT	Schwaz
+41827	شيتورغاره	IN	Chittorgarh
+31350	شبين الكوم	EG	Shibin Al Kawm
+15339	شليسلبورغ	RU	Shlisselburg
+643929	شونان	JP	Shūnan-shi
+856772	شيانج راي	TH	Chiang Rai
+2663243	شهريار	IR	Shahriar
+984834	شيبويغن	US	Sheboygan
+431533	شينغولا	ZM	Chingola
+2345008	الشاغور		Shaghur
+15922	شكوفيا لوكا	SI	Škofja Loka
+594109	شيلتون	US	Shelton	كونيتيكت
+5628	شمالنبرغ	DE	Schmallenberg
+161965	شيبيتيفكا	UA	Shepetivka
+198163	شالي، روسيا	RU	Shali
+59828	شيبكينو	RU	Shebekino
+6863	شفيرته	DE	Schwerte
+982379	شيرمان	US	Sherman
+986627	شاوني	US	Shawnee
+16008	شفيدت	DE	Schwedt/Oder
+59769	شوكة الصوفي		Shokat as-Sufi
+1650454	شيكوبي	US	Chicopee
+11198998	شيتور	IN	Chittoor
+3232	شفتسينغن	DE	Schwetzingen
+14882	شورندورف	DE	Schorndorf
+16018	شتاينفورت	DE	Steinfurt
+392692	شومبيرك	CZ	Šumperk
+1023920	شينغنينغ	CN	Xingning
+572559	شبرمبرغ	DE	Spremberg
+605002	شاهرود	IR	Shahrud
+843999	شوني	US	Shawnee
+983657	شورلين	US	Shoreline
+41993	شيلخوف	RU	Shelekhov
+601950	شيباتا	JP	Shibata	نييغاتا
+11293	شفيلم	DE	Schwelm
+1017214	شيريدان	US	Sheridan	وايومنغ
+1065497	شاكير هايتس	US	Shaker Heights
+608120	شيلبيفيل	US	Shelbyville	إنديانا
+757133	شاشابوياس	PE	Chachapoyas
+135421	شلومي، إسرائيل		Shlomi
+198364	شتشايوكينو	RU	Shchekino
+818765	شينيانغا	TZ	Shinyanga
+729470	شاكوبي	US	Shakopee
+16020	شونهبك	DE	Schönebeck
+605256	شيمادا	JP	Shimada
+504768	شفاندورف	DE	Schwandorf
+2633019	شقيب السلام		Shaqib al-Salam
+217443	شياتورا	GE	Chiatura
+209423	شيركنيس	NO	Kirkenes
+862105	شاهين شهر	IR	Shahin Shahr
+279000	شيلدز الجنوبية	GB	South Shields
+851492	شيبوكاوا، غونما	JP	Shibukawa
+198190	شاتورا	RU	Shatura
+4804345	الشيوخ		Ash-Shuyukh
+22884	شتوتنزيه	DE	Stutensee
+83292	شريسهايم	DE	Schriesheim
+338009	شيما	JP	Shima
+2655669	شعب		Sha'ab
+578277	شيكاغو هايتس	US	Chicago Heights
+1015480	شينجي	CN	Xinji
+496448	شيوغاما، مياغي	JP	Shiogama
+198349	شومرلايا	RU	Shumerlya
+838666	شيكوكوتشو	JP	Shikokuchūō-shi
+988162	شامبورغ	US	Schaumburg
+387502	شفيجي	PL	Świecie
+519187	شيروي	JP	Shiroi
+694923	شينشيرو	JP	Shinshiro
+765571	شهرضا	IR	Shahreza
+95144	شاتليه	BE	Châtelet
+750587	شيراكاوا	JP	Shirakawa	فوكوشيما
+2195037	شاهين بك	TR	Şahinbey district
+511352	شينبو	KP	Sinpo
+325510	شيلو		Shilo
+60038	شتوروفو	SK	Štúrovo
+622891	شبرينغه	DE	Springe
+4168823	شوش	IR	Shush
+61752	شتوكاخ	DE	Stockach
+79681	شيروود	US	Sherwood	أركنساس
+525409	شتاسفورت	DE	Staßfurt
+988909	شمال ميامي بيتش	US	North Miami Beach
+12126543	شيترال	PK	Chitral
+225432	شلوس هولته-شتوكنبروك	DE	Schloß Holte-Stukenbrock
+2029222	شيلبي	US	Shelby	كارولاينا الشمالية
+390783	شامكير	AZ	Şəmkir
+857272	شيوجيري	JP	Shiojiri
+388703	شهيد كامل	TR	Şehitkâmil district
+877202	شايكي	JP	Shiki
+391361	شالا	SK	Šaľa
+847594	شيمبارا	JP	Shimabara
+141980	شاوينيغان	CA	Shawinigan
+509676	شفابمونشن	DE	Schwabmünchen
+1017644	شمن	PK	Chaman
+11340	شبروكهوفل	DE	Sprockhövel
+166946	شيمانتو، كوتشي	JP	Shimanto
+198182	شارايا	RU	Sharya
+29109964	شيونغان	CN	Xiong'an New Area
+707030	شيبارتون	AU	Shepparton
+12058	شكويديتس	DE	Schkeuditz
+544501	شتاتهاغن	DE	Stadthagen
+673418	شاطئ بوندي	AU	Bondi Beach
+198311	شيمانوفسك	RU	Shimanovsk
+236685	شاليكس، أين	FR	Challex
+23002	شيفرشتات	DE	Schifferstadt
+573514	شتاتالندورف	DE	Stadtallendorf
+504746	شروبنهاوزن	DE	Schrobenhausen
+57953	شفارتسنبرغ	DE	Schwarzenberg
+653402	شيمودا	JP	Shimoda
+82886	شرامبرغ	DE	Schramberg
+69148	شليغن	CH	Schlieren
+572864	شمولن	DE	Schmölln
+503300	شتاتبرغن	DE	Stadtbergen
+382061	شورتنز	DE	Schortens
+840603	شينجو، ياماغاتا	JP	Shinjō-shi
+200567	شتاتلون	DE	Stadtlohn
+522045	شتاين	DE	Stein
+742160	شيجوناواتي	JP	Shijōnawate-shi
+985258	شافتير	US	Shafter
+504914	شلويزينغن	DE	Schleusingen
+989471	شورفيو	US	Shoreview
+851804	شيموتسوكا، توتشيغي	JP	Shimotsuke
+974055	شيرتز	US	Schertz
+312357	شنقيط	MR	Chinguetti
+49655	شلينبرج	LI	Schellenberg
+61734	شوبفهايم	DE	Schopfheim
+983986	شيلتون	US	Shelton	واشنطن
+69774	شتيفا	CH	Stäfa
+503893	شينهفلد	DE	Schenefeld
+2601842	الشبلي - أم الغنم		Shibli-Umm al-Ghanam
+391068	شامورين	SK	Šamorín
+241358	شلايدن	DE	Schleiden
+569671	شلوشترن	DE	Schlüchtern
+1250069	شيكاربور	PK	Shikarpur
+632432	شفالباخ آم تاونوس	DE	Schwalbach am Taunus
+533241	شيموتسوما	JP	Shimotsuma
+79568	شفيلد	US	Sheffield
+1090050	شوست	UZ	Chust
+2639776	شيروود	US	Sherwood	أوريغن
+857234	شوبارا، هیروشیما	JP	Shōbara-shi
+823489	شيرويشي، مياغي	JP	Shiroishi
+198299	شنكورسك	RU	Shenkursk
+2030552	شتشوتشينسك	KZ	Shchuchinsk
+8856	شتريلن	DE	Straelen
+2605676	شاهزادفور	BD	Shahjadpur Upazila
+79844	شتوتغارت	US	Stuttgart
+57941	شنيهبرغ	DE	Schneeberg
+766942	شيبيتسو	JP	Shibetsu	هوكايدو
+985261	شينو فالي	US	Chino Valley
+57955	شتولبرغ	DE	Stollberg	سكسونيا
+628304	شونينغن	DE	Schöningen
+198210	شاخاونايا	RU	Shakhunya
+198173	شاريبوفو	RU	Sharypovo
+116417	شاتوراياويهي	HU	Sátoraljaújhely
+337683	شابلينا	BA	Čapljina
+146013	شتشيغري	RU	Shchigry
+569643	شفارتسينبك	DE	Schwarzenbek
+503682	شونآو أم كونيغزيه	DE	Schönau am Königsee
+605220	شارونفيل	US	Sharonville
+997522	شولكينا		Shcholkine
+507592	شفايغرن	DE	Schwaigern
+823526	شينغو	JP	Shingu	محافظة واكاياما
+519688	شبايشينغن	DE	Spaichingen
+145993	شوميخا	RU	Shumikha
+1017314	شولبون آتا	KG	Çolpon-Ata
+515046	شوتورف	DE	Schüttorf
+26368	شتن	DE	Schotten
+960986	شوغر هيل	US	Sugar Hill
+858378	شيبوشي	JP	Shibushi
+388999	شرفلي قوج حصار	TR	Şereflikoçhisar
+135434	الشيخ دنون		Sheikh Danun
+940349	شبوا فولز	US	Chippewa Falls
+53904	شبنغه	DE	Spenge
+1969316	شيلبيفيل	US	Shelbyville	تينيسي
+2484025	شهدول	IN	Shahdol
+1250201	شرق أحمدبور	PK	Ahmedpur East
+617806	شولشر	FR	Schœlcher
+1345322	شيراوكا	JP	Shiraoka
+506738	شلايتس	DE	Schleiz
+503006	شنفردينغن	DE	Schneverdingen
+503422	شفارتسنباخ أن در زاله	DE	Schwarzenbach an der Saale
+2018823	شيفلي	US	Shively
+36752	شمال دمدم	IN	North Dum Dum
+515086	شلكلينغن	DE	Schelklingen
+862547	شالوس	IR	Chalus
+2262385	شيلبيفيل	US	Shelbyville	كنتاكي
+249441	شيهاليس	US	Chehalis
+388797	شمدنلة	TR	Şemdinli
+2241892	شيفاردزفيل	US	Shepherdsville
+1001626	شمال فانكوفر	CA	North Vancouver
+263974	شتايناو أن در شتراسه	DE	Steinau an der Straße
+198152	شاغونور	RU	Shagonar
+936839	شو لو	US	Show Low
+260306	شليرزيه	DE	Schliersee
+877216	شيسو، هيوغو	JP	Shisō-shi
+198306	شيلكا	RU	Shilka
+986923	شاستا لاكي	US	Shasta Lake
+888946	شارخي دادري	IN	Charkhi Dadri
+141522	شاتوغيه	CA	Châteauguay
+520932	شنأيتآخ	DE	Schnaittach
+10881114	شيروان	IR	Shirvan
+552637	شتاتيلم	DE	Stadtilm
+174126	شوبنغ	SE	Köping
+2663513	شبين القناطر	EG	Shibin el-Qanater
+212570	شفايش	DE	Schweich
+52903	شورودا فيلكوبولسكا	PL	Środa Wielkopolska
+489932	آلشتيت	DE	Allstedt
+8243	شتولبن	DE	Stolpen
+312335	شبالت	DE	Spalt
+595297	شيروكي	US	Cherokee
+515958	شلوسلفلد	DE	Schlüsselfeld
+502392	شفارتسنباخ آم فالد	DE	Schwarzenbach am Wald
+861194	شاندرابور	IN	Chandrapur
+584474	شفارتسهايده	DE	Schwarzheide
+528189	شيلبي	US	Shelby	أوهايو
+520088	شتاترودا	DE	Stadtroda
+552477	شليتس	DE	Schlitz
+198400	شتشوشاي	RU	Shchuchye
+586991	شتوركو	DE	Storkow
+1924957	شرق فلسطين	US	East Palestine
+575659	شيلبيفيل	US	Shelbyville	إلينوي
+2263213	شيفيلد ليك	US	Sheffield Lake
+3098721	شوكتو	US	Choctaw
+504872	شاينفلد	DE	Scheinfeld
+2920107	شاعر افرايم		Sha'ar Efraim
+1020753	شاطئ روزاريتو	MX	Rosarito
+967384	شيلبي	US	Shelby	مونتانا
+528062	شتاوفن إم برايسغاو	DE	Staufen im Breisgau
+238951	شسليتس	DE	Scheßlitz
+280450	شيبس	AT	Scheibbs
+50889	شيدر-شفالنبرغ	DE	Schieder-Schwalenberg
+2776755	شيمشيت		Shimshit
+1520232	شيلي	US	Shelley
+198332	شيخاني	RU	Shikhany
+622573	شتاينباخ	DE	Steinbach
+328451	شانتيلي	US	Chantilly
+3347099	شاهجهانفور، بغرا	BD	Shajahanpur Upazila
+136507	شيري هيلز فيليج	US	Cherry Hills Village
+1393804	شلالات فكتوريا	ZW	Victoria Falls
+2201160	شفيوت	US	Cheviot
+79385	شيميزو كو	JP	Shimizu-ku
+529745	شفآنشتيتين	DE	Schwanstetten
+81735	إلشترا	DE	Elstra
+635910	شتاوفنبرغ	DE	Staufenberg
+4445416	شجاع نغر	BD	Sujanagar Upazila
+1187424	شاموكين	US	Shamokin
+388662	شبين قره حصار	TR	Şebinkarahisar
+178365	شتيغآورآخ	DE	Stegaurach
+392429	شترنبرك	CZ	Šternberk
+390946	شاهي	SK	Šahy
+286843	الشحر	YE	al-Shihr
+427292	شتاتشتايناخ	DE	Stadtsteinach
+647388	شيرويشي-كو	JP	Shiroishi-ku
+1013670	شاوانو	US	Shawano
+1026567	شتاينباخ	CA	Steinbach
+2470373	شارلستون	US	Charlestown	إنديانا
+502971	شيلينغسفورست	DE	Schillingsfürst
+527783	شتولينغن	DE	Stühlingen
+926336	شهبا	SY	Shahba
+1019377	شاختينسك		Shakhtinsk
+388598	شاركيشلا	TR	Şarkışla
+1250229	ششتيان شريف	PK	Chishtian
+2229136	شايلر بارك	US	Schiller Park
+862551	شاهين دج	IR	Shahin Dezh
+565624	شتراسبورغ	DE	Strasburg
+187032	شاتسك، روسيا	RU	Shatsk
+1184891	شارون	US	Sharon
+83039	شيلتاخ	DE	Schiltach
+551984	شتاينباخ-هالنبرغ	DE	Steinbach-Hallenberg
+505099	شتآينفيزن	DE	Steinwiesen
+640402	شفنتيننتال	DE	Schwentinental
+157266	شتيرنبرغ	DE	Sternberg
+142069	شومبلي	CA	Chambly
+2276170	شيريدان	US	Sheridan	كولورادو
+1822938	شنغافيت	AM	Shengavit District
+2671223	شيرلي	US	Shirley	نيويورك
+392505	شتربتسه		Štrpce
+8792	شتريلا	DE	Strehla
+1077022	شيموجيو-كو	JP	Shimogyō-ku
+49797	شونفالد	DE	Schönwald
+506887	شنايتنباخ	DE	Schnaittenbach
+754960	شيلوم	US	Chillum
+628667	شبانغنبرغ	DE	Spangenberg
+61731	شوناو إم شفارتسفالد	DE	Schönau im Schwarzwald
+1590850	شيلدون	US	Sheldon
+962845	شروزبري	US	Shrewsbury
+1659154	شهرخان	UZ	Shahrixon
+642346	شوير، منغوليا	MN	Choir
+575467	شيليكوث	US	Chillicothe
+50986	شتافنهاغن	DE	Stavenhagen
+209977	شتيفانشتي	RO	Ștefănești
+3346102	شبصر	BD	Shibchar Upazila
+57939	شليتاو	DE	Schlettau
+2233170	شارلوت	US	Charlotte	ميشيغان
+506082	شوبفلوخ	DE	Schopfloch
+611919	شانون، كاونتي كلير	IE	Shannon
+770599	شوريهام	GB	Shoreham-by-Sea
+390578	شيران	TR	Şiran
+1827599	شيكاغو ريدج	US	Chicago Ridge
+994737	شتيمليه		Shtime
+1641918	شيلو	US	Shiloh
+66697	شتاينهاوزن	CH	Steinhausen
+1435893	شوروود	US	Shorewood	ويسكونسن
+2159862	شهر بابك	IR	Shahr-e Babak
+391033	شاميتس	BA	Šamac
+1347149	شيماموتو	JP	Shimamoto
+765501	شبستر	IR	Shabestar
+1374763	شورت بومب	US	Short Pump
+502580	شاوينشتاين	DE	Schauenstein
+83135	شروتسبرغ	DE	Schrozberg
+2308441	شوروود	US	Shorewood	إلينوي
+2567178	شوروود	US	Shorewood	منيسوتا
+3782	شيمبارونغو	CL	Chimbarongo
+2374447	شالقار	KZ	Shalkar
+1204965	شيباتا	JP	Shibata	مياغي
+1202728	شيراهاما واكاياما	JP	Shirahama
+3779	شيلان فيجو	CL	Chillán Viejo
+262655	شوبنشتيت	DE	Schöppenstedt
+1517737	شوشون	US	Shoshone
+1047741	شاردارا	KZ	Shardara
+2215445	شلغوم العيد	DZ	Chelghoum Laïd
+387971	شابران	AZ	Shabran
+3349131	شاه راستي، بنغلاديش	BD	Shahrasti Upazila
+502939	شتاتبروتسلتن	DE	Stadtprozelten
+1155273	شووا-كو	JP	Shōwa-ku
+635143	شومون سور لوار	FR	Chaumont-sur-Loire
+198197	شاختايورسك	RU	Shakhtyorsk
+1348760	شيراوي	JP	Shiraoi
+2388498	شاباريل	US	Chaparral
+1210679	شينهيداكا	JP	Shinhidaka
+743859	شاير	ET	Shire
+967701	ألشتر	IR	Aleshtar
+2575938	شوبيان	IN	Shopian
+1003196	شيرنيس	GB	Sheerness
+25024	شيفتشينكوف	UA	Shevchenkove
+3790	شيبيكا	CL	Chépica
+388603	شوشت	TR	Şavşat
+3296026	شيري فالي	US	Cherry Valley
+1084109	شيري هيل مول	US	Cherry Hill Mall
+18987579	شانتي غنج	BD	Shantiganj Upazila
+3050819	شهدادكوت	PK	Shahdadkot
+1349448	شيشينوه	JP	Shichinohe
+1203168	شيميزو	JP	Shimizu
+3759	شايتن	CL	Chaitén
+162411	شرور	AZ	Sharur
+1349406	شيكابه	JP	Shika
+388842	شنقيا	TR	Şenkaya
+2575075	شوط	IR	Showt
+81749	شيرغيسفالده-كيرشاو	DE	Schirgiswalde-Kirschau
+8240	شتات فيهلن	DE	Stadt Wehlen
+72731	شبارنيك	DE	Sparneck
+2006486	شيبروك	US	Shiprock
+1206887	شيمه	JP	Shime
+782157	شيسوي	JP	Shisui
+387336	شيوا	JP	Shiwa
+966181	شينوك	US	Chinook
+1873943	شيريفيل	US	Cherryville
+172902	شروان	TR	Şirvan
+2061316	شوادانجا	BD	Chuadanga
+1204211	شيموسوا	JP	Shimosuwa
+2200776	شوارتز كريك	US	Swartz Creek
+1365478	شاري	JP	Shari
+2036966	شيفبوري	IN	Shivpuri
+2199102	شاديوتين	GB	Chadderton
+888678	شازند	IR	Shazand
+781255	شيتانغ	CN	Xitang
+1348827	شوناي	JP	Shōnai-machi
+605343	الشعراء	MT	Xagħra
+141918	شيبوغامو	CA	Chibougamau
+631444	شافتسبري	GB	Shaftesbury
+521280	شيبويغان فولز	US	Sheboygan Falls
+1206958	شيرويشي	JP	Shiroishi-chō
+3248111	شهدادبور	PK	Shahdadpur
+388528	شرقي قرة أغاج	TR	Şarkikaraağaç
+731020	شاشامانه	ET	Shashamane
+1203068	شيروساتو	JP	Shirosato
+478272	شيتشيجاهاما	JP	Shichigahama
+142017	شارماني	CA	Charlemagne
+1524502	شربين	EG	Sherbin
+179185	شينغو	JP	Shingū-machi	فوكوكا
+3476253	شيروود بارك	CA	Sherwood Park
+1348478	شيزوكويشي	JP	Shizukuishi
+2622049	شوغر غروف	US	Sugar Grove
+1204276	شووا	JP	Shōwa-chō	ياماناشي
+2318103	شيرلي	US	Shirley	ماساتشوستس
+1203439	شيويا	JP	Shioya
+3785	شول شول	CL	Cholchol
+1545679	شبرتون	GB	Shepperton
+891639	شورتشي	UZ	Shurchi
+980917	شيكماجالور	IN	Chikmagalur
+1020266	شارترز تاور	AU	Charters Towers
+1066711	شارلستون	US	Charlestown	رود آيلاند
+3788	شونشي	CL	Chonchi
+2788918	شيروود مانور	US	Sherwood Manor
+1203293	شيراكو	JP	Shirako
+2421271	شيبان	IR	Sheybani
+1203689	شيباياما	JP	Shibayama
+722941	شافيركان	UZ	Shafirkan
+754732	شادي سايد	US	Shady Side
+1154955	شين أونسن	JP	Shin'onsen
+3667188	شيربورغ	FR	Cherbourg
+611556	شيرآباد	UZ	Shirabad
+1354787	شيراتاكا	JP	Shirataka
+888428	شمران	IR	Chamran
+1977617	شونجي	KZ	Chundzha
+7494590	شير بنكالة نغر	BD	Sher-e-Bangla Nagar
+2345424	شايربروك	GB	Shirebrook
+1357180	شينتوتسوكاوا	JP	Shintotsukawa
+1018289	شلبورن	US	Shelburne
+2450654	شومني	UZ	Shumanay
+1349050	شينانو	JP	Shinano
+708004	شيولين	TW	Xiulin Township
+2507706	شهرتوز	TJ	Shaartuz
+1350858	شازا	JP	Saza
+97291341	شقراء	SA	Shaqra
+1186204	شيبيتسو	JP	Shibetsu	هوكايدو
+1136023	شارونة	EG	Sharuna
+1181670	شلاسر	US	Schlusser
+2197879	شريفر	US	Schriever
+2231235	شقلاوة	IQ	Shaqlawa
+2566965	شينفيلد	GB	Shinfield
+1206753	شينتومي	JP	Shintomi
+1181268	شانور نورثفيو	US	Shanor-Northvue
+735384	شيموكيتازاوا	JP	Shimokitazawa
+1205416	شينتشي	JP	Shinchi
+1206790	شين-كاميغوتو	JP	Shinkamigoto
+2575415	شيلدون	GB	Shildon
+142206	شاندلر	CA	Chandler
+1346871	شيمونيتا	JP	Shimonita
+1203698	شنتو	JP	Shintō-mura
+11129815	شويجاي	CN	Shuizhai
+2637676	شانديز	IR	Shandiz
+25463423	الشلالات	MA	Chellalate
+919853	شفت	IR	Shaft
+2421115	شال	IR	Shal
+1156223	شوو	JP	Shōō-chō
+1204478	شيكاما	JP	Shikama
+5600888	شبراخيت	EG	Shubra Khit
+1208741	شيبيتشا	JP	Shibecha
+1203350	شيراكاوا	JP	Shirakawa	غيفو
+1205491	شيموغو	JP	Shimogō-machi
+4371417	شاهد شهر	IR	Shahedshahr
+64781432	شاه علي، داكا	BD	Shah Ali Thana
+746096	شيلدز الشمالية	GB	North Shields
+888936	شلمزار	IR	Shalamzar
+15178902	الشدادي	SY	Al-Shaddadeh
+1026064	شهميرزاد	IR	Shahmirzad
+2438644	شاهديه	IR	Shahediyeh
+261029	شريف أباد	IR	Sharifabad
+377588	الشيخ عثمان	YE	Sheikh Othman
+1186129	شيرانوكا	JP	Shiranuka
+3348278	شاهباغ	BD	Shahbag
+953775	شبخانة	TR	Şaphane
+2007469	شيرغاه	IR	Shirgah
+374627	شعبان أوزة	TR	Şabanözü
+1210187	شيهورو	JP	Shihoro
+52522	شويل شويل	AR	Choele Choel
+2614259	ششده	IR	Sheshdeh
+1210175	شينتوكو	JP	Shintoku
+121289961	شاهجهانفور، داكا	BD	Shahjahanpur Thana
+863204	شبانكارة	IR	Shabankareh
+1010790	شاطئ كواليكم، كولومبيا البريطانية	CA	Qualicum Beach
+12218399	شتوكة	MA	Chtouka
+1357679	شيكاوي	JP	Shikaoi
+4716175	شينهوا	CN	Xinhua Town
+498118	شهداد	IR	Shahdad
+2407786	شندأباد	IR	Shendabad
+2964506	الشرفة	DZ	Chorfa
+3597098	شامل قلعة	RU	Shamilkala
+1203851	شووا	JP	Shōwa-mura	غونما
+970554	شنقنيرة الخضراء	ES	Sangonera la Verde
+565396	شهباز	IR	Bazneh
+4804350	الشجرة	JO	al-Shajara
+124290768	شێلادزێ	IQ	Sheladize
+6408022	شرورا	TJ	Sharora
+14097955	شيديان	CN	Xiedian Town
+4358842	شلمان	IR	Shalman
+4520486	شرغون	UZ	Shargʻun
+97290928	شرورة	SA	Sharurah
+5099017	شيلانس	EC	Chillanes
+11082394	شينزهو	CN	Xinzhou
+2352917	شابور أباد	IR	Shahpurabad
+141468	شانيبك	KZ	Zhanybek
+2368948	الشوافعة	MA	Chouafaa
+20405629	الشعراء	MA	Choara
+11082018	شينتشنغ	CN	Xincheng
+107173751	شقوبية	ES	Segovia City	شقوبية
+2233285	شنهور	EG	Shanhur
+2391280	شانغدا	CN	Shamda
+20402574	شرفاء مدغرة	MA	Chorfa M'Daghra
+14280788	شيسا	CN	Xisa Town
+20402960	الشطيبة	MA	Chtaiba
+2377051	شيخ الحديد	SY	Xîyê
+311862	الشلاتين	EG	Shalateen
+23984886	شاطبة	ES	Xàtiva
+2956006	شاندرا	KM	Chandra
+11081768	شينخه	CN	Xinhe
+27536893	الشويحية	MA	Chouihia
+12189204	الشيخ زياد	EG	Sheikh Ziyad
+2598093	شيانغجيابا	CN	Xiangjiaba Town
+12218880	شعيبات	MA	Chaibate
+12188834	الشراط	MA	Cherrat
+11083296	شينوان	CN	Xinyuan Town
+1099126	شقرة	YE	Shuqrah
+28747888	الشنان	SA	Al Shinan
+10911897	شوانغتاشان	CN	Shuangtashan Town
+2963196	شيزاني	KM	Chezani
+12189168	الشويرف	LY	Al Shuwairif
+2279106	شينيلي	ET	Shinile
+11084218	شينرونغ	CN	Xinrong
+12219457	شڭران	MA	Chougrane
+6120066	شنقنيرة اليابسة	ES	Sangonera la Seca
+2967798	شاتو غومبير	FR	Château-Gombert
+6728515	الشقيق	SA	Ash Shuqayq
+97300483	الشماسية	SA	Al Shimasiyah

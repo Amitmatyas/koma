@@ -1,0 +1,3862 @@
+1218	Jerusalem				aelia capitolina
+1524	Athens	GR
+1524	Athens	GR			athens city
+1524	Athens	GR			athenae
+727	Amsterdam	NL
+727	Amsterdam	NL			amsterdam north holland
+727	Amsterdam	NL			amsterdam nl
+727	Amsterdam	NL			amsterdam netherlands
+727	Amsterdam	NL			adam
+43387	Edirne	TR			adrianopolis
+3640	Ankara	TR
+14773	Macau	CN			aomen
+3561	Algiers	DZ
+1520	Astana	KZ
+1520	Astana	KZ			akmola
+1520	Astana	KZ			aqmola
+1520	Astana	KZ			akmolinsk
+3624	Addis Ababa	ET
+3692	Riyadh	SA			alriyadh
+3692	Riyadh	SA			al riyadh
+3692	Riyadh	SA			ar riyadh
+3761	Accra	GH
+3761	Accra	GH			akra
+23556	Atlanta	US		Georgia
+23556	Atlanta	US		Georgia	atlanta ga
+3805	Amman	JO
+3805	Amman	JO			amman jordan
+3805	Amman	JO			aman
+3805	Amman	JO			ammon
+3787	Abuja	NG
+1519	Abu Dhabi	AE
+1519	Abu Dhabi	AE			abudhabi
+23438	Ashgabat	TM
+23438	Ashgabat	TM			ashqabad
+23438	Ashgabat	TM			aschchabad
+23438	Ashgabat	TM			ashkabat
+23438	Ashgabat	TM			askhabad
+23438	Ashgabat	TM			ashabad
+23438	Ashgabat	TM			ak gaudan
+23438	Ashgabat	TM			askabad
+23436	Edinburgh	GB			auld reekie
+23436	Edinburgh	GB			athens of the north
+87	Alexandria	EG
+87	Alexandria	EG			al iskandariya
+87	Alexandria	EG			alexandria egypt
+35178	Kuwait City	KW			al kuwait
+2933	Asunción	PY
+2933	Asunción	PY			assumption
+1863	Andorra la Vella	AD
+16559	Austin	US		Texas
+16559	Austin	US		Texas	austin texas
+16559	Austin	US		Texas	austin tx
+1515	Abidjan	CI
+3642	Asmara	ER
+3642	Asmara	ER			asmera
+16552	San Diego	US		California	americas finest city
+3915	Antananarivo	MG
+3915	Antananarivo	MG			analamanga
+35484	Medina	SA			al madinah al munawwarah
+37100	Auckland	NZ
+37100	Auckland	NZ			auckland new zealand
+6346	Indianapolis	US			amateur sports capital of the world
+47492	Gaza City				azza
+3882	Manama	BH			al manamah
+5112	Adelaide	AU
+5112	Adelaide	AU			adelaide sa
+5112	Adelaide	AU			adelaide s aust
+5112	Adelaide	AU			adelaide south australia
+5112	Adelaide	AU			adelaide australia
+12892	Antwerp	BE
+12892	Antwerp	BE			anvers
+12892	Antwerp	BE			antwerpen
+16567	Columbus	US		Ohio	arch city
+7903	Casablanca	MA			anfa
+7903	Casablanca	MA			ad dar al baydaʾ
+430776	Nazareth				an nasira
+35493	Almaty	KZ
+35493	Almaty	KZ			almati
+1070	Ahmedabad	IN
+1070	Ahmedabad	IN			amdavad
+1070	Ahmedabad	IN			ahmadabad
+1070	Ahmedabad	IN			ashaval
+41183	Aleppo	SY
+41183	Aleppo	SY			aleppo city
+41183	Aleppo	SY			aleppo syria
+41183	Aleppo	SY			aleppo aleppo
+41183	Aleppo	SY			aleppo mount simeon
+41183	Aleppo	SY			alebbo
+975	San Antonio	US			alamo city
+3799	Porto-Novo	BJ			ajashe
+43070	Donetsk	UA			aleksandrovka
+7525	Sevastopol	UA			aqyar
+42053	Isfahan	IR			aspadana
+42941	Agra	IN
+42941	Agra	IN			agrah
+42941	Agra	IN			agra india
+38511	Turku	FI			aboa
+6487	Antalya	TR
+6487	Antalya	TR			ayt
+6487	Antalya	TR			attalia
+6487	Antalya	TR			adalia
+1017	Aachen	DE
+1017	Aachen	DE			aix la chapelle
+34804	Albuquerque	US
+34804	Albuquerque	US			albuquerque nm
+34804	Albuquerque	US			albiuquerque nm
+34804	Albuquerque	US			albiuquerque n m
+38545	Adana	TR
+38545	Adana	TR			adana city
+168225	Hebron				al khalil
+168225	Hebron				alkhalil
+39450	Anchorage	US
+39450	Anchorage	US			anchorage alaska
+39450	Anchorage	US			anchorage ak
+171639	Ashdod
+162442	Prayagraj	IN			allahabad
+162442	Prayagraj	IN			alahabad
+162442	Prayagraj	IN			alahabada
+126084	Acre
+126084	Acre				akko
+126084	Acre				akka
+3927	Astrakhan	RU
+3927	Astrakhan	RU			astracan
+38555	Santa Fe	US		New Mexico	apoga
+93338	Gaziantep	TR			antep
+93338	Gaziantep	TR			aintab
+93338	Gaziantep	TR			ain tab
+36260	Apia	WS
+157835	Zaporizhzhia	UA			aleksandrovsk
+24861	Albany	US		New York
+24861	Albany	US		New York	albany new york
+24861	Albany	US		New York	albany ny
+159610	Vlorë	AL			avlona
+25319	Aarhus	DK
+25319	Aarhus	DK			arhus
+25319	Aarhus	DK			aarhuus
+36405	Aberdeen	GB
+36405	Aberdeen	GB			aiberdeen
+36405	Aberdeen	GB			aiberdein
+36405	Aberdeen	GB			aberdeen scotland
+19566	Simferopol	UA			akmescit
+2749	Augsburg	DE
+2749	Augsburg	DE			auguste vindelicor
+2749	Augsburg	DE			augusta vindelicorum
+38380	Angers	FR
+3138	Trier	DE			augusta treverorum
+5687	Jericho				ariha
+48403	Amritsar	IN
+48403	Amritsar	IN			ambarsar
+48403	Amritsar	IN			amritsar india
+3612	Antofagasta	CL
+60956	Ashkelon
+60956	Ashkelon				ashqelon
+60956	Ashkelon				ascalon
+42716	Saint-Étienne	FR			armes ville
+131694	Aden	YE
+28271	Annapolis	US
+28271	Annapolis	US			annapolis maryland
+28271	Annapolis	US			annapolis md
+28271	Annapolis	US			anne arundels towne
+6397	Avignon	FR
+6397	Avignon	FR			avinhon
+6397	Avignon	FR			avignoun
+40104	Ajaccio	FR
+40104	Ajaccio	FR			aghjacciu
+40104	Ajaccio	FR			aiaccio
+80561	Antakya	TR
+159273	Arequipa	PE
+3415	Ancona	IT
+81398	Acapulco	MX
+81398	Acapulco	MX			acapulco de juarez
+11959	Alicante	ES
+11959	Alicante	ES			alacant
+48195	Basra	IQ			al basrah
+125293	Puebla	MX			angelopolis
+1310	Arnhem	NL
+8757	A Coruña	ES
+49247	Anaheim	US
+49247	Anaheim	US			anaheim california
+49247	Anaheim	US			anaheim ca
+45313	Herat	AF			alexandria
+45313	Herat	AF			alexandria ariana
+132754	Erbil	IQ			arbil
+132754	Erbil	IQ			arbela
+83387	Diyarbakır	TR			amid
+1851	Arkhangelsk	RU
+1851	Arkhangelsk	RU			archangel
+1851	Arkhangelsk	RU			archangell
+13378	Arezzo	IT
+170525	Agadir	MA
+25410	Aalborg	DK
+25410	Aalborg	DK			alborg
+3476	L'Aquila	IT			aquila degli abruzzi
+3476	L'Aquila	IT			aquila
+170366	Ahvaz	IR
+170366	Ahvaz	IR			al ahvaz
+68744	Xiamen	CN			amoy
+68744	Xiamen	CN			aimoey
+47465	Aix-en-Provence	FR
+47465	Aix-en-Provence	FR			ais de prouvenco
+29888	Aswan	EG
+29888	Aswan	EG			assouan
+13678	Agrigento	IT
+13678	Agrigento	IT			agrigentum
+170454	Agartala	IN
+875	Abakan	RU
+28206	Augusta	US		Maine
+28206	Augusta	US		Maine	augusta maine
+28206	Augusta	US		Maine	augusta me
+17943	Arlington	US		Texas
+17943	Arlington	US		Texas	arlington texas
+17943	Arlington	US		Texas	arlington tx
+2203	Arica	CL
+2203	Arica	CL			arica 1540 1929
+2203	Arica	CL			arica peru
+83178	Almere	NL
+83178	Almere	NL			almere flevoland
+83178	Almere	NL			almere netherlands
+126898	Antibes	FR
+134509	Port Said	EG			al madina al basila
+58976	Piraeus	GR			athens port
+199500	Gyumri	AM			alexandropol
+168193	Najaf	IQ			an najaf
+168193	Najaf	IQ			al najaf al ashraf
+168193	Najaf	IQ			an najaf al ashraf
+200713	Aurangabad	IN		Maharashtra
+50189	Annecy	FR
+6088	Alessandria	IT
+6088	Alessandria	IT			alexandria
+163132	Akron	US		Ohio
+163132	Akron	US		Ohio	akron ohio
+163132	Akron	US		Ohio	akron oh
+131429	Oaxaca City	MX			antequera
+200049	Ajmer	IN		Rajasthan
+200049	Ajmer	IN		Rajasthan	ajmer city
+200049	Ajmer	IN		Rajasthan	ajaymeru
+200049	Ajmer	IN		Rajasthan	ajmer sarif
+798	Assen	NL
+6122	Asti	IT
+170532	Amasya	TR
+170532	Amasya	TR			amasya city
+170532	Amasya	TR			amas e ia
+35784	Al Bayda	LY
+192379	Aizawl	IN
+192379	Aizawl	IN			aijal
+82765	Olsztyn	PL			allenstein
+171810	Alanya	TR
+171810	Alanya	TR			alaya
+131329	Arras	FR
+131329	Arras	FR			atrecht
+15688	Ávila	ES
+13486	Andria	IT
+234600	Al Ain	AE
+131350	Nishapur	IR			abarshahr
+131350	Nishapur	IR			aparshahr
+201832	Aligarh	IN
+201832	Aligarh	IN			aligarh uttar pradesh
+201832	Aligarh	IN			allygurh
+180103	Ardabil	IR
+477232	Aktobe	KZ
+477232	Aktobe	KZ			aktyubinsk
+477232	Aktobe	KZ			aktjubinsk
+477232	Aktobe	KZ			aqtobe
+477232	Aktobe	KZ			aktubinsk
+170578	Aracaju	BR
+29042	Akureyri	IS
+29042	Akureyri	IS			akureyrarkaupstadur
+29042	Akureyri	IS			akreyri
+49246	Aurora	US		Colorado
+49246	Aurora	US		Colorado	aurora usa
+49246	Aurora	US		Colorado	aurora colorado
+49246	Aurora	US		Colorado	aurora co
+146790	Aomori	JP
+45942	Annaba	DZ
+200805	Aguascalientes	MX
+485172	Ann Arbor	US
+485172	Ann Arbor	US			ann arbor michigan
+485172	Ann Arbor	US			ann arbor mi
+173591	Arad	RO
+173591	Arad	RO			arad romania
+283368	Raqqa	SY			ar raqqa
+283368	Raqqa	SY			ar raqa
+283368	Raqqa	SY			ar rakka
+283368	Raqqa	SY			ar raqqah
+487656	Andijan	UZ
+487656	Andijan	UZ			andijon
+181962	Augusta	US		Georgia
+181962	Augusta	US		Georgia	augusta georgia
+181962	Augusta	US		Georgia	augusta ga
+486913	Atyrau	KZ
+180522	Aqaba	JO
+180522	Aqaba	JO			al aqaba
+180522	Aqaba	JO			aqabah
+180522	Aqaba	JO			akaba
+180522	Aqaba	JO			al aqabah
+168197	Adıyaman	TR
+168197	Adıyaman	TR			adiyaman city
+4301	Arusha	TZ
+4301	Arusha	TZ			arusha tanzania
+166824	Afyonkarahisar	TR
+166824	Afyonkarahisar	TR			afyonkarahisar city
+166824	Afyonkarahisar	TR			afyon city
+212628	Arak	IR
+198989	Aktau	KZ		Mangystau Region
+198989	Aktau	KZ		Mangystau Region	aqtau
+175323	Adapazarı	TR
+175323	Adapazarı	TR			adapazari district
+51691	Amarillo	US
+51691	Amarillo	US			amarillo texas
+51691	Amarillo	US			amarillo tx
+63049	Abadan	IR
+170457	Aydın	TR
+17139	Akita	JP
+14274	Aarau	CH
+14274	Aarau	CH			aarau ag
+152462	Afula
+182025	Aksaray	TR
+182025	Aksaray	TR			aksaray city
+174341	İskenderun	TR			alexandretta
+29962	Asyut	EG
+152473	Arad
+74957	Anshan	CN
+331078	Amol	IR
+88	Alexandria	US		Virginia
+88	Alexandria	US		Virginia	alexandria virginia
+88	Alexandria	US		Virginia	alexandria va
+324293	Anyang	CN
+5832	Axum	ET
+5832	Axum	ET			aksum
+5832	Axum	ET			axum town
+450625	Alytus	LT
+450625	Alytus	LT			alitus
+203263	Athens	US		Georgia
+203263	Athens	US		Georgia	athens georgia
+203263	Athens	US		Georgia	athens ga
+142811	Allentown	US
+142811	Allentown	US			allentown pennsylvania
+142811	Allentown	US			allentown pa
+139564	Atlantic City	US
+139564	Atlantic City	US			atlantic city new jersey
+139564	Atlantic City	US			atlantic city nj
+3942	Aschaffenburg	DE
+7978	Anadyr	RU
+360374	Anqing	CN
+486792	Aranjuez	ES
+103483	Almetyevsk	RU
+15758	Anapa	RU
+15767	Armavir	RU
+202139	Asansol	IN
+128295	Abilene	US		Texas
+5724	Anuradhapura	LK
+103565	Angarsk	RU
+102762	Azov	RU
+199575	Ağrı	TR
+269899	Amravati	IN
+200740	Asahikawa	JP
+13121	Aalst	BE
+9898	Amstelveen	NL
+14859	Ansbach	DE
+186040	Ayodhya	IN
+7342	Oświęcim	PL			auschwitz
+7342	Oświęcim	PL			ausvica
+467421	Americana	BR
+213318	Amagasaki	JP
+270041	Al Hudaydah	YE
+22595	Aurora	US		Illinois
+193190	Famagusta	CY			ammochostos
+206484	Abeokuta	NG
+17872	Alice Springs	AU
+202162	Aba	NG
+311326	Al-Bireh
+530171	Ajman	AE
+103789	Arzamas	RU
+42117	Ansan	KR
+328518	Armenia	CO
+223517	Ahilyanagar	IN
+104232	Achinsk	RU
+169310	Ariel
+174665	Alba Iulia	RO
+15976	Altenburg	DE
+7042	Amberg	DE
+487679	Alcobendas	ES
+3912	Arnsberg	DE
+12886	Anderlecht	BE
+18970	Ambon	ID
+2722762	Alwar	IN
+170315	Abbottabad	PK
+68150	Altdorf	CH
+68150	Altdorf	CH			altdorf ur
+68150	Altdorf	CH			altdorf uri
+68150	Altdorf	CH			altdorf switzerland
+68150	Altdorf	CH			altorf
+193925	Armentières	FR
+190948	Abha	SA
+193445	Artvin	TR
+213014	Akola	IN
+474868	Alor Setar	MY
+223422	Anápolis	BR
+202188	Ardahan	TR
+675960	Arlon	BE
+212773	Antigua Guatemala	GT
+486149	Anshun	CN
+161144	Alchevsk	UA
+251231	Amstetten	AT
+205842	Aspen	US
+205842	Aspen	US			aspen colorado
+205842	Aspen	US			aspen co
+490744	Alameda	US
+590849	Arvada	US
+456624	Ambala	IN
+46001	Alushta
+285599	Albany	US		Georgia
+209905	Akhisar	TR
+39560	Artashat	AM
+170482	Avarua	CK
+103377	Alexandrov	RU
+42116	Andong	KR
+648501	Asheville	US
+515846	Ankang	CN
+583184	Antsirabe	MG
+213474	Aylesbury	GB
+495357	Antioch	US
+26406	Akashi	JP
+202991	Ajdabiya	LY
+546010	Ani	TR
+241298	Albenga	IT
+423831	Akure	NG
+366010	Amarah	IQ
+647543	Arrecife	ES
+389711	Atsugi	JP
+485887	Ananindeua	BR
+459711	Aparecida de Goiânia	BR
+760144	Ananthapuram	IN		Andhra Pradesh
+34615	Adria	IT
+14839	Aurich	DE
+271730	Abbotsford	CA
+210161	Ambato	EC
+351427	Adama	ET
+270806	Anjō	JP
+213246	Alphen aan den Rijn	NL
+470273	Ames	US
+242587	Abéché	TD
+126415	Aïn al-Arab	SY
+237699	Aizuwakamatsu	JP
+3303148	Abasan al-Kabira
+467617	Alamogordo	US
+504215	Ayacucho	PE
+490058	Andernach	DE
+103661	Apatity	RU
+2829277	Al-Shati refugee camp
+103993	Artyom	RU
+238452	Arish	EG
+310893	Al Wakrah	QA
+15771	Armavir	AM
+193452	Armagh	GB
+752681	Alhambra	US
+39510	Ashtarak	AM
+256669	Altötting	DE
+311204	Al-Fashir	SD
+654216	Ayr	GB
+94928	Appleton	US
+694939	Al Diwaniyah	IQ
+2568887	Arraba			Northern District
+190847	Alexandroupolis	GR
+103212	Alapayevsk	RU
+600680	Al Dahiriya
+243859	Abiko	JP
+212546	Akhaltsikhe	GE
+104059	Asbest	RU
+79728	Auburn	US		Alabama
+646834	Asaka	JP
+31493	Abovyan	AM
+163888	Ageo	JP
+54755	Ängelholm	SE
+251678	Aichach	DE
+490665	Arnstadt	DE
+233808	Aberdeen	US		Washington
+374477	Ashikaga	JP
+359955	Ado Ekiti	NG
+753642	Avellaneda	AR		Buenos Aires Province
+626543	Arauca	CO
+103703	Argun	RU
+103439	Aleksin	RU
+103273	Aldan	RU
+107398	Akranes	IS
+588587	Arrah	IN
+464763	Augustów	PL
+305640	Abashiri	JP
+534536	Arcadia	US		California
+7019	Albstadt	DE
+494281	Adilabad	IN
+57944	Annaberg-Buchholz	DE
+952186	Azor
+1768653	as-Samu
+212494	Akishima	JP
+335023	Abu Ghosh
+270500	Al-Muharraq	BH
+138280	Alaşehir	TR
+310381	Al Khums	LY
+626175	Arapiraca	BR
+191871	Asenovgrad	BG
+42120	Anyang	KR
+103255	Alatyr	RU
+1132	Ahlen	DE
+791673	Avdiivka	UA
+42119	Anseong	KR
+311199	Al Qadarif	SD
+236713	Aberdeen	US		South Dakota
+59623	Az-Zawayda
+15762	Abinsk	RU
+102737	Agidel	RU
+42114	Asan	KR
+103493	Amursk	RU
+1630	Altona	DE
+542966	Angren	UZ
+103850	Arsenyev	RU
+103620	Anzhero-Sudzhensk	RU
+102746	Ägerce	RU
+215238	Abancay	PE
+488513	Anklam	DE
+102521	Adygeysk	RU
+486991	Aschersleben	DE
+240480	Akiruno	JP
+104201	Akhtubinsk	RU
+16104	Ahrensburg	DE
+1814845	Al-Qarara
+49164	Amherst	US		Massachusetts
+79449	Avondale	US
+395793	Agoura Hills	US
+757398	Atlit
+33147	Allen	US
+1782406	Apodaca	MX
+37104	Alajuela	CR
+609028	Antratsyt	UA
+791766	Awka	NG
+2915935	Ar'ara
+189685	Abomey	BJ
+626247	Araraquara	BR
+556989	Ankeny	US
+103196	Alagir	RU
+103176	Aksay	RU		Rostov Oblast
+2181579	al-Eizariya
+102755	Aznaqay	RU
+208573	Arta	GR
+621372	Apple Valley	US		California
+19881964	Amaravati	IN
+661595	Auburn	US		Washington
+490724	Astoria	US		Oregon
+246590	Abu Dis
+192928	Abadeh	IR
+79474	Anniston	US
+213154	Aberystwyth	GB
+169974	Akşehir	TR
+255698	Abensberg	DE
+516817	Albany	US		Oregon
+95096	Ath	BE
+588817	Almora	IN
+1003649	Alpharetta	US
+491461	Anderson	US		Indiana
+371112	Andimeshk	IR
+738496	Assab	ER
+985351	Alexandria	US		Louisiana
+354110	Adelanto	US
+948231	Aliso Viejo	US
+1044225	Abengourou	CI
+373824	Achern	DE
+269644	Aisai	JP
+2572624	Abu Snan
+1141858	Ajloun	JO
+273442	Aarschot	BE
+39545	Alaverdi	AM
+14888	Ahaus	DE
+758559	Auburn Hills	US
+54743	Alingsås	SE
+1775244	Attleboro	US
+103676	Aprelevka	RU
+688716	Armiansk	RU
+626199	Arar	SA
+695221	Aburaj	IN
+753906	Atbarah	SD
+5276	Altena	DE
+225519	Auburn	US		New York
+444210	Altoona	US		Pennsylvania
+490689	Apolda	DE
+631752	Arcata	US
+712567	Artigas	UY
+310350	Al Hoceima	MA
+2463999	Arraba			Jenin Governorate
+443852	Alton	US		Illinois
+653364	Atami	JP
+646980	Aldershot	GB
+186935	Ahuachapán	SV
+626835	Araçatuba	BR
+2061100	'Anata
+450726	Alzey	DE
+311717	Al Khor	QA
+725261	Ashford	GB		United Kingdom
+46736	Ardon	RU
+154897	Aabenraa	DK
+794396	Azusa	US
+102603	Aleysk	RU
+478456	Amsterdam	US
+1798750	Anand	IN
+209929	Alexandria	RO
+456737	Ambattur	IN
+413747	Akaa	FI
+584515	Amroha	IN
+52519	Avigliano	IT
+249941	Águilas	ES
+104262	Asha	RU
+340572	Akhmim	EG
+227509	Az Zubayr	IQ
+302268	Afrin	SY
+6238	Amelia	IT
+206872	Ajka	HU
+31572	Al-Karak	JO
+725562	Ashland	US		Kentucky
+257130	Ansfelden	AT
+450100	Ashland	US		Oregon
+3608	Angol	CL		Araucanía Region
+844968	Änew	TM
+486543	Alfeld	DE
+11360899	Anantnag	IN
+249830	Águas Lindas de Goiás	BR
+103694	Aramil	RU
+758545	Auburn	US		Maine
+196236	Anju	KP
+321381	Abingdon-on-Thames	GB
+15764	Apsheronsk	RU
+424813	Akō-shi	JP
+2915541	Ar'arat an-Naqab
+103406	Alexandrovsk-Sakhalinsky	RU
+758542	Auburn	US		California
+842854	Ali Sabieh	DJ
+335021	Abu Ghraib	IQ
+780944	Austin	US		Minnesota
+2088480	Ambikapur	IN
+251181	Adrar	DZ
+586057	Araxá	BR
+725514	Ashiya	JP		Hyōgo Prefecture
+464598	American Fork	US
+485575	Anamur district	TR
+997132	Arlington Heights	US		Illinois
+434285	Altamira	BR
+103115	Ak-Dovurak	RU
+434355	Altamonte Springs	US
+39504	Ararat	AM
+755420	Athens	US		Ohio
+625279	Araguaína	BR
+103985	Arça	RU
+500111	Arua	UG
+1637405	Atibaia	BR
+338059	Acarigua	VE
+64156	Arbon	CH
+645855	Astara	IR
+704257	Albany	AU
+22050101	Alagoinhas	BR
+103427	Alexeyevka	RU		Belgorod Oblast
+573785	Al-Mughraqa
+449593	Alvorada	BR		Rio Grande do Sul
+1615298	Abaetetuba	BR
+424700	Akçakale	TR
+79439	Athens	US		Alabama
+396807	Agrinio	GR
+6992	Alsdorf	DE
+735645	Atar	MR
+534667	Azumino	JP
+488314	Alsfeld	DE
+450697	Alzenau	DE
+30940	Albert	FR
+1202476	Ampang Jaya	MY
+102682	Abdulino	RU
+671480	Albany	US		California
+310892	al-Bab	SY
+102469	Abaza	RU
+16143	Achim	DE
+4703304	al-Ubeidiya
+79829	Apache Junction	US
+266896	Astara	AZ
+1996562	al-Khader
+404887	Aiken	US
+540844	Aghdam	AZ
+1637522	Araguari	BR
+104143	Atkarsk	RU
+792819	Ayase	JP
+682981	Altındağ	TR
+4702226	Al-Arroub
+2701952	Anabta
+726287	Ashtabula	US
+258447	Äänekoski	FI
+981528	Alice	US
+621377	Apple Valley	US		Minnesota
+2473939	Abomey-Calavi	BJ
+372304	Adrian	US
+448047	Alupka
+619686	Apopka	US
+321292	Abilene	US		Kansas
+79936	Alabaster	US
+736131	Alblasserdam	NL
+311307	Ad-Damazin	SD
+654308	Arvika	SE
+115006	Artemisa	CU
+319395	Aberdeen	US		Maryland
+2088349	Aïn Beïda	DZ
+1010247	Alamosa	US
+1983875	Aghjabadi	AZ
+490906	Adoni	IN
+4804345	Ash-Shuyukh
+27176	Al Bahah	SA
+435295	Altdorf bei Nürnberg	DE
+653827	Atascadero	US
+1973073	Attock	PK
+483595	Anacortes	US
+386567	Ajax	CA
+1150893	Anderson	US		South Carolina
+625554	Aral	CN		Xinjiang
+451661	Ama	JP
+211463	Agios Nikolaos	GR
+10887	Attendorn	DE
+43195	Aigle	CH
+1155098	Artik	AM
+911727	Ahar	IR
+345921	Ada	US		Oklahoma
+526814	Artesia	US		California
+694370	Ayabe	JP
+725573	Ashland	US		Ohio
+1761549	Araruama	BR
+123067	Americus	US
+500888	Akhalkalaki	GE
+913476	Albert Lea	US
+985230	Alliance	US		Ohio
+31594	Ar Ramtha	JO
+2918963	Azzoun
+606169	Armidale	AU
+698941	Arkalyk	KZ
+424661	Akçaabat	TR
+637868	Asahi	JP		Chiba Prefecture
+408537	Airdrie	CA
+595806	Atwater	US
+325124	Aleksandrów Kujawski	PL
+162489	Angleton	US
+209270	Appenzell	CH
+126124	Atakpamé	TG
+570044	Ansonia	US
+664371	Aleksandrów Łódzki	PL
+463679	American Canyon	US
+218928	Antsiranana	MG
+165450	Aral	KZ
+580366	Araras	BR
+104111	Asino	RU
+639640	Ardmore	US		Oklahoma
+790541	Aventura	US
+1061665	Asaba	NG
+39618	Aparan	AM
+5981	Alavus	FI
+1055866	Arlington	US		Washington
+333466	Andenne	BE
+590550	Aurangabad	IN		Bihar
+717385	Arvin	US
+490066	Angermünde	DE
+995	Appingedam	NL
+61621	Asperg	DE
+6029	Acquasparta	IT
+57948	Aue	DE
+68210	Adliswil	CH
+446314	Altus	US
+331764	Albury	AU
+1646975	Ariquemes	BR
+695715	Avalon	US
+753949	Atchison	US
+937598	Ammon	US
+79663	Alexander City	US
+104030	Artyomovsky	RU		Sverdlovsk Oblast
+4702406	Al-Fukhari
+2090461	Arlington	US		Massachusetts
+742227	Assis	BR
+580084	Ardakan	IR		Yazd Province
+538210	Alexandria	US		Minnesota
+310110	Al-Zahra
+1012455	Alpena	US
+277674	Azaz	SY
+4702562	Al-Ittihad, Ramallah
+79675	Albertville	US		Alabama
+2905293	Awarta
+82684	Aichtal	DE
+488373	Altenkirchen	DE
+791279	Avon Lake	US
+400362	Ahlat	TR
+567530	Anoka	US
+201127	Asbury Park	US
+669660	Arboga	SE
+390466	Agano	JP
+577215	Agawam	US
+54176	Amesbury	US
+406318	Aioi	JP
+564234	Annaka	JP
+275178	Aytos	BG
+46843	Auerbach	DE
+1794219	Aracruz	BR
+492833	Andover	US		Minnesota
+445058	Altrincham	GB
+152828	Abu Kamal	SY
+433701	Altadena	US
+2777705	Alei Zahav
+246431	Attil
+485583	Anan	JP
+257780	Alsergrund	AT
+1638385	Apucarana	BR
+373107	Awaji	JP
+180611	Azpeitia	ES
+791271	Avon	US		Ohio
+1773313	Araucária	BR
+2905774	Al-'Abbasiyya
+755425	Athens	US		Texas
+157967	Altensteig	DE
+791685	Aweil	SS
+103747	Ardatov	RU		Mordovia
+452634	Amakusa	JP
+79468	Arkadelphia	US
+489765	Andalusia	US
+21917	Audun-le-Tiche	FR
+436724	Altenberg	DE		Saxony
+4540438	'Aqqaba
+1650078	Almirante Tamandaré	BR
+444186	Altoona	US		Iowa
+725046	Asheboro	US
+1650073	Arapongas	BR
+643359	Abhar	IR
+4670000	Acharnes	GR
+790415	Avenal	US
+64727	Allschwil	CH
+370619	Andover	US		Massachusetts
+504553	Arnstein	DE		Bavaria
+211218	Aasiaat	GL
+103604	Andreapol	RU
+1876560	Apex	US
+135975	Areguá	PY
+1983932	Agdash	AZ
+470592	Amherst	US		New York
+103826	Arkadak	RU
+6248	Arrone	IT
+791587	Awa	JP
+393898	Aginskoye	RU		Zabaykalsky Krai
+583910	Aš	CZ
+4738886	Al-Am'ari
+720402	Asago	JP
+4702933	Al-Mughayyir, Ramallah
+742161	Asipovichy	BY
+4702883	Al-Mazra'a ash-Sharqiya
+777153	Aurora	US		Ohio
+103390	Alexandrovsk	RU
+1976493	Aghstafa	AZ
+27242	Al-Ula	SA
+83609	Acton	GB		England
+271138	Åre	SE
+6291	Avigliano Umbro	IT
+79405	Arab	US
+661540	Alpine	US		Texas
+9163181	Az-Zawiya, Salfit
+536569	Abreu e Lima	BR
+2672649	Andisheh	IR
+509541	Andrews	US
+103652	Aniva	RU
+413804	Akabira	JP
+703206	Arroyo Grande	US
+135212649	Agualva-Cacém	PT
+1996358	Amvrosiivka
+720625	Asakura	JP
+638819	Arden-Arcade	US
+1650708	Angola	US
+675806	Arlit	NE
+380096	Adwa	ET
+411715	Aizkraukle	LV
+1054127	Andkhoy	AF
+60977	Anjar	LB
+261822	Abenberg	DE
+643166	Aligudarz	IR
+6041947	Al-Qubayba, Jerusalem
+474051	Amorbach	DE
+3597	Ancud	CL
+44557	Attard	MT
+626861	Arba Minch	ET
+719051	Artsyz	UA
+246995	Al-Sayyid
+449033	Alvin	US
+79683	Atmore	US
+355435	Adelsheim	DE
+344933	Acworth	US
+492805	Andover	GB
+83682	Avesta	SE
+626118	Arao	JP
+718108	Arys	KZ
+984857	Andrychów	PL
+1075822	Auburn	US		Indiana
+1622949	Accrington	GB
+717684	Arvaikheer	MN
+483539	Anaconda	US
+2915875	Al-Bassa
+407947	Aira	JP
+602688	Arnold	US		Missouri
+2353905	Al-Qa'im	IQ
+548210	Alipurduar	IN
+795403	Allen Park	US
+1763534	Açailândia	BR
+397826	Aguadilla	US
+5980	Alajärvi	FI
+174393	Alabel	PH
+499594	Ans	BE
+1657547	Anamosa	US
+2859313	'Ara
+505459	Aulendorf	DE
+523956	Auerbach in der Oberpfalz	DE
+2272266	Aloha	US
+451529	Am Timan	TD
+353089	Addison	US		Texas
+419392	Akitakata	JP
+446281	Alturas	US
+2293751	al-Walaja
+538623	Awara	JP
+63954	Arosa	CH
+22953	Annweiler am Trifels	DE
+2917375	Al-Dawayima
+1897488	Anaco	VE
+2895719	Al-Jiftlik
+730328	Asilah	MA
+322624	Abobo	CI
+657843	Arida	JP
+756267	Atlantic	US
+475572	Apostolove	UA
+6067	Alviano	IT
+588720	Ardeşen	TR
+453502	Amami	JP
+2384142	Ait Melloul	MA
+725311	Ashibetsu	JP
+724730	Ashaiman	GH
+383280	Afikim
+790160	Avanos	TR
+2380265	Al-Jura
+1006582	Ashland	US		California
+613795	Anyama	CI
+62158	Aach	DE
+982138	Atascocita	US
+68290	Affoltern am Albis	CH
+558494	Aßlar	DE
+55693	Apalit	PH
+505416	Anykščiai	LT
+2065312	Arkansas City	US
+4702309	Al-Burj
+165718	Adel	US		Iowa
+43162	Alaminos	PH		Ilocos Region
+4540421	'Ajjur
+291333	Alūksne	LV
+2869080	Atherton	US
+338581	Albia	US
+46853	Adorf/Vogtl.	DE
+2747921	Abu Qrenat
+4702744	Al-Lubban ash-Sharqiya
+417825	Aki	JP
+2080938	Agboville	CI
+685808	Asadabad	AF
+442339	Altlandsberg	DE
+415372	Akaiwa	JP
+134086	Al Jawf	LY
+964529	Alliance	US		Nebraska
+589279	Auburndale	US
+707902	Artesia	US		New Mexico
+947689	Acámbaro	MX
+55694	Arayat	PH
+653312	Arhavi	TR
+4703350	Al-Yamun
+345120	Acıpayam	TR
+646484	Algona	US
+52108	Acquarica del Capo	IT
+372110	Apatin	RS
+2914542	Al-Birwa
+1983868	Aghsu	AZ
+1996418	Abington	US
+2336677	Aplahoué	BJ
+2896973	Asira al-Qibliya
+1250201	Ahmedpur East	PK
+6052	Allerona	IT
+6265	Attigliano	IT
+921689	Albemarle	US
+7152	Amélie-les-Bains-Palalda	FR
+1344983	Aucamville	FR
+2889373	Avnei Hefetz
+514250	Atlantic Beach	US
+496268	Anor	FR
+491469	Anderson	US		California
+786758	Azogues	EC
+353080	Addison	US		Illinois
+389205	Alcántara	ES
+2918965	Ayn Ghazal
+122872	Älmhult	SE
+470299	Amesbury	GB
+740236	Assela	ET
+2821768	Aboud
+42194	Akhali Atoni	GE
+417523	Aketi	CD
+2232720	Amherst	US		Ohio
+755791	Ati	TD
+455458	Amasra	TR
+990353	Asakuchi	JP
+271082	Åmål	SE
+724884	Ashburn	US		Virginia
+1025468	Ajmer	IN		Rajasthan
+456842	Ambrolauri	GE
+610268	Akçakoca	TR
+79806	Abbeville	US		Alabama
+994809	Alexandria	US		Kentucky
+722836	Ašmiany	BY
+986384	Aleg	MR
+335716	Abu Kabir	EG
+1867822	Al-Rastan	SY
+82781	Alpirsbach	DE
+1203361	Aoba-ku	JP		Kanagawa Prefecture
+15732	Akune	JP
+4702932	Al-Mughayyir, Jenin
+318255	Ablain-Saint-Nazaire	FR
+69768	Amriswil	CH
+12192894	Al-Mazra'a al-Qibliya
+911286	Aladağ district	TR
+306328	Abbeville	US		Louisiana
+2745140	Alma	US		Michigan
+53773	Altentreptow	DE
+1186264	Al-Damun
+483647	Anadarko	US
+2000929	Arganzuela	ES
+725594	Ashland	US		Wisconsin
+643695	Argostoli	GR
+4749688	An-Nuway'imah
+121765	Astoria	US		New York
+733681	Aso	JP
+599716	Aliquippa	US
+94758	Apatzingán de la Constitución	MX
+312307	‘Aziziya	LY
+492811	Andover	US		Kansas
+1898100	Audubon	US		Iowa
+1763240	Alto Alegre	BR
+212686	Aigio	GR
+532102	Asosa	ET
+163346	Artern	DE
+103466	Alzamay	RU
+713088	Aubange	BE
+588625	Amalapuram	IN
+919547	Abarkuh	IR
+27177	Abqaiq	SA
+626729	Arawa	PG
+454949	Amarapura	MM
+490413	Annaburg	DE
+3292481	Athens	US		Tennessee
+2490473	Abu Qash
+4699844	Ajjah
+953086	Acrelândia	BR
+521322	Aboisso	CI
+204361	Agios Dimitrios	GR
+519815	Arden Hills	US
+1971402	Abasha	GE
+2920035	Ahi'ezer
+783176	Abyek	IR
+4670255	Abu Kishk
+793929	Azle	US
+1020649	Aybak	AF
+1989375	Abbeville	US		South Carolina
+266780	Arzberg	DE
+16123684	Al-Kharj	SA
+4702652	Al-Kabri
+341107	Akhty	RU
+183485	Adenau	DE
+1153953	Asahi-ku	JP
+266438	Aurora	CA
+937292	Acajutla	SV
+777123	Aurora	US		Nebraska
+985175	Alachua	US
+346006	Ada	RS
+630668	Arbroath	GB
+1164081	Al-Faw	IQ
+489932	Allstedt	DE
+385233	American Falls	US
+2845667	Almon
+54728	Åkersberga	SE
+1637702	Alberton	ZA
+631415	Arcadia	US		Florida
+470481	Amfissa	GR
+794149	Aztec	US
+490960	Arendsee	DE
+981989	Alamo	US		Texas
+408536	Airdrie	GB
+2839248	Alonei Abba
+4670714	Abwein
+79989	Adamsville	US
+1042308	Aoba-ku	JP		Miyagi Prefecture
+148909	Andrushivka	UA
+417336	Aken	DE
+378393	Asaka	UZ
+416835	Akbarpur	IN
+79440	Alma	US		Arkansas
+219746	Admiralteysky District	RU
+757773	Achkhoy-Martan	RU
+791269	Avon	US		Indiana
+357101	Adigrat	ET
+328446	Algonquin	US
+241598	Alamo	US		California
+4831966	az-Zubaidat
+1001990	Abbaretz	FR
+2627229	Azrikam
+1502110	Airway Heights	US
+888926	Asadabad	IR
+1635681	Altsasu – Alsasua	ES
+2431335	Aran va Bidgol	IR
+575774	Al-Safira	SY
+490645	Adityapur	IN
+612144	Atbasar	KZ
+381811	Aerzen	DE
+609235	Antrim	GB
+2777159	Arab al-Aramshe
+6172	Ähtäri	FI
+523939	Au in der Hallertau	DE
+204982	Anahuac	US
+16207439	Abu Talul
+793611	Azarshahr	IR
+393594	Agia Paraskevi	GR
+61939	Allensbach	DE
+1002826	Alnwick	GB
+39897	Alano di Piave	IT
+2351767	A'ali	BH
+952486	Aurora	US		Missouri
+442666	Altmannstein	DE
+48293	Alta Gracia	AR
+417000	Akdeniz	TR
+753733	Aspen Hill	US
+980396	Al Ahmadi	KW
+71090	Augustusburg	DE
+1920572	Alto Amazonas Province	PE
+998914	Alva	US
+851029	Aleșd	RO
+791286	Avon Park	US
+433861	Altai	MN
+622780	Aksu	KZ
+351740	Adams	US
+141973	Alma	CA
+1065452	Aberdeen	US		Mississippi
+1878991	Ar Rass	SA
+1754403	Assis Brasil	BR
+575361	Antigo	US
+304827	Abay	KZ		Karaganda Region
+311341	Al-Ahsa Oasis	SA
+485891	Ananiv	UA
+980543	Alton	US		Texas
+2426928	Azraq	JO
+315703	Argao	PH
+63440	Asaminami-ku	JP
+22067014	Almeirim	BR
+470188	Amersham	GB
+3347415	Abhaynagar Upazila	BD
+353662	Adel	US		Georgia
+183262	Altenbeken	DE
+40168	Agoo	PH
+258041	Aindling	DE
+340566	Akhmeta	GE
+315719	Asturias	PH
+757401	Atlixco	MX
+424435	Akyazı district	TR
+1018574	Aného	TG
+4702414	Al-Ghabisiyya
+191416	Aroroy	PH
+319369	Aberdare	GB
+1009331	Alloa	GB
+620328	Anna	US		Texas
+2159819	Aliabad-e Katul	IR
+69742	Arth	CH
+1646965	Amajari	BR
+522404	Albbruck	DE
+2889941	Ahuzat Barak
+354547	Adelebsen	DE
+62600	Alfonso	PH
+2613039	Ahisamakh
+2776320	Adi
+2668403	Alsip	US
+137919	Abingdon	US		Virginia
+794712	Aghdara	AZ
+374768	Al-Zabadani	SY
+559296	Anna	US		Illinois
+2396088	Ashburn	US		Georgia
+539953	Asbury	US
+2449546	Arugot
+567912	Ayelet HaShahar
+373902	Amöneburg	DE
+764830	Araklı district	TR
+79268	Attalla	US
+630838	Arbutus	US
+286843	al-Shihr	YE
+424674	Akçadağ district	TR
+261024	Astraviec	BY
+489009	Abeno-ku	JP
+583185	Aydıncık	TR		Mersin Province
+419544	Akjoujt	MR
+3346008	Aditmari Upazila	BD
+460736	Amedi	IQ
+443815	Altomünster	DE
+557607	Akyurt	TR
+867503	Amory	US
+765463	Augusta	US		Kansas
+2843398	Aminadav
+332198	Absecon	US
+397759	Agua Prieta	MX
+754592	Atfih	EG
+95011	Antoing	BE
+480421	Abony	HU
+313689	Agnita	RO
+1752951	Al Bayda'	YE
+2508961	Arlington	US		Tennessee
+618086	Apatou	FR
+423505	Aiea	US
+590361	Auroville	IN
+49354	Alicia	PH		Isabela
+2119751	Aşkale	TR
+2603725	Angels Camp	US
+659803	Ashton-under-Lyne	GB
+643176	Astaneh-ye Ashrafiyeh	IR
+54455	Abucay	PH
+578823	Albertirsa	HU
+2317068	Al-Nabek	SY
+1761456	Alta Floresta d'Oeste	BR
+2365272	Anwara Upazila	BD
+975904	Abnub	EG
+55543	Aliaga	PH
+528602	Andırın	TR
+315042	Alamada	PH
+3346376	Alamdanga Upazila	BD
+1375477	Annandale	US
+443039	Altmünster	AT
+80080	Ashdown	US
+619101	Apollo Beach	US
+435221	Altdorf	DE
+278783	Aub	DE
+15854	Ajdovščina	SI
+54551	Angat	PH
+1773455	Alvand	IR
+1793319	Atalaia do Norte	BR
+581647	Arlesheim	CH
+2327969	Alcoa	US
+2009839	Albertville	US		Minnesota
+357251	Adilcevaz	TR
+441016	Althofen	AT
+4702799	Al-Maniya
+609161	Abergavenny	GB
+2574863	Al-Qurnah	IQ
+2688463	Austell	US
+582608	Arnstorf	DE
+274508	Alimodian	PH
+195410	Al-Qusayr	SY
+4068438	Araihazar Upazila	BD
+791387	Avrig	RO
+344431	Acton	US		Massachusetts
+54118	Azul	AR
+202348	Ashington	GB
+529282	Anenii Noi
+2618523	Abu Al-Khaseeb	IQ
+274491	Ajuy	PH
+4702641	Al-Jiyya
+623678	Araban district	TR
+68367	Aesch	CH
+63750	Alaminos	PH
+4812266	At-Tabaqa
+41686	Aguilar	PH
+314393	Asuncion	PH
+3346701	Akhaura Upazila	BD
+562876	Anna Paulowna	NL
+115481	Alpine	US		Utah
+2056427	Anthony	US
+118524208	Al-Bireh, Hebron
+212877	Abuyog	PH
+2920046	Aseret
+411723	Aizpute	LV
+4748884	Amtali Upazila	BD
+569952	Anson	US
+62606	Amadeo	PH
+2069422	Avon	US		Colorado
+757905	Attapư̄	LA
+40239	Aringay	PH
+1859513	Akdağmadeni	TR
+212888	Alangalang	PH
+359324	Admont	AT
+1947471	Alaçam district	TR
+976217	Albany	US		Texas
+1270691	Adzopé	CI
+254501	Aidenbach	DE
+526757	Azamgarh	IN
+2064433	Almagro	AR
+622760	Aksay	KZ
+2320331	Arauquita	CO
+315687	Aloguinsan	PH
+6041928	Al-Funduq
+579672	Abingdon	US		Illinois
+1203814	Ami	JP
+2920033	Ahituv
+1367672	Ayabaca Province	PE
+2478924	Alma	US		Georgia
+103807	Atimonan	PH
+111338	Aborlan	PH
+2608027	Adamdighi Upazila	BD
+261216	Attnang-Puchheim	AT
+862554	Abdanan	IR
+491999	Andijk	NL
+3345672	Atrai Upazila	BD
+2889725	Azaria
+79396	Ashville	US
+132015	Aurora	PH		Zamboanga Peninsula
+1630535	Aldeanueva de la Vera	ES
+515596	Allendale	US
+2889938	Avihayil
+2733200	Allegan	US
+626295	Ararat	AU
+315098	Arakan	PH
+521651	Alexandria	US		Indiana
+660716	Arnoldstein	AT
+723329	Ascot	GB
+588826	Amarkantak	IN
+43515	Amulung	PH
+194854	Ayungon	PH
+626670	Araure	VE
+55032386	Abu Shukheidim
+1362736	Ashland	US		Massachusetts
+576814	Aledo	US
+2391391	Ayagoz	KZ
+41713	Anda	PH		Ilocos Region
+649694	Aix-en-Pévèle	FR
+2889564	Atzmon
+589163	Amreli	IN
+2776865	Alon HaGalil
+43503	Alcala	PH
+3470866	Antelope	US
+1041779	Asao-ku	JP
+30391	Alfonso Lista	PH
+59250	Agoncillo	PH
+4072051	Atgharia Upazila	BD
+4705552	Alafaya	US
+582917	Arambagh	IN
+1014285	Alexandreia	GR
+212896	Albuera	PH
+2139924	Altai	KZ
+611872	Aberdeen	US		Idaho
+1134346	Atsubetsu-ku	JP
+2327553	Albion	US		Michigan
+2718461	Ajab Shir	IR
+2114785	Alpine	US		California
+1203267	Aikawa	JP
+59251	Alitagtag	PH
+1858881	Auburn	US		Georgia
+2650067	Al-Tall	SY
+3509230	Ajaokuta	NG
+307103	Abcoude	NL
+583568	Ashokenagar Kalyangarh	IN
+1362648	Auburn	US		Massachusetts
+617392	Apalachicola	US
+67796	Ashland	US		Alabama
+2560090	Athol	US
+673953	Atoka	US		Oklahoma
+632476	Archdale	US
+1853103	Ashdot Ya'akov Ihud
+53069	Aglipay	PH
+1996519	Agia Varvara	GR
+2323115	Amherst	US		New Hampshire
+421618	Aksu	TR
+2009604	Aradhippou	CY
+2087513	Aspropyrgos	GR
+444199	Altoona	US		Wisconsin
+506190	Arberg	DE
+12222260	'Arura
+791245	Avocado Heights	US
+4813647	Athi River	KE
+2232157	Aitkin	US
+195623	Alubijid	PH
+43500	Abulug	PH
+489660	Andahuaylas	PE
+793377	Ayvacık	TR		Çanakkale Province
+434225	Altamira	MX
+2088514	Ano Liosia	GR
+488270	Alsleben	DE
+626054	Aransas Pass	US
+1266796	Ambo	ET
+581328	Arcola	US
+1131483	Aoi-ku	JP
+357695	Adjamé	CI
+1630122	Alcuéscar	ES
+154455	Akron	US		Colorado
+861271	Asahi Ward	JP
+705180	Arsuz	TR
+22659	Apach	FR
+1915560	Ada	US		Minnesota
+706749	Annan District	TW
+382985	Affton	US
+755581	Arnold	US		Maryland
+530464	Angamaly	IN
+1922420	Altınova	TR
+3347663	Assasuni Upazila	BD
+756137	Atlanta	US		Texas
+49357	Angadanan	PH
+3345171	Akkelpur Upazila	BD
+1029634	Ar Rutba	IQ
+51477	Aritao	PH
+982814	Alamo Heights	US
+291321	Albion	US		Illinois
+2435663	Alga
+315061	Aleosan	PH
+2310089	Allouez	US
+1822816	Al-Hajar al-Aswad	SY
+447265	Altınözü	TR
+5196734	Abasto	AR
+212222	Ampatuan	PH
+322437	Ablitas	ES
+315669	Alegria	PH		Central Visayas
+670299	Arizona City	US
+3502865	Abutig	EG
+16534658	Auezov district	KZ
+626920	Arbat District	RU
+43508	Allacapan	PH
+473674	Amnat Charoen	TH
+618693	Apizaco	MX
+671394	Alpbach	AT
+2572706	Aqqala	IR
+769864	Austintown	US
+448370	Alvarado	MX
+15830553	Ashuganj Upazila	BD
+614157	Akhtala	AM
+1355625	Atsuta-ku	JP
+481427	Amoudah	SY
+2604885	Alvesta	SE
+604576	Azna	IR
+748753	Akhmeta municipality	GE
+3346000	Agailjhara Upazila	BD
+548502	Anina	RO
+2631639	Ariha	SY
+131797	Alicia	PH		Zamboanga Peninsula
+2260547	Altamont	US
+437595	Altenstadt	DE
+1029650	Afak	IQ
+2214450	Ashwaubenon	US
+2308667	Acton	US		California
+755153	Adelphi	US
+638539	Ardanuç	TR
+1851196	Akhalkalaki Municipality	GE
+793493	Azalea Park	US
+1922399	Aybastı	TR
+757543	Atoka	US		Tennessee
+49358	Aurora	PH		Isabela
+2630350	Azadshahr	IR
+3544378	Agnibilékrou	CI
+2552984	Al Qubbah	LY
+194822	Amlan	PH
+174784	Allen	PH
+16251875	Artuklu	TR
+632687	Archer City	US
+2367414	Aeroport District	RU
+434743	Altavas	PH
+2296329	Antlers	US
+274543	Anilao	PH
+41999	Al-Barka	PH
+1766143	Ashbourne	IE
+334510	Abtenau	AT
+2984767	Arif Wala	PK
+2844093	Amozoc de Mota	MX
+2367598	Alexeyevsky District	RU
+527626	Aralık	TR
+2248665	Arsin	TR
+622269	Aptos	US
+383333	Aflao	GH
+404434	Anda	PH		Bohol
+127419	Åhus	SE
+679166	Asten	AT
+967701	Aleshtar	IR
+310622	Al Mahwit	YE
+321784	Abja-Paluoja	EE
+2426530	Acushnet	US
+588767	Aroor	IN
+725586	Ashland	US		Virginia
+155502	Aloran	PH
+395433	Agordat	ER
+42589	Akbar	PH
+79483	Augusta	US		Arkansas
+509670	Avenel	US
+2513568	Akhaltsikhe Municipality	GE
+1934356	Ada	US		Ohio
+1914591	Avoca	US
+393693	Agioi Anargyroi	GR
+1276081	Ataq	YE
+443840	Alton	GB
+951186	Ashmoun	EG
+63444	Asakita-ku	JP
+315655	Alcoy	PH
+791265	Avon	US		Connecticut
+668427	Arita	JP		Saga Prefecture
+972657	Aldine	US
+2366010	Akademichesky District	RU
+353307	Addlestone	GB
+271335	Åtvidaberg	SE
+492217	Andoany	MG
+403537	Aykhal	RU
+639119	Ardestan	IR
+162933	Amaliada	GR
+472509	Amityville	US
+631170	Ayaş	TR
+4660870	Araria	IN
+4262671	Adlersky City District	RU
+2682057	Athiémè	BJ
+404403	Alicia	PH		Bohol
+22067428	Aral Moreira	BR
+5247247	Alashankou	CN
+582993	Amudalavalasa	IN
+4120519	Al Hawiyah	SA
+720557	Asaita	ET
+15188471	Argyroupoli	GR
+49279759	Arlington	US		Virginia
+16533574	Almaly District	KZ
+420148	Akkuş	TR
+12528524	Almaty District	KZ
+310626	Al Ghaydah	YE
+12244542	Aïn Chock	MA
+315081	Antipas	PH
+139714	Amqui	CA
+25922	Amioun	LB
+1156043	Ayagawa	JP
+492119	Anini-y	PH
+752838	Aszód	HU
+4830081	Awka South	NG
+440718	Altheim	AT
+384382	Aislingen	DE
+758543	Auburn	US		Kentucky
+1958096	Akhuryan	AM
+406163	Almeria	PH
+969894	Aubrey	US
+79300	Ash Flat	US
+2087762	Amaravathi	IN
+4699228	Ait Amira	MA
+590143	Ambasamudram	IN
+649647	Ács	HU
+530241	Ang Thong	TH
+2366768	Altufyevsky District	RU
+356811	Adi Keyh	ER
+2384286	Acayucan	MX
+603163	Alquízar	CU
+721464	Asbury Lake	US
+22067430	Antônio João	BR
+125521582	Al Fureidis
+155706	Alegria	PH		Caraga
+3345651	Austagram Upazila	BD
+2046537	Ashby-de-la-Zouch	GB
+27359	Al Majma'ah	SA
+30365	Aguinaldo	PH
+1346806	Aishō-chō	JP
+2627738	Arsanjan	IR
+4056250	Avtozavodsky City District, District d'Avtozavodsky	RU
+3632	Arauco	CL
+315636	Alcantara	PH		Central Visayas
+640073	Ardrossan	GB
+1807596	Aldridge	GB
+563067	Anna Regina	GY
+477350	Ampthill	GB
+1203868	Agui	JP
+111360	Araceli	PH
+724923	Ashburton	NZ
+4072242	Atpara Upazila	BD
+14489529	Altınordu	TR
+2651599	Apaseo el Alto	MX
+331886	Absberg	DE
+622740	Akkol	KZ
+3461009	Alum Rock	US
+168884	Asotin	US
+490573	Assomada	CV
+583090	Ajaigarh	IN
+2210910	Airmont	US
+589709	Asifabad	IN
+580016	Albina	SR
+2380922	Ayteke Bi	KZ
+252058	Au-Haidhausen	DE
+1668473	Alondra Park	US
+585782	Akkarampalle	IN
+953625	Al Fashn	EG
+995308	Alecrim	BR
+616259	Ashland City	US
+132681711	Amos	CA
+493437	Arneburg	DE
+395201	Agogo	GH
+1170305	Ain Aouda	MA
+4152258	Andalyp	TM
+791636	Awash	ET
+456784	Ampelokipoi	GR
+4699915	Ajmiriganj Upazila	BD
+104010	Artyomovsk	RU
+16533408	Alatau district	KZ
+706587	Artemida	GR
+111351	Agutaya	PH
+617618	Apapa	NG
+2450285	Akdepe	TM		Daşoguz Region
+705884	Arta	DJ
+1206365	Aizumi	JP
+2549164	Amlash	IR
+16028029	Altıeylül district	TR
+1345889	Aridagawa	JP
+3602	Andacollo	CL
+251091	Athy	IE
+2429127	Addis	US
+1752800	Allegheny	US
+2246526	Aqcha	AF
+626165	Arapgir	TR
+63446	Aki-ku	JP
+943559	Amelia	US
+749623	Adrogué	AR
+242059	Andrijevica	ME
+792769	Ayancık	TR
+719227	Arıcak	TR
+3646152	Abo Qorqas	EG
+1822949	Avan District	AM
+725270	Ashford	GB		England
+589160	Anthem	US
+4818824	Atwari Upazila	BD
+3345140	Alfadanga Upazila	BD
+4703079	Al-Qaryatayn, Homs	SY
+2842496	Amdjarass	TD
+2248722	Ahmetli	TR
+275997	Ardud	RO
+2513666	Abasha Municipality	GE
+30104	Atok	PH
+51475	Ambaguio	PH
+1931078	Alta Sierra	US
+3018561	Apeldoorn	NL
+965037	Almyros	GR
+697577	Arnstein	DE		Saxony-Anhalt
+1205357	Aizumisato	JP
+2272537	Abertillery	GB
+1508649	Artondale	US
+2561767	Al-Sanamayn	SY
+3499673	Adjumani	UG
+1132213	Ardmore	US		Pennsylvania
+1802050	Alto Alegre dos Parecis	BR
+933223	Alton	US		New Hampshire
+2439710	Abu Hamad	SD
+682015	Armenia	SV
+4165179	Abu El Matamir	EG
+4056243	Avtozavodsky City District	RU
+2222550	Abington Township	US
+405433	Aksakovo	BG
+1914574	Aplington	US
+276009	Amara	RO
+707578	Anle District	TW
+766339	Arnolds Park	US
+598905	Asahi	JP		Mie Prefecture
+586263	Amapá	BR
+250531	Álamos	MX
+556617	Ankawa	IQ
+1012945	Alaplı	TR
+475066	Amphawa	TH
+971198	Altstadt-Lehel	DE
+383315	Afipsky	RU
+590115	Akhnoor	IN
+1204988	Aizubange	JP
+404459	Antequera	PH
+432888	Alsózsolca	HU
+613913	Al Aaroui	MA
+711733	Akiha-ku	JP
+3347518	Ali Kadam Upazila	BD
+2627750	Anah	IQ
+22060164	Alvorada	BR
+2045904	Aydarken	KG
+643743	Ashtian	IR
+1012025	Alcester	GB
+313880	Arteche	PH
+694780	Arnold	GB
+94683	Acıgöl	TR
+672700	Arkansas Territory	US
+3696167	Arifiye district	TR
+271299	Åstorp	SE
+42900680	Ålesund	NO
+20241266	Autlán de Navarro	MX
+174497	Alcantara	PH		Romblon
+754782	Accokeek	US
+492434	Andorf	AT
+703607	Anping District	TW
+649838	Aston	GB
+980346	Ainan	JP
+2869932	Attecoubé	CI
+12225739	Al-Qabl al-Asfl	YE
+30394	Asipulo	PH
+2634509	Ab Pakhsh	IR
+20217932	Arandas	MX
+303066	Aars	DK
+5603262	Al-Qantarah Gharb	EG
+421462	Akseki	TR
+420598	Akoupé	CI
+424414	Akyaka	TR
+56414	Anao	PH
+621578	Applewood	US
+2597088	Akaki	ET
+2991444	Abasolo	MX		Guanajuato
+27353792	Abay District	KZ
+490892	Adra	IN
+273775	Amai Manabilang	PH
+460396	Amderma	RU
+793407	Ayérou	NE
+2190607	Ashbourne	GB
+2446968	Arcelia	MX
+474384	Anpachi	JP
+1347560	Ajigasawa	JP
+747778	Atherstone	GB
+344513	Actopan	MX		Hidalgo
+1515783	Alderwood Manor	US
+607120	Aberdeen	US		North Carolina
+3366952	Alta	NO
+250663	Arbin	SY
+2350519	Al-Hay	IQ
+2670913	Araç	TR
+643944	Asaluyeh	IR
+404369	Alburquerque	PH
+2633407	Amirkola	IR
+2388660	Alsager	GB
+4726383	Alief	US
+2258426	Anse-à-Pitres	HT
+490878	Abohar	IN
+584008	Ambernath	IN
+589108	Ashoknagar	IN
+792596	Axminster	GB
+2859097	Apóstoles	AR
+2630658	Ashkhaneh	IR
+347084	Adaklı	TR
+447233	Altınyayla	TR		Sivas Province
+89380599	Abagana	NG
+141960	Acton Vale	CA
+4667801	Abim	UG
+791329	Avra Valley	US
+585675	Aistala	IN
+395265	Agona Swedru	GH
+698806	Arpaçay	TR
+4812980	Atebubu	GH
+2670757	Almus	TR
+2152159	Ahuimanu	US
+2617100	Ardakan	IR		Fars Province
+51474	Alfonso Castañeda	PH
+94791	Allegany	US
+2462661	Alfreton	GB
+766990	Andal	IN
+2382197	Adigeni Municipality	GE
+2617712	August	US
+331384	Abreus	CU
+587097	Angier	US
+753347	Atambua	ID
+2827329	Aguelmous	MA
+2279115	Atoyac de Álvarez	MX
+12557054	Alikhan Bukeikhanov District	KZ
+970933	Alden	US
+2864413	Arsi Negele	ET
+712334	Arti	RU
+385335	Amherstburg	CA
+19613159	Al-Farabi District	KZ
+2181540	Ayvacık	TR		Samsun Province
+794668	Añatuya	AR
+538476	Auki	SB
+341115	Akhtyrskiy	RU
+614441	Agios Ioannis Renti	GR
+2448272	Allende	MX		Coahuila
+1204470	Asahi	JP		Toyama Prefecture
+2779447	Atiquizaya	SV
+4822622	Aurora Township	US		Illinois
+2651821	Acatlán de Osorio	MX
+2990986	Apan	MX
+4064121	Amecameca de Juárez	MX
+2464159	Ambrolauri Municipality	GE
+758544	Auburn	AU
+1354084	Abira	JP
+2544597	Aourir	MA
+1553175	Achacachi	BO
+429995	Acaponeta	MX
+2720938	Añisok	GQ
+889142	Ardal	IR
+674331	Albertson	US
+2651855	Ajalpan	MX
+4747059	Amlapura	ID
+4788771	Areka	ET
+512217	Asni	MA
+124281	Antinoöpolis	EG
+4703973	Al Hamool	EG
+2557991	Ashton-in-Makerfield	GB
+59564401	Aue-Bad Schlema	DE
+753121	Atacames	EC
+2038689	Al Hazm	YE
+2824381	Adiaké	CI
+1184620	Ashikita	JP
+1375988	Aquia Harbour	US
+175596	Ayoun el Atrous	MR
+3696209	Al Husn	JO
+642011	Arenella	IT
+4325077	Aidar	UA
+968057	Ahram	IR
+965900	Arstanbap	KG
+582527	Arumuganeri	IN
+412703	Ajdir	MA		Al Hoceima Province
+147104	Abbey Wood	GB
+12229116	Ain Chkef	MA
+4115380	Asalem	IR
+11010032	Al Mokattam	EG
+533095	Aubing-Lochhausen-Langwied	DE
+986763	Al-Suqaylabiyah	SY
+2672829	Altınekin	TR
+1993744	Alat	UZ
+9035940	Addison Township	US		Illinois
+2349330	Alucra	TR
+564495	Annan	GB
+672025	Ashburnham	US
+173608	Anahawan	PH
+1975526	Attleborough	GB		Norfolk
+888291	Abadeh Tashk	IR
+2320730	Aradan	IR
+759052	Audubon	US		Pennsylvania
+2215	Alto del Carmen	CL
+8208384	Atlacomulco de Fabela	MX
+11063515	Anbu	CN
+816088	Almagro	PH
+1615400	Amerongen	NL
+1085711	Ashland	US		New Jersey
+945957	Ayer	US
+2544620	Ahfir	MA
+643730	Ashkezar	IR
+2651949	Axochiapan	MX
+2053494	Al-Sukhnah	SY
+2614216	Abrisham	IR
+725518	Ashiya	JP		Fukuoka Prefecture
+2633198	Abbasabad	IR
+2648207	Åkrehamn	NO
+2483481	Asunción Nochixtlán	MX
+2449457	Arookutty Grama Panchayat	IN
+4704358	Al Majjatia Oulad Taleb	MA
+1350822	Aya	JP
+541656	Angoche	MZ
+568137	Alotau	PG
+584494	Avadi	IN
+2084446	Arzew
+744176	Arvandkenar	IR
+446192	Altunhisar	TR
+957478	Ayutla de los Libres	MX
+2305733	Aspindza Municipality	GE
+1349353	Anamizu	JP
+252295	Allach-Untermenzing	DE
+2190340	Air Force Academy	US
+646699	Algyő	HU
+2262525	Asarcık district	TR
+12813	Alilem	PH
+419720	Akkeshi	JP
+336006	Ādaži	LV
+4726837	Alipur Chatha	PK
+345253	Al-Dumayr	SY
+1948336	Ağaçören	TR
+237625	Aylsham	GB
+1868842	Abercarn	GB
+4670451	Abu al-Duhur	SY
+1616240	Axel	NL
+1184763	Asagiri	JP
+153512	Alindao	CF
+4724346	Algonquin Township	US
+632454	Arkhara	RU
+3441110	Ali Shahr	IR
+3606967	Aheri	IN
+4746019	Amherst Center	US
+2667063	Ayntap	AM
+2706121	Arrecifes	AR
+4056242	Avtozavodskiy Rayon	RU
+1204671	Aga	JP
+2866936	Assahara	CI
+755504	Atherton	GB
+2549481	Akonibe	GQ
+689620	Armutlu	TR
+652393	Arguvan	TR
+1549798	Atlántida	UY
+861916	Ab Bar	IR
+2671060	Alpu	TR
+2447852	Akkurgan	UZ
+26338	Aley	LB
+500560	Aflou
+2447743	Arteaga	MX		Coahuila
+18109368	Adabor Thana	BD
+708441	Anding District	TW
+3131176	Əmircan, Baku	AZ
+754081	Ashton-Sandy Spring	US
+2097419	Alakurtti
+657852	Aridaia	GR
+1204574	Akiota	JP
+1979732	Antonivka	UA
+18586221	Akhalgori Municipality	GE
+2706897	Armadale	GB
+2638284	Azángaro	PE
+753057	Atabey	TR
+643969	Argayash	RU
+559317	Anna	RU
+2698815	Agios Stefanos	GR
+27125371	Aydoun	JO
+346327	Ada Township	US
+3171757	Aabybro	DK
+739996	Assebroek	BE
+2222295	Arinj	AM
+582840	Amanpur	IN
+27787563	Ameca	MX
+2571007	Ardeatino	IT
+889045	Aghajari	IR
+489679	Andalgalá	AR
+4055811	Aviastroitelny District	RU
+4754200	Anderson Township	US		Ohio
+708264	Alian District	TW
+583720	Amanganj	IN
+65665421	Addanki	IN
+4722174	Alfred	US
+4665373	Abdul Hakeem	PK
+793057	Aylesford	GB
+14470	Angol	CL		Los Ríos Region
+2917999	Arcadia	US		New York
+777460	Arlesey	GB
+1205700	Asakawa	JP
+3349760	Atkinson	US
+136340127	Abu Shouk IDP camp	SD
+389815	Ahırlı district	TR
+3458180	Ardsley	US
+657012	Ar Rahad	SD
+433758	Altagracia de Orituco	VE
+747146	Auburn	US		New Hampshire
+792917	Aydıntepe	TR
+2313013	Akören district	TR
+23955470	Al Manshāh	EG
+4702665	Al-Karmah	IQ
+3141700	Ahrara	MA
+397990	Aguas Calientes	PE
+960239	Allada	BJ
+719257	Azandarian	IR
+2159887	Anbarabad	IR
+2270015	Ash	GB
+12247256	Ayn Issa	SY
+2858722	Appio-Latino	IT
+21294265	Akanda	GA
+470509	Amga	RU
+4700487	Akbar Shah Thana	BD
+3845901	Asunción Ixtaltepec	MX
+1873736	Akhmat-Yurt	RU
+2293656	Adlington	GB
+2876277	Ain Cheggag	MA
+1771952	Absard	IR
+2651961	Atlatlahucan	MX
+1350711	Amagi	JP
+4801589	Artur Alvim District	BR
+2588227	Aberavon	GB
+3429927	Armoor	IN
+2157505	Ashfield	AU
+4699236	Ait Faska	MA
+3430115	Avanigadda	IN
+2874885	Aydıncık	TR		Yozgat Province
+434087	Altayskoye	RU
+742128	Achaguas	VE
+3196726	Albertslund	DK
+2455410	Avsallar	TR
+24012786	Alcalá de Henares	ES
+905459	Ardatov	RU		Nizhny Novgorod Oblast
+2745103	Armstrong	CA
+2034360	Altıntaş	TR
+31910385	Alcorcón	ES
+626840	Aračinovo	MK
+2837875	Allen	AR
+794714	Ağlasun	TR
+3127299	Am Harazé	TD
+2750546	Aberdeen Township	US
+16487291	Acatzingo de Hidalgo	MX
+288287	Al-Awamiyah	SA
+97291345	As-Sulayyil	SA
+2045264	Aqtanış	RU
+2840741	Alépé	CI
+1614461	Assendelft	NL
+10946960	Anliu Town	CN		Guangdong
+4060480	Álamo	MX
+2867185	Assinie-Mafia	CI
+4732809	Allison Park	US
+2473316	Alnashi	RU
+1150394	Alqosh	IQ
+1778101	Attica	US
+2778889	Anar	IR
+4064550	Amuntai	ID
+1636626	Agapovka	RU
+97291227	Al Mithnab	SA
+3344141	Ayaviri	PE
+2840765	Am Dam	TD
+3304459	Abersychan	GB
+441380	Altun Kupri	IQ
+3574317	Apaxco de Ocampo	MX
+2831925	Albion	US		New York
+253865	Alsónémedi	HU
+2349598	At-Bashi	KG
+1019868	Alacakaya	TR
+2470205	Adrasmon	TJ
+1871083	Azdavay	TR
+11028771	Atmakuru	IN		Andhra Pradesh
+1046921	Askarovo	RU
+2859442	Aragua de Barcelona	VE
+4790289	Aricanduva District	BR
+2843153	Ameur	MA
+2670788	Akkışla district	TR
+2863566	Arrah	CI
+621563	Appleton Thorn	GB
+1158785	Afourar	MA
+4829246	Avon Township	US
+305352	Aban	RU
+543997	Arnprior	CA
+253296	Alexandrov Gai	RU
+4699250	Ait M'Hamed	MA
+112795541	Almería city	ES
+4105094	al-Wasta	EG
+1347249	Asahi	JP		Yamagata Prefecture
+24008386	Albacete City	ES
+752397	Asuka	JP
+2821769	Abou-Deïa	TD
+4071940	Atakent	KZ
+8076581	Água Rasa District	BR
+1203680	Ando	JP
+2651604	Apaseo el Grande	MX
+2651815	Actopan	MX		Veracruz
+287401	Alexeyevskoye	RU
+2775275	Ajijic	MX
+978058	Austintown Township	US
+15178902	Al-Shaddadeh	SY
+755442	Athens Township	US		Ohio
+4179780	Alatau	KZ
+1051697	Arkhangelskoye	RU
+582452	Alness	GB
+2613921	Alavijeh	IR
+1110037	Agaro	ET
+322917	Abong-Mbang	CM
+1650406	Abbeyleix	IE
+589664	Anandpur Sahib	IN
+2058593	Alexandra	NZ
+2824136	Adda-Douéni	KM
+2779422	Apaneca	SV
+4059198	Akademitsheskoye Municipal Okrug	RU
+406146	Aintree	GB
+1186253	Ashoro	JP
+255042	Älvängen	SE
+2472273	Addis Zemen	ET
+97291701	Al Lith	SA
+4059962	Aqsubay	RU
+1452998	Argos Orestiko	GR
+984312	Alnif	MA
+793641	Azeitão	PT
+2450325	Ascensión	MX
+4764338	Anhanguera District	BR
+3418936	Akividu	IN
+2826105	Afféry	CI
+20241260	Atotonilco el Alto	MX
+4069454	Ərkivan	AZ
+4118953	Atarib	SY
+416867	Akbulak	RU
+1924611	Aurangabad	IN		West Bengal
+8200021	Anjra	MA
+3404663	Abercynon	GB
+671062	Arroyito	AR
+2825491	Adicora	VE
+2871867	Aurelio	IT
+388212	Amtala	IN
+2034206	Atyashevo, Atyashevsky District, Republic of Mordovia	RU
+741742	Akoris	EG
+2374956	Arbuzynka	UA
+2643856	Alexandrovskoe	RU
+790314	Ave Maria	US
+2861426	Aristóbulo del Valle	AR
+2368725	Ameur Seflia	MA
+10947166	Ansu Town	CN
+2875020	Ayr	AU
+4702040	Akyem Kotoku	GH
+4822440	Aurora	US		New York
+396559	Agria	GR
+2876461	Ait Boubidmane	MA
+3420724	Anaparthi	IN
+643718	Astaneh	IR
+1203279	Achi	JP
+4830864	Alabang	PH
+2494383	Akciabrski	BY
+2000279	Akusha	RU
+81183	Arnemuiden	NL
+1132336	Ancient Oaks	US
+2575099	Audenshaw	GB
+125506173	Ascot, Gweru Zimbabwe	ZW
+4829170	Avon	US		New York
+2826830	Aghbala	MA
+4668227	Aboite Township	US
+1240659	Alexandria	GB
+791816	Avtury	RU
+20210367	Arriaga	MX
+11173451	Autou Town	CN
+589725	Ankurhati	IN
+4071858	Asykata	KZ
+3425927	Allagadda	IN
+2859627	Arbaoua	MA
+637505	Arra	IN		West Bengal
+590017	Amodghata	IN
+4818468	Attili	IN
+3322627	Atalaya	PE
+1969845	Amurzet	RU
+584067	Aygudi	IN
+584907	Ahmedpur	IN
+4699270	Ait Sidi Daoud	MA
+556388	Akpınar	TR
+447230	Altınyayla	TR		Burdur Province
+4697338	Ain Dfali	MA
+24932002	Acchampeta	IN
+20134540	Allende	MX		Nuevo León
+20025223	Agua Dulce	MX		Veracruz
+4115196	Abi Beyglu	IR
+4754204	Anderson Township	US		Indiana
+10947268	Anpu	CN
+5664448	Adra	SY
+671696	Avvocata	IT
+2339006	Armthorpe	GB
+4358220	Aslan Duz	IR
+1134407	Arlington Heights	US		Pennsylvania
+20241200	Amatitán	MX
+1617416	Aiquile	BO
+2875068	Azaguié	CI
+146427	Alperton	GB
+2671039	Atkaracalar	TR
+97290977	Abu `Arish	SA
+2180312	Älta	SE
+2555402	Askern	GB
+4116151	Al-Zulfi	SA
+434440	Altar	MX
+4732001	Allendale Charter Township	US
+758623	Auchterarder	GB
+2824083	Adaou	CI
+12225364	Al Ḩawţah	YE
+384585	Arad	IR
+130022	Ayrancı	TR
+4736827	Alto de Pinheiros District	BR
+1764159	Abuzeydabad	IR
+765181	Australind	AU
+14266432	Aihua Town	CN
+2667132	Aragatsavan	AM
+353038	Addis Alem	ET
+3792494	Akyar	RU
+4058903	Ain Sifni	IQ
+2416632	Arzuiyeh	IR
+888761	Alvan	IR
+1813041	Anenecuilco	MX
+862363	Abdan	IR
+4741622	Atuntaqui	EC
+583685	Anup Nagar	IN
+4682694	Adichanalloor Grama Panchayat	IN
+2824323	Adet	ET
+4071310	Askino	RU
+958845	Adams Township	US		Indiana
+583778	Argari	IN
+974987	Arroyo Seco	AR
+632440	Archangelos, Rhodes	GR
+12225619	Aţ Ţarf al Yamānī	YE
+542550	Angostura	MX
+589767	Amkula	IN
+304182	Aba Town	CN
+734410	Azovo	RU
+6293252	Abu Hammad	EG
+4705043	Al `Uyun	SA
+2475251	Akora Khattak	PK
+4509464	Abay	KZ		Almaty Region
+2423358	Abgarm	IR
+4795612	Arouca	TT
+582251	Andul	IN
+2868325	Assuéfry	CI
+2016077	Asemanabad	IR
+6019934	Al Waqf	EG
+4063671	Alfredo V. Bonfil	MX
+14123233	Alaqagha	CN
+4702330	Al-Dana	SY
+9640593	Avenidas Novas	PT
+753344	Atamanovka, Zabaykalsky Krai	RU
+726309	Ashtabula Township	US
+649852	Aliveri	GR
+8205060	Arroyo de la Miel	ES
+25454416	Al Ouidane	MA
+4059354	Acajete	MX
+397422	Agronomía	AR
+492784	Andover	US		Florida
+10946688	Anping Town, Anping	CN
+709917	Alishan Township	TW
+12226851	‘Amrān	YE
+2860767	Ardwick	GB
+270811	Åby	SE
+382076	Afantou	GR
+2625048	Avaj	IR
+6021507	Abdin	EG
+3720429	Aegina	GR
+3335220	Al Nairyah	SA
+2066502	Alleroy	RU
+1968942	Anapskaya	RU
+21597769	Alimos	GR
+4804350	al-Shajara	JO
+721678	Ascención de Guarayos	BO
+719573	Anbar Olum	IR
+2849903	Aniassué	CI
+1233671	Atalanti	GR
+276737	Alvach	IR
+2600558	Aydemir	BG
+2844501	Amskroud	MA
+2876500	Ait Majden	MA
+4059168	Akademicheskiy District	RU
+2523420	Abatskoye	RU
+3678342	Archivan	AZ
+20251503	Altotonga	MX
+1492862	Algodones	MX
+4713869	Aldo Bonzi	AR
+3694670	Awaran Tehsil	PK
+2532160	Anavyssos	GR
+599649	Aşağı Güzdək	AZ
+3886931	Annapolis Neck	US
+16273400	Atameken	KZ		Mangystau Region
+2991526	Amacuzac	MX
+2402092	Åkarp	SE
+583727	Alipurduar Railway Junction	IN
+755507	Atherton	AU
+1748890	Askiz	RU
+2874862	Ayamé	CI
+3651686	Əliabad	AZ
+1168902	Altamirano	MX
+3422572	Achanta	IN
+1962422	Ayacucho	AR
+21619392	Ali Mendjeli	DZ
+4663230	Abadou	MA
+4061840	Alexeyevka	RU		Bashkortostan
+20241191	Ahualulco de Mercado	MX
+16826425	Ait Sedrate Sahl El Gharbia	MA
+4699274	Ait Yaazem	MA
+1019979	Alsike	SE
+932398	Avellaneda	AR		Santa Fe Province
+2753561	Aqtoghay
+560007	Arriaga	ES
+4065578	Andriivka, Balakliia Raion	UA
+2220778	Ashtead	GB
+12201321	Al Ibrāhīmīyah	EG
+2582129	Avdon	RU
+2633377	Anabad	IR
+2950062	Alexandrovskoye	RU
+8186545	Acanceh	MX
+4778477	Anzou	MA
+12225530	Ash Shiḩr	YE
+2821566	Aberaman	GB
+2398281	Assahrij	MA
+53963274	Agdao	PH
+12190692	Al-Gharbiyyah Commune	MA
+2627359	Apastovo	RU
+4699262	Ait Ouallal, Meknès Prefecture	MA
+102309114	Avilés	ES
+4801975	Aru	CD
+12188056	Az Zubaydiyah	IQ
+2832862	Aleta Wendo	ET
+491730	Anderstorp	SE
+12225776	Al Qaţn	YE
+2870137	Attobrou	CI
+2829105	Akoboissué	CI
+1771821	Aitape	PG
+4716204	Alerce	CL
+13198619	Antapani Kidul	ID
+10946869	Anxin Town	CN
+2610999	Ackworth	GB
+704844	Arzgir	RU
+6539351	Ait Sedrate Sahl Charkia	MA
+5661733	Al Bahraoyine	MA
+2782569	Ahdil	MA
+55603483	Al Madam	AE
+409040	Airport Township	US
+27125366	Al-Turra	JO
+3849668	Amealco	MX
+27787637	Ario de Rosales	MX
+20134945	Altepexi	MX
+4697344	Ain Jemaa	MA
+12225903	Al Ma‘āşilah	YE
+4061842	Alexeyevka, Kinel, Samara Oblast	RU
+4833263	Aïn Aïcha	MA
+1619424	Alburikent	RU
+4833417	Əyyublu	AZ
+1135193	Anixi	GR
+4072330	Atyuryevo	RU
+49852846	Arboledas de San Roque	MX
+2449516	Ajuchitlán del Progreso	MX
+1613213	Anstey	GB
+943375	Alessandrino	IT
+4699689	Ajdir	MA		Taza Province
+12225742	Al Qārah	YE
+745993	Aboudé	CI
+2420846	Asadiyeh	IR
+9143904	Al Qa`idah	YE
+1072214	Alkino-2	RU
+487563	Anatoli	GR
+1088405	Allamuchy	US
+4775039	Antioch Township	US
+20268891	Allende	MX		Veracruz
+1895441	Aston Township	US
+4699232	Ait Bou Oulli	MA
+4693645	Agoudi N'Lkhair	MA
+27538687	Azla	MA
+2291815	Alkhan-Kala	RU
+16833598	Arekmane	MA
+20199402	Anáhuac	MX		Nuevo León
+705686	Albany Creek	AU
+1895807	Åsa	SE
+3631655	Ashukino	RU
+141975518	Abu Suruj	SD
+19923	Aldenham	GB
+2384269	Ahrarne
+2850371	Anloo	NL
+11173454	Aotao Town, Maoping	CN
+4782866	Aquermoud	MA
+17049982	Aghouatim	MA
+2557032	Aldwick	GB
+16527142	Alzira	ES
+4677659	Acton	GB		United Kingdom
+16826407	Ait Sebaa Lajrouf	MA
+585721	Aiho	IN
+2636811	Agios Pavlos	GR
+2012113	Artyomovsky, Irkutsk Oblast	RU
+4703980	Al Haouafate	MA
+4736921	Alton Township	US
+755703	Askim	NO
+888803	Akbarabad	IR
+2393654	Armley	GB
+8076888	Ángel R. Cabada	MX
+4695681	Ahmar Laglalcha	MA
+4833457	Aşağı Tala	AZ
+2844790	Amélékia	CI
+2045425	Aqtübä	RU
+4359837	Anbaran	IR
+12225617	Aţ Ţarf ash Shāmī	YE
+14184702	A'gang Town	CN
+20129704	Acatic	MX
+438851	Arandis	NA
+4699273	Ait Tamlil	MA
+12229075	Ain Tizgha	MA
+1847701	Adolfo Gonzales Chaves	AR
+4026903	Ahmedli	AZ
+740455	Aston cum Aughton	GB
+11173472	Aojiang Town	CN
+2876499	Aït Ishaq	MA
+20220404	Acultzingo	MX
+10946502	Anchang Town	CN
+4073378	Achit	RU
+4673455	Achampet	IN
+14122429	Aykol Town	CN
+3951524	Alat	AZ
+2824499	Adjouan	CI
+4057514	Adzhamka	UA
+723342	Ascot Vale	AU
+10946621	Anzhai Town	CN
+2485028	Aylesham	GB
+4118344	Al-Dimas	SY
+467099	American Township	US
+12185628	Al-Jamāliyah	EG
+389439	Avlonas	GR
+6074911	Arendal	NO
+340576	Achocalla	BO
+3448684	Astrakhanka	KZ
+20224345	Aldama	MX
+168807	Armanaz	SY
+4699254	Ait Milk	MA
+593220	Aalten	NL
+13189168	Arenillas	EC
+4724312	Algoma Township	US
+4794512	Arncliffe	AU
+25247439	Amta	IN
+25450472	Al-Tal Subdistrict	IQ
+4735533	Alpine Township	US
+4359138	Aluni	IR
+335383	Abū Ṣīr el-Malaq	EG
+2823345	Acilia Sud	IT
+4067959	Apaxtla de Castrejón	MX
+16207821	Ait Oumdis	MA
+12225191	Al Aqrūḑ	YE
+4737923	Alvaston	GB
+443960	Altona Meadows	AU
+12225330	Al Ḩabīlayn	YE
+4704207	Al Khalfia	MA
+3606974	Ahmadabad	IR
+4784166	Aranyaprathet	TH
+4787326	Arçman	TM
+4680495	Adamsdown	GB
+2827103	Agou	CI
+7495774	Aginskoye	RU		Krasnoyarsk Krai
+676441	Armadale	AU		Western Australia
+2449718	Aveley	GB
+4699243	Ait Harz Allah	MA
+4674476	Acomb	GB
+443946	Altona	AU
+1490411	Alliston	CA
+2421286	Ardak	IR
+20210241	Amatenango del Valle	MX
+4063506	Almenevo, Kurgan Oblast	RU
+16825974	Aghbalou Aqorar	MA
+4777487	Antwerp Township	US
+4777349	Antrim Township	US
+62475	Arverne	US
+4781442	Appley Bridge	GB
+3411615	Agiripalle	IN
+4724293	Algoma	US
+8076732	Álvaro Obregón	MX
+1965764	Arkhipo-Osipovka	RU
+4733299	Allt-yr-yn	GB
+2397804	Armstrong	AR
+12226004	Al Yūsufayn	YE
+2390743	Appio-Claudio	IT
+4681301	Addison Township	US		Indiana
+1973008	Anastasievskaya	RU
+55695431	Ávila City	ES
+97291025	Ahad Rafidah	SA
+4695159	Ahl Oued Za	MA
+12225690	Al ‘Ulyā	YE
+4833444	Aşağı Quşçu	AZ
+4784452	Arattupuzha Grama Panchayat	IN
+2876451	Ait Ayach	MA
+14124530	Aqyar	CN
+4695168	Ahlaf	MA
+16740013	Ait Yadine	MA
+14124652	Awat Town	CN
+4674449	Acocks Green	GB
+139591642	Aboutengué refugee camp	TD
+4680417	Adams Township	US		Pennsylvania
+4055238	Abhaynagar	BD
+12225381	Al Khalfīyah	YE
+540643	Ain Leuh	MA
+3394321	Asvestochori	GR
+20135149	Alto Lucero	MX		Veracruz
+2131866	Alwoodley	GB
+2311351	Adé	TD
+118366779	Amou 3	TG
+12193148	Al-Musayfirah	SY
+96371616	Akatta	NG
+4770652	Anshan Town	CN
+972742	Abram-Perezville	US
+936737	Ahwar	YE
+97291157	Afif	SA
+5701678	Apple Valley	US		Ohio
+4699224	Ait Aadel	MA
+20250580	Acapetahua	MX
+8192621	Akil	MX
+4068504	Aran, Yevlakh	AZ
+4738378	Alway	GB
+20274497	Ampliación San Mateo	MX
+4258296	Atameken	KZ		Pavlodar Region
+49845394	Ayotlán	MX
+15178850	Al-Lataminah	SY
+2852405	Anoumaba	CI
+12225418	Ar Rāmīyah al ‘Ulyā	YE
+12225483	Az Zahrah Rab‘ al Wādī	YE
+2821654	Abiy Addi	ET
+23011118	Aghbal	MA
+613226	Aughton	GB
+106610453	Altyn asyr	TM
+4754052	Anderson Creek	US
+3428143	Alair	IN
+4699226	Ait Abbas	MA
+4699248	Ait Kamara	MA
+447844	Aluminé	AR
+2915846	Alexandria	AU
+10946521	Andun Town	CN
+940887	Alberti	AR
+1639867	Alvechurch	GB
+14125184	Akto	CN
+3605914	Adwick le Street	GB
+3616196	Andreyevka, Solnechnogorsky District, Moscow Oblast	RU
+23988727	Alcantarilla	ES
+113854779	Al Qaryah al ‘Aşrīyah	IQ
+122911545	Abudu	NG
+2867220	Assié-Koumassi	CI
+1894117	Amity Township	US
+4771056	Antarvedi	IN
+10946372	Anren Town, Dali	CN
+4056543	Aqadyr	KZ
+49280477	Avellino	IT
+10946448	Ankou, Huating	CN
+4699244	Ait Hkim Ait Yzid	MA
+3764895	Annavaram	IN
+24011254	Azuqueca de Henares	ES
+122712224	Ain Helwan	EG
+12225513	As Sawā'	YE
+2915428	Annandale	AU		New South Wales
+12225493	Al-Sahul	YE
+2852038	Annépé	CI
+106870493	Alcoy	ES
+16487070	Alborada Jaltenco	MX
+4066204	Anzorey	RU
+4827264	Aux Sable Township	US
+2683528	Arkul'	RU
+2859592	Arazan	MA
+6539397	Ait Saghrouchen	MA
+400430	Ahlem-Badenstedt-Davenstedt	DE
+20236943	Almoloya del Río	MX
+12225423	Ar Rab‘ ash Sharqī	YE		Al Hudaydah Governorate
+14280637	Ameng Town	CN
+306710	Abbotsford	AU		Victoria
+12192739	Al Marawi`ah	YE
+2821712	Abongoua	CI
+4812968	Atco	US
+4692883	Aglif	MA
+20384972	Aarab Sebbah Ziz	MA
+97291156	Al Badayea	SA
+3607473	Al Artaweeiyah	SA
+2828134	Ain Janna	JO
+24013291	Andújar	ES
+20237003	Atlautla de Victoria	MX
+3344017	Ascope	PE
+2857997	Aoufous	MA
+140367266	AlBauga	SD
+530178	Ang Sila	TH
+1958893	Angmering	GB
+790094	Avalon Beach	AU
+4697329	Ain Beida	MA
+3784301	Aguerd	MA
+10928931	Aozai Town	CN
+2101474	Al-Kafr	SY
+23988775	Aldaia	ES
+3317423	Ambo	PE
+4677871	Acuitzio del Canje	MX
+1879347	Årnes	NO
+1010965	Ali-Yurt	RU
+4071211	Asekeyevo	RU
+16836407	Aznaguen	MA
+591771	Albert Park	AU
+3422451	Amarapuram	IN
+5666673	Ahmadabad-e Mostowfi	IR
+4750735	Anadan	SY
+4072347	Ahuacatlán	MX
+4063183	Alkhan-Yurt	RU
+41552057	Arnama	NP
+1227820	Adel	GB
+18763683	Ahome	MX
+4059822	Aksay	RU		Dagestan
+12225039	Aryab	YE
+3424135	Allavaram	IN
+12225279	Al Jarābiḩ as Suflá	YE
+3313591	Alamüdün	KG
+12225944	Al Manāşirah	YE
+4769507	Anningqu	CN
+5710542	Atencingo	MX
+3764907	Allur	IN		Andhra Pradesh
+11635489	Akatsuka	JP
+4778455	Anzhou Town	CN
+3015895	Andover Township	US
+65040814	Al Reeth	SA
+2859596	Araya	VE
+15177743	Abala	ET
+2823344	Acilia Nord	IT
+24944056	Ankireddipalem	IN
+4057307	Adamovka, Adamovsky District, Orenburg Oblast	RU
+5902961	Ana Khatun	IR
+4807050	Asjen	MA
+12817724	Aleksandrovka	KG
+12226002	Al-Yamanyah al-Allya	YE
+964478	Artarmon	AU
+2839142	Almondbury	GB
+10946450	Angezhuang Town	CN
+2845326	Ananguié	CI		Lagunes District
+4784097	Aranghata	IN
+10946424	Anhua	CN
+59775092	An der Schmücke	DE
+622736	Akmol
+23988636	Alaquàs	ES
+49846179	Acatlán de Juárez	MX
+4705084	Ala Grama Panchayat	IN
+20138816	Arteaga	MX		Michoacán
+18384650	Ahl Angad	MA
+443965	Altona North	AU
+4071446	Assinovskaya	RU
+12190621	Al Aylafun	SD
+4817051	Atmakuru	IN		Andhra Pradesh
+10947231	Anyuan Town	CN		Gansu
+12887001	Abernant	US
+4833466	Aşağı Öysüzlü	AZ
+4699231	Ait Blal	MA
+20135549	Amatlán de los Reyes	MX
+4833287	Aïn Médiouna	MA
+4054757	Abinsky urban settlement	RU
+25454431	Agafay	MA
+10419861	Askøy	NO
+9036078	Arnold Township	US
+31174557	Al Qunfudhah	SA
+292455	At Tawilah	YE
+305241	Al-Qadmus	SY
+4732138	Allerton	GB		Liverpool
+979176	Abu Homeyzeh	IR
+1267144	Admiralteysky Municipal Okrug	RU
+626040	Aranos	NA
+221331	Apahida	RO
+49857216	Atemajac de Brizuela	MX
+16826433	Ait Zineb	MA
+18795368	Adolfo Ruiz Cortines	MX
+24008859	Almendralejo	ES
+25454438	Ait Imour	MA
+4706017	Alamuru	IN
+4702887	Al-Mazraa	SY
+16826396	Ait Ouassif	MA
+4664092	Abbeydale	GB
+4069827	Aromashevo	RU
+16314893	Addanki (North)	IN
+4704166	Al Ju`ranah	SA
+4699242	Ait Hadi	MA
+5060127	Agigea	RO
+12225314	Al Jundīyah al ‘Ulyā	YE
+12225427	Al-Raba al-Gharbi	YE
+16827971	Amerzgane	MA
+4703935	Al Hada	SA
+4164621	Al-Awjam	SA
+4737550	Alur	IN
+20218000	Ayutla	MX
+4699252	Ait Igas	MA
+2130880	Allerton Bywater	GB
+20136240	Anáhuac	MX		Veracruz
+24013980	Aranda de Duero	ES
+13650438	Aĺšany	BY
+12225679	Al ‘Aţāwīyah	YE
+4702405	Al-Fu'ah	SY
+16826304	Ain Zohra	MA
+2034325	Agalatovo	RU
+2758103	Agua Caliente	SV
+8202187	Anáhuac	MX		Chihuahua
+12184911	At Turbah	YE
+4832483	Azgour	MA
+4678136	Ad Dis	YE
+1973432	Arkhangelskaya	RU
+1061901	Akberdino	RU
+4716145	Alangad Grama Panchayat	IN
+4699240	Ait Hammou	MA
+12225625	Az̧ Z̧āhir	YE		'Amran Governorate
+12225487	Az Zaydīyah	YE
+456781	Ampelonas	GR
+12225307	Al Jamādī	YE
+691799	Ayaou-Sran	CI
+4065327	Andi village	RU
+792713	Ayabaca	PE
+737528	Allestree	GB
+6064762	Ås	NO
+10946456	Anwu Town	CN
+4745989	Amghras	MA
+127607800	Almanza Uno	PH
+13648627	Aqsai	KZ
+2224011	Andarak	KG
+4506219	Azat	KZ
+4810899	Astley	GB
+3624950	Asgharabad	IR
+97291219	Al-Muzahmiya	SA
+27775065	Acacoyagua	MX
+136351775	Al Salaam IDP Camp	SD
+4699272	Ait Taleb	MA
+2845324	Ananguié	CI		Lagunes District
+2845309	Ananda, Daoukro	CI
+12229163	Ain Maatouf	MA
+24011830	Alcázar de San Juan	ES
+14140685	Agharsin Town	CN
+6539663	Ait Hani	MA
+4808848	Assif El Mal	MA
+15972991	Aveluma	CD
+8186765	Acayuca	MX
+4699234	Ait Bourzouine	MA
+4751218	Ananyevo	KG
+4506366	Avat	KZ
+2889728	Abou Redis	EG
+4509807	Aqshi	KZ
+3414954	Amaduwa	NP
+30624907	Asannagar	IN
+2564732	Aberbargoed	GB
+2867172	Assikoi	CI
+4697336	Ain Dorbane Lahlaf	MA
+2841271	Auburn Township	US		Ohio
+4734814	Alpena Township	US
+27534928	Ain Kansra	MA
+4697349	Ain Lehjer	MA
+14146249	Aga	CN
+125777784	Arecibo	US
+12241538	Al-Nayrab Camp	SY
+12229157	Ain Legdah	MA
+20274541	Arbolada los Sauces	MX
+12991157	Amangal	IN
+2859447	Aragua de Maturín	VE
+99430674	Ayilo I Refugee Settlement	UG
+99430848	Ayilo II Refugee Settlement	UG
+19456676	Ahiran	IN
+20395058	Ain Sbit	MA
+12225569	Ash Shu‘ūbah	YE
+20224315	Amaxac de Guerrero	MX
+20261276	Atempan	MX
+3311329	Atoyac	MX
+12179345	Arbaa Sahel	MA
+12225337	Al-Harth	YE
+4702718	Al-Kilabiyah	SA
+4817530	Atreyapuram	IN
+14122934	Aral	CN		Xinjiang
+2829155	Ak-Suu	KG
+4145477	Aprelevka urban settlement	RU
+4748910	Amyderýa	TM
+3433235	Ålgård/Figgjo	NO
+2826831	Aghbalou	MA
+2885816	Antón Lizardo	MX
+4831587	Ayothaya	TH
+21484418	Apra	IN
+12531259	Achisai	KZ
+4786593	Archidona	EC
+4699271	Ait Taguella	MA
+720417	Akshukyr	KZ
+10946379	Anfu Town	CN
+20264004	Atzacan	MX
+3851087	Abasolo	MX		Tamaulipas
+16488396	Alto Lucero	MX		Veracruz
+4754467	Andimadam	IN
+19835837	Ashinskoye urban settlement	RU
+12206894	Al-Hadher	SY
+14141043	Araltope	CN
+97291287	Al Khurmah, Makkah	SA
+7110285	Ain Karma-Oued Rommane	MA
+127607810	Almanza Dos	PH
+20235801	Aguililla	MX
+4704123	Al Jaradiyah	SA
+4072497	Aushiger	RU
+4060986	Aleksandriyskaya	RU
+2838673	Allosso 2	CI
+2368837	Azghar	MA
+4708354	Alar	AZ
+3894542	Atotonilco El Grande	MX
+3609787	Alessandrina	IT
+4723711	Alfredo Baquerizo Moreno	EC
+24003614	Amposta	ES
+4699268	Ait Said	MA
+12471984	Ancol	ID
+4669333	Abram	GB
+4816850	Atlas Township	US
+1891985	Adel Township	US
+4680871	Adassil	MA
+3418932	Addateegala	IN
+3418832	Ainavilli	IN
+4705994	Alamor	EC
+4695161	Ahl Ramel	MA
+982279	Alton North	US
+2990936	Ajacuba	MX
+4670608	Abulbəyli	AZ
+4713821	Aldinga	AU
+4704185	Al Kawd	YE
+964216	Alstonville	AU
+12225750	Al Qubayţah	YE
+97291213	Al Wajh	SA
+24573306	Aranyik	TH
+3613786	Amblecote	GB
+4701297	Akiéni	GA
+4764578	Anigandlapadu	IN
+4754541	Andoorkonam	IN
+4810308	Assoul	MA
+3428925	Amadagur	IN
+12225178	Al A‘rūk	YE
+10946531	Antoutun Town	CN
+12191025	al-Fant	EG
+31910560	Algemesí	ES
+12225164	Al-Asha'wb	YE
+724906	Ashburton	AU
+14127118	Awat	CN		Xinjiang
+10946647	Anyu Town	CN
+4065083	Angahuan	MX
+24011413	Armilla	ES
+22935639	al-Bad'	SA
+12184505	Al-Bataliyah	SA
+4065320	Andzhiyevskiy	RU
+4699263	Ait Oum El Bekht	MA
+4804481	Ash Township	US
+12225605	Aḑ Ḑāmir	YE
+1501615	Albany	NZ
+2876496	Ait Izdeg	MA
+1894017	Allegheny Township	US		Pennsylvania
+12225426	Ar Rab‘ ash Sharqī	YE		'Amran Governorate
+4808160	Aspley	GB
+4561750	Al-Qutailibiyah	SY
+4068838	Argudan	RU
+20388185	Aghbalou N'Kerdous	MA
+397689	Agua Blanca	VE
+4746057	Amherst Township	US
+12225342	Al Ḩashābirah	YE
+1894132	Antis Township	US
+30591665	Alipur	IN		West Bengal
+4647234	A.Konduru	IN
+12225309	Al Jum‘ah	YE
+12226861	‘Ayāl Ḩātim	YE
+12225642	Al-Aqabah	YE
+4690968	Agadir Melloul	MA
+20261261	Acatlán de Pérez Figueroa	MX
+15634262	Arbore	RO
+20399826	Atouabet	MA
+28402381	Antarvedipalem	IN
+24008381	Almansa	ES
+14127727	Alamet Town	CN
+12225621	Aţ Ţalḩ	YE
+2846161	Ando-Kékrénou	CI
+15696809	Antúnez	MX
+12185085	Al-Tamanah	SY
+12225976	Al-Hashamah	YE
+4733769	Almena Township	US
+2821628	Abigui	CI
+3620897	Appio	IT
+13365417	Akutikha	RU
+4732139	Allerton	GB		Bradford
+964412	Allambie Heights	AU
+123681063	Ain Johra Sidi Boukhlal	MA
+4751488	Ananthasagaram	IN
+4784333	Arash	TZ
+4769012	Annerley	AU
+97291289	Al-Namas	SA
+4720662	Alexandra Hills	AU
+4070915	Arkhonskaya	RU
+430876	Al-Mazyunah	OM
+4699239	Ait Haddou Youssef	MA
+20383330	Ait Ouallal, Zagora Province	MA
+4712537	Albion Park	AU
+4820049	Audley	GB
+3416106	Amahibelaha	NP
+12225937	Al Malāḩiţah	YE
+20137338	Ario de Rayón	MX
+4748609	Amrabad	IN
+4708362	Alard	IR
+4789432	Argentine Township	US
+4820909	Augusta Charter Township	US
+24008424	Aspe	ES
+4505606	Atameken	KZ		Zhetisu Region
+535078	Acambay de Ruíz Castañeda	MX
+14131818	Awat	CN		Xinjiang
+20139430	Atotonilquillo	MX
+7499767	Aktau	KZ		Karaganda Region
+2861275	Arikokaha	CI
+3624991	Ashgrove	AU
+4813173	Athabasca County	CA
+12225245	At Turaybah	YE
+16740002	Ait Ikkou	MA
+12225490	Al-Sarah	YE
+20134666	Alpuyeca	MX
+24011952	Arcos de la Frontera	ES
+97291599	Al Jumum	SA
+14180096	Awang Town	CN
+20233424	Alianza Real	MX
+4808363	Assal al-Ward	SY
+12698285	Arau	MY
+2880505	Al-Jaroudiya	SA
+12225194	Al Amjūd	YE
+140469888	Al Mina Al Bari IDP camp	SD
+4808362	Assaki	MA
+20262002	Axtla de Terrazas	MX
+4812902	Atavanad	IN
+2871913	Aurinkolahti	FI
+4767808	Annalagraharam	IN
+4072053	Atequiza	MX
+2080085	Amlamé	TG
+16826207	Aguelmam Azegza	MA
+16740015	Ait Ouribel	MA
+13564655	Alladurg	IN
+2651034	Alphington	AU
+14159311	Agong Town	CN
+4763395	Anglesey	GB
+24016818	Amorebieta	ES
+12194780	Al Oued	MA
+13879378	A'gan	CN
+20395392	Ain Timguenai	MA
+3540888	Al-Janudiyah	SY
+4769155	Annfield Plain	GB
+4697475	Ainsdale	GB
+24011915	Almassora	ES
+3629834	Aurelio Sud	IT
+3415064	Aswaraopeta	IN
+4068270	Aptekarsky Ostrov Municipal Okrug	RU
+4782455	Aqabad	IR
+10946692	Anping	CN
+4071074	Arya	RU
+20129996	Acolman de Nezahualcóyotl	MX
+12225886	Al Mashāwilah	YE
+20388252	Afra	MA
+4684929	Adrian Charter Township	US
+20266259	Arboledas San Ramón	MX
+4817045	Atmakur	IN		Telangana
+16273036	Amankaragay
+10947304	Anling Town	CN
+12226857	‘Ans as Salāmah	YE
+4807124	Askaouen	MA
+10947305	Anling Town, Jingxian	CN
+14139053	Ara'östeng	CN
+20274548	Arenal	MX
+3607528	Al-Musannah	OM
+12226001	Al-Yamanyah al-Sufla	YE
+24012555	Alhama de Murcia	ES
+10947261	Anli Town	CN
+65064109	Amalhara	IN
+12226844	‘Alw Jahrān	YE
+24013515	Almonte	ES
+528399	Avia Terai	AR
+4066899	Ansalta	RU
+2857902	Anezi	MA
+2841129	Amanvi	CI
+12225042	Aslam al Wasaţ	YE
+3311907	Ahualulco	MX
+12225181	Al A‘mūr	YE
+205720	Aspendale	AU
+4808359	Assaisse	MA
+4061011	Aleksandriya	RU
+14125397	Akqi	CN
+20228925	Atoyatempan	MX
+7303115	Abgig	EG
+12225420	Al-Rabadi	YE
+12224806	Azzaba	MA
+12225392	Al-Damgh	YE
+4688791	Afalla Issen	MA
+4060309	Aqchi	CN
+4695164	Ahl Tifnoute	MA
+2849700	Angoda	CI
+1893480	Athens Township	US		Pennsylvania
+726631	Ashwood	AU
+943960	Ashchurch	GB
+4664035	Abbey Hulton	GB
+12226014	Anham al Gharb	YE
+3436115	Åmot/Geithus	NO
+15688619	Ananthagiri	IN
+12225854	Al Marātibah	YE
+12225935	Al-Maktab	YE
+23898713	Arça urban settlement	RU
+24011412	Atarfe	ES
+4731358	Allegheny Township	US		Pennsylvania
+24017223	Alfafar	ES
+60380266	Aguri Band Punisol	IN
+65434043	Astanababa	TM
+4702412	Al-Qarah	SA
+20130034	Actipan de Morelos	MX
+4733921	Almont Township	US
+4667857	Abington	GB
+12225172	Al A‘būs	YE
+13479516	Abraka	NG
+24002998	Arroyo de la Encomienda	ES
+1998700	Atitalaquía	MX
+13563036	Aizi Town	CN
+4813352	Athelstone	AU
+4699257	Ait Naamane	MA
+10946717	Andi Town	CN
+42899889	Alluru Kotha Patnam	IN
+12225946	Al Manāfirah	YE
+15688914	Amarchinta	IN
+4823377	Austral	AU
+11077742	Anban Town	CN
+31910595	Alhaurín el Grande	ES
+5842672	Asavleh	IR
+12228971	Ain Bida	MA
+959825	Adams Township	US		Pennsylvania
+43609	Akhand	IR
+4071910	Atazhukino	RU
+12225532	Ash Sharājah	YE
+428943	Al Hisn	YE
+9036017	America Township	US
+3423907	Aurabarni	NP
+19922	Adeyfield	GB
+12225969	Al-Hads	YE
+4793213	Atakişili	AZ
+3421789	Anakar	NP
+4808165	Aspley	AU
+16826382	Ait El Farsi	MA
+12225041	Aslam ash Shām	YE
+12225777	Al Quţay‘	YE
+23988912	Altea	ES
+12225310	Al Jumaymah	YE
+12225419	Ar Rāyah al Wusţá	YE
+4787878	Ardeer	GB
+4703498	Al Ashmur	YE
+24017229	Alboraia	ES
+3764180	Anandapuram	IN
+13648749	Askar Tokpanov	KZ
+2870129	Attiégouakro	CI
+736110	Aspendale Gardens	AU
+4761950	Angara	IN
+12189574	Al-Hudhi	YE
+12225482	Az Zahārī	YE
+4063184	Alkhazurovo	RU
+12225728	Al Fijj	YE
+4070649	Arkhangelskoe	RU
+10946375	Anren Town, Longquan	CN
+12187648	Ar Rahidah	YE
+576008	Aranbizkarra	ES
+4698960	Airport West	AU
+4664298	Abbotsford	AU		New South Wales
+14558614	Aqzhar	KZ		East Kazakhstan Region
+12225736	Al Falāfilah	YE
+12180047	Al-Afyush	YE
+12225884	Al Mashāliḩah	YE
+12225319	Al Jawl	YE
+20261220	Ayapa	MX
+1456280	Atotonilco de Tula	MX
+12990125	Adigoppula	IN
+12225607	Aḑ Ḑabāb	YE
+12225280	Al Jarābiḩ al ‘Ulyā	YE
+139941333	Amirieh Alley, Isfahan	IR
+4807934	Aspetuck	US
+5710939	Atliaca	MX
+12229154	Ain Lahsan	MA
+5711340	Aucayacu	PE
+5959348	Arate	IR
+12225710	Al Gharbī	YE		'Amran Governorate
+97293341	Al-Ghat	SA
+23048600	Al Hair	SA
+4703525	Al Badi'	SA
+4681296	Addison Township	US		Michigan
+12225749	Al Qaḩāf	YE
+13665184	Altud	RU
+11087308	Angsiduo Town	CN
+4062868	Alpatovo	RU
+11079185	Aoxi Town	CN
+15194742	Avenel-Hillandale, Maryland	US
+12226849	‘Amā‘imah	YE
+16826416	Ait Sedrate Jbel El Soufla	MA
+3422625	Aspari	IN
+1660730	Asquith	AU
+3424092	Anumula	IN
+4781322	Applecross	AU
+4822073	Aurahi, Sarlahi	NP
+28747888	Al Shinan	SA
+2858719	Appimandoum	CI
+15689919	Arumbaka	IN
+4732693	Allington	GB
+16827966	Amersid	MA
+4791967	Arkera	IN
+24013510	Ayamonte	ES
+16740017	Ait Mimoune	MA
+14094188	Aydingköl Town	CN
+60626283	Akshyanagar	IN
+542295	Allen Township	US		Indiana
+4819323	Auburn Township	US		Illinois
+12225425	Al-Raba al-Sharqi	YE
+14141283	Almali	CN
+12225417	Ar Rāmīyah as Suflá	YE
+24014398	Arahal	ES
+20136404	Angamacutiro de la Unión	MX
+27537406	Allougoum	MA
+28173068	Anandapur	IN
+14127766	Azadbagh Town	CN
+12225949	Al Mahādilah	YE
+4066691	Anninskoye urban settlement	RU
+19819771	Atoluca	MX
+12531027	Auqatty	KZ
+4712542	Albion Park Rail	AU
+20135587	Amayuca	MX
+12225177	Al A‘shūr	YE
+4817049	Atmakur	IN		Telangana
+131625631	Aoulef	DZ
+24012783	Algete	ES
+2752956	Aprelsk	RU
+4673477	Achanta Vemavaram	IN
+24015190	Alcañiz	ES
+4831398	Aylestone	GB
+60804222	Andaran Phulbari	IN
+2644107	Almerimar	ES
+20135436	Amazcala	MX
+20387873	Atiamim	MA
+13359419	Aitei	KZ
+3629820	Aurelio Nord	IT
+16309291	Addanki (South)	IN
+965368	Allawah	AU
+12225653	Al ‘Atnah	YE
+4804480	Ash Vale	GB
+24013949	Albolote	ES
+4073543	Astagram	BD
+4682535	Adhikarichaur	NP
+12225671	Al ‘Azā‘iz	YE
+20133726	Ajuchitlán	MX
+12225260	Al Jabr al A‘lá	YE
+2860899	Argana	MA
+97291914	Al ddayer	SA
+4414130	Asitkovskoe rural settlement	RU
+12225958	An Najādah	YE
+2450443	Almoloya	MX
+12225746	Al Qiblah	YE
+15054762	Arjo	ET
+4061513	Alexandrovskoye Urban Settlement	RU
+4719109	Alexander Heights	AU
+125952487	ALdinigila wad dhahi	SD
+12225045	Aşrār	YE
+12225623	Az̧ Z̧āhir	YE		Saada Governorate
+961114	Aurora Township	US		Missouri
+4704336	Al Madaya	SA
+16121002	Al Qaflah	YE
+2876335	Ain Karma	MA
+12225804	Al Kalā'ibah	YE
+21560731	Ayios Konstantinos, Agrinio	GR
+10960209	Amruthalur	IN
+23988820	Alhaurín de la Torre	ES
+4713822	Aldinga Beach	AU
+4808335	Assads	MA
+12225966	Al-Naqilayn	YE
+12225835	Al Maḩābishah	YE
+27330833	Andeok-myeon	KR
+12225867	Al-Mazahn	YE
+3424024	Andole	IN
+97291737	Al Majaridah	SA
+21193761	Akushinsky selsoviet	RU
+79482001	Ambhua	IN
+124762459	Alair municipality	IN
+10947278	Anyang Town	CN
+12225790	Al Qawzī	YE
+12225138	Al-Ahbub	YE
+10946573	Anding Town	CN		Yunnan
+12225327	Al Ḩubaybah	YE
+12225999	Al Yamānīyah	YE
+5060100	Afumați	RO
+4792511	Armada Township	US
+23988808	Alginet	ES
+24017231	Albal	ES
+965338	Ambarvale	AU
+24013293	Alcalá la Real	ES
+97291790	Al Hinakiyah	SA
+12189168	Al Shuwairif	LY
+4070445	Artyomovsky	RU		Primorsky Krai
+12225121	Al Ahjar	YE
+13664397	Andas batyr	KZ
+12225264	Al-Jabalyn	YE
+4680429	Adams Township	US		Indiana
+4827990	Aveley	AU
+2324595	Ambt Doetinchem	NL
+12225930	Al Maqāţan	YE
+97233526	Aşağı Dikmen	TR
+4680452	Adams Township	US		Indiana
+12225388	Al Khawkhah	YE
+16834686	Assebbab	MA
+16868939	Andergrove	AU
+12180876	Anemzi	MA
+4761924	Angalakuduru	IN
+6644557	Agalatovskoye rural settlement	RU
+690695	Areley Kings	GB
+121263814	Aïfa	CF
+20923745	Al'tievskiy Gorodskoy Okrug	RU
+791305	Avondale Heights	AU
+4072790	Afonino	RU
+4704234	Al Khubah	SA
+12225471	Az Za‘līyah Rab‘ as Sama‘lī	YE
+12225432	Ar Rabī‘ī	YE
+4832907	Azrar	MA
+12226833	Adhran	YE
+12225205	Al Ayfū‘	YE
+3303858	Ambergate	GB
+5847042	Am Altamir	IR
+12225128	Al Athāwir	YE
+12225169	Al Aşrār	YE
+12183461	Alashraf alsharqia	EG
+12225942	Al-Manar	YE
+24011269	Alovera	ES
+96372853	Avoly	IN
+4073357	Achikulak	RU
+12225445	Ar Riqābah	YE
+12225123	Al Amlūk	YE
+12225925	Al Mughriş	YE
+16897929	Aiud	RO
+4667077	Aberfoyle Park	AU
+12225770	Al Qaşabah	YE
+4768010	Annaram	IN
+4803521	Asangi	IN
+4802223	Arundel	AU
+2321177	Ascot	AU
+11090361	Anliu Town	CN		Guizhou
+12225373	Al Ḩaymah al ‘Ulyā	YE
+12225250	Ath Thulth	YE
+12225604	Aş Şīḩ	YE
+12225351	Al Ḩamzāt	YE
+4704360	Al Makhzan Al Fawqi	YE
+65058199	Aloosa	IN
+4792515	Armadale	AU		Victoria
+12225155	Al-Asad	YE
+24012779	Arroyomolinos	ES
+760506	Augsburg-Universitätsviertel	DE
+60610054	Andhar Kotha	IN
+2829441	Ala-Malmi	FI
+24002981	Arnedo	ES
+12191150	al-Qayat	EG
+12225822	Al Majā‘ishah	YE
+4797601	Arthamuru	IN
+20388426	Afella N'Dra	MA
+6026913	Abbotts Creek Township	US
+12225338	Al Ḩarf	YE
+4704201	Al Khadra, Mecca	SA
+12225249	Al-Twayti	YE
+4818052	Attadale	AU
+12225991	Al Wasaţ	YE
+12225922	Al Maghārim	YE
+12225983	Al Waḩij	YE
+4788031	Ardhaveedu	IN
+4060397	Alabushevo	RU
+4705819	Alamanda	IN
+12225254	Al-Thawabi	YE
+13990709	Amqog	CN
+13903803	Anjiang Town	CN
+12225565	Ash Sha‘bānīyah al ‘Ulyā	YE
+4725428	Aliabad	IN
+10960135	Atmakur	IN		Andhra Pradesh
+4062218	Ali-Berdukovsky	RU
+27536015	Adis	MA
+4812796	Atapaka	IN
+20237008	Axotlán	MX
+4805686	Ashmore	AU
+12990226	Ananthapalle	IN
+4818567	Attleborough	GB		England
+30674353	Araveedu	IN
+24012554	Archena	ES
+12225656	Al-Adani	YE
+12225948	Al Mawādim	YE
+12225987	Al-Wazyrah	YE
+12225539	Al-Sharafh	YE
+12225195	Al Amrūr	YE
+4783728	Aragonda	IN
+12226010	Anamir Asfal	YE
+12225552	Al Sharnimah al-Allia	YE
+126519679	Arenys de Mar	ES
+4825986	Authukurichi	IN
+12225386	Al Khamīs al Wāsiţ	YE
+4818351	Attica Township	US
+24008433	Albatera	ES
+4727703	Alkimos	AU
+12225598	Aş Şanah	YE
+28402236	A.Kothapalli	IN
+12225321	Al Ḩāzah	YE
+60438033	Andul Baria	IN
+12225444	Ar-Ra'inah	YE
+12225043	Aslam al Yaman	YE
+12225050	Afşar	YE
+24943696	Agadallanka	IN
+26791803	Amlagora	IN
+12225848	Al Mikhlāf	YE		Hajjah Governorate
+12225446	Ar Rukb	YE
+14161915	Alaqaq	CN
+12225115	Āl Yazīd	YE
+12225765	Al Qurshīyah as Suflá	YE
+27536016	Akka Ighane	MA
+60611424	Alaipur	IN
+4784948	Arbury	GB
+8196822	Alvear	AR
+12225535	Al-Sharaf	YE
+12226019	Ayfū‘ A‘lá	YE
+27775095	Agua Dulce	MX		Veracruz
+603990	Adams Township	US		Indiana
+14163603	Araltobe	CN
+4073756	Ayutinskiy	RU
+12225180	Al-Amas	YE
+12225267	Al Jibūb	YE
+4816945	Atlur	IN
+12225401	Al-Da'ais	YE
+12225218	Al Burayhah	YE
+12225371	Al Ḩaymah as Suflá	YE
+18764797	Alachkovo	RU
+15690425	A.V.Nagaram	IN
+28170200	Arsha	IN
+2793013	Acheral	AR
+12226868	‘Ayāl Yaḩyá	YE
+4702714	Al-Khuraybah	YE
+564161	Annabichl	AT
+60624714	Athara Beki	IN
+12225677	Al ‘Usaylah	YE
+20261210	Aquiles Serdán	MX
+13651915	Algeti	GE
+12225842	Al Maḩaţţ	YE
+12226807	‘Abdān	YE
+13951319	Awu	CN
+136913616	Akdaş	TM
+97224151	Akdere	TR
+2604519	Allenton	GB
+12225635	Al ‘Abbāsīyah	YE
+14159515	Awiytan	CN
+4704098	Al Jadi	SA
+12225821	Al Majāmilah	YE
+28125149	Ahlem	DE
+12225346	Al Ḩaḑārīyah	YE
+12226824	‘Arsh	YE
+12225729	Al Fajrah	YE
+12225731	Al Firānitah	YE
+4713706	Alderney	GB
+2858723	Appio-Pignatelli	IT
+12225333	Al Ḩadab	YE
+12225713	Al-Gharbi	YE		Ta'izz Governorate
+10946481	Anguo	CN
+30744809	Afagnan	TG
+23990982	Aguilar	ES
+12225816	Al Mutaynah	YE
+3609085	Alderley	AU
+12414097	Ayyalur	IN
+4746419	Amington	GB
+4765963	Ankapur	IN
+12225189	Al Aqḩūz	YE
+12225142	Al Aḩkūm	YE
+12226013	Anham ash Sharq	YE
+4818846	Atwell	AU
+10947317	Anji	CN
+12225564	Ash Sha‘bānīyah as Suflá	YE
+60743493	Arra	IN		West Bengal
+10947160	Anchungoumen Town	CN
+4145478	Ashukino urban settlement	RU
+115176514	Akura	JP
+1968851	Ambt Delden	NL
+11087320	Angwu Town	CN
+16898651	Adjud	RO
+131451556	Ascensión	PE
+14163557	Aral	CN		Xinjiang
+20302494	As Safiyah	YE
+4056144	Avsyunino	RU
+14141510	Aqdala	CN
+12226018	Ayfū‘ Asfal	YE
+33662224	Argentario	IT
+4724190	Algester	AU
+24013518	Aljaraque	ES
+3421587	Atrouli	NP
+12225202	Al Ahmūl	YE		Ta'izz Governorate
+3416878	Agali	IN
+4705593	Alagur	IN
+12225400	Ad Du‘aysah	YE
+18396350	Aqzhal	KZ
+4731921	Allen Township	US		Pennsylvania
+12225199	Al-Ahmul	YE		Ibb Governorate
+24003541	Alcarràs	ES
+16014564	Alovo	RU
+12226006	Amlaḩ Āl Sālim	YE
+75422942	Ajodhya Nagar	IN
+31868833	Ad Darb	SA
+718535	Arzl	AT
+5704140	Arinaga	ES
+4777905	Anuru	IN
+1626709	Alexishaven	PG
+12225902	Al Ma‘āzibah	YE
+2827320	Aguasay	VE
+12225118	Al-Ajshub	YE
+97345648	Arbobkhotun	TJ
+12225206	Al Batārīyah	YE
+20892799	Argayashskoye rural settlement	RU
+12225356	Al-Hanashat	YE
+726343	Ashton-on-Ribble	GB
+12226834	‘Asāf Murays	YE
+12225422	Ar Ribşah	YE
+11051186	Anmenkou	CN
+24011419	Alhendín	ES
+12225140	Al Aḩdhūf	YE
+12225473	Az Za‘līyah Rab‘ al Maḩjūb	YE
+12225662	Al-Arbiyin	YE
+24933697	Aripanthan	IN
+10880135	Astanê	CN
+14124970	Aqal	CN
+12225557	Ash Sha‘āb	YE
+15688642	Anantharajupeta	IN
+14139668	Amba Boro Township	CN
+4767920	Annandale	AU		Queensland
+12225608	Aḑ Ḑabārah	YE
+4066501	Ankudinovka	RU
+4746717	Amirabad, Tehran	IR
+12225733	Al-Farwat	YE
+4803006	As Sudayrah, Makkah	SA
+4723904	Alfredton	AU
+4792036	Arkong Bato	PH
+12225024	Akhdū‘ A‘lá	YE
+12225106	Āl Muqbil	YE
+12225261	Al Jabzīyah	YE
+42634267	Arato	JP
+10946590	Anding Town	CN		Shaanxi
+664402	Aragüita	VE
+12225823	Al Majāniḩ	YE
+24012782	Alpedrete	ES
+4674269	Acklam	GB
+12225979	Al-Hayajim	YE
+4704316	Al Luqiyah	SA
+4783078	Ar Rukubah	SA
+4784434	Aratlakatta	IN
+60444628	Azimpur	IN
+24945947	Arempudi	IN
+123735349	Aw-barre Refugee Camp	ET
+19903234	Al-Tweinah	SY
+134940275	Agua Blanca	MX
+23988687	Alberic	ES
+12225485	Az Zawāqir	YE
+12225702	Al-Ansiyin	YE
+12225409	Ad Dayr	YE
+14140802	Aqtobek	CN
+12225622	Az̧ Z̧āhir	YE		Al Mahwit Governorate
+310018	Al-Ghurfah	YE
+697893	Aroab	NA
+12225257	Al Jabr	YE
+12225317	Al-Jawalih	YE
+30625619	Amberpeta	IN
+4745991	Amgoria	IN
+60743579	Amlajora	IN
+109548535	Astaneh-ye Sara	IR
+16047096	Achabal rafiabad	IN
+4793929	Armstrong Creek	AU
+12225695	Al ‘Amarīyah	YE
+4704943	Al-Walid Subdistrict	IQ
+12225027	Azal	YE
+13756294	Adang Town	CN
+20395652	Ain Sfa	MA
+4740326	Amaroo	AU
+12225221	Al Bashārī	YE
+12225162	Al-Ashraf	YE
+12225586	Ash Shuwayfah	YE
+6722077	At-Tuwaitheer	SA
+12531744	Aqzhar	KZ		Turkistan Region
+944361	Acqua Vergine	IT
+24948902	Athota	IN
+24002961	Argentona	ES
+12225613	Aḑ Ḑalā‘ al Asfal	YE
+60654156	Amda Bad	IN
+21193804	Andiysky selsoviet	RU
+12225763	Al Qurshah	YE
+12226821	Aras	YE
+12225880	Al-Masil	YE
+12225626	Az̧ Z̧āhirah	YE
+12225516	As Sawād	YE
+32137264	Ankang Village	TW		Taipei
+29025988	Ausgram	IN
+12225836	Al Muḩāmidah	YE
+118466202	Albu Aitha	IQ
+12225874	Al Masā‘īd	YE
+60435815	Antar Dwipa	IN
+12225533	Al-Shara'i	YE
+15689921	Arugolanu	IN
+23988715	Alcàsser	ES
+123735607	Acoyapa	NI
+30970855	Al Mulayhah al Gharbiyah	SY
+60436778	Aminabad	IN
+17192030	Arita	JP		Fukuoka Prefecture
+12225192	Al Akrūf	YE
+28173311	Amarshi Kasba	IN
+12225704	Al ‘Awāshiqah	YE
+4682762	Adihudi	IN
+23988883	Almussafes	ES
+12991032	Akurajupalle	IN
+18384227	Ayi Village	TW
+4670845	Acacia Ridge	AU
+12225135	Al Ajrāf	YE
+12225228	Al Bakrah	YE
+10400942	Adamstown	AU
+13688819	Azhuang Town	CN
+12225927	Al Maftah al-Alla	YE
+12225692	Al ‘Ammārīyah	YE
+12225433	Ar Rajā‘īyah	YE
+24009358	Albox	ES
+57743562	Asuti	IN
+31910499	Alella	ES
+16826316	Ainapuram	IN
+12226853	Amid al-Kharij	YE
+12188149	Az Zuhrah	YE
+12225631	Az̧ Z̧ahrah	YE
+60623258	Amgachia	IN
+4780901	Appanapalle	IN
+12225384	Al-Khamis	YE
+4062718	Almazny	RU
+12225468	Az Za‘āzi‘	YE
+60438187	Amlai	IN
+12225721	Al-Ghudhaybah	YE
+75152719	Anulia	IN
+14225506	Ar Hondlon Town	CN
+2786655	Alphen en Riel	NL
+60818675	Ajhapur	IN
+12225362	Al-Hawj al-Adani	YE
+60379187	Akui	IN
+11618805	Arata	JP
+12225893	Al Maşāni‘	YE
+31288424	Al-Arwsh	YE
+60655173	Alangiri	IN
+12225145	Al Akhlūd	YE
+25282817	Agua Blanca Sur	HN
+97292819	Al Mandaq	SA
+12225588	Aş Şadārah	YE
+120599865	Aldiano Olaes	PH
+24003020	Astorga	ES
+23990884	Alcalá del Río	ES
+107404498	Ampere North	US
+3604689	Acquatraversa	IT
+12225447	Ar Rawḩānī	YE
+5639285	Arcadia Township	US
+12225149	Al-Azraq	YE
+12225036	Akhraq	YE
+24013863	A Estrada	ES
+4702924	Al-Mubarakah	SA
+24012963	Alfaro	ES
+12989903	Ampolu	IN
+12225660	Al-Arafah	YE
+2873468	Aventino	IT
+31873138	Al Jafr	SA
+12225467	Az Zuraybah	YE
+12225431	Ar Rabī‘atayn	YE
+138166505	ar Rubaydha	IQ
+51248691	Altenerding	DE
+30622998	Aaqaybeh	LB
+12413950	Amidala	IN
+127690803	Adeti Kope	TG
+12990857	Avidi	IN
+4682737	Adigale	ET
+24012556	Alguazas	ES
+12225258	Al Jabr al Asfal	YE
+4062797	Alnashi rural settlement	RU
+97842946	Anderten	DE
+12225397	Al-Dakhal	YE
+60802075	Angarkata Paradubi	IN
+60610839	Amghata	IN
+12225479	Az-Zagharir	YE
+23988738	Alcaudete	ES
+4819052	Aubin Grove	AU
+15689829	Anakoderu	IN
+10946905	Anggilig	CN
+12225369	Al Ḩayqī al A‘lá	YE
+12189838	Al Taiyibe	JO
+15688944	Aminabada	IN		Andhra Pradesh
+12226847	‘Amārah as Suflá	YE
+5703375	Arecibo barrio-pueblo	US
+12225286	Al Jarashah	YE
+24913138	Akpassanou	CI
+12225732	Al Far‘	YE
+12225366	Al-Haith	YE
+60626181	Amlamethi	IN
+12990791	Allaparru	IN
+12225390	Al Khayāshīn	YE
+12990062	Atchutapuratrayam	IN
+12225448	Ar Rūs	YE
+2861319	Arismendi	VE
+12226817	Ajayb	YE
+4414121	Aniskinskoe	RU
+4680523	Adamstown Heights	AU
+12225759	Al Qarāshīyah	YE
+12990337	Annadevarapeta	IN
+12225365	Al Ḩaydah	YE
+12225559	Ash Sha‘āthimah	YE
+12225025	Akhmūr	YE
+4667103	Aberglasslyn	AU
+4414129	Ateptsevskoe	RU
+5669099	Aljucer	ES
+12225216	Al Badwah	YE
+65434026	Akdepe	TM		Ahal Region
+12226011	Anamir A'la	YE
+12225124	Al-Abroh	YE
+20719684	Anara	IN
+18397806	Argudan rural settlement	RU
+12225699	Al ‘Umaysī	YE
+23988849	Almagro	ES
+15688325	Adavi	IN
+60802564	Ambari	IN
+107527228	At Tuwal	SA
+12226017	Awjuwah	YE
+4827528	Avalon	NZ
+12225475	Az Za‘līyah Rab‘ ‘Abāk	YE
+4414103	Aksinyinskoye rurral settelemnt	RU
+12225643	Al ‘Āqir	YE
+12193329	Al-Mutayrifi	SA
+12225993	Al Wa‘ārīyah	YE
+12226870	Aynan	YE
+23987655	Azuaga	ES
+12225945	Al-Mansur	YE
+12225806	Al Kamīm	YE
+12225888	Al-Mashki	YE
+15689724	Atmakuru	IN		Andhra Pradesh
+4759071	Andrews Farm	AU
+19690723	Agachaul	RU
+12225348	Al Ḩaql	YE
+15687221	Angallu	IN
+25346058	Ankampalem	IN
+65064821	Ashadtalya	IN
+15689075	Aravalli	IN
+60815999	Agradwip	IN
+4752761	Anchorsholme	GB
+12990122	Adavuladeevi	IN
+12225562	Al-Sha'war	YE
+12225838	Al Maḩjazah	YE
+12225967	An Nawbah	YE
+4530072	Ainslie	AU
+24003627	Andorra	ES
+12186704	al-Hammam	EG
+49844681	Adolfo López Mateos	MX
+12225996	Al Wuqaysh	YE
+12914399	Alwala	IN
+10946332	Anlehe Town	CN
+25454400	Ait Ali Ou Lahcen	MA
+12225850	Al-Mikhlaf	YE		Sanaa Governorate
+12185893	Al Hayit	SA
+12225627	Az̧ Z̧urayfah	YE
+12225141	Al-Ahtub	YE
+12225672	Al ‘Azkī	YE
+12990211	Addepalli	IN
+23988963	Andratx	ES
+12225911	Al Ma‘ţan	YE
+12187303	Ad Durayhimi	YE
+24013513	Aracena	ES
+12225380	Al Khushm	YE
+12225781	Al Qafā‘ah	YE
+137766152	Altagracia	NI
+12413316	Adivinekkalam	IN
+55603647	Alipur	IN		West Bengal
+15689269	Allurupeta	IN
+12225193	Al Ak·hūm	YE
+12225450	Ar Rawḑah	YE		Al Mahwit Governorate
+4784056	Arana Hills	AU
+12415099	Amidalagondi	IN
+12225609	Aḑ Ḑabbah	YE
+12225594	Al-Safi	YE
+12225701	Al 'Anan	YE
+12225139	Al Aḩjūr	YE
+14139454	Aisin Šeri	CN
+127509269	Abrera	ES
+12413517	Animela	IN
+12225168	Al Aşābiḩ	YE
+60611371	Aishmali	IN
+23988662	Alaior	ES
+12225179	Al A‘lūm	YE
+2882896	Algezares	ES
+109315114	Apartaderos	VE
+12225182	Al Aghābirah	YE
+12225154	Al Islāf	YE
+12225456	Ar Raym	YE
+12990441	Apparaopeta	IN
+12225044	Aslam Nāshir	YE
+12225740	Al Qābilah	YE
+23988766	Alcúdia	ES
+12225470	Al-Za'ala	YE
+12225466	Az-Zarari	YE
+12990095	Adavi Budugur	IN
+21193811	Ansaltinsky selsoviet	RU
+12225553	Ash Sharīf	YE
+60437610	Andar Manik	IN
+4805690	Ashmore Park	GB
+4056640	Agapovskoye rural settlement	RU
+12225773	Al Qaţ‘ah	YE
+12226805	‘Āhim Banī Shahr	YE
+19735789	Andharmanik	IN
+12225696	Al ‘Amshīyah	YE
+20084874	Amginsky Rural Okrug	RU
+12225137	Al-Aja'wm	YE
+1500097	Albanvale	AU
+12187948	Ar Rawdah	YE		Shabwah Governorate
+12915162	Allapalle	IN
+12225220	Al-Barwayh	YE
+19679835	Ali-Yurt rural settlement	RU
+12225988	Al-Wast	YE
+12225745	Al Qabā‘īyah	YE
+10947229	Anyuan Town	CN		Gansu
+12992276	Agency Laxmipuram	IN
+32135731	Anping Village	TW
+24009275	Arévalo	ES
+12225156	Al Ashā‘ir	YE
+18397750	Anzorey rural settlement	RU
+32138605	Anhu Village	TW
+4414106	Alakurti rural settlement	RU
+60616441	Atpukur	IN
+24002946	Arenys de Munt	ES
+65062251	Anantapur	IN
+12226828	Arwan	YE
+31288497	Al-Thulth	YE		Sanaa Governorate
+136203790	Abocho,Kogi state	NG
+12225497	As Sirar	YE
+12991037	Akulamannadu	IN
+12225030	Aqyūs	YE
+130396575	Asuto Nagamachi	JP
+24019653	Artà	ES
+12225368	Al Ḩayqī as Asfal	YE
+12225909	Al-Ma'shar	YE
+12991254	Alamur	IN
+12225738	Al Faydamī	YE
+12225952	Al Muwasiţah al Gharbīyah	YE
+60421550	Ayas	IN
+15688976	Ammana Brolu	IN
+60794505	Atiabari Tea Garden	IN
+12225349	Al Ḩamāriyīn	YE
+12225253	Al-Thulth	YE		Sanaa Governorate
+12414442	Alluru	IN
+12225224	Al Buqa‘	YE
+12225507	As Sunnah	YE
+12226866	‘Ayāl Mawmar	YE
+12225959	An Nujayshah	YE
+12225597	Aş Şulayf	YE
+2884053	Alquerías	ES
+12225618	Al-Daraf	YE
+12225929	Al Muqārimah	YE
+12226810	Abidah	YE
+12225265	Al Jabal	YE
+12413381	Atkuru	IN
+12225069	Āl Jilāl	YE
+118911576	Aguho	PH
+60652939	Arankiyarana	IN
+12186261	al-Harraniya	EG
+12225659	Al-Adharib	YE
+19735446	Achintya Nagar	IN
+12225941	Al-Malawhah	YE
+60444363	Atgama	IN
+12225378	Al Khazā‘ī	YE
+60616160	Aturia	IN
+4821179	Augustine Heights	AU
+57893643	Altenberg	DE		Bavaria
+24012248	Aguilar de Campoo	ES
+12413828	Amakathadu	IN
+12225093	Āl Fujayḩ	YE
+24016517	Alagón	ES
+12225281	Al Jarādī	YE
+12225849	Al Mikhlāf	YE		Raymah Governorate
+24014399	Almensilla	ES
+12225528	Ash Shibţān	YE
+19837728	Ashaga-Stalsky selsoviet	RU
+134256374	Arboledas Ciudad Bajío	MX
+12225810	Al Kayna‘ah	YE
+12225239	At Tām	YE
+12226808	‘Abs	YE
+60804184	Airani Chitalia	IN
+24012630	Archidona	ES
+60615254	Angrail	IN
+12225122	Al Abārah	YE
+57037338	Angoual Dénia	NE
+24003535	Alcanar	ES
+96974313	Anhe Village	TW
+12991165	Amudalapalli	IN
+12992350	Ayinamukkala	IN
+10946947	Angou Town	CN
+60616519	Agarhati	IN
+23988665	Albaida	ES
+13987567	Asigtang Town	CN
+5671089	Alto Verde	AR
+12225225	Al Ba‘jīyah	YE
+12226804	‘Āhim	YE
+27897648	Adolf-Miersch-Siedlung	DE
+12225934	Al Muqniza‘ah	YE
+15688709	Ananthavaram	IN
+12225676	Al ‘Ashmalah	YE
+24011817	Argamasilla de Alba	ES
+12225403	Ad Duqaymī	YE
+12225134	Al Athlūth	YE
+12225951	Al Muwasiţah ash Sharqīyah	YE
+24003596	Altafulla	ES
+60626390	Amrabati	IN
+12225955	Al Mawīyah	YE
+12225026	Adhra‘	YE
+4828098	Avenham	GB
+6728515	Ash Shuqayq	SA
+12190610	Al Isawiyah	SA
+60626177	Arampur	IN
+60616018	Alipur	IN		West Bengal
+12989794	Ankupalem	IN
+60497749	Astara	IN
+60443442	Adina	IN
+12225641	Al ‘Āriḑah	YE
+4054188	Abadzekhskoye rural settlement	RU
+60815528	Ankhona	IN
+12225574	Ash Shamāsinah	YE
+125777782	Aibonito	US
+15688977	Ammani Gudi Padu	IN
+12225962	An Nuşrah	YE
+23988858	Almenara	ES
+24010251	Arroyo de la Luz	ES
+137716780	Aucallama	PE
+60817804	Amadpur	IN
+23990990	Agüimes	ES
+24011736	Almodóvar del Río	ES
+73344556	Anmei Village	TW
+24013046	Agramunt	ES
+63982234	Anqing Village	TW
+12225665	Al ‘Arqūb	YE
+477539	Amras	AT
+5704830	Armunia	ES
+61994702	Anxi Village	TW		New Taipei City
+24008871	Aceuchal	ES
+12225434	Ar Rujum	YE
+5658993	Aeropuerto Internacional Ezeiza	AR
+12225096	Āl Qaz‘ah	YE
+31844073	Arjona	ES
+60437829	Alampur	IN
+12225612	Aḑ Ḑa‘ah	YE
+60616210	Akharpur	IN
+131674011	Aougrout	DZ
+12226835	‘Az̧lah	YE
+60626094	Amjhara	IN
+56669977	Aouloumatt	NE
+60435816	Adwaita Nagar	IN
+23988661	Alaró	ES
+19837096	Atazhukino rural settlement	RU
+12226003	Al Yaman	YE
+116781329	A Guarda	ES
+12225581	Ash Shawāriq	YE
+120172919	Almàssera	ES
+12225201	Al Awdīyah	YE
+60795523	Amguri	IN
+24017575	Añover de Tajo	ES
+18086342	Altud rural settlement	RU
+12225035	Aḩlāl	YE
+12225395	Ad Dāna‘ī	YE
+60498977	Atisara	IN
+24003002	Artés	ES
+127690769	Agbelouve	TG
+12225527	Ash Shabārīq	YE
+12225899	Al Muţabābah	YE
+4819393	Auchenflower	AU
+60818886	Amra	IN
+12225918	Al Maghārib	YE
+24014396	Aznalcóllar	ES
+12991296	Avapadu	IN
+57037847	Assoudjé	NE
+83252802	Al Mulayda	SA
+121811749	Allau	IN
+60420983	Amdol	IN
+15689144	Alampuram	IN
+60443423	Arazi Deharul	IN
+60801835	Asakbari Pratham Khanda	IN
+141371231	Augusto C. Sandino	NI
+12225658	Al ‘Adanah	YE
+60470277	Athiala	IN
+97300483	Al Shimasiyah	SA
+60470943	Adiar	IN
+60438015	Amarpur	IN
+12990532	Aminabada	IN		Andhra Pradesh
+96976571	Anxi Village	TW		Tainan
+15689579	Akaveedu	IN
+141685725	Absam	AT
+126598742	Almacelles	ES
+60478889	Ajodhya	IN
+60626149	Amtali	IN
+24009277	Arenas de San Pedro	ES
+126540825	Almeda i Can Mercader	ES
+15688293	Adavikolanu	IN
+60652206	Arar	IN
+24019654	Algaida	ES
+60436157	Amarkunda	IN
+127692734	Attitogon	TG
+63982306	Anfu Village	TW
+60995922	Alian Village	TW
+126598744	Alpicat	ES
+120172479	Argés	ES
+115429674	Atrauli	IN
+15689960	Arepalle	IN
+4062216	Ali-Berdukovskoye rural settlement	RU
+125777785	Arroyo	US
+12990738	Alajangi	IN
+73357771	Aikou Village	TW
+24012643	Alameda	ES
+15688625	Ananthapuram	IN		Andhra Pradesh
+60421222	Amaypur	IN
+12989924	Ambavaram	IN
+97233883	Almazán	ES
+60654109	Amgechhya	IN
+31466357	Andres Bonifacio	PH
+32138427	Antai Village	TW
+60499362	Arunda	IN
+60616549	Atapur	IN
+60654142	Amratalya	IN
+136086383	Anzures	MX
+15688717	Anikepalle	IN
+60655180	Amdai	IN
+60470112	Agdimti	IN
+15689229	Allipudi	IN
+63982220	Anshun Village	TW
+15689268	Allur	IN		Andhra Pradesh
+12990028	Agnigundala	IN
+18408987	Aushiger rural settlement	RU
+131010508	Akōgi	JP
+60616372	Atghara	IN
+60443298	Andhirampara	IN
+30909121	Avenell Heights	AU
+60470735	Andharia	IN
+60437306	Asalpur	IN
+138208311	ar Ribut	IQ
+141983158	Amtail	BD
+61940566	Ankang Village	TW		Tainan
+126453406	Anglès	ES
+96974323	Anchang Village	TW
+96972777	Anji Village	TW
+127692799	Afagnangan	TG
+139371020	Ajerijeri	UG
+125799688	Apotgan	US
+126453407	Arbúcies	ES
+111008328	Allersberg	DE
+136221307	Acheram	MR
+125768767	Agouloum	NE
+139814505	Anexo José Benito Escobar	NI

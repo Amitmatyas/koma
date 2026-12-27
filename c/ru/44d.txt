@@ -1,0 +1,845 @@
+85	Каир	EG	Cairo		эль кахира
+43387	Эдирне	TR	Edirne
+3561	Алжир	DZ	Algiers		эль джазаир
+1953	Ереван	AM	Yerevan		эривань
+3692	Эр-Рияд	SA	Riyadh
+3861	Доха	QA	Doha		эд доха
+23436	Эдинбург	GB	Edinburgh
+87	Александрия	EG	Alexandria		эль искандерия
+35178	Эль-Кувейт	KW	Kuwait City
+83285	Дуррес	AL	Durrës		эпидамн
+891	Нижний Новгород	RU	Nizhny Novgorod		эн новгород
+2096	Эдмонтон	CA	Edmonton
+911	Уфа	RU	Ufa		эфэ
+1729	Эрфурт	DE	Erfurt
+1729	Эрфурт	DE	Erfurt		эрфурт город
+2066	Эссен	DE	Essen	Северный Рейн-Вестфалия
+168225	Хеврон		Hebron		эль халиль
+134762	Эйлат		Eilat
+81788	Эль-Гиза	EG	Giza
+16562	Эль-Пасо	US	El Paso
+16562	Эль-Пасо	US	El Paso		эль пасо техас
+42462	Йорк	GB	York		эборак
+36405	Абердин	GB	Aberdeen		эбердин
+60956	Ашкелон		Ashkelon		эль маджаль
+459	Пловдив	BG	Plovdiv		эвмолпиада
+131301	Хомс	SY	Homs		эмеса
+131301	Хомс	SY	Homs		эмесса
+9832	Эйндховен	NL	Eindhoven
+125293	Пуэбла-де-Сарагоса	MX	Puebla		эроика пуэбла де сарагоса
+114257	Эльбасан	AL	Elbasan
+114257	Эльбасан	AL	Elbasan		эльбасани
+132754	Эрбиль	IQ	Erbil
+47034	Эспоо	FI	Espoo
+47837	Эль-Аюн	MA	Laayoune
+47837	Эль-Аюн	MA	Laayoune		эль аиюн
+47465	Экс-ан-Прованс	FR	Aix-en-Provence
+47465	Экс-ан-Прованс	FR	Aix-en-Provence		эгс ан прованс
+47465	Экс-ан-Прованс	FR	Aix-en-Provence		эгз ан прованс
+47465	Экс-ан-Прованс	FR	Aix-en-Provence		экс в провансе
+168866	Эскишехир	TR	Eskişehir
+122803	Эрзурум	TR	Erzurum
+122803	Эрзурум	TR	Erzurum		эрзерум
+122803	Эрзурум	TR	Erzurum		эрзрум
+3126	Эрланген	DE	Erlangen
+25732	Эребру	SE	Örebro
+3977	Элиста	RU	Elista
+168193	Эн-Наджаф	IQ	Najaf
+163132	Акрон	US	Akron	Огайо	экрон
+160320	Эд-Даммам	SA	Dammam
+10002	Энсхеде	NL	Enschede
+35784	Эль-Байда	LY	Al Bayda
+234600	Эль-Айн	AE	Al Ain
+134672	Эксетер	GB	Exeter
+182640	Эт-Таиф	SA	Ta'if
+485172	Анн-Арбор	US	Ann Arbor		энн арбор
+485172	Анн-Арбор	US	Ann Arbor		энн эрбор
+189138	Эрмосильо	MX	Hermosillo
+174060	Элязыг	TR	Elazığ
+174060	Элязыг	TR	Elazığ		эль азиз
+174060	Элязыг	TR	Elazığ		элязыг город
+283368	Эр-Ракка	SY	Raqqa
+126321	Айзенштадт	AT	Eisenstadt		эизенштат
+180522	Акаба	JO	Aqaba		элат
+212628	Эрак	IR	Arak
+26119	Прешов	SK	Prešov		эпериеш
+26119	Прешов	SK	Prešov		эперьеш
+4083	Эшвайлер	DE	Eschweiler
+136217	Эрзинджан	TR	Erzincan
+136217	Эрзинджан	TR	Erzincan		эрзнка
+136217	Эрзинджан	TR	Erzincan		эрзингян
+170415	Стара-Загора	BG	Stara Zagora		эски загра
+26234	Эсбьерг	DK	Esbjerg
+26234	Эсбьерг	DK	Esbjerg		эсберг
+167109	Эгер	HU	Eger
+167109	Эгер	HU	Eger		эрлау
+168648	Шопрон	HU	Sopron		эденбург
+30317	Эчер	HU	Ecser
+486459	Эвансвилл	US	Evansville
+3786	Эсслинген-на-Неккаре	DE	Esslingen am Neckar
+7070	Эйзенах	DE	Eisenach
+186234	Эль-Куфа	IQ	Kufa
+26515	Эстерсунд	SE	Östersund
+26498	Эскильстуна	SE	Eskilstuna
+4174	Эмден	DE	Emden
+171353	Эстергом	HU	Esztergom
+15758	Анапа	RU	Anapa		эвдусия
+104712	Эльблонг	PL	Elbląg
+198748	Энгельс	RU	Engels
+234061	Эри	US	Erie	Пенсильвания
+26881	Хельсингёр	DK	Helsingør		эльсинор
+183394	Вагаршапат	AM	Vagharshapat		эчмиадзин
+192961	Эр-Рамади	IQ	Ramadi
+6697	Эмполи	IT	Empoli
+203299	Эль-Файюм	EG	Faiyum
+17872	Алис-Спрингс	AU	Alice Springs		элис спрингс
+216939	Эс-Сувейра	MA	Essaouira
+148062	Эз-Зарка	JO	Zarqa
+16010	Эш-сюр-Альзетт	LU	Esch-sur-Alzette
+223587	Эль-Мансура	EG	Mansoura
+230628	Эрдэнэт	MN	Erdenet
+219583	Эль-Джадида	MA	El Jadida
+138311	Элизабет	US	Elizabeth
+140304	Эз-Заказик	EG	Zagazig
+462799	Эванстон	US	Evanston	Иллинойс
+243846	Эль-Хилла	IQ	Hillah
+465022	Энугу	NG	Enugu
+198419	Электросталь	RU	Elektrostal
+152399	Эльад		El'ad
+392599	Эверетт	US	Everett	штат Вашингтон
+311321	Эль-Хасака	SY	Hasakah
+671314	Элк-Гров	US	Elk Grove
+30996	Эль-Альто	BO	El Alto
+191170	Эль-Фаллуджа	IQ	Fallujah
+372454	Эскондидо	US	Escondido
+212757	Эль-Камышлы	SY	Qamishli
+71305	Эчжоу	CN	Ezhou
+656189	Энсенада	MX	Ensenada
+193050	Эрд	HU	Érd
+213474	Эйлсбери	GB	Aylesbury
+499887	Элджин	US	Elgin
+595550	Эль-Монте	US	El Monte
+328030	Эль-Кут	IQ	Kut
+366010	Эль-Амара	IQ	Amarah
+312723	Эль-Махалла-эль-Кубра	EG	El Mahalla El Kubra
+309475	Эль-Обейд	SD	El-Obeid
+369947	Эль-Кахон	US	El Cajon
+211970	Энтеббе	UG	Entebbe
+27136	Эль-Хуфуф	SA	Hofuf
+322149	Элдорет	KE	Eldoret
+470273	Эймс	US	Ames
+496442	Экибастуз	KZ	Ekibastuz
+47138	Энкарнасьон	PY	Encarnación
+238452	Эль-Ариш	EG	Arish
+626031	Эсна	EG	Esna
+310117	Эль-Минья	EG	Minya
+310893	Эль-Вакра	QA	Al Wakrah
+27430	Эль-Джубайль	SA	Jubail
+9306	Эберсвальде	DE	Eberswalde
+311204	Эль-Фашир	SD	Al-Fashir
+654216	Эр	GB	Ayr
+1003496	Элуру	IN	Eluru
+694939	Эд-Дивания	IQ	Al Diwaniyah
+849561	Эш-Шелифф	DZ	Chlef
+28327	Эрншёльдсвик	SE	Örnsköldsvik
+495369	Эль-Сентро	US	El Centro
+978246	Эдинберг	US	Edinburg
+54755	Энгельхольм	SE	Ängelholm
+61480	Элк	PL	Ełk
+204905	Элефсис	GR	Elefsina
+576368	Эль-Кунейтра		Quneitra
+151831	Эйпен	BE	Eupen
+760617	Энергодар	UA	Enerhodar
+310772	Эль-Мукалла	YE	Mukalla
+221503	Эз-Завия	LY	Zawiya
+462184	Эрбана	US	Urbana	Иллинойс
+496681	Эбецу	JP	Ebetsu
+867586	Эс-Салт	JO	Salt
+496567	Эйбар	ES	Eibar
+6845	Эльмсхорн	DE	Elmshorn
+311266	Эль-Хубар	SA	Khobar
+746801	Эдисон	US	Edison
+204439	Эль-Аламейн	EG	El Alamein
+311099	Эс-Сувайда	SY	Suwayda
+532711	Энсинитас	US	Encinitas
+9918	Энкхёйзен	NL	Enkhuizen
+494521	Эммендинген	DE	Emmendingen
+15980	Эрдинг	DE	Erding
+149955	Эсмеральдас	EC	Esmeraldas
+326891	Экурхулени	ZA	City of Ekurhuleni Metropolitan Municipality
+57006	Эммерих-ам-Райн	DE	Emmerich am Rhein
+4045	Эль-Фуджайра	AE	Fujairah
+695365	Эрджиш	TR	Erciş
+79449	Эвондейл	US	Avondale
+651860	Эмбу	BR	Embu das Artes
+932561	Элирия	US	Elyria
+934135	Элмайра	US	Elmira
+734390	Эбина	JP	Ebina
+490453	Эккернфёрде	DE	Eckernförde
+862645	Эдмонд	US	Edmond
+4195	Эрфтштадт	DE	Erftstadt
+64053	Эфрат		Efrat
+1012887	Эрегли	TR	Karadeniz Ereğli	Зонгулдак
+14893	Эттлинген	DE	Ettlingen
+1642636	Эль-Уэд	DZ	El Oued
+750679	Эс-Самава	IQ	Samawah
+163973	Эльванген	DE	Ellwangen
+371112	Эндимешк	IR	Andimeshk
+64124	Эшампле	ES	Eixample
+26134	Эн-Набатия	LB	Nabatieh
+310350	Эль-Хосейма	MA	Al Hoceima
+948050	Эс-Сиб	OM	Seeb
+2008706	Элкхарт	US	Elkhart
+311717	Эль-Хаур	QA	Al Khor
+1980885	Эр-Рашидия	MA	Errachidia
+990001	Эройка-Ногалес	MX	Heroica Nogales
+673073	Эюп	TR	Eyüpsultan
+54151	Эверетт	US	Everett	Массачусетс
+945084	Элко	US	Elko
+996056	Эрегли	TR	Ereğli	Конья
+210087	Эрмуполис	GR	Ermoupoli
+7025	Эркеленц	DE	Erkelenz
+9833	Эттен-Лёр	NL	Etten-Leur
+21167	Энчёпинг	SE	Enköping
+227509	Эз-Зубайр	IQ	Az Zubayr
+1055845	Эдмондс	US	Edmonds
+1468	Эшвеге	DE	Eschwege
+31572	Эль-Карак	JO	Al-Karak
+198412	Электрогорск	RU	Elektrogorsk
+499178	Эмеривилл	US	Emeryville
+579542	Элмхерст	US	Elmhurst
+158523	Эинген	DE	Ehingen
+2915760	Эвен-Йехуда		Even Yehuda
+277505	Эд-Диръия	SA	Diriyah
+209978	Эдеса	GR	Edessa
+211033	Эрсталь	BE	Herstal
+991177	Энглвуд	US	Englewood	Колорадо
+1583523	Эмпория	US	Emporia	Канзас
+780771	Эскуинтла	GT	Escuintla
+868684	Элленсберг	US	Ellensburg
+14936	Эмсдеттен	DE	Emsdetten
+377111	Эйлабун		Eilabun
+1021818	Эдремит	TR	Edremit	Балыкесир
+986210	Энглвуд	US	Englewood	Нью-Джерси
+217667	Элида	GR	Elis
+79260	Энтерпрайз	US	Enterprise	Алабама
+983859	Эль-Сегундо	US	El Segundo
+310892	Эль-Баб	SY	al-Bab
+311309	Эль-Генейна	SD	Geneina
+4540	Эшен	LI	Eschen
+404887	Эйкен	US	Aiken
+988315	Эрдемли	TR	Erdemli district
+648784	Эль-Баяд	DZ	El Bayadh
+985521	Эройка-Гуаймас	MX	Heroica Guaymas
+6968	Эркрат	DE	Erkrath
+182691	Эспелькамп	DE	Espelkamp
+877941	Этидзен	JP	Echizen
+258447	Ээнекоски	FI	Äänekoski
+4225	Эммен	CH	Emmen
+841074	Элгин	GB	Elgin
+372304	Эйдриан	US	Adrian
+1190403	Эдесса	TR	Edessa
+985556	Эрбандейл	US	Urbandale
+311307	Эд-Дамазин	SD	Ad-Damazin
+260089	Энс	AT	Enns
+577939	Эдуардсвилл	US	Edwardsville
+506450	Эппинген	DE	Eppingen
+311544	Этеквини	ZA	eThekwini Metropolitan Municipality
+733979	Энива	JP	Eniwa
+996569	Эль-Серрито	US	El Cerrito	Калифорния
+79434	Эль-Мираж	US	El Mirage
+27176	Эль-Баха	SA	Al Bahah
+730195	Эйн-Махель		Ein Mahil
+386567	Эйджакс	CA	Ajax
+10045	Эйсселстейн	NL	IJsselstein
+910616	Эболова	CM	Ebolowa
+52603	Эль-Ксар-эль-Кебир	MA	Ksar el-Kebir
+642088	Эрешин	BR	Erechim
+165662	Элбург	NL	Elburg
+43195	Эгль	CH	Aigle
+8972	Экатепек-де-Морелос	MX	Ecatepec de Morelos
+345921	Эйда	US	Ada	Оклахома
+569648	Эшборн	DE	Eschborn
+945363	Эргани	TR	Ergani
+337539	Эль-Ашир-мин-Рамадан	EG	10th of Ramadan City
+294783	Эринген	DE	Öhringen
+2752	Эльде	DE	Oelde
+31594	Эр-Рамта	JO	Ar Ramtha
+11301	Эннепеталь	DE	Ennepetal
+105344	Этумби	CG	Etoumbi
+209128	Эннис	IE	Ennis
+22873	Эбербах	DE	Eberbach
+408537	Эрдри	CA	Airdrie
+1796277	Эунаполис	BR	Eunápolis
+871241	Эванстон	US	Evanston	Вайоминг
+1029159	Этимесгут	TR	Etimesgut district
+1344696	Энтерпрайз	US	Enterprise	Невада
+198427	Электроугли	RU	Elektrougli
+79489	Эль-Дорадо	US	El Dorado	Арканзас
+253003	Эберсберг	DE	Ebersberg
+505920	Эрбах	DE	Erbach	Баден-Вюртемберг
+946319	Элизабеттаун	US	Elizabethtown
+9967	Эйтгест	NL	Uitgeest
+77056	Эдам	NL	Edam
+82539	Эппельхайм	DE	Eppelheim
+80844	Эберсбах-ан-дер-Фильс	DE	Ebersbach an der Fils
+79237	Эслёв	SE	Eslöv
+1525330	Этах	IN	Etah
+580084	Эрдекан	IR	Ardakan	Йезд
+1017220	Эл-Рино	US	El Reno
+81561	Эль-Калафате	AR	El Calafate
+210065	Эриду	IQ	Eridu
+1018467	Элизабет-Сити	US	Elizabeth City
+985516	Элк-Ривер	US	Elk River
+80072	Элой	US	Eloy
+791279	Эйвон-Лейк	US	Avon Lake
+1020297	Эль-Тигре	VE	El Tigre
+54176	Эймсбери	US	Amesbury
+242757	Эрлингхаузен	DE	Oerlinghausen
+844042	Эли	US	Ely
+117181	Эльбистан	TR	Elbistan
+1956376	Эли		Eli
+11064	Эрвитте	DE	Erwitte
+1017183	Эригабо		Erigavo
+791271	Эйвон	US	Avon	Огайо
+12440	Экло	BE	Eeklo
+285420	Эдремит	TR	Edremit	Ван
+53901	Энгер	DE	Enger
+1876560	Эйпекс	US	Apex
+427646	Эль-Мардж	LY	encampment of Al Marj
+186362	Эмбу	KE	Embu
+282461	Эймёйден	NL	IJmuiden
+819653	Эна	JP	Ena
+426646	Эль-Хасаб	OM	Khasab
+730938	Элликотт-Сити	US	Ellicott City
+584473	Эльстерверда	DE	Elsterwerda
+577958	Эффингхем	US	Effingham
+275193	Эльтвилле-ам-Райн	DE	Eltville am Rhein
+2326109	Элькана		Elkana
+255201	Эггенфельден	DE	Eggenfelden
+27242	Эль-Ула	SA	Al-Ula
+2760	Эннигерло	DE	Ennigerloh
+1002900	Эдеа	CM	Edéa
+571748	Эрбах	DE	Erbach	Гессен
+1003798	Эри	US	Erie	Колорадо
+878237	Этавах	IN	Etawah
+1762816	Эрбана	US	Urbana	Огайо
+45347	Эпштайн	DE	Eppstein
+4615	Эльсдорф	DE	Elsdorf
+213071	Элва	EE	Elva
+918800	Элешкирт	TR	Eleşkirt
+867603	Эт-Тур	EG	El-Tor
+643166	Элигудерз	IR	Aligudarz
+506871	Эттенхайм	DE	Ettenheim
+911358	Эбебийин	GQ	Ebibeyin
+571737	Эстрих-Винкель	DE	Oestrich-Winkel
+515527	Энген	DE	Engen
+2920239	Эльяхин		Elyakhin
+2353905	Эль-Кайм	IQ	Al-Qa'im
+699616	Эбензе-ам-Траунзе	AT	Ebensee am Traunsee
+1774629	Эрвин	GB	Irvine
+1022872	Эсканаба	US	Escanaba
+168511	Эндинген	DE	Endingen am Kaiserstuhl
+1389138	Элизабеттон	US	Elizabethton
+71141	Эдеран	DE	Oederan
+1507694	Эфрейта	US	Ephrata
+990109	Эннискиллен	GB	Enniskillen
+389298	Эберн	DE	Ebern
+502401	Эрленбах-ам-Майн	DE	Erlenbach am Main
+14453	Эйильсстадир	IS	Egilsstaðir
+1007093	Эксмут	GB	Exmouth
+36219	Эль-Бурайка	LY	Brega
+646396	Эбрайхсдорф	AT	Ebreichsdorf
+630677	Эль-Дорадо	US	El Dorado	Канзас
+1325037	Эльазар		Elazar
+1001036	Эрэн-Хото	CN	Erenhot
+1006582	Эшленд	US	Ashland
+1020192	Эйтенхахе	ZA	Uitenhage
+1998355	Эрлангер	US	Erlanger
+165718	Эйдел	US	Adel	Айова
+556312	Эттинген	DE	Oettingen in Bayern
+46845	Эльсниц	DE	Oelsnitz	Саксония
+1822804	Эт-Табка	SY	Tabqa
+572392	Эркнер	DE	Erkner
+42284	Эсферайен	IR	Esfarayen
+307399	Эстринген	DE	Östringen
+373546	Эстервилл	US	Estherville
+134086	Эль-Джауф	LY	Al Jawf
+2777543	Эц-Эфраим		Etz Efraim
+504585	Эберманштадт	DE	Ebermannstadt
+2917274	Эйн-Киния		Ein Qiniyye
+3593	Эштаоль		Eshtaol
+503648	Эккенталь	DE	Eckental
+30616	Эредия	CR	Heredia
+1911759	Эмирдаг	TR	Emirdağ
+286554	Электренай	LT	Elektrėnai
+993164	Эпсом	GB	Epsom
+1007885	Элк-Сити	US	Elk City
+990504	Эксетер	US	Exeter
+754338	Элктон	US	Elkton
+1012929	Эрзинь	TR	Erzin
+122872	Эльмхульт	SE	Älmhult
+10037	Эмнес	NL	Eemnes
+470299	Эймсбери	GB	Amesbury
+988735	Эмметт	US	Emmett
+506773	Эльцах	DE	Elzach
+328455	Элк-Гров-Виллидж	US	Elk Grove Village
+269499	Эссенбах	DE	Essenbach
+1867822	Эр-Растан	SY	Al-Rastan
+1011600	Элсмир-Порт	GB	Ellesmere Port
+2075643	Элсуэрт	US	Ellsworth
+1755395	Эпитасиуландия	BR	Epitaciolândia
+1027743	Эскаланте	PH	Escalante
+504596	Эрбендорф	DE	Erbendorf
+198753	Эртиль	RU	Ertil
+537985	Эденкобен	DE	Edenkoben
+865506	Этадзима	JP	Etajima
+683465	Эрв	BE	Herve
+312307	Эль-Азизия	LY	‘Aziziya
+502812	Эггольсхайм	DE	Eggolsheim
+212686	Эйон	GR	Aigio
+991257	Эдмундстон	CA	Edmundston
+177298	Эрдек	TR	Erdek
+2890437	Элон-Море		Elon Moreh
+919547	Эберку	IR	Abarkuh
+504534	Эльтман	DE	Eltmann
+1007665	Эсперанс	AU	Esperance
+2227289	Эджуотер	US	Edgewater	Флорида
+81656	Эскель	AR	Esquel
+14566	Эбикон	CH	Ebikon
+509338	Эзенс	DE	Esens
+1385982	Эсейса	AR	Ezeiza
+264256	Эргольдинг	DE	Ergolding
+1010533	Эстес Парк	US	Estes Park
+79487	Элба	US	Elba
+16123684	Эль-Хардж	SA	Al-Kharj
+2084814	Эпуэрт	ZW	Epworth
+985455	Эгалео	GR	Egaleo
+1896205	Эт-Телль-эль-Абьяд	SY	Tell Abyad
+959823	Экселсиор-Спрингс	US	Excelsior Springs
+1018839	Эспаньола	US	Española
+1164081	Эль-Фао	IQ	Al-Faw
+391071	Эвергрин-Парк	US	Evergreen Park
+720415	Эклид	IR	Eqlid
+408536	Эрдри	GB	Airdrie
+502786	Эшенбах	DE	Eschenbach in der Oberpfalz
+724283	Эссен	BE	Essen
+2229531	Элвуд	US	Elwood
+2375832	Эстеро	US	Estero
+1653954	Эйсселмонде	NL	IJsselmonde
+2323139	Энфилд	US	Enfield
+770653	Эль-Тарф	DZ	El Taref
+791269	Эйвон	US	Avon	Индиана
+1001905	Экшё	SE	Eksjö
+1023707	Эпе	NG	Epe
+571423	Эссен	DE	Essen	Нижняя Саксония
+888926	Эседабад	IR	Asadabad
+374701	Эбино	JP	Ebino
+1013462	Эльмалы	TR	Elmalı
+504544	Эллинген	DE	Ellingen
+509939	Эльсфлет	DE	Elsfleth
+381811	Эрцен	DE	Aerzen
+3057873	Эскалон	US	Escalon
+518719	Эльце	DE	Elze
+6172	Эхтяри	FI	Ähtäri
+586387	Эфорие	RO	Eforie
+258844	Эргольдсбах	DE	Ergoldsbach
+57876	Эренфридерсдорф	DE	Ehrenfriedersdorf
+980396	Эль-Ахмади	KW	Al Ahmadi
+311341	Эль-Хаса	SA	Al-Ahsa Oasis
+668316	Эбисфельде-Веферлинген	DE	Oebisfelde-Weferlingen
+503009	Эбенсфельд	DE	Ebensfeld
+353662	Эйдел	US	Adel	Джорджия
+162989	Эберсбах-Нойгерсдорф	DE	Ebersbach-Neugersdorf
+641706	Эхидо	VE	Ejido
+310751	Эль-Кусейр	EG	El-Quseir
+502996	Эльзенфельд	DE	Elsenfeld
+785071	Эрни	FR	Hergnies
+2550996	Эт-Тафила	JO	Tafilah
+1013673	Элкхорн	US	Elkhorn
+1917854	Эскиль	TR	Eskil
+81735	Эльстра	DE	Elstra
+374768	Эс-Зибадан	SY	Al-Zabadani
+544939	Энфилд	GB	Enfield
+286843	Эш-Шихр	YE	al-Shihr	Хадрамаут
+3300920	Элмонт	US	Elmont
+79624	Эвергрин	US	Evergreen	Алабама
+1021687	Эвозмон	GR	Evosmos
+460736	Эль-Амадия	IQ	Amedi
+867503	Эймори	US	Amory
+69716	Экюблан	CH	Ecublens
+390360	Эребуни	AM	Erebuni District
+384083	Экерё	SE	Ekerö
+1869391	Элбертон	US	Elberton
+1752951	Эль-Байда	YE	Al Bayda'
+1628817	Эрвас	ES	Hervás
+2916646	Эйн-Дор		Ein Dor
+2603725	Энджелс-Кэмп	US	Angels Camp
+2920304	Элишама		Elishama
+2317068	Эн-Набк	SY	Al-Nabek
+985233	Эдгартаун	US	Edgartown
+989465	Эмметсберг	US	Emmetsburg
+973102	Эдна	US	Edna
+888711	Эстехбанат	IR	Estahban
+539565	Эммельсхаузен	DE	Emmelshausen
+505214	Эмскирхен	DE	Emskirchen
+1773455	Эльвенд	IR	Alvand
+255175	Эфердинг	AT	Eferding
+572034	Эггезин	DE	Eggesin
+2574863	Эль-Курна	IQ	Al-Qurnah
+195410	Эль-Кусайр	SY	Al-Qusayr
+990775	Эппинг	GB	Epping
+533374	Энтерпрайз	US	Enterprise	Орегон
+538738	Энсли	US	Ensley
+68367	Эш	CH	Aesch
+2890527	Эйлон		Eilon
+586434	Эгирдир	TR	Eğirdir
+195686	Эль-Сальвадор	PH	El Salvador
+2069422	Эйвон	US	Avon	Колорадо
+2695538	Эджвуд	US	Edgewood	Кентукки
+518929	Элдора	US	Eldora
+57885	Эльтерлайн	DE	Elterlein
+287204	Эрлензе	DE	Erlensee
+649874	Эс-Сения	DZ	Es Senia
+755908	Эджвуд	US	Edgewood	Мэриленд
+46859	Эльстерберг	DE	Elsterberg
+666393	Эстемпюи	BE	Estaimpuis
+482749	Эфраим	US	Ephraim
+310844	Эль-Кусия	EG	El Quseyya
+969474	Эль-Кампо	US	El Campo
+755400	Элсмир	US	Elsmere
+1020025	Эгерсунн	NO	Egersund
+518240	Эльрих	DE	Ellrich
+952594	Элкинс	US	Elkins
+649694	Экс	FR	Aix-en-Pévèle
+177678	Эмпория	US	Emporia	Виргиния
+1000217	Эвлет	US	Eveleth
+503026	Эглофштайн	DE	Egloffstein
+2718461	Эджебшир	IR	Ajab Shir
+2650067	Эт-Телль	SY	Al-Tall
+659643	Эбсторф	DE	Ebstorf
+1190590	Энсино	US	Encino
+149651	Эджвар	GB	Edgware
+2232157	Эйткин	US	Aitkin
+1962471	Эройка-Карденас	MX	Heroica Cárdenas
+1915560	Эйда	US	Ada	Миннесота
+1324317	Эль-Лимон	VE	El Limón
+406064	Этрополь	BG	Etropole
+1029634	Эр-Рутба	IQ	Ar Rutba
+287343	Эн-Нухуд	SD	En Nahud
+1822816	Эль-Хаджар-эль-Асвад	SY	Al-Hajar al-Aswad
+666335	Эркелин	BE	Erquelinnes
+1004540	Эшме	TR	Eşme
+284179	Эбенталь	AT	Ebenthal in Kärnten
+610751	Энез	TR	Enez
+604576	Эзна	IR	Azna
+130207	Эрменек	TR	Ermenek
+132385	Эрух	TR	Eruh
+2631639	Эриха	SY	Ariha
+965101	Эмори	US	Emory
+629774	Элферс	US	Elfers
+498968	Эшпаргуш	CV	Espargos
+1348788	Энгару	JP	Engaru
+368958	Эйван	IR	Eyvan
+855060	Энч	HU	Encs
+1004241	Эссекс	US	Essex	Вермонт
+1814374	Эллиджей	US	Ellijay
+662378	Эберндорф	AT	Eberndorf
+1997321	Эдмонтон	GB	Edmonton
+310622	Эль-Махвит	YE	Al Mahwit
+842925	Эделень	HU	Edelény
+595811	Эрли	GB	Earley
+1934356	Эйда	US	Ada	Огайо
+1023322	Эгиль	TR	Eğil district
+97290974	Эд-Давадими	SA	Dawadmi
+791265	Эйвон	US	Avon	Коннектикут
+639119	Эрдестан	IR	Ardestan
+664419	Эльдорадо	US	Eldorado
+855040	Эрчи	HU	Ercsi
+286510	Эль-Гуна	EG	El Gouna
+1323928	Эль-Больсон	AR	El Bolsón
+4120519	Эль-Хавия	SA	Al Hawiyah
+146671	Эрит	GB	Erith
+932507	Элкейдер	US	Elkader
+310626	Эль-Гайда	YE	Al Ghaydah
+1332224	Эллингтон	US	Ellington
+3047556	Эдгбастон	GB	Edgbaston
+2111166	Эвергрин	US	Evergreen	Колорадо
+1613686	Эрнандо	US	Hernando
+2046537	Эшби-де-ла-Зуш	GB	Ashby-de-la-Zouch
+27359	Эль-Маджмаа	SA	Al Majma'ah
+2627738	Эрсенджан	IR	Arsanjan
+1988320	Эвинайонг	GQ	Evinayong
+176924	Эройка-Сьюдад-де-Кананеа	MX	Heroica Ciudad de Cananea
+1756956	Эрвал	BR	Herval
+953625	Эль-Фашн	EG	Al Fashn
+2312727	Эскарсега	MX	Escárcega
+3459600	Эндикотт	US	Endicott
+2362433	Эво	CG	Ewo
+1019060	Эйл	SO	Eyl
+2625453	Эштехард	IR	Eshtehard
+2549164	Эмлеш	IR	Amlash
+586805	Эджмор	US	Edgemoor
+687622	Эггерсдорф-Грац	AT	Eggersdorf bei Graz
+2210877	Эль-Бальяна	EG	El-Balyana
+1240765	Эгвекинот	RU	Egvekinot
+1341134	Энем	RU	Enem
+2342197	Экклс	GB	Eccles
+720652	Эвез	IR	Evaz
+725270	Эшфорд	GB	Ashford
+4703079	Эль-Карьятейн	SY	Al-Qaryatayn, Homs
+4119840	Эль-Менакил	SD	El Manaqil
+2561767	Эс-Санамейн	SY	Al-Sanamayn
+1018271	Эстеван	CA	Estevan
+774264	Ээнхана	NA	Eenhana
+13041	Эль-Табо	CL	El Tabo
+5603262	Эль-Кантара	EG	Al-Qantarah Gharb
+753828	Эссекс	US	Essex	Коннектикут
+1324181	Эль-Фуэрте	MX	El Fuerte
+940804	Эласон	GR	Elassona
+484956	Эгг-Харбор	US	Egg Harbor Township
+991600	Эчука	AU	Echuca
+1324653	Эль-Токуйо	VE	El Tocuyo
+1348738	Эсаси	JP	Esashi	Хоккайдо
+2272663	Элефтерио-Корделио	GR	Eleftherio-Kordelio
+1303631	Эйхейдзи	JP	Eiheiji
+2350519	Эль-Хай	IQ	Al-Hay
+643944	Эселуйе	IR	Asaluyeh
+2633407	Эмиркела	IR	Amirkola
+2297559	Эббу-Уэйл	GB	Ebbw Vale
+13040	Эль-Киско	CL	El Quisco
+746387	Эль-Вихия	VE	El Vigía
+1024929	Эройка-Каборка	MX	Heroica Caborca
+6807568	Эммен	NL	Emmen
+3544425	Эль-Марса	MA	El Marsa
+7467918	Эскуинапа-де-Идальго	MX	Escuinapa de Hidalgo
+2617100	Эрдекан	IR	Ardakan	Фарс
+220669	Эрдут	HR	Erdut
+934086	Эмпальме	MX	Empalme
+947442	Эденбридж	GB	Edenbridge
+1525086	Эль-Таблон	CO	El Tablón
+1368165	Эсперанса	AR	Esperanza
+718428	Эрлинь	TW	Erhlin Township
+1938572	Эль-Махмудия	EG	Mahmoudiyah
+659728	Элиникон	GR	Elliniko
+13037	Эль-Кармен	CL	El Carmen
+1018536	Экинёзю	TR	Ekinözü district
+4703973	Эль-Хамуль	EG	Al Hamool
+2038689	Эль-Хазм	YE	Al Hazm
+27769785	Эскуинтла	MX	Escuintla
+5350647	Эль-Бадари	EG	El Badari
+3696209	Эль-Хусн	JO	Al Husn
+968057	Эхрем	IR	Ahram
+4115380	Эсалем	IR	Asalem
+11010032	Эль-Мукаттам	EG	Al Mokattam
+3492826	Эд-Дайд	AE	Dhaid
+2320730	Эрадан	IR	Aradan
+2473978	Эде	NL	Ede
+3460473	Эндуэлл	US	Endwell
+1245502	Эс-Саллум	EG	Sallum
+643730	Эшкезер	IR	Ashkezar
+2053494	Эс-Сухне	SY	Al-Sukhnah
+2614216	Эбришем	IR	Abrisham
+2378028	Эмба	KZ	Embi
+1367851	Эскипазар	TR	Eskipazar
+1010175	Эрскин	GB	Erskine
+130580	Элст	NL	Elst
+3049730	Эль-Аюн-Сиди-Меллук	MA	El Aioun Sidi Mellouk
+2640064	Эрвингтон	US	Irvington
+14624862	Эль-Муглад	SD	Mujlad
+888756	Эшкенан	IR	Eshkanan
+1018515	Элбейли	TR	Elbeyli
+1023153	Эджеабат	TR	Eceabat
+1026982	Эль-Сальвадор	CU	El Salvador
+3645531	Эль-Марага	EG	El-Maragha
+287731	Эль-Тод	EG	El-Tod
+746681	Эгам	GB	Egham
+5600822	Эс-Санта	EG	El Santa
+3458276	Эль-Серрито	US	El Cerrito	Калифорния
+2423398	Эйванеки	IR	Eyvanki
+5599705	Эс-Сафф	EG	El Saff
+523618	Эдд	ER	Edd
+16957420	Эргене	TR	Ergene
+542678	Эр-Рустак	OM	Rustaq
+2604081	Эспелета	AR	Ezpeleta
+1016263	Экстон	US	Exton
+1002076	Эль-Торно	BO	El Torno
+297922	Эркелъюнга	SE	Örkelljunga
+2423545	Эсферверин	IR	Esfarvarin
+2652096	Эройка-Сьюдад-де-Тлахьяко	MX	Heroica Ciudad de Tlaxiaco
+2473420	Эхт	NL	Echt
+2265847	Элланд	GB	Elland
+793057	Эйлсфорд	GB	Aylesford
+657012	Эр-Рахад	SD	Ar Rahad
+719257	Эзендериан	IR	Azandarian
+2270015	Эш	GB	Ash	Суррей
+7283492	Эр-Рахмания	EG	Rahmaniya
+12242255	Эль-Айят	EG	El Ayyat
+1210596	Эсаси	JP	Esashi	Хоккайдо
+119559	Эльхотово	RU	Elkhotovo
+1002615	Эмералд	AU	Emerald
+2157505	Эшфилд	AU	Ashfield
+1026799	Эллон	GB	Ellon
+97291345	Эс-Сулайиль	SA	As-Sulayyil
+1346418	Эпаноми	GR	Epanomi
+2486621	Эгремонт	GB	Egremont
+2778889	Энар	IR	Anar
+5337831	Эджуотер	US	Edgewater	Мэриленд
+985485	Эппинг	AU	Epping
+2533865	Элиот	US	Eliot
+597906	Эрлс-Курт	GB	Earl's Court
+2686389	Элм-Гров	US	Elm Grove
+3740854	Эвертон	GB	Everton
+4533133	Этрек	TM	Etrek
+1025929	Экажево	RU	Ekazhevo
+50012179	Эль-Сальто	MX	El Salto	Халиско
+20134678	Энкарнасьон-де-Диас	MX	Encarnación de Díaz
+2502180	Эклсфилд	GB	Ecclesfield
+5385291	Эрдингтон	GB	Erdington
+5352072	Эль Сальто	MX	El Salto	Дуранго
+2418571	Элефтеруполис	GR	Eleftheroupoli
+15178902	Эш-Шаддада	SY	Al-Shaddadeh
+2613921	Элевидже	IR	Alavijeh
+1339496	Эмпуриабрава	ES	Empuriabrava
+5397608	Эсенгулы	TM	Esenguly
+406146	Эйнтри	GB	Aintree
+1007168	Эйсселмёйден	NL	IJsselmuiden
+4118953	Эль-Атариб	SY	Atarib
+1612134	Эрл-Шилтон	GB	Earl Shilton
+35969205	Эраклея	IT	Heraclea
+2448265	Эспита	MX	Espita
+2448212	Эсекьель-Монтес	MX	Ezequiel Montes
+2875020	Эр	AU	Ayr
+5414890	Экстон	GB	Euxton
+1612862	Экингтон	GB	Eckington
+2123282	Эклсхол	GB	Eccleshall
+2670191	Эмилиано-Сапата	MX	Emiliano Zapata
+225591	Элде	NL	Eelde
+718369	Эршуй	TW	Erhshui Township
+712925	Эрлунь	TW	Erlun Township
+3049816	Эль-Консехо	VE	El Consejo
+20219580	Эль-Грульо	MX	El Grullo
+4116151	Эз-Зульфи	SA	Al-Zulfi
+4119426	Эсхар	UA	Eskhar
+1616997	Эдлингтон	GB	Edlington
+1144317	Эхутла-де-Креспо	MX	Ejutla de Crespo
+97291223	Эль-Букайрия	SA	Ral
+1324420	Эль-Пальмар	ES	El Palmar
+4705043	Эль-Аюн	SA	Al `Uyun
+950200	Элдерсли	GB	Elderslie
+1006767	Эйншам	GB	Eynsham
+6019934	Эль-Вакф	EG	Al Waqf
+4702330	Эд-Дана	SY	Al-Dana
+3926683	Эжвинский район	RU	Ezhvinsky District
+493025	Эдсон	CA	Edson
+3720429	Эгина	GR	Aegina
+3335220	Эн-Нуайрия	SA	Al Nairyah
+276737	Элвач	IR	Alvach
+683126	Экали	GR	Ekali
+3049763	Эль-Кальяо	VE	El Callao
+994882	Эдвинстоув	GB	Edwinstowe
+2220778	Эшстед	GB	Ashtead
+12201321	Эль-Ибрахимия	EG	Al Ibrāhīmīyah
+2633377	Энабет	IR	Anabad
+2821566	Эбираман	GB	Aberaman
+1325042	Эльбан	RU	Elban
+5949897	Эль-Хусейния	EG	Husseiniya
+12188056	Эз-Зубайдия	IQ	Az Zubaydiyah
+2610999	Экворф	GB	Ackworth
+14144540	Эминь	CN	Emin Town
+1368694	Эссендон	AU	Essendon
+5377385	Энгадин	AU	Engadine
+27784800	Эцатлан	MX	Etzatlán
+3309131	Эмерсонс-Грин	GB	Emersons Green
+662172	Эглсклиф	GB	Egglescliffe
+9143904	Эль-Каида	YE	Al Qa`idah
+5332285	Экклстон	GB	Eccleston
+5350699	Эль-Афуэйн		El Afweyn
+7888876	Эль-Каа	LB	Qaa
+4677659	Эктон	GB	Acton
+4531837	Эндирей	RU	Endirey
+1334377	Элвуд	AU	Elwood
+4359837	Эмберан	IR	Anbaran
+723342	Эскот-Вейл	AU	Ascot Vale
+20217935	Эль-Ареналь	MX	El Arenal
+4674476	Эйком	GB	Acomb
+2421286	Эрдак	IR	Ardak
+27769743	Эль-Боске	MX	El Bosque
+20254659	Эль-Кинсе	MX	San Jose el Quince
+5653413	Эль-Хаклания	IQ	Haqlaniyah
+2657567	Эрлс-Бартон	GB	Earls Barton
+3051658	Элорса	VE	Elorza
+15178850	Эль-Латамна	SY	Al-Lataminah
+19931	Элстри	GB	Elstree
+1360265	Этчохоа	MX	Etchojoa
+3605914	Эдвик-ле-Стрит	GB	Adwick le Street
+12192739	Эль-Маравиа	YE	Al Marawi`ah
+3607473	Эль-Артавия	SA	Al Artaweeiyah
+1612237	Эндерби	GB	Enderby
+2804220	Эльвесия	AR	Helvecia
+648218	Энге	CH	Enge
+3049722	Эль-Аюн	TN	El Ayoun
+31576423	Эль-Вьехо	NI	El Viejo
+4531373	Эль-Кампанарио-и-Орадель	MX	El Campanario y Oradel
+305241	Эль-Кадмус	SY	Al-Qadmus
+6409891	Эсанбой	TJ	Sardorov Karakhan
+4164621	Эль-Авджам	SA	Al-Awjam
+4702405	Эль-Фуа	SY	Al-Fu'ah
+12184911	Эт-Турба	YE	At Turbah
+4678136	Эд-Дис	YE	Ad Dis
+4532481	Эркен-Шахар	RU	Erken-Shakhar
+3624950	Эсгерабад	IR	Asgharabad
+2412778	Эль-Робле	CR	El Roble
+20226880	Эстасьон-Мануэль	MX	Estación Manuel
+12206894	Эль-Хадер	SY	Al-Hadher
+97291287	Эль-Хурма	SA	Al Khurmah, Makkah
+4704123	Эль-Джарадия	SA	Al Jaradiyah
+5397756	Эш	GB	Esh	Дарем
+4531402	Эль-Триунфо	MX	El Triunfo
+12104115	Эски-Яккабаг	UZ	Eski Yakkabog‘
+4561750	Эль-Кутайлибия	SY	Al-Qutailibiyah
+3057422	Эрп	NL	Erp
+12185085	Эт-Таманиа	SY	Al-Tamanah
+2266985	Эссингтон	GB	Essington
+430876	Эль-Мазьюна	OM	Al-Mazyunah
+3540888	Эль-Джанудия	SY	Al-Janudiyah
+3607528	Эль-Маснаа	OM	Al-Musannah
+943960	Эшчерч	GB	Ashchurch
+3894879	Эдиссия	RU	Edissiya
+43609	Эхенд	IR	Akhand
+20248604	Эхидо-Бенито-Хуарес	MX	Ejido Benito Juárez
+12187648	Эр-Рахида	YE	Ar Rahidah
+23048600	Эль-Хаир	SA	Al Hair
+5366792	Элмайра	CA	Elmira
+49927555	Эль-Парраль	MX	El Parral
+5820892	Эль-Астильеро	ES	El Astillero
+19934508	Эрхирик	RU	Erkhirik
+20004026	Эль-Рефихио	MX	El Refugio
+32188864	Эс-Саджир	SA	Sajer
+4704336	Эль-Мадая	SA	Al Madaya
+985145	Эхидо-де-Трейнта-и-Трес	UY	Ejido de Treinta y Tres
+4531766	Энгель-Юрт	RU	Engel-Yurt
+4532712	Эскалерильяс	MX	Escalerillas
+12189168	Эш-Шувайриф	LY	Al Shuwairif
+5366928	Элмтон	GB	Elmton
+21054015	Эль-Рама	NI	El Rama
+4702714	Эль-Хурайба	YE	Al-Khuraybah
+3049796	Эль-Чапарро	VE	El Chaparro
+31868833	Эд-Дарб	SA	Ad Darb
+4533373	Эшангузар	UZ	Eshanguzar
+12188149	Эз-Зухра	YE	Az Zuhrah
+12189838	Эт-Тайиба	JO	Al Taiyibe
+12193329	Эль-Мутайрифи	SA	Al-Mutayrifi
+4530072	Эйнсли	AU	Ainslie
+12185893	Эль-Хайит	SA	Al Hayit
+12187303	Эд-Дурайхими	YE	Ad Durayhimi
+12187948	Эр-Рауда	YE	Ar Rawdah
+31576409	Эль-Саусе	NI	El Sauce
+6728515	Эш-Шукайк	SA	Ash Shuqayq
+12190610	Эль-Исавия	SA	Al Isawiyah
+21053638	Эль-Айоте	NI	El Ayote
+20024719	Эль Ригеро	NI	Barrio Riguero
+97300483	Эш-Шимасия	SA	Al Shimasiyah
+4532494	Эркен-Шахарское сельское поселение	RU	Erken-Shakharskoye rural settlement
+31545653	Эль-Хикаро	NI	El Jícaro
+137660243	Эскипулас	NI	Esquipulas

@@ -1,0 +1,734 @@
+64	برلين	DE	Berlin		ولايه برلين
+61	واشنطن العاصمة	US	Washington, D.C.
+270	وارسو	PL	Warsaw
+11746	ووهان	CN	Wuhan
+23661	ويلينغتون	NZ	Wellington
+23661	ويلينغتون	NZ	Wellington		ولينغتون
+23661	ويلينغتون	NZ	Wellington		ويلنغتون
+23661	ويلينغتون	NZ	Wellington		ويلينجتون
+3777	واغادوغو	BF	Ouagadougou
+3935	ويندهوك	NA	Windhoek
+34664	هيروشيما	JP	Hiroshima		ولايه هيروشيما
+580	وودج	PL	Łódź
+79980	فاراناسي	IN	Varanasi		وارانسي
+2135	وينيبيغ	CA	Winnipeg
+131818	وهران	DZ	Oran
+3955	فايمار	DE	Weimar		وايمار
+49266	ويتشيتا	US	Wichita
+49266	ويتشيتا	US	Wichita		ويتشيتا كانساس
+3014	فولفسبورغ	DE	Wolfsburg		ولفسبورغ
+3014	فولفسبورغ	DE	Wolfsburg		ولفسبورج
+83061	وان	TR	Van
+83965	ولاية قوجالة	TR	Kocaeli Province
+42651	ووشي	CN	Wuxi
+81551	ولاية قونية	TR	Konya Province
+126269	ولفرهامبتن	GB	Wolverhampton
+126269	ولفرهامبتن	GB	Wolverhampton		وولفرهامبتن
+170047	سامراء	IQ	Samarra		واسالوا اهل الذكر
+132679	ويلمستاد	CW	Willemstad
+174224	ويلمنغتون	US	Wilmington	ديلاوير
+42635	ونجو	CN	Wenzhou
+49179	ورسستر	US	Worcester
+187861	ولونغونغ	AU	Wollongong
+2055	وايت هورس	CA	Whitehorse
+182625	وندسور	CA	Windsor
+182625	وندسور	CA	Windsor		ویندزور
+182625	وندسور	CA	Windsor		ويندزر اونتاريو
+182625	وندسور	CA	Windsor		وندزر اونتاريو
+182625	وندسور	CA	Windsor		وينزر اونتاريو
+1646181	ورسستر	GB	Worcester
+193802	وجدة	MA	Oujda
+49227	وينستون-سالم	US	Winston-Salem
+172157	ونشستر	GB	Winchester
+183551	وترفورد	IE	Waterford
+62337	وانادزور	AM	Vanadzor
+131612	فينر نويشتات	AT	Wiener Neustadt		واينر نوستادت
+359990	ووهو	CN	Wuhu
+25563103	ورنجل	IN	Warangal
+200747	واكاياما	JP	Wakayama
+220843	ولفس بي	NA	Walvis Bay
+373023	ويهاي	CN	Weihai
+128244	واكو	US	Waco
+163749	ويست بالم بيتش	US	West Palm Beach
+109374	وونسان	KP	Wonsan
+110732	واوب جيخ	PL	Wałbrzych
+223914	وبيتو	AO	Lobito
+2722762	الوار	IN	Alwar
+468782	وانكاشو	PE	Huancayo
+587085	إلورين	NG	Ilorin
+474868	ألور ستار	MY	Alor Setar
+499401	وارين	US	Warren	ميشيغان
+49178	واتربوري	US	Waterbury	كونيتيكت
+571652	واتشو	CN	Wuzhou
+659400	ويلمينغتون	US	Wilmington	كارولاينا الشمالية
+215633	وومجا	PL	Łomża
+46001	ألوشتا		Alushta
+249007	ووي	CN	Wuwei
+215733	وارينغتون	GB	Warrington
+52465	ويست فالي سيتي	US	West Valley City
+494728	ويست كوفينا	US	West Covina
+128349	ويتشيتا فولز	US	Wichita Falls
+948129	وستمنستر	US	Westminster	كولورادو
+336350	ولاية سقطو	NG	Sokoto
+2621587	ولاية خاتمة	SO	North East State of Somalia
+2598	واتفورد	GB	Watford
+212826	ويست بروميتش	GB	West Bromwich
+745594	ويلكس بار	US	Wilkes-Barre
+464955	وندزر، بيركشاير	GB	Windsor
+505208	ورزازات	MA	Ouarzazate
+208143	ويغان	GB	Wigan
+216638	ويكفيلد	GB	Wakefield
+462177	وايت بلينس	US	White Plains
+618643	وينا	AO	Luena
+816331	ودون تاني	TH	Udon Thani
+181314	وافر	BE	Wavre
+310893	الوكرة	QA	Al Wakrah
+274290	وترلو	FR	Wattrelos
+496381	واترلو	US	Waterloo	آيوا
+578289	وكغن	US	Waukegan
+549761	ووريك	GB	Warwick
+838791	ويتير	US	Whittier
+496368	ورکسام	GB	Wrexham
+459600	واغا واغا	AU	Wagga Wagga
+736742	ويمبلدون	GB	Wimbledon
+42131	وونجو	KR	Wonju
+49195	وارويك	US	Warwick	رود آيلاند
+504530	والسال	GB	Walsall
+570768	وهاي	CN	Wuhai
+52466	ويست جوردان	US	West Jordan
+276534	واو	SS	Wau
+94919	وكيشا	US	Waukesha
+574593	واري	NG	Warri
+493261	والنوت كريك	US	Walnut Creek
+862733	وارن	US	Warren	أوهايو
+22636	ويسيمبورغ	FR	Wissembourg
+267894	واكاناي	JP	Wakkanai
+852469	ورقلة	DZ	Ouargla
+2003323	وارنر روبينز	US	Warner Robins
+838759	ويستمينستير	US	Westminster
+639408	واترلو	CA	Waterloo	أونتاريو
+497731	ويران شهر	TR	Viranşehir
+671348	وورثينغ	GB	Worthing
+222338	والا والا	US	Walla Walla
+54219	ويست هيفن	US	West Haven
+837129	ووودلاند	US	Woodland
+518985	ورامين	IR	Varamin
+943270	ولاية صحار	OM	Sohar
+212283	ولز	GB	Wells
+661619	وايمث	GB	Weymouth
+744239	وانجاري	NZ	Whangārei
+1642636	الوادي, الجزائر	DZ	El Oued
+645475	وكساهاتشي	US	Waxahachie
+1055854	ويستفيلد	US	Westfield	ماساتشوستس
+646225	ووكينغ	GB	Woking
+913543	واتسونفيل	US	Watsonville
+68305	ويتزيكون	CH	Wetzikon
+1915327	ولاية نزوى	OM	Nizwa
+923861	ويست دي موينز	US	West Des Moines
+49190	والثام	US	Waltham
+569904	واهيغويا	BF	Ouahigouya
+862672	وودبوري	US	Woodbury
+1016159	ويليامسبورت	US	Williamsport
+737270	ولاية صور	OM	Sur
+166481	ويست لافاييت	US	West Lafayette
+838112	ويلينغ	US	Wheeling	فيرجينيا الغربية
+969300	ويستلاند	US	Westland
+54172	وترتاون	US	Watertown
+948050	ولاية السيب	OM	Seeb
+79957	واسيلا	US	Wasilla
+970527	ويذرفورد	US	Weatherford	تكساس
+773527	وينونا	US	Winona	منيسوتا
+54195	ويماوث	US	Weymouth
+209126	ويكسفورد	IE	Wexford
+492346	ويليامزبرغ	US	Williamsburg
+850979	والنوت	US	Walnut
+845623	وستون سوبرمير	GB	Weston-super-Mare
+64077	ويل	CH	Wil
+492355	وينشستر	US	Winchester	فرجينيا
+575315	ويتون	US	Wheaton	إلينوي
+950205	ويست نيو يورك	US	West New York
+586762	ويستبورت	US	Westport	كونيتيكت
+958596	وينتاتشي	US	Wenatchee
+990644	وستون	US	Weston	فلوريدا
+983600	ويست ساكرامينتو	US	West Sacramento
+989567	ووستير	US	Wooster
+389483	وست ألس	US	West Allis
+27576	ويتينغين	CH	Wettingen
+1999172	ويليستون	US	Williston	داكوتا الشمالية
+54174	ووبرن	US	Woburn
+1000679	ووكينغهام	GB	Wokingham
+837105	وكياه	US	Ukiah
+82911	وينشتات	DE	Weinstadt
+658058	واكو	JP	Wakō-shi
+595348	ويلسون	US	Wilson
+1378026	واتيرتاون	US	Watertown
+80050	ويست ممفيس	US	West Memphis
+448047	ألوبكا		Alupka
+1022953	وايومنغ	US	Wyoming
+492796	واباكونيتا	US	Wapakoneta
+54276	ونسوكت	US	Woonsocket
+1778769	وينتر هافن	US	Winter Haven
+1012128	ويستفيلد	US	Westfield	إنديانا
+985255	واسكو	US	Wasco
+1065503	ووترتاون	US	Watertown	داكوتا الجنوبية
+620323	ويلي	US	Wylie
+39542	واردنيس	AM	Vardenis
+250733	وا	GH	Wa
+254835	وادي غاشتاين	AT	Bad Gastein
+146858	ويمبلي	GB	Wembley
+203122	ويستلر، كولومبيا البريطانية	CA	Whistler
+991162	وودستوك	US	Woodstock	إلينوي
+932601	ويست أورنج	US	West Orange
+1006865	واواتوسا	US	Wauwatosa
+1026613	وزير أباد	PK	Wazirabad
+1986492	ويلمر	US	Willmar
+998675	واوسو	US	Wausau
+80859	ونتزفيل	US	Wentzville
+959761	وارنسبورغ	US	Warrensburg
+386338	ويتبي	CA	Whitby
+648835	ويلدومار	US	Wildomar
+287382	وستفيلد	US	Westfield
+706029	وايللا	AU	Whyalla
+2797172	وودستوك	US	Woodstock	جورجيا
+705867	وارنامبول	AU	Warrnambool
+140006	ويست ليك	US	Westlake
+7959265	وادي السلقا		Wadi as-Salqa
+755018	وستمنستر	US	Westminster	ماريلند
+673010	وارابي	JP	Warabi
+994465	ويت ريدج	US	Wheat Ridge
+1762801	ويلسونفيل	US	Wilsonville
+983426	وينيموكا	US	Winnemucca
+755056	والدورف	US	Waldorf
+80072	إلوي	US	Eloy
+2003303	ويست سبرينغفيلد	US	West Springfield	ماساتشوستس
+949651	ويلمنغتون	US	Wilmington	أوهايو
+730791	وجير	KE	Wajir
+1001721	ويست فارغو	US	West Fargo
+774750	ويلاوس	US	Willows
+932097	ويست لين	US	West Linn
+992652	ويلنغتون	US	Wellington
+54170	وينثروب	US	Winthrop
+986852	ويندسور	US	Windsor
+852778	ويتبي	GB	Whitby
+1762847	وودبورن	US	Woodburn
+1015672	وانجانوي	NZ	Whanganui
+823896	واجيما، إيشيكاوا	JP	Wajima
+663724	وستبروك	US	Westbrook
+989967	واباش	US	Wabash
+755745	والينغفورد	US	Wallingford
+989459	ويست بيند	US	West Bend
+988914	ورثينغتون	US	Worthington
+917589	ويست ريتشلاند	US	West Richland
+1873442	ويرتون	US	Weirton
+997170	ووترفيل	US	Waterville
+475443	وايلدوود	US	Wildwood	ميزوري
+474655	ويستلاك فيلاج	US	Westlake Village
+1986513	وايت بير ليك	US	White Bear Lake
+426646	ولاية خصب	OM	Khasab
+79727	وينسلو	US	Winslow
+2233932	ويسترفيل	US	Westerville
+578301	ويلميت	US	Wilmette
+787317	وجياكو	CN	Wujiaqu
+19789	ولوين جاردن سيتي	GB	Welwyn Garden City
+501779	واينيسبورو	US	Waynesboro	فرجينيا
+1010244	وست تشستر	US	West Chester
+2443384	ويندر	US	Winder
+2233824	ويلوبي	US	Willoughby
+1914068	واوكي	US	Waukee
+482386	واشنطن	US	Washington	يوتا
+1012003	وندسور	US	Windsor
+2173029	ودورد	US	Woodward
+1994673	ويست بوينت	US	West Point	مسيسيبي
+1022741	ويدنس	GB	Widnes
+1006232	وولوتش	GB	Woolwich
+985302	وينشستر	US	Winchester	كنتاكي
+637246	وايباهو	US	Waipahu
+1025649	وورسيستر	ZA	Worcester
+530067	ويست ملبورن	US	West Melbourne
+992560	وارسو	US	Warsaw	إنديانا
+594697	واشنطن	US	Washington	بنسيلفانيا
+594249	وايندوت	US	Wyandotte
+2087831	وايلوكو	US	Wailuku
+1926837	وورثينغتون	US	Worthington
+935043	ويلينغ	US	Wheeling	إلينوي
+606307	وودونغا	AU	Wodonga
+1370292	واشنطن هايتس	US	Washington Heights
+986371	واشوغال	US	Washougal
+2272266	ألوها	US	Aloha
+983796	وينترست	US	Winterset
+2293751	الولجة		al-Walaja
+615027	وايكروس	US	Waycross
+1027105	ودبيري	US	Woodbury
+986378	وودإنفيل	US	Woodinville
+976553	ويسلاكو	US	Weslaco
+26446	وايتفيش	US	Whitefish	مونتانا
+1251261	واه كينت	PK	Wah Cantonment
+761885	واشنطن	US	Washington	ميزوري
+2089711	وايت هول	US	Whitehall
+966271	وست بلينز	US	West Plains
+20050793	وادي الفارعة		Wadi al-Far'a
+984177	ووودسيد	US	Woodside
+1024728	وانجارتا	AU	Wangaratta
+1375929	ودبريدغ	US	Woodbridge	فرجينيا
+79864	ويليامز	US	Williams
+79433	ويتومبكا	US	Wetumpka
+291333	آلوكسني	LV	Alūksne
+628263	وينفيلد	US	Winfield	كانساس
+986857	وينتيرس	US	Winters
+915429	ولتة	TR	Oltu
+774784	وينشستر	US	Winchester	نيفادا
+2086353	وزير كوبري	TR	Vezirköprü
+580487	ويست شيكاغو	US	West Chicago
+2415345	إلوفيسك		Ilovaisk
+533317	ويليسلي	US	Wellesley
+2003600	والتون أون تيمز	GB	Walton-on-Thames
+845469	ورلاند	US	Worland
+2022236	ويك فورست	US	Wake Forest
+125225	واين	US	Wayne
+2036838	ويست سانت بول	US	West St. Paul
+943352	ويبستر غروفز	US	Webster Groves
+2233911	وادزورث	US	Wadsworth
+424773	ويلاند	CA	Welland
+575546	وود دايل	US	Wood Dale
+956218	وارينتون	US	Warrenton	ميزوري
+575163	واشنطن	US	Washington	إلينوي
+2136238	ويست كارولتون	US	West Carrollton
+754078	ويليمانتيك	US	Willimantic
+2009757	وودلاند بارك	US	Woodland Park
+514160	ويسير	US	Weiser
+1251249	وهاري	PK	Vehari
+982228	واتوغا	US	Watauga
+1380709	وترفليت	US	Watervliet
+974074	واكتاني	NZ	Whakatāne
+1999182	واشنطن	US	Washington	إنديانا
+991443	وينتشتر	US	Winchester
+1207479	ووترتاون	US	Watertown	ويسكونسن
+1026008	واشنطن	US	Washington	كارولاينا الشمالية
+780923	والاسي	GB	Wallasey
+1003702	ويسكونسن رابيدز	US	Wisconsin Rapids
+1253628	وايك	AM	Vayk
+1012951	وركلا	IN	Varkala
+660935	واتينز	AT	Wattens
+1996092	واهبتون	US	Wahpeton
+663854	وغالالا	US	Ogallala
+988116	ورتجة	TR	Ortaca
+987118	واسيكا	US	Waseca
+1914026	ويبستر سيتي	US	Webster City
+1016595	وينتكا	US	Winnetka
+1020589	وودبريدج	US	Woodridge
+1812554	وست مونت	US	Westmont
+1898611	ويستمونت	US	Westmont
+158275	وارنسدورف	CZ	Varnsdorf
+604851	واوسون	US	Wauseon
+2890437	آلون موريه		Elon Moreh
+996036	ويفرلي	US	Waverly	آيوا
+2203766	واشنطن كورت هاوس	US	Washington Court House
+2542048	ويذرفورد	US	Weatherford	أوكلاهوما
+989456	واشنطن	US	Washington	آيوا
+1280233	ويست وارويك	US	West Warwick
+2091217	وادي الحمام		Hamaam
+852528	ود مدني	SD	Wad Madani
+966405	ويب سيتي	US	Webb City
+537120	ووكر	US	Walker	ميشيغان
+1018448	واشنطن	GB	Washington
+2600861	واتيرفورد	US	Waterford
+2374047	ويست كولومبيا	US	West Columbia
+2714334	واغونر	US	Wagoner
+697083	وولفورت	AT	Wolfurt
+983837	ويليامزتاون	US	Williamstown	ماساتشوستس
+996556	ويكنبورغ	US	Wickenburg
+3300204	ويست سينيكا	US	West Seneca
+970540	وارتون	US	Wharton	تكساس
+1003689	ويفلاند	US	Waveland
+2076167	وارنسفيل هايتس	US	Warrensville Heights
+2229531	إلوود	US	Elwood	إنديانا
+80134	ويني	US	Wynne
+534571	وادي العين	MT	Marsaskala
+969613	وايت ستليمينت	US	White Settlement
+602426	وزان	MA	Ouazzane
+1023024	واكونيا	US	Waconia
+2787872	وايت هاوس	US	White House
+535870	واترلو	US	Waterloo	إلينوي
+1020997	وادي السير	JO	Wadi Al-Seer
+1755283	وهران	AR	San Ramón de la Nueva Orán
+2944819	واكو-كونغو	AO	Waku-Kungo
+973033	ويبستر	US	Webster
+79661	وارين	US	Warren	أركنساس
+185601	وود ريفر	US	Wood River
+79910	والنوت ريدج	US	Walnut Ridge
+986884	ووودلاكي	US	Woodlake
+2116622	ويلوويك	US	Willowick
+2281091	وركشوب	GB	Worksop
+2022289	وينزفيل	US	Waynesville
+2426909	ويكفيلد	US	Wakefield
+1924119	ويت بارك	US	Waite Park
+1778949	والسنبورغ	US	Walsenburg
+964785	وايتستابل	GB	Whitstable
+740865	وادي حلفا	SD	Wadi Halfa
+311341	واحة الأحساء	SA	Al-Ahsa Oasis
+2323325	ويتني	US	Whitney
+1184834	وارن	US	Warren	بنسيلفانيا
+1003815	ولينغتون	US	Wellington
+660140	واهو	US	Wahoo
+982459	ويست يونيفرسيتي بلايس	US	West University Place
+960131	ويكلايف	US	Wickliffe
+1961905	ولنغتون	US	Wellington
+2685585	ويليامس	US	Williams
+985254	ويد	US	Weed
+3240940	وار أكريس	US	Warr Acres
+2224043	وارينتون	US	Warrenton	أوريغن
+1028023	ويسترلي	US	Westerly
+951858	ويلمنجتون	US	Wilmington
+1004578	وارتو	TR	Varto
+956989	وين	US	Wayne
+482876	وودز كروس	US	Woods Cross
+993232	وينوسكي	US	Winooski
+623241	واترلو	SL	Waterloo
+1842497	وودهيفن	US	Woodhaven
+482675	ويست بوينت	US	West Point	يوتا
+1570484	وايتووتر	US	Whitewater
+1191430	وودلاند	US	Woodland
+1898553	ويلوبروك	US	Willowbrook	كاليفورنيا
+575268	واتسكا	US	Watseka
+1642364	وودستوك	CA	Woodstock
+2677877	ويكسوم	US	Wixom
+589670	وينسفيل	US	Waynesville
+139497	ويسماونت	CA	Westmount
+595299	وست تشتر	US	Westchester
+738229	ويليامزبورغ	US	Williamsburg
+732407	وينونا	US	Winona	مسيسيبي
+483598	ويست هافن	US	West Haven
+1998384	واتفورد سيتي	US	Watford City
+1021563	ويكوف	US	Wyckoff
+575514	ويست فرانكفورت	US	West Frankfort
+1719317	ويست بوينتي فالي	US	West Puente Valley
+2152253	ويست ميامي	US	West Miami
+655926	ويست كارسون	US	West Carson
+1957613	وينتر غاردينس	US	Winter Gardens
+576023	وارينفيل	US	Warrenville
+2334435	ويليتس	US	Willits
+1538358	وركنطن	GB	Workington
+282815	ويومينغ	US	Wyoming
+752111	وودستوك	GB	Woodstock
+727095	ويست مونرو	US	West Monroe
+2012613	وينشستر	US	Winchester	تينيسي
+990166	ويتني	GB	Witney
+1012481	وايتهفن	GB	Whitehaven
+958464	ويندوم	US	Windom
+2155989	ويست بارك	US	West Park
+1075889	واكبا-كو	JP	Wakaba-ku
+79555	ويفر	US	Weaver
+1947455	الوقف الكبير	TR	Vakfıkebir
+1507767	واباتو	US	Wapato
+990893	واوكون	US	Waukon
+3708823	وارويك	US	Warwick	نيويورك
+2196019	ويلوبي هيلز	US	Willoughby Hills
+754085	وينستد	US	Winsted
+1087067	وايلدوود	US	Wildwood	نيوجيرسي
+817481	ويذربي	GB	Wetherby
+1924228	وادينا	US	Wadena
+2666737	وسترن سبرينغ	US	Western Springs
+1012502	ويك	GB	Wick
+2273139	ويغينز	US	Wiggins
+1282929	واينيسبورو	US	Waynesboro	جورجيا
+386170	ويستبورو	US	Westborough
+1754096	ويبريج	GB	Weybridge
+967311	ويست بوينت	US	West Point	نبراسكا
+315687	ألوغينسان	PH	Aloguinsan
+1724990	وادي زم	MA	Oued Zem
+925462	والنوت بارك	US	Walnut Park
+662047	ويست يونيون	US	West Union
+483256	واشنطن تراس	US	Washington Terrace
+950050	وتاسكوين	CA	Wetaskiwin
+2022331	واكسهو	US	Waxhaw
+976770	ويست أوديسا	US	West Odessa
+608293	وودستوك	US	Woodstock	نيويورك
+79521	ووريور	US	Warrior
+2233885	ويلارد	US	Willard	أوهايو
+166186	واشنطن	US	Washington	جورجيا
+583115	وينتون	US	Winton
+2304357	ويستوود	US	Westwood	ماساتشوستس
+3240303	ويوكا	US	Wewoka
+1413686	وايانا	US	Waianae
+629056	وايت روك، كولومبيا البريطانية	CA	White Rock
+1570163	واوبون	US	Waupun
+1017331	ويستبورت	IE	Westport
+982230	ويست	US	West
+579020	وولف بوينت	US	Wolf Point
+3345317	الوحدة الفرعية لبهانجا	BD	Bhanga Upazila
+3458875	وينستون	US	Winston
+79444	وايت هال	US	White Hall
+79381	والدرون	US	Waldron
+2725722	والتربورو	US	Walterboro
+2371726	وويومينغ	US	Wyoming
+1569794	واوباكا	US	Waupaca
+1377064	ويست سبرينغفيلد	US	West Springfield	فرجينيا
+79450	ويلكوكس	US	Willcox
+955566	وندسور هايتس	US	Windsor Heights
+971979	وارينتون	US	Warrenton	فرجينيا
+2049231	ويلند	US	Wayland
+3052936	واتونغا	US	Watonga
+979761	ويلينغتون	US	Wellington
+2396722	ويلتون	US	Wilton
+612217	واباشا	US	Wabasha
+981404	وودواي	US	Woodway
+913413	ويسكونسن ديلز	US	Wisconsin Dells
+1522576	وينديل	US	Wendell	أيداهو
+979821	ويلر	US	Wheeler
+953647	ويلارد	US	Willard	ميزوري
+2310089	ألوئز	US	Allouez
+19792	ور	GB	Ware
+1088847	وارتون	US	Wharton	نيوجيرسي
+2740499	ويلبورتون	US	Wilburton
+3452101	ويست بابيلون	US	West Babylon
+2736542	ويلمور	US	Wilmore
+2011497	ويلمسلو	GB	Wilmslow
+1375266	ويثفيل	US	Wytheville
+967161	وارسو	US	Warsaw	ميزوري
+482385	ويست بونتيفول	US	West Bountiful
+282747	وستباري	US	Westbury
+1669280	ويست أثينا	US	West Athens
+2301317	وودكريست	US	Woodcrest
+2166359	واندزوورث	GB	Wandsworth
+3315977	وايلد	AR	Wilde
+1188560	واينيبا	GH	Winneba
+2058457	والتون	US	Walton
+2076290	ويلز	US	Wells
+2233921	ويلستون	US	Wellston
+1205296	واتاراي	JP	Watari	مياغي
+959598	ويلدون سبرينغ	US	Weldon Spring
+1511304	وايت سنتر	US	White Center
+2670246	واكوندا	US	Wauconda
+1131743	واكاباياشي-كو	JP	Wakabayashi-ku
+974133	وايتهاوس	US	Whitehouse
+2322945	وستون	US	Weston	ويسكونسن
+2031852	ويد هامبتون	US	Wade Hampton
+953957	وانتج	GB	Wantage
+1972787	ورث	US	Worth
+1085623	ويليامزتاون	US	Williamstown	نيوجيرسي
+1899149	وابيلو	US	Wapello
+975246	ولفورث	US	Wolfforth
+2223910	وايتستاون	US	Whitestown
+2496481	ويستويغو	US	Westwego
+2847502	والد ليك	US	Walled Lake
+1376367	وولف تراب	US	Wolf Trap
+1234797	ويسبري، ويلتشير	GB	Westbury
+617799	ولنهال	GB	Willenhall
+79311	وارد	US	Ward
+2485575	وينفيلد	US	Winfield	إلينوي
+2024135	ويدسبورو	US	Wadesboro
+2416945	ويندهام	US	Windham	نيوهامبشير
+754345	ويلمينغتون مانور	US	Wilmington Manor
+977032	ويندكرست	US	Windcrest
+939617	وستهام	GB	West Ham
+2025513	ويدينغتون	US	Weddington
+1641927	واكيني	US	WaKeeney
+2536900	ويتمان	US	Whitman
+937631	ووترلوفل	GB	Waterlooville
+2025474	وينترفيل	US	Winterville
+948910	ووكر	US	Walker	لويزيانا
+2717308	ورزقان	IR	Varzaqan
+2542346	وايت مارش	US	White Marsh
+977016	وايت أوك	US	White Oak	تكساس
+1026685	ويلينغتون	GB	Wellington
+755672	ووكرسفيل	US	Walkersville
+3459327	ويست إسليب	US	West Islip
+970040	ولس برانش	US	Wells Branch
+7991947	ويتون	US	Wheaton	ماريلند
+1903308	وورين	US	Warren
+2022451	وينديل	US	Wendell	كارولاينا الشمالية
+2668941	وودمير	US	Woodmere
+3451844	وانتاغ	US	Wantagh
+1375409	وودستوك	US	Woodstock	فرجينيا
+1027951	وارين	US	Warren	رود آيلاند
+2018717	واشبورن	US	Washburn
+980252	ويليس	US	Willis
+2134514	ويتون	US	Wheaton	منيسوتا
+387045	ويفرلي	US	Waverly	ميشيغان
+662537	ويستون	US	Weston
+754593	ووكر ميل	US	Walker Mill
+2879489	ويست هيمستيد	US	West Hempstead
+2462602	وايت أوك	US	White Oak	أوهايو
+1668473	ألوندرا بارك	US	Alondra Park
+119936	ويندرمير	GB	Windermere
+1374917	ويندهام	US	Wyndham	فرجينيا
+1944698	وايتفيش	US	Whitefish Bay	ويسكونسن
+1019402	وينكلر	CA	Winkler
+1085836	ويست فريهولد	US	West Freehold
+980548	واك فيليج	US	Wake Village
+2738861	وايت روك	US	White Rock
+589968	وينجن	CH	Wengen BE
+1904554	ويبرن	CA	Weyburn
+2039207	ويليامز ليك، كولومبيا البريطانية	CA	Williams Lake
+2101079	وايت	US	White City	أوريغن
+2027072	ويليامستون	US	Williamston
+2414325	وير	US	Ware
+2670498	واتيرفيل	US	Waterville
+1093455	وايت هورس	US	White Horse
+2559758	وستمنستر	US	Westminster	ماساتشوستس
+1748687	واي	IN	Wai
+2668434	ويلوو سبرينغز	US	Willow Springs
+2025657	وودفين	US	Woodfin
+576212	ويلمينغتون	US	Wilmington	إلينوي
+1246532	واناكي	US	Waunakee
+2260662	وست داندي	US	West Dundee
+501023	ونزبري	GB	Wednesbury
+930344	وانكا	NZ	Wānaka
+1030215	وابينغرز	US	Wappingers Falls
+1349039	واكاسا	JP	Wakasa
+515184	وينفيلد	US	Winfield	إنديانا
+1502819	والر	US	Waller
+858184	واكاماتسو-كو	JP	Wakamatsu-ku
+2416692	ويلوبروك	US	Willowbrook	إلينوي
+1026640	وينكانتون	GB	Wincanton
+2475654	وايت	US	White City	يوتا
+124046	وابينغ	GB	Wapping
+1506416	ويليامسفيل	US	Williamsville
+978759	وقرو	ET	Wukro
+2118067	وارويك	AU	Warwick
+2499782	وستفيل	US	Westville
+644461	ويليامسون	US	Williamson
+2064329	وخش	TJ	Vakhsh
+977688	ويست ليفينغستون	US	West Livingston
+2600649	وينثروب هاربور	US	Winthrop Harbor
+1155902	واكويا	JP	Wakuya
+972005	ويلو ستريت	US	Willow Street
+535233	ویمبورن مينستر	GB	Wimborne Minster
+1085439	وايت ميدو لاك	US	White Meadow Lake
+2532252	ويلكوم	US	Welcome
+1819030	ويليستون	US	Williston	فيرمونت
+286516	ويست سلوب	US	West Slope
+1503462	والنوت غروف	US	Walnut Grove
+2590154	وينونا لاك	US	Winona Lake
+3462037	إلوود	US	Elwood	نيويورك
+2446178	وودستوك	US	Woodstock	كونيتيكت
+3135328	الوليدية	MA	Oualidia
+3460228	وياندانتش	US	Wyandanch
+1203708	واتاراي	JP	Watarai	ميه
+3273927	وست هارفستراو	US	West Haverstraw
+1982306	ورتة	TR	Orta
+995263	ودبريدغ	US	Woodbridge	نيوجيرسي
+623025	ويسلي تشابل	US	Wesley Chapel
+1503566	وودز كريك	US	Woods Creek
+608830	ويست هاتيسبورغ	US	West Hattiesburg
+1156120	واكه	JP	Wake
+888856	ويس	IR	Veys
+2022446	والكرتاون	US	Walkertown
+2584915	وستكليف أون سي	GB	Westcliff-on-Sea
+2613914	ورزنه	IR	Varzaneh
+2344977	ويليرسبورغ	US	Wheelersburg
+1644523	ويست غرينتش	US	West Greenwich
+2025617	وراتسبورو	US	Wrightsboro
+1812807	وستجيتون سي	GB	Westgate-on-Sea
+2159997	ويتهامسفيل	US	Withamsville
+3099183	وادي لو	MA	Oued Laou
+17013158	وادي الصفاء	MA	Ouad Essafa
+2573883	ويستوود	US	Westwood	ميشيغان
+542678	ولاية الرستاق	OM	Rustaq
+3460124	ويست غلينز فولز	US	West Glens Falls
+9095935	وايتينسفيل	US	Whitinsville
+2025215	ويستبورت	US	Westport	كارولاينا الشمالية
+961072	وينكفيلد	GB	Winkfield
+2174955	وودفيلد	US	Woodfield
+3448950	ويليستون بارك	US	Williston Park
+2197802	وايتمور لاك	US	Whitmore Lake
+4358559	وحيديه	IR	Vahidieh
+3452889	ويسلي هيلز	US	Wesley Hills
+5238954	وليام جيم موريس	AR	William C. Morris
+2438159	ورفيلد	GB	Warfield
+3473325	والدن	US	Walden
+1896067	وايتهول	US	Whitehall Township
+2671558	واترفورد	US	Waterford
+3461211	ويست هيلز	US	West Hills
+2402603	وست سالم	US	West Salem
+3566727	واتسا	CD	Watsa
+1204291	وانوتشي	JP	Wanouchi
+2610782	وحدتية	IR	Vahdatiyeh
+1992780	وود جرين	GB	Wood Green
+7984865	ويست كونكورد	US	West Concord
+1374855	واتربوري	US	Waterbury	فيرمونت
+7987027	ويست يارموث	US	West Yarmouth
+2761927	ولتون، ميلتون كينس	GB	Walton
+1205996	وادوماري	JP	Wadomari
+4105094	الواسطى	EG	al-Wasta
+1354919	واكي	JP	Waki
+80812	ورنامخواست	IR	Varnamkhast
+2551894	والمر	GB	Walmer
+97290701	وادي الدواسر	SA	Wadi ad-Dawasir
+3451795	واشينغتونفيل	US	Washingtonville
+840684	وايتبرن	GB	Whitburn
+2573389	ويكهام	GB	Whickham
+3087932	والماس	MA	Oulmes
+2247459	ويستستون	GB	Wistaston
+25454421	واحة سيدي ابراهيم	MA	Ouahat Sidi Brahim
+1771573	ويست اند	BS	West End, Grand Bahama
+2565570	وولف لاك	US	Wolf Lake
+954956	واو	PG	Wau
+1519568	ووتون	GB	Wootton
+931120	ويتهال	GB	Wythall
+14187351	ويفين	CN	Weifen Town
+3460111	ويتلي هايهتس	US	Wheatley Heights
+2491351	وانستيد	GB	Wanstead
+3080833	ووترفورد	US	Waterford
+10943772	وايوان	CN	Weiyuan Town
+1972764	ولوين	GB	Welwyn
+835304	وينرايت	CA	Wainwright
+6019934	الوقف	EG	Al Waqf
+25454416	الويدان	MA	Al Ouidane
+276737	الواتش	IR	Alvach
+10943769	وايوان، هوزهو	CN	Weiyuan
+2509310	ولينغتون	GB	Wallington
+7110422	ولاد رحمون	MA	Oulad Rahmoune
+142289	واترلو	CA	Waterloo	كبك
+2022320	وونذاغي	AU	Wonthaggi
+12221269	والينغفورد سنتر	US	Wallingford Center
+686675	وتربيتش	GB	Waterbeach
+4103315	وندام	AZ	Vandam
+15264695	واولى	MA	Ouaoula
+2363433	ويثنغتون	GB	Withington
+3357934	واويزغت	MA	Ouaouizeght	إقليم أزيلال
+1774507	وايت سيتي	GB	White City
+2740404	ووبورن	GB	Wooburn
+3358143	ويرڭان	MA	Ouirgane
+139415	ويندسور	CA	Windsor
+4359138	ألوني	IR	Aluni
+1613441	ويلينجتون	GB	Willington
+17013211	ويسلسات	MA	Ouisselsate
+7971603	واشنطن	US	Washington	ويسكونسن
+7984951	ويست ديربي		West Derby
+7110279	وادي الجديدة	MA	Oued Jdida
+80820	وزوان	IR	Vazvan
+22934475	واركي	MA	Ouargui
+2199259	والدون	US	Waldon
+7110282	واد ملحة	MA	Oued Malha
+17013164	واكليم	MA	Ouaklim
+8034205	ووستر بارك	GB	Worcester Park
+3358023	واد إفران	MA	Had Oued Ifrane
+2299082	ويلنيس	NL	Wilnis
+10878210	ووجينغ	CN	Wujing
+20416906	الواد لخضر	MA	Loued Lakhdar
+12237283	الوادين	MA	Louadaine
+97291213	الوجه	SA	Al Wajh
+7110432	ولاد يحيى لوطا	MA	Oulad Yahya Louta
+3357931	واو مانة	MA	Ouaoumana
+7110229	وزكيتة	MA	Ouazguita
+12250843	ودكة	MA	Oudka
+430876	ولاية المزيونة	OM	Al-Mazyunah
+12250433	واد الجمعة	MA	Oued Jemaa
+2368792	واد المخازن	MA	Oued El Makhazine
+12194780	الوادي	MA	Al Oued
+7110169	وليلي	MA	Oualili
+12250452	وادي حوف	EG	Wadi Hof
+3607528	ولاية المصنعة	OM	Al-Musannah
+8024538	ويندسور	AU	Windsor
+12250443	واد النعناع	MA	Oued Naanaa
+12205834	وردانة	MA	Ouardana
+27537406	الوڭوم	MA	Allougoum
+7958550	وعلان	YE	Wa'alan
+8026598	وينتون	GB	Winton
+11285966	ويزغت	MA	Ouizeght
+4216576	ويلوبي	AU	Willoughby
+22931756	وادي النعام	MA	Oued Naam
+10834518	ويست ريبوبليك	US	West Republic Township
+137659671	واسبام	NI	Waspam
+21053624	واسلاما	NI	Waslala

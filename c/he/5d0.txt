@@ -1,0 +1,1963 @@
+1218	ירושלים		Jerusalem		אריאל
+406	איסטנבול	TR	Istanbul
+1524	אתונה	GR	Athens
+727	אמסטרדם	NL	Amsterdam
+43387	אדירנה	TR	Edirne
+43387	אדירנה	TR	Edirne		אדריאנופול
+3640	אנקרה	TR	Ankara
+585	אוסלו	NO	Oslo
+1930	אוטווה	CA	Ottawa
+3561	אלג'יר	DZ	Algiers
+1520	אסטנה	KZ	Astana
+1520	אסטנה	KZ	Astana		אקמולינסק
+1520	אסטנה	KZ	Astana		אקמולה
+4035	אוססקו	BR	Osasco
+3624	אדיס אבבה	ET	Addis Ababa
+3761	אקרה	GH	Accra
+23556	אטלנטה	US	Atlanta	ג'ורג'יה
+3787	אבוג'ה	NG	Abuja
+35765	אוסקה	JP	Osaka
+35765	אוסקה	JP	Osaka		אוסאקה
+1404	איטרזן	DE	Uetersen
+1362	אסלאמאבאד	PK	Islamabad
+23430	אולן בטור	MN	Ulaanbaatar
+23430	אולן בטור	MN	Ulaanbaatar		אולאנבאטר
+23430	אולן בטור	MN	Ulaanbaatar		אולאאנבטאר
+23430	אולן בטור	MN	Ulaanbaatar		אולאן באטר
+23430	אולן בטור	MN	Ulaanbaatar		אולאן בטור
+1519	אבו דאבי	AE	Abu Dhabi
+23438	אשגבאט	TM	Ashgabat
+23436	אדינבורו	GB	Edinburgh
+23436	אדינבורו	GB	Edinburgh		אדינברו
+87	אלכסנדריה	EG	Alexandria
+1874	אודסה	UA	Odesa
+35997	איזמיר	TR	İzmir
+2933	אסונסיון	PY	Asunción
+1863	אנדורה לה ולה	AD	Andorra la Vella
+16559	אוסטין	US	Austin
+1515	אביג'אן	CI	Abidjan
+3642	אסמרה	ER	Asmara
+3915	אנטננריבו	MG	Antananarivo
+35484	אל-מדינה	SA	Medina
+35484	אל-מדינה	SA	Medina		אלמדינה
+37100	אוקלנד	NZ	Auckland
+6346	אינדיאנפוליס	US	Indianapolis
+5112	אדלייד	AU	Adelaide
+5112	אדלייד	AU	Adelaide		אדלייד דרום אוסטרליה
+5112	אדלייד	AU	Adelaide		אדלייד אוסטרליה הדרומית
+5112	אדלייד	AU	Adelaide		אדלייד אוסטרליה
+12892	אנטוורפן	BE	Antwerp
+35493	אלמטי	KZ	Almaty
+35493	אלמטי	KZ	Almaty		אלמה אטה
+35493	אלמטי	KZ	Almaty		אלמא אטא
+35493	אלמטי	KZ	Almaty		אלמאטי
+1070	אחמדאבאד	IN	Ahmedabad
+41183	חלב	SY	Aleppo		אלפו
+34863	אוקלהומה סיטי	US	Oklahoma City
+42053	אספהאן	IR	Isfahan
+42053	אספהאן	IR	Isfahan		איספהן
+42053	אספהאן	IR	Isfahan		איספהאן
+42053	אספהאן	IR	Isfahan		אצפהאן
+42941	אגרה	IN	Agra
+38511	טורקו	FI	Turku		אובו
+6487	אנטליה	TR	Antalya
+34217	אוקספורד	GB	Oxford
+898	אומסק	RU	Omsk
+2096	אדמונטון	CA	Edmonton
+1735	אינסברוק	AT	Innsbruck
+1017	אאכן	DE	Aachen
+36433	פורטו	PT	Porto		אופורטו
+911	אופה	RU	Ufa
+34804	אלבקרקי	US	Albuquerque
+34804	אלבקרקי	US	Albuquerque		אלבוקרקי
+1729	ארפורט	DE	Erfurt
+38545	אדנה	TR	Adana
+2066	אסן	DE	Essen	נורדריין-וסטפאליה
+168225	חברון		Hebron		אלחליל
+168225	חברון		Hebron		אל חליל
+16959	אורומצ'י	CN	Ürümqi
+16959	אורומצ'י	CN	Ürümqi		אורומקי
+39450	אנקורג'	US	Anchorage
+39450	אנקורג'	US	Anchorage		אנקוראג
+803	אוטרכט	NL	Utrecht
+6576	אירקוטסק	RU	Irkutsk
+171639	אשדוד		Ashdod
+20934	אינצ'ון	KR	Incheon
+20934	אינצ'ון	KR	Incheon		אינצאון
+20934	אינצ'ון	KR	Incheon		אינצהאן
+25286	אופסלה	SE	Uppsala
+25286	אופסלה	SE	Uppsala		אופסאלה
+49233	אורלנדו	US	Orlando
+17042	אוקלנד	US	Oakland
+162442	אללהאבאד	IN	Prayagraj
+162442	אללהאבאד	IN	Prayagraj		אללאהבאד
+162442	אללהאבאד	IN	Prayagraj		אללהבד
+3927	אסטרחן	RU	Astrakhan
+134762	אילת		Eilat
+93338	גזיאנטפ	TR	Gaziantep		אנטפ
+36260	אפיה	WS	Apia
+24861	אולבני	US	Albany	ניו יורק
+43199	אומהה	US	Omaha
+25319	אורהוס	DK	Aarhus
+25319	אורהוס	DK	Aarhus		ארהוס
+25319	אורהוס	DK	Aarhus		ארהאוס
+79857	קוניה	TR	Konya		אקוניום
+16562	אל פאסו	US	El Paso
+42462	יורק	GB	York		אבורקום
+36405	אברדין	GB	Aberdeen
+2749	אאוגסבורג	DE	Augsburg
+38380	אנז'ה	FR	Angers
+48403	אמריטסר	IN	Amritsar
+3612	אנטופגסטה	CL	Antofagasta
+60956	אשקלון		Ashkelon
+3012	אולם	DE	Ulm
+131818	אוראן	DZ	Oran
+47048	אואולו	FI	Oulu
+6548	אורליאן	FR	Orléans
+28271	אנאפוליס	US	Annapolis
+28271	אנאפוליס	US	Annapolis		אנפוליס
+45604	קנדהאר	AF	Kandahar		אלכסנדרופוליס
+6397	אביניון	FR	Avignon
+131301	חומס	SY	Homs		אמסה
+9832	איינדהובן	NL	Eindhoven
+40104	אז'אקסיו	FR	Ajaccio
+40104	אז'אקסיו	FR	Ajaccio		אזקסיו
+8385	אוסטרבה	CZ	Ostrava
+8385	אוסטרבה	CZ	Ostrava		אוסטראווה מורבסקה
+80561	אנטקיה	TR	Antakya
+159273	ארקיפה	PE	Arequipa
+3415	אנקונה	IT	Ancona
+5627	אוליאנובסק	RU	Ulyanovsk
+81398	אקפולקו	MX	Acapulco
+42735	אולימפיה	US	Olympia
+11959	אליקנטה	ES	Alicante
+48195	בצרה	IQ	Basra		אלבצרה
+114257	אלבסן	AL	Elbasan
+1310	ארנהם	NL	Arnhem
+49247	אנהיים	US	Anaheim
+66616	אינדור	IN	Indore
+132754	ארביל	IQ	Erbil
+25331	אודנזה	DK	Odense
+25331	אודנזה	DK	Odense		אודנסה
+133118	אורפה	TR	Şanlıurfa
+1851	ארכנגלסק	RU	Arkhangelsk
+47034	אספו	FI	Espoo
+5426	איז'בסק	RU	Izhevsk
+47837	לעיון	MA	Laayoune		אל עיון
+13378	ארצו	IT	Arezzo
+170525	אגאדיר	MA	Agadir
+170525	אגאדיר	MA	Agadir		אגדיר
+5337	אורנבורג	RU	Orenburg
+3004	אינגולשטאדט	DE	Ingolstadt
+3004	אינגולשטאדט	DE	Ingolstadt		אינגולשטאט
+2790	אודינה	IT	Udine
+25410	אולבורג	DK	Aalborg
+25410	אולבורג	DK	Aalborg		אלבורג
+6816	אולן-אודה	RU	Ulan-Ude
+6816	אולן-אודה	RU	Ulan-Ude		אודינסקויה
+6816	אולן-אודה	RU	Ulan-Ude		אודינסק
+172415	כותאיסי	GE	Kutaisi		איה
+170366	אהוואז	IR	Ahvaz
+170366	אהוואז	IR	Ahvaz		אהואז
+170366	אהוואז	IR	Ahvaz		אהווז
+3042	אופנבך	DE	Offenbach am Main
+3042	אופנבך	DE	Offenbach am Main		אפענבאך
+3042	אופנבך	DE	Offenbach am Main		אפנבך
+3042	אופנבך	DE	Offenbach am Main		אופיבאך
+5239	ולדיקווקז	RU	Vladikavkaz		אורדזוניקידזה
+47465	אקס-אן-פרובאנס	FR	Aix-en-Provence
+47465	אקס-אן-פרובאנס	FR	Aix-en-Provence		אקס אן פרובנס
+29888	אסואן	EG	Aswan
+13678	אגריג'נטו	IT	Agrigento
+2916	אוסנבריק	DE	Osnabrück
+2916	אוסנבריק	DE	Osnabrück		אוסנברוק
+170454	אגרטלה	IN	Agartala
+47282	אוש	KG	Osh
+168866	אסקישהיר	TR	Eskişehir
+875	אבאקן	RU	Abakan
+82174	בראשוב	RO	Brașov		אורשול סטאלין
+82174	בראשוב	RO	Brașov		אורשול סטלין
+28206	אוגוסטה	US	Augusta	מיין
+82070	צוֹר	LB	Tyre		אם צידונים
+41278	אולסן	KR	Ulsan
+122803	ארזורום	TR	Erzurum
+122803	ארזורום	TR	Erzurum		ארזן אל רום
+17943	ארלינגטון	US	Arlington	טקסס
+2203	אריקה	CL	Arica
+3126	ארלנגן	DE	Erlangen
+2630	איוואנובו	RU	Ivanovo
+83178	אלמיירה	NL	Almere
+2838	אוברהאוזן	DE	Oberhausen
+25732	ארברו	SE	Örebro
+2936	אולדנבורג	DE	Oldenburg
+3118	אוריול	RU	Oryol
+126898	אנטיב	FR	Antibes
+25579	אומאו	SE	Umeå
+93358	אוראדיה	RO	Oradea
+93358	אוראדיה	RO	Oradea		אורדיאה מארה
+93358	אוראדיה	RO	Oradea		אוראדאה
+93358	אוראדיה	RO	Oradea		אורדאה
+156726	איוואנו-פרנקיבסק		Ivano-Frankivsk
+156726	איוואנו-פרנקיבסק		Ivano-Frankivsk		איבאנו פרנקיבסק
+156726	איוואנו-פרנקיבסק		Ivano-Frankivsk		איוואנו פרנקובסק
+156726	איוואנו-פרנקיבסק		Ivano-Frankivsk		איבנו פרנקובסק
+156726	איוואנו-פרנקיבסק		Ivano-Frankivsk		איוונו פרנקובסק
+156726	איוואנו-פרנקיבסק		Ivano-Frankivsk		איבאנו פרנקובסק
+3977	אליסטה	RU	Elista
+156711	אוז'הורוד	UA	Uzhhorod
+156711	אוז'הורוד	UA	Uzhhorod		אונגוואר
+156711	אוז'הורוד	UA	Uzhhorod		אוזגורוד
+156711	אוז'הורוד	UA	Uzhhorod		אונגוור
+81137	אולומואוץ	CZ	Olomouc
+200713	אורנגבאד	IN	Aurangabad
+200713	אורנגבאד	IN	Aurangabad		אוראנגבד
+200713	אורנגבאד	IN	Aurangabad		אורנגבד
+200713	אורנגבאד	IN	Aurangabad		אורנגאבד
+200713	אורנגבאד	IN	Aurangabad		אורנגאבאד
+173545	חמה	SY	Hama		אל חמאת
+50189	אנסי	FR	Annecy
+6088	אלסנדריה	IT	Alessandria
+163132	אקרון	US	Akron
+131429	ואחאקה	MX	Oaxaca City		אואחאקה
+92212	אופולה	PL	Opole
+92212	אופולה	PL	Opole		אופולנו
+14440	איקיקה	CL	Iquique
+183298	איבדאן	NG	Ibadan
+200049	אג'מר	IN	Ajmer
+10002	אנסחדה	NL	Enschede
+798	אסן	NL	Assen
+28587	המדאן	IR	Hamadan		אקבטנה
+6122	אסטי	IT	Asti
+179665	אורמיה	IR	Urmia
+129649	איזמיט	TR	İzmit
+200078	אוקיאמה	JP	Okayama
+170532	אמסיה	TR	Amasya
+44254	אושואיה	AR	Ushuaia
+35784	אל-ביידא	LY	Al Bayda
+192379	אייזול	IN	Aizawl
+82765	אולשטין	PL	Olsztyn
+82765	אולשטין	PL	Olsztyn		אלנשטיין
+82765	אולשטין	PL	Olsztyn		אולזטין
+163490	צידון	LB	Sidon		אם כמב אפא כת צר
+171810	אלניה	TR	Alanya
+131329	אראס	FR	Arras
+131329	אראס	FR	Arras		ארה
+15688	אווילה	ES	Ávila
+13486	אנדריה	IT	Andria
+234600	אל-עין	AE	Al Ain
+134672	אקסטר	GB	Exeter
+201832	אליגרה	IN	Aligarh
+180103	ארדביל	IR	Ardabil
+208097	אימפאל	IN	Imphal
+477232	אקטובה	KZ	Aktobe
+477232	אקטובה	KZ	Aktobe		אקטיובינסק
+170578	אראקז'ו	BR	Aracaju
+170578	אראקז'ו	BR	Aracaju		אראקאזו
+170578	אראקז'ו	BR	Aracaju		אראקאיו
+200340	אודאיפור	IN	Udaipur
+29042	אקוריירי	IS	Akureyri
+49246	אורורה	US	Aurora	קולורדו
+146790	אאומורי	JP	Aomori
+182640	טאיף	SA	Ta'if		אלטאאף
+187284	ע'רדקה	EG	Hurghada		אל ערדקה
+200805	אגואסקליינטס	MX	Aguascalientes
+485172	אן ארבור	US	Ann Arbor
+173591	ארד	RO	Arad
+173591	ארד	RO	Arad		אראד
+189138	ארמוסיו	MX	Hermosillo
+200119	אוג'יין	IN	Ujjain
+200119	אוג'יין	IN	Ujjain		אוגן
+1640	אוסייק	HR	Osijek
+1640	אוסייק	HR	Osijek		אסג
+174060	אלזי	TR	Elazığ
+283368	א-רקה	SY	Raqqa
+131243	אורנייסטאד	AW	Oranjestad
+487656	אנדיז'ן	UZ	Andijan
+181962	אוגוסטה	US	Augusta	ג'ורג'יה
+180921	אומדורמאן	SD	Omdurman
+126321	אייזנשטאדט	AT	Eisenstadt
+126321	אייזנשטאדט	AT	Eisenstadt		איזנשטט
+126321	אייזנשטאדט	AT	Eisenstadt		אייזנשטט
+486913	אטיראו	KZ	Atyrau
+168197	אדיאמן	TR	Adıyaman
+4301	ארושה	TZ	Arusha
+166824	אפיונקראהיסר	TR	Afyonkarahisar
+271619	איפוה	MY	Ipoh
+212628	אראכ	IR	Arak
+198989	אקטאו	KZ	Aktau
+160493	אינוורנס	GB	Inverness
+175323	אדאפזרי	TR	Adapazarı
+175323	אדאפזרי	TR	Adapazarı		אדפזרי
+51691	אמרילו	US	Amarillo
+63049	אבאדאן	IR	Abadan
+63049	אבאדאן	IR	Abadan		אבדן
+63049	אבאדאן	IR	Abadan		אבדאן
+63049	אבאדאן	IR	Abadan		אבאדן
+49219	אירוויין	US	Irvine
+49219	אירוויין	US	Irvine		אירוויין קליפורניה
+170457	איידן	TR	Aydın
+17139	אקיטה	JP	Akita
+4083	אשוויילר	DE	Eschweiler
+14274	אראו	CH	Aarau
+13318	אימפריה	IT	Imperia
+122563	או קלייר	US	Eau Claire
+136217	ארזינג'אן	TR	Erzincan
+182025	אקסראי	TR	Aksaray
+184775	איפסוויץ'	GB	Ipswich
+26234	אסביירג	DK	Esbjerg
+174341	איסכנדרון	TR	İskenderun
+167109	אגר	HU	Eger
+29962	אסיוט	EG	Asyut
+74957	אנשאן	CN	Anshan
+331078	אמול	IR	Amol
+168648	שופרון	HU	Sopron		אדנבורג
+168648	שופרון	HU	Sopron		אודנבורג
+193802	אוג'דה	MA	Oujda
+88	אלכסנדריה	US	Alexandria	וירג'יניה
+50195	אימולה	IT	Imola
+324293	אן-יאנג	CN	Anyang
+1223508	אוחריד	MK	Ohrid
+1223508	אוחריד	MK	Ohrid		אוהריד
+1223508	אוחריד	MK	Ohrid		אוכריד
+5832	אקסום	ET	Axum
+2759	אורבינו	IT	Urbino
+483331	אידיר	TR	Iğdır
+30317	אצ'ר	HU	Ecser
+181379	אוסמניה	TR	Osmaniye
+162548	אוסקמן	KZ	Oskemen
+193289	איקיטוס	PE	Iquitos
+450625	אליטא	LT	Alytus
+450625	אליטא	LT	Alytus		אליטה עיר
+486459	אוונסוויל	US	Evansville
+3786	אסלינגן אם נקר	DE	Esslingen am Neckar
+28301	אולינדה	BR	Olinda
+203263	את'נס	US	Athens	ג'ורג'יה
+142811	אלנטאון	US	Allentown
+487439	אורל	KZ	Oral
+139564	אטלנטיק סיטי	US	Atlantic City
+3942	אשפנבורג	DE	Aschaffenburg
+171031	אספרטה	TR	Isparta
+7070	אייזנך	DE	Eisenach
+7978	אנאדיר	RU	Anadyr
+199609	אויטה	JP	Ōita-shi
+156974	אוסטי נד לבם	CZ	Ústí nad Labem
+26515	אסטרסונד	SE	Östersund
+12996	אוסטנדה	BE	Ostend
+26498	אסקילסטונה	SE	Eskilstuna
+41128	איטנגאר	IN	Itanagar
+51690	אירווינג	US	Irving
+360374	אנצ'ינג	CN	Anqing
+4174	אמדן	DE	Emden
+171353	אסטרגום	HU	Esztergom
+486792	ארנחואס	ES	Aranjuez
+486792	ארנחואס	ES	Aranjuez		ארנחואז
+15758	אנאפה	RU	Anapa
+194165	אירביד	JO	Irbid
+217156	אסמאעיליה	EG	Ismailia
+15767	ארמוויר	RU	Armavir
+202907	אוצו	JP	Ōtsu-shi
+128295	אבילין	US	Abilene
+5724	אנוראדאפורה	LK	Anuradhapura
+184539	אורדו	TR	Ordu
+189134	אוסאק	TR	Uşak
+104712	אלבלונג	PL	Elbląg
+198748	אנגלס	RU	Engels
+103565	אנגרסק	RU	Angarsk
+234061	אירי	US	Erie
+102762	אזוב	RU	Azov
+102728	איפר	BE	Ypres
+26881	אלסינור	DK	Helsingør
+183394	וארארשאפאט	AM	Vagharshapat		אצמיאדזין
+200740	אסהיקאווה	JP	Asahikawa
+13121	אוילסט	BE	Aalst
+209338	אוקסנארד	US	Oxnard
+9898	אמסטלפיין	NL	Amstelveen
+14859	אנסבך	DE	Ansbach
+14859	אנסבך	DE	Ansbach		אנסבאך
+186040	איודיה	IN	Ayodhya
+222755	איבגה	CO	Ibagué
+200589	אוצונומיה	JP	Utsunomiya
+7342	אושוויינצ'ים	PL	Oświęcim
+47166	אורסק	RU	Orsk
+6697	אמפולי	IT	Empoli
+209537	איסט לונדון	ZA	East London
+467421	אמריקנה	BR	Americana
+621549	אינגלווד	US	Inglewood
+213318	אמגסקי	JP	Amagasaki
+2030	איקאלואיט	CA	Iqaluit
+270041	אל-חודיידה	YE	Al Hudaydah
+22595	אורורה	US	Aurora	אילינוי
+488924	אושנסייד	US	Oceanside
+206484	אבאוקוטה	NG	Abeokuta
+500481	אוברלנד פארק	US	Overland Park
+950347	אור יהודה		Or Yehuda
+17872	אליס ספרינגס	AU	Alice Springs
+17872	אליס ספרינגס	AU	Alice Springs		אליס ספרינגס הטריטוריה הצפונית
+17872	אליס ספרינגס	AU	Alice Springs		אליס קיצור
+17872	אליס ספרינגס	AU	Alice Springs		אליס ספרינגס אוסטרליה
+202162	אבה	NG	Aba
+216939	אסואירה	MA	Essaouira
+311326	אל-בירה		Al-Bireh	רמאללה ואל-בירה
+103789	ארזאמאס	RU	Arzamas
+16010	אש-סור-אלזטה	LU	Esch-sur-Alzette
+42117	אנסן	KR	Ansan
+223587	אל-מנצורה	EG	Mansoura
+478207	אל-קניטרה	MA	Kenitra
+328518	ארמניה	CO	Armenia
+223517	אחמדנגר	IN	Ahilyanagar
+244154	אולגין	CU	Holguin
+196934	אוסוריסק	RU	Ussuriysk
+167632	אופקים		Ofakim
+230628	ארדנט	MN	Erdenet
+504657	אידליב	SY	Idlib
+217125	איזניק	TR	İznik
+104232	אצ'ינסק	RU	Achinsk
+488134	אונטריו	US	Ontario
+169310	אריאל		Ariel
+194328	אוברלאנדיה	BR	Uberlândia
+174665	אלבה יוליה	RO	Alba Iulia
+24603	אינדפנדנס	US	Independence	מיזורי
+208262	איסטבורן	GB	Eastbourne
+15976	אלטנבורג	DE	Altenburg
+7042	אמברג	DE	Amberg
+168245	אום אל-פחם		Umm al-Fahm
+156080	אופבה	CZ	Opava
+487679	אלקובנדס	ES	Alcobendas
+219583	אל-ג'דידה	MA	El Jadida
+217346	אית'קה	US	Ithaca
+208609	אורשה	BY	Vorsha
+138311	אליזבת	US	Elizabeth
+484870	אייסלבן	DE	Eisleben
+35246	אורורו	BO	Oruro
+462799	אוונסטון	US	Evanston
+3912	ארנסברג	DE	Arnsberg
+465022	אנוגו	NG	Enugu
+12886	אנדרלכט	BE	Anderlecht
+18970	אמבון	ID	Ambon
+211867	אושווה	CA	Oshawa
+170315	אבוטאבאד	PK	Abbottabad
+68150	אלטדורף	CH	Altdorf
+193925	ארמנטייר	FR	Armentières
+190948	אבהא	SA	Abha
+198419	אלקטרוסטאל	RU	Elektrostal
+587085	אילורין	NG	Ilorin
+175742	אודינצובו	RU	Odintsovo
+147739	איזמאיל	UA	Izmail
+193445	ארטווין	TR	Artvin
+175651	אובנינסק	RU	Obninsk
+474868	אלור סטאר	MY	Alor Setar
+152399	אלעד		El'ad
+1814658	אור עקיבא		Or Akiva
+1130	איזרלון	DE	Iserlohn
+223422	אנאפוליס	BR	Anápolis
+202188	ארדהאן	TR	Ardahan
+143376	אישימבאי	RU	Ishimbay
+176636	אורחובו זויבו	RU	Orekhovo-Zuyevo
+675960	ארלון	BE	Arlon
+212773	אנטיגואה גואטמלה	GT	Antigua Guatemala
+392599	אוורט	US	Everett	וושינגטון
+486149	אנשון	CN	Anshun
+472925	אורגנץ'	UZ	Urgench
+197018	אוחטה	RU	Ukhta
+496360	איידהו פולס	US	Idaho Falls
+161144	אלצ'בסק	UA	Alchevsk
+311321	אל-חסכה	SY	Hasakah
+208499	אומן	UA	Uman
+671314	אלק גרוב	US	Elk Grove
+251231	אמשטטן	AT	Amstetten
+544003	איזיום	UA	Izium
+30996	אל אלטו	BO	El Alto
+487977	איווה סיטי	US	Iowa City
+4044	אופנבורג	DE	Offenburg
+593022	אוליית'ה	US	Olathe
+59473	אוז'יצה	RS	Užice
+205842	אספן	US	Aspen
+209785	איצ'יקאווה	JP	Ichikawa
+570937	אורדוס	CN	Ordos City
+326956	אוג'י	JP	Uji
+490744	אלמידה	US	Alameda
+372454	אסקונדידו	US	Escondido
+473914	איביזה	ES	Ibiza
+852238	אוניטשה	NG	Onitsha
+590849	ארבאדה	US	Arvada
+868203	אוסוגבו	NG	Osogbo
+491350	אורנג'	US	Orange	קליפורניה
+46001	אלושטה		Alushta
+285599	אולבני	US	Albany	ג'ורג'יה
+209905	אקהיסאר	TR	Akhisar
+170482	אוורואה	CK	Avarua
+459787	אילוילו סיטי	PH	Iloilo City
+103377	אלכסנדרוב	RU	Alexandrov
+135650	אלבוגה	RU	Yelabuga
+499470	אילאם	IR	Ilam
+42116	אנדונג	KR	Andong
+648501	אשוויל	US	Asheville
+71727	אירפין	UA	Irpin
+515846	אנקאנג	CN	Ankang
+71305	אג'ואו	CN	Ezhou
+656189	אנסנדה	MX	Ensenada
+209176	אילי	GB	Ely
+203370	איוטהאיה	TH	Phra Nakhon Si Ayutthaya
+193050	ארד	HU	Érd
+583184	אנטסיראבה	MG	Antsirabe
+213474	איילסברי	GB	Aylesbury
+267258	אודאווארה	JP	Odawara
+495357	אנטיוק	US	Antioch
+499887	אלגין	US	Elgin
+128361	אודסה	US	Odessa
+26406	אקאשי	JP	Akashi
+202991	אג'דאביא	LY	Ajdabiya
+595550	אל מונטה	US	El Monte
+546010	אני	TR	Ani
+241298	אלבנה	IT	Albenga
+862519	אסלאמשהר	IR	Eslamshahr
+328030	אל-כות	IQ	Kut
+423831	אקורה	NG	Akure
+647543	ארסיפה	ES	Arrecife
+389711	אטסוגי	JP	Atsugi
+312723	אל-מחלה אל-כוברא	EG	El Mahalla El Kubra
+239107	אדפו	EG	Edfu
+381733	אובראבה	BR	Uberaba
+485887	אננינדאואה	BR	Ananindeua
+309475	אל-אבייד	SD	El-Obeid
+459711	אפארסידה דה גויאניה	BR	Aparecida de Goiânia
+369947	אל קאג'ון	US	El Cajon
+242108	אוטארו	JP	Otaru
+34615	אדריה	IT	Adria
+211970	אנטבה	UG	Entebbe
+14839	אאוריך	DE	Aurich
+202628	אולדהאם	GB	Oldham
+189157	אוטנה	LT	Utena
+3949	אונה	DE	Unna
+271730	אבוטספורד	CA	Abbotsford
+322149	אלדורט	KE	Eldoret
+51059	אוסורנו	CL	Osorno
+838789	אינדיו	US	Indio
+328067	איסה	JP	Ise
+351427	אדאמה	ET	Adama
+176325	אוקטיאברסקי	RU	Oktyabrsky
+386179	אוטה	JP	Ōta-shi
+270806	אנג'ו	JP	Anjō
+211020	אימטרה	FI	Imatra
+816845	אירפואטו	MX	Irapuato
+213246	אלפן אן דן ריין	NL	Alphen aan den Rijn
+14808	אורניינבורג	DE	Oranienburg
+470273	איימס	US	Ames
+242587	אבשה	TD	Abéché
+331397	אוק פארק	US	Oak Park	אילינוי
+825166	איזומו	JP	Izumo
+467617	אלמוגורדו	US	Alamogordo
+496442	אקיבאסטוז	KZ	Ekibastuz
+31805	אינברקרגיל	NZ	Invercargill
+504215	אייקוצ'ו	PE	Ayacucho
+755765	אווסה	ET	Hawaasa
+490058	אנדרנאך	DE	Andernach
+816331	אודון טהאני	TH	Udon Thani
+672990	אקרמן	UA	Bilhorod-Dnistrovskyi
+103661	אפטיטי	RU	Apatity
+329797	איוואקוני	JP	Iwakuni
+583619	אוורי	NG	Owerri
+47138	אנקרנסיון	PY	Encarnación
+238452	אל עריש	EG	Arish
+626031	איסנא	EG	Esna
+840712	איקה	PE	Ica
+310893	אל-וכרה	QA	Al Wakrah
+328615	אוקינאווה	JP	Okinawa
+193452	ארמה	GB	Armagh
+62367	איג'באן	AM	Ijevan
+494295	אוונסבורו	US	Owensboro
+52895	אוסטרוב ויילקופולסקי	PL	Ostrów Wielkopolski
+9306	אברסוולדה	DE	Eberswalde
+52468	אורם	US	Orem
+39510	אשטרק	AM	Ashtarak
+256669	אלטטינג	DE	Altötting
+654216	אייר	GB	Ayr
+1003496	אלורו	IN	Eluru
+94928	אפלטון	US	Appleton
+694939	אל דיואניה	IQ	Al Diwaniyah
+504755	אימפרטריס	BR	Imperatriz
+196786	אוגליץ'	RU	Uglich
+373705	איליאוס	BR	Ilhéus
+190847	אלכסנדרופולי	GR	Alexandroupolis
+103212	אלפאייבסק	RU	Alapayevsk
+79809	אוטקיאוויק	US	Utqiagvik
+243859	אביקו	JP	Abiko
+159548	אינגלהיים אם ריין	DE	Ingelheim am Rhein
+141666	איזברבאש	RU	Izberbash
+212546	אחלציחה	GE	Akhaltsikhe
+461020	אימברי	JP	Imabari
+104059	אסבסט	RU	Asbest
+79728	אובורן	US	Auburn	אלבמה
+156734	אולקסנדריה	UA	Oleksandriia
+28327	אורנולדסוויק	SE	Örnsköldsvik
+571219	אולנצ'אב	CN	Ulanqab
+187471	איתקה	GR	Ithaca
+495369	אל סנטרו	US	El Centro
+978246	אדינבורג	US	Edinburg
+61480	אלק	PL	Ełk
+204905	אלפסינה	GR	Elefsina
+63946	איוורדון-לה-בן	CH	Yverdon-les-Bains
+251678	אייכאך	DE	Aichach
+16106	אייזנהוטנשטד	DE	Eisenhüttenstadt
+490665	ארנשטאדט	DE	Arnstadt
+1013471	אוחטירקה	UA	Okhtyrka
+52471	אוגדן	US	Ogden
+233808	אברדין	US	Aberdeen	וושינגטון
+374477	אשיקגה	JP	Ashikaga
+335444	איטאמי	JP	Itami
+151831	אויפן	BE	Eupen
+760617	אנרהודר	UA	Enerhodar
+773516	אספריה	US	Hesperia
+64032	אוסטר	CH	Uster
+753642	אבז'אנדה	AR	Avellaneda
+180084	איפה	NG	Ile Ife
+626543	אראוקה	CO	Arauca
+103439	אלקסין	RU	Aleksin
+2928440	אל-בורייג'		Bureij camp
+266230	אוברסטדורף	DE	Oberstdorf
+205929	אילמנאו	DE	Ilmenau
+310772	אל-מוכלא	YE	Mukalla
+221503	א-זאוויה	LY	Zawiya
+462184	אורבנה	US	Urbana
+27447	אודבלה	SE	Uddevalla
+4074	אויסקירכן	DE	Euskirchen
+107398	אקרנס	IS	Akranes
+16119	אידאר-אוברשטיין	DE	Idar-Oberstein
+28287	איסטד	SE	Ystad
+99648	איב	YE	Ibb
+464763	אוגוסטוב	PL	Augustów
+305640	אבאשירי	JP	Abashiri
+534536	ארקדיה	US	Arcadia	קליפורניה
+236058	אורלי	FR	Orly
+7019	אלבשטדט	DE	Albstadt
+496567	אייבר	ES	Eibar
+68129	אולטן	CH	Olten
+468765	אובה	JP	Ube
+6845	אלמסהורן	DE	Elmshorn
+57944	אנאברג-בוכהולץ	DE	Annaberg-Buchholz
+189969	אולצין	ME	Ulcinj
+952186	אזור		Azor
+1768653	א-סמוע		as-Samu
+460750	איטבונה	BR	Itabuna
+378821	אינוברוצלב	PL	Inowrocław
+15256	איוואנגורוד	RU	Ivangorod
+191754	אנדיי	FR	Hendaye
+273746	אורק	NL	Urk
+335023	אבו גוש		Abu Ghosh
+936741	אושקוש	US	Oshkosh
+746801	אדיסון	US	Edison	ניו ג'רזי
+204439	אל-עלמיין	EG	El Alamein
+311099	א-סווידא	SY	Suwayda
+138280	אלאשהיר	TR	Alaşehir
+310381	אל-ח'ומס	LY	Al Khums
+626175	אראפיראקה	BR	Arapiraca
+191871	אסנובגראד	BG	Asenovgrad
+374511	אויאמה	JP	Oyama
+42120	אניאנג	KR	Anyang
+103255	אלאטיר	RU	Alatyr
+532711	אנסיניטס	US	Encinitas
+1132	אלן	DE	Ahlen
+791673	אבדייבקה	UA	Avdiivka
+12992	אודנארדה	BE	Oudenaarde
+68103	אינטרלאקן	CH	Interlaken
+9918	אנקהאוזן	NL	Enkhuizen
+311199	אל-קדריף	SD	Al Qadarif
+461287	אוסטרולנקה	PL	Ostrołęka
+494521	אמנדינגן	DE	Emmendingen
+236713	אברדין	US	Aberdeen	דקוטה הדרומית
+59623	א-זוואידה		Az-Zawayda
+16073	איצהו	DE	Itzehoe
+15762	אבינסק	RU	Abinsk
+252772	אייכשטאט	DE	Eichstätt
+332952	איברלינגן	DE	Überlingen
+15980	ארדינג	DE	Erding
+318314	איפטינגה	BR	Ipatinga
+103493	אמורסק	RU	Amursk
+1630	אלטונה	DE	Altona
+149955	אסמראלדאס	EC	Esmeraldas
+424984	אוקוויל	CA	Oakville
+193350	איטומביארה	BR	Itumbiara
+191047	אילוליסאט	GL	Ilulissat
+542966	אנגרן	UZ	Angren
+196946	אוסט-אילימסק	RU	Ust-Ilimsk
+730929	אוסטרובייץ שוויינטוקז'יסקי	PL	Ostrowiec Świętokrzyski
+57006	אמריך אם ריין	DE	Emmerich am Rhein
+488513	אנקלם	DE	Anklam
+731915	אוגרה	LV	Ogre
+988515	איסט אורנג'	US	East Orange
+946384	איבארה	EC	Ibarra
+696412	איזומי	JP	Izumi	מחוז אוסקה
+102521	אדיגייסק	RU	Adygeysk
+486991	אשרסלבן	DE	Aschersleben
+104201	אחטובינסק	RU	Akhtubinsk
+747466	אפלנד	US	Upland
+16104	ארנסבורג	DE	Ahrensburg
+1814845	אל-קרארה		Al-Qarara
+49164	אמהרסט	US	Amherst	מסצ'וסטס
+395793	אגורה הילס	US	Agoura Hills
+490445	אויטין	DE	Eutin
+33147	אלן	US	Allen
+932561	אליראיה	US	Elyria
+37104	אלחואלה	CR	Alajuela
+609028	אנטראציט	UA	Antratsyt
+4175	איבנבירן	DE	Ibbenbüren
+934135	אלמירה	US	Elmira
+213127	אוקמרגה	LT	Ukmergė
+490453	אקרנפרדה	DE	Eckernförde
+189685	אבומה	BJ	Abomey
+626247	ארראקוארה	BR	Araraquara
+862645	אדמונד	US	Edmond
+429687	אפר וסט סייד	US	Upper West Side
+4195	ארפטשטדט	DE	Erftstadt
+103196	אלאגיר	RU	Alagir
+207095	אואי	BE	Huy
+2181579	אלעיזריה		al-Eizariya
+64053	אפרת		Efrat
+208573	ארטה	GR	Arta
+621372	אפל ואלי	US	Apple Valley
+42129	אוסן	KR	Osan
+817965	איקדשי	JP	Ikeda
+14893	אטלינגן	DE	Ettlingen
+19881964	אמראוואטי	IN	Amaravati	אנדרה פרדש
+661595	אובורן	US	Auburn	וושינגטון
+490724	אסטוריה	US	Astoria	אורגון
+42137	איקסאן	KR	Iksan
+48809	אוק רידג'	US	Oak Ridge
+106896	איסאפיירד'ור	IS	Ísafjörður
+246590	אבו דיס		Abu Dis
+1642636	אל-ואד	DZ	El Oued
+192928	אבאדה	IR	Abadeh
+203301	אומואהיה	NG	Umuahia
+386052	אושו	JP	Oshu
+79474	אניסטון	US	Anniston
+750679	א-סמאווה	IQ	Samawah
+213154	אבריסווית'	GB	Aberystwyth
+169974	אקשהיר	TR	Akşehir
+255698	אבנסברק	DE	Abensberg
+163973	אלוואנגן	DE	Ellwangen
+588817	אלמורה	IN	Almora
+1003649	אלפארטה	US	Alpharetta
+491461	אנדרסון, אינדיאנה	US	Anderson
+371112	אנדימשק	IR	Andimeshk
+738496	אסאב	ER	Assab
+985351	אלכסנדריה	US	Alexandria	לואיזיאנה
+948231	אליסו וייחו	US	Aliso Viejo
+64124	אישמפלה	ES	Eixample
+1044225	אבנגורו	CI	Abengourou
+373824	אכרן	DE	Achern
+622823	אורוגוואינה	BR	Uruguaiana
+15877	איזולה	SI	Izola
+2572624	אבו סנאן		Abu Snan
+273442	ארסכוט	BE	Aarschot
+39545	אלאוורדי	AM	Alaverdi
+42136	איצ'ון	KR	Icheon
+959924	אופאלון	US	O'Fallon	מיזורי
+207295	אוסיקאופונקי	FI	Uusikaupunki
+54743	אלינגסאס	SE	Alingsås
+1775244	אטלבורו	US	Attleboro
+918195	אוקאלה	US	Ocala
+850972	אורוויל	US	Oroville
+688716	ארמיאנסק	RU	Armiansk
+957653	איטו	BR	Itu
+26134	א-נבטיה	LB	Nabatieh
+753906	אטברה	SD	Atbarah
+225519	אובורן	US	Auburn	ניו יורק
+444210	אלטונה	US	Altoona
+490689	אפולדה	DE	Apolda
+984361	איניד	US	Enid
+285488	איליגן	PH	Iligan
+850072	אוצ'קיב	UA	Ochakiv
+631752	ארקטה	US	Arcata
+712567	ארטיגס	UY	Artigas
+310350	אל חוסיימה	MA	Al Hoceima
+443852	אלטון	US	Alton
+983822	אוקספורד	US	Oxford	מיסיסיפי
+653364	אטאמי	JP	Atami
+580973	אורנג'	AU	Orange
+646980	אלדרשוט	GB	Aldershot
+186935	אווצ'פאן	SV	Ahuachapán
+626835	אראסטובה	BR	Araçatuba
+842407	אום קאסר	IQ	Umm Qasr
+455587	אפר איסט סייד	US	Upper East Side
+2028267	אורנית		Oranit
+735609	אירינגה	TZ	Iringa
+2008706	אלקהארט	US	Elkhart
+1023703	אויו-אויו	NG	Oyo
+317145	אוזורגתי	GE	Ozurgeti
+986429	אלמליק	UZ	Olmaliq
+849596	אורגון סיטי	US	Oregon City
+450726	אלציי	DE	Alzey
+311717	אל-ח'ור	QA	Al Khor
+725261	אשפורד	GB	Ashford	הממלכה המאוחדת
+1980885	א-רשידיה	MA	Errachidia
+794396	אזוסה	US	Azusa
+673073	אייפסולטן	TR	Eyüpsultan
+596469	איסהאיה	JP	Isahaya
+983758	אוקליד	US	Euclid
+68950	איינזידלן	CH	Einsiedeln
+54151	אוורט	US	Everett	מסצ'וסטס
+478456	אמסטרדם	US	Amsterdam
+209929	אלכסנדריה	RO	Alexandria
+40251	איסקווה	US	Issaquah
+945084	אלקו	US	Elko
+996056	אראגלי	TR	Ereğli
+210087	ארמופולי	GR	Ermoupoli
+7025	ארקלנץ	DE	Erkelenz
+584515	אמרוהה	IN	Amroha
+2915526	אכסאל		Iksal
+52519	אביליאנו	IT	Avigliano
+340572	אכמים	EG	Akhmim
+10016	אולדנזאאל	NL	Oldenzaal
+1982137	אלמדייה	DZ	Médéa
+302268	אפרין	SY	Afrin
+1055845	אדמונדס	US	Edmonds
+79982	אנאלסקה	US	Unalaska
+1468	אשווגה	DE	Eschwege
+6238	אמליה	IT	Amelia
+206872	אייקה	HU	Ajka
+525659	אידשטיין	DE	Idstein
+725562	אשלנד	US	Ashland	קנטקי
+257130	אנספלדן	AT	Ansfelden
+450100	אשלנד	US	Ashland	אורגון
+3608	אנגול	CL	Angol
+499178	אמריוויל	US	Emeryville
+871265	איסט לאנסינג	US	East Lansing
+176773	אוסטרוב	RU	Ostrov
+758545	אובורן	US	Auburn	מיין
+721163	איטו	JP	Ito
+321381	אבינגדון-און-תמזה	GB	Abingdon-on-Thames
+579542	אלמהרסט	US	Elmhurst
+15989	אואלצן	DE	Uelzen
+158523	אהינגן	DE	Ehingen
+637901	אינזאי	JP	Inzai
+899751	אוסטרודה	PL	Ostróda
+430308	איזאה	IR	Izeh
+12055	איילנבורג	DE	Eilenburg
+103406	אלכסנדרובסק-סחלינסקי	RU	Alexandrovsk-Sakhalinsky
+983886	אויים	GA	Oyem
+758542	אובורן	US	Auburn	קליפורניה
+2915760	אבן יהודה		Even Yehuda
+277505	א-דרעיה	SA	Diriyah
+335021	אבו גרייב	IQ	Abu Ghraib
+15875	אידריה	SI	Idrija
+586057	ארקסה	BR	Araxá
+725514	אשייה	JP	Ashiya
+1020261	איגוויי	DO	Higüey
+2915647	אעבלין		I'billin
+94747	אוחסטחאסט	NL	Oegstgeest
+385623	אמוטה	JP	Ōmuta-shi
+464598	אמריקן פורק	US	American Fork
+997132	ארלינגטון הייטס	US	Arlington Heights
+10898	אולפה	DE	Olpe
+1021681	איפסילנטי	US	Ypsilanti
+991177	אנגלווד	US	Englewood	קולורדו
+7044	אוברורזל	DE	Oberursel
+223353	אופטיה	HR	Opatija
+1583523	אמפוריה	US	Emporia
+434355	אלטאמונט ספרינגס	US	Altamonte Springs
+985558	אידן פריירי	US	Eden Prairie
+59096	אונטרשלייסהיים	DE	Unterschleißheim
+41773	אובמה	JP	Obama
+755420	את'נס	US	Athens	אוהיו
+625279	אראגואינה	BR	Araguaína
+780771	אסקווינטלה	GT	Escuintla
+500111	ארוא	UG	Arua
+993904	אוריסבה	MX	Orizaba
+338059	אקריגואה	VE	Acarigua
+206464	אורינדה	US	Orinda
+64156	ארבון	CH	Arbon
+645855	אסתארא	IR	Astara
+852018	איזומיסנו	JP	Izumisano
+704257	אולבני	AU	Albany
+103427	אלכסייבקה	RU	Alexeyevka
+573785	אל-מוע'ראקה		Al-Mughraqa
+449593	אלבורדה	BR	Alvorada
+868684	אלנסבורג	US	Ellensburg
+942071	איטפטינינגה	BR	Itapetininga
+607167	איגואלה	MX	Iguala de la Independencia
+335010	אורגופ	TR	Ürgüp
+79439	את'נס	US	Athens	אלבמה
+42134	איוואנג	KR	Uiwang
+396807	אגריניו	GR	Agrinio
+735645	אטאר	MR	Atar
+293558	אוזד	HU	Ózd
+297060	אולגי	MN	Ölgii
+488314	אלספלד	DE	Alsfeld
+450697	אלצנאו	DE	Alzenau
+30940	אלבר	FR	Albert
+502993	אוהרסקה הראדישטה	CZ	Uherské Hradiště
+986210	אנגלווד	US	Englewood	ניו ג'רזי
+217667	אליס	GR	Elis
+14916	אוסטפילדרן	DE	Ostfildern
+983859	אל סגונדו	US	El Segundo
+310892	אל-באב	SY	al-Bab
+16143	אכים	DE	Achim
+266896	אסתארא	AZ	Astara
+211600	אוצ'מצ'ירה	GE	Ochamchire
+114147	אוסה	JP	Usa
+4540	אשן	LI	Eschen
+1996562	אל-ח'דר		al-Khader
+404887	אייקן	US	Aiken
+540844	אגדאם	AZ	Aghdam
+648784	אל-ביאד	DZ	El Bayadh
+4702226	אל-ערוב		Al-Arroub
+985167	אורמונד ביץ'	US	Ormond Beach
+423258	אורחיי	MD	Orhei
+654268	אוסקשהאמן	SE	Oskarshamn
+385461	אומיהאצ'ימאן	JP	Ōmihachiman-shi
+1516870	איגל	US	Eagle
+853566	אוטומווה	US	Ottumwa
+182691	אספלקמפ	DE	Espelkamp
+981528	אליס	US	Alice
+841074	אלגין	GB	Elgin
+490714	אינדיאן ולס	US	Indian Wells
+334985	אויניון	TR	Ünye
+448047	אלופקה		Alupka
+125163	איזלינגטון	GB	Islington
+1190403	אדסה	TR	Edessa
+764943	אולקוש	PL	Olkusz
+1056542	איסטון	US	Easton	פנסילבניה
+177782	אוחה	RU	Okha
+654308	ארוויקה	SE	Arvika
+115006	ארטמיסה	CU	Artemisa
+267329	אינרה שטאדט	AT	Innere Stadt
+577939	אדוארדסויל	US	Edwardsville
+506450	אפינגן	DE	Eppingen
+319395	אברדין	US	Aberdeen	מרילנד
+858713	אונגני	MD	Ungheni
+853577	אוואטונה	US	Owatonna
+822815	אולאנגום	MN	Ulaangom
+1010247	אלמוסה	US	Alamosa
+138229	אולשניצה	PL	Oleśnica
+385591	אומורה	JP	Ōmura-shi
+140671	אוסטרוה	UA	Ostroh
+4804345	אל שיוח'		Ash-Shuyukh
+27176	א-באחה	SA	Al Bahah
+435295	אלטדורף ביי נירנברג	DE	Altdorf bei Nürnberg
+653827	אטסקדרו	US	Atascadero
+132179	אובון רצ'תאני	TH	Ubon Ratchathani
+1788128	אווו	NG	Owo
+1973073	אטוק	PK	Attock
+483595	אנקורטס	US	Anacortes
+910616	אבולווה	CM	Ebolowa
+537323	אוניברסיטת לובוראו	GB	Loughborough
+83206	אוברנדורף אם נקר	DE	Oberndorf am Neckar
+52603	אל-קסר אל-כביר	MA	Ksar el-Kebir
+642088	ארשים	BR	Erechim
+1150893	אנדרסון	US	Anderson
+625554	אראל	CN	Aral
+211463	איוס ניקולאוס	GR	Agios Nikolaos
+575780	אפינגטון	ZA	Upington
+10887	אטנדורן	DE	Attendorn
+906717	אויאפוקי	BR	Oiapoque
+1009253	איפסוויץ'	AU	Ipswich
+43195	אגל	CH	Aigle
+857266	אימרי	JP	Imari
+745059	אוטבוצק	PL	Otwock
+8972	אקטפק דה מורלוס	MX	Ecatepec de Morelos
+911727	אהר	IR	Ahar
+526814	ארטזיה	US	Artesia
+694370	איאבה	JP	Ayabe
+123067	אמריקוס	US	Americus
+569648	אשבורן	DE	Eschborn
+945363	ארגני	TR	Ergani
+500888	אחלכלכי	GE	Akhalkalaki
+576209	אוטווה	US	Ottawa	אילינוי
+917531	אימפריאל ביץ'	US	Imperial Beach
+456577	אינהמבנה	MZ	Inhambane
+177737	אוסטרוגוז'סק	RU	Ostrogozhsk
+294783	ארינגן	DE	Öhringen
+913476	אלברט לי	US	Albert Lea
+1000383	אולנחוט	CN	Ulanhot
+1751207	איביריטה	BR	Ibirité
+129361	אויסטר ביי	US	Oyster Bay
+985230	אליאנס	US	Alliance
+31594	א-רמת'א	JO	Ar Ramtha
+16141	אוסטרהולץ-שארמבק	DE	Osterholz-Scharmbeck
+105538	אוריופינסק	RU	Uryupinsk
+27039	אוברוץ'	UA	Ovruch
+819613	אואוזו	JP	Uozu
+384934	אופונאטו	JP	Ofunato
+11301	אנפטאל	DE	Ennepetal
+105344	אטומבי	CG	Etoumbi
+606169	ארמידייל	AU	Armidale
+209128	אניס	IE	Ennis
+851411	אימיזו	JP	Imizu
+837420	אוהאיי	US	Ojai
+22873	אברבאך	DE	Eberbach
+924049	אולאווה	PL	Oława
+136690	א-זבאבדה		Zababdeh
+196975	אוסט- לבינסקאיה	RU	Ust-Labinsk
+408537	איירדרי	CA	Airdrie
+178486	אולכינג	DE	Olching
+325124	אלכסנדרוב קויאבסקי	PL	Aleksandrów Kujawski
+209270	אפנצל	CH	Appenzell
+126124	אטקפמה	TG	Atakpamé
+570044	אנסוניה	US	Ansonia
+664371	אלכסנדר לודז'	PL	Aleksandrów Łódzki
+643687	אירנשהר	IR	Iranshahr
+1638413	איטאבירה	BR	Itabira
+503295	אילרטיסן	DE	Illertissen
+326339	אושקודר	TR	Üsküdar
+218928	אנצירננה	MG	Antsiranana
+165450	אראל	KZ	Aral
+175617	אובלוצ'ה	RU	Obluchye
+79489	אל דוראדו	US	El Dorado
+207105	אולשקי	UA	Oleshky
+1061665	אסאבה	NG	Asaba
+1751219	אייסליפ	US	Islip
+253003	אברסברג	DE	Ebersberg
+1017583	אוסוויגו	US	Oswego
+957763	אדינה	US	Edina
+333466	אנדן	BE	Andenne
+506278	אימנשטדט אם אלגאו	DE	Immenstadt im Allgäu
+2788830	אום אל-קיוין	AE	Umm Al Quwain
+490066	אנגרמינדה	DE	Angermünde
+985183	אוקלנד פארק	US	Oakland Park
+15734	איזומי	JP	Izumi	קגושימה
+176348	אוליוקמינסק	RU	Olyokminsk
+995	אפינגדאם	NL	Appingedam
+946319	אליזבטאון	US	Elizabethtown
+6029	אקווספרטה	IT	Acquasparta
+9967	אייטחיסט	NL	Uitgeest
+179841	אקוניה	MX	Ciudad Acuña
+77056	אדם	NL	Edam
+68210	אדליסוויל	CH	Adliswil
+446314	אלטוס	US	Altus
+213874	איגומניצה	GR	Igoumenitsa
+82539	אפלהיים	DE	Eppelheim
+331764	אולבורי	AU	Albury
+622565	אוזינגן	DE	Usingen
+946270	אינטרנשיונל פולס	US	International Falls
+1645049	אורגון	US	La Grande
+841029	איזיאסלב	UA	Iziaslav
+860179	אובוק	DJ	Obock
+695715	אבלון	US	Avalon
+79648	אופאולה	US	Eufaula
+753949	אצ'יסון	US	Atchison
+4595546	אידיל	TR	İdil
+510513	אומה	GB	Omagh
+51060	אובלה	CL	Ovalle
+4702406	אל פ'וחארי		Al-Fukhari
+2090461	ארלינגטון	US	Arlington	מסצ'וסטס
+580084	ארדכאן	IR	Ardakan	פרובינציית יזד
+143247	איסיקול	RU	Isilkul
+538210	אלכסנדריה	US	Alexandria	מינסוטה
+873553	איזומיאוצו	JP	Izumiotsu
+310110	א-זהרא		Al-Zahra
+1012455	אלפינה	US	Alpena
+196907	אוסמן	RU	Usman
+990940	אוקספורד	US	Oxford	אוהיו
+775225	אוזונקפרי	TR	Uzunköprü
+81561	אל קלפטה	AR	El Calafate
+4702562	אל-איתיחאד		Al-Ittihad, Ramallah
+145906	אופוצ'קה	RU	Opochka
+329642	אוטיגנייס	BE	Ottignies-Louvain-la-Neuve
+210065	ארידו	IQ	Eridu
+1018467	אליזבת' סיטי	US	Elizabeth City
+1154039	אופלאוסס	US	Opelousas
+985516	אלק ריבר	US	Elk River
+985622	אושקטי	NA	Oshakati
+196792	אודצ'ני	RU	Udachny
+488373	אלטנקירכן	DE	Altenkirchen
+327727	אוסטרודה על ההארץ	DE	Osterode am Harz
+1020297	אל טיגרה	VE	El Tigre
+782825	אוקי	JP	Uki
+1020901	אובואסי	GH	Obuasi
+838366	אישיגאקי	JP	Ishigaki
+400362	אח'לאט	TR	Ahlat
+567530	אנוקה	US	Anoka
+201127	אסבורי פארק	US	Asbury Park
+669660	ארבוגה	SE	Arboga
+1913965	אוטווה	US	Ottawa	קנזס
+196827	אונייצ'ה	RU	Unecha
+54176	אייסמסבורי	US	Amesbury
+242757	ארלינגהאוזן	DE	Oerlinghausen
+844042	איליי	US	Ely
+275178	אייטוס	BG	Aytos
+46843	אורבך	DE	Auerbach
+19712	איבוסוקי	JP	Ibusuki
+1043326	איסט וילג'	US	East Village
+117181	אלביסטן	TR	Elbistan
+577960	או'פאלון	US	O'Fallon	אילינוי
+384796	אודה	JP	Ōda-shi
+54343	אופלנדס וסבי	SE	Upplands Väsby
+129421	אוניברסיטת קליפורניה בדייוויס	US	University of California, Davis
+152828	אל-בוכמאל	SY	Abu Kamal
+714650	אוברנובץ'	RS	Obrenovac
+433701	אלטדנה	US	Altadena
+841352	אוסטרוב מזובייצקה	PL	Ostrów Mazowiecka
+867711	אינדיאנולה	US	Indianola
+504849	אוכסנפורט	DE	Ochsenfurt
+257780	אלזרגרונד	AT	Alsergrund
+15323	אוטראדנויה	RU	Otradnoye	מחוז לנינגרד
+180611	אזפטיה	ES	Azpeitia
+1017183	אריגבו		Erigavo
+1018092	אוסולוטאן	SV	Usulután
+12440	אקלו	BE	Eeklo
+513446	איזנא	DE	Isny im Allgäu
+791685	אבייל	SS	Aweil
+309341	אינג'יה	RS	Inđija
+176264	אוזיורי	RU	Ozyory
+890949	אודרברג	CZ	Bohumín
+452634	אמקוסה	JP	Amakusa
+79468	ארקדלפיה	US	Arkadelphia
+489765	אנדלוסיה	US	Andalusia
+265945	אוטקרינג	AT	Ottakring
+994271	אופוצ'נו	PL	Opoczno
+988384	אוברלין	US	Oberlin
+737188	אולטניצה	RO	Oltenița
+643359	אבהר	IR	Abhar
+64727	אלשוויל	CH	Allschwil
+370619	אנדובר	US	Andover
+504553	ארנשטיין	DE	Arnstein
+211218	אסיאט	GL	Aasiaat
+628460	אוזורקוב	PL	Ozorków
+196833	אוראי	RU	Uray
+1014511	אויוני	BO	Uyuni
+470592	אמהרסט	US	Amherst	ניו יורק
+68220	אופטרינגן	CH	Oftringen
+393898	אגינסקויה	RU	Aginskoye
+386655	אוזו	JP	Ōzu-shi
+583910	אס	CZ	Aš
+4738886	אל-עמרי		Al-Am'ari
+392337	איזגם	BE	Izegem
+720402	אסאגו	JP	Asago
+4702933	אל מוע'ייר		Al-Mughayyir, Ramallah
+742161	אסיפוביצ'י	BY	Asipovichy
+730938	אליקוט סיטי	US	Ellicott City
+584473	אלסטרוורדה	DE	Elsterwerda
+777153	אורורה	US	Aurora	אוהיו
+275193	אלטווילה אם ריין	DE	Eltville am Rhein
+2326109	אלקנה		Elkana
+255201	אגנפלדן	DE	Eggenfelden
+27242	אל-עולא	SA	Al-Ula
+83609	אקטון	GB	Acton
+271138	אורה	SE	Åre
+1023140	אוסמנגאזי	TR	Osmangazi
+1002900	אדיאה	CM	Edéa
+79405	ארב	US	Arab
+571748	ארבאך	DE	Erbach
+141814	אינזה	RU	Inza
+2672649	אנדישה	IR	Andisheh
+496435	אולדנבורג אין הולשטיין	DE	Oldenburg in Holstein
+996670	אורלה	TR	Urla
+175727	אוב	RU	Ob
+703206	ארויו גרנדה	US	Arroyo Grande
+720625	אסאקורה	JP	Asakura
+878237	אטאווה	IN	Etawah
+1762816	אורבנה, אוהיו	US	Urbana
+45347	אפשטיין	DE	Eppstein
+1027163	אוק פארק	US	Oak Park	מישיגן
+675806	ארליט	NE	Arlit
+411715	אייזקראוקלה	LV	Aizkraukle
+918800	אלשקירט	TR	Eleşkirt
+867603	א-טור	EG	El-Tor
+390796	אורושהאזה	HU	Orosháza
+951049	אאודטסהורן	ZA	Oudtshoorn
+49583	אולונטס	RU	Olonets
+261822	אבנברג	DE	Abenberg
+643166	אליגודרז	IR	Aligudarz
+6041947	אל-קובייבה		Al-Qubayba, Jerusalem
+474051	אמורבאך	DE	Amorbach
+754306	איסטון	US	Easton	מרילנד
+44557	אטארד	MT	Attard
+626861	ארבה מנץ'	ET	Arba Minch
+385248	אוקאווה	JP	Ōkawa-shi
+246995	א-סייד		Al-Sayyid
+83726	אילינג	GB	Ealing
+79683	אטמור	US	Atmore
+344933	אקוורת'	US	Acworth
+506871	אטנהיים	DE	Ettenheim
+911358	אבביין	GQ	Ebibeyin
+83682	אווסטה	SE	Avesta
+718108	אריס	KZ	Arys
+984857	אנדריכוב	PL	Andrychów
+1075822	אובורן	US	Auburn	אינדיאנה
+515527	אנגן	DE	Engen
+727421	אוטופן	RO	Otopeni
+1622949	אקרינגטון	GB	Accrington
+717684	ארבאיחר	MN	Arvaikheer
+483539	אנקונדה	US	Anaconda
+752257	א-נמה	MR	Néma
+838678	איו, האימפריה היפנית	JP	Iyo
+503202	איכנהאוזן	DE	Ichenhausen
+999453	אונזן	JP	Unzen
+2915875	אל-באסה		Al-Bassa
+2920239	אליכין		Elyakhin
+2353905	אל-קאא'ם	IQ	Al-Qa'im
+33510326	אום א-נסר		Umm an Naşr
+699616	אבנזה	AT	Ebensee am Traunsee
+1774629	ארווין	GB	Irvine
+1763534	אסאילנדיה	BR	Açailândia
+1001887	איפראן	MA	Ifrane
+499594	אנס	BE	Ans
+1657547	אנאמוסה	US	Anamosa
+671259	אוברוורט	AT	Oberwart
+1389138	אליזבתטאון	US	Elizabethton
+523956	אורבך אין דר אוברפפאלץ	DE	Auerbach in der Oberpfalz
+71141	אודראן	DE	Oederan
+64224	אופיקון	CH	Opfikon
+80826	אוינגן	DE	Uhingen
+353089	אדיסון	US	Addison	טקסס
+446281	אלטורס	US	Alturas
+2293751	אל-ולג'ה		al-Walaja
+1904322	אינדפנדנס	US	Independence	קנזס
+63954	ארוזה	CH	Arosa
+630963	אוליאן	US	Olean
+990109	אניסקילן	GB	Enniskillen
+389298	אברן	DE	Ebern
+518690	אופנהיים	DE	Oppenheim
+2672180	אום בטין		Umm Batin
+2317215	אוטרפארה	IN	Uttarpara Kotrung
+502401	ארלנבך אם מיין	DE	Erlenbach am Main
+730328	ארסילה	MA	Asilah
+322624	אבובו	CI	Abobo
+14453	איילססטאד'יר	IS	Egilsstaðir
+2276157	אורנג'בורג	US	Orangeburg
+1007093	אקסמות	GB	Exmouth
+278447	איבס אן דר דונאו	AT	Ybbs an der Donau
+69682	אוסטרמונדיגן	CH	Ostermundigen
+1325037	אלעזר		Elazar
+383280	אפיקים		Afikim
+790160	אוונוס	TR	Avanos
+1009221	אוסווסטרי, שרופשייר	GB	Oswestry
+2380265	אל-ג'ורה		Al-Jura
+2889270	אבטין		Ibtin
+1001036	ארנחוט	CN	Erenhot
+613795	אניאמה	CI	Anyama
+397372	אוגולין	HR	Ogulin
+68290	אפולטרן שעל האלביס	CH	Affoltern am Albis
+558494	אסלאר	DE	Aßlar
+1000030	אורנג' סיטי	US	Orange City
+505416	אניקשט	LT	Anykščiai
+506811	אודיאן	CI	Odienné
+2065312	ארקנסו סיטי	US	Arkansas City
+4702309	אל-בורג'		Al-Burj
+935702	אובן	GB	Oban
+1184769	אינדיאנה	US	Indiana
+684406	אוגדנסבורג	US	Ogdensburg
+43162	אלמינוס	PH	Alaminos
+556312	אטינגן בבוואריה	DE	Oettingen in Bayern
+291333	אלוקסנה	LV	Alūksne
+2869080	אתרטון	US	Atherton
+46853	אדורף	DE	Adorf/Vogtl.
+46845	אלנסניץ	DE	Oelsnitz
+2747921	אבו קרינאת		Abu Qrenat
+685808	אסדאבאד	AF	Asadabad
+442339	אלטלנסברג	DE	Altlandsberg
+196839	אורז'ום	RU	Urzhum
+134086	א־ג'ווף	LY	Al Jawf
+589279	אובורנדייל	US	Auburndale
+1938135	אודמפור	IN	Udhampur
+1019805	אונאונטה	US	Oneonta
+344115	איסלהיא	TR	İslahiye
+142009	אינסאר	RU	Insar
+861519	איקי	JP	Iki
+1771488	אורטה-גינארדו	ES	Horta-Guinardó
+4703350	אליאמון		Al-Yamun
+486568	אייזנברג	DE	Eisenberg
+372110	אפאטין	RS	Apatin
+2914542	אל-בירווה		Al-Birwa
+3593	אשתאול		Eshtaol
+2603127	אל-מאלכיה	SY	ديرك المدينة الكوردية
+982629	אניס	US	Ennis
+1996418	אבינגטון	US	Abington	מסצ'וסטס
+217610	אורנייסטאד	NL	Oranjestad
+30616	ארדיה	CR	Heredia
+1250201	אחמדפור מזרח	PK	Ahmedpur East
+921689	אלבמרל	US	Albemarle
+286554	אלקטריינאי	LT	Elektrėnai
+993164	אפסום	GB	Epsom
+998878	איסט קליבלנד	US	East Cleveland
+489215	אוברהוף	DE	Oberhof
+990504	אקסטר	US	Exeter	ניו המפשייר
+2889373	אבני חפץ		Avnei Hefetz
+1675212	איתמר		Itamar
+514250	אטלנטיק ביץ'	US	Atlantic Beach
+754338	אלקטון	US	Elkton
+109494	אודה	NO	Odda Municipality
+1086351	איסט ברונסוויק	US	East Brunswick
+353080	אדיסון	US	Addison	אילינוי
+1000333	אואנקבליקה	PE	Huancavelica
+1001942	אוקהאם	GB	Oakham
+740236	אסלה	ET	Assela
+1201732	אוואנדו	CG	Owando
+500552	אונייוב	PL	Uniejów
+42194	אתוס החדשה	GE	Akhali Atoni
+146474	אירשבה	UA	Irshava
+57929	אולסניץ'	DE	Oelsnitz, Erzgebirge
+149201	איצ'ניה	UA	Ichnia
+795623	אאוד-בייחרלנד	NL	Oud-Beijerland
+455458	אמסרה	TR	Amasra
+994766	אינדיאן הארבור ביץ'	US	Indian Harbour Beach
+988735	אמט	US	Emmett
+2373358	אוריליה	CA	Orillia
+456842	אמברולאורי	GE	Ambrolauri
+328455	אלק גרוב ווילג'	US	Elk Grove Village
+79806	אבוויל	US	Abbeville	אלבמה
+722836	אשמיאני	BY	Ašmiany
+269499	אסנבך	DE	Essenbach
+2026633	איסט מדוו	US	East Meadow
+986384	אלג	MR	Aleg
+335716	אבו כביר	EG	Abu Kabir
+330409	אוסטי נאד אורליצ'י	CZ	Ústí nad Orlicí
+166002	אפר האט	NZ	Upper Hutt
+750243	אורשובה	RO	Orșova
+1086276	אירווינגטון	US	Irvington	ניו ג'רזי
+1867822	א-רסתן	SY	Al-Rastan
+1011600	אלסמר פורט	GB	Ellesmere Port
+664895	אוהרסקי ברוד	CZ	Uherský Brod
+542545	אוברדרדינגן	DE	Oberderdingen
+176337	אוקולובקה	RU	Okulovka (town), Novgorod Oblast
+2075643	אלסוורת'	US	Ellsworth
+82781	אלפירסבאך	DE	Alpirsbach
+57926	אוברוויזנטאל	DE	Oberwiesenthal
+4702932	אל מוע'ייר, ג'נין		Al-Mughayyir, Jenin
+5882	אילוק	HR	Ilok
+69768	אמריסוויל	CH	Amriswil
+498589	אונקל	DE	Unkel
+306328	אבוויל	US	Abbeville	לואיזיאנה
+2745140	אלמה	US	Alma
+53773	אלטנטרפטוב	DE	Altentreptow
+1186264	א-דאמון		Al-Damun
+643695	ארגוסטולי	GR	Argostoli
+121765	אסטוריה	US	Astoria	ניו יורק
+44392	איז-זיתון	MT	Żejtun
+733681	אסו	JP	Aso
+599716	אליקוויפה	US	Aliquippa
+971628	אולדסמאר	US	Oldsmar
+991257	אדמונדסטון	CA	Edmundston
+532102	אסוסה	ET	Asosa
+2890437	אלון מורה		Elon Moreh
+163346	ארטרן	DE	Artern
+27177	אבקייק	SA	Abqaiq
+490413	אנבורג	DE	Annaburg
+941948	אוני	GE	Oni
+2490473	אבו קש		Abu Qash
+81656	אסקל	AR	Esquel
+598110	אינדיפנדנס	US	Independence
+1971402	אבאשה	GE	Abasha
+2700395	איסידרו קסנובה	AR	Isidro Casanova
+2920035	אחיעזר		Ahi'ezer
+4670255	אבו כישכ		Abu Kishk
+3552816	אוקסברידג'	GB	Uxbridge
+509338	אזנס	DE	Esens
+1010533	אסטס פארק	US	Estes Park
+1020649	אייבאכ	AF	Aybak
+515036	אוטרסברג	DE	Ottersberg
+6191988	אל-ג'יב		Jib, Jerusalem
+339347	אוטפה	EE	Otepää
+1674054	איסלה ויסטה	US	Isla Vista
+932248	אילינצי	UA	Illintsi
+1989375	אבוויל	US	Abbeville	קרוליינה הדרומית
+341107	אחטי	RU	Akhty
+615244	איטוסאינגו	AR	Ituzaingó
+79214	אוטאוו	US	Eutaw
+985455	אגאלאו	GR	Egaleo
+266438	אורורה	CA	Aurora
+937292	אקאחוטלה	SV	Acajutla
+1142926	אימפפונדו	CG	Impfondo
+1025593	איסט האם	GB	East Ham
+346006	אדה	RS	Ada
+1018839	אספניולה	US	Española
+630668	ארברואת'	GB	Arbroath
+1164081	אל-פאו	IQ	Al-Faw
+952374	אוטוקומפו	FI	Outokumpu
+1010015	איטונטון	US	Eatonton
+391071	אוורגרין פארק	US	Evergreen Park
+1637702	אלברטון	ZA	Alberton
+631415	ארקדיה	US	Arcadia	פלורידה
+70592	אוזין	UA	Uzyn
+470481	אמפיסה	GR	Amfissa
+408536	איירדרי	GB	Airdrie
+2839248	אלוני אבא		Alonei Abba
+502786	אשנבך אין דר אוברפפאלץ	DE	Eschenbach in der Oberpfalz
+532455	אוטובוירן	DE	Ottobeuren
+2229531	אלווד	US	Elwood
+1000148	איטון	US	Eaton
+378393	אסקה	UZ	Asaka
+219200	אורה		Ora
+357101	אדגיראט	ET	Adigrat
+1001905	אקשה	SE	Eksjö
+571423	אסן	DE	Essen	סקסוניה התחתונה
+2437337	אוונס	US	Evans
+1924957	איסט פלסטיין	US	East Palestine
+397656	אימוטסקי	HR	Imotski
+888926	אסדאבאד	IR	Asadabad
+522356	אוסינינג	US	Ossining
+2431335	אראן ובידגול	IR	Aran va Bidgol
+514493	אוטרנדורף	DE	Otterndorf
+575774	א-ספירה	SY	Al-Safira
+994372	איסט המפטון	US	East Hampton
+1004149	אולווארריה	AR	Olavarría
+509666	אינגלפינגן	DE	Ingelfingen
+504544	אלינגן	DE	Ellingen
+612144	אטבסר	KZ	Atbasar
+567814	איירון מאונטיין	US	Iron Mountain
+1675026	איטהארי	NP	Itahari
+609235	אנטרים	GB	Antrim
+585963	אוושם	GB	Evesham
+6172	אהטרי	FI	Ähtäri
+344021	איפסלה	TR	İpsala district
+16207439	אבו תלול		Abu Talul
+506700	אוקרמונדה	DE	Ueckermünde
+6081257	איסכאכא		Iskaka
+61939	אלנסבך	DE	Allensbach
+1002826	אלנוויק	GB	Alnwick
+39897	אלנו די פיאבה	IT	Alano di Piave
+952486	אורורה	US	Aurora	מיזורי
+320367	ארטריה	GR	Eretria
+48293	אלטה גרסיה	AR	Alta Gracia
+57876	ארנפרידרסדורף	DE	Ehrenfriedersdorf
+950436	אולצקו	PL	Olecko
+980396	אל-אחמדי	KW	Al Ahmadi
+71090	אוגוסטוסבורג	DE	Augustusburg
+1920572	אלטו אמזונאס	PE	Alto Amazonas Province
+1569538	אונלסקה	US	Onalaska
+851029	אלשד	RO	Aleșd
+622780	אסקו	KZ	Aksu
+351740	אדאמס	US	Adams
+754434	אולני	US	Olney
+1878991	א-ראס	SA	Ar Rass
+575361	אנטיגו	US	Antigo
+80049	אוזרק	US	Ozark
+311341	אל-אחסא	SA	Al-Ahsa Oasis
+485891	אננייב	UA	Ananiv
+2426928	אל־אזרק	JO	Azraq
+1087121	אורנג'	US	Orange	ניו ג'רזי
+470188	אמרשם	GB	Amersham
+529154	אוסטרבורקן	DE	Osterburken
+40168	אגוו	PH	Agoo
+405712	איחטימן	BG	Ihtiman
+340566	אחמטה	GE	Akhmeta
+2307592	אווסו	US	Owosso
+319369	אברדייר	GB	Aberdare
+1009331	אלואה	GB	Alloa
+379233	איקארוגה	JP	Ikaruga
+2920013	אודים		Udim
+2562082	אל-מטרייה	EG	Matarieh
+2432500	אישפמינג	US	Ishpeming
+2889941	אחוזת ברק		Ahuzat Barak
+354547	אדלבסן	DE	Adelebsen
+2613039	אחיסמך		Ahisamakh
+6008380	אמריש		Imreish
+1008686	איבנצ'יצה	CZ	Ivančice
+617407	איטון	GB	Eton
+137919	אבינגדון	US	Abingdon
+1376287	אוקטון	US	Oakton
+175795	אוזיורסק	RU	Ozyorsk
+7082573	אוקריקה	NG	Okrika
+587173	איוואצביצ'י	BY	Ivatsevichy
+567912	איילת השחר		Ayelet HaShahar
+544939	אנפילד טאון	GB	Enfield
+630838	ארבוטוס	US	Arbutus
+261024	אסטרבייץ	BY	Astraviec
+3300920	אלמונט	US	Elmont
+1278280	איסטמן	US	Eastman
+867503	ארמורי	US	Amory
+1000341	אילו	PE	Ilo
+55377	אוברה	AR	Oberá
+668327	אוברוזל	DE	Oberwesel
+754592	אטפיח	EG	Atfih
+384083	אקרה	SE	Ekerö
+843028	אורוסזאלני	HU	Oroszlány
+837152	אוקנה מורש	RO	Ocna Mureș
+804339	אופה של לואיזיאנה	US	Baker
+1869391	אלברטון	US	Elberton
+480421	אבון	HU	Abony
+1752951	אל-ביידא	YE	Al Bayda'
+882964	אורנג' ווק טאון	BZ	Orange Walk Town
+590361	אורוויל	IN	Auroville
+514934	אלי	US	Ely
+659803	אשטון-אנדר-ליין	GB	Ashton-under-Lyne
+1906346	אוסצ'יקי דולנה	PL	Ustrzyki Dolne
+578823	אלברטירשה	HU	Albertirsa
+2920304	אלישמע		Elishama
+587146	אוקיצ'ובי	US	Okeechobee
+2317068	אל-נאבק	SY	Al-Nabek
+913143	אולבסק	UA	Olevsk
+985233	אדרגטאון	US	Edgartown
+376786	איפסוויץ'	US	Ipswich
+637482	אסהר	GB	Esher
+443039	אלטמינסטר	AT	Altmünster
+2360436	אוטראדנויה	RU	Otradnoye District	מוסקבה
+435221	אלטדורף	DE	Altdorf
+658218	איגנלינה	LT	Ignalina
+1838999	איסט גרנד ראפידס	US	East Grand Rapids
+255524	אוברנדורף ביי זלצבורג	AT	Oberndorf bei Salzburg
+2777414	אום אל-קוטוף		Umm al-Qutuf
+2889278	אבן שמואל		Even Shmuel
+255175	אפרדינג	AT	Eferding
+581647	ארלסהיים	CH	Arlesheim
+504010	אוסטרבורג	DE	Osterburg
+4702799	אל-מניה		Al-Maniya
+609161	אברגווני	GB	Abergavenny
+2574863	אל קורנה	IQ	Al-Qurnah
+582608	ארנסטורף	DE	Arnstorf
+123977	אורפינגטון	GB	Orpington
+990775	אפינג	GB	Epping
+533374	אנטרפרייז	US	Enterprise
+344431	אקטון	US	Acton
+54118	אסול	AR	Azul
+202348	אשינגטון	GB	Ashington
+481564	אילאבה	SK	Ilava
+529282	אנני נוי		Anenii Noi
+570427	אוברנקירכן	DE	Obernkirchen
+1020609	אולד סייברוק	US	Old Saybrook
+632266	אוטרברג	DE	Otterberg
+4812266	א-טבקה		At-Tabaqa
+2890527	אילון		Eilon
+562876	אנה פאלונה	NL	Anna Paulowna
+118524208	אל- בירה		Al-Bireh, Hebron	חברון
+411723	איזפוטה	LV	Aizpute
+477955	אמשינוב	PL	Mszczonów
+385311	אוקומה	JP	Okuma
+757905	אטופו	LA	Attapư̄
+399109	אוטוצ'אס	HR	Otočac
+753584	אודנטון	US	Odenton
+986187	אוסייג'	US	Osage
+956207	איבאנבה	BY	Ivanava
+270114	אזור ארמונות פיוטר הגדול	RU	Petrodvortsovy District
+976217	אולבני	US	Albany	טקסס
+2735558	אוקווד	US	Oakwood
+822230	אולימפיק ואלי	US	Olympic Valley
+1270691	אדזופה	CI	Adzopé
+2064433	אלמגרו	AR	Almagro
+1024085	אל סוברנטה	US	El Sobrante
+51147	אוקונומווק	US	Oconomowoc
+6041928	אל-פונדוק		Al-Funduq
+579672	אבלינגטון	US	Abingdon
+1020951	אילקלי	GB	Ilkley
+2920033	אחיטוב		Ahituv
+717404	אולסנו	PL	Olesno
+1942086	אינדיפנדנס, אוהיו	US	Independence
+862554	אבדאנאן	IR	Abdanan
+640223	ארנסוואלדה	PL	Choszczno
+71731	אורזיסצ'וב	UA	Rzhyshchiv
+642192	אוסטששוב	PL	Ostrzeszów
+2889938	אביחיל		Avihayil
+797423	איוונקיב	UA	Ivankiv
+338686	אינוויק	CA	Inuvik
+660716	ארנולדשטיין	AT	Arnoldstein
+723329	אסקוט	GB	Ascot
+16632172	אנדי-מערב	TD	Ennedi-Ouest
+55032386	אבו שח'ידם		Abu Shukheidim
+1362736	אשלנד	US	Ashland	מסצ'וסטס
+2391391	אייגוז	KZ	Ayagoz
+3032300	אוקמה	US	Okemah
+41713	אנדה	PH	Anda
+655880	אוסטהופן	DE	Osthofen
+2427398	אוקספורד	US	Oxford	מסצ'וסטס
+1017735	אוון סאונד	CA	Owen Sound
+2776865	אלון הגליל		Alon HaGalil
+1000217	אבלט	US	Eveleth
+1277813	איסטסייד קומפטון	US	East Rancho Dominguez
+994821	אידה גרוב	US	Ida Grove
+1150271	אדינץ	MD	Edineț
+1858881	אובורן	US	Auburn	ג'ורג'יה
+3452069	אושיינסייד	US	Oceanside
+1362648	אובורן	US	Auburn	מסצ'וסטס
+617392	אפלאצ'יקולה	US	Apalachicola
+67796	אשלנד	US	Ashland	אלבמה
+1190590	אנסינו	US	Encino
+252982	אוברפולנדורף	AT	Oberpullendorf
+1853103	אשדות יעקב איחוד		Ashdot Ya'akov Ihud
+75537	אוצלו רושו	RO	Oțelu Roșu
+1978751	אוק פארק	US	Oak Park	קליפורניה
+2323115	אמהרסט	US	Amherst	ניו המפשייר
+2009604	ארדיפו	CY	Aradhippou
+935348	אורסה	SE	Orsa
+916382	אויאנטאיטמבו	PE	Ollantaytambo
+149651	אדג'וור	GB	Edgware
+1906256	אופולה לובלסקיה	PL	Opole Lubelskie
+282654	אינבולו	TR	İnebolu
+681025	אוניברסיטת מדינת ניו יורק בבאפלו	US	University at Buffalo
+489660	אנדאוויילאס	PE	Andahuaylas
+738777	איוויה	BY	Iŭje
+434225	אלטאמירה	MX	Altamira
+303160	אופרנאוויק	GL	Upernavik
+1010506	איידהו ספרינגס	US	Idaho Springs
+382985	אפטון	US	Affton
+756137	אטלנטה	US	Atlanta	טקסס
+406064	אטרופולה	BG	Etropole
+1029634	א-רותבה	IQ	Ar Rutba
+330171	אויפהרטו	HU	Újfehértó
+2435663	אלגה		Alga
+747898	אומאנאק	GL	Uummannaq
+406613	אלחובו	BG	Elhovo
+938815	איילמורדה	US	Islamorada
+304522	אבדאן	TM	Büzmeýin
+626920	ארבאט	RU	Arbat District
+5478122	אום אל-בואקי		Oum El Bouaghi
+1011020	אורניה	ZA	Orania
+3709365	איסטצ'סטר	US	Eastchester
+1102546	אומה	CI	Oumé
+1273297	אוב	RS	Ub
+275694	אפטא	PL	Opatów
+2630350	אזאדשהר	IR	Azadshahr
+4782	אואמרו	NZ	Oamaru
+632687	ארצ'ר סיטי	US	Archer City
+69109	אורדורף	CH	Urdorf
+855060	אנץ'	HU	Encs
+1026833	אומוואקה	AR	Humahuaca
+1018429	אילפרקום	GB	Ilfracombe
+2367414	איירופורט	RU	Aeroport District
+2470087	אורנג'וויל	CA	Orangeville
+2367598	אלכסייבסקי	RU	Alexeyevsky District
+629805	אוצ'וטלאן	MX	Ocotlán
+1997321	אדמונטון	GB	Edmonton
+2414060	איסיה	CI	Issia
+1020958	אורמסקירק	GB	Ormskirk
+725586	אשלנד	US	Ashland	וירג'יניה
+842925	אדלן	HU	Edelény
+201429	אוזדה	BY	Uzda
+772211	אינטרמורוס	PH	Intramuros
+1934356	אדה	US	Ada
+602783	אוצ'ו ריוס	JM	Ocho Rios
+443840	אלטון	GB	Alton
+951186	אשמון	EG	Ashmoun
+1017537	אינוורורי	GB	Inverurie
+668427	אריטה	JP	Arita
+2366010	אקדמיצ'סקי ראיון	RU	Akademichesky District
+353307	אדלסטון	GB	Addlestone
+639119	ארדסתאן	IR	Ardestan
+396518	אוזלי	HR	Ozalj
+472509	אמיתיוויל	US	Amityville
+2061067	אילקסטון	GB	Ilkeston
+855040	ארצ'י	HU	Ercsi
+1323928	אל בולסון	AR	El Bolsón
+4120519	אל-חווייה	SA	Al Hawiyah
+1980190	אולד ליים	US	Old Lyme
+49279759	ארלינגטון	US	Arlington	וירג'יניה
+146671	ארית'	GB	Erith
+310626	אל-ע'יט'ה	YE	Al Ghaydah
+25922	אמיון	LB	Amioun
+752838	אסוד	HU	Aszód
+2008503	אוקהרסט	US	Oakhurst
+758543	אובורן	US	Auburn	קנטקי
+2987376	איטן	KE	Iten
+3047556	אדג'בסטון	GB	Edgbaston
+649647	אץ'	HU	Ács
+2366768	אלטופייבו	RU	Altufyevsky District
+1963371	אוצ'אקובו-מאטבייבסקויה	RU	Ochakovo-Matveyevskoye District
+2111166	אוורגרין	US	Evergreen
+125521582	אל-פורידיס		Al Fureidis
+254928	אושטוב	KZ	Ushtobe
+1018717	אוצ'יקו	JP	Uchiko-chō
+785669	איסטפורט	US	Eastport
+2046537	אשבי-דה-לה-זוש	GB	Ashby-de-la-Zouch
+936101	אוֹבּוֹרְנִיקִי שְׁלוֹנְסְקְיֶה	PL	Oborniki Śląskie
+640073	ארדרסון	GB	Ardrossan
+1807596	אולדרידג'	GB	Aldridge
+1325690	אלדוראדו	AR	Eldorado
+1017630	אוגוז	AZ	Oghuz
+622740	אקול	KZ	Akkol
+490573	אסומאדה	CV	Assomada
+252058	אאו-היידהאוזן	DE	Au-Haidhausen
+493437	ארנבורג	DE	Arneburg
+1676159	אזרע	SY	Izra
+3459600	אנדיקוט	US	Endicott
+994167	אוג'ק	BA	Odžak
+2362433	אבו	CG	Ewo
+344273	איספיר	TR	İspir
+405797	איספריך	BG	Isperih
+567827	אוזימק	PL	Ozimek
+706587	ארטמידה	GR	Artemida
+2625453	אשתהארד	IR	Eshtehard
+1752800	אלגני	US	Allegheny
+13071	איחואלס	CL	Hijuelas
+406042	אלין פלין	BG	Elin Pelin
+1962988	אוברוצ'בסקי ראיון	RU	Obruchevsky District
+2323099	איסטון	US	Easton	קונטיקט
+1341134	אינם	RU	Enem
+242059	אנדרייביצה	ME	Andrijevica
+2383366	אל קאסר אס-סגיר	MA	Ksar es-Seghir
+2342197	אקלס	GB	Eccles
+725270	אשפורד	GB	Ashford	אנגליה
+979357	אולוורטון	GB	Ulverston
+3018561	אפלדורן	NL	Apeldoorn
+281625	אוצ'ה	HU	Ócsa
+965037	אלמירוס	GR	Almyros
+2561767	א-סנמין	SY	Al-Sanamayn
+1018271	אסטבן	CA	Estevan
+2222550	אבינגטון	US	Abington Township	פנסילבניה
+405433	אקסאקובו	BG	Aksakovo
+1018490	אוקפילד	GB	Uckfield
+432888	אלשוז'ולצה	HU	Alsózsolca
+627878	איז'אק	HU	Izsák
+1858643	אל רוסאריו	MX	El Rosario
+2627750	אנה	IQ	Anah
+1023790	איווטה	JP	Yamada
+658902	אוטלי	GB	Otley
+2418436	אוק בלאפס	US	Oak Bluffs
+694780	ארנולד	GB	Arnold
+2189348	אוקסטד	GB	Oxted
+3289449	ארווין	US	Erwin
+649838	אסטון	GB	Aston
+1238323	אסיל	KZ	Esil
+2736112	איסטווד	GB	Eastwood	הממלכה המאוחדת
+991600	אצ'וקה	AU	Echuca
+2375771	אינדיאנטאון	US	Indiantown
+1324653	אל טוקויו	VE	El Tocuyo
+747778	את'רסטון	GB	Atherstone
+854956	איבראן	HU	Ibrány
+1934124	אוסט-קמצ'טסק	RU	Ust-Kamchatsk
+1247828	אוטרי סנט מרי	GB	Ottery St Mary
+2350519	אל-חי	IQ	Al-Hay
+3247232	אפמינסטר	GB	Upminster
+1447540	אוליבה	PL	Oliwa
+6807568	אמן	NL	Emmen
+18562	אונכאן	IM	Onchan
+4667801	אבים	UG	Abim
+7467918	אסקואינפה דה אידלגו	MX	Escuinapa de Hidalgo
+2617100	ארדכאן	IR	Ardakan	פרובינציית פארס
+94791	אלגאני	US	Allegany
+1812809	אולסטנוויק	NO	Ulsteinvik
+263497	אונדל	GB	Oundle
+973918	אוריאנגאטו	MX	Uriangato
+1414257	איגרה	RU	Igra
+947442	אדנברידג'	GB	Edenbridge
+712334	ארטי	RU	Arti
+4006479	אורמסטון	GB	Urmston
+794668	אניאטוז'ה	AR	Añatuya
+538476	אאוקי	SB	Auki
+614441	איוס יואניס רנטיס	GR	Agios Ioannis Renti
+2454052	אולני	GB	Olney
+841557	אונגוודיבה	NA	Ongwediva
+758544	אוברן	AU	Auburn
+1938572	אל-מחמודיה	EG	Mahmoudiyah
+674331	אלברטסון	US	Albertson
+124281	אנטינופוליס	EG	Antinoöpolis
+548805	אל-חיבה	EG	El Hiba
+4703973	אל-חמול	EG	Al Hamool
+2720261	איסטרדגינליס	GB	Ystradgynlais
+1205998	איצ'ינוהה	JP	Ichinohe
+3696209	אל חיסן	JO	Al Husn
+412703	אז'דיר	MA	Ajdir
+1026722	איפירנגה	BR	Ipiranga District
+1026412	אקסטר	US	Exeter	רוד איילנד
+986763	א-סוקילביה	SY	Al-Suqaylabiyah
+2349330	אלוקרה	TR	Alucra
+564495	אנאן	GB	Annan
+2320730	אראדאן	IR	Aradan
+8208384	אטלקומולקו דה פבלה	MX	Atlacomulco de Fabela
+2473978	אדה	NL	Ede
+1615400	אמרונגן	NL	Amerongen
+2544620	אחפיר	MA	Ahfir
+2503912	אווה	RU	Uva
+7111281	אוריכה	MA	Ourika
+568137	אלוטאו	PG	Alotau
+2084446	ארזיו		Arzew
+2640064	אירווינגטון	US	Irvington	ניו יורק
+2190340	אקדמיית חיל האוויר	US	Air Force Academy
+1896161	אומרורו	NA	Omaruru
+336006	אדז'י	LV	Ādaži
+237625	איילשאם	GB	Aylsham
+287731	אל-טוד	EG	El-Tod
+746681	אגהאם	GB	Egham
+2706121	ארסיפאס	AR	Arrecifes
+1206399	איקטה	JP	Ikata
+755504	אתרטון	GB	Atherton
+21414421	אוביידו	ES	Oviedo City
+1549798	אטלנטידה	UY	Atlántida
+500560	אפלו		Aflou
+3844842	אנגנגאו	MX	Mineral de Angangueo
+1016263	אקסטון	US	Exton
+2169513	אולברסטון	AU	Ulverstone
+489679	אנדלגלה	AR	Andalgalá
+31916107	אלש	ES	Elche
+3349760	אטקינסון	US	Atkinson
+747146	אובורן	US	Auburn	ניו המפשייר
+282729	אאודרקרק אן דה אמסטל	NL	Ouderkerk aan de Amstel
+397990	אגואס קליינטס	PE	Aguas Calientes
+526169	אוג'יג'י	TZ	Ujiji
+263111	אונגודאי	RU	Onguday
+387839	אולסטר	US	Ulster
+1002615	אמראלד	AU	Emerald
+1771952	אבסרד	IR	Absard
+2157505	אשפילד	AU	Ashfield
+2249195	אירלם	GB	Irlam
+2455410	אבסלר	TR	Avsallar
+2885976	אושיין	US	Ocean Township
+24012786	אלקלה דה אנארס	ES	Alcalá de Henares
+2446250	איסט גרנבי	US	East Granby
+984521	אולד גריניץ'	US	Old Greenwich
+2867185	אסיני-מפיה	CI	Assinie-Mafia
+1150394	אלקוש	IQ	Alqosh
+5337831	אדג'ווטר	US	Edgewater
+985485	אפינג	AU	Epping
+597906	ארלז קורט	GB	Earl's Court
+3476979	אולד בת'פייג	US	Old Bethpage
+3310766	אוחלוס דה חליסקו	MX	Ojuelos de Jalisco
+1219676	אמסוורת'	GB	Emsworth
+24008386	אלבסטה סיטי	ES	Albacete City
+752397	אסוקה	JP	Asuka
+2074422	אייבר	GB	Iver
+287401	אלכסייבסקויה	RU	Alexeyevskoye
+7080311	אוגוואשי-אוקו	NG	Ogwashi-Uku
+15178902	א-שדאדי	SY	Al-Shaddadeh
+322917	אבונג-מבאנג	CM	Abong-Mbang
+1339496	אמפוריאבראווה	ES	Empuriabrava
+5397608	אסנגולי	TM	Esenguly
+2987234	אושאצ'י	BY	Ushachy
+3469038	איסט קוווג	US	East Quogue
+1644681	אינסקוי	RU	Inskoy
+3404663	אברסינון	GB	Abercynon
+396559	אגריה	GR	Agria
+81183	ארנמוידן	NL	Arnemuiden
+957555	אורבהיו	CI	Ouragahio
+994889	אל קולורדו	AR	El Colorado
+1969845	אמורזט	RU	Amurzet
+5664448	אדרה	SY	Adra
+2339006	ארמת'ורפ	GB	Armthorpe
+2529554	אולד וינדזור	GB	Old Windsor
+1786696	אוקני	UA	Okny
+146427	אלפרטון	GB	Alperton
+1813041	אננקואילקו	MX	Anenecuilco
+4741622	אטונטאקי	EC	Atuntaqui
+1324420	אל פלמר	ES	El Palmar
+4470294	אויסקה	RU	Uyskoye
+771267	אולד הארבור	JM	Old Harbour
+974987	ארויו סקו	AR	Arroyo Seco
+3091189	אודינגסטון	GB	Uddingston
+950200	אלדרסייל	GB	Elderslie
+2860767	ארדוויק	GB	Ardwick
+5260823	אוחוקליינטה	MX	Ojocaliente
+4804350	א-שג'ארה	JO	al-Shajara
+1233671	אטלנטי	GR	Atalanti
+2738927	אוסטפורן	NL	Oostvoorne
+1999866	אולכסנדריבקה	UA	Oleksandrivka
+2532160	אנביסוס	GR	Anavyssos
+755507	את'רטון	AU	Atherton
+831428	אילניציה	UA	Ilnytsya
+1021898	אינגטסטון	GB	Ingatestone
+2281695	אופראן	MA	Ifrane Atlas-Saghir
+916922	אפטון	GB	Upton
+967547	אלקהורן	US	Elkhorn
+2420882	אסלאמייה	IR	Eslamiyeh
+4004692	אוני	RU	Uni
+984366	איסטווד	AU	Eastwood
+55603483	אל מרדאמו	AE	Al Madam
+27125366	אל-טורה	JO	Al-Turra
+5326560	ארלווד	AU	Earlwood
+1368694	אסנדון	AU	Essendon
+5377385	אנגאדין	AU	Engadine
+662172	אגלסקליף	GB	Egglescliffe
+2341564	אפהולנד	GB	Up Holland
+5332285	אקלסטון, סנט הלנס	GB	Eccleston
+1612793	איגלסקליף	GB	Eaglescliffe
+3120964	איקוני	KM	Iconi
+7888876	אל-קאע	LB	Qaa
+2393654	ארמלי	GB	Armley
+1334377	אלווד	AU	Elwood
+438851	ארנדיס	NA	Arandis
+2876499	אית אסחאק	MA	Aït Ishaq
+723342	אסקוט וייל, ויקטוריה	AU	Ascot Vale
+4118344	א-דימאס	SY	Al-Dimas
+1019884	איוונו-פרנקובה	UA	Ivano-Frankove
+3448684	אסטרחנקה	KZ	Astrakhanka
+4794512	ארנקליף	AU	Arncliffe
+335383	אבו סיר אל-מלק	EG	Abū Ṣīr el-Malaq
+714241	איזה		Iza
+443960	אלטונה מדוז	AU	Altona Meadows
+4784166	אראניאפראטהט	TH	Aranyaprathet
+676441	ארמדייל	AU	Armadale	אוסטרליה המערבית
+2449718	אייבלי	GB	Aveley
+443946	אלטונה	AU	Altona
+1490411	אליסטון	CA	Alliston
+2397804	ארמסטרונג	AR	Armstrong
+641272	אוטיניה	UA	Ottynia
+1951434	איקנהאם	GB	Ickenham
+2915846	אלכסנדריה	AU	Alexandria
+1639867	אלבצ'רץ'	GB	Alvechurch
+49280477	אבלינו	IT	Avellino
+2915428	אננדייל	AU	Annandale
+2342582	איסטווד	GB	Eastwood	אנגליה
+6032559	אינגלברן	AU	Ingleburn
+306710	אבוטספורד	AU	Abbotsford	ויקטוריה
+1612237	אנדרבי	GB	Enderby
+790094	אבלון ביץ'	AU	Avalon Beach
+1654926	אולוקונדה	NA	Olukonda
+24013224	אובדה	ES	Úbeda
+591771	אלברט פארק	AU	Albert Park
+31576423	אל וייחו	NI	El Viejo
+964478	ארטרמון	AU	Artarmon
+622736	אקמול		Akmol
+443965	אלטונה נורת'	AU	Altona North
+292455	אל-טווילה	YE	At Tawilah
+7074499	אוטלי	AU	Oatley
+23984397	אלי הושענא	ES	Lucena
+4702887	אל-מזרעה	SY	Al-Mazraa
+4704166	אל-ג'ועראנה	SA	Al Ju`ranah
+5060127	אג'יג'אה	RO	Agigea
+4332333	אוזרנה	UA	Ozerne
+956049	אולד יוסף	MA	Oulad Youssef
+24008496	אוריוולה	ES	Orihuela
+7085164	אולד סוואן	GB	Old Swan
+1610789	אנגלפילד גרין	GB	Englefield Green
+4699240	אייט חמו	MA	Ait Hammou
+737528	אלסטרי	GB	Allestree
+2889728	אבו רודס	EG	Abou Redis
+2564732	אברברגואד	GB	Aberbargoed
+5392481	ארמינגטון	AU	Ermington
+7881577	אומינה ביץ'	AU	Umina Beach
+2915990	אולטימו	AU	Ultimo
+5338966	אדמונדסון פארק	AU	Edmondson Park
+3784796	אנדרסון	AR	Henderson
+2900716	ארסקינוויל	AU	Erskineville
+724906	אשברטון	AU	Ashburton
+7099444	אורן פארק	AU	Oran Park
+16898107	אונשט	RO	Onești
+964412	אלמבי הייטס	AU	Allambie Heights
+2651034	אלפינגטון	AU	Alphington
+5367746	אלסטרנוויק	AU	Elsternwick
+4769155	אנפילד פליין	GB	Annfield Plain
+205720	אספנדייל	AU	Aspendale
+2918794	אליזבת' ביי	AU	Elizabeth Bay
+726631	אשווד	AU	Ashwood
+3437562	אמו פליינס	AU	Emu Plains
+4823377	אוסטרל	AU	Austral
+5353990	אלדרסלי	AU	Elderslie
+736110	אספנדייל גרדנס	AU	Aspendale Gardens
+4698960	אירפורט וסט	AU	Airport West
+4664298	אבוטספורד	AU	Abbotsford	ניו סאות' ויילס
+5337013	אדנזור פארק	AU	Edensor Park
+5366792	אלמירה	CA	Elmira
+1660730	אסקווית'	AU	Asquith
+4781322	אפלקרוס	AU	Applecross
+5330718	איסטלייקס	AU	Eastlakes
+965368	אלאווה	AU	Allawah
+32188864	אל-סאג'יר	SA	Sajer
+15054762	ארג'ו	ET	Arjo
+7088768	אולטון	GB	Olton
+965338	אמברוויל	AU	Ambarvale
+791305	אבונדיל הייטס, ויקטוריה	AU	Avondale Heights
+16898341	אורזיצ'ן	RO	Urziceni
+4792515	ארמדייל	AU	Armadale	ויקטוריה
+21054015	אל ראמה	NI	El Rama
+518754	אפסום	AU	Epsom
+30744809	אפגנן	TG	Afagnan
+7101720	אורפורד	GB	Orford
+5325294	איגל וייל	AU	Eagle Vale
+516923	אווט	AU	Evatt
+123735607	אקויאפה	NI	Acoyapa
+7085687	אולדלנד קומון	GB	Oldland Common
+7073910	אוקהרסט	AU	Oakhurst
+24012556	אלגואזס	ES	Alguazas
+137766152	אלטגרסיה	NI	Altagracia
+141823596	אורונטס סנטנו	NI	Orontes Centeno
+23988766	אלקודיה	ES	Alcúdia
+1500097	אלבנוויל	AU	Albanvale
+5395851	ארסקין פארק	AU	Erskine Park
+31576409	אל סאוסה	NI	El Sauce
+24019653	ארטה	ES	Artà
+2884053	אלקריאס	ES	Alquerías
+21053638	אל איוטה	NI	El Ayote
+24013046	אגראמונט	ES	Agramunt
+20024719	אל ריגרו	NI	Barrio Riguero
+141371231	אוגוסטו ק. סאנדינו	NI	Augusto C. Sandino
+97233883	אלמסאן	ES	Almazán
+31545653	אל חיקרו	NI	El Jícaro
+137660243	אסקיפולס	NI	Esquipulas
+142338313	אוסקר טורסיוס	NI	Óscar Turcios

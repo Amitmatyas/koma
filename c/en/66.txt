@@ -1,0 +1,1395 @@
+235	Monaco	MC			fort hercule
+61	Washington, D.C.	US			federal city d c
+1055	Hamburg	DE			free and hanseatic city of hamburg
+1865	Kuala Lumpur	MY			federal territory of kuala lumpur
+3624	Addis Ababa	ET			finfinne
+1794	Frankfurt	DE		Hesse
+1794	Frankfurt	DE		Hesse	frankfurt germany
+1794	Frankfurt	DE		Hesse	frankfurt am main germany
+1794	Frankfurt	DE		Hesse	francfort
+1794	Frankfurt	DE		Hesse	frankfurt am main
+2044	Florence	IT
+2044	Florence	IT			florence italy
+2044	Florence	IT			florence tuscany
+2044	Florence	IT			florence municipality
+3921	Harare	ZW			fort salisbury
+35493	Almaty	KZ			fort vernoe
+35493	Almaty	KZ			fort zailiyskoe
+3780	Freetown	SL
+586	Bonn	DE			federal city of bonn
+16520	Busan	KR			fuzan
+11720	Shenyang	CN			feng tian fu
+11720	Shenyang	CN			fengtian fu
+26600	Fukuoka	JP
+26600	Fukuoka	JP			fukuoka city
+16558	Fort Worth	US
+16558	Fort Worth	US			fort worth texas
+16558	Fort Worth	US			fort worth tx
+16558	Fort Worth	US			ft worth tx
+16558	Fort Worth	US			ft worth texas
+80985	Fez	MA
+80985	Fez	MA			fez morocco
+80985	Fez	MA			fes morocco
+2833	Freiburg im Breisgau	DE
+2833	Freiburg im Breisgau	DE			freiburg breisgau
+2833	Freiburg im Breisgau	DE			freiburg i br
+2833	Freiburg im Breisgau	DE			freiburg i b
+38380	Angers	FR			fruits sucres
+68481	Fuzhou	CN		Fujian
+68481	Fuzhou	CN		Fujian	foochow
+68481	Fuzhou	CN		Fujian	fu chou
+68481	Fuzhou	CN		Fujian	fuchou
+68481	Fuzhou	CN		Fujian	fuzhoufu
+68481	Fuzhou	CN		Fujian	foochow foo
+43301	Fresno	US		California
+43301	Fresno	US		California	fresno california
+43301	Fresno	US		California	fresno ca
+459	Plovdiv	BG			filibe
+42168	Clermont-Ferrand	FR			ferrand
+28603	Frankfort	US		Kentucky
+28603	Frankfort	US		Kentucky	frankfort kentucky
+28603	Frankfort	US		Kentucky	frankfort ky
+173985	Faisalabad	PK
+13362	Ferrara	IT
+13464	Foggia	IT
+165972	Fort Lauderdale	US
+165972	Fort Lauderdale	US			fort lauderdale florida
+165972	Fort Lauderdale	US			ft lauderdale florida
+165972	Fort Lauderdale	US			ft lauderdale
+165972	Fort Lauderdale	US			fort lauderdale fl
+190897	Fier	AL
+34412	Foshan	CN
+49218	Rochester	US		New York	flower city
+49218	Rochester	US		New York	flour city
+1647	Rijeka	HR			fiume
+34126	Funafuti	TV
+34126	Funafuti	TV			funafuti island
+81621	Fort-de-France	FR
+81621	Fort-de-France	FR			fodfwans
+81621	Fort-de-France	FR			fort royal
+81621	Fort-de-France	FR			fort of france
+132997	Florianópolis	BR
+132997	Florianópolis	BR			florianopolis santa catarina
+132997	Florianópolis	BR			florianopolis brazil
+49268	Fort Wayne	US
+49268	Fort Wayne	US			fort wayne indiana
+49268	Fort Wayne	US			fort wayne in
+3798	Flensburg	DE
+3798	Flensburg	DE			flensborg
+3075	Fürth	DE
+34109	Fargo	US
+34109	Fargo	US			fargo north dakota
+34109	Fargo	US			fargo nd
+140631	Tainan	TW			fucheng
+13367	Forlì	IT
+200663	Faridabad	IN
+79638	Fairbanks	US
+79638	Fairbanks	US			fairbanks alaska
+79638	Fairbanks	US			fairbanks ak
+4024	Frankfurt	DE		Brandenburg
+4024	Frankfurt	DE		Brandenburg	frankfurt on the oder
+4024	Frankfurt	DE		Brandenburg	franckf an der oder
+4024	Frankfurt	DE		Brandenburg	franckforth
+4024	Frankfurt	DE		Brandenburg	frankfurt brandenburg
+4024	Frankfurt	DE		Brandenburg	frankfurt a d oder
+161176	Fukushima	JP		Fukushima Prefecture
+486329	Fergana	UZ
+486329	Fergana	UZ			farghana
+486329	Fergana	UZ			farghona
+486329	Fergana	UZ			ferghana
+49220	Fremont	US		California
+49220	Fremont	US		California	fremont california
+49220	Fremont	US		California	freemont california
+49220	Fremont	US		California	fremont ca
+79842	Flagstaff	US
+79842	Flagstaff	US			flagstaff arizona
+79842	Flagstaff	US			flagstaff az
+36378	Fribourg	CH
+36378	Fribourg	CH			freiburg
+36378	Fribourg	CH			fribourg fr
+36378	Fribourg	CH			freiburg im uechtland
+36378	Fribourg	CH			freiburg i ue
+36378	Fribourg	CH			fribourg en nuithonie
+36378	Fribourg	CH			freiburg i u
+36378	Fribourg	CH			freiburg switzerland
+36378	Fribourg	CH			fribourg suisse
+2138	Fredericton	CA
+2138	Fredericton	CA			fredericton new brunswick
+2138	Fredericton	CA			fredericton nb
+158491	Feodosiia
+158491	Feodosiia				feodossia
+158491	Feodosiia				feodosiya
+158491	Feodosiia				feodosia
+3963	Fulda	DE
+75026	Fushun	CN
+26509	Falun	SE
+179046	Fatehpur Sikri	IN
+179046	Fatehpur Sikri	IN			fatehpur sikri old
+179046	Fatehpur Sikri	IN			futtypore sicri
+179046	Fatehpur Sikri	IN			fathpur sikri
+179046	Fatehpur Sikri	IN			futtehpore sikri
+179046	Fatehpur Sikri	IN			futtipoor seehnee
+179046	Fatehpur Sikri	IN			futty poor sicri
+179046	Fatehpur Sikri	IN			fatepur sikri
+52981	Faenza	IT
+4051	Friedrichshafen	DE
+360584	Fuyang	CN		Anhui
+490732	Fort Collins	US
+2030	Iqaluit	CA			frobisher bay
+193190	Famagusta	CY
+271417	Funabashi	JP
+203299	Faiyum	EG
+201618	Fukui	JP
+491128	Fontana	US
+183104	Feldkirch	AT
+661038	Fukuyama	JP
+207998	Fethiye	TR
+6998	Freising	DE
+331104	Fayetteville	US		North Carolina
+490584	Flint	US
+219526	Fayetteville	US		Arkansas
+494723	Fullerton	US		California
+44214	Formosa	AR
+34750	Fuxin	CN
+79535	Fort Smith	US
+68120	Frauenfeld	CH
+386661	Fujisawa	JP
+191170	Fallujah	IQ
+202316	Foz do Iguaçu	BR
+128269	Frisco	US
+1197771	Fushimi-ku	JP
+14819	Freiberg	DE
+323432	Fairfield	US		California
+208818	Fuchū	JP
+363391	Fuzhou	CN		Jiangxi
+328613	Fuji	JP
+262684	Füssen	DE
+158893	Friedrichshain-Kreuzberg	DE
+48194	Frýdek-Místek	CZ
+3172	Fehmarn	DE
+6905	Frankenthal	DE
+472675	Frederick	US		Maryland
+506451	Fort Myers	US
+192265	Focșani	RO
+391980	Free Territory of Trieste	IT
+156558	Fayzabad	AF
+504587	Franca	BR
+459369	Franceville	GA
+21181	Fredericia	DK
+571712	Fangchenggang	CN
+49194	Fall River	US
+842411	Faizabad	IN
+849859	Florencia	CO
+79743	Florence	US		Alabama
+734432	Fujieda	JP
+16003	Fürstenfeldbruck	DE
+82838	Freudenstadt	DE
+233733	Ferney-Voltaire	FR
+161984	Fastiv	UA
+30096	Frederiksberg	DK
+2284046	Fishers	US
+821112	Federal Way	US
+984155	Folsom	US		California
+4045	Fujairah	AE
+16116	Forchheim	DE
+14842	Falkensee	DE
+5870	Freital	DE
+516485	Friedberg	DE		Hesse
+54182	Fitchburg	US		Massachusetts
+838769	Fountain Valley	US
+496072	Fujinomiya	JP
+7032	Filderstadt	DE
+984264	Franklin	US		Tennessee
+623687	Falkirk	GB
+197386	Fryazino	RU
+54766	Falkenberg	SE
+720952	Firuzabad	IR
+27452	Frederikshavn	DK
+734532	Fukaya	JP
+988568	Framingham	US
+495809	Fujimi	JP		Saitama Prefecture
+317813	Fussa	JP
+988691	Foster City	US
+82676	Figline Valdarno	IT
+593156	Farah	AF
+16064	Fürstenwalde	DE
+754635	Fairfield	US		Connecticut
+1011538	Fureidis
+126624	Fort McMurray	CA
+983761	Fort Dodge	US
+7022	Fellbach	DE
+1012695	Farmington	US		New Mexico
+202272	Florina	GR
+572545	Forst	DE
+821337	Fukuroi	JP
+985584	Fond du Lac	US
+375314	Folkestone	GB
+989919	Farmington Hills	US
+830669	Foxborough	US
+165422	Francistown	BW
+590191	Findlay	US
+584340	Fort Pierce	US
+547071	Farnborough	GB		England
+30980	Flying Fish Cove	AU
+873590	Fujimino	JP
+954855	Ferguson	US
+507194	Friedberg	DE		Bavaria
+3355306	Fukuchiyama	JP
+647508	Fujiyoshida	JP
+6823	Frechen	DE
+375020	Fatsa	TR
+842472	Florida	UY
+21165	Falköping	SE
+501785	Fairfax	US		Virginia
+10933	Fröndenberg	DE
+492342	Fredericksburg	US		Virginia
+653613	Fremont	US		Nebraska
+697548	Favoriten	AT
+588905	Finsterwalde	DE
+721034	Fasa	IR
+597842	Florence	US		South Carolina
+202828	Freeport	US		Illinois
+657199	Franco da Rocha	BR
+1646103	Francisco Morato	BR
+596486	Fujioka	JP
+636684	Florissant	US
+559637	Friesoythe	DE
+845754	Florence	US		Arizona
+1003392	Formosa	BR
+264645	Floridsdorf	AT
+478029	Falmouth	GB
+1646968	Ferraz de Vasconcelos	BR
+79653	Fort Payne	US
+492503	Fritzlar	DE
+79502	Fairhope	US
+3448655	Forest Grove	US
+278352	Freilassing	DE
+4549	Farrukhabad	IN
+483000	Farmington	US		Utah
+177861	Faribault	US
+180333	Foča	BA
+867573	Freeport	BS
+1780350	Faridkot	IN
+3367868	Fulham	GB
+2917294	Fassuta
+507533	Feldkirchen in Kärnten	AT
+985560	Florence	US		Kentucky
+934308	Fremont	US		Ohio
+627742	Friedrichsdorf	DE
+829842	Forssa	FI
+1018913	Faqqua
+973923	Fredericksburg	US		Texas
+942254	Franklin	US		Massachusetts
+31820343	Fountain Hills	US
+990122	Fada N’Gourma	BF
+1975464	Fergus Falls	US
+1816543	Fresnillo	MX
+989941	Fort Morgan	US
+849835	Fray Bentos	UY
+498023	Futtsu	JP
+2001693	Fairmont	US		West Virginia
+197393	Furmanov	RU
+849434	Fuefuki	JP
+958621	Firuzkoh	AF
+825700	Fukutsu	JP
+976183	Flower Mound	US
+79265	Foley	US		Alabama
+502418	Feuchtwangen	DE
+71166	Flöha	DE
+985346	Fillmore	US		California
+500107	Fort Portal	UG
+983769	Franklin	US		Indiana
+985235	Fridley	US
+1012894	Finike	TR
+2004440	Fazenda Rio Grande	BR
+634011	Fujiidera	JP
+197383	Fokino	RU		Primorsky Krai
+686775	Fuchū-shi	JP
+782494	Fayetteville	US		Georgia
+55904	Foglianise	IT
+1003250	Fountain	US
+985524	Fallon	US
+1018317	Fairborn	US
+839802	Fulton	US		Missouri
+82717	Furtwangen im Schwarzwald	DE
+1002506	Fairfield	US		Ohio
+1948662	Fernley	US
+71104	Frankenberg	DE		Saxony
+47062	Fernando de la Mora	PY
+143140	Freistadt	AT
+654738	Furano	JP
+197385	Frolovo	RU
+408744	Falls Church	US
+1986533	Farmington	US		Minnesota
+1191112	Fruita	US
+8711	Fabro	IT
+968752	Farmington	US		Missouri
+2153459	Florida City	US
+476497	Friendswood	US
+320629	Fumay	FR
+573603	Frankenberg	DE		Hesse
+1000656	Felixstowe	GB
+1978857	Forest Lake	US
+509604	Fortuna	US
+817268	Fukagawa	JP
+986316	Fort Madison	US
+848909	Fort William	GB
+10763	Frohburg	DE
+1921294	Foça district	TR
+979901	Fort Stockton	US
+502378	Freyung	DE
+512293	Feucht	DE
+980067	Farmers Branch	US
+61840	Freiberg am Neckar	DE
+733744	Filadelfia	PY
+4165324	Far'un
+862740	Florence	US		Oregon
+79403	Forrest City	US
+984368	Fort Walton Beach	US
+10946	Freudenberg	DE		North Rhine-Westphalia
+2233899	Forest Park	US		Ohio
+1523514	Falmouth	US		Massachusetts
+2018193	Frankfort	US		Indiana
+314922	Fleurus	BE
+2907877	Fandaqumiya
+579180	Fort Bragg	US
+1142777	Frunzensky District	RU		Saint Petersburg
+1502426	Ferndale	US		Washington
+2028768	Fuquay-Varina	US
+10786	Ferentillo	IT
+1998331	Fort Thomas	US
+654046	Fitzgerald	US
+2359107	Florencio Varela	AR
+1004747	Fairview Park	US
+985171	Fairmont	US		Minnesota
+994446	Federal Heights	US
+202726	Franklin	US		New Hampshire
+661272	Fürstenfeld	AT
+2855736	Ferkessédougou	CI
+1705364	Firebaugh	US
+1913937	Fairfield	US		Iowa
+1975746	Fernandina Beach	US
+622593	Flörsheim am Main	DE
+756581	Františkovy Lázně	CZ
+197382	Fokino	RU		Bryansk Oblast
+783854	Fort Hood	US
+55700	Floridablanca	PH
+2561181	Faridpur	BD
+2682017	Fairview	US		Oregon
+575199	Fairview Heights	US
+502370	Furth im Wald	DE
+79722	Fairfield	US		Alabama
+998459	Franklin	US		Ohio
+1445183	Franklin	US		Wisconsin
+201439	Fanipaĺ	BY
+514636	Fountainbleau	US
+53259	Fiumicello	IT
+247620	Fiľakovo	SK
+5509818	Furush Beit Dajan
+1994833	Feijó	BR
+1570633	Fitchburg	US		Wisconsin
+504499	Freystadt	DE
+1242441	Frome	GB
+3346665	Fatikchhari Upazila	BD
+979126	Forney	US
+46863	Falkenstein	DE
+601787	Florence-Graham	US
+95102	Formignana	IT
+69780	Freienbach	CH
+2202981	Firestone	US
+1017943	Fareham	GB
+672717	Feldbach	AT
+10794	Ficulle	IT
+1452991	Firozabad	IN
+633500	Fongshan District	TW
+505718	Fürstenau	DE
+998633	Fostoria	US
+5948920	Fardis	IR
+1510211	Fife	US
+656196	Fuencarral-El Pardo	ES
+720397	Ferdows	IR
+2108879	Fairfax	US		California
+2384761	Frankfort	US		Illinois
+607417	Frederick	US		Colorado
+986808	Farmersville	US
+743287	Farmington	US		Connecticut
+1012507	Fleetwood	GB
+539630	Freinsheim	DE
+1705361	Fowler	US
+966396	Festus	US
+2232317	Fort Scott	US
+938229	Forest	US		Mississippi
+3348338	Feni Sadar Upazila	BD
+502780	Forchtenberg	DE
+260197	Fort Valley	US
+3261685	Forest Park	US		Georgia
+1404724	Feni	BD
+1279784	Fallbrook	US
+2160623	Flowood	US
+1778943	Franklin	US		Kentucky
+985596	Farsala	GR
+3460991	Florin	US
+3261359	Fairburn	US
+643617	Florida	CU
+256810	Fürstenzell	DE
+79219	Fultondale	US
+2540208	Fasayil
+2895854	Fkih Ben Saleh	MA
+1408146	Ferry Pass	US
+311539	Fürstenberg/Havel	DE
+981518	Fate	US
+2375787	Four Corners	US		Florida
+756596	Filiași	RO
+1996181	Fuzuli	AZ
+973970	Fairfield	US		Texas
+1481	Felsberg	DE
+197356	Fatezh	RU
+1393019	Fair Oaks	US		California
+986077	Frýdlant	CZ		Liberec District
+996509	Forfar	GB
+2209169	Fenton	US		Michigan
+1323073	Freeport	US		New York
+5435373	Farkha
+1406927	Ferndale	US		Michigan
+610514	Ferlach	AT
+570094	Falkenberg/Elster	DE
+129980	Fillmore	US		Utah
+1436505	Foothill Farms	US
+2671244	Franklin Park	US		Illinois
+871601	Friesach	AT
+643160	Farnham	GB
+21065	Friedrichstadt	DE		Schleswig-Holstein
+1010673	Flemington	US
+3345842	Faridpur Sadar Upazila	BD
+41974	Franeker	NL
+1430807	Feke	TR
+959375	Freeport	US		Texas
+430470	Fatick	SN
+226013	Forks	US
+2736742	Flat Rock	US
+1022984	Farim	GW
+3263751	Fort Oglethorpe	US
+1811625	Fulton	US		Mississippi
+1397087	Farragut	US
+949709	Fruit Cove	US
+520025	Friedrichroda	DE
+981537	Floresville	US
+985617	Fagersta	SE
+994756	Flagler Beach	US
+1913741	Forest City	US		Iowa
+79370	Fayette	US		Alabama
+497115	Frombork	PL
+367441	Fairfield	US		Illinois
+2272364	Fort Lupton	US
+666696	Fontaine-l'Évêque	BE
+508358	Front Royal	US
+2291273	Fort Mill	US
+2372620	Fairlawn	US
+2152309	Frunzyenski District	BY
+2753854	Forest Acres	US
+1000115	Faversham	GB
+387737	Falfurrias	US
+720478	Fosses-la-Ville	BE
+1439085	Fortuna Foothills	US
+920528	Fulshear	US
+1965144	Fort Mitchell	US
+523119	Folkston	US
+2078085	Fălești
+550828	Friedrichsthal	DE
+26492	Forest Hill	US
+503743	Frammersbach	DE
+529853	Freyburg	DE
+1518217	Fruitland	US		Idaho
+46009	Friedland	DE
+504062	Fischach	DE
+604797	Fruitland Park	US
+847769	Filipstad	SE
+374219	Frostburg	US
+1200999	Farafenni	GM
+2420206	Fort Wright	US
+61827	Freudenberg	DE		Baden-Württemberg
+4493336	Fulbaria Upazila	BD
+1000129	Finspång	SE
+50871	Falkenstein/Harz	DE
+565523	Freren	DE
+2896251	Fox Lake	US
+713300	Florenville	BE
+830652	Fót	HU
+150217	Finchley	GB
+570394	Florstadt	DE
+955565	Fairbury	US
+2425470	Fraser	US
+668695	Frenštát pod Radhoštěm	CZ
+79442	Farmington	US		Arkansas
+80816	Fuladshahr	IR
+289483	Florence	US		Colorado
+991194	Flatwoods	US
+597122	Fushë-Krujë	AL
+1456064	Fria	GN
+529719	Frensdorf	DE
+3347521	Faridganj Upazila	BD
+1369658	Farmington	US		Michigan
+588257	Fayetteville	US		Tennessee
+2309359	Fairhaven	US
+350001	Franklin	US		Virginia
+2151629	Fuman	IR
+985728	Fukushima-ku	JP
+661519	Frohnleiten	AT
+2072887	Florești	MD
+482381	Farr West	US
+1570350	Fort Atkinson	US
+2483749	Forest Park	US		Illinois
+27774	Flen	SE
+994762	Foley	US		Minnesota
+1133554	Franklin	US		Pennsylvania
+506549	Fridingen an der Donau	DE
+569604	Fengyuan District	TW
+1428848	Flint	GB
+2153424	Fort Meade	US		Florida
+1907019	Freeport	US		Florida
+1004231	Fujikawaguchiko	JP
+2443731	Florida Ridge	US
+594276	Fischamend	AT
+1502544	Frederickson	US
+2101663	Fish Hawk	US
+993774	Fort Myers Beach	US
+74394	Fresno	US		Texas
+1020010	Florø	NO
+582942	Fladungen	DE
+754010	Fort Washington	US		Maryland
+662080	Finkenstein am Faaker See	AT
+65506	Flawil	CH
+1000232	Falcon Heights	US
+1089890	Fair Haven	US
+3347210	Fulbari Upazila	BD
+44388	Fgura	MT
+960505	Forsyth	US
+71108	Frauenstein	DE
+532046	Fischen im Allgäu	DE
+1204737	Fuchū-chō	JP
+1010131	Frýdlant nad Ostravicí	CZ
+2265697	Flossmoor	US
+1165070	Frelinghien	FR
+1393430	Fairview	US		California
+516769	Faya-Largeau	TD
+2439804	Franklin	US		Louisiana
+698577	Frastanz	AT
+502992	Flachslanden	DE
+832807	Floriana	MT
+2323206	Falmouth	US		Maine
+2301375	Forest City	US		Florida
+967406	Fayette	US		Missouri
+755132	Ferndale	US		Maryland
+3243550	Fountain Inn	US
+1376803	Farkhar	TJ
+288109	Fondo	IT
+1007407	Fort Saskatchewan	CA
+483177	Fruit Heights	US
+1505832	Fircrest	US
+1374404	Franconia	US
+3452120	Franklin Square	US
+3345751	Fakirhat Upazila	BD
+1428057	Fulton	US		New York
+1430353	Flowing Wells	US
+753727	Fairland	US
+2293233	Fruitville	US
+1816032	Flowery Branch	US
+2091782	Fairview	US		Tennessee
+13058	Frutillar	CL
+851048	Făget	RO
+740915	Fulnek	CZ
+1374820	Fort Hunt	US
+1525398	Farooqnagar	IN
+4481240	Faridpur Upazila	BD
+3069604	Ferndale	US		California
+998027	Filyovsky Park District	RU
+753872	Forestville	US		Maryland
+1504803	Five Corners	US
+1823019	Fairview Shores	US
+425646	Figuig	MA
+1268815	Forestdale	US
+734696	Fleet	GB
+1453617	Freeport	US		Maine
+981214	Farwell	US
+967748	Flushing	US
+974124	Franklin	US		Texas
+979429	Fair Oaks Ranch	US
+2321858	Fereydunshahr	IR
+1963181	Fili-Davydkovo District	RU
+5443423	Fenggang Town	CN		Guangdong
+5501954	French Valley	US
+755026	Fort Meade	US		Maryland
+754982	Fruitland	US		Maryland
+2300469	Farmington	US		Maine
+1997138	Frontera	MX		Coahuila
+285655	Fort Benton	US
+1348951	Fujisaki	JP
+1375202	Farmville	US
+277459	Fairview	US		Texas
+964710	Fındıklı	TR
+671705	Flines-lès-Mortagne	FR
+2421737	Falavarjan	IR
+1515735	Fairwood	US		Washington
+2340133	Ferizli district	TR
+991627	Floral Park	US
+2536089	Fruitvale	US
+1192007	Fort-Shevchenko	KZ
+2325495	Farsan	IR
+138873	Fraserburgh	GB
+30042	Flora	PH
+2076191	Farmington	US		New Hampshire
+923254	Fundulea	RO
+5458590	Fleming Island	US
+672464	Feldkirchen bei Graz	AT
+13049	Freire	CL
+2112536	Forest Hills	US		Michigan
+2005247	Fayette	US		Mississippi
+2545812	Feltham	GB
+2693493	Four Corners	US		Oregon
+508274	Frickenhausen am Main	DE
+1397011	Farnworth	GB
+1374602	Forest	US		Virginia
+1207159	Fukusaki	JP
+701312	Feichten	DE
+2685093	Forest Hills	US		Tennessee
+1403187	Felipe Carrillo Puerto	MX
+2423750	Fern Park	US
+1086141	Fords	US
+2048755	Ferizaj Municipality
+745657	Fehérgyarmat	HU
+304284	Freetown	US
+1203107	Fusō-chō	JP
+2178804	Five Forks	US
+1026069	Firuzkuh	IR
+13058718	Fulgazi Upazila	BD
+840381	Flatbush	US
+275904	Flămânzi	RO
+982136	Four Corners	US		Texas
+1132364	Fullerton	US		Pennsylvania
+911642	Füzesabony	HU
+1150555	Fort Drum	US
+13062	Futrono	CL
+707110	Fort Bliss	US
+985562	Fada	TD
+1002823	Fomboni	KM
+653837	Fletcher	US
+368374	Futog	RS
+602739	Fort Carson	US
+69759	Famy	PH
+941968	Farmingville	US
+2737933	Fair Oaks	US		Georgia
+2346255	Forestville	US		Ohio
+430494	Fariman	IR
+3346846	Fenchuganj Upazila	BD
+678884	Fieni	RO
+2027204	Forest City	US		North Carolina
+2714615	Fereydunkenar	IR
+3569718	Fallsburg	US
+1429333	Floral City	US
+861854	Farsta city district	SE
+248754	Finley	US
+2614253	Farrokh Shahr	IR
+1347642	Fukaura	JP
+2737048	Farmingdale	US
+1204145	Fujimi	JP		Nagano Prefecture
+754663	Friendly	US
+2568532	Flitwick	GB
+964399	Fort Leonard Wood	US
+1377084	Fishersville	US
+2422037	Fort Pierce North	US
+3461541	Fredonia	US
+537692	Filton	GB
+527536	Franklin Township	US		New Jersey
+2443674	Fort Myers Shores	US
+1876625	Fort Campbell North	US
+1796191	Frederiksværk	DK
+141743	Farnham	CA
+2428830	Fussels Corner	US
+23021	Fort St. John	CA
+2328852	Finneytown	US
+3355000	Fredrikstad/Sarpsborg	NO
+1438754	Fort Stewart	US
+368429	Felsőzsolca	HU
+252173	Feldmoching-Hasenbergl	DE
+1136771	Frankston	AU
+4166604	Faraskur	EG
+2569221	Formby	GB
+2445418	Fuentes del Valle	MX
+754794	Forest Glen	US
+276128	Frasin	RO
+1509896	Felida	US
+1077969	Freehold Township	US
+4518335	Farooqabad	PK
+753603	Fallston	US
+1406936	Ferndown	GB
+1440541	Fraita	MA
+1323063	Fairport	US
+3473963	Fairfax Station	US
+2447449	Fushë Kosovë Municipality
+1351723	Fujikawa	JP
+2423782	Fort Pierce South	US
+3547421	Faaborg	DK
+666831	Flin Flon	CA
+597843	Faranah	GN
+237650	Fakenham	GB
+2125254	Featherstone	GB		England
+2346848	Failsworth	GB
+1303800	Forshaga	SE
+981916	Fabens	US
+10285869	Freguesia do Ó District	BR
+1525281	Falakata	IN
+5445217	Ferozewala	PK
+1010531	Forres	GB
+1054523	Fuorigrotta	IT
+5471708	Fort Mohave	US
+82334	Filey	GB
+1015949	Finnsnes	NO
+1395079	Famaillá	AR
+1444866	Frankfurt-West	DE
+538031	Frontera Comalapa	MX
+1478888	Färjestaden	SE
+1771049	Feyzabad	IR
+2464851	Frodsham	GB
+1438701	Fort Riley	US
+174591	Ferrol	PH
+5429866	Fair Oaks	US		Virginia
+1087169	Fort Dix	US
+578999	Frankfort Square	US
+2627749	Farashband	IR
+3390894	Farmington	US		New York
+765824	Forked River	US
+3077142	Forécariah	GN
+718412	Fuxing Township	TW
+2143690	Ferreñafe	PE
+5491495	Franklin Farm	US
+997079	Fegyvernek	HU
+919719	Fort Edward	US
+1420757	Fishhook	US
+3709335	Frankfort	US		New York
+3071111	Fianga	TD
+1922637	Fort Johnson South	US
+2895759	Finchampstead	GB
+2037064	Fairfield Glade	US
+1656032	Forest Gate	GB
+1471709	Frías, Santiago del Estero	AR
+388674	Fairview	US		Georgia
+2668772	Fort Shawnee	US
+2838749	Fairmount	US		New York
+2630643	Faruj	IR
+2448297	Frontera	MX		Tabasco
+13051	Freirina	CL
+3461337	Fort Salonga	US
+715654	Fangyuan Township	TW
+1205781	Fukuchi	JP
+3087520	Fresco	CI
+5455097	Fishkill	US
+3451609	Fairfield	US		Maine
+1375761	Fort Belvoir	US
+2862998	Freeland	US
+918790	Fyodorovsky	RU
+2188137	Fair Plain	US
+957826	Famenin	IR
+6673047	Fusha Town	CN
+754206	Fountainhead-Orchard Hills	US
+2092179	Finglas	IE
+663599	Faringdon	GB
+1424548	Frimley	GB
+3459889	Flanders	US		New York
+5490828	Frankfort Township	US		Illinois
+1132331	Folsom	US		Pennsylvania
+961038	Four Corners	US		Montana
+2845194	Fox Point	US
+718377	Fuxing District	TW
+1439847	Foumban	CM
+1894407	Falls Township	US		Pennsylvania
+11107838	Fengxi	CN
+1438546	Fort Frances	CA
+1132349	Fairless Hills	US
+611709	Fairwood	US		Washington
+1132037	Fernway	US
+5399994	Fuller Heights	US
+2370892	Funes	AR
+5510964	Fuyang	CN		Guangdong
+719090	Fazelabad	IR
+2587941	Farap	TM
+14286032	Fengping Town	CN
+5432031	Fall Creek Township	US
+913997	Florești	RO
+1133576	Fort Washington	US		Pennsylvania
+3472948	Franklin Park	US		New Jersey
+186160	Fort Irwin National Training Center	US
+934180	Fort Ann	US
+4493130	Frunzenskiy District, Yaroslavl	RU
+2652472	Fortín de las Flores	MX
+1085028	Fairfield	US		New Jersey
+923414	Fontana	AR
+2459183	Forestbrook	US
+1072662	Florence	US		New Jersey
+992577	Feilding	NZ
+5491994	Franklin Township	US		Indiana
+2424368	Fremington	GB
+2620832	Firuraq	IR
+4359024	Ferdowsieh	IR
+2674038	Felahiye district	TR
+1004189	Frösön	SE
+1525528	Farakka Barrage Township	IN
+5483461	Francisco I. Madero	MX		Coahuila
+581879	Forster	AU
+713748	Fenglin Township	TW
+13052	Fresia	CL
+3505731	Fort Lewis	US
+1234233	Fordingbridge	GB
+1896744	Franklin Township	US		Ohio
+5506466	Fruitridge Pocket	US
+5429843	Fair Lakes	US
+289874	Feuerbach	DE
+2973011	fifth sector of Marseille	FR
+718425	Fenyuan Township	TW
+707992	Fuli Township	TW
+2423455	Fanuj	IR
+10896215	Fengtang	CN
+3088399	Fronan	CI
+1007702	Florencia	CU
+3413646	fourth sector of Marseille	FR
+395107	Fevralsk	RU
+122566	Finsbury Park	GB
+5430388	Fairfield Township	US		Indiana
+10896166	Fenghuang Town, Ningjin	CN
+579610	Filothei	GR
+5484247	Francisville	US
+3344419	Flint Township	US
+707843	Fangliao Township	TW
+24012745	Fuenlabrada	ES
+5461890	Floris	US
+14321134	Fanyang Town	CN		Anhui
+3461982	Firthcliffe	US
+2158248	Federal	AR
+1469378	Fryanovo	RU
+5430616	Fairmount	US		Colorado
+637582	Fallowfield	GB
+10896210	Fengcheng Town, Wenshui	CN
+10896212	Fengcheng Town, Yangcheng	CN
+1626233	Forest Hill	GB
+283382	Ferryhill	GB
+11063324	Fugu	CN
+5466574	Footscray	AU
+10498783	Fredrikstad	NO
+779842	Frankfurt-Innenstadt I	DE
+2537108	Filiatra	GR
+4493122	Frunzensky District	RU		Vladimir Oblast
+5466511	Foothills County	CA
+2107368	Forbes	AU
+5436438	Farsley	GB
+5434794	Faralako	GN
+1920455	Frenchtown Charter Township	US
+5430926	Fairwood	US		Maryland
+3460316	Fairview	US		New York
+3849531	Fontanka	UA
+3073074	Fiche	ET
+5445148	Ferntree Gully	AU
+3291202	Fristad	SE
+14381251	Fucheng Town	CN		Guangdong
+24012598	Fuengirola	ES
+3630835	Forest Lake	AU
+1770084	Farhadgerd	IR
+13697345	Famen Town	CN
+2250574	Fisksätra	SE
+1393213	Fairfax	US		Vermont
+2633343	Fasham	IR
+5430219	Fairfield	AU		New South Wales
+11052250	Fengfeng Town	CN
+5868584	Franklin	US		California
+10896300	Fengjiang Town	CN
+1383404	Fayed	EG
+2421225	Farmahin	IR
+10896355	Fengming	CN
+1780577	Førde	NO
+2428909	Freshwater	GB
+12230247	Fayda	IQ
+5474233	Foumbadou	GN
+11076569	Funing	CN
+5501629	Fremont Township	US
+5062158	Fulwood	GB
+123229	Farnborough	GB		England
+3708580	Fenton	US		New York
+9264038	Frýdek	CZ
+10896254	Fengshan Town	CN		Yunnan
+14104960	Fenglingdu	CN
+3401796	first sector of Marseille	FR
+754692	Friendship Heights Village	US
+2749703	Fawley	GB
+2227185	Felpham	GB
+14416938	Feilaixia Town	CN
+374606	Freedom	US
+925806	Fairfield Township	US		Ohio
+10876965	Fengrun Town	CN
+3886491	Fulton	US		Maryland
+14413007	Fucheng Town	CN		Guangdong
+5434434	Fanzhuang Town	CN
+2420935	Fahraj	IR
+14002540	Fucheng Town	CN		Hebei
+3738824	Falyonki	RU
+24001398	Figueres	ES
+10896060	Fengyi Town	CN		Yunnan
+1409300	Florissant Township	US
+5504804	Fritissa	MA
+10928537	Fang Town	CN
+3064387	Fadiadougou	CI
+2388398	Fort Riley North	US
+13714857	Fangezhuang Town	CN
+13770309	Fei Township	CN
+3090897	Fungurume	CD
+10954327	Fucun Town	CN
+12231051	Foum El Anceur	MA
+718421	Fanlu Township	TW
+14110506	Fancheng Town	CN
+5430902	Fairwater	GB
+1406239	Ferguson Township	US		Missouri
+4493127	Frunzenskiy rayon, Saratov	RU
+5245795	Farasan	SA
+1413774	Filippiada	GR
+11137509	Fencheng Town	CN
+2472092	Freckleton	GB
+1393649	Fakara	NE
+20262201	Filomeno Mata	MX
+5475091	Four Corners	US		Maryland
+13826579	Fuping Town	CN
+1085219	Florence-Roebling	US
+1409180	Fetsund	NO
+264780	Floda	SE
+10876996	Fengliang, Fengshun County	CN
+4493123	Frunzensky District	RU		Primorsky Krai
+10896293	Fengqiao Town	CN
+611065	Farington	GB
+10876932	Fengzhou Town, Pingxiang	CN
+10954369	Fulin Town, Yumfu	CN
+3700950	Fornosovo	RU
+5501126	Freeport Township	US
+5408928	Finderne	US
+2512771	Farnham Royal	GB
+4482976	Ferzikovo	RU
+5510011	Fushan Village	TW		Kaohsiung
+12230635	Ferkla El Oulia	MA
+5492046	Franklin Township	US		Iowa
+3064146	Facobly	CI
+1525252	Fatellapur	IN
+22012402	Fier-cifci	AL
+2695525	Fort Benning South	US
+5429339	Fafaya	GN
+608419	Ferguson Township	US		Pennsylvania
+2334717	Fulbourn	GB
+5484710	Franconia Township	US
+5433828	Fangcun	CN
+5491350	Franklin Center	US
+5430878	Fairview Township	US		Pennsylvania
+5511310	Fyzabad	TT
+5510582	Futudian Town	CN
+10895309	Fengjiazhai Town	CN
+5503096	Freshwater	AU
+3079923	Foumbolo	CI
+11084739	Fangguan Town	CN
+4454196	Fordbridge	GB
+14935141	Fawkner	AU
+14392550	Futian Town	CN
+8564956	Fouala	GN
+5863031	Florencia de Mora	PE
+431822	Frampton Cotterell	GB
+719405	Firuzan	IR
+3189502	Fishtoft	GB
+12231052	Foum Oudi	MA
+3073288	Flaminio	IT
+5451224	Firawa	GN
+1428808	Flingern	DE
+13822414	Fangshunqiao Town	CN
+10876933	Fengzhou Town	CN		Shanxi
+987723	Flagg Township	US
+5471255	Fort Gratiot Township	US
+10896188	Fenghe Town	CN
+10895306	Fengjiakou	CN
+19836307	Furmanovskoye urban settlement	RU
+13921337	Fenghuadian Town	CN
+14150024	Fenghua	CN
+3079944	Foungbesso	CI
+10886812	Foluo Town	CN
+5430896	Fairview Township	US		Pennsylvania
+5436036	Farnley	GB
+933599	Fairfield Township	US		Ohio
+149662	Friern Barnet	GB
+4952910	Fauske	NO
+5506463	Fruitport Charter Township	US
+13978361	Fucheng Town	CN		Gansu
+5439142	Fazakerley	GB
+30025769	Foligno	IT
+10876986	Fengdengwu Town	CN
+5507041	Fucun	CN
+5455126	Fishponds	GB
+85761812	Four Square Mile	US
+2424844	Frontera Corozal	MX
+5464312	Foleshill	GB
+3064838	Fam El Hisn	MA
+24062064	Fox Crossing	US
+11107751	Fenglang Town	CN
+10876990	Fengren Town	CN
+2108566	Featherstone	GB		United Kingdom
+9039286	Frontier Township	US
+12165670	Fetești-Gară	RO
+5455716	Fitzroy North	AU
+10896881	Fenjie Town, Gaozhou	CN
+11085041	Fangli Town	CN
+13712588	Fuzhai Town	CN
+11152005	Fuyang	CN		Guizhou
+4118513	Fdalate	MA
+10895415	Fengyingzi Town	CN
+931049	Felling, Tyne and Wear	GB
+10953906	Furen Town	CN
+5443644	Fenton Township	US
+1088395	Frankford Township	US
+10895275	Fengyuan Town	CN		Shaanxi
+3076371	Fonte Ostiense	IT
+875774	Friedrichstadt	DE		North Rhine-Westphalia
+146298	Falconwood	GB
+10912792	Fa'er Town	CN
+5432502	Falls Township	US		Ohio
+10896175	Fenghuang	CN
+919749	Franklin Township	US		New Jersey
+5431862	Falessade	GN
+13705768	Fenghuo Town	CN
+5457359	Flanders	US		New Jersey
+1424946	Five Dock	AU
+5469835	Forks Township	US
+16898141	Făgăraș	RO
+5491940	Franklin Township	US		Ohio
+5430288	Fairfield Heights	AU
+5492271	Frankston South	AU
+10953883	Fule Town	CN
+10896253	Fengshan Town, Fengning	CN
+1169855	Foum Jamaa	MA
+1020933	Fraccionamiento Camino Maldonado	UY
+12231079	Fennassa Bab El Hit	MA
+11084669	Fanggezhuang Town	CN
+5430228	Fairfield	AU		Victoria
+1132639	Feasterville-Trevose	US
+5449286	Filyro	GR
+3748789	Fortis Green	GB
+10954870	Fuzhen Town	CN
+11107917	Fuhan Town	CN
+10885272	Fujia	CN
+11075490	Fangzhuang Town	CN
+11063308	Fucheng Town	CN		Shanxi
+5465020	Fondulac Township	US
+120824868	Fortune	PH
+3043023	Foumbouni	KM
+10884132	Fujiazuo Town	CN
+1894153	Frankstown Township	US
+10896308	Fengyu Town	CN
+5502737	Frenchs Forest	AU
+10896316	Fengxiang Town	CN		Gansu
+5469295	Forestville	AU
+105952715	Flower Hill	US
+12230634	Ferkla Es-Soufla	MA
+4481450	Fatikchari	BD
+2497435	Fevik	NO
+12166351	Fundeni	RO
+11149388	Fushan Town	CN
+2528228	Frimley Green	GB
+1994777	Fulford	GB
+13695682	Fanjiazhai Town	CN
+8983840	Fuxing Town	CN		Gansu
+747336	Flackwell Heath	GB
+10896271	Fenggang Town	CN		Guangdong
+11107857	Fengxiang Town	CN		Guizhou
+11075470	Fangzhai Town	CN
+3091089	Furzedown	GB
+3746980	Fogaccia	IT
+11107856	Fengxiangxi Town	CN
+5468920	Forest Hill	AU
+5462928	Flushing Township	US
+5501405	Freija	MA
+5471194	Fort Garry	CA
+693269	Fluntern	CH
+965026	Findlay Township	US
+14588724	Fushan	CN
+13723184	Fanjia Town	CN
+20408470	Fezouane	MA
+5492022	Franklin Township	US		Ohio
+4481391	Fastovetskoe	RU
+5432501	Falls Township	US		Ohio
+10496636	Flekkefjord	NO
+11052287	Fengyang Town	CN
+5430549	Fairlight	AU
+9039129	Fox Township	US
+5439034	Fayette Township	US
+14054115	Fucheng Town	CN		Shanxi
+10895256	Fengshan Town	CN		Guizhou
+10896279	Fengzhou Town	CN		Shaanxi
+11084751	Fangjiaying Town	CN
+14183889	Fanghua Town	CN
+14151133	Fengyan	CN
+16898545	Fălticeni	RO
+5435392	Farkwa	TZ
+11149448	Fubin Town	CN
+10895369	Fengcun Town	CN
+17019956	Fatehpora	IN
+10876881	Fengyi Town	CN		Shaanxi
+10876867	Fengle Town, Wuchuan	CN
+5443456	Fenham	GB
+1418669	Fiq	ET
+10931724	Fuxing Town	CN		Guizhou
+5471966	Fort Russell Township	US
+10876889	Fengyuan Town	CN		Shaanxi
+1427991	Flemington	AU
+10912778	Fafang Town	CN
+1444846	Frankfurt-Nordweststadt	DE
+10931754	Fuxing	CN		Guizhou
+9039121	Four Mile Township	US
+5439130	Faza	KE
+10877008	Fengyang Town, Lianzhou	CN
+5430277	Fairfield East	AU
+5470667	Forsyth Township	US
+5508514	Fulwell	GB		London Borough of Richmond upon Thames
+5438740	Fawdon	GB
+3739705	Farnesina	IT
+12190991	Foqra Oulad Aameur	MA
+10896227	Fengwei Town	CN
+10896221	Feng'an Town	CN
+9039160	Franklin Township	US		Pennsylvania
+13774765	Fuchuan Town	CN
+10876892	Fengtai Town	CN
+5458348	Fleckney	GB
+10954419	Fushui Town	CN
+20139142	Fraccionamiento Lomas de Ahuatlán	MX
+5506453	Fruitland Township	US
+125777807	Fajardo	US
+3444005	Førre	NO
+5430412	Fairfield West	AU
+13898877	Fanshan Town	CN
+10896234	Fengshan Town	CN		Yunnan
+10896167	Fenghuang Town, Ningwu	CN
+11078911	Fangzhu	CN
+10896880	Fenjie Town, Luoding	CN
+11592982	Fukushima	JP		Osaka Prefecture
+8962067	Fort Knox	US
+14417343	Futang Town	CN
+5866025	Francisco I. Madero	MX		Nayarit
+9039025	Fishing River Township	US
+5478082	Framwellgate Moor	GB
+5490823	Frankfort Township	US		Illinois
+775498	Feldru	RO
+60436684	Faridpur	IN
+3068369	Fengolo	CI
+5445174	Ferny Hills	AU
+4493002	Froly	RU
+109390540	Fatih	TR
+5469122	Forest Town	GB
+10954302	Fuwen Town	CN
+5429868	Fair Oak	GB
+10896853	Fenshui Town, Wuchuan	CN
+15221192	Fulwell	GB		United Kingdom
+5470588	Forsbrook	GB
+11107762	Fengmu	CN
+14177401	Fengting Town	CN
+5433684	Fancy Creek Township	US
+9038897	Fairmount Township	US
+20408445	Fezouata	MA
+2795960	Fetcham	GB
+12226886	Farwah wa al Mahādhir	YE
+14149766	Fengshui Town	CN
+10896172	Fenghuang Town, Zuoshui	CN
+2780165	Fairlop	GB
+5504585	Frindsbury	GB
+10876869	Fengle Town	CN		Gansu
+11113612	Fuyan Town	CN		Guizhou
+11143506	Faguan Town	CN
+2073890	Frontera	AR
+10896258	Fengshan	CN		Guizhou
+5447970	Figtree	AU
+10954176	Fuyan Town	CN		Yunnan
+10760274	Franklin Township	US		Iowa
+10759951	Fairview Township	US		Iowa
+5469804	Fork Township	US
+11143679	Fabiao Town	CN
+3412774	Farahadawa	NP
+11107827	Fengwan Town	CN
+10884147	Fuyingzi Town	CN
+79482014	Fatehpur	IN
+5483457	Francisco I. Madero	MX		Durango
+10895286	Fengpo Town	CN
+5855410	Fajardo barrio-pueblo	US
+5491943	Franklin Township	US		Indiana
+13189481	Flavio Alfaro	EC
+987520	Freeburg Township	US
+635591	Fraccionamiento Camino del Andaluz y Ruta 84	UY
+5470563	Forrestfield	AU
+3072611	Finicha'a	ET
+5492269	Frankston North	AU
+10876987	Fengdeng	CN
+10931755	Fuxing	CN		Guizhou
+5459783	Flixton	GB
+5430356	Fairfield Township	US		New Jersey
+11120924	Fanjiachuan Town	CN
+24013376	Fraga	ES
+5432399	Fallings Park	GB
+5430967	Fairy Meadow	AU
+5443440	Fengshan	CN		Hebei
+24017521	Fuensalida	ES
+96975141	Fengle Village	TW
+11143740	Fazhen Town	CN
+3075334	Fond du Sac	MU
+10888074	Furongjiang Town	CN
+3744553	Fidene	IT
+5435433	Farley Hill	GB
+16929161	Furen Village	TW
+1315238	Farringdon	GB
+11076285	Fuxi Town	CN
+10876852	Fengle	CN
+9039107	Fort Osage Township	US
+5501469	Fremantle	AU
+13916888	Feiyun Town	CN
+4145611	Fryanovo settlement	RU
+5450996	Fintry	GB
+9039067	Floyd Township	US
+8596520	Franklin Township	US		Iowa
+27639490	Francisco Javier Mina	MX
+23985849	Felanitx	ES
+10886753	Foya	CN
+5457021	Flagstaff Hill	AU
+3746676	Floreat	AU
+10896228	Fengtun Town	CN
+5457744	Flat Creek Township	US
+8563806	Flinders	AU
+85761232	Flagstone	AU
+105122401	Fetsund-Østersund	NO
+5450012	Findon	AU
+5492065	Franklin Township	US		Pennsylvania
+14582082	Fanyang Town	CN		Hainan
+60804371	Falimari	IN
+61989353	Fatepur	IN		West Bengal
+5459426	Flinders View	AU
+13933673	Fujiachuan Town	CN
+23985956	Fuente-Alamo de Murcia	ES
+1464291	Friedrichshofen-Hollerstauden	DE
+5430211	Fairfield	GB
+11052285	Fengdie Town	CN
+12017879	Frýdlant	CZ		Frýdek-Místek District
+60610127	Fazil Nagar	IN
+28942246	Fraser Rise	AU
+5439907	Fedagh	IR
+5502759	Frenchville	AU
+13949367	Fanba Town	CN
+5491137	Franklin	AU
+1444822	Frankfurt-Goldstein	DE
+60616520	Fakirtakia	IN
+10896325	Fenggeling Town	CN
+13925165	Fuyu Ranch	CN
+11084664	Fangshao	CN
+96975301	Fengtian Village	TW
+1215007	Faraoani	RO
+81204083	Fatehgarh Panjtur	IN
+9258819	Felin	PL
+49283095	Fundão	PT
+5445170	Ferny Grove	AU
+12226887	Falīḩ	YE
+10876913	Fengyi Town	CN		Shanxi
+5468856	Forest Fields	GB
+10896176	Fenghuang Town	CN
+24011720	Fernán Núñez	ES
+61940761	Fuhua Village	TW		Tainan
+32137847	Fujia Village	TW
+60442998	Fatepur	IN		West Bengal
+11120916	Fanxue Town	CN
+11173792	Fengdong Village	TW
+4492998	Frolovskoe rural settlement	RU
+5455622	Fitzgibbon	AU
+96975135	Fulin Village	TW		Taichung County
+23985883	Foios	ES
+120599842	Francisco de Castro	PH
+24014370	Fuentes de Andalucía	ES
+131416246	Fort Lee	US
+3747304	Fonsarda	IT
+61940757	Fuguo Village	TW
+5458752	Fletcher	AU
+60470537	Fashia Diation	IN
+96975137	Fuya Village	TW
+16898339	Fetești	RO
+10895285	Fengdikeng Township	CN
+48903662	Fule Village	TW
+10896100	Fenghuangcheng Town	CN
+24008784	Fuente del Maestre	ES
+97023187	Fuliao Village	TW
+5431717	Falcon	AU
+3433790	Flaktveit	NO
+122311123	Founkoye	NE
+60499229	Furfura	IN
+23985881	Fortuna	ES
+28683162	Fukushige	JP
+32138134	Fuxing Village	TW		Taipei
+96975143	Fengshu Village	TW
+10942306	Fengke Town	CN
+1392441	Fahrland	DE
+32137682	FuZhi Village	TW
+60816434	Falea	IN
+13925193	Fanrong Livestock Farm	CN
+24011717	Fuente Palmera	ES
+64493129	Fengming Village	TW
+96973858	Fu'An Village	TW		New Taipei City
+4491961	Fornosovskoye urban settlement	RU
+96975655	Fengzhou Village	TW
+32136736	Fufu Village	TW
+120599843	Francisco Reyes	PH
+5507920	Fulham Gardens	AU
+32137461	Fuzhong Village	TW		Taipei
+32136215	Fuzhu Village	TW
+5459415	Flinders Park	AU
+60615940	Falti-Banpur	IN
+96974012	Fugui Village	TW
+32135866	Fushi Village	TW
+11084699	Fangta	CN
+97022198	Fushan Village	TW		Changhua County
+96977780	Fulin Village	TW		Taoyuan
+96974354	Fude Village	TW		New Taipei City
+96974510	Fengting Village	TW
+96977804	Fenglin Village	TW
+96978003	Fuhua Village	TW		Taoyuan
+4494189	Fyodorovskoye urban settlement	RU
+13760573	Fucheng Town	CN		Shaanxi
+86730952	Fenggong Village	TW
+60497349	Fului	IN
+108470389	Fude Village	TW		Tainan
+32137776	FuZhou Village	TW
+32135856	Fucheng Village	TW		Taipei
+97020614	Fudan Village	TW
+11083698	Fengqing Town	CN
+10876855	Fengle Town	CN		Gansu
+97027446	Fuxing Village	TW		Hsinchu City
+73351206	Fumin Village	TW
+97021477	Fuli Village	TW
+32137451	Fuguang Village	TW
+96975604	Fude Village	TW		Taichung County
+96974917	Fushun Village	TW		Taichung
+64496129	Fuxing Village	TW		Kaohsiung
+97020239	Fuchang Village	TW
+10876966	Fengrun Town, Jingle	CN
+96974126	Fuji Village	TW
+97346542	Fuyuan Village	TW
+32136224	Fanghe Village	TW
+73362037	Fenghuang Village	TW		Hsinchu County
+96975112	Fengfu Village	TW		Taichung
+64496138	Fucheng Village	TW		Kaohsiung
+32137378	Fushun Village	TW		Taipei
+96974909	Fuping Village	TW
+60611615	Fatepur	IN		West Bengal
+32135875	Fujin Village	TW
+141455539	Francisco Palavicini	NI
+107695317	Fengnian Village	TW
+96975126	Fu'en Village	TW
+97022433	Fu'an Village	TW		Taichung County
+96975068	Fengjia Village	TW
+97027372	Fuzhong Village	TW		Hsinchu City
+64493131	Fengfu Village	TW		New Taipei City
+96977383	Funan Village	TW
+96973816	Fuqiu Village	TW
+96974097	Fuhe Village	TW
+96977207	Fuqiang Village	TW
+63982294	Fenghuang Village	TW		Tainan
+96975572	Fuxing Village	TW		Taichung
+73346301	Fuxiang Village	TW

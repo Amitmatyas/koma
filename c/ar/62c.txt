@@ -1,0 +1,627 @@
+3630	جاكرتا	ID	Jakarta
+3630	جاكرتا	ID	Jakarta		جاكارتا
+3561	الجزائر العاصمة	DZ	Algiers
+1410	جبل طارق	GB	Gibraltar
+1410	جبل طارق	GB	Gibraltar		جبل طارق منطقه حكم ذاتي
+1410	جبل طارق	GB	Gibraltar		جبلرتار
+1410	جبل طارق	GB	Gibraltar		جبرلتار
+1410	جبل طارق	GB	Gibraltar		جيبرالتار
+34647	جوهانسبرغ	ZA	Johannesburg
+34647	جوهانسبرغ	ZA	Johannesburg		جوهانسبورج
+34647	جوهانسبرغ	ZA	Johannesburg		جوهنسبرغ
+34647	جوهانسبرغ	ZA	Johannesburg		جوهانزبرغ
+34647	جوهانسبرغ	ZA	Johannesburg		جوهانسبورغ
+34647	جوهانسبرغ	ZA	Johannesburg		جوهانسبيرغ
+34647	جوهانسبرغ	ZA	Johannesburg		جوهانسبرج
+16572	غوانزو	CN	Guangzhou		جوانزو
+71	جنيف	CH	Geneva
+3551	الرباط	MA	Rabat		جماعه الرباط
+1449	جنوة	IT	Genoa
+6022566	جبل النسر	CL	Monte Águila
+374365	جدة	SA	Jeddah
+25287	غوتنبرغ	SE	Gothenburg		جوتنبرج
+7903	الدار البيضاء	MA	Casablanca		جماعه الدار البيضاء
+66485	جيبور	IN	Jaipur
+1947	جوبا	SS	Juba
+3604	جيبوتي	DJ	Djibouti
+40738	بورصة	TR	Bursa		جمعيات الثقافيه لمدينه بورصا
+101625	مراكش	MA	Marrakech		جماعه مراكش
+16568	جاكسونفيل	US	Jacksonville	فلوريدا
+16568	جاكسونفيل	US	Jacksonville	فلوريدا	جاكسونفل
+16568	جاكسونفيل	US	Jacksonville	فلوريدا	جاكسونفيل فلوريدا
+10717	جورج تاون	GY	Georgetown
+38022	سانت لويس	US	St. Louis	ميزوري	جحيم في الزنزانه
+2467	ناساو	BS	Nassau		جزيره ناسو
+376749	جاتجام	BD	Chittagong
+126148	طنجة	MA	Tangier		جماعه طنجه
+80985	فاس	MA	Fez		جماعه فاس
+28198	جاكسون	US	Jackson	مسيسيبي
+28198	جاكسون	US	Jackson	مسيسيبي	جاكسون ميسيسيبي
+28198	جاكسون	US	Jackson	مسيسيبي	جاكسون مسيسيپي
+81788	الجيزة	EG	Giza
+170322	تشينغداو	CN	Qingdao		جينقداو
+43509	غواياكيل	EC	Guayaquil		جواياكيول
+5196	غروزني	RU	Grozny		جروزني
+170247	جينان	CN	Jinan
+131301	حمص	SY	Homs		جمص
+28180	جيفرسون سيتي	US	Jefferson City
+43048	رودس	GR	Rhodes		جزيره رودس
+47837	العيون	MA	Laayoune		جماعه العيون
+170525	أكادير	MA	Agadir		جماعه اكادير
+156713	جيتومير	UA	Zhytomyr
+13678	جِرْجَنْت	IT	Agrigento
+131290	كنجه	AZ	Ganja		جانجا
+200019	جدبور	IN	Jodhpur
+598	جيشوف	PL	Rzeszów
+134494	جيور	HU	Győr
+158467	قاليور	IN	Gwalior		جواليور
+178663	مكناس	MA	Meknes		جماعه مكناس
+231318	جوهر بهرو	MY	Johor Bahru
+26339	جيرسي سيتي	US	Jersey City
+173690	جيروكاستر	AL	Gjirokastër
+167551	غيتيغا	BI	Gitega		جيتيغا
+39971	جيلا	IT	Gela
+200054	جمشيدبور	IN	Jamshedpur
+200878	جبلبور	IN	Jabalpur
+200878	جبلبور	IN	Jabalpur		جابالبور
+131233	جنوب تاراوا	KI	South Tarawa
+374748	جِنِين		Jenin
+185157	تطوان	MA	Tétouan		جماعه تطوان
+61092	جورج تاون	MY	George Town
+61092	جورج تاون	MY	George Town		جورج تون
+61092	جورج تاون	MY	George Town		جورجتون
+199712	جناق قلعة	TR	Çanakkale
+170497	غلوستر	GB	Gloucester		جلوشيستر
+170497	غلوستر	GB	Gloucester		جلوشستر
+33377	جالاندهار	IN	Jalandhar
+33377	جالاندهار	IN	Jalandhar		جلاندر
+167436	جواو بيسوا	BR	João Pessoa
+178382	يورمالا	LV	Jūrmala		جورمالا
+180522	العقبة	JO	Aqaba		جحفيه
+1015472	جباليا		Jabalia
+105084	غليفيتسه	PL	Gliwice		جليفيتش
+242995	جانسى	IN	Jhansi
+27860	جايابورا	ID	Jayapura
+206900	جوروم	TR	Çorum
+170377	بلاكبول	GB	Blackpool		جايزه الكره الذهبيه الاوروبيه
+25797	جيلينا	SK	Žilina
+188155	جرجان	IR	Gorgan
+59132	جيانغمن	CN	Jiangmen
+72125	جوليانو إن كامبانيا	IT	Giugliano in Campania
+104720	جلونا غورا	PL	Zielona Góra
+183303	جلال آباد	AF	Jalalabad
+3120966	جونتور	IN	Guntur
+152413	جفعاتايم		Givatayim
+255455	جمون	IN	Jammu
+238508	جورجاون	IN	Gurgaon
+51432	جنازنة	PL	Gniezno
+4077	غورليتس	DE	Görlitz		جورليتس
+1154	جام نجر	IN	Jamnagar
+3896	غوسلار	DE	Goslar		جوسلار
+44811	غاغرا	GE	Gagra		جاجرا
+372791	جينينغ	CN	Jining
+71247	جينغتشو	CN	Jingzhou
+183199	يوانينا	GR	Ioannina		جيانينا
+216077	جيوجيانغ	CN	Jiujiang
+58178	جياشينغ	CN	Jiaxing
+1020637	جهرم	IR	Jahrom
+58210	جينهوا	CN	Jinhua
+42140	جونجو	KR	Jeonju	جولا الشمالية
+321079	جوس	NG	Jos
+26323	جي يانغ	CN	Jieyang
+156819	جوينفيل	BR	Joinville
+40345	جوليت	US	Joliet
+7578	جمبي	ID	Jambi
+28996	جينتشو	CN	Jinzhou
+487689	جلال آباد	KG	Manas
+193019	جويز دي فورا	BR	Juiz de Fora
+219583	الجديدة	MA	El Jadida
+29003	جياموسى	CN	Jiamusi
+11864	جوناغاد	IN	Junagadh
+215277	جافنا	LK	Jaffna
+34405	جينغدتشن	CN	Jingdezhen
+404429	جياوتسو	CN	Jiaozuo
+214655	جورلي	TR	Çorlu
+571808	جويغانغ	CN	Guigang
+185346	جيحان	TR	Ceyhan
+152641	جفعات شموئيل		Giv'at Shmuel
+172996	جورج تاون، جزر كايمان	KY	George Town
+472925	جرجانية	UZ	Urgench
+242898	جيسلمير	IN	Jaisalmer
+209925	جنقرة	TR	Çankırı
+363262	جيآن	CN	Ji'an	جيانغشي
+28979	جيشى	CN	Jixi	هيلونغجيانغ
+533432	جيوغوان	CN	Jiuquan
+271393	جابواتاو دوس غوارارابيس	BR	Jaboatão dos Guararapes
+42142	جيجو	KR	Jeju
+501709	جينجا	UG	Jinja
+136435	جوكوفسكي	RU	Zhukovsky
+275109	جوندياي	BR	Jundiaí
+499887	إلجين	US	Elgin	إلينوي
+73045	جينتشونغ	CN	Jinzhong
+2794758	الجلفة	DZ	Djelfa
+72990	جينتشنغ	CN	Jincheng	شانشي
+61455	جونزبورو	US	Jonesboro	أركنساس
+147934	جيلينيا جورا	PL	Jelenia Góra
+30951	جالجاون	IN	Jalgaon
+134433	جلازوف	RU	Glazov
+42082	جيمهاي	KR	Gimhae
+27430	الجبيل	SA	Jubail
+740832	جيزكازغان	KZ	Jezkazgan
+594275	جنرال سانتوس	PH	General Santos
+1026616	جهنك	PK	Jhang
+919040	جيليت	US	Gillette
+202351	جورجيو	RO	Giurgiu
+317865	جوبلن	US	Joplin
+572380	جيزك	UZ	Jizzakh
+1000852	جاناوزن	KZ	Zhanaozen
+753044	جوازيرو	BR	Juazeiro
+2369607	جفعات زئيف		Giv'at Ze'ev
+72536	جيليزنوغورسك، كورسك أوبلاست	RU	Zheleznogorsk
+30970	جيمس تاون	SH	Jamestown
+821363	جزيرة ابن عمر	TR	Cizre
+121551	جهلم	PK	Jhelum
+467501	جاروغ	TJ	Khorugh
+582289	جويتسو	JP	Jōetsu-shi
+532560	جيايوغوان	CN	Jiayuguan City
+321197	جيشن	PL	Cieszyn
+211059	جوفي	EE	Jõhvi
+755763	جيجيجا	ET	Jijiga
+532776	جينشانغ	CN	Jinchang	قانسو
+604625	جويوان	CN	Guyuan
+26155	جونيه	LB	Jounieh
+1025475	جونبور	IN	Jaunpur
+42057	جيوجي	KR	Geoje
+685318	جزيرة ماكتان	PH	Mactan
+217720	جشمة	TR	Çeşme
+31565	جرش	JO	Jerash
+135869	جيليزنوغورسك، كراسنويارسك كراي	RU	Zheleznogorsk
+42144	جينجو	KR	Jinju
+956117	جميرينكا	UA	Zhmerynka
+1679567	جاكوبستاد	FI	Jakobstad
+474651	جاكوفا	XK	Gjakova
+1020646	جنقاية	TR	Çankaya
+582922	جراند بسام	CI	Grand-Bassam
+54614	جويا تورو	IT	Gioia Tauro
+580533	جوادر	PK	Gwadar
+27660	جيزان	SA	Jizan
+997623	جيوان	CN	Jiyuan
+770571	جونسون سيتي	US	Johnson City	تينيسي
+429687	الجانب الغربي الشمالي لمنهاتن	US	Upper West Side
+990898	جورجتاون	US	Georgetown	تكساس
+136310	جيغوليوفسك	RU	Zhigulyovsk
+817227	جوازيرو دو نورتي	BR	Juazeiro do Norte
+42074	جونسان	KR	Gunsan
+331099	جزيرة موزنبيق	MZ	Island of Mozambique
+924849	جان يفني		Gan-Yavne
+739808	جيلان	XK	Gjilan
+985409	جاكسون	US	Jackson	تينيسي
+1937201	جورهات	IN	Jorhat
+963782	جويبينغ	CN	Guiping
+385341	جيما	ET	Jimma
+1775128	جوميز بالاسيو	MX	Gómez Palacio
+200905	جودزينا	BY	Zhodzina
+977206	جيفرسونفيلي	US	Jeffersonville
+764601	جسر الزرقاء		Jisr az-Zarqa
+630203	جيكيي	BR	Jequié
+105413	جورجييفسك	RU	Georgiyevsk
+613180	جديدة - المكر		Jadeidi-Makr
+156024	جولو	PH	Jolo
+257536	جينسفيل	US	Janesville
+655363	جاكاري	BR	Jacareí
+42059	جيونغسان	KR	Gyeongsan
+1017651	جنيوت	PK	Chiniot
+983861	جيمستاون	US	Jamestown	نيويورك
+694550	جيتيسبيرغ	US	Gettysburg
+862466	جابهار	IR	Chabahar
+30771	جالنا	IN	Jalna
+175923	جبلة	SY	Gabala
+830631	جيسايني	RW	Gisenyi
+42062	جونجو	KR	Gongju	مقاطعة تشنغتشونغ الجنوبية
+214938	جيولا	HU	Gyula
+2915655	جَلجولية		Jaljulia
+986369	جاكسونفيل	US	Jacksonville	كارولاينا الشمالية
+117513	جوجيفا	EE	Jõgeva
+639054	جوفتي فودي	UA	Zhovti Vody
+42067	جوانج يانج	KR	Gwangyang
+610238	جيلينغهام	GB	Gillingham
+837765	جلوبين	BY	Zhlobin
+986329	جوبيتر	US	Jupiter
+1191460	جونز كريك	US	Johns Creek
+370456	جورج	ZA	George
+1707857	جونديا	IN	Gondia
+720007	جيروفت	IR	Jiroft
+1688300	جيسور	BD	Jashore
+1646970	جانديرا	BR	Jandira
+311309	الجنينة	SD	Geneina
+877247	جورجتاون	US	Georgetown	كنتاكي
+1017696	جيكب آباد	PK	Jacobabad
+1759235	جاوو	BR	Jaú
+817276	جويو	JP	Jōyō-shi
+52467	جوردن الجنوبية	US	South Jordan
+1948999	جهان أباد	IN	Jehanabad
+983815	جي بارانا	BR	Ji-Paraná
+936263	جوسبورت	GB	Gosport
+4165497	جيسينتسي	SI	Jesenice
+1070763	جونستاون	US	Johnstown	بنسيلفانيا
+1527236	الجِش		Jish
+42143	جيتشون	KR	Jecheon
+778941	جنرال إسكوبيدو	MX	General Escobedo
+2911762	جت		Jatt
+984374	جاكسون	US	Jackson	ميشيغان
+749187	جرجا	EG	Girga
+553907	جوا القديمة	IN	Old Goa
+1251473	جكوال	PK	Chakwal
+79688	جاكسونفيل	US	Jacksonville	أركنساس
+1006363	جاغدالبور	IN	Jagdalpur
+394453	جديار ناد سازافو	CZ	Žďár nad Sázavou
+494786	جزيرة غانغهوا	KR	Ganghwa Island
+778251	جرجونغوف	PL	Dzierżoniów
+1966879	جاكسون	US	Jackson	كاليفورنيا
+1052658	جيمستاون	US	Jamestown	داكوتا الشمالية
+606335	جبل إيسا	AU	Mount Isa
+871285	جاكسون	US	Jackson	وايومنغ
+577853	جاكسونفيل	US	Jacksonville	إلينوي
+2601777	جولس		Julis
+605267	جيرالدتون	AU	Geraldton
+161605	جلاج	PL	Czeladź
+851149	جوسو	JP	Jōsō-shi
+1781699	جنكشن سيتي	US	Junction City	كانساس
+64004	جريندلفالد	CH	Grindelwald
+3736036	جوروبا فالي	US	Jurupa Valley
+864836	جوفكفا	UA	Zhovkva
+1006116	جيمينا	CD	Gemena
+576152	جنيف	US	Geneva	إلينوي
+42141	جيونغيوب	KR	Jeongeup
+62606729	جفعات هرسينا		Givat Harsina
+579832	جولبارا	IN	Goalpara
+755901	جيرمانتاون	US	Germantown	ماريلند
+79766	جاسبر	US	Jasper	ألاباما
+1518127	جيروم	US	Jerome
+244347	جزيرة غوريه	SN	Gorée
+1001134	جزيرة هيلتون هيد	US	Hilton Head Island
+129421	جامعة كاليفورنيا، دافيس	US	University of California, Davis
+393925	جيار ناد هرونوم	SK	Žiar nad Hronom
+1016720	جيان	CN	Ji'an	جيلين
+329597	جولنيوف	PL	Goleniów
+1787673	جابيري	BR	Japeri
+135829	جليزنافودسك	RU	Zheleznovodsk
+39518	جبار	MT	Żabbar
+39556	جرموك	AM	Jermuk
+49662	جامبرين	LI	Gamprin
+2267472	جَبَع		Jaba
+588898	جيرمانتاون	US	Germantown	تينيسي
+52585	جيوليجياشو	AR	Gualeguaychú
+41538	جنوب دمدم	IN	South Dum Dum
+1911175	جونستون	US	Johnston	آيوا
+79412	جاكسونفيل	US	Jacksonville	ألاباما
+941441	جاسبر	US	Jasper	إنديانا
+272649	جهارشنبة	TR	Çarşamba
+959843	جاكسون	US	Jackson	ميزوري
+705699	جلادستون	AU	Gladstone
+2890238	جَتّ		Yanuh-Jat	شمال إسرائيل
+136411	جوكوفكا	RU	Zhukovka
+2018277	جيفرسونتاون	US	Jeffersontown
+988928	جاكسونفيل بيتش	US	Jacksonville Beach
+755587	جورجتاون	US	Georgetown	ديلاوير
+2237107	جنكس	US	Jenks
+978937	جاسبر	US	Jasper	تكساس
+135968	جيليزنوغورسك-إيليمسكي	RU	Zheleznogorsk-Ilimsky
+1023359	جالابا	GT	Jalapa
+2895719	الجفتلك		Al-Jiftlik
+6192257	جِفنا		Jifna
+798765	جسر الشغور	SY	Jisr ash-Shughur
+10799	جوفي	IT	Giove
+2380265	الجُورة، عسقلان		Al-Jura
+2868524	جبوق	TR	Çubuk
+1903275	جاكسون	US	Jackson	أوهايو
+136223	جيرديفكا	RU	Zherdevka
+6314948	جورة الشمعة		Jurat ash-Sham'a
+1911118	جرمق	TR	Çermik district
+4622385	جيتا	TZ	Geita
+195531	جرمانا	SY	Jaramana
+6202746	جينصافوط		Jinsafut
+136383	جوكوف	RU	Zhukov
+1320403	جامايكا	US	Jamaica
+1966822	جيفرسون	US	Jefferson	جورجيا
+1378284	جنيف	US	Geneva	نيويورك
+1023649	جافني	US	Gaffney
+136361	جيرنوفسك	RU	Zhirnovsk
+482606	جنوب أوغدن	US	South Ogden
+646484	ألجونا	US	Algona
+6203219	جيت		Jit, Qalqilya
+2002961	جونستاون	US	Johnstown	كولورادو
+2016650	جكتيال	IN	Jagtial
+754452	جلان بورني	US	Glen Burnie
+665502	جبل علي	AE	Jebel Ali
+603389	جورجتاون	US	Georgetown	كارولاينا الجنوبية
+2616818	جامباها	LK	Gampaha
+1020627	جليل آباد	AZ	Jalilabad
+272856	جينة	TR	Çine
+649214	جرنغراتة	HU	Csongrád
+1641083	جسر موراي	AU	Murray Bridge
+1014380	جانت	DZ	Djanet
+2304016	جاهجار	IN	Jhajjar
+1025587	جرافتون	AU	Grafton
+1025468	جالور	IN	Ajmer
+628590	جزيرة بيز	PH	Bais
+272362	جلدران	TR	Çaldıran
+2896581	جَمّاعِين		Jamma'in
+2354450	جدانيفكا		Zhdanivka
+6302406	الجُدَيْدَةُ		Judeida
+642031	جاردوني	HU	Gárdony
+272867	جوريل	TR	Çivril district
+1377991	جونستاون	US	Johnstown	نيويورك
+1908058	جيلة	TR	Çiğli district
+1922408	جمرة	TR	Çumra
+1251242	جرانوالا	PK	Jaranwala
+2916570	جِدّين		Khirbat Jiddin
+42060	جيريونغ	KR	Gyeryong
+1010960	جارداباني	GE	Gardabani
+963493	جرجر	TR	Gerger
+1033978	جزيرة كانفي	GB	Canvey Island
+782155	جارو	GB	Jarrow
+685644	جاكسونفيل	US	Jacksonville	تكساس
+1020277	جونين، مقاطعة بوينس آيرس	AR	Junín
+578496	جيرسيفيل	US	Jerseyville
+3177730	جيسوب	US	Jesup
+52506	جنرال روكا	AR	General Roca
+6191988	الجِيب		Jib, Jerusalem
+2330467	جرسيف	MA	Guercif
+959773	جينينغز	US	Jennings	ميزوري
+79425	جاكسون	US	Jackson	ألاباما
+2184242	جاكسون	US	Jackson	جورجيا
+219770	جاشكيف	UA	Zhashkiv
+505985	جيتينجن-شيباخ	DE	Jettingen-Scheppach
+80045	جنيفا	US	Geneva	ألاباما
+632097	الجزيرة	MT	Gżira
+3345230	جمالفور صدر	BD	Jamalpur Sadar Upazila
+1065531	جاكسون	US	Jackson	منيسوتا
+136340	جيزدرا	RU	Zhizdra
+1000740	جوول	GB	Goole
+28220814	جاني موديعين		Ganei Modi'in
+980582	جوردانتون	US	Jourdanton
+997359	جيداتشيف	UA	Zhydachiv
+1578769	جواتابي	CO	Guatapé
+945447	جويبار	IR	Juybar
+1187079	جانيت	US	Jeannette
+868881	جونسون سيتي	US	Johnson City	تكساس
+2461688	جينينغز	US	Jennings	لويزيانا
+507319	جوسفاينشتاين	DE	Gößweinstein
+2208045	جيرارد	US	Girard
+2671609	جيروة	TR	Çayırova
+1569768	جفرسون	US	Jefferson
+272568	جان	TR	Çan
+693554	جانداجيكا	CD	Gandajika
+1992741	جوانرود	IR	Javanrud
+2653626	جاردن سيتي	US	Garden City
+490508	جوتو-كو	JP	Jōtō-ku
+1922433	جهان بكلو	TR	Cihanbeyli
+272782	جليكخان	TR	Çelikhan
+7189221	جفعت عدا		Givat Ada
+141760	جولييت	CA	Joliette
+503000	جالاكس	US	Galax
+3193	جزيرة بويل	DE	Poel
+975616	جنكشن	US	Junction
+577536	جينيسيو	US	Geneseo	إلينوي
+2248619	جفلك كوي	TR	Çiftlikköy
+4702641	الجِيّة		Al-Jiyya
+5395	جبطنوبة	HR	Novigrad
+720079	جلفا	IR	Jolfa
+670243	جيمباران	ID	Jimbaran
+631387	جاليتس	SI	Žalec
+779498	جاكسبورو	US	Jacksboro
+1769522	جيفرسون	US	Jefferson	آيوا
+498192	جوروكا	PG	Goroka
+2287316	جرادة	MA	Jerada
+2456850	جاستيك	US	Justice
+3349148	جكرغاسا	BD	Jhikargacha Upazila
+533032	جايسنهاوزن	DE	Geisenhausen
+1149502	جرابلس	SY	Jarabulus
+1017167	جربهاري	SO	Garbahaareey
+976529	إلجين	US	Elgin	تكساس
+982839	جيفيرسون	US	Jefferson	تكساس
+1005715	جنيف	US	Geneva	أوهايو
+13068	جرانيروس	CL	Graneros
+981766	جاسينتو سيتي	US	Jacinto City
+865586	جالكعيو	SO	Galkayo
+2793345	جنكشن سيتي	US	Junction City	أوريغن
+1924143	جوردان	US	Jordan
+289267	جان	CM	Dschang
+2394006	جبرائيل	AZ	Jabrayil
+917434	جاويا	PE	Jauja
+4116040	جاسم	SY	Jasim
+681025	جامعة بافالو	US	University at Buffalo
+58349	جينرال بيكو	AR	General Pico
+368233	جونستون	US	Johnston	رود آيلاند
+25910	جزين	LB	Jezzine
+176217	جابالي	RS	Žabalj
+2249559	جنرجق	TR	Çınarcık
+1557796	جواندا	ZW	Gwanda
+2234295	جامول	US	Jamul
+581591	جانكوفن	DE	Gangkofen
+3146	جزيرة بيلورم	DE	Pellworm
+1703404	جونزبورو	US	Jonesborough	تينيسي
+15229190	جزيرة، شريعتفور	BD	Zajira Upazila
+967228	جنيفا	US	Geneva	نبراسكا
+272667	جاتاق	TR	Çatak district
+168308	جوشوا تري	US	Joshua Tree
+575588	جنوة	US	Genoa
+1729098	جوسكاران	HN	Yuscarán
+2789813	جفرسون سيتي	US	Jefferson City
+2739403	جاكسون	US	Jackson	كنتاكي
+2634212	جانك	TR	Canik district
+1913499	جوثري سنتر	US	Guthrie Center
+948351	جونان-كو	JP	Jōnan-ku
+979419	جورج ويست	US	George West
+2014152	جيرمانتاون	US	Germantown	أوهايو
+981774	جيرسي فيليج	US	Jersey Village
+1046268	جاناطاس	KZ	Zhanatas
+981175	جوشوا	US	Joshua
+932623	جزيرة داوفين	US	Dauphin Island
+272939	جوقرجة	TR	Çukurca
+407340	جربان	BG	Chirpan
+6315043	جرف الصخر	IQ	Jurf Al Sakhar
+1374751	جلان ألين	US	Glen Allen
+744673	جودي	ET	Gode
+1807935	جيهند	IN	Jind
+4160682	جنائيغاتي	BD	Jhenaigati Upazila
+2672768	جيرمانتاون	US	Germantown	ويسكونسن
+286510	الجونة	EG	El Gouna
+575651	جونزبورو	US	Jonesboro	إلينوي
+720034	جاجرم	IR	Jajram
+745871	جوبا	ET	Goba
+2248630	جاماش	TR	Çamaş
+862336	جام	IR	Jam
+272985	جلدر	TR	Çıldır
+1010521	جورجتاون	US	Georgetown	كولورادو
+2248704	جفتلر	TR	Çifteler
+272722	جايرلة	TR	Çayırlı
+1819972	جانسبورغ	US	Johnsburg
+1509787	جلب	SO	Jilib
+1019664	جينيسون	US	Jenison
+2240072	جونستون	GB	Johnstone
+2248795	جركش	TR	Çerkeş
+617618	جزيرة فكتوريا	NG	Apapa
+68396	جورجيانا	US	Georgiana
+2498106	جيفيرسون	US	Jefferson	لويزيانا
+272652	جات	TR	Çat district
+615274	جوليستون	TJ	Guliston
+1639666	جافري	US	Jaffrey
+2167452	جنيدهة	BD	Jhenaidah
+2363248	جنرال رودريغيز	AR	General Rodríguez
+3116994	جزيرة جورس	LC	Gros Islet
+3452979	جانسون سيتي	US	Johnson City
+240979	جملدرة	TR	Çamlıdere
+866022	جركورغان	UZ	Jarkurghon
+2158475	جتال بيكار	TR	Çatalpınar district
+477033	جيشارت	RU	Zheshart
+1007201	جاولر	AU	Gawler
+316037	جيناتيلان	PH	Ginatilan
+1027021	جاتاي	RU	Zhatay
+669350	جونا	CH	Jona
+937901	جرافنهورست	CA	Gravenhurst
+272978	جنكش	TR	Çüngüş
+889013	جيلان غرب	IR	Gilan-e Gharb
+272692	جودر	TR	Çavdır
+1813015	جيجك طاغ	TR	Çiçekdağı
+755574	جيساب	US	Jessup
+3301293	جينينغز لودج	US	Jennings Lodge
+763824	جكرك	TR	Çekerek
+94603	جملي ييلا	TR	Çamlıyayla
+1409818	جيمانى	DO	Jimaní
+2131187	جاليانو	US	Galliano
+2330916	الجنرال خوسيه دي سان مارتين	AR	General José de San Martín
+108804105	جيلون	UZ	Gelon
+1708160	جولاغات	IN	Golaghat
+771047	جونسون لين	US	Johnson Lane
+3708266	جيرمان فلاتس	US	German Flatts
+2666471	جانزتاون	US	Johnstown
+1236908	جيزو	SB	Gizo
+2670707	جيقرة	TR	Çaykara
+2619996	جمشكزك	TR	Çemişgezek
+1349102	جزيرة شودو	JP	Shōdoshima-chō
+888930	جنت شهر	IR	Jannat Shahr
+117712	جادو	LY	Jadu
+2349440	جمعة يري	TR	Cumayeri
+3100558	جينيسيو	US	Geneseo	نيويورك
+2631684	جيراقجي	UZ	Chirakchi
+1352479	جينسيكيهجين	JP	Jinsekikogen
+993721	جرميستون	ZA	Germiston
+720647	جالق	IR	Jaleq
+867028	جلاقدوق	UZ	Jalaquduq
+2610947	جونقان	IR	junaghan
+2428556	جُندا	IN	Gonda
+1378580	جيمستاون	US	Jamestown	رود آيلاند
+6167965	جيرود	SY	Jayrud
+686753	جيمس	US	James City
+3095240	جاوال	GN	Gaoual
+817275	جماعة بني شيكر	MA	Tangier
+2357510	جزيرة الميناء	BS	Harbour Island
+1021013	جعار	YE	Jaʿār
+236348	جغتاي	IR	Joghatai
+640743	جورقان	IR	Juraqan
+3103735	جورجتاون	CA	Georgetown
+2115563	جلتك	TR	Çeltik
+16629473	جيبو	BF	Djibo
+6314767	جراصري	BD	Juraichhari Upazila
+2006535	جرفيز	AM	Jrvezh
+2252011	جتال زيتون	TR	Çatalzeytin
+1689268	جيميتا	NG	Jimeta
+888383	جويم	IR	Juyom
+171264	جورسيل	NL	Gorssel
+1897000	جيليزنودوروجني	RU	Zheleznodorozhny
+272995	جرالة	TR	Çıralı
+918673	جزيرة كمانو	US	Camano Island
+2016879	جغادهري	IN	Jagadhri
+2424690	جودر حصار	TR	Çavdarhisar district
+2754158	جاكسون	US	Jackson	ويسكونسن
+1016601	جيريتشو	US	Jericho
+950797	جنديرس	SY	Jandairis
+187892	جسر ألن	GB	Bridge of Allan
+2215523	جزيرة سولت سبرينغ	CA	Saltspring Island
+14280544	جيانغنا	CN	Jiangna Town
+695191	جليل	RU	Jälil
+1010816	جبلة	YE	Jibla
+2633306	جعفريه	IR	Jafariyeh
+5623567	جويرسيلت	GB	Gwersyllt
+5068668	جالديران	IR	Chaldoran
+10882440	جينغ بينغ	CN	Jingping Town
+81027	جوزدان	IR	Jowzdan
+1977266	جيغالوفو	RU	Zhigalovo
+12204085	جابرية	MA	Jabria
+217042	جنغل	IR	Jangal
+605318	جوندالوب	AU	Joondalup
+4365004	جعفر أباد	IR	Jafarabad
+12190692	جماعة الغربية	MA	Al-Gharbiyyah Commune
+10917147	جيكيانغ	CN	Jiqiang
+14262838	جيندونغ	CN	JInping Town
+1276800	جرف	MA	Jorf
+25454443	جدور	MA	Jdour
+4137129	جرجبيل، داجستان	RU	Gergebil
+12185628	الجمالية	EG	Al-Jamāliyah
+2484917	جنت مكان	IR	Jannat Makan
+984128	جروبي	GB	Groby
+14285163	جيانتشنغ	CN	Cibihu Town
+11984971	جراجوس	EG	Garagos
+11089370	جينشانغ	CN	Jinchang Town	شانشي
+4137310	جرمينتشوك، سيسينيجا	RU	Germenchuk
+4181078	جاندار	UZ	Jondor
+25454446	جنان بويه	MA	Jnane Bouih
+6168632	جبابرة	MA	Jbabra
+6123514	الجعيدات	MA	Jaidate
+4137814	جكي، سيسينيجا	RU	Gekhi
+6159370	جاقمة	MA	Jaqma
+20392863	الجوالة	MA	Jouala
+5527537	جاتومبا	BI	Gatumba
+5934437	جمكران	IR	Jamkaran
+6109543	الجعافرة	MA	Jaafra
+4704166	جعرانة	SA	Al Ju`ranah
+1659311	جنيف	US	Geneva	ويسكونسن
+4134737	جدجوك	RU	Gedzhukh
+4359081	جبالبارز	IR	Jebalbarez
+2613901	جوشقان و كامو	IR	Jowsheqan va Kamu
+14043666	جيشي	CN	Jishi Town	تشينغهاي
+5846198	جوجيل	IR	Jujil
+4704123	الجرادية	SA	Al Jaradiyah
+6176792	جلين عليا	IR	Jelin-e Olya
+22948629	الجبيلات	MA	Jbilate
+97291599	الجموم	SA	Al Jumum
+2880505	الجارودية	SA	Al-Jaroudiya
+4137186	جرزيل-اول، سيسينيجا	RU	Gerzel-Aul
+6123262	جحجوح	MA	Jahjouh
+3540888	الجانودية	SY	Al-Janudiyah
+14101413	جينغهي	CN	Jinghe
+4177764	جافورونكي	RU	Zhavoronki
+382547	جزيرة جاريت	MH	Djarrit
+7567447	جنوب هيدلاند	AU	South Hedland
+4178532	جدانوفسكي	RU	Zhdanovsky, Nizhny Novgorod Oblast
+1966278	جيرنوف	RU	Zhirnov
+6957896	جي	IQ	Gunde Che
+5614177	جوارنيزو	ES	Guarnizo
+20386271	جمعة مول اابلاد	MA	Jemaat Moul Blad
+4704098	الجاضع	SA	Al Jadi
+5567050	جبل غلاس هاوس	AU	Glass House Mountains
+6124195	جيرجبور	IN	Jairajpur
+31873138	الجفر	SA	Al Jafr
+5608946	جريفثستاون	GB	Griffithstown

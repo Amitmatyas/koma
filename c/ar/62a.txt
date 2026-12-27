@@ -1,0 +1,1466 @@
+1490	طوكيو	JP	Tokyo		توكيو
+19689	تيرانا	AL	Tirana
+3616	طهران	IR	Tehran		تهران
+172	تورنتو	CA	Toronto
+172	تورنتو	CA	Toronto		تورونتو
+994	تبليسي	GE	Tbilisi
+33935	تل أبيب		Tel Aviv
+33935	تل أبيب		Tel Aviv		تل الربيع
+33935	تل أبيب		Tel Aviv		تل ابيب يافا
+1770	تالين	EE	Tallinn
+1867	تايبيه	TW	Taipei
+3572	تونس	TN	Tunis
+3572	تونس	TN	Tunis		تونس العاصمه
+495	تورينو	IT	Turin
+173474	ترنوة	BG	Veliko Tarnovo
+173474	ترنوة	BG	Veliko Tarnovo		ترنوفو
+11725	تشونغتشينغ	CN	Chongqing
+11725	تشونغتشينغ	CN	Chongqing		تشونغ تشينغ
+1352	تشيناي	IN	Chennai
+7880	تولوز	FR	Toulouse
+11736	تيانجين	CN	Tianjin
+11736	تيانجين	CN	Tianjin		تيانجن
+3733	كوناكري	GN	Conakry		تومبو
+3733	كوناكري	GN	Conakry		تيمبو
+3915	أنتانانريفو	MG	Antananarivo		تناناريف
+3915	أنتانانريفو	MG	Antananarivo		تاناناريف
+40840	تامبيري	FI	Tampere
+3238	تيغوسيغالبا	HN	Tegucigalpa
+9270	تيمفو	BT	Thimphu
+30340	تشنغتشو	CN	Zhengzhou
+30002	تشنغدو	CN	Chengdu
+38511	توركو	FI	Turku
+80053	تبريز	IR	Tabriz
+80053	تبريز	IR	Tabriz		تپریز
+80053	تبريز	IR	Tabriz		تورز
+80053	تبريز	IR	Tabriz		تورژ
+80053	تبريز	IR	Tabriz		توری
+37043	تالاهاسي	US	Tallahassee
+37043	تالاهاسي	US	Tallahassee		تالاهاسي فلوريدا
+37043	تالاهاسي	US	Tallahassee		تلاهاسي
+37043	تالاهاسي	US	Tallahassee		تلاهاسي فلوريدا
+906	تشيليابنسك	RU	Chelyabinsk
+546	ترييستي	IT	Trieste
+16565	شارلوت	US	Charlotte	كارولاينا الشمالية	تشارلوت شارلوت
+170322	تشينغداو	CN	Qingdao
+170322	تشينغداو	CN	Qingdao		تشينجداو
+170322	تشينغداو	CN	Qingdao		تسينغتاو
+41057	توبيكا	US	Topeka
+41057	توبيكا	US	Topeka		توبيكا كانزاس
+41057	توبيكا	US	Topeka		توبيكا كانزس
+41057	توبيكا	US	Topeka		توپيكا كانزس
+124739	تيخوانا	MX	Tijuana
+124739	تيخوانا	MX	Tijuana		تيهوانا
+49255	تامبا	US	Tampa
+18575	توسان	US	Tucson
+18575	توسان	US	Tucson		توسن
+18575	توسان	US	Tucson		توكسون اريزونا
+18575	توسان	US	Tucson		توسن اريزونا
+18575	توسان	US	Tucson		توسون اريزونا
+18575	توسان	US	Tucson		توسون
+18575	توسان	US	Tucson		تشوك شون
+174091	تشانغشا	CN	Changsha
+92161	تشانغتشون	CN	Changchun
+13972	تارتو	EE	Tartu
+3138	ترير	DE	Trier
+25804	تروندهايم	NO	Trondheim
+13498	طارنت	IT	Taranto		تارانتو
+25330	ترنتون	US	Trenton
+25330	ترنتون	US	Trenton		ترينتون نيوجيرزي
+25330	ترنتون	US	Trenton		ترنتون نيوجيرزي
+25330	ترنتون	US	Trenton		ترينتون
+25330	ترنتون	US	Trenton		ترنتون نيوجرزي
+9427	تمبكتو	ML	Timbuktu
+9427	تمبكتو	ML	Timbuktu		تنبكتو
+9427	تمبكتو	ML	Timbuktu		تومبوكتو
+9427	تمبكتو	ML	Timbuktu		تنبوكتو
+9427	تمبكتو	ML	Timbuktu		تنبكت
+9427	تمبكتو	ML	Timbuktu		تمبوكتو
+976	تومسك	RU	Tomsk
+157053	تشرنيغوف	UA	Chernihiv
+288	تور	FR	Tours
+83404	تيميشوارا	RO	Timișoara
+5815	تيومين	RU	Tyumen
+44989	تلسا	US	Tulsa
+44989	تلسا	US	Tulsa		تولسا
+44989	تلسا	US	Tulsa		تلسا اوكلاهوما
+72778	تاي يوان	CN	Taiyuan
+2288	تفير	RU	Tver
+5470	تشيبوكساري	RU	Cheboksary
+44564	تشارلستون	US	Charleston	فيرجينيا الغربية
+44564	تشارلستون	US	Charleston	فيرجينيا الغربية	تشارلستون وست فرجينيا
+44564	تشارلستون	US	Charleston	فيرجينيا الغربية	تشارلستون فرجينيا الغربيه
+44564	تشارلستون	US	Charleston	فيرجينيا الغربية	تشارلستون وست ڤرجينيا
+44564	تشارلستون	US	Charleston	فيرجينيا الغربية	تشارليستون فرجينيا الغربيه
+44564	تشارلستون	US	Charleston	فيرجينيا الغربية	تشارلستون فيرجينيا الغربيه
+132572	تيراسبول	MD	Tiraspol
+3806	توبينغن	DE	Tübingen
+3806	توبينغن	DE	Tübingen		توبنجن
+3806	توبينغن	DE	Tübingen		توبينجن
+3806	توبينغن	DE	Tübingen		تيوبنجن
+3806	توبينغن	DE	Tübingen		تيوبنغن
+3806	توبينغن	DE	Tübingen		توبنغن
+2770	تولا	RU	Tula
+157725	تشيرنوفتسي	UA	Chernivtsi
+1341	تولياتي	RU	Tolyatti
+82128	تيموكو	CL	Temuco
+52028	تشيانغ مي	TH	Chiang Mai
+170616	تشيبا	JP	Chiba
+170616	تشيبا	JP	Chiba		تشيبا تشيبا
+214173	تروخيلو	PE	Trujillo
+10704	توشهافن	FO	Tórshavn
+8621	تِرنة	IT	Terni
+8621	تِرنة	IT	Terni		ترني
+8621	تِرنة	IT	Terni		تيرني
+47554	تورون	PL	Toruń
+79863	تسخينفالي	GE	Tskhinvali
+5475	تريفيزو	IT	Treviso
+157055	تشيركاسي	UA	Cherkasy
+156743	ترنوبل	UA	Ternopil
+199797	تاكوما	US	Tacoma
+245023	تاي شانغ	TW	Taichung
+170513	تاغانروغ	RU	Taganrog
+26430	تيلبورخ	NL	Tilburg
+53139	تشيتا	RU	Chita
+6662	قاصنة	IT	Cesena		تشيزينا
+3544	تامبوف	RU	Tambov
+244898	تايبيه الجديدة	TW	New Taipei City
+140631	تاينان	TW	Tainan
+103217	تشيستوخوفا	PL	Częstochowa
+49239	توليدو	US	Toledo	أوهايو
+13939	تاراسا	ES	Terrassa
+61302	تشيواوا	MX	Chihuahua City
+185157	تطوان	MA	Tétouan
+185157	تطوان	MA	Tétouan		تطاون
+185157	تطوان	MA	Tétouan		تطاوين
+185157	تطوان	MA	Tétouan		تيطاوين
+185157	تطوان	MA	Tétouan		تتوان
+58422	تانغشان	CN	Tangshan
+207749	تانة	IN	Thane
+16506	تشيسكي بوديوفيتسه	CZ	České Budějovice
+16506	تشيسكي بوديوفيتسه	CZ	České Budějovice		تشيسكي بوديوفيتش
+165341	تيريسينا	BR	Teresina
+47716	تشارلستون	US	Charleston	كارولاينا الجنوبية
+207754	تيريوشيراببالي	IN	Tiruchirappalli
+68695	تشوانتشو	CN	Quanzhou
+209034	تولوكا	MX	Toluca
+13695	تينوتشتيتلان	MX	Tenochtitlan
+36175	تان هوا	VN	Thanh Hóa
+3774	تشيلان	CL	Chillán
+170263	تشستر	GB	Chester
+57970	تشانغتشو	CN	Changzhou
+41997	تالكاهوانو	CL	Talcahuano
+10127	تانقيرانغ	ID	Tangerang
+186702	تشاتانوغا	US	Chattanooga
+165444	تكريت	IQ	Tikrit
+49272	تشاندلر	US	Chandler
+174684	طوزلة	BA	Tuzla		توزلا
+183651	توقاد	TR	Tokat
+183651	توقاد	TR	Tokat		توكات
+182481	توركوان	FR	Tourcoing
+182481	توركوان	FR	Tourcoing		توركوينغ
+40626	تاكلوبان	PH	Tacloban
+486545	تاراز	KZ	Taraz
+2144	تشيريبوفيتس	RU	Cherepovets
+28516	تارنوبزج	PL	Tarnobrzeg
+3778	تسفيكاو	DE	Zwickau
+168782	توبولسك	RU	Tobolsk
+244232	تبوك	SA	Tabuk
+26175	ترنافا	SK	Trnava
+5326	تشيركيسك	RU	Cherkessk
+204266	توياما، توياما	JP	Toyama
+182009	تكرطاغ	TR	Tekirdağ
+49270	تشولا فيستا	US	Chula Vista
+4469	تالكا	CL	Talca
+173219	طرناي	BE	Tournai		تورناي
+129677	تشيرنوبل	UA	Chernobyl
+129677	تشيرنوبل	UA	Chernobyl		تشيرنوبيل
+200707	تاكاماتسو، كاغاوا	JP	Takamatsu
+180803	ترورو	GB	Truro
+260911	تشيكلايو	PE	Chiclayo
+201117	تويوتا	JP	Toyota
+49222	تشيسابيك	US	Chesapeake
+79580	توسكالوسا	US	Tuscaloosa
+11977	تيتشي	PL	Tychy
+487684	تركمان أباد	TM	Türkmenabat
+243327	تشانغوون	KR	Changwon
+466216	تعز	YE	Ta'izz
+868527	توربان	CN	Turpan
+58273	تاي زهو	CN	Taizhou
+106281	تارنوف	PL	Tarnów
+1012	تسليه	SI	Celje
+58560	تشنهوانغداو	CN	Qinhuangdao
+207309	توكوشيما	JP	Tokushima
+109336	تشونغجين	KP	Chongjin
+145002	ترنتشين	SK	Trenčín
+58650	تشانغجياكو	CN	Zhangjiakou
+416544	تشانغده	CN	Changde
+51685	تمبي	US	Tempe
+217681	تايآن	CN	Tai'an
+848638	تركستان	KZ	Turkistan
+186349	تارغو موريش	RO	Târgu Mureș
+3933	تسيله	DE	Celle
+336438	تاكاساكي	JP	Takasaki
+491102	تالديكورغان	KZ	Taldykorgan
+190021	تاونسفيل	AU	Townsville
+187821	تاتابانيا	HU	Tatabánya
+57931	تايتشو	CN	Taizhou
+217040	تامالي	GH	Tamale
+163798	تريشور	IN	Thrissur
+207935	تشيلبانسينغو	MX	Chilpancingo
+200731	توتوري	JP	Tottori
+54339	ترولهتان	SE	Trollhättan
+207972	تبيك	MX	Tepic
+207429	توكستلا غوتيريز	MX	Tuxtla Gutiérrez
+198266	تشوتشو	CN	Zhuzhou
+157024	تيتوفو	MK	Tetovo
+57958	تشنجيانغ	CN	Zhenjiang
+207639	تشيتشستر	GB	Chichester
+386991	توريون	MX	Torreón
+207756	تاورانجا	NZ	Tauranga
+188082	تشيسكي كروملوف	CZ	Český Krumlov
+203027	تسو	JP	Tsu
+404529	تشوتشانغ	CN	Xuchang
+491879	ترمذ	UZ	Termez
+210985	تشيلمسفورد	GB	Chelmsford
+15976	آلتنبورغ	DE	Altenburg
+198240	تشوماديان	CN	Zhumadian
+496405	تشوجينغ	CN	Qujing
+11585	تولتشيا	RO	Tulcea
+489197	توررانسي	US	Torrance
+570829	تشيفنغ	CN	Chifeng
+9966	تيسل	NL	Texel
+1436816	تيروباتي	IN	Tirupati
+178067	تواماسينا	MG	Toamasina
+197519	تشاوتونغ	CN	Zhaotong
+272795	تاكنا	PE	Tacna
+68150	ألتدورف	CH	Altdorf
+336431	تويوهاشي، آيتشي	JP	Toyohashi
+196702	توابسي	RU	Tuapse
+2486	تاراوا	KI	Tarawa
+72945	تشانغ تشى	CN	Changzhi
+146342	تبليتسه	CZ	Teplice
+533157	تيانشوي	CN	Tianshui
+488987	تركمانباشي	TM	Türkmenbaşy
+161144	ألتشيفسك	UA	Alchevsk
+185134	تلمسان	DZ	Tlemcen
+147187	تساوتشوانغ	CN	Zaozhuang
+10128	تانغيرانغ الجنوبية	ID	South Tangerang
+10399	تاسيكمالايا	ID	Tasikmalaya
+416748	تشينزو	CN	Chenzhou
+44012	تروا ريفيير	CA	Trois-Rivières
+170540	تاوباتي	BR	Taubaté
+360326	تونغلينغ	CN	Tongling
+1643	تاغويغ	PH	Taguig
+188673	ترغوشتة	RO	Târgoviște
+42147	تشونغجو	KR	Cheongju
+208038	تشاتشاك	RS	Čačak
+234184	تشيلم	PL	Chełm
+273014	تامبيكو	MX	Tampico
+210667	تشوفو	JP	Chōfu
+277966	تشيكابا	CD	Tshikapa
+570884	تونغلياو	CN	Tongliao
+477238	تالقان	AF	Taloqan
+236744	تونخا	CO	Tunja
+273863	تسوكوبا	JP	Tsukuba
+15336	تيخفين	RU	Tikhvin
+213248	تيرونلفلي	IN	Tirunelveli
+467479	تويوناكا	JP	Toyonaka
+75336	تشاويانغ	CN	Chaoyang
+159818	تراونيك	BA	Travnik
+667727	توبيلو	US	Tupelo
+432152	تشيكو	US	Chico
+152902	تنجا	TZ	Tanga
+838785	تيميكولا	US	Temecula
+165857	توكوروزاوا	JP	Tokorozawa
+985583	ترينداد	BR	Trindade
+75268	تيلينغ	CN	Tieling
+1001104	تميرتاو	KZ	Temirtau
+492478	تير هوت	US	Terre Haute
+335423	تاكاتسوكي	JP	Takatsuki
+499169	تايلر	US	Tyler
+486235	تونغران	CN	Tongren
+494693	توريلافيجا	ES	Torrelavega
+191015	تراكي	LT	Trakai
+269634	تاتشيكاوا	JP	Tachikawa
+10104	تانجونغ	ID	Tanjungpinang
+209009	تلاوي	GE	Telavi
+205792	تمنراست	DZ	Tamanrasset
+478302	توومبا	AU	Toowoomba
+189161	تروغير	HR	Trogir
+12062	تورجاو	DE	Torgau
+202357	ترجو جيو	RO	Târgu Jiu
+600301	تروي	US	Troy	نيويورك
+323873	ترينكومالي	LK	Trincomalee
+823967	تاكارازوكا، هيوغو	JP	Takarazuka
+474697	تكيف	PL	Tczew
+256669	آلتوتينغ	DE	Altötting
+984603	تيبورون	US	Tiburon
+244747	تطيلة	ES	Tudela
+577964	تشامبيغن	US	Champaign
+167839	تشاكوفيتش	HR	Čakovec
+329833	تارنوفسكي غوري	PL	Tarnowskie Góry
+198102	تشيستوبول	RU	Chistopol
+92324	تونغهوا	CN	Tonghua
+506395	تشينو	US	Chino
+633911	تشيغاساكي، كاناغاوا	JP	Chigasaki
+213263	تاما	JP	Tama
+16017	تسفايبروكن	DE	Zweibrücken
+390413	توماكوماي	JP	Tomakomai
+1075566	تاونغيي	MM	Taunggyi
+214843	تيبازة	DZ	Tipaza
+270704	تربيتش	CZ	Třebíč
+823600	تشيسترفيلد	GB	Chesterfield
+600693	تييس	SN	Thiès
+502988	تاكاوكا، توياما	JP	Takaoka
+207467	تريكالا	GR	Trikala
+845619	تونتون	GB	Taunton
+514608	تونغتشوان	CN	Tongchuan
+195769	تشيمالهواكان	MX	Santa María Chimalhuacán
+389495	تويوكاوا، آيتشي	JP	Toyokawa
+5655	تشيرنياخوفسك	RU	Chernyakhovsk
+209055	توركاي	GB	Torquay
+565568	تيارت	DZ	Tiaret
+198087	تشيخوف	RU	Chekhov
+26943	تريليبورج	SE	Trelleborg
+2222616	تلسياي	LT	Telšiai
+35004	تاريخا، بوليفيا	BO	Tarija
+193721	تابور	CZ	Tábor
+1000336	تانديل	AR	Tandil
+26581	تاي نغوين	VN	Thái Nguyên
+34986	ترينيداد، بوليفيا	BO	Trinidad
+3900	ترويسدورف	DE	Troisdorf
+40868	تيرانو	IT	Tirano
+16087	تسايتز	DE	Zeitz
+671812	تشابل هيل، كارولاينا الشمالية	US	Chapel Hill
+197654	تشايكوفسكي، بيرم كراي	RU	Chaykovsky
+548384	توين فولز	US	Twin Falls
+604517	تشونغ	CN	Wuzhong
+690052	تريبينيي	BA	Trebinje
+817387	تشابيكو	BR	Chapecó
+643112	تابورا	TZ	Tabora
+157994	توماشوف مازوفستسكي	PL	Tomaszów Mazowiecki
+157200	تسيتاو	DE	Zittau
+852721	تشينو هيلس	US	Chino Hills
+854333	توكموك	KG	Tokmok
+643386	تستر	IR	Shushtar
+984575	تبسة	DZ	Tébessa
+622594	تاكاياما	JP	Takayama	غيفو
+190113	تونغيرين	BE	Tongeren
+889530	تشورنومورسك	UA	Chornomorsk
+42146	تشونان	KR	Cheonan
+197922	تشونغ وى	CN	Zhongwei
+242497	تريمبلي أون فرنسا	FR	Tremblay-en-France
+126758	تشيرنوغورسك	RU	Chernogorsk
+11027	تيغال	ID	Tegal
+318245	تشويبالسان	MN	Choibalsan
+271783	تُرَنْهَوت	BE	Turnhout
+399119	تشيتونجويزا	ZW	Chitungwiza
+489810	تولن آن دير دوناو	AT	Tulln an der Donau
+1444575	تشاغواناس	TT	Chaguanas
+427075	تمبل	US	Temple
+917513	توستين	US	Tustin
+388242	تيتي	MZ	Tete
+953409	تراساي	US	Tracy
+54156	تشيلسي	US	Chelsea	ماساتشوستس
+31094	تشنغجو	KR	Chungju
+253119	تراونشتاين	DE	Traunstein
+260176	تراون	AT	Traun
+328510	تندوف	DZ	Tindouf
+990271	تروي	US	Troy	ميشيغان
+185114	تارغوفيشته	BG	Targovishte
+576938	تيلفورد	GB	Telford
+653446	تسوتشي-أورا	JP	Tsuchiura
+745051	تسيخانوف	PL	Ciechanów
+193787	تاوراغه	LT	Tauragė
+196705	تويمازي	RU	Tuymazy
+494283	تشوكيراو	AT	Stockerau
+734416	تسوروكا، ياماغاتا	JP	Tsuruoka
+912475	تكساس سيتي	US	Texas City
+127506	تونتون	US	Taunton
+27212	تتا	PK	Thatta
+833016	تاكواريمبو	UY	Tacuarembó
+79718	توسكيجي	US	Tuskegee
+44830	توتشيغي، توتشيغي	JP	Tochigi
+79438	تيكساركانا	US	Texarkana
+513537	تانتشون	KP	Tanchon
+148473	تشورتكيف	UA	Chortkiv
+1009276	تريليو	AR	Trelew
+846582	توينتينين بالمس	US	Twentynine Palms
+196729	تيندا	RU	Tynda
+15987	توتلينغن	DE	Tuttlingen
+841125	تسوياما	JP	Tsuyama
+693237	تشيتوزي	JP	Chitose
+913406	تشيرتشيق	UZ	Chirchiq
+320950	ترتنوف	CZ	Trutnov
+503375	توتنهام	GB	Tottenham
+211030	تشيرابونجي	IN	Cherrapunji
+196678	تورجوك	RU	Torzhok
+643955	تالاس	KG	Talas
+852515	تقرت	DZ	Touggourt
+823874	تودا	JP	Toda
+1011205	ترلوك	US	Turlock
+740863	تشيسكا ليبا	CZ	Česká Lípa
+726143	تيما	GH	Tema
+827640	تومبيس	PE	Tumbes
+196694	ترويتسك، تشيليابينسك أوبلاست	RU	Troitsk
+622620	توكاي، آيتشي	JP	Tōkai-shi
+209683	توكونامه، آيتشي	JP	Tokoname
+196594	تايشت	RU	Tayshet
+490928	تونداباياشي	JP	Tondabayashi
+574469	تازة	MA	Taza
+157440	تروسكافيتس	UA	Truskavets
+14501	تاراكان	ID	Tarakan
+750423	توبولتشاني	SK	Topoľčany
+187572	تسيل أم زيه	AT	Zell am See
+841231	تابواو دا سيرا	BR	Taboão da Serra
+5276	آلتنا	DE	Altena
+444210	ألتونا	US	Altoona	بنسيلفانيا
+622836	ترسوبوليس	BR	Teresópolis
+443852	ألتون	US	Alton
+197677	تشاباييفسك	RU	Chapayevsk
+743535	تشيلسي، لندن	GB	Chelsea
+223469	تيفات	ME	Tivat
+986102	ترجينتس	CZ	Třinec
+696388	تويوكا، هيوغو	JP	Toyooka
+819689	تاجيمي غيفو	JP	Tajimi
+506323	تيتنانغ	DE	Tettnang
+197942	تشيريمخوفو	RU	Cheremkhovo
+2304754	تل موند		Tel Mond
+198143	تشوسوفوي	RU	Chusovoy
+450726	آلتزي	DE	Alzey
+223496	تشيريو، آيتشي	JP	Chiryū-shi
+8011202	تربوفلجه	SI	Trbovlje
+196654	تيماشايوفسك	RU	Timashyovsk
+456550	تينان	BE	Tienen
+616562	تولاري	US	Tulare
+755151	تورينغتون	US	Torrington	كونيتيكت
+1826	تاغبيلاران	PH	Tagbilaran
+927933	تارابوتو	PE	Tarapoto
+196724	توتاييف	RU	Tutayev
+638312	توريده	JP	Toride
+2448610	تقوع		Tuqu'
+856151	تشيباتا	ZM	Chipata
+15337	توسنو	RU	Tosno
+1021162	تيزبور	IN	Tezpur
+864144	تيمبل سيتي	US	Temple City
+636935	توكوموس	LV	Tukums
+988225	تاباتشولا، غواتيمالا	MX	Tapachula de Córdova y Ordóñez
+22067368	تريس لاغواس	BR	Três Lagoas
+990427	تلعفر	IQ	Tal Afar
+155981	تسيربست	DE	Zerbst
+1444136	تيغارد	US	Tigard
+847581	تسوروغا، فوكوي	JP	Tsuruga
+197860	تشيباركول	RU	Chebarkul
+1798559	تونالا	MX	Tonalá
+921201	تاماراك	US	Tamarac
+495826	تشيتا، آيتشي	JP	Chita
+646818	تووادا	JP	Towada
+501891	تاهارا، آيتشي	JP	Tahara
+983779	تيتوسفيل	US	Titusville	فلوريدا
+647079	تشيتشيبو	JP	Chichibu
+15759	تمرايوك	RU	Temryuk
+434285	التاميرا	BR	Altamira
+19151	ترناتي	ID	Ternate
+434355	ألتامونت سبرنغز	US	Altamonte Springs
+572512	تلتو	DE	Teltow
+2200	تيغيغيوراو	PH	Tuguegarao
+646755	تاته ياما	JP	Tateyama
+278877	تشيسكي تشين	CZ	Český Těšín
+5987	تانجونغ بالاي	ID	Tanjungbalai
+49654	تريسين	LI	Triesen
+1000511	تونك	IN	Tonk
+816736	تسوشيما، آيتشي	JP	Tsushima
+736809	تاهليكوا	US	Tahlequah
+337478	تشادتسا	SK	Čadca
+198047	تشيرنوغولوفكا	RU	Chernogolovka
+5398	تسولبيش	DE	Zülpich
+482937	تويلي	US	Tooele
+450697	آلتسناو اين اونترفرانكن	DE	Alzenau
+1756617	تونغي	BD	Tongi
+824122	توي، بونتيفيدرا	ES	Tui
+196658	تيخورتسك	RU	Tikhoretsk
+506402	تروكي	US	Truckee
+161980	تشيهيرين	UA	Chyhyryn
+54337	تيبي	SE	Täby
+196607	تارا، روسيا	RU	Tara
+682981	ألتنطاغ	TR	Altındağ
+694322	تشيكوسه	JP	Chikusei
+213358	ترالي	IE	Tralee
+988739	تشيليكوث	US	Chillicothe	أوهايو
+995163	تاواو	MY	Tawau
+725168	تاجوم	PH	Tagum
+1507493	تومواتير	US	Tumwater
+79606	توسكومبيا	US	Tuscumbia
+820972	تاجورة	DJ	Tadjoura
+842286	تاكيكاوا	JP	Takikawa
+139190	تيربون	CA	Terrebonne
+5989	تيبنغ	ID	Tebing Tinggi
+844140	تشيكوشينو، فوكوكا	JP	Chikushino
+765528	تربت حيدريه	IR	Torbat-e Heydarieh
+282335	تيكسيرا دي فريتاس	BR	Teixeira de Freitas
+196709	تولون، روسيا	RU	Tulun
+2977093	تُربت	PK	Turbat
+877122	تاهوا	NE	Tahoua
+256301	تريبيشوف	SK	Trebišov
+2249428	تينسوكيا	IN	Tinsukia
+52475	تايلورزفيل	US	Taylorsville
+983026	تشيليواك، كولومبيا البريطانية	CA	Chilliwack
+49651	تريسنبيرج	LI	Triesenberg
+316500	تاليساي	PH	Talisay	بيسايا الوسطى
+74198	ترينيداد	US	Trinidad
+196616	تاريوسا	RU	Tarusa
+659950	ترايزکيرشن	AT	Traiskirchen
+7674962	تفُّوح		Taffuh
+179757	تشيكوما	JP	Chikuma
+304266	تانابي	JP	Tanabe
+984544	ترافيرس سيتي	US	Traverse City
+519157	تمبلين	DE	Templin
+435295	آلتدورف باي نورنبرغ	DE	Altdorf bei Nürnberg
+637913	توغانه	JP	Tōgane-shi
+760235	توكماك	UA	Tokmak
+82873	تافارنيل فال دي بيسا	IT	Tavarnelle Val di Pesa
+35747	توي هوا	VN	Tuy Hòa
+577909	تشارلستون	US	Charleston	إلينوي
+694317	تشوشي	JP	Chōshi
+988136	تايلور	US	Taylor	ميشيغان
+860674	توسو	JP	Tosu
+606706	تروستيانتس	UA	Trostianets
+368045	تشيستر	US	Chester	بنسيلفانيا
+858016	تاتيباياشي، غونما	JP	Tatebayashi
+941980	تكيبولي	GE	Tkibuli
+63160	تريس مارتيريس	PH	Trece Martires
+1022909	تيانشانغ	CN	Tianchang
+989606	تومتشوك	CN	Tumxuk
+660015	تلفس	AT	Telfs
+48562	توروبتس	RU	Toropets
+959443	تشيسترفيلد	US	Chesterfield
+1087213	تومز ريفر	US	Toms River
+505504	تيتيزيه-نويشتات	DE	Titisee-Neustadt
+924132	توريك	PL	Turek
+844423	تياتيانينغ	LS	Teyateyaneng
+2789	تلغته	DE	Telgte
+329768	تاتا، المجر	HU	Tata
+2137	توتما	RU	Totma
+385779	تيندو، ياماغاتا	JP	Tendō-shi
+653355	تاغاجو، مياغي	JP	Tagajo
+265647	تروبريدج	GB	Trowbridge
+42152	تونغيونغ	KR	Tongyeong
+762727	تارودانت	MA	Taroudant
+473463	تروي	US	Troy	أوهايو
+72977	تسيرندورف	DE	Zirndorf
+1992901	تشانهاسين	US	Chanhassen
+200934	تومي	CL	Tomé
+858369	توكاماتشي	JP	Tōkamachi-shi
+1815730	توباراو	BR	Tubarão
+752113	تولكان	EC	Tulcán
+22060342	تاباتينغا	BR	Tabatinga
+1012862	تاتوان	TR	Tatvan
+857218	تاكايشي	JP	Takaishi
+505529	تروسينغن	DE	Trossingen
+571051	تسوبامي	JP	Tsubame
+648709	تورسونزاده	TJ	Tursunzoda
+838660	تشينو	JP	Chino
+696401	تومه، مياغي	JP	Tome
+1451780	تشارنتساوان	AM	Charentsavan
+861610	تامانا	JP	Tamana
+502196	تيرني	JP	Tenri
+1762839	توالاتين	US	Tualatin
+280102	تشسكا	US	Chaska
+877190	تاتسونو، هيوغو	JP	Tatsuno
+2890554	تسور هداسا		Tzur Hadassah
+990095	تاكسكو	MX	Taxco de Alarcón
+196537	تافدا	RU	Tavda
+1637552	تيوفيلو أوتوني	BR	Teófilo Otoni
+648696	تاتشنغ	CN	Tacheng
+213169	تشنغتشو	KP	Chongju
+1018921	تكواع		Tekoa
+196732	تيرنياوز	RU	Tyrnyauz
+869027	تسوروغاشيما	JP	Tsurugashima
+446314	ألتوس	US	Altus
+79975	تالاديغا	US	Talladega
+692857	توميساتو	JP	Tomisato
+79873	تومبستون	US	Tombstone
+646766	تونو، إيواته	JP	Tono
+647103	تاربون سبرينغز	US	Tarpon Springs
+227156	تسقالتوبو	GE	Tsqaltubo
+526568	تولانارو	MG	Tôlanaro
+977305	تامباكوندا	SN	Tambacounda
+715975	تاويون	TW	Taoyuan District
+736276	تشرنافودا	RO	Cernavodă
+79862	تروي	US	Troy	ألاباما
+754271	تاكوما بارك	US	Takoma Park
+873835	توميوكا، غونما	JP	Tomioka
+1017101	تيمون	BR	Timon
+196599	تالدوم	RU	Taldom
+1580709	تمبيسا	ZA	Thembisa
+105548	تشيرنوشكا	RU	Chernushka
+113464	تشاتام كينت	CA	Chatham-Kent
+198135	تشودوفو	RU	Chudovo
+869037	تاكاساغو، هيوغو	JP	Takasago
+765715	تربت جام	IR	Torbat-e Jam
+1795613	تاتوي	BR	Tatuí
+985260	تشاوتشيلا	US	Chowchilla
+755615	توسون	US	Towson
+817280	تويو أكه، آيتشي	JP	Toyoake
+61724	تاوبربيشوفسهايم	DE	Tauberbischofsheim
+1515246	تشوبوك	US	Chubbuck
+529834	تستسرليغ	MN	Tsetserleg
+488373	آلتنكيرشن	DE	Altenkirchen
+639467	تسوميب	NA	Tsumeb
+1983850	تيجين	TM	Tejen
+526760	تونامي، توياما	JP	Tonami
+847332	توكي	JP	Toki
+257379	تراونرويت	DE	Traunreut
+659984	تيرنتس	AT	Ternitz
+1344820	تيلي	CN	Tieli
+715931	توكجان	KP	Tokchon
+196622	تاتارسك	RU	Tatarsk
+2729512	تيفتون	US	Tifton
+196686	تريوخغورني	RU	Tryokhgorny
+1143278	تويكنهام	GB	Twickenham
+191097	تاخوف	CZ	Tachov
+445058	آلترنكهام	GB	Altrincham
+565795	تشيانجور	ID	Cianjur
+196711	تورينسك	RU	Turinsk
+205436	تيرشنرويت	DE	Tirschenreuth
+196691	ترويتسك، موسكو أوبلاست	RU	Troitsk
+196643	تيكوفو	RU	Teykovo
+1998630	ترقوميا		Tarqumiyah
+433701	ألتادينا	US	Altadena
+79691	تروسفيل	US	Trussville
+372517	تسوغارو	JP	Tsugaru
+989293	ترين كوت	AF	Tarinkot
+830390	ترینتا اي ترس	UY	Treinta y Tres
+218691	تسوليكون	CH	Zollikon
+1510339	توكويلا	US	Tukwila
+991310	تيمينز	CA	Timmins
+997084	تورميرو	VE	Turmero
+1434796	تامورث	AU	Tamworth
+1635606	تمارة	MA	Temara
+991387	تينيك	US	Teaneck
+990934	تيفين	US	Tiffin
+157967	آلتنشتايغ	DE	Altensteig
+316527	توليدو	PH	Toledo
+42150	تيبيك	KR	Taebaek
+197637	تسيمليانسك	RU	Tsimlyansk
+1642808	تشارسادا	PK	Charsadda
+770447	تيسمسيلت	DZ	Tissemsilt
+35925	تابوك	PH	Tabuk
+2612754	تلمون		Talmon
+83271	تريبرغ	DE	Triberg im Schwarzwald
+498565	تانغرمونده	DE	Tangermünde
+444186	ألتونا	US	Altoona	آيوا
+631186	توماسفيل	US	Thomasville	كارولاينا الشمالية
+1706	تاباكو	PH	Tabaco
+862508	ترينيداد، أوروغواي	UY	Trinidad
+775299	تشبنهام	GB	Chippenham
+270535	تكفارشيلي	GE	Tqvarcheli
+2794790	تشيكاشا	US	Chickasha
+68959	تالفيل	CH	Thalwil
+196700	تروبتشيفسك	RU	Trubchevsk
+1065488	تشيني	US	Cheney
+2527605	تشامبلي	US	Chamblee
+569664	تاونوسشتاين	DE	Taunusstein
+816734	تاكاهاما، آيتشي	JP	Takahama
+734400	تامورا	JP	Tamura
+196629	تاشتاغول	RU	Tashtagol
+163570	تونيسفورست	DE	Tönisvorst
+850335	تامانو	JP	Tamano
+877220	تاكيو	JP	Takeo
+1776774	توليدو	BR	Toledo
+197625	تسيفيلسك	RU	Tsivilsk
+1761214	تينلي بارك	US	Tinley Park
+963410	تروي	US	Troy	ميزوري
+851675	تاكاهاشي	JP	Takahashi
+819629	توبا	JP	Toba
+371446	توميغوسوكو، أوكيناوا	JP	Tomigusuku
+1141799	تشكوكو دي مورا	MX	Texcoco de Mora
+504812	تورنش	DE	Tornesch
+850332	تاغاوا، فوكوكا	JP	Tagawa
+58006	تشوباو	DE	Zschopau
+179007	توكوبيتا	VE	Tucupita
+500895	تيكسي	RU	Tiksi
+431254	توينسبورغ	US	Twinsburg
+877196	تامبا، هيوغو	JP	Tamba
+723584	تالارا	PE	Talara
+2152032	تمبل تراس	US	Temple Terrace
+431932	تروث أور كونسكيونسيس	US	Truth or Consequences
+847764	تيكيلا	MX	Tequila
+1192860	توماسفيل	US	Thomasville	جورجيا
+31644	تروستبرغ	DE	Trostberg
+330899	تين	FR	Tignes
+851163	توسا، كوتشي	JP	Tosa
+1020773	تيكاتي	MX	Tecate
+747362	تسورو، ياماناشي	JP	Tsuru
+196592	تايغا	RU	Tayga
+58002	تسفونيتس	DE	Zwönitz
+782743	تشينهوي	ZW	Chinhoyi
+1730	تاناوان	PH	Tanauan
+374432	توكوروي	BR	Tucuruí
+181745	تكلنبورغ	DE	Tecklenburg
+755226	تشيشاير	US	Cheshire
+876315	تاوس	US	Taos
+236609	تيند، الألب الجبلية	FR	Tende
+3292530	تولاهوما	US	Tullahoma
+845794	تاكاشيما	JP	Takashima
+196669	توموت	RU	Tommot
+63154	تاجايتاى	PH	Tagaytay
+1287698	توندو	PH	Tondo
+537877	تشارلز سيتي	US	Charles City
+197934	تشيردين	RU	Cherdyn
+993200	تشيليلابومبوي	ZM	Chililabombwe
+520405	تالسي	LV	Talsi
+520428	تاكاهاغي	JP	Takahagi
+95142	تريزيجالو	IT	Tresigallo
+81631	تيبلين	AL	Tepelena
+877254	تسوكوبا-ميراي	JP	Tsukubamirai
+2152335	تافاريس	US	Tavares
+12050	تاوخا	DE	Taucha
+15848	توموهون	ID	Tomohon
+601137	تشيكوغو، فوكوكا	JP	Chikugo
+1012907	تورخال	TR	Turhal
+985253	تيهاتشابي	US	Tehachapi
+197890	تشيغيم	RU	Chegem
+2402271	تل الصافي		Tell es-Safi
+184481	تسيهدينك	DE	Zehdenick
+132412	تواون	JP	Tōon-shi
+67410	تشيلسيا	US	Chelsea
+188192	توكوبيلا	CL	Tocopilla
+196637	تبردا	RU	Teberda
+987126	تشامبلين	US	Champlin
+990685	تشينتشا ألتا	PE	Chincha Alta
+200500	تاكيهارا	JP	Takehara
+1977635	تروتوود	US	Trotwood
+446281	ألتوراس	US	Alturas
+196651	تيتايوشي	RU	Täteş
+2329701	تاوريرت	MA	Taourirt
+497549	توبيز	BE	Tubize
+608156	تالين, آراغاتسوتن	AM	Talin
+373214	تشاو دوك	VN	Châu Đốc
+1018302	تلمادغ	US	Tallmadge
+503418	تفيسترينغن	DE	Twistringen
+840859	تومي	JP	Tōmi-shi
+1193412	تاونغو	MM	Taungoo
+196649	تيرك	RU	Terek
+341777	تشاسلاف	CZ	Čáslav
+197954	تشيريبانوفو	RU	Cherepanovo
+187636	تسيلا-ميليس	DE	Zella-Mehlis
+764687	تيلاموك	US	Tillamook
+196675	توبكي	RU	Topki
+686167	ترزبينيا	PL	Trzebinia
+197691	تشابليغين	RU	Chaplygin
+197643	تشادان	RU	Chadan
+442339	آلتلاندسبرغ	DE	Altlandsberg
+337888	تشازما	HR	Čazma
+836527	تيروبور	IN	Tiruppur
+2397257	تاوبو	NZ	Taupō
+655078	تاكستان	IR	Takestan
+982513	تشايلدريس	US	Childress
+964069	تيكيمان	GH	Techiman
+1027120	تاليساي	PH	Talisay
+2581787	توكوا	US	Toccoa
+184873	تسايل آم ماين	DE	Zeil am Main
+651811	تيلت	BE	Tielt
+1014010	تريم	YE	Tarim
+266156	تانهاوزن	DE	Thannhausen
+877266	تايناي	JP	Tainai
+986202	توبينيش	US	Toppenish
+196611	تاركو-سال	RU	Tarko-Sale
+630533	تيره	TR	Tire
+983611	تافت	US	Taft
+574421	تيرنيفكا	UA	Ternivka
+426942	تراوتدل	US	Troutdale
+2318398	تشيلمسفورد	US	Chelmsford
+3906371	تبة باشي	TR	Tepebaşı district
+1024822	تشامباراك	AM	Chambarak
+664445	تشيرفونوبارتيزانسك	UA	Voznesenivka
+187544	تسل-آم-هارمرزباخ	DE	Zell am Harmersbach
+690421	تتشيبانغا	GA	Tchibanga
+260130	تيغرنزيه	DE	Tegernsee
+505158	تيتمونينغ	DE	Tittmoning
+40468	تريشيانا	IT	Trichiana
+21018	تونينغ	DE	Tönning
+196660	توغوتشين	RU	Toguchin
+668262	تافيستوك	GB	Tavistock
+931645	تاربورو	US	Tarboro
+1016574	تيمارو	NZ	Timaru
+991032	تسوشيما	JP	Tsushima
+1068849	تشيكتاواغا	US	Cheektowaga
+80065	تشيكاسو	US	Chickasaw
+196645	تمنيكوف	RU	Temnikov
+506773	إلتساخ	DE	Elzach
+1766348	تشامارتين	ES	Chamartín
+993676	ترك أوغلي	TR	Türkoğlu district
+1020535	تروخيو	VE	Trujillo
+850508	تاكيتا، أويتا	JP	Taketa
+61618	تسل-إم-فيزنتال	DE	Zell im Wiesental
+249022	ترارالغون	AU	Traralgon
+3559631	تسادا	CY	Tsada
+50859	تانغرهوته	DE	Tangerhütte
+981995	تايلور	US	Taylor	تكساس
+966156	تاون أند كاونتري	US	Town and Country
+6756328	تل صيون		Tel Zion
+104113	تاياباس	PH	Tayabas
+547676	ترينتون	US	Trenton	ميشيغان
+256375	توغينغ	DE	Töging am Inn
+138589	تشونبوري	TH	Chonburi
+575518	تشيستر	US	Chester	إلينوي
+53773	آلتنتربتوو	DE	Altentreptow
+877177	تاكو	JP	Taku	ساغا
+681864	تآيسيندورف	DE	Teisendorf
+80000	تشيلدرسبورغ	US	Childersburg
+598741	تاشير	AM	Tashir
+979784	تيريل	US	Terrell
+523489	تيريزين	CZ	Terezín
+876485	تشوو-كو	JP	Chūō-ku
+196603	تاليتسا	RU	Talitsa
+2710598	تشيري هيل	US	Cherry Hill
+155674	تانداغ	PH	Tandag
+504534	إلتمان	DE	Eltmann
+986001	توكومكاري	US	Tucumcari
+573115	توساشيميزو، كوتشي	JP	Tosashimizu
+197045	تسيفن	DE	Zeven
+1014322	ترانغ	TH	Trang
+173575	تاكورونج	PH	Tacurong
+666049	تشويو ياماناشي	JP	Chūō-shi
+1014481	توبيزا	BO	Tupiza
+196710	توران	RU	Turan
+198145	تشوخلوما	RU	Chukhloma
+766617	تكاب	IR	Takab
+2271093	تاجوراء	LY	Tajura
+1202820	تسورومي-كو	JP	Tsurumi-ku
+1380722	توناواندا	US	Tonawanda
+1205932	تاكيزاوا	JP	Takizawa
+959568	تشيليكوث	US	Chillicothe	ميزوري
+1896205	تل أبيض	SY	Tell Abyad
+985175	ألتشاو	US	Alachua
+3348523	تكناف	BD	Teknaf Upazila
+578486	تلورفيل	US	Taylorville
+625078	تروينبريتزن	DE	Treuenbrietzen
+982006	تشانلفيو	US	Channelview
+1442461	تالايلا	ES	Talayuela
+1907695	تشانوت	US	Chanute
+3292506	تشيسترتون	US	Chesterton
+82285	تروختلفينغن	DE	Trochtelfingen
+996077	تيريبولو	TR	Tirebolu
+527361	تآلماسينغ	DE	Thalmässing
+955662	تشادرون	US	Chadron
+1195207	تاكيو	KH	Takéo
+988195	تورينغتون	US	Torrington	وايومنغ
+325652	تينيان	US	Tinian
+997062	تشايافوم	TH	Chaiyaphum
+847591	تاروميزو	JP	Tarumizu
+1134225	تويوهيرا-كو	JP	Toyohira-ku
+717942	تشيبنيستا	PL	Trzebnica
+1027623	تورتكول	UZ	Tortkul
+1773540	تطوان	ES	Tetuán
+2290501	تشالاتنانغو	SV	Chalatenango
+61665	تودناو	DE	Todtnau
+2889874	تفراح		Tifrah
+507731	تويبليتز	DE	Teublitz
+840580	تسوكومي، أويتا	JP	Tsukumi
+957313	تو ريفرز	US	Two Rivers
+994312	تينا	EC	Tena
+2374079	ترينتون	US	Trenton	أوهايو
+198140	تشوليم	RU	Chulym
+526576	تورسو	GB	Thurso
+7799960	تِعِنّك		Ti'inik
+2916649	تل عدشيم		Tel Adashim
+765561	تنكابن	IR	Tonekabon
+988403	ترانوس	SE	Tranås
+524038	توتسوكا-كو	JP	Totsuka-ku
+1015899	تشانثابوري	TH	Chanthaburi
+2738191	تل سيتي	US	Tell City
+540919	ترابن-ترارباخ	DE	Traben-Trarbach
+1619095	تيكومان	MX	Tecomán
+518719	إلتسه	DE	Elze
+596012	تيمبيرلي	AR	Temperley
+79898	توليسون	US	Tolleson
+442666	التمانستين	DE	Altmannstein
+48293	ألتا غراسيا	AR	Alta Gracia
+571822	تال	AT	Thal
+8245	تارانت	DE	Tharandt
+2856170	توماستون	US	Thomaston
+188038	تالاغانتي	CL	Talagante
+198125	تشكالوفسك	RU	Chkalovsk
+196747	تيوكالينسك	RU	Tyukalinsk
+1641728	تيلورايد	US	Telluride
+2437966	تمرلوه	MY	Temerloh
+473016	تشيريلاند	US	Cherryland
+433861	التاي	MN	Altai
+988728	تشارشن	US	Chariton
+860307	تنس	DZ	Ténès
+1004555	تافاس	TR	Tavas district
+10779	تسفينكاو	DE	Zwenkau
+7697359	تِل، نابلس		Tell, Nablus
+575457	تروي	US	Troy	إلينوي
+1374900	توكاهو	US	Tuckahoe
+765739	تويسركان	IR	Tuyserkan
+2268790	ترتر	AZ	Tartar
+577139	توسكولا	US	Tuscola
+532555	ترينتشياسكي تيبليسي	SK	Trenčianske Teplice
+684434	تومبول	US	Tomball
+148091	تسارنتين آم شالزيه	DE	Zarrentin am Schaalsee
+994988	تيبتون	US	Tipton	إنديانا
+1132074	تشو-كو	JP	Chūō-ku
+585043	تان	DE	Tann
+1207951	تشيكوسا-كو	JP	Chikusa-ku
+986306	تشاردن	US	Chardon
+757041	تجكجة	MR	Tidjikja
+1205173	تومييا	JP	Tomiya
+163464	تشارالافي	VE	Charallave
+1020705	تانجاي	PH	Tanjay
+1374864	تايسونز	US	Tysons
+993483	تو هاربورس	US	Two Harbors
+1026084	تووز	AZ	Tovuz
+528541	تشالميت	US	Chalmette
+2843015	تشاتسوورث	US	Chatsworth
+669681	تامسفيغ	AT	Tamsweg
+2153250	تيجا كاي	US	Tega Cay
+1000871	توزلوجا	TR	Tuzluca
+1073108	تشيمباي	UZ	Shimbay
+1156273	تشو-كو، فوكوكا	JP	Chūō-ku
+3906644	تاسكوبرو	TR	Taşköprü
+247868	تسوربيغ	DE	Zörbig
+571970	تورغلو	DE	Torgelow
+80104	ترومان	US	Trumann
+2233815	تيب سيتي	US	Tipp City
+140342	تساجكادزور	AM	Tsaghkadzor
+938457	تدمر	SY	Tadmur
+135647	تورتشينسكي تيبليتسي	SK	Turčianske Teplice
+435221	ألتدورف	DE	Altdorf
+1072833	تشليسيتو	AR	Chilecito
+517967	تيتلينغ	DE	Tittling
+405136	تريافنا	BG	Tryavna
+991295	تومبسون	CA	Thompson
+546754	تريفورت	DE	Treffurt
+1153920	تسوزوكي-كو	JP	Tsuzuki-ku
+520054	تنغن ألمانيا	DE	Tengen
+1774812	تشاتهام	US	Chatham	ماساتشوستس
+954164	تريشور أيلاند	US	Treasure Island
+534715	تويشرن	DE	Teuchern
+849566	تن بور	NL	Ten Boer
+867722	تشاتشيرسك	BY	Chachersk
+2501786	تيفلت	MA	Tiflet
+2106770	تالينت	US	Talent
+736775	تورنتو	US	Toronto
+1020341	تاريتاون	US	Tarrytown
+79640	تارنت	US	Tarrant
+2415330	تشاسيف يار	UA	Chasiv Yar
+244821	تسفينغنبرغ	DE	Zwingenberg
+482628	تريمونتون	US	Tremonton
+1076769	تاما-كو	JP	Tama-ku
+57885	إلترلاين	DE	Elterlein
+2619870	ترابين		Tirabin al-Sana
+2908691	تسوفيت		Tsofit
+1078806	تارومي-كو	JP	Tarumi-ku
+964707	ترينتون	US	Trenton	ميزوري
+2195827	تشيساغو سيتي	US	Chisago City
+2001181	تشارلز تاون	US	Charles Town
+212590	تشيرنا ناد تيسو	SK	Čierna nad Tisou
+6154758	توكسبان	MX	Túxpam de Rodríguez Cano
+1759366	تارما	PE	Tarma
+46909	تروين	DE	Treuen
+2570968	تشناران	IR	Chenaran
+1076736	تاكاتسو-كو	JP	Takatsu-ku
+2139799	تاسيلاق	GL	Tasiilaq
+1043331	تايهاكو-كو	JP	Taihaku-ku
+1155245	تيمباكو-كو	JP	Tenpaku-ku
+1925245	تيبتون	US	Tipton	آيوا
+2156023	تشيبلي	US	Chipley
+943380	تشيشمي	RU	Chishmy
+79336	تشارلستون	US	Charleston	أركنساس
+2672298	تشاناهون	US	Channahon
+756578	ترغو فروموس	RO	Târgu Frumos
+1570021	توما	US	Tomah
+1074444	تشينسالي	ZM	Chinsali
+748777	تينتغل	GB	Tintagel
+1010278	توريت	SS	Torit
+909291	تورنالا	SK	Tornaľa
+198033	تشيرموز	RU	Chyormoz
+994927	تروسا	SE	Trosa
+2570025	تشترلي ستريت	GB	Chester-le-Street
+3223979	تندر	DK	Tønder
+2650067	التل	SY	Al-Tall
+1918024	توليدو	US	Toledo	آيوا
+19153	تيدور	ID	Tidore Islands
+3240396	توتل	US	Tuttle
+2463798	تيكومسيه	US	Tecumseh	ميشيغان
+1669602	تايلورز	US	Taylors
+3528317	تيغنيف	DZ	Tighennif
+2323222	تشيستر	US	Chester	كارولاينا الجنوبية
+512101	تاتشر	US	Thatcher
+144792	توبانغا	US	Topanga
+614236	تفرش	IR	Tafresh
+754640	تانيتاون	US	Taneytown
+265050	توغو	JP	Tōgō-chō
+1076003	تشوما	ZM	Choma
+1027996	تيفرتون	US	Tiverton
+588907	تيبي أيلاند	US	Tybee Island
+444199	ألتونا	US	Altoona	ويسكونسن
+953943	تشارلزتون	US	Charleston
+57993	تالهايم	DE	Thalheim
+584115	تشامبوتون، كامبيتشي	MX	Champotón
+2056387	تايلور ميل	US	Taylor Mill
+502604	تويشنيتز	DE	Teuschnitz
+998961	توميسلافغراد	BA	Tomislavgrad
+106115	تارتغال	AR	Tartagal
+217067	تايباد	IR	Taybad
+1268829	تيلمنز كورنر	US	Tillmans Corner
+2665536	ترجان	TR	Tercan
+430661	تشوتبور	CZ	Chotěboř
+15861	تشرنملي	SI	Črnomelj
+1922420	ألتناوة	TR	Altınova
+967215	تشوتيا	US	Choteau
+550561	تريفتيرن	DE	Triftern
+2152875	ترينتون	US	Trenton	فلوريدا
+982084	تاهوكا	US	Tahoka
+1916590	تشاتهام	US	Chatham	إلينوي
+2481815	تيكومسيه	US	Tecumseh	أوكلاهوما
+2007973	تالولاه	US	Tallulah
+2077013	تريس آرويوس	AR	Tres Arroyos
+1375884	تشيستر	US	Chester	فرجينيا
+2565837	تشالشوابا	SV	Chalchuapa
+913356	توكوييتو	VE	Tocuyito
+787466	تيتوسفيل	US	Titusville	بنسيلفانيا
+891781	تيرا	NE	Téra
+2302185	تيكيلي		Tekeli
+1862070	تانكي فيردي	US	Tanque Verde
+1345531	تاروي	JP	Tarui
+1194394	توهوكو	JP	Tohoku
+2142739	تشرتش هيل	US	Church Hill
+1203600	تامامورا	JP	Tamamura
+996691	توام	IE	Tuam
+1013162	توبة	US	Tuba City
+1517139	تيناكيلو	VE	Tinaquillo
+956048	تاونسند	US	Townsend
+648859	تاكانيزاوا	JP	Takanezawa
+2901314	تونغانوكسي	US	Tonganoxie
+314501	تالينغود	PH	Talaingod
+755851	تشيسترتاون	US	Chestertown
+277408	تولوم	MX	Tulum
+1351759	تشاتان	JP	Chatan
+2260547	ألتامونت	US	Altamont
+570027	تايشو-كو	JP	Taishō-ku
+1023784	توكاي	JP	Tōkai-mura
+2010407	توكويستا	US	Tequesta
+1647779	توقتوغول	KG	Toktogul
+432014	تسوباتا	JP	Tsubata
+980506	تروفي كلوب	US	Trophy Club
+1203232	تاكيتويو	JP	Taketoyo
+1070428	تشيرتسي	GB	Chertsey
+1067838	تشارتر أوك	US	Charter Oak
+1007106	توتنس	GB	Totnes
+2559543	تشارلتون	US	Charlton
+1204086	توين	JP	Tōin-chō
+686736	تشيفيلكوي	AR	Chivilcoy
+274097	تاراكا	PH	Taraka
+2948081	ترافلرز ريست	US	Travelers Rest
+645567	توروكبالينت	HU	Törökbálint
+2919179	تيرون	US	Tyrone
+964666	تزانين	ZA	Tzaneen
+1004551	تورتوم	TR	Tortum
+997040	تورا، كراسنويارسك كراي	RU	Tura
+1890809	توكسون إستيتس	US	Tucson Estates
+670189	تاتياما	JP	Tateyama
+252814	تاوس بويبلو	US	Taos Pueblo
+443840	ألتون	GB	Alton
+3055967	ترمة	TR	Terme
+224673	تيا	ET	Tiya
+1357346	تادوتسو	JP	Tadotsu
+1022930	توياكو	JP	Tōyako-chō
+21343766	تافروفو	RU	Tavrovo
+62321	تومانيان	AM	Tumanyan
+1023281	تكمان	TR	Tekman
+282540	تومسون فولز	US	Thompson Falls
+1347504	تاتسونو	JP	Tatsuno
+1348675	توبيتسو	JP	Tobetsu
+2096879	تونغ	ZA	Taung
+167974	تاريبا، فنزويلا	VE	Táriba
+2677190	تشاسكوموس	AR	Chascomús
+979927	تاشكورغان	CN	Tashkorgan
+2129864	تمناث	US	Timnath
+1021167	ترون	GB	Troon
+2058437	تشيلسي	US	Chelsea	ميشيغان
+795395	تشستنوت	US	Chestnut Ridge
+2548730	تاونات	MA	Taounate
+1684337	تيبتون	GB	Tipton
+981401	تايز فالي	US	Teays Valley
+1019479	تشيدر	GB	Cheddar
+749842	توريروغاز	ES	Torreorgaz
+951239	تخياتاش	UZ	Taxiatosh
+772103	تاكاهاتا	JP	Takahata
+1327770	تودموردن	GB	Todmorden
+67150	تشاتوم	US	Chatom
+1072679	تشيكوزن	JP	Chikuzen
+3243556	تي	US	Tea
+1000633	تورشيلا	SE	Torshälla
+3345937	تمييز الدين، بنغلاديش	BD	Tazumuddin Upazila
+755111	تشيسابيك بيتش	US	Chesapeake Beach
+7697511	تل رفعت	SY	Tell Rifaat
+753961	تريفيل	US	Terryville
+16968873	توشبا	TR	Tuşba
+1203159	تاواراموتو	JP	Tawaramoto
+982341	تيريل هيلز	US	Terrell Hills
+1378358	تريانغل	US	Triangle
+1374537	تيمبرلاك	US	Timberlake
+24341	تلكلخ	SY	Talkalakh
+2583846	تيميرجارا	PK	Timergara
+1543632	تاري	AU	Taree
+1352491	تويونو	JP	Toyono
+1659926	تيكابور	NP	Tikapur
+19739191	تاراكاندا	BD	Tarakanda Upazila
+1371016	تونج	SS	Tonj
+2281721	تدينغتون	GB	Teddington
+1205377	تايوا	JP	Taiwa
+950532	تيرنافوس	GR	Tyrnavos
+1729157	تاناينا	US	Tanaina
+2358964	تسوروتا	JP	Tsuruta
+1203963	تاكي	JP	Taki
+1347139	تاداوكا	JP	Tadaoka
+1931078	ألتا سييرا	US	Alta Sierra
+2041269	توربوينت	GB	Torpoint
+217990	تسنوري	GE	Tsnori
+2854437	تيمبل	US	Temple
+1070214	تشيراو	US	Cheraw
+30901	تفت	IR	Taft
+1997462	تيكول	MX	Ticul
+2437702	تشهارباغ	IR	Chaharbagh
+976600	تشينتابارادن	NE	Tchintabaraden
+1349486	تونوشو	JP	Tonoshō-chō	كاغاوا
+1203324	تونه	JP	Tone
+1205851	توغيتسو	JP	Togitsu
+1808502	ترايل، كولومبيا البريطانية	CA	Trail
+493643	تريشفيل	CI	Treichville
+264679	ترينكيو لايكيون	AR	Trenque Lauquen
+3289379	تومسون ستيشن	US	Thompson's Station
+1153620	تيفوان	SN	Tivaouane
+600883	التمسية	MA	Temsia
+753423	ترافيلا	US	Travilah
+1017565	تيبرو	SE	Tibro
+754443	تشيفيرلي	US	Cheverly
+2022497	ترينيتي	US	Trinity
+1024906	توبمانبورغ	LR	Tubmanburg
+963358	تشالكو	US	Chalco
+1089449	تشولوكاناس	PE	Chulucanas
+888941	تشرام	IR	Choram
+1508479	تيراس هايهتس	US	Terrace Heights
+587348	تاماكي	JP	Tamaki
+314374	توباجون	PH	Tubajon
+35362	تاجينشا	KZ	Tajynsha
+188049	تالتال	CL	Taltal
+3090648	تشيلا	CD	Tshela
+2605521	تانك	PK	Tank
+1021037	تيراس، كولومبيا البريطانية	CA	Terrace
+3366952	ألتا	NO	Alta
+754167	تمبل هيلز	US	Temple Hills
+606344	تويد هيدز	AU	Tweed Heads
+1345562	تويوياما	JP	Toyoyama
+1342834	تونوشو	JP	Tōnoshō-machi	محافظة تشيبا
+447233	ألتن ييلا	TR	Altınyayla
+858143	توباتا-كو	JP	Tobata-ku
+2412213	تشيلي	US	Chili
+2756591	تشوني	EC	Chone
+1350249	توبي	JP	Tobe
+1206737	تاكانابه	JP	Takanabe
+2353469	توربيف	UA	Turbiv
+11168982	تشانساي	PE	Chancay
+1202807	تاكو	JP	Tako	محافظة تشيبا
+1155253	تاكا	JP	Taka
+1347129	تاجيري	JP	Tajiri
+1772344	تشهاردانغه	IR	Chahardangeh
+1155858	تاناغورا	JP	Tanagura
+3529987	تيزي نثلاثة	DZ	Tizi N'Tleta
+640586	تسوانو	JP	Tsuwano
+795398	تابان	US	Tappan
+1023773	تشيودا	JP	Chiyoda
+1089143	توين ريفرز	US	Twin Rivers
+650227	تاورغاء	LY	Tawergha
+3313474	تشيسترلاند	US	Chesterland
+753806	تشيستر	US	Chester	ماريلند
+1350985	توكونوشيما	JP	Tokunoshima
+2633350	تيران	IR	Tiran
+7694134	تادف	SY	Tedef
+1347173	تايشي	JP	Taishi
+3304306	تمصلوحت	MA	Tameslouht
+25454432	تسلطانت	MA	Tassoultante
+251027	توكيغاوا	JP	Tokigawa
+2672829	آلتون أكين	TR	Altınekin
+1205014	تابوسي	JP	Tabuse
+3458895	تلبيسة	SY	Talbiseh
+1072651	تشيكوجو	JP	Chikujō-machi
+1203194	تشونان	JP	Chōnan-machi
+2215	ألتو ديل كارمن	CL	Alto del Carmen
+2037768	تاروتيانة	UA	Bessarabske
+2717325	تشادغان	IR	Chadegan
+1350939	تاكاتشيهو	JP	Takachiho
+1505215	تراسيتون	US	Tracyton
+995249	توكويو	TZ	Tukuyu
+1568232	تاوروس، أتيكي	GR	Tavros
+446192	ألتونهيسار	TR	Altunhisar
+1346895	تاتيشينا	JP	Tateshina
+1374990	تشامبيرلاين	US	Chamberlayne
+3351196	تيزجام، داكا	BD	Tejgaon Thana
+7828837	توجو	GN	Tougué
+2411653	تشاكباي	US	Chackbay
+2717301	تركمانشاي	IR	Torkamanchay
+3089334	تيكومسه	CA	Tecumseh
+1349071	تاكاهاما	JP	Takahama
+3314928	تشيات لاك	US	Cheat Lake
+1131460	تنريو وارد	JP	Tenryū-ku
+1202647	تشوسي	JP	Chōsei-mura
+999303	تشستمير	CA	Chestermere
+1774391	تويفرد	GB	Twyford
+1069544	ترومسدالن	NO	Tromsdalen
+1155155	تاغامي	JP	Tagami
+1186781	تافيوسنتمارتون	HU	Tápiószentmárton
+692297	تشامبلاين	US	Champlain
+1348693	تاكاسو	JP	Takasu
+932423	تشينا	JP	China
+1203189	تايكي	JP	Taiki	ميه
+1349115	تاكاياما	JP	Takayama	ناغانو
+888188	تازه أباد	IR	Tazehabad
+7806933	تيمونيوم	US	Timonium
+228211	تسوفنهاوزن	DE	Zuffenhausen
+1156212	تشيزو	JP	Chizu
+14413849	تسى تشنغ	CN	Zicheng
+2677180	توربين هيلز	US	Turpin Hills
+3459934	توكاهوي	US	Tuckahoe
+81019	تشامغردان	IR	Chamgardan
+1754176	تشابكسر	IR	Chaboksar
+1205864	تاتشياراي	JP	Tachiarai
+2756901	تشيستر	US	Chester	نيويورك
+17023283	ترميكت	MA	Tarmigt
+1203321	تسوماغوي	JP	Tsumagoi
+2544562	تارجيست	MA	Targuist
+434087	ألتايسكويي	RU	Altayskoye
+2097652	توين ليكس	US	Twin Lakes
+1011336	ترنينت	GB	Tranent
+2034360	ألتنطاش	TR	Altıntaş
+2789550	توزلوكجو	TR	Tuzlukçu district
+2361392	توتينغ	GB	Tooting
+81021	تشرمهين	IR	Chermahin
+910773	تشيغدومين	RU	Chegdomyn
+3793560	تشيكماغوشيف	RU	Chekmagush
+2006494	تشلفنت ست بتر	GB	Chalfont St Peter
+1642670	ترهونة	LY	Tarhuna
+550073	ترياندريا	GR	Triandria
+1206942	تارا	JP	Tara
+441380	آلتون كوبري	IQ	Altun Kupri
+1202681	تاكاتوري	JP	Takatori
+1204292	تسونان	JP	Tsunan
+1206005	تسوروغي	JP	Tsurugi
+1357085	توما	JP	Toma
+3514885	تامري	MA	Tamri
+937037	تويوساتو	JP	Toyosato
+1346747	تاغا	JP	Taga
+1784710	ترانكويراس	UY	Tranqueras
+596887	تبونت	MA	Tabounte
+1205974	تسونو	JP	Tsuno	ميازاكي
+2543000	تشانغو	ID	Canggu
+24012681	توريخون دي أردوز	ES	Torrejón de Ardoz
+2415848	تيلسونبيرج	CA	Tillsonburg
+1186104	تيشيكاغا	JP	Teshikaga
+1207825	تورورو	UG	Tororo
+2341728	ترنتارة صاحب	IN	Tarn Taran Sahib
+2601948	ترمال	TR	Termal
+1208553	تاتسوغو	JP	Tatsugō-chō
+4371135	تشهاربرج	IR	Chahar Borj
+3708356	تشينانغو	US	Chenango
+1025607	توموت	AU	Tumut
+8345288	تشيفي تشيس	US	Chevy Chase
+4358556	تازة شهر	IR	Tazeh Shahr
+629497	تشيستر	US	Chester	نيوهامبشير
+1206617	تاكاهارو	JP	Takaharu
+3110024	تامكروت	MA	Tamegroute
+3344048	توكاشي	PE	Tocache
+4507469	تشارسك		Shar
+2633251	تشمستان	IR	Chamestan
+1184676	تاكاموري	JP	Takamori
+3991262	تغدوين	MA	Tighedouine
+44545	تويوكا	JP	Toyooka
+1357479	تايكي	JP	Taiki	هوكايدو
+932150	تسوج	IR	Tasuj
+4811373	تشاف وتشمخالة	IR	Chaf and Chamkhaleh
+1621837	تشيرلاك	RU	Cherlak
+1184655	تاراغي	JP	Taragi
+2006438	تمسمان	MA	Temsamane
+1024118	تشورلتون كمهاردي	GB	Chorlton-cum-Hardy
+4459655	تولبازي	RU	Tolbazy
+2655761	تاموين	MX	Tamuín
+6139119	تاروت	SA	Tārūt
+1203855	توميكا	JP	Tomika
+22914819	تييرا بلانكا	MX	Tierra Blanca
+3991198	تيدلي مسفيوة	MA	Tidili Mesfioua
+1205448	تاماكاوا	JP	Tamakawa
+129491	تل تمر	SY	Tell Tamer
+7672893	تبانت	MA	Tabant
+7687248	تسيل	SY	Tasil
+1203939	تاكاغي	JP	Takagi
+7856500	تربة	SA	Turubah	منطقة مكة المكرمة
+861964	تشوار	IR	Chavar
+992759	تي أواموتو	NZ	Te Awamutu
+7690401	تزارت	MA	Tazart
+1170470	تشلفنت ست غيلس	GB	Chalfont St Giles
+3980137	تاكونيت	MA	Tagounite
+4365374	تشوبر	IR	Chubar
+1937242	تولباغ	ZA	Tulbagh
+2096693	تالا	UY	Tala
+7680986	تمزوزت	MA	Tamazouzte
+1280643	تينيا	HR	Tenja
+10922559	تانغشينغ	CN	Tangxing Town
+11110165	تشايغوباو	CN	Chaigoubu
+2624797	تشقابل	IR	Chaqabol
+1205567	تيني	JP	Ten-ei
+5115216	تشوانكو، مقاطعة مينهي	CN	Chuankou
+2462767	تيمباكيون، إراكليون	GR	Tympaki
+4505870	تسركوني	UA	Tsyrkuny
+1156308	تسونو	JP	Tsuno	كوتشي
+3513696	تادرت	MA	Taddart
+1616642	توركروفت	GB	Thurcroft
+7828525	التوامة	MA	Touama
+10929443	تشنغوان	CN	Chengguan	قانسو
+20418091	تاغزوت ن آيت عطا	MA	Taghzoute N'Ait Atta
+20404920	تودغى السفلى	MA	Toudgha Essoufla
+2017117	تشيكتان	CN	Zigortan
+6563648	تل عرن	SY	Tell Aran
+20249027	تالبا دي الليندي	MX	Talpa de Allende
+12202960	تكاط	MA	Takate
+3981680	تازارين	MA	Tazarine
+683959	تالسينت	MA	Talsint
+3537412	ترانسكونة	CA	Transcona
+3335216	تسلينا	RU	Tselina
+3532967	تونفيت	MA	Tounfit
+3528320	تيغسالين	MA	Tighassaline
+3991171	تيشلا	EH	Tichla
+657123	تشري هينتون	GB	Cherry Hinton
+20405809	تيدلي	MA	Tidli
+5088507	تشويبدة	IR	Chavibdeh
+3551030	تنومة	SA	Tanomah
+1010760	تلوات	MA	Telouet
+12202060	تاكزيرت	MA	Taghzirt
+3518036	تندرارة	MA	Tendrara
+3555863	تريلوفون، ثيسالونيكي	GR	Trilofos
+7680555	تمكرت	MA	Tamaguert
+3529259	تيوغزة	MA	Tioughza
+10929492	تشينغوان	CN	Chengguan
+7678950	تلات نيعقوب	MA	Talat N'Yaaqoub
+388222	تيمحضيت	MA	Timahdite
+2420303	تشترود	IR	Chatrud
+10943079	توديان	CN	Tuodian Town
+3665760	تشالشتر	IR	Chaleshtar
+3993831	تركالكي	IR	Torkalaki
+7681848	تمساوت	MA	Tamsaout
+10867409	تشانغبا	CN	Shangpa Town
+3532937	توندوت	MA	Toundoute
+2962862	تشستر هيل	AU	Chester Hill
+7675285	تاكلفت	MA	Tagleft
+20406198	تلمي	MA	Tilmi
+12203246	تمزكانة	MA	Timezgana
+3529989	تيزي وسلي	MA	Tizi Ouasli
+2094680	تفرسيت	MA	Tafersit
+17036456	تروكوت	MA	Trougout
+1712242	تاراغوا	BO	Charagua
+891880	تل مرجان	UZ	Tallimarjon
+7681100	تامدة نومرصيد	MA	Tamda Noumercid
+131573214	تيبيتابا	NI	Tipitapa
+7682288	تنانت	MA	Tanant
+7684332	تاوغيلت	MA	Taoughilt
+12203608	تيزي نيسلي	MA	Tizi N'Isly
+27535418	تينزولين	MA	Tinzouline
+3529288	تيقي	MA	Tiqqi
+7810515	تزكان	MA	Tizgane
+1059052	توميشت	RO	Tomești
+3513790	تفتاشت	MA	Tafetachte
+12184911	التربة	YE	At Turbah
+12202042	تانوغة	MA	Tanougha
+7702998	تروال	MA	Teroual
+7802949	تيلوكيت	MA	Tilougguite
+3516558	تاينست	MA	Tainaste
+97294638	تثليث	SA	Tathlith
+20399282	ترناتة	MA	Ternata
+12201992	تافرانت	MA	Tafrant
+7684336	تاولوكلت	MA	Taouloukoult
+3513834	تاغجيجت	MA	Taghjijt
+14141893	تيكيس	CN	Tekes Town
+49279269	تشانهانوسو	CN	Qagan Us
+7846726	تروي	US	Troy	ويسكونسن
+7681120	تمضيت	MA	Tamedit
+5830658	تيمورلو	IR	Teymurlu
+20405880	تيزكيت	MA	Tizguite
+7684334	تاونزا	MA	Taounza
+10929357	تشنغوان	CN	Chengguan	قانسو
+844598	تفتناز	SY	Taftanaz
+7828533	توبقال	MA	Toubkal
+14080517	تشاو يو	CN	Zhaoyu Town
+10929449	تشنغوان	CN	Chengguan	قانسو
+12203611	تيساف	MA	Tissaf
+12202018	تامدة	MA	Tamda
+12201791	تابودة	MA	Tabouda
+10919808	تشويماتان	CN	Chuimatan Town
+7682311	تانقوب	MA	Tanaqoub
+2319885	تريس لوماس	AR	Tres Lomas
+12202006	تلمبوط	MA	Talambote
+7801293	تفني	MA	Tifni
+1814220	تولشا لايك	US	Toluca Lake
+11076082	تولو	CN	Toli
+12201972	تازروت	MA	Tazroute
+7685836	تاركانت	MA	Targante
+7809653	تسينت	MA	Tissint
+137503076	تشيتشيغالبا	NI	Chichigalpa
+12185085	التمانعة	SY	Al-Tamanah
+20406106	تيكريكرة	MA	Tigrigra
+7810516	تزكين	MA	Tizguine
+20404937	تودغة العليا	MA	Toudgha El Oulia
+27534891	تانسيفت	MA	Tansifte
+7687645	تاسيفت	MA	Tassift
+7807629	تيموليلت	MA	Timoulilt
+27534356	تويزكي	MA	Touizgui
+12202972	تكريت	LB	Tekrit
+20418359	تامزموت	MA	Tamezmoute
+3980098	تغبالت	MA	Taghbalte
+7673058	تابية	MA	Tabia
+7684342	تاويالت	MA	Taouyalte
+15077928	تاديغوست	MA	Tadighoust
+14163508	تشينغهي	CN	Qinghe Town
+7806641	تمزكدوين	MA	Timezgadiouine
+7695101	تيرمعلة	SY	Teir Maalah
+12203600	تيزغران	MA	Tizoughrane
+1065953	توزلا	RO	Tuzla
+5069202	تشم غلك	IR	ChamGolek
+5556931	تيس	IR	Tis
+13665184	ألتود	RU	Altud
+7687659	تسوسفي	MA	Tassousfi
+7674989	تافراوتن	MA	Tafraouten
+131696790	تيميمون	DZ	Timimoun
+7690440	تازمورت	MA	Tazemmourt
+20418029	تازوطة	MA	Tazouta
+7809623	تيسراس	MA	Tisrasse
+7806771	تيمليلت	MA	Timlilt
+7800804	تيداس	MA	Tidass
+27728075	تيولي	MA	Tiouli
+20405009	توزينت	MA	Taouzint
+7808671	تينزرت	MA	Tinzart
+7682365	تنشرفي	MA	Tancherfi
+7682579	تانفيلد، مقاطعة دورهام	GB	Tanfield
+7801610	تيغيرت	MA	Tighirt
+12203263	تمير	SA	Tumayr
+7809622	تسقي	MA	Tisqi
+12202068	تبالة	SA	Tabalah
+7674979	تافنڭولت	MA	Tafingoult
+12203630	تيغمي	MA	Tighmi
+7679444	تالڭجونت	MA	Talgjount
+12203518	تونة الجبل	EG	Tuna el-Gebel
+7828832	توغمرت	MA	Toughmart
+27537403	تڭموت	MA	Tagmout
+27535365	تمولاي	MA	Timoulay
+19903234	التوينة	SY	Al-Tweinah
+6722077	التويثير	SA	At-Tuwaitheer
+14049329	تشنوين	CN	Triwang
+137766152	ألتاغراسيا	NI	Altagracia
+137659772	تيكوانتيبي	NI	Ticuantepe
+20398592	تربة	SA	Turubah	منطقة حائل
+132126265	تيلولين	DZ	Tilouline
+131693851	تينركوك	DZ	Tinerkouk
+31550581	تئوستيبِه	NI	Teustepe

@@ -1,0 +1,2643 @@
+3766	Дамаск	SY	Damascus
+1354	Дакка	BD	Dhaka
+1761	Дублин	IE	Dublin	Ленстер
+612	Дубай	AE	Dubai
+1353	Дели	IN	Delhi
+1877	Донгхой	VN	Đồng Hới
+3861	Доха	QA	Doha
+16554	Денвер	US	Denver
+1731	Дрезден	DE	Dresden
+3718	Дакар	SN	Dakar
+9365	Душанбе	TJ	Dushanbe
+16557	Даллас	US	Dallas	Техас
+12439	Детройт	US	Detroit
+1718	Дюссельдорф	DE	Düsseldorf
+83285	Дуррес	AL	Durrës
+1960	Дар-эс-Салам	TZ	Dar es Salaam
+1295	Дортмунд	DE	Dortmund
+9310	Дили	TL	Dili
+3866	Додома	TZ	Dodoma
+25282	Дананг	VN	Da Nang
+43070	Донецк	UA	Donetsk
+3604	Джибути	DJ	Djibouti
+48256	Днепр	UA	Dnipro
+39709	Де-Мойн	US	Des Moines	Айова
+5468	Дурбан	ZA	Durban
+7003	Дижон	FR	Dijon
+11568	Дарвин	AU	Darwin
+2100	Дуйсбург	DE	Duisburg
+74881	Далянь	CN	Dalian
+20927	Тэгу	KR	Daegu
+79880	Дебрецен	HU	Debrecen
+33518	Довер	US	Dover	Делавэр
+2973	Дармштадт	DE	Darmstadt
+132830	Дуала	CM	Douala
+1722	Дубровник	HR	Dubrovnik
+83387	Диярбакыр	TR	Diyarbakır
+11506	Денпасар	ID	Denpasar
+59218	Дунгуань	CN	Dongguan	Гуандун
+25281	Далат	VN	Đà Lạt
+20921	Тэджон	KR	Daejeon
+690	Делфт	NL	Delft
+170967	Денизли	TR	Denizli
+43475	Дерби	GB	Derby
+80021	Даугавпилс	LV	Daugavpils
+1473	Давао	PH	Davao City
+199528	Дехрадун	IN	Dehradun
+123709	Данди	GB	Dundee
+131416	Дербент	RU	Derbent
+160320	Эд-Даммам	SA	Dammam
+26421	Дордрехт	NL	Dordrecht
+169997	Дарджилинг	IN	Darjeeling
+10396	Депок	ID	Depok
+271911	Диспур	IN	Dispur
+34739	Дейтон	US	Dayton	Огайо
+133073	Данидин	NZ	Dunedin
+163584	Дерри	GB	Derry
+152396	Димона		Dimona
+18569	Дуглас	IM	Douglas
+49229	Дарем	US	Durham	Северная Каролина
+485708	Дулут	US	Duluth	Миннесота
+68097	Давос	CH	Davos
+75110	Даньдун	CN	Dandong
+72877	Датун	CN	Datong
+179815	Дарем	GB	Durham
+112813	Виктория-де-Дуранго	MX	Durango
+193486	Дыре-Дауа	ET	Dire Dawa
+26887	Давенпорт	US	Davenport	Айова
+239097	Дайр-эз-Заур	SY	Deir ez-Zor
+179224	Дувр	GB	Dover
+168668	Добрич	BG	Dobrich
+3922	Детмольд	DE	Detmold
+3907	Дельменхорст	DE	Delmenhorst
+7077	Дахау	DE	Dachau
+206885	Дюздже	TR	Düzce
+490595	Дейтона-Бич	US	Daytona Beach
+557383	Дейр аль-Балах		Deir al-Balah
+33271	Донгнай	VN	Đồng Nai
+189383	Думьят	EG	Damietta
+304848	Дацин	CN	Daqing
+135466	Дубна	RU	Dubna	Московская область
+186182	Дхарамсала	IN	Dharamshala
+76493	Дзержинск	RU	Dzerzhinsk
+487672	Дашогуз	TM	Daşoguz
+430464	Дирборн	US	Dearborn
+193021	Дуки-ди-Кашиас	BR	Duque de Caxias
+108672	Домброва-Гурнича	PL	Dąbrowa Górnicza
+162880	Дэчжоу	CN	Dezhou
+1884	Дюрен	DE	Düren
+128306	Дентон	US	Denton
+58900	Донкастер	GB	Doncaster
+425996	Дэян	CN	Deyang
+135285	Димитровград	RU	Dimitrovgrad
+238217	Даръа	SY	Daraa
+146307	Дечин	CZ	Děčín
+152831	Дахук	IQ	Duhok
+328153	Даманхур	EG	Damanhur
+372414	Дунъин	CN	Dongying
+427488	Дачжоу	CN	Dazhou
+158821	Дрогобыч	UA	Drohobych
+63896	Делемон	CH	Delémont
+102334	Дмитров	RU	Dmitrov
+605142	Дизфуль	IR	Dezful
+135410	Домодедово	RU	Domodedovo
+169247	Добой	BA	Doboj
+193890	Дробета-Турну-Северин	RO	Drobeta-Turnu Severin
+5088	Дургапур	IN	Durgapur
+235571	Дархан	MN	Darkhan
+395863	Дисук	EG	Desouk
+49198	Данбери	US	Danbury
+2794758	Джельфа	DZ	Djelfa
+79519	Дотан	US	Dothan
+186006	Динси	CN	Dingxi
+488946	Дауни	US	Downey
+79750	Декейтер	US	Decatur	Алабама
+3828	Дессау-Рослау	DE	Dessau-Roßlau
+187812	Дунауйварош	HU	Dunaújváros
+370925	Дейли-Сити	US	Daly City
+13122	Дендермонде	BE	Dendermonde
+135394	Долгопрудный	RU	Dolgoprudny
+16083	Деггендорф	DE	Deggendorf
+6910	Дюльмен	DE	Dülmen
+211950	Данфермлин	GB	Dunfermline
+268915	Дахран	SA	Dhahran
+668546	Дейвис	US	Davis
+161978	Джанкой	UA	Dzhankoi
+1015132	Даньчжоу	CN	Danzhou
+849535	Догубаязит	TR	Doğubayazıt
+345204	Дахла		Dakhla
+773603	Дхуле	IN	Dhule
+493794	Дубьюк	US	Dubuque
+211866	Дерна	LY	Derna
+651891	Диадема	BR	Diadema
+204956	Дандолк	IE	Dundalk
+53742	Донаувёрт	DE	Donauwörth
+12052	Делич	DE	Delitzsch
+83062	Донауэшинген	DE	Donaueschingen
+3939	Динслакен	DE	Dinslaken
+853945	Диндигул	IN	Dindigul
+651874	Дорадус	BR	Dourados
+1266637	Дибругарх	IN	Dibrugarh
+3978	Дормаген	DE	Dormagen
+63139	Дасмариньяс	PH	Dasmariñas
+506325	Декейтер	US	Decatur	Иллинойс
+36027	Дьенбьенфу	VN	Điện Biên Phủ
+860304	Далоа	CI	Daloa
+503331	Дорчестер	GB	Dorchester
+207223	Дроэда	IE	Drogheda
+213181	Дарлингтон	GB	Darlington
+3886	Дорстен	DE	Dorsten
+204850	Дева	RO	Deva
+580478	Де-Калб	US	DeKalb
+403446	Дума	SY	Douma
+768449	Дайамонд-Бар	US	Diamond Bar
+39569	Дилижан	AM	Dilijan
+837109	Даблин	US	Dublin	Калифорния
+956602	Дург	IN	Durg
+386961	Дес-Плейнс	US	Des Plaines
+213832	Дадли	GB	Dudley
+824100	Делрей-Бич	US	Delray Beach
+999076	Дера-Гази-Хан	PK	Dera Ghazi Khan
+1018167	Тавой	MM	Dawei
+1192453	Деогарх	IN	Deoghar	Джаркханд
+868198	Джугу	BJ	Djougou
+135482	Дудинка	RU	Dudinka
+1012665	Дуранго	US	Durango
+48215	Довер	US	Dover	Нью-Гэмпшир
+932184	Дубно	UA	Dubno
+846586	Данвилл	US	Danville	Калифорния
+2435966	Дура		Dura, Hebron
+647127	Додж-Сити	US	Dodge City
+212841	Драма	GR	Drama
+9913	Димен	NL	Diemen
+7782	Думай	ID	Dumai
+108247	Динан	BE	Dinant
+572366	Свердловск	UA	Dovzhansk
+244159	Дханбад	IN	Dhanbad
+584849	Дирфилд-Бич	US	Deerfield Beach
+926606	Дивинополис	BR	Divinópolis
+386668	Дайто	JP	Daitō-shi
+755752	Дэссе	ET	Dessie
+817247	Дварка	IN	Dwarka
+157795	Дружковка		Druzhkivka
+2667061	Далият-аль-Кармель		Daliyat al-Karmel
+105433	Донецк	RU	Donetsk
+988937	Даблин	US	Dublin	Огайо
+135189	Дзержинский	RU	Dzerzhinsky
+1261509	Друскининкай	LT	Druskininkai
+1898798	Делтона	US	Deltona
+996830	Долтон	US	Dalton
+652035	Дамфрис	GB	Dumfries
+985438	Дейви	US	Davie
+1784180	Дорал	US	Doral
+29019	Дендера	EG	Dendera
+494702	Диллинген-на-Дунае	DE	Dillingen an der Donau
+631849	Диу	IN	Diu
+847295	Даламан	TR	Dalaman
+34779	Дамбартон	GB	Dumbarton
+491743	Динкельсбюль	DE	Dinkelsbühl
+71163	Дёбельн	DE	Döbeln
+2000455	Дериндже	TR	Derince
+947404	Дембица	PL	Dębica
+775868	Делано	US	Delano	Калифорния
+61658	Дитцинген	DE	Ditzingen
+135549	Дюртюли	RU	Dyurtyuli
+1023713	Дуце	NG	Dutse
+986183	Делавэр	US	Delaware
+24697413	Дагомба	GH	Dagbon
+852638	Дейна-Пойнт	US	Dana Point
+986398	Дарыджа	TR	Darıca district
+706105	Даббо	AU	Dubbo
+318961	Джяково	HR	Đakovo
+573096	Дезерт-Хот-Спрингс	US	Desert Hot Springs
+135427	городской округ Донской	RU	Donskoy
+517381	Дилленбург	DE	Dillenburg
+64070	Дитикон	CH	Dietikon
+277505	Эд-Диръия	SA	Diriyah
+279009	Давид	PA	David
+134786	Дедовск	RU	Dedovsk
+853559	Дикинсон	US	Dickinson
+14845	Драйайх	DE	Dreieich
+2462135	Османабад	IN	Dharashiv
+970792	Дель-Рио	US	Del Rio
+986200	Декейтер	US	Decatur	Джорджия
+577334	Данвилл	US	Danville	Иллинойс
+225909	Дингольфинг	DE	Dingolfing
+534669	Денисон	US	Denison	Техас
+612599	Дейр-аль-Асад		Deir al-Asad
+695920	Дайсен	JP	Daisen	Акита
+134760	Дальнереченск	RU	Dalnerechensk
+246554	Долизи	CG	Dolisie
+432169	Диполог	PH	Dipolog
+482888	Дрейпер	US	Draper
+405279	Дупница	BG	Dupnitsa
+258333	Донауштадт	AT	Donaustadt
+927189	Дуарти	US	Duarte
+463252	Даман	IN	Daman
+14940	Даттельн	DE	Datteln
+3021326	Deir al-Balah Camp
+855645	Дурасно	UY	Durazno
+612483	Дейр-Ханна		Deir Hanna
+498596	Дудерштадт	DE	Duderstadt
+1010360	Дирборн-Хайтс	US	Dearborn Heights
+958144	Дидим	TR	Didim
+50960	Деммин	DE	Demmin
+858775	Дартфорд	GB	Dartford
+955523	Дамар	YE	Dhamar
+42092	Тондучхон	KR	Dongducheon
+165736	Дусбург	NL	Doesburg
+135386	Добрянка	RU	Dobryanka
+2371760	Дебальцево		Debaltseve
+157472	Долина	UA	Dolyna
+988324	Дёртйол	TR	Dörtyol
+64082	Дюбендорф	CH	Dübendorf
+2081307	Dheisheh
+1023722	Даматуру	NG	Damaturu
+499313	Дейнзе	BE	Deinze
+728218	Дадзайфу	JP	Dazaifu
+1208436	Данвуди	US	Dunwoody
+125172	Дагестанские Огни	RU	Dagestanskiye Ogni
+134770	Данилов	RU	Danilov
+720053	Дамган	IR	Damghan
+525493	Дибург	DE	Dieburg
+134740	Давлеканово	RU	Davlekanovo
+15865	Домжале	SI	Domžale
+16033	Дитценбах	DE	Dietzenbach
+1136189	Дарбханга	IN	Darbhanga
+135559	Дятьково	RU	Dyatkovo
+113602	Диксон	US	Dixon	Иллинойс
+2856147	Дугласвилл	US	Douglasville
+377343	Дамбулла	LK	Dambulla
+135161	Десногорск	RU	Desnogorsk
+975768	Думас	US	Dumas
+238375	Доруд	IR	Dorud
+79461	Дафни	US	Daphne
+7054	Дальнегорск	RU	Dalnegorsk
+285751	Дулут	US	Duluth	Джорджия
+988934	Де-Ленд	US	DeLand
+646393	Дунайска-Стреда	SK	Dunajská Streda
+511922	Данвилл	US	Danville	Виргиния
+589309	Долны Кубин	SK	Dolný Kubín
+135213	Дивногорск	RU	Divnogorsk
+79878	Дуглас	US	Douglas	Аризона
+778251	Дзержонюв	PL	Dzierżoniów
+1020939	Дигос	PH	Digos
+8254	Дхаран	NP	Dharan
+50382	Тондэмунгу	KR	Dongdaemun District
+1007680	Дадаэб	KE	Dadaab
+481528	Дубница-над-Вагом	SK	Dubnica nad Váhom
+1249888	Дера-Исмаил-Хан	PK	Dera Ismail Khan
+498534	Дипхольц	DE	Diepholz
+42089	Танджин	KR	Dangjin
+651108	Дефайанс	US	Defiance
+743587	Дивриги	TR	Divriği
+24462	Дехивала-Маунт-Лавиния	LK	Dehiwala-Mount Lavinia
+16146	Дельбрюк	DE	Delbrück
+135275	Дигора	RU	Digora
+970904	Дапаон	TG	Durum Town
+3041247	Дункан	US	Duncan
+141940	Драммондвилл	CA	Drummondville
+1007011	Даунерс-Гров	US	Downers Grove
+858423	Дате	JP	Date	Фукусима
+1120810	Дуран	EC	Durán
+1262380	Даход	IN	Dahod
+981394	Данкавилл	US	Duncanville
+981771	Де-Сото	US	DeSoto	Техас
+986906	Dinuba	US
+2415973	Доброполье		Dobropillia
+627230	Deir al-Ghusun
+42093	Тонхэ	KR	Donghae City
+264395	Дорфен	DE	Dorfen
+743236	Дист	BE	Diest
+755197	Дерби	US	Derby	Коннектикут
+630985	Даллас	US	Dallas	Орегон
+135406	Долинск	RU	Dolinsk
+6462	Диппольдисвальде	DE	Dippoldiswalde
+573106	Дойчландсберг	AT	Deutschlandsberg
+1159273	Данао	PH	Danao	Центральные Висайи
+1758615	Дедем	US	Dedham
+688654	Дубоссары	MD	Dubăsari
+1530295	Диво	CI	Divo
+1055850	Дерри	US	Derry
+705705	Девонпорт	AU	Devonport
+997821	Дельмас	HT	Delmas
+745989	Дун-Лэаре	IE	Dún Laoghaire
+689820	Дебар	MK	Debar
+1066487	Данверс	US	Danvers
+934436	Дедугу	BF	Dédougou
+134776	Данков	RU	Dankov
+822808	Даланзадгад	MN	Dalanzadgad
+986191	Dania Beach	US
+990918	Данидин	US	Dunedin
+188950	Демре	TR	Demre
+547479	Дунакеси	HU	Dunakeszi
+974953	Дьюрант	US	Durant
+165613	Дариен	US	Darien	Коннектикут
+986068	Домажлице	CZ	Domažlice
+331048	Димитровград	BG	Dimitrovgrad
+158408	Диллинген	DE	Dillingen
+851838	Делта	CA	Delta
+651793	Делта	US	Delta
+988813	Деминг	US	Deming
+80874	Донцдорф	DE	Donzdorf
+497697	Дюрбюи	BE	Durbuy
+986903	Диксон	US	Dixon	Калифорния
+2671021	Даблин	US	Dublin	Джорджия
+649955	Дум-Дум	IN	Dum Dum
+504031	Диц	DE	Diez
+219767	Дунаевцы	UA	Dunaivtsi
+137775	Дерби	US	Derby	Канзас
+497138	Дарлово	PL	Darłowo
+1023685	Деория	IN	Deoria, Uttar Pradesh
+135370	Дно	RU	Dno
+768439	Дервента	BA	Derventa
+983720	Дзялдово	PL	Działdowo
+1075299	Дагенем	GB	Dagenham
+693178	Дате	JP	Date	Хоккайдо
+988923	Данвилл	US	Danville	Кентукки
+163325	Де-Мойн	US	Des Moines	штат Вашингтон
+135456	Дрезна	RU	Drezna
+910973	Диурбель	SN	Diourbel
+2156427	Дестин	US	Destin
+2713	Дренштайнфурт	DE	Drensteinfurt
+719977	Дараб	IR	Darab
+206649	Дитенхайм	DE	Dietenheim
+985620	Досо	NE	Dosso
+2888698	Дел-Сити	US	Del City
+12212354	Deir Dibwan
+591822	Долинская	UA	Dolynska
+323408	Дамме	BE	Damme
+4161769	Динаджпур	BD	Dinajpur
+919778	Данстейбл	GB	Dunstable
+969319	Deer Park	US		Техас
+1811258	Дартмут	US	Dartmouth
+105425	Дегтярск	RU	Degtyarsk
+135446	Дорогобуж	RU	Dorogobuzh
+1781710	Декора	US	Decorah
+267360	Дёблинг	AT	Döbling
+5221933	Dar Salah
+1014775	Дапитан	PH	Dapitan
+1003667	Даллас	US	Dallas	Джорджия
+982372	Далхарт	US	Dalhart
+578758	Дариен	US	Darien	Иллинойс
+932913	Диядин	TR	Diyadin
+1088760	Довер	US	Dover	Нью-Джерси
+134752	Далматово	RU	Dalmatovo
+951804	Дейрут	EG	Dairut
+674954	Де-Панне	BE	De Panne
+1022305	Данапур	IN	Danapur
+990927	Довер	US	Dover	Огайо
+669566	Доулю	TW	Douliou City
+523394	Дамме	DE	Damme
+486556	Дассель	DE	Dassel
+356655	Даэт	PH	Daet
+215244	Диксмёйде	BE	Diksmuide
+2416554	Докучаевск	UA	Dokuchaievsk
+6474	Дона	DE	Dohna
+986171	Денисон	US	Denison	Айова
+1898538	Детройт-Лейкс	US	Detroit Lakes
+509696	Динклаге	DE	Dinklage
+1189758	Денау	UZ	Denov
+82299	Дорнштеттен	DE	Dornstetten
+261243	Дманиси	GE	Dmanisi
+2425651	Дундо	AO	Dundo
+1962715	Делисьяс	MX	Delicias
+745065	Деринкую	TR	Derinkuyu
+674049	Декейтер	US	Decatur	Техас
+983732	Демблин	PL	Dęblin
+674469	Дель-Мар	US	Del Mar
+54457	Dinalupihan	PH
+41976	Доккюм	NL	Dokkum
+1182147	Дедедо	US	Dededo
+370495	Дахаб	EG	Dahab
+134790	Демидов	RU	Demidov
+10890	Дрольсхаген	DE	Drolshagen
+135358	Дмитровск	RU	Dmitrovsk
+79391	Демополис	US	Demopolis
+1004791	Дуглас	US	Douglas	Джорджия
+493008	Daraga	PH
+1012858	Дюзичи	TR	Düziçi
+1173023	Даура	NG	Daura
+719982	Догонбедан	IR	Dogonbadan
+5252508	Deir Istiya
+5252511	Deir Ibzi
+504639	Деттельбах	DE	Dettelbach
+821321	Донгола	SD	Dongola
+1569619	De Pere	US
+620625	Дикиль	DJ	Dikhil
+975572	Dickinson	US		Техас
+504648	Дитфурт-ан-дер-Альтмюль	DE	Dietfurt
+2374990	Даска	PK	Daska
+1081635	Даду	PK	Dadu
+1003662	Далонега	US	Dahlonega
+1106109	Дергачи	UA	Derhachi
+983438	Дуглас	US	Douglas	Вайоминг
+1267640	Дусит	TH	Dusit
+525508	Дьюсбери	GB	Dewsbury
+530075	Дингельштедт	DE	Dingelstädt
+976180	Dale City	US
+72360	Дмитриев	RU	Dmitriyev
+324971	Домброва-Тарновска	PL	Dąbrowa Tarnowska
+2153615	DeBary	US
+1268139	Дуэкуэ	CI	Duékoué
+2915531	Дабурия		Daburiyya
+754390	Дандолк	US	Dundalk
+200891	Дзержинск	BY	Dzyarzhynsk
+143664	Двур-Кралове-над-Лабем	CZ	Dvůr Králové nad Labem
+760599	Днепрорудное	UA	Dniprorudne
+979265	D'Iberville	US
+135473	Дубовка	RU	Dubovka	Волгоградская область
+506614	Дидорф	DE	Diedorf
+1009209	Деннис	US	Dennis
+1014380	Джанет	DZ	Djanet
+2890625	Долев		Dolev
+161825	Даун	DE	Daun
+1948238	Дхармаварам	IN	Dharmavaram
+1446993	Дхангадхи	NP	Dhangadhi
+378559	Доншри	FR	Donchery
+83304	Дорнхан	DE	Dornhan
+176086	Дерик	TR	Derik district
+399430	Дарувар	HR	Daruvar
+275630	Даниловград	ME	Danilovgrad	Даниловград
+1588249	Дабу	CI	Dabou
+1033066	Дарайя	SY	Darayya
+678980	Димбокро	CI	Dimbokro
+11857	Детва	SK	Detva
+157738	Делчево	MK	Delčevo
+372324	Доусон	CA	Dawson City
+371098	Доберлуг-Кирххайн	DE	Doberlug-Kirchhain
+992364	Дикили	TR	Dikili
+252951	Даань	TW	Da'an District
+1012921	Девели	TR	Develi
+165501	Диссен-ам-Аммерзе	DE	Dießen am Ammersee
+5252515	Deir Jarir
+4122002	Dinajpur Sadar Upazila	BD
+660921	Дойч-Ваграм	AT	Deutsch-Wagram
+633789	Домбовар	HU	Dombóvár
+79410	Де-Куин	US	De Queen
+729447	Добеле	LV	Dobele
+2348734	Декейтер	US	Decatur	Индиана
+1268670	Дайерсберг	US	Dyersburg
+53252	Диньяно	IT	Dignano
+678299	Диксон	RU	Dikson
+2003309	Дарем	US	Durham	Нью-Гэмпшир
+1236465	Dolton	US
+503971	Динкельшербен	DE	Dinkelscherben
+2111734	Doraville	US
+676305	Дель	FR	Delle
+9894	Дхармапури	IN	Dharmapuri
+135543	Духовщина	RU	Dukhovshchina
+545232	Дафна		Dafna
+1009242	Дидкот	GB	Didcot
+287895	Дирфилд	US	Deerfield	Иллинойс
+2429627	Даксбери	US	Duxbury
+2354539	Dickson	US
+512225	Дрансфельд	DE	Dransfeld
+986543	Де-Фьюниак-Спрингс	US	DeFuniak Springs
+748797	Дорог	HU	Dorog
+79413	Daleville	US
+212366	Datu Blah T. Sinsuat	PH
+2006112	Дрокия	MD	Drochia
+933815	Динар	TR	Dinar
+1002133	Данбар	GB	Dunbar
+316001	Dalaguete	PH
+522086	Диссен-ам-Тойтобургер-Вальд	DE	Dissen am Teutoburger Wald
+1134034	DuBois	US
+955026	Диллон	US	Dillon	Монтана
+572518	Дребкау	DE	Drebkau
+976983	Донна	US	Donna
+1969407	Дахабон	DO	Dajabón
+3380916	Deir Abu Da'if
+1772496	Девилс-Лейк	US	Devils Lake
+1749875	Дон-Педриту	BR	Dom Pedrito
+768210	Делфос	US	Delphos
+5252501	Deir 'Ammar
+972748	Де-Риддер	US	DeRidder
+1020730	Дейтон	US	Dayton	Теннесси
+262483	Дедвуд	US	Deadwood
+141998	Доллар-де-Ормо	CA	Dollard-des-Ormeaux
+2609335	Даса-Зуме	BJ	Dassa-Zoumé
+315981	Daanbantayan	PH
+986878	Dos Palos	US
+1263751	Дода	IN	Doda
+372872	Дельвина	AL	Delvinë
+1207056	Devrek	TR
+205765	Дубровица	UA	Dubrovytsia
+2473572	Дриджат		Drijat
+982086	Дейнджерфилд	US	Daingerfield
+2355094	Доналдсонвилл	US	Donaldsonville
+854940	Дабаш	HU	Dabas
+911609	Данкерк	US	Dunkirk
+400041	Дуго-Село	HR	Dugo Selo
+990866	DeWitt	US		Айова
+27225	Дуба	SA	Duba
+581246	Dilsen-Stokkem	BE
+1239362	Don Mueang	TH
+404908	Dauis	PH
+1258838	Drexel Heights	US
+158584	Духцов	CZ	Duchcov
+2156477	Дейд-Сити	US	Dade City
+271564	Душети	GE	Dusheti
+2918650	Дайер	US	Dyer
+528419	Дитмансрид	DE	Dietmannsried Municipality
+910985	Дынув	PL	Dynów
+219775	Деражня	UA	Derazhnia
+3345802	Дхунат	BD	Dhunat Upazila
+1266413	Девас	IN	Dewas
+745055	Демавенд	IR	Damavand
+271060	Датун	TW	Datong District	Тайбэй
+3348993	Daulatpur Upazila	BD
+1003964	Даренде	TR	Darende district
+79316	Дюма	US	Dumas
+1889181	Davenport	US
+1926976	Делано	US	Delano	Миннесота
+999493	Дори	BF	Dori
+1004642	Доганшехир	TR	Doğanşehir
+1004402	Deer Park	US		Огайо
+641756	Девентри	GB	Daventry
+74758	Dumangas	PH
+854933	Дунахарасти	HU	Dunaharaszti
+1458001	Дамак	NP	Damak
+782882	Дрейкат	US	Dracut
+1010979	Дедоплисцкаро	GE	Dedoplistsqaro
+2566827	Догбо-Тота	BJ	Dogbo-Tota
+128112	DuPont	US
+537915	Дирдорф	DE	Dierdorf
+1931777	Дейтон	US	Dayton	Миннесота
+58557	Деллигзен	DE	Delligsen
+174192	Donsol	PH
+995477	Дрёбак	NO	Drøbak
+278169	Донауштауф	DE	Donaustauf
+836961	Дрезденко	PL	Drezdenko
+947051	Датча	TR	Datça
+15867	Дравоград	SI	Dravograd
+79248	Дейдвилл	US	Dadeville
+665981	Донгсоай	VN	Đồng Xoài
+575420	Ду-Койн	US	Du Quoin
+53071	Diffun	PH
+778265	Диммитт	US	Dimmitt
+622572	Даме	DE	Dahme/Mark
+540333	Доркинг	GB	Dorking
+503279	Дитенхофен	DE	Dietenhofen
+963451	Dexter	US
+2473716	Диловасы	TR	Dilovası district
+5227878	Daudkandi Upazila	BD
+955474	Добруш	BY	Dobrush
+1011096	Дил	GB	Deal
+1004605	Даргечит	TR	Dargeçit
+956471	Дрогичин	BY	Drahichyn
+497373	Дартмут	CA	Dartmouth
+762884	Дрвар	BA	Drvar
+981810	Dayton	US		Техас
+889008	Деголан	IR	Dehgolan
+79526	Дарданелл	US	Dardanelle
+342186	Джюрджевац	HR	Đurđevac
+357053	Don Carlos	PH
+4171478	Дхамойрхат	BD	Dhamoirhat Upazila
+5277706	Dimla Upazila	BD
+1019682	Данн	US	Dunn
+316019	Dumanjug	PH
+1010232	Дойлстаун	US	Doylestown
+326123	Дравско-Поморске	PL	Drawsko Pomorskie
+22951	Дайдесхайм	DE	Deidesheim
+727520	Далкит	GB	Dalkeith
+15212705	Данане	CI	Danané
+1931717	Дхенканал	IN	Dhenkanal
+268656	Добромиль	UA	Dobromyl
+960518	Дир-Лодж	US	Deer Lodge
+3181125	Dayton	US		Кентукки
+569553	Дали	TW	Dali District
+932648	Дидимотихон	GR	Didymoteicho
+1020984	Дейтон	US	Dayton	Невада
+960849	Des Peres	US
+965184	Dardenne Prairie	US
+113560	Din Daeng	TH
+5248092	Debidwar Upazila	BD
+5289921	Domar Upazila	BD
+536781	Дёмиц	DE	Dömitz
+2152170	Dacono	US
+398131	Дрниш	HR	Drniš
+4170999	Дургапур	BD	Durgapur Upazila	Раджшахи
+396482	Дуга-Реса	HR	Duga Resa
+1026699	Дивайзес	GB	Devizes
+899467	Дарабани	RO	Darabani
+1615161	Дорн	NL	Doorn
+3345368	Дупчанчия	BD	Dupchanchia Upazila
+428231	Дарлингтон	US	Darlington
+558638	Димельштадт	DE	Diemelstadt
+3347539	Damurhuda Upazila	BD
+1178896	Досонвилл	US	Dawsonville
+3347654	Debiganj Upazila	BD
+356053	Dumarao	PH
+279005	Добшина	SK	Dobšiná
+888300	Дангрига	BZ	Dangriga
+1027545	Дигор	TR	Digor
+12045	Доммич	DE	Dommitzsch
+1014114	Дурсунбей	TR	Dursunbey district
+544801	Дёберн	DE	Döbern
+305182	Дэрмэнешти	RO	Dărmănești
+2053386	Discovery Bay	US
+3476539	Дамаскус	US	Damascus
+17487868	Долорес-Идальго	MX	Dolores Hidalgo
+2777726	Денхам-Спрингс	US	Denham Springs
+3346736	Dumuria Upazila	BD
+1007083	Дартмут	GB	Dartmouth
+925426	Дейтон	US	Dayton	штат Вашингтон
+3345663	Девангандж	BD	Dewanganj Upazila
+5261293	Derai Upazila	BD
+289267	Джанг	CM	Dschang
+3179793	Douglass Hills	US
+123345196	Deir Ghassaneh
+1025883	Дятлово	BY	Dzyatlava
+274780	Dingle	PH
+1011482	Dvir
+862457	Дехлоран	IR	Dehloran
+314796	Don Marcelino	PH
+313939	Dolores	PH		Восточные Висайи
+1516586	Дригс	US	Driggs
+521108	Думбрэвени	RO	Dumbrăveni
+212432	Datu Odin Sinsuat	PH
+2232393	Де-Сото	US	De Soto	Канзас
+1025602	Данганнон	GB	Dungannon
+79383	Диллингхем	US	Dillingham
+1014430	Daule	EC
+4171485	Дхармапаша	BD	Dharamapasha Upazila
+212988	Dulag	PH
+194940	Dauin	PH
+905423	Дилла	ET	Dila
+2380846	Дакьюла	US	Dacula
+2468977	Diamondhead	US
+967338	Дейвид-Сити	US	David City
+888365	Дехдешт	IR	Dehdasht
+3696182	Дибба Эль-Фуджайра	AE	Dibba Al-Fujairah
+503001	Дюрванген	DE	Dürrwangen
+888740	Делиджан	IR	Delijan
+2026925	Дейвидсон	US	Davidson
+1757773	Дионизиу-Серкейра	BR	Dionísio Cerqueira
+5210209	Dalang Town	CN		Гуандун
+1117081	Deûlémont	FR
+521067	Дольнштайн	DE	Dollnstein
+2332472	Дашкесан	AZ	Dashkasan
+952961	Де-Сото	US	De Soto	Миссури
+1022769	Данвилл	US	Danville	Индиана
+754122	Damascus	US
+2367500	Дмитровский район	RU	Dmitrovsky District
+2276236	Диллон	US	Dillon	Южная Каролина
+141963	Дорваль	CA	Dorval
+1012625	Досон-Крик	CA	Dawson Creek
+1003877	Диджле	TR	Dicle
+502829	Дентлайн-ам-Форст	DE	Dentlein am Forst
+1965179	Денди	US	Dundee
+1017938	Доньи-Вакуф	BA	Donji Vakuf
+5302652	Dowarabazar Upazila	BD
+1260116	Дройтуич	GB	Droitwich Spa
+755936	Делавэр-Сити	US	Delaware City
+1642645	Догана	SM	Dogana
+130090	Душейн	US	Duchesne
+12212638	Dhinnaba
+212411	Datu Montawal	PH
+816142	Daram	PH
+54566	Doña Remedios Trinidad	PH
+1362720	Duvall	US
+399261	Дони-Михоляц	HR	Donji Miholjac
+274795	Dueñas	PH
+2298596	Доводжак	US	Dowagiac
+132126	Dumingag	PH
+1011968	Demirci	TR
+1945622	Дивьяка	AL	Divjakë
+2606634	Дохар	BD	Dohar Upazila
+53087	Dingalan	PH
+39429	Dingras	PH
+1189964	Дапориджо	IN	Daporijo
+5313235	Dukku	NG
+889022	Дивандере	IR	Divandarreh
+503016	Домбюль	DE	Dombühl
+2580077	Дера-Мурад-Джамали	PK	Dera Murad Jamali
+2205368	Delhi	US
+3345764	Дургапур	BD	Durgapur	Маймансингх
+53089	Dipaculao	PH
+212519	Datu Saudi Ampatuan	PH
+1166842	Даруэн	GB	Darwen
+356997	Damulog	PH
+2546580	Del Aire	US
+103879	Dolores	PH
+212463	Datu Paglas	PH
+3348543	Daulatkhan Upazila	BD
+2426959	Dudley	US
+79234	Dora	US
+1054346	Dali Town	CN		Гуандун
+41917	Dasol	PH
+261285	Daytona Beach Shores	US
+302893	Дерхэм	GB	Dereham
+155763	Dapa	PH
+397508	Делнице	HR	Delnice
+917827	Дирксланд	NL	Dirksland
+79916	Де-Арк	US	Des Arc
+212981	Dagami	PH
+212488	Datu Piang	PH
+1901003	Дондюшаны	MD	Dondușeni
+1024917	Даунпатрик	GB	Downpatrick
+508057	Дрэгэнешти-Олт	RO	Drăgănești-Olt
+1505099	Добре-Място	PL	Dobre Miasto
+18379786	Dakshin Surma Upazila	BD
+862604	Даррешехр	IR	Darreh Shahr
+4157040	Делдуар	BD	Delduar Upazila
+4171493	Дхобаура	BD	Dhobaura Upazila
+51483	Dupax del Norte	PH
+212310	Datu Abdullah Sangki	PH
+212336	Datu Anggal Midtimbang	PH
+706455	Даци	TW	Daxi District
+5668715	Dar El Salam	EG
+355986	Dao	PH
+932623	Дофин-Айленд	US	Dauphin Island
+1182481	Deer Park	US		Нью-Йорк
+1011416	Дингуолл	GB	Dingwall
+79420	Данвилл	US	Danville	Арканзас
+3346050	Dashmina Upazila	BD
+2421878	Доктор-Филлипс	US	Doctor Phillips
+1515095	Давенпорт	US	Davenport	штат Вашингтон
+276135	Дэбулени	RO	Dăbuleni
+5208457	Daganbhuiyan Upazila	BD
+2719371	Думат-эд-Джандай	SA	Dumat Al-Jandal
+2985681	Дипалпур	PK	Dipalpur
+97290974	Эд-Давадими	SA	Dawadmi
+1570241	Делаван	US	Delavan
+126670	Диошд	HU	Diósd
+1570178	Delafield	US
+531445	Дудинце	SK	Dudince
+719986	Деррегез	IR	Dargaz
+5211016	Dalingshan Town	CN
+356019	Думалаг	PH	Dumalag
+3459205	Дикс-Хиллз	US	Dix Hills
+3346279	Dacope Upazila	BD
+208765	Del Gallego	PH
+204373	Довер	US	Dover	Массачусетс
+2257197	Diamond Springs	US
+892472	Дрю	US	Drew
+335446	Дембно	PL	Dębno
+601254	Дуби	CZ	Dubí
+141943	Дё-Монтань	CA	Deux-Montagnes
+132077	Dinas	PH
+617987	Дхар	IN	Dhar
+505756	Даксбах	DE	Dachsbach
+276117	Долхаска	RO	Dolhasca
+5251767	Degema	NG
+1020477	Дэкэмхаре	ER	Dekemhare
+499375	Дару	PG	Daru
+956621	Давид-Городок	BY	Davyd-Haradok
+2358875	Дорогомилово	RU	Dorogomilovo District
+132104	Dumalinao	PH
+2721251	Domoni	KM
+718384	Даюань	TW	Dayuan District
+1850407	Дел-Норт	US	Del Norte
+132057	Dimataling	PH
+16515	Добржиш	CZ	Dobříš
+111468	Dumaran	PH
+611982	Дансмьюр	US	Dunsmuir
+1263568	Дхолка	IN	Dholka
+131816	Diplahan	PH
+3347814	Даулатпур	BD	Daulatpur Upazila	Маникгандж
+3346124	Dighalia Upazila	BD
+357021	Dangcagan	PH
+273828	Ditsaan-Ramain	PH
+657290	Догондучи	NE	Dogondoutchi
+1013843	Дачице	CZ	Dačice
+753859	Дарем	US	Durham	Коннектикут
+755193	District Heights	US
+49365	Delfin Albano	PH
+13035	Доньиуэ	CL	Doñihue
+954505	Дубровно	BY	Dubroŭna
+713385	Даляо	TW	Daliao District
+911301	Дунафёльдвар	HU	Dunaföldvár
+747470	Димитровград		Dimitrovgrad
+1204975	Дайсен	JP	Daisen	Тоттори
+270640	Димаро	IT	Dimaro
+191496	Dimasalang	PH
+47124	Дреццо	IT	Drezzo
+1248368	Доулиш	GB	Dawlish
+851007	Дета	RO	Deta
+1132763	Дрексел-Хилл	US	Drexel Hill
+28735	Del Carmen	PH
+1268711	Диканька	UA	Dykanka
+1165884	Дариен	US	Darien	Джорджия
+583620	Деваванья	HU	Dévaványa
+2164294	Данбар	US	Dunbar
+2318577	Dalton	US
+2317957	Dunlap	US		Теннесси
+3428848	Девдаха	NP	Devadaha
+2338667	Дафни	GR	Dafni
+404951	Duero	PH
+2580112	Дера-Аллах-Яр	PK	Dera Allah Yar
+1530717	Дханкута	NP	Dhankuta
+2023476	Дентон	GB	Denton
+2474310	Душетский муниципалитет	GE	Dusheti Municipality
+1823813	Давташен	AM	Davtashen District
+2028099	Дестрехан	US	Destrehan
+3346770	Debhata Upazila	BD
+985618	Доба	TD	Doba
+3741507	Даниловград	ME	Danilovgrad Municipality
+569657	Дая	TW	Daya District
+1346817	Дайго	JP	Daigo
+614314	Данблейн	GB	Dunblane
+1254798	Девараконда	IN	Devarakonda
+2616779	Доулетабад	IR	Dowlatabad
+2563156	Дэмбидоло	ET	Dembi Dollo
+542826	Drarga	MA
+404930	Dimiao	PH
+53084	Диласаг	PH	Dilasag
+738159	Дунаваршань	HU	Dunavarsány
+406050	Дряново	BG	Dryanovo
+405640	Девня	BG	Devnya
+1015152	Дзялошин	PL	Działoszyn
+1963381	Даниловский район	RU	Danilovsky District
+4154449	Дамудья	BD	Damudya Upazila
+2090601	Dent	US
+1193197	Деогарх	IN	Debagarh	Одиша
+404854	Dagohoy	PH
+5299033	Doru Shahabad	IN
+745088	Доня-Стубица	HR	Donja Stubica
+986406	Домброва-Белостоцкая	PL	Dąbrowa Białostocka
+1130401	Duquesne	US
+3015844	Даукро	CI	Daoukro
+1100543	Дабола	GN	Dabola
+13033	Диего-де-Альмагро	CL	Diego de Almagro
+739353	Дорестад	NL	Dorestad
+2644347	Davison	US
+1184359	Делятин	UA	Deliatyn
+1021090	Докси	CZ	Doksy
+51484	Dupax del Sur	PH
+375905	Дирфилд	US	Deerfield	Массачусетс
+2708692	Дурлешты	MD	Durlești
+781435	Derecske	HU
+16836177	Dulkadiroğlu	TR
+3349662	Dighinala Upazila	BD
+1233173	Доббс-Ферри	US	Dobbs Ferry
+2668503	Dock Junction	US
+1086423	Dayton	US		Нью-Джерси
+599922	Durham	US
+2418377	Дайтон	US	Dighton
+68173	Дабл-Спрингс	US	Double Springs
+1192238	Датия	IN	Datia
+1266198	Dunn Loring	US
+2939694	Druid Hills	US
+581790	Дангарван	IE	Dungarvan
+2499345	Дронфилд	GB	Dronfield
+1976179	Дакинвилд	GB	Dukinfield
+3452462	Depew	US
+1026328	Даиль	SY	Da'el
+51481	Diadi	PH
+2625666	Де-Смет	US	De Smet
+404882	Данао	PH	Danao	провинция Бохоль
+212537	Datu Unsay	PH
+1241602	Долний Град	HR	Donji grad
+1320364	Dĩ An	VN
+706284	Дуншань	TW	Dongshan Township	уезд Илань
+569611	Дацзя	TW	Dajia District
+681371	Дманисский муниципалитет	GE	Dmanisi Municipality
+28096	Dolores	PH		Абра
+405341	Девин	BG	Devin
+1193793	Dalkhola	IN
+1173008	Дофин	CA	Dauphin
+2614242	Дорче-Пиаз	IR	Dorcheh Piaz
+2569014	Док-Суд	AR	Dock Sud
+4710790	Dhanbari Upazila	BD
+1019101	Дегерфорс	SE	Degerfors
+4169280	Dublin City	IE
+546964	Долорес	UY	Dolores
+5288762	Doko	GN
+3708536	DeWitt	US		Нью-Йорк
+2050249	Даллас	US	Dallas	Северная Каролина
+1008132	Доброта	ME	Dobrota
+5243296	Дейр-Хафир	SY	Dayr Hafir
+1264412	Дхолпур	IN	Dholpur
+1389472	Думка	IN	Dumka
+3815320	Дангара	TJ	Danghara
+16834782	Defne	TR
+5303128	Downers Grove Township	US
+954618	Докшицы	BY	Dokshytsy
+1228928	Добрушка	CZ	Dobruška
+53086	Dinalungan	PH
+2427326	Douglas	US
+59213804	Deo Town	IN
+2670799	Dereli	TR
+970325	Девинска-Нова-Вес	SK	Devínska Nová Ves
+219547	Днестровск	MD	Dnestrovsc
+2886501	Dentsville	US
+1027553	Дёшемеалты	TR	Döşemealtı
+212389	Datu Hoffer Ampatuan	PH
+2216653	Донской район	RU	Donskoy District
+579957	Dubňany	CZ
+5207471	Dabgram	IN
+582052	Dumbarton	US
+1210672	Дидсбери	GB	Didsbury
+13031	Далькауэ	CL	Dalcahue
+141393	Дольбо-Мистассини	CA	Dolbeau-Mistassini
+372935	Демянск	RU	Demyansk
+16967435	Dumki Upazila	BD
+5269732	Дхоне	IN	Dhone
+611046	Дриффилд	GB	Driffield
+1025410	Damal	TR
+753634	Дарнстаун	US	Darnestown
+1012991	Драмхеллер	CA	Drumheller
+1375743	Дамфрис	US	Dumfries
+5299850	Double Mooring Thana	BD
+6571316	Дабакала	CI	Dabakala
+314336	Dinagat	PH
+2706330	Драпецона	GR	Drapetsona
+5210044	Dakota Ridge	US
+1019360	Добржани	CZ	Dobřany
+24906768	Dakshinkhan Thana	BD
+4160819	Дзержинский район	RU	Dzerzhinsky City District	Пермский край
+1186888	Денби	GB	Denbigh
+888633	Дергехан	IR	Dargahan
+2670825	Düzköy district	TR
+5295878	Dongfeng Town	CN
+2407798	Даран	IR	Daran
+5256412	Demra Thana	BD
+2670763	Durağan	TR
+819181	Дорнбург-Камбург	DE	Dornburg-Camburg
+908208	Дубовое	UA	Dubove
+2535145	Derby	US
+551422	Дзежгонь	PL	Dzierzgoń
+1490703	Дедоплисцкаройский муниципалитет	GE	Dedoplistsqaro Municipality
+5295954	Dongkeng Town	CN
+534638	Devrekani	TR
+1253266	Даунхэм-Маркет	GB	Downham Market
+5219966	Dankuni	IN
+741991	Дунгарпур	IN	Dungarpur
+2672686	Dazkırı	TR
+212503	Datu Salibo	PH
+3345155	Дхамрай	BD	Dhamrai Upazila	Дакка
+2630618	Дехакан	IR	Dehaqan
+1236987	Доме	GH	Dome
+407319	Дулово	BG	Dulovo
+569652	Даду	TW	Dadu District
+4160814	Дзержинский район	RU	Dzerzhinsky City District	Новосибирская область
+707728	Дунган	TW	Donggang Township
+681043	Дурсли	GB	Dursley
+3405926	Deeside	GB
+1003279	Добчице	PL	Dobczyce
+196145	Don Victoriano	PH
+1387455	Dowleswaram	IN
+1210428	Дидам	NL	Didam
+1229288	Дисс	GB	Diss
+918477	Динская	RU	Dinskaya
+4160812	Дзержинский район	RU	Dzerzhinskiy District	Волгоградская область
+1193652	Dasnapur	IN
+5221523	Daojiao Town	CN
+990837	Дебжно	PL	Debrzno
+2024388	Долорес	AR	Dolores
+1159408	Dandenong	AU
+1182807	Дэгэх-Бур	ET	Degehabur
+3411696	Dullu	NP
+860365	Глоговац		Drenas Municipality
+3652748	Дейр-Мавас	EG	Deir Mawas
+2613871	Дестгерд	IR	Dastgerd
+2335698	DeForest	US
+138820	Дунши	TW	Dongshi District	Тайчжун
+2521535	Dunlap	US		Индиана
+710264	Дацунь	TW	Dacun Township
+3016777	Денвилл	US	Denville
+3492826	Эд-Дайд	AE	Dhaid
+305076	Дройлсден	GB	Droylsden
+576437	Dhulikhel	NP
+3316469	Dundee	US
+3040214	Драйден	CA	Dryden
+142180	Делсон	CA	Delson
+2043237	Dongsheng	CN		Гуандун
+2143455	Dörtdivan	TR
+709980	Доунань	TW	Dounan Township
+677375	Domjur	IN
+2761728	Дхарвад	IN	Dharwad
+2571235	Darlaston	GB
+525817	Деан-Фунес	AR	Deán Funes
+60771890	Darus Salam Thana	BD
+990176	Дагомыс	RU	Dagomys
+3026080	Diamniadio	SN
+982146	Doffing	US
+1001056	Долби	AU	Dalby
+2670488	Дымер	UA	Dymer
+706696	Дашу	TW	Dashu District
+1023149	Демиркёй	TR	Demirköy district
+2220438	Deschutes River Woods	US
+1237800	Dania	CI
+2387773	Dry Run	US
+862095	Далеки	IR	Dalaki
+587522	Десна	UA	Desna
+6000830	Дарау	EG	Daraw
+9038446	Du Page Township	US
+2580968	Дейвице	CZ	Dejvice
+3017751	Deptford Township	US
+1226753	Dinxperlo	NL
+1838917	Десборо	GB	Desborough
+407302	Долни-Чифлик	BG	Dolni chiflik
+5207602	Dachong Town	CN
+2617093	Добиран	IR	Dowbaran
+81029	Дизиче	IR	Dizicheh
+5276491	Dijkot	PK
+49368	Divilacan	PH
+2733355	Duttapukur	IN
+2873137	Дрюнен	NL	Drunen
+264075	Дьеп	CA	Dieppe
+2670684	Derepazarı	TR
+2007981	Deusto	ES
+2671001	Domaniç	TR
+3016798	Дерлан	US	Delran Township
+7218051	Diancheng Town	CN
+141639	Donnacona	CA
+2671048	Derebucak district	TR
+5228019	Daulatpur Thana	BD
+860148	Дечани		Deçan Municipality
+9038296	Des Moines Township	US
+5249966	Ди Уай	AU	Dee Why
+2429438	Дире	ML	Diré
+1185714	Demirözü	TR
+3347571	Dhanmondi Thana	BD
+4160813	Дзержинский район	RU	Dzerzhinsky District	Оренбургская область
+5309657	Драйден	US	Dryden
+3038284	Dover	US
+2532526	Джубга	RU	Dzhubga
+116756	Дундональд	GB	Dundonald
+2084065	Магарамкент	RU	DAÚD
+703924	Дуншань	TW	Dongshan District	Тайнань
+241396	Dömsöd	HU
+4120566	Дурейкиш	SY	Duraykish
+10877363	Danzao Town	CN
+2428588	Данесфехан	IR	Danesfahan
+718381	Далинь	TW	Dalin Township
+61361667	Dinajpur Municipality	BD
+1190642	Dalurband	IN
+1895933	Deerfield Township	US		Огайо
+376767	Dhuilya	IN
+3033076	Djouroutou	CI
+708219	Дашэ	TW	Dashe District
+3415703	Дакшинкали	NP	Dakshinkali
+5314839	Dundee Township	US		Иллинойс
+5295843	Dongchong Town	CN
+4160815	Дзержинский район	RU	Dzerzhinsky District	Ярославская область
+1157646	Дейр-эль-Берша	EG	Deir el-Bersha
+892038	Дустлик	UZ	Dustlik
+16629473	Джибо	BF	Djibo
+5212077	Dambai	GH
+590852	Dranesville	US
+4172617	Дёмский район	RU	Dyomsky District
+1253665	Доганхисар	TR	Doğanhisar
+1275237	Нижняя Дубрава	HR	Donja Dubrava
+634063	Дусамареб	SO	Dusmareb
+1012505	Данбойн	IE	Dunboyne
+3621	Дойц	DE	Deutz
+5263992	Desert Palms	US
+3033263	Doba	CI
+1965217	Дубровка	RU	Dubrovka
+1067464	Дебарк	ET	Debarq
+3191420	Драгаш	XK	Dragash Municipality
+5254590	Delta Charter Township	US
+1227096	Dioundiou	NE
+1234499	Dodurga	TR
+3032696	Дьегонефла	CI	Diégonéfla
+3041953	Дылым	RU	Dylym
+10755817	Дионисос	GR	Dionysos
+3026296	Dianra	CI
+3026444	Diawala	CI
+986788	Délegyháza	HU
+2613443	Даррингтон	GB	Durrington
+4167209	Доссор	KZ	Dossor
+285778	Датчет	GB	Datchet
+1263972	Dignala	IN
+988761	Денхэм	GB	Denham
+5243954	DeKalb Township	US
+989537	Дедовичи	RU	Dedovichi
+2913559	Дьюансберг	US	Duanesburg
+3015955	Dar Oulad Zidouh	MA
+429307	Doncaster	AU
+2474873	Добротвор	UA	Dobrotvir
+1158089	Долтон-ин-Фернесс	GB	Dalton-in-Furness
+10936054	Dahuaishu Town	CN
+1264673	Dhusaripara	IN
+5248810	Decatur Township	US		Иллинойс
+2296611	Динингтон	GB	Dinnington
+3021730	Della Vittoria	IT
+3015898	Dapéoua	CI
+6131469	Дустабад	UZ	Dustobod
+1988964	Diktel	NP
+5278179	Dingcheng	CN
+11099460	Duruan Town	CN
+1022731	Драйтон-Валли	CA	Drayton Valley
+14454194	Ducheng Town	CN
+14108797	Десампарадос	CR	Desamparados
+1984807	Dalgety Bay	GB
+3012257	Dakpadou	CI
+3033674	Dodola	ET
+4166142	Дондуковская	RU	Dondukovskaya
+2614267	Дехек	IR	Dehaq
+1157822	Дальбю	SE	Dalby
+3709553	Doney Park	US
+5272123	Diatiféré	GN
+263915	Дунши	TW	Dongshi Township	уезд Тайнань
+1193506	Dafahat	IN
+1191581	Dakshin Rajyadharpur	IN
+10936844	Dali Town	CN		Юньнань
+2652181	Доброслав	UA	Dobroslav
+10928439	Didu Town	CN
+2338601	Darley Dale	GB
+5299542	Douako	GN
+854760	Долгое	UA	Dovhe
+959806	Doornspijk	NL
+921465	Данневирк	NZ	Dannevirke
+28667621	Дзержинский район	RU	Dzerzhinsky district	Свердловская область
+5261124	Der Abi Saeed	JO
+3037133	Doropo	CI
+1253669	Доганкент	TR	Doğankent
+3012343	Daleu	CI
+1020251	Данун	GB	Dunoon
+3036437	Donja Vrežina	RS
+5253830	Delhi Township	US
+569647	Da'an District	TW
+10869690	Donghua Town, Yingde	CN
+31851650	Daxin	CN
+10935141	Dagang Town	CN		Гуандун
+14091950	Dushangang Town	CN
+10934435	Daba, Puning	CN
+107652745	Dasar Upazila	BD
+3709734	Deerpark	US
+1003369	Дарлинг	ZA	Darling
+3011605	Dabouyo	CI
+3702806	Даровской	RU	Darovskoy
+1158732	Дамонго	GH	Damongo
+3467446	Далрай	GB	Dalry
+5253743	Delhi Charter Township	US
+3560309	Даштабад	UZ	Dashtobod
+3033735	Dogbo	CI
+14449015	Denggang Town	CN
+5302285	Douprou	GN
+10938349	Dage Town	CN
+426149	Dakshin Jhapardaha	IN
+3012146	Dairo-Didizo	CI
+23987284	Dos Hermanas	ES
+2569308	Доули	GB	Dawley
+1011478	Дарлингхёрст	AU	Darlinghurst
+10871099	Donglong Town	CN
+10948514	Dingxing Town	CN
+3026292	Dianra-Village	CI
+4164591	Долгодеревенское	RU	Dolgoderevenskoye
+1617106	Darton	GB
+5295870	Dongfeng, Chao'an County	CN
+2624765	Дельберан	IR	Delbaran
+1285379	Đồng Đăng	VN
+3403308	Динас-Пауис	GB	Dinas Powys
+2181584	Дейвенхэм	GB	Davenham
+2905573	Дипенвен	NL	Diepenveen
+2594212	Den Ham	NL
+712778	Дунхэ	TW	Donghe Township
+3013545	Danguira	CI
+1992773	Дайссельсдорп	ZA	Dysselsdorp
+3298990	Дарси	IN	Darsi
+2657911	Драбов	UA	Drabiv
+3034185	Dolna Banjica	MK
+787738	Дунгу	CD	Dungu
+5310412	Duanfen	CN
+2369020	Dar Bel Amri	MA
+10936257	Dahekan Town	CN
+10933578	Daxiangshan Town	CN
+3035734	Don Bosco	IT
+718365	Дачэн	TW	Dacheng Township
+3401722	Диавата	GR	Diavata
+109913992	Dutsi	NG
+2670793	Doğanyurt	TR
+1021042	Дэнбери	GB	Danbury
+5222600	Дарганата	TM	Darganata
+1165841	Даргавилл	NZ	Dargaville
+1265005	Dhatrigram	IN
+5248811	Decatur Township	US		Индиана
+3422646	Dachepalle	IN
+4169452	Дубовое	RU	Dubovoye, Belgorod Oblast	Белгородская область
+5302534	Довер	US	Dover Township	Пенсильвания
+2423440	Darjazin	IR
+3778259	Денни	GB	Denny
+3705247	Демьяново	RU	Demyanovo
+1184149	Delfshaven	NL
+10870128	Dongshan Town	CN		Юньнань
+5221909	Dar Laaslouji	MA
+1199986	Derecik	TR
+719386	Daland	IR
+3020221	Де-Мерн	NL	De Meern
+10869687	Donghua	CN
+10870129	Dongshan Town	CN		Хайнань
+2421009	Донахади	GB	Donaghadee
+3012928	Даммадж	YE	Dammaj
+4505924	Цитбальче	MX	Dzitbalché
+2421547	Дишмук	IR	Dishmok
+4155005	Дарасун	RU	Darasun
+1020100	Добровеличковка	UA	Dobrovelychkivka
+1231668	Дивное	RU	Divnoye
+2000489	Доманёвка	UA	Domanivka
+10935914	Dazhe Town	CN		Гуандун
+5295922	Donghoufang Town	CN
+18111544	Даньор	PK	Danyor
+5253384	Delaware Township	US		Индиана
+4122304	Doushan Town	CN
+369355	Doylestown Township	US
+10932594	Duoba Town	CN
+2642561	Дебёсы	RU	Debyosy
+1002118	Дениликуин	AU	Deniliquin
+3027924	Dikodougou	CI
+1021665	Дросья	GR	Drosia
+1132746	Darby Township	US
+1766104	Дон-Боско	AR	Don Bosco
+10937833	Daying Town	CN		Хэбэй
+2416622	Darb-e Behesht	IR
+1771468	Декоа	CF	Dekoa
+10877321	Danzhu Town	CN
+206337	Дромор	GB	Dromore
+10932842	Duozhu Town	CN
+3623602	Дергачи	RU	Dergachi, Saratov Oblast
+543032	Дебеляча	RS	Debeljača
+3022297	Денби-Дейл	GB	Denby Dale
+2579978	Дачное	UA	Dachne
+3040967	Duffrébo	CI
+616538	Dudu	RO
+4169243	Дубки	RU	Dubki
+3027248	Дидьеви	CI	Didiévi
+706556	Датун	TW	Datong Township	уезд Илань
+20138719	Дегольядо	MX	Degollado
+11086904	Danchang Town	CN
+10870169	Dong'an Town	CN
+5253767	Delhi Hills	US
+3711923	Дивеево	RU	Diveyevo
+12212322	Dir El Ksiba	MA
+1235259	Doké	CI
+10871021	Dongli Town	CN
+5268741	Dhaka Kotwali Thana	BD
+5287226	Docklands	AU
+737172	Diraz	BH
+5318620	Дыгулыбгей	RU	Dygulybgey
+1242136	Донское	RU	Donskoye, Stavropol Krai	Ставропольский край
+10871023	Dongli Town, Leizhou	CN
+4170592	Думиничи	RU	Duminichi (settlement), Kaluga Oblast
+11110367	Дунчуань	CN	Dongchuan Town
+2626271	Dibaj	IR
+3033097	Djébonouan	CI
+5263213	Derry Township	US		Пенсильвания
+3027254	Didoko	CI
+134892110	Динпур	PK	Dinpur
+3041503	Дурэме	ET	Durame
+10871006	Dongjiao	CN
+2563795	Deuli	IN
+2624772	Давудабад	IR	Davudabad
+507335	Деденёво	RU	Dedenevo
+10935036	Dashangtun Town	CN
+5242026	Davison Township	US
+5285423	Dkhissa	MA
+713784	Даху	TW	Dahu Township
+10869511	Дунгуань	CN	Dongguan Town, Baode	Шаньси
+10869468	Dongguang Town, Dongguang	CN
+712988	Дау	TW	Dawu Township
+5247818	Debagram	IN		Западная Бенгалия
+1263024	Дубинино	RU	Dubinino, Sharypovsky District, Krasnoyarsk Krai
+10870001	Dong'angezhuang	CN
+5221394	Danville Township	US
+2263416	Дастон	GB	Duston
+2423381	Дамара	CF	Damara
+5297649	Doreen	AU
+10871042	Dongzhen Town, Wenxi	CN
+3033334	Dobri Dol	MK
+5208787	Dahe	CN		Хэбэй
+4168396	Дрожжино	RU	Drozhzhino
+986159	Duaca	VE
+1755478	Dunsborough	AU
+4115946	Давыдов	UA	Davydiv
+4512408	Донец	UA	Donets
+1259736	Dhanyakuria	IN
+3013298	Dananon	CI
+3026065	Diamarakro	CI
+3034265	Доло	ET	Dolo
+10934458	Dapo Town	CN		Гуандун
+5295495	Doncaster East	AU
+10936293	Dahe Town	CN		Юньнань
+1190825	Darappur	IN
+27223	Dhurma	SA
+10935126	Dashan	CN
+5313458	Dulles Town Center	US
+3025795	Diabo	CI
+2409329	Dignago	CI
+28799847	Daba	CN		Гуйчжоу
+10870276	Dongcheng Town	CN		Хайнань
+2044095	Daqiao	CN		Гуандун
+14589693	Diaolou Town	CN
+2353870	Даначы	AZ	Danaçı
+135669679	Dasht Mastung Tehsil	PK
+11071506	Dedang Town	CN
+10935985	Daqiao	CN		Чжэцзян
+1770194	Дерруд	IR	Darrud
+5320159	Дянев	TM	Dänew
+3011942	Dahiri	CI
+3040050	Drouin	AU
+262471	Dongshih Township	TW
+3714739	Довольное	RU	Dovolnoye
+5295934	Donghuishe	CN
+5302413	Dove Valley	US
+10869917	Dongcheng Town	CN		Гуандун
+2105198	Devon	CA
+650018	Домбург	SR	Domburg
+3027936	Dikmen	TR
+10933684	Daxing Town	CN		Юньнань
+924837	Duchouquet Township	US
+5302210	Douirane	MA
+1224758	Digital Intermediate	IN	Dharmapuri
+10913733	Dingningdian Town	CN
+3033089	Djugu	CD
+122529	Downham	GB
+10933613	Daba	CN		Гуандун
+2042631	Dayin Town	CN
+11125564	Duanlutou Town	CN
+1088389	Dennis Township	US
+4621343	Даг-Кесаман	AZ	Dağ Kəsəmən
+2182993	Даунли	GB	Downley
+5309255	Drummoyne	AU
+1013029	Dazhai Town	CN		Шаньси
+5313549	Далуич-Хилл	AU	Dulwich Hill
+3033107	Djékanou	CI
+2738764	Dharmapur	IN
+2733172	Debipur	IN		Западная Бенгалия
+10870961	Dongguan Town, Qixian	CN
+5312580	Dugu	CN
+5273717	Dickinson	US		Нью-Йорк
+15704633	Dommara Nandyal	IN
+14138460	Dadamtu Township	CN
+10935922	Daliuta Town	CN
+10870484	Дунцунь	CN	Dongcun
+10870245	Dongping Town	CN		Гуандун
+10934235	Daming Town	CN		Хэбэй
+11075338	Daihe Town	CN
+10935142	Dagang Town	CN		Гуандун
+14372099	Duhu Town	CN
+5302347	Douyu	CN
+2219359	Des Moines Township	US
+3411990	Dekhatbhuli	NP
+4165777	Домбаровский	RU	Dombarovsky
+5315758	Duntocher	GB
+14130304	Dengzhuang Town	CN		Шаньси
+10938677	Dama	CN
+5298725	Dorr Township	US		Иллинойс
+777157	Durllabhganj	IN
+100928375	Димту	ET	Dimtu
+3430136	Duggirala	IN
+5295968	Donglizhuang	CN
+10948571	Dingchang Town	CN
+4160828	Дзержинское	RU	Dzerzhinskoe
+3033212	Днепровское	UA	Dniprovske
+7267679	Daqiaotou Town	CN
+10937137	Dashe	CN
+10936977	Dabaichi Town	CN
+10936535	Daiwan	CN
+5864549	Don Antonio	MX
+676757	Дарфилд	GB	Darfield
+10936537	Dawan Town, Yingde	CN
+1773463	Dehdez	IR
+14187884	Dongshan Town	CN		Юньнань
+14321175	Digang Town	CN
+10870679	Dongchong	CN
+13925700	Dongzhi Town	CN
+10935552	Daxinzhuang Town	CN
+10870878	Dongliang Town	CN
+14194672	Dianyang Town	CN
+4160277	Джида	RU	Dzhida
+2949731	Dongzhuosu	CN
+1843258	Долтон	GB	Dalton
+5249097	Deception Bay	AU
+3038071	Dougroupalégnoa	CI
+31853840	Dengta Town	CN
+10937209	Dazhan Town	CN
+10933476	Dajing Town, Gaozhou	CN
+14430038	Dengtang	CN
+12212278	Deir Abu Hinnis	EG
+1743949	Didsbury	CA
+1233430	Добринка	RU	Dobrinka
+10938662	Daluzhuang Town	CN
+2212405	Дипинг-Сент-Джеймс	GB	Deeping St James
+974061	Dardenne Township	US
+31851051	Didian	CN
+3032747	Djamadjoké	CI
+4153831	Давыдовка	RU	Davydovka
+709013	Данэй	TW	Danei District
+10934486	Daping	CN		Гуандун
+10896766	Diaofang Town	CN
+10933750	Daliuzhuang Town	CN
+2749481	Даффилд	GB	Duffield
+20414082	Dzouz	MA
+10870761	Dong'ao Town	CN
+114107	Дизедж-Диз	IR	Dizaj Diz
+13925583	Dengmingsi Town	CN
+10948518	Dingjunshan	CN
+14069894	Daiyue Town	CN
+12101936	Domnești	RO
+10935491	Dazhanchang Town	CN
+10869864	Dongchengfang Town	CN
+1233549	Добровольск	RU	Dobrovolsk
+5278210	Дингл, Ливерпуль	GB	Dingle
+430952	Defiance Township	US
+11099308	Dusheng	CN
+5316437	Durgi	IN
+1615455	Герцогство Мирандола	IT	Duchy of Mirandola
+10869819	Dongkeng Town, Jingbian	CN
+3026493	Diboké	CI
+685330	Diofior	SN
+5244171	DeWitt Charter Township	US
+2423607	Дуст-Мохаммед	IR	Dust Mohammad
+10936232	Dagou Town	CN
+13753644	Duzhuang Town	CN
+1974246	Dalen	NL
+10936542	Dawan Town	CN		Юньнань
+10936287	Dahe	CN		Гуйчжоу
+10934885	Da'an Town, Lufeng	CN
+10936953	Daliuzhen Town	CN
+13781167	Disituan Town	CN
+458131	Дюссельдорф-Дерендорф	DE	Derendorf
+10935550	Daxinzhai Town	CN
+10934896	Daguanting Town	CN		Хэбэй
+12211242	Dar Chaffai	MA
+10934674	Datang Town	CN		Гуандун
+10936186	Dajiang	CN		Гуандун
+5284977	Dixon Township	US
+11080537	Doumen Town	CN
+3015894	Dapo-Iboké	CI
+3028828	Dioulatièdougou	CI
+5211435	Dallas Township	US		Северная Каролина
+13839933	Duancun Town	CN		Хэбэй
+10936225	Dasha Town	CN		Гуандун
+14452007	Donggang Town	CN
+10864320	Dingqiao Town, Haining	CN
+876278	Дюссельдорф-Дюссельталь	DE	Düsseltal
+11071547	Dehou Town	CN
+10869801	Dongyuan Town, Jiexi	CN
+10936264	Dahejia Town	CN
+14453737	Duyang Town	CN
+3012994	Damé	CI
+10935925	Daliuhe Town	CN
+26789867	Dornakal	IN
+24008796	Don Benito	ES
+10933850	Dachang Town	CN
+3412324	Dhamaura	NP
+11099148	Dulin Town	CN
+5841724	Delaware City Township	US
+4168898	Дружный	BY	Družny
+10933796	Dadan Town	CN
+14178471	Dujiang Town	CN
+2448224	Доктор-Мора	MX	Doctor Mora
+13765115	Daodongbao Town	CN
+14332282	Dongtang Town	CN
+5221898	Dar Jamaa	MA
+10869547	Dongye, Wutai County	CN
+10864191	Dingbu Town	CN
+660862	Degerloch	DE
+2678389	Dar El Kebdani	MA
+10933366	Dadonggou Town	CN
+20233592	Doctor Arroyo	MX
+10934217	Datong Town, Wu'an	CN
+1190213	Dakshin Baguan	IN
+10871019	Dongliman Town	CN
+5215700	Dandenong North	AU
+10898468	Daoxian Town	CN
+3032942	Djibrosso	CI
+11080708	Duansha Town	CN
+4159777	Джалка	RU	Dzhalka
+10934434	Daba, Heping County	CN
+10871226	Dongfeng Town, Weining	CN
+5297180	Doonside	AU
+959905	Долворф	GB	Dodworth
+10870292	Dongxinzhuang Town	CN
+10936285	Dahe Town, Sandu	CN
+10871225	Dongfeng	CN		Гуйчжоу
+2420922	Dehaj	IR
+10933502	Dacang Town	CN
+3410252	Dhungrekhola	NP
+10870826	Dongshi Town	CN
+4170737	Дунай	RU	Dunay, Primorsky Krai
+10935485	Dacheng Town	CN		Хайнань
+2779993	Денмид	GB	Denmead
+10891080	Duizhen Town	CN
+10935318	Dazhuang Town	CN		Шэньси
+3712301	Дмитриевка	RU	Dmitriyevka
+5261728	Derdara	MA
+10934883	Da'anzhen Town	CN
+2867184	Dibri-Assirikro	CI
+15845737	Дербисек	KZ	Derbisek
+1648667	Delfín Gallo	AR
+11152277	Dancun	CN
+3032709	Diéouzon	CI
+1271022	Döhren-Wülfel	DE
+4119083	Дивноморское	RU	Divnomorskoe
+5211719	Dalton Township	US
+10937789	Damogu Town	CN
+2014947	Дриглингтон	GB	Drighlington
+4119170	Давыдово	RU	Davydovo
+1920343	Dorr Township	US		Мичиган
+10935420	Dazhang	CN
+14281019	Donggan Town	CN
+10936590	Daman Town	CN
+10869762	Donglv town	CN
+10891190	Dangmu Town	CN
+10934436	Daba, Ningxia	CN
+10937086	Dashimiao Town	CN
+10870493	Dongyangzhuang Town	CN
+10938497	Dajing Town	CN		Ганьсу
+10935748	Dayang Town	CN		Шэньси
+3411406	Duipipal	NP
+11100835	Duvvur	IN
+3011943	Dahiépa-Kéhi	CI
+10870433	Dongjiuzhai Town	CN
+10869438	Dongting Town	CN
+5302036	Douglas Township	US		Иллинойс
+5271621	Dianella	AU
+5302193	Douglass Township	US
+13809174	Dishiying Town	CN
+10935484	Dacheng Town, Xinyi	CN
+10934897	Daguanting Town	CN		Хэбэй
+10864195	Dingtang Town	CN
+3634620	Dharanikota	IN
+10869727	Dongnan Town	CN
+368088	Декайед	IR	Deh Qaed
+26792208	Dhulagari	IN
+10936906	Datian Town, Enping	CN
+13715496	Daodi Town	CN
+10870735	Dongwan Town	CN		Хэбэй
+1044083	Dumbrăvița	RO
+19359349	Добрянское городское поселение	RU	Dobryanskoye Urban Settlement
+13694436	Diaowei Town	CN
+10934880	Da'an Town	CN		Шэньси
+10870583	Dongwang Town	CN		Хэбэй
+10933453	Dayun Town	CN
+10934772	Damengcun	CN
+10937766	Dajing Town	CN		Шэньси
+10938102	Dalubian Town	CN
+10933198	Dol Town	CN
+4172539	Дятьковское городское поселение	RU	Dyatkovskoe Urban Settlement
+10937170	Dacheng Town	CN		Шэньси
+10891155	Dangcheng Town	CN
+10870739	Dongwan Town	CN		Ганьсу
+5242234	Дэвихалм	GB	Davyhulme
+1975829	Двубратский	RU	Dvubratsky
+2374318	Дайс	GB	Dyce
+5243158	Daying, Gaoyi County	CN
+10934214	Datong Town	CN		Шэньси
+10936350	Daze Town	CN
+10870439	Dongwang Town	CN		Хэбэй
+10933709	Dafengying Town	CN
+4169498	Дубовское	RU	Dubovskoe
+10884415	Daijiaba Town	CN
+12211771	Dishasha	EG
+10937935	Dajie	CN
+10936904	Datian Town	CN
+5211940	Daman	NP
+11129758	Danxia Town	CN
+10938676	Dama Town, Dapu	CN
+10869441	Dongxianpo	CN
+10934605	Dacheng Town	CN		Гуандун
+4169981	Дуван	RU	Duvan
+4154261	Дальнее Константиново	RU	Dalnee Konstantinovo
+10933778	Dabeiwang Town	CN
+10937836	Daying Town	CN		Хэбэй
+10938116	Daxingzhuang Town	CN
+920122	Derry Township	US		Пенсильвания
+10934626	Dabutou Town	CN
+5207594	Dachen	CN
+1134187	Devon-Berwyn	US
+1263125	Дубна	RU	Dubna	Тульская область
+3038089	Doukouyo	CI
+10936430	Dalangdian Township	CN
+4162036	Дипкун	RU	Dipkun
+10870616	Donghenan Town	CN
+10937404	Dazhipo Town	CN
+11063026	Diantou Town, Huangling	CN
+5314876	Dundigal	IN
+10933702	Daceying Town	CN
+10870582	Dongwang Town	CN		Хэбэй
+11099171	Duqiao Town	CN
+10869830	Dongba Town	CN		Гуандун
+10938630	Da'ao Town	CN
+10937902	Dapuhe Town	CN
+10937755	Damao Town	CN
+14285451	Diannan Town	CN
+3034663	Domangbeu	CI
+10934877	Da'an Town	CN		Хайнань
+5250802	Deer Park	AU
+4167307	Досчатое	RU	Doschatoe
+13869841	Douzhuang Town	CN
+3026329	Diarabana	CI
+10870682	Dongdu Town	CN
+5224154	Daro	GN
+5221815	Dapto	AU
+10938107	Dalu Town	CN		Хайнань
+10936543	Dawan Town	CN		Гуандун
+12226787	Ḑā‘in	YE
+10936125	Dawu	CN
+10896779	Diaowo Town	CN
+4169056	Дуба-Юрт	RU	Duba-Yurt
+11134085	Dajidian Town	CN
+10870980	Donglu Town	CN
+10870691	Donggang	CN
+10877350	Даньцзян	CN	Danjiang Town
+5211437	Dallas Township	US		Пенсильвания
+5266541	Devarapalle	IN		Андхра-Прадеш
+10870266	Dongzhang Town, Linqi	CN
+5270756	Diamond Creek	AU
+589226	Дрейтон	GB	Drayton
+5278246	Dingman Township	US
+11125404	Duanjia Town	CN		Шэньси
+10935657	Daming Town	CN		Шэньси
+10871069	Dongge Town	CN
+5296053	Dongwang, Xinle	CN
+10944736	Dongsunzhuang Town	CN
+3428254	Dubbak	IN
+5319753	Цицантун	MX	Dzidzantún
+10891167	Dangyu	CN
+3026073	Diamba	CI
+5297522	Doranahalli	IN
+10869758	Dongshiduan Town	CN
+10937964	Daxiqiao Town	CN
+4991509	Дюз Гырыглы	AZ	Düz Qırıqlı
+10869382	Dongyu Town	CN
+20395523	Dayat Aoua	MA
+5298100	Dornala	IN
+1093270	Diosig	RO
+10884436	Daiwangcheng Town	CN
+1899314	Дриберген	NL	Driebergen
+20409803	Dar Si Aissa	MA
+10950935	Дералок	IQ	Deraluk
+10937980	Dasishang Town	CN
+10871230	Dongfeng Town, Longxian	CN
+11070186	Daibu Town	CN
+3422542	Denduluru	IN
+10869377	Dongmehelle	CN
+4162862	Дмитриевское	RU	Dmitrievskoe
+2163607	Даулатабад	AF	Dowlatabad
+2540948	Додингтон	GB	Dodington
+884493	Dornberg	DE
+10870756	Dongzhangbu Town	CN
+10870545	Dongshui Town	CN
+10934424	Dabachang Town	CN
+10934993	Dazhai Town	CN		Юньнань
+11063008	Dianshang Town	CN
+10869387	Dongjingji Town	CN
+10936764	Dawang Town	CN
+5221917	Dar Oum Soltane	MA
+692622	Djidji	CI
+10870044	Dongxiaozhuang Town	CN
+11104747	Domakonda	IN
+13992079	Doucun Town	CN
+10869799	Dongyuan Town	CN		Нинся-Хуэйский автономный район
+10870844	Dongyaozi Town	CN
+12101557	Dobroești	RO
+10871243	Dongmaying Town	CN
+11695665	Dziesiąta	PL
+10934630	Dabaozi	CN
+11071546	Dewo Town	CN
+20969331	Dudelange	LU
+10938121	Daxinzhuang	CN
+5314841	Dundee Township	US		Мичиган
+985991	Dabajuro	VE
+10870623	Donghe Town	CN		Хайнань
+5279818	Дипло	PK	Diplo
+14281346	Dulong Town	CN
+10869688	Donghua Town	CN
+10934756	Daziwen  Town	CN
+3418314	Dhakawang	NP
+10937009	Daxianggezhuang Town	CN
+14048852	Duanshi Town	CN
+10869443	Dongdaigu Town	CN
+10933501	Dacanggai Town	CN
+10936768	Dawang Town, Ruicheng	CN
+10933794	Dahua Town	CN
+10933473	Dajing Town	CN		Юньнань
+5011358	Dəmirçi	AZ
+11063009	Dianshang Town, Huguan	CN
+2517345	Davenport	GB
+5283672	Ditinn	GN
+5296927	Donvale	AU
+11063025	Diantou Town, Yongshou	CN
+16898193	Dej	RO
+11079349	Dunzhai Town	CN
+10933480	Dajiao Town	CN
+11063022	Dianta Town	CN
+10871252	Donghuangcheng Town	CN
+10937829	Daying Town	CN		Юньнань
+10935701	Dachaoshandong Town	CN
+10869849	Dongping Town	CN		Юньнань
+4171747	Дышне-Ведено	RU	Dyshne-Vedeno
+10933458	Dawunv Town	CN
+10934680	Datang Town	CN		Гуандун
+10891146	Dangyuan Town	CN
+5295969	Dongluobao Town	CN
+3426120	Devanakonda	IN
+10936273	Daheyanzi Town	CN
+2043207	Daqiao Town, Ruyuan County	CN
+911099	Dumbrăveni	RO
+3415679	Dewanganj	NP
+122391198	De La Paz	PH
+10928378	Digua Town	CN
+11075926	Dayi Town	CN
+10869793	Donghui Town	CN		Шаньси
+12099500	Dancu	RO
+1892384	Denison Township	US
+10896718	Daoba Town	CN
+10935317	Dazhuang Town	CN		Юньнань
+10937069	Dashi Town	CN
+5223803	Даркуш	SY	Darkush
+10932630	Duowen Town	CN
+5259631	Denton Township	US
+1200355	Derrimut	AU
+10935037	Dayincun	CN
+134072250	Dahe Town	CN		Хэбэй
+10891164	Dangzhai Town	CN
+14145449	Douqing	CN
+10934991	Dazhai Town	CN		Юньнань
+4156373	Девица	RU	Devitsa
+4229885	Докучаевское	UA	Dokuchaievske
+5843957	Deh Rud, Razavi Khorasan	IR
+5291275	Dommeru	IN
+24913019	Doddipatla	IN
+14108366	Doucun	CN
+83194	Dormers Wells	GB
+5208711	Дахабан	SA	Dahaban
+3036277	Dongou	CG
+11080710	Duanqiao	CN
+11125486	Duancun Town	CN		Хэбэй
+5222492	Dareda	TZ
+10938555	Dafengdong Town	CN
+4166373	Донское	RU	Donskoye, Lipetsk Oblast	Липецкая область
+10938088	Dalu Town	CN		Гуйчжоу
+10938375	Dayang Town	CN		Шаньси
+5314713	Duncraig	AU
+13917388	Dudian Town	CN
+10870277	Dongcheng	CN
+13982591	Dengzhuang Town	CN		Хэбэй
+14332049	Dungang Town	CN
+3015335	Danoa	CI
+15120008	Devarapalle	IN		Андхра-Прадеш
+61989330	Dighirpar	IN
+10871089	Dongyang Town	CN
+10935245	Dawulan Town	CN
+10936055	Dahuai Town	CN
+118366291	Danyi 1	TG
+14414341	Dengyun Town	CN
+10935087	Datun Town, Shenzhou	CN
+10871041	Dongzhen Town	CN
+10933630	Daguan Town, Qianxi	CN
+16898132	Dorohoi	RO
+14946230	Dragalina	RO
+10871097	Dopi Town, Lianzhou	CN
+10928425	Didou Town	CN
+11075934	Daluo Town	CN
+1010450	De Witt Township	US
+3028292	Dindri	KM
+14150921	Dishui Town	CN
+3714394	Дорридж	GB	Dorridge
+5269085	Dhar palle	IN
+5802194	Doxey	MX
+10937814	Daying Town	CN		Гуйчжоу
+14245977	Diantan Town	CN
+10934498	Daping Town	CN
+10938598	Dagaocun	CN
+10933681	Daxing Town	CN		Юньнань
+10936889	Datianba Town	CN
+96972735	Dingtai Village	TW
+5268458	Dexter Township	US
+5222076	Daralabe	GN
+10870278	Dongcheng Town, Xinxing	CN
+5314163	Dunbar Township	US
+3410314	Dhungachalna	NP
+5223655	Darkhoveyn	IR
+26791191	Debipur	IN		Западная Бенгалия
+13857708	Dicun Town	CN
+2949738	Dongguocun	CN
+5303097	Даунэнд	GB	Downend
+10864231	Dingjiagou	CN
+10870422	Dongfang	CN
+10935676	Daqudi Town	CN
+3425856	Dwaraka Tirumala	IN
+10870039	Dongzhai Town, Ningwu	CN
+10936291	Dahe	CN		Шэньси
+1975841	Джигинка	RU	Dzhiginka
+10869548	Dongye, Yangcheng County	CN
+14249379	Dousha Town	CN
+11071672	Degui Town	CN
+13982637	Daban Town	CN
+10891152	Dangba Town	CN
+10933427	Dawujiang Town	CN
+4163686	Доброе	RU	Dobroye
+4155342	Дахбед	UZ	Dahbed
+5203403	D.Hirehal	IN
+105952703	Difficult Run	US
+10935095	Dashan Town, Xingren	CN
+29025772	Domohani	IN
+13890503	Dijiasuo	CN
+10948535	Dingning Town	CN
+10869938	Dongxu Town	CN
+11071689	Dezheng Town	CN
+10884411	Daiziying Town	CN
+10934491	Daping Town, Puning	CN
+10934218	Datong Town	CN		Ганьсу
+10869663	Dongsheng	CN		Ганьсу
+10934639	Dadi Town	CN
+97291607	Dhahran Al Janub	SA
+13763015	Daojiaying Town	CN
+10870263	Dongzhangmeng Town	CN
+10935207	Dacuizhuang Town	CN
+4844168	Differdange	LU
+10870127	Dongshan Town	CN		Юньнань
+10935321	Dazhuang Town	CN		Хэбэй
+12226646	Dhayfān	YE
+11125403	Duanjia Town	CN		Шэньси
+10870577	Dongjiang	CN
+15310409	Det Udom	TH
+13960609	Diaohetou Town	CN
+14145908	Duge Town	CN
+5283729	Ditton	GB
+12211846	Dalas	EG
+14097204	Danzi Town	CN
+5688754	Douglas Township	US		Айова
+10938708	Daheishan Town	CN
+1968591	Должанская	RU	Dolzhanskaya
+5310640	Dubalgundi	IN
+57813738	Dakshin Raypur	IN		Западная Бенгалия
+75422873	Dafarpur	IN
+10869792	Donghui Town	CN		Юньнань
+12220509	Dahyan	YE
+84047391	Derai	BD
+13702561	Duli Town	CN
+10938374	Dayang Town	CN		Шаньси
+9038323	Dillon Township	US
+4171479	Dhamrai	BD
+11071544	Dezuo Town	CN
+4164376	Долаково	RU	Dolakovo
+11071697	Dexin	CN
+10936226	Dasha Town	CN		Гуандун
+5317633	Duvva	IN
+10934474	Dapingchang Town	CN
+11125537	Duanjialing	CN
+5317540	Duttapulia	IN
+9038233	Delaware Township	US		Айова
+14172676	Duping Town	CN
+10869931	Dongta	CN
+114590023	Degaimah	IQ
+5302556	Doveton	AU
+10938368	Dayang Town	CN		Ганьсу
+5269159	Dharapani	NP
+5287756	Doddarasinakere	IN
+120798460	Dalahican	PH
+5307683	Дрингхаусес	GB	Dringhouses
+5303674	Dowzeyn	IR
+10870597	Dongsha Town	CN
+10870880	Donghuayuan Town	CN
+10928249	Dibeitou Town	CN
+11099280	Dure	CN
+13904228	Dengshang Town	CN
+10931411	Dongqotan Town	CN
+4165887	Домна	RU	Domna
+11862917	Dědice	CZ
+10936145	Dashuikeng Town	CN
+986708	Dubuque Township	US
+4164746	Долгоруково	RU	Dolgorukovo, Lipetsk Oblast
+5214894	Danagalli	IN
+10870629	Dongquan Town, Pingyao	CN
+60610114	Dogachhi	IN		Западная Бенгалия
+3423973	Dameracherla	IN
+5256973	Denham Court	AU
+10934220	Datong Town, Chishui	CN
+20229552	Domingo Arenas	MX
+3507360	Dubina	CZ
+24011798	Daimiel	ES
+10938323	Dayin	CN
+10935070	Datun	CN
+12226600	Dalal	YE
+11117002	Dihua Town	CN
+5309795	Drypool	GB
+10935190	Dayu Town	CN
+10896778	Diaoqi	CN
+10935703	Dachaoshanxi Town	CN
+12226616	Dharī	YE
+10934421	Daba	CN		Ганьсу
+5278238	Dingley Village	AU
+10888263	Daotanghe	CN
+10956558	Duipo Town	CN
+10934441	Dapo Town	CN		Гуйчжоу
+5253395	Delaware Township	US		Пенсильвания
+4166582	Доргели	RU	Dorgeli
+10870172	Dongxia Town	CN
+60436443	Dakshin Hanumanta Nagar	IN
+14176491	Daoping Town	CN
+73355823	Dongping Village	TW
+1891900	Delaware Township	US		Айова
+10931413	Döngmazar	CN
+5815455	Цилам-Гонсалес	MX	Dzilam González
+11098997	Dukang Town	CN
+10948744	Dingyuan	CN
+10928327	Dipai Town	CN
+10936697	Daniudian Town	CN
+10891166	Dangcha Town	CN
+10938691	Dahuangzhuang Town	CN
+5242293	Dawdon	GB
+5263212	Derry Township	US		Пенсильвания
+3040459	Dualla	CI
+10877415	Danma, Huzhu	CN
+5226871	Dastana, Chaharmahal and Bakhtiari	IR
+10871251	Donghuangtuo Town	CN
+12226603	Damt	YE
+3041363	Dunmurry	GB
+382547	Djarrit	MH
+13900363	Diao'e Town	CN
+5269835	Dhubulia	IN
+10938752	Dalonghua, Fengshun County	CN
+48767330	Дебе	TT	Debe
+5253079	Delahey	AU
+5815421	Цан	MX	Dzan
+14189934	Dianzhong Town	CN
+11075908	Da'an Town	CN		Хайнань
+13989485	Дяньга	CN	Dêngga
+61989336	Dihi Kalas	IN
+5315911	Dupadu	IN
+3499350	Дольни Хабры	CZ	Dolní Chabry
+5298130	Dornipadu	IN
+1156547	Daberstedt	DE
+984072	Derwonaji	ET
+14157692	Daxi Town	CN
+14107073	Douluo Town	CN
+13744828	Diyiguan Town	CN
+10936597	Datan Town	CN		Хэбэй
+3715780	Дубовка	RU	Dubovka	Тульская область
+10869736	Dongmao Town	CN
+10937128	Daqian, Daozhen County	CN
+107920135	De Witt	US
+10936229	Dagou	CN
+10938666	Damaishan Town	CN
+10869818	Dongkeng Town, Luhe	CN
+9038188	Decorah Township	US
+10938347	Damen Town	CN		Ганьсу
+12226788	Ḑalā‘ al A‘lá	YE
+5250919	Deerfield Township	US		Мичиган
+11062987	Dimiao Town	CN
+10938490	Daqinggou Town	CN
+14285200	Dengchuan Town	CN
+10936878	Dayong Town	CN
+10936258	Daheba Town	CN		Гуйчжоу
+14207691	Deir el-Adra, Gebel et-Teir	EG
+10933852	Dachang Town, Qinglong	CN
+2912020	Dongle Town	CN
+5296207	Donji grad	HR
+10870203	Dongchuan	CN
+10933460	Dawuli Town	CN
+10937440	Dalu Town	CN		Ганьсу
+5269555	Dhilwan Kalan	IN
+5308257	Dromana	AU
+3418864	Damaragidda	IN
+11063062	Dianwan Town	CN
+3028051	Dimandougou	CI
+5856755	Deh Pahn	IR
+38601523	Duijiang	CN
+5224088	Darnall	GB
+11080504	Dougu Town	CN
+10870743	Dongyuan Town	CN		Чжэцзян
+5317539	Duttalur	IN
+115805573	Deir el-Garnus	EG
+10937938	Dajie Town	CN
+5267570	Devisthan, Baglung	NP
+10937238	Daji Town	CN
+10936409	Dazhou Town, Fengkai	CN
+10934638	Dabu Town	CN
+10937834	Daying Town	CN		Шаньси
+5281142	Dirusumarru	IN
+28831846	Dongcun Town	CN
+5315929	Duping	CN
+60794445	Dalsingpara Tea Garden	IN
+10869918	Dongcheng Town, Yangyuan	CN
+20276987	Dulce Grande	MX
+10870894	Donghuangyu Town	CN
+5252530	Deir al-Bukht	SY
+16898629	Drăgășani	RO
+14249778	Dalai Hob	CN
+10870470	Donglang Town	CN
+10935735	Dazhangzi Town	CN
+14304234	Daixi Town	CN
+10934661	Datang Town, Leishan	CN
+3016828	Dassoungboho	CI
+5273756	Dickinson Township	US
+10935677	Dacaozhuang Town	CN
+16954854	Deara	IN
+5268778	Dhakuria	IN
+10884396	Daihua Town	CN
+6412810	Darab Kola	IR
+5211991	Damaramadugu	IN
+10935302	Dazhuang Town	CN		Ганьсу
+16960533	Dharmajigudem	IN
+10870919	Donglianhuayuan Town	CN
+5316825	Duryard	GB
+3430181	Darling, Dhawalagiri	NP
+61989333	Dhamua	IN
+10934456	Dapo Town	CN		Хайнань
+14417118	Dubu Town	CN
+10870795	Dontianzhuang Town	CN
+11125394	Duanjiahe Town	CN
+5848687	Daghagheleh	IR
+10935305	Dazhuang Town	CN		Ганьсу
+11823676	Doubravka	CZ
+10936521	Dahu Town	CN		Гуандун
+10938589	Damaying Town	CN
+10938729	Daqigezhuang Town	CN
+48734342	Dunigram	IN
+8936588	Döhren	DE
+13689411	Dongjiahe Town	CN
+10933645	Daxingdi Town	CN
+10870131	Dongshan Town, Raoping	CN
+10933408	Dafeng	CN
+10937770	Dacaotan Town	CN
+15272853	Dok Khamtai	TH
+5288742	Dokiparru	IN		Андхра-Прадеш
+3500114	Domeikava	LT
+5314775	Dundas Valley	AU
+14049492	Drinchen	CN
+10870284	Dongwenshan Town	CN
+10936730	Dayukou Town	CN
+10936538	Dawan Town	CN		Гуандун
+3423975	Devarakadra	IN
+15704366	Dubacherla	IN
+5212151	Damek	NP
+5306104	Drayton	GB		Англия
+4157595	Демихово	RU	Demikhovo
+10871077	Dongyangguan Town	CN
+5305676	Draksharamam	IN
+10933567	Dabaodang Town	CN
+5208482	Dagenham Dock	GB
+11125558	Duanchun Town	CN
+5849008	Досари	IR	Dow Sari
+15211901	Delta	MX
+5303280	Downside	GB
+28223325	Diare	GH
+30624426	Dhantala	IN
+12999901	Durgada	IN
+11063059	Diancun	CN
+5208443	Dagadarthi	IN
+48805100	Dagai, Buner	PK
+135767378	Diyatra	IN
+11146360	Donghe Town	CN		Шэньси
+5853680	Dezak	IR
+12863857	Дигоми	GE	Digomi
+10936155	Dashuiquan Town	CN
+5287747	Doddaharve	IN
+12226608	Dūbilah	YE
+60623162	Dongaria	IN
+10871016	Dongguo Town	CN
+10934492	Daping Town, Meixian	CN
+5228008	Daulatpur	BD
+14094745	Dighar	CN
+3676735	Doğansu	TR
+60626216	Dighirpar Bakultala	IN
+15383135	Don Sak	TH
+10935200	Dalang Town	CN		Гуандун
+5799420	Darregueira	AR
+368957	Данан	ET	Danan
+10933373	Dadong Town	CN		Гуандун
+10937971	Daxiqu Town	CN
+3412805	Dhangada	NP
+16866489	Dakshin Khanda	IN
+5249308	Deckham	GB
+11103256	Dongbao Village	TW
+60626408	Dakshin Gangadharpur	IN
+3418800	Devaruppula	IN
+5826991	Dushan, Kurdistan	IR
+17051706	Devaguptam	IN
+10891156	Данчэнвань	CN	Dangchengwan Town
+10936294	Dahe	CN		Синьцзян-Уйгурский автономный район
+2774034	Deurne en Liessel	NL
+10935919	Daliu	CN
+5269047	Dhanwada	IN
+55609425	Deulia	IN
+5302224	Doulatabad	IN
+10934637	Dabao Town	CN
+10934324	Dahulun Town	CN
+60470092	Dohaso	IN
+14100719	Dalt Town	CN
+3028823	Diouloulou	SN
+10932659	Duolin Town	CN
+10934497	Daping Town, Zhen'an	CN
+60442985	Daulat Nagar	IN
+11080533	Douli	CN
+5211497	Dallow	GB
+4167029	Дорохово	RU	Dorokhovo
+3413916	Dhanakaul Purba	NP
+5316161	Dural	AU
+10936979	Dayu,  Yangqu  County	CN
+96974402	Dazhuang Village	TW		Новый Тайбэй
+5275644	Diggers Rest	AU
+14171548	Dushan Town	CN
+10937990	Daguan Town	CN
+60655349	Dubda	IN
+5207518	Dabnou	NE
+10938348	Damen Town	CN		Чжэцзян
+5259936	Deocharai	IN
+14333306	Dengfang Town	CN
+5300167	Doubleview	AU
+5223867	Darley	AU
+10935915	Dazhe Town	CN		Чжэцзян
+60444655	Dakshin Lakshmipur	IN
+11103797	Donghu Village	TW		Тайчжун
+10869853	Dongping Town	CN		Гуандун
+28172857	Dudher Kuthi Dewan Bosh	IN
+10928263	Diping	CN
+10935310	Dazhuangzi	CN
+28125155	Davenstedt	DE
+11075930	Dachaigou Town	CN
+10870474	Dongmu Town	CN
+12908835	Dračevo	MK
+10870727	Donghu Town	CN
+64069919	Don Galo	PH
+10885801	Dianba Town	CN
+10935686	Dayou Town	CN
+12212302	Deir el-Sanquriya	EG
+60444797	Deonapur	IN
+5242153	Davudabad, Tehran	IR
+3028704	Dioman	CI
+10936386	Dadong Town	CN		Гуандун
+999095	Delap	MH
+13666737	Аул Динмухамеда Кунаева	KZ	Dinmukhamed Kunaev
+10935578	Dafang Town	CN
+4155149	Дарьинское	KZ	Dar'inskoye
+5301146	Douglas	GB
+10948505	Dingxianyan Town	CN
+10869832	Dongba Town	CN		Ганьсу
+10935259	Dabu, Ruyuan County	CN
+14173306	Duma Town	CN
+2090721	Desselgem	BE
+10956641	Duizhu Town	CN
+10936249	Dahenan	CN
+10870040	Dongzhai Town	CN
+252700	Dhanura	IN
+5223926	Darling Heights	AU
+5222326	Darch	AU
+28008450	Dudley	GB
+10869829	Dongba Town	CN		Ганьсу
+11050283	Daidong Town	CN
+5269351	Dharmavaram	IN		Андхра-Прадеш
+60435822	Dogachhi	IN		Западная Бенгалия
+10936238	Dahe Town, Zhangbei	CN
+11099073	Dandenapalli	IN
+10870136	Dongcha	CN
+5303694	Doxford Park	GB
+3418805	Dammapeta	IN
+28403245	Dhanas	IN
+5256899	Deneside	GB
+5211794	Dalyellup	AU
+3033663	Dodji	SN
+5225758	Дару	SL	Daru
+12226633	Dhuwayb as Suflá	YE
+60437925	Debkunda	IN
+12226644	Dhi Marmar	YE
+60652241	Derya Chak	IN
+10754544	Dereobası	TR
+13749666	Dao Town	CN
+19891388	Dwarapudi	IN
+11063063	Dian Town	CN
+3565508	Daqiao	CN		Ганьсу
+10938064	Dagui Town, Pingli	CN
+13876556	Daren Town	CN
+60624711	Daharani	IN
+61989361	Dhola	IN
+60616545	Dwarir Jangle	IN
+13000313	Dharmavaram	IN		Андхра-Прадеш
+55608949	Danga	IN
+11179955	Dingxin Town	CN
+13000166	Dodleru	IN
+5303145	Downfield	GB
+14049455	Damda	CN
+10935378	Damiao Town	CN
+60424146	Danrka	IN
+10936593	Datan Town	CN		Ганьсу
+60626070	Debipur Gurguria	IN
+5301158	Douglas	AU
+10938663	Damaidi Town	CN
+10936551	Dayuan Town, Lechang	CN
+10935685	Dayou Town, Ji'ersa'er	CN
+640271	Durrington	GB
+10870070	Dongshan	CN
+20625020	Даркан	KG	Darkan
+3036994	Доур	GB	Dore
+24012748	Daganzo de Arriba	ES
+5313970	Dumpagadapa	IN
+5208444	Daga Tumdada	NP
+60436229	Diar Fatepur	IN
+5306107	Drayton	GB		Англия
+12226614	Dhabḩān	YE
+10935606	Dachanghan Town	CN
+73358454	Dongxing Village	TW		уезд Синьчжу
+11086901	Danba Town	CN
+96974890	Dongxin Village	TW		Тайчжун
+19457936	Dammalapadu	IN
+10870638	Dongdong Town	CN
+125777806	Dorado	US
+5253058	Delacombe	AU
+60626036	Dongajora	IN
+12226621	Dhū Khayrān	YE
+12226594	Dibbās	YE
+10864239	Dingjia Town	CN
+10937217	Dazhuyuan Town	CN
+2742132	Дворцовый округ	RU	Dvortsovy Municipal Okrug
+11099305	Duwa Town	CN
+4158679	Дербетовка	RU	Derbetovka
+16953964	Dakshin Chatra	IN
+3042425	Débété	CI
+5315441	Dunlop	AU
+106597896	Daniels Farm	US
+10870738	Dongwan Town, Shawan	CN
+11098901	Dujia Shigou Town	CN
+10933365	Dadongba Town	CN
+60436433	Dasturhat	IN
+5242320	Dawesville	AU
+110177566	Dabokpa	GH
+13887731	Dengyoufang Town	CN
+16911220	Dignagar	IN		Западная Бенгалия
+10871232	Dongfeng	CN		Внутренняя Монголия
+4159513	Детчино	RU	Detchino
+11071534	Dehua Town	CN
+139604853	Diakhao	SN
+60815197	Dignagar	IN		Западная Бенгалия
+18406414	Дейское	RU	Deyskoe
+13000024	Devarapalle	IN		Андхра-Прадеш
+10871255	Donghuangshui Town	CN
+12999746	Dindi	IN
+5311937	Dudley Park	AU
+4166144	Дондуковское сельское поселение	RU	Dondukovskoye rural settlement
+60654236	Dekhali	IN
+97020397	Dahua Village	TW		Таоюань
+16960751	Digha	IN		Западная Бенгалия
+12226593	Dib‘ al Khārij	YE
+10936553	Dayuan Town	CN
+60442928	Daulatpur	IN		Западная Бенгалия
+4166338	Донская Балка	RU	Donskaya Balka
+38298753	Djarkpanga	TG
+10933806	Dananyu Town	CN
+60470160	Dhantola	IN
+15704520	Devupalle	IN
+5211219	Dallas	AU
+11826539	Drahovice	CZ
+12226609	Diyan	YE
+39050309	Daulatabad	IN
+60626093	Dhuri	IN
+5298068	Dormanstown	GB
+10869817	Dongkeng Town, Jingning	CN
+25590174	Дурбат	TJ	Durbat
+96973351	Dahua Village	TW		уезд Гаосюн
+96975931	Donghai Village	TW
+60610915	Dafarpota	IN
+61940640	Dongqiao Village	TW
+96974167	Danfeng Village	TW
+18775167	Дружба	RU	Druzhba
+12226611	Dhari Othman	YE
+16960499	Dhania	IN
+12226595	Dib‘ ad Dākhil	YE
+5316120	Durack	AU
+10936274	Daheyan	CN
+57970159	Daulatpur	IN		Западная Бенгалия
+60442957	Datian	IN
+60399711	Dandamukundapur	IN
+60420872	Dhitora	IN
+60623273	Dakshin Gouripur	IN
+63940670	Dubra	IN		Западная Бенгалия
+73353981	Doulun Village	TW
+60616560	Durgamandap	IN
+133698455	Дирьямба	NI	Diriamba
+10936263	Daheta Town	CN
+5215726	Dandirhat	IN
+12433610	Digavalli	IN
+10936380	Dayang Town, Jinyun	CN
+60478112	Dakshin Bhatora	IN
+15933310	Dingcheng Village	TW
+16315112	Damalcheruvu	IN
+60610897	Dakshinjhitkipota	IN
+60470025	Dakshin Jibhakata	IN
+10934494	Daping	CN		Гуандун
+60610115	Dhoradaha	IN
+19736890	Dighalgram	IN		Западная Бенгалия
+32134928	Dazhi Village	TW		Тайбэй
+10870201	Dongchuan Town	CN
+32136511	Daxue Village	TW
+60441188	Dariapur	IN		Западная Бенгалия
+11095015	Duoshi Town	CN
+11113317	Daxiagu Town	CN
+29057521	Diekirch	LU
+60610142	Dakshin Gopalpur	IN		Западная Бенгалия
+25508276	Дубовое	RU	Dubovoe	Липецкая область
+2043764	Daqiao Town, Renhua County	CN
+49914460	Dos Ríos	MX
+60794328	Dalmore Tea Garden	IN
+96975596	Dingliao Village	TW
+10936493	Dagangtou Town	CN
+96975606	Dazhuang Village	TW		Тайчжун
+60615413	Dattapara	IN
+16960332	Deula	IN
+4169876	Дубровское городское поселение	RU	Dubrovskoye urban settlement
+11075828	Dzatö	CN
+60793981	Damdim Tea Garden	IN
+75422900	Donalia	IN
+10936268	Dahedian	CN
+5297021	Doolandella	AU
+60626419	Dakshin Raypur	IN		Западная Бенгалия
+60795477	Dharmmapur	IN		Западная Бенгалия
+16928888	Daliao Village	TW
+60611057	Dakshinpara	IN
+60420906	Dumurgram	IN
+3704509	Decima	IT
+12999911	Dulla	IN
+60610494	Dhananjoypur	IN
+12928535	Dorigallu	IN
+10935104	Dashanbao Town	CN
+12430816	D.Honnur	IN
+97020450	Dahe Village	TW
+60624606	Devis Abad	IN
+10937126	Daciyao Town	CN
+12928247	Dudekonda	IN
+24011377	Dúrcal	ES
+32136002	Dongrong Village	TW
+32138548	Donghu Village	TW		Тайбэй
+10936298	Dahe Town, Tongzi	CN
+32136992	Daren Village	TW
+15704799	Dharmavaram	IN		Андхра-Прадеш
+13000367	Dhulipudi	IN
+15936980	Dingxi Village	TW
+60436584	Dakshin Sahar	IN
+60444611	Dalugram	IN
+4414266	Сельское поселение Дубровицкое	RU	Dubrovitskoe
+96977683	Dalin Village	TW
+11103939	Dongxing Village	TW		Тайчжун
+60794029	Dakshin Hanskhali	IN
+60626368	Dwariknagar	IN
+24949629	Dudhkalmi	IN
+97025309	Dawu Village	TW
+39047413	Dakshin Khairbari	IN
+60379637	Deshra	IN
+32136902	Dingshuo Village	TW
+15925371	Dapu Village	TW
+96975902	Dingjie Village	TW
+97027377	Dongyuan Village	TW
+108919231	Dian'an	CN
+19836852	сельское поселение Долаково	RU	Dolakovo rural settlement
+96974892	Dongying Village	TW
+60616557	Daudpur	IN		Западная Бенгалия
+60802429	Dewan Hatmoamari	IN
+10474985	Djursholms stad	SE
+12999917	Duvvuru	IN
+60794312	Dimdima Tea Garden	IN
+96975168	Daye Village	TW		Тайчжун
+96974883	Dongmen Village	TW		Тайчжун
+96977830	Dayou Village	TW
+60804148	Dhalpal	IN
+60626065	Deulbari Debipur	IN
+31891755	Дириомо	NI	Diriomo
+10930551	Duiziliang Town	CN
+60616561	Dhuchnikhali	IN
+10877277	Danbao Town	CN
+60804633	Dinhata	IN
+60443954	Dalla	IN
+10869916	Dongcheng Town, Mulei	CN
+32138923	Dongxin Village	TW		Тайбэй
+60616638	Durgapur Baylani	IN
+60616577	Dakshin Bhebia	IN
+60610611	Dompukur	IN
+12999712	Davuluru	IN
+5307000	Dresden	GB
+60794364	Dumchipara Tea Garden	IN
+10936188	Dajiang	CN		Гуандун
+10870737	Dongwan Town, Qitai	CN
+60610894	Dogachhi	IN		Западная Бенгалия
+11071803	Decui Village	TW
+57839263	Dafawa	NE
+96974666	Dongshi Village	TW		Новый Тайбэй
+28523051	Дударева	RU	Dudareva
+57560904	Dossey	NE
+60436715	Dhulauri	IN
+52389147	Dan Kori	NE
+14489391	Сельское поселение Дмитровское	RU	Dmitrovskoe Rural Settlement
+32136058	Dunhua Village	TW
+5209724	Daisy Hill	AU
+15704710	Dronadula	IN
+97027199	Dehe Village	TW
+60421034	Dantura	IN
+60436648	Dhanirampur	IN		Западная Бенгалия
+60626344	Dhablat	IN
+6768386	Духна	SA	Dukhnah
+57623299	Djibalé	NE
+60616005	Dakshin Kalsur	IN
+16962151	Dogachhia	IN		Западная Бенгалия
+60478126	Dakshin Khalna	IN
+12220632	Дауран	YE	Dawran
+12998307	D. Polavaram	IN
+10937286	Dahonggou	CN
+15704300	Duddukuru	IN
+3015805	Danyi-Apéyémé	TG
+60610246	Dhwapara	IN
+5268289	Dewsbury Moor	GB
+60471066	Dakshin Goalpara	IN
+140192782	Djelisso	CI
+12226604	Damām	YE
+32136012	Dongguang Village	TW		Тайбэй
+60626366	Debnagar	IN
+60626424	Digambarpur	IN
+60624430	Dari Madhabpur	IN
+23987260	Dolores	ES
+10932529	Dowa	CN
+31569610	Долорес	NI	Dolores
+15704431	Devapatla	IN
+96975608	Da Village	TW
+60478460	Debirpara	IN
+60611285	Dayabari	IN
+14297	Davoren Park	AU
+60497499	Dahar Kundu	IN
+127690698	Dalave	TG
+96975677	Dafeng Village	TW		Тайчжун
+60498368	Dakshin Gopalpur	IN		Западная Бенгалия
+97023185	Dunhan Village	TW
+12226635	Dhuwayb al ‘Ulyā	YE
+97020268	Dayuan Village	TW
+12999998	Devaram Padu	IN
+96977162	Dazhi Village	TW		Тайнань
+10936520	Dahu Town	CN		Гуандун
+60444742	Dakshin Debipur	IN
+60437785	Dasturpara	IN
+60478784	Dhandali	IN
+32136555	Dun'an Village	TW
+60437729	Dadpur	IN
+19837686	Сельское поселение «Дабатуйское»	RU	Dabatuyskoye rural settlement
+97020330	Datong Village	TW		Таоюань
+97020394	Dahu Village	TW
+97021709	Dongzhuang Village	TW
+5209907	Dakabin	AU
+60802171	Dauaguri	IN
+60625262	Darikrishnanagar	IN
+60772406	Dakra	IN
+12226640	Dhī Ḩawd	YE
+97027084	Dingxiang Village	TW
+60626058	Dakshin Garankati	IN
+50920	Дружногорское городское поселение	RU	Druzhnogorskoye urban settlement
+32136566	Dunhuang Village	TW
+60443166	Damaipur	IN
+12226634	Dhawī Muḩammad	YE
+5250566	Deepdale	GB
+60624609	Dattababur Abad	IN
+13000159	Doddanapudi	IN
+97020170	Dazhu Village	TW
+15703913	Dagguluru	IN
+15704682	Doramamidi	IN
+125604536	Dharur	IN
+10935183	Dagyü	CN
+60378597	Dhan Simla	IN
+60805100	Dhumerkhata	IN
+60611277	Debagram	IN		Западная Бенгалия
+16645849	Донской сельсовет	RU	Donskoy Selsoviet
+60610495	Dhaparia	IN
+4267207	Dachi	CN
+60794993	Deomali	IN
+60626227	Damkal	IN
+60610545	Dogachhia	IN		Западная Бенгалия
+56528798	Dindi	NE
+15703859	Dangeru	IN
+11103069	Dongguang Village	TW		Тайнань
+12999697	Daminedu	IN
+15704797	Dharmavaram	IN		Андхра-Прадеш
+60794500	Dima Tea Garden	IN
+60626465	Dakshin Shibganj	IN
+60615789	Dangadihila	IN
+96973332	Dawan Village	TW
+60444507	Dakshin Chandipur	IN
+60624506	Dharmatala Pachuria	IN
+60497563	Dihi Bagnan	IN
+13880395	Dachuan Town	CN
+60615679	Dariapur	IN		Западная Бенгалия
+32137191	Dadao Village	TW
+60616463	Debitala	IN
+73349419	Dexing Village	TW
+10935238	Dachuan	CN
+15704153	Dasaripalem	IN
+60626416	Dakshin Durgapur	IN
+60626375	Dakshin Chandranagar	IN
+11063015	Dianzegou Town	CN
+13965288	Douba Town	CN
+12999706	Darlapudi	IN
+60498942	Dewan Bheri	IN
+60471715	Dhulahar	IN
+97021624	Dacuo Village	TW
+32135361	Dingdong Village	TW
+60615712	Dangatanga Tangi	IN
+60611343	Daula	IN
+60444429	Dakshin Jadupur	IN
+32138911	Dongming Village	TW
+60442902	Dakshin Mahendrapur	IN
+12999556	Daggubadu	IN
+14092592	Dabancheng	CN
+32136521	De'an Village	TW
+73347870	Dongmen Village	TW		Цзиньмэнь
+60654012	Dwari Berya	IN
+60626298	Dhaspara	IN
+5243485	Dayton	AU
+32137477	DeHua Village	TW
+15702373	Dokiparru	IN		Андхра-Прадеш
+97023134	Dacheng Village	TW
+60499384	Dhanyaghari	IN
+15704862	Dhulipalla	IN
+60444653	Dakshin Raypur	IN		Западная Бенгалия
+60626484	Dakshin Kashinagar	IN
+61941016	Daqiao Village	TW
+32138045	DaoXiang Village	TW
+130742836	Dogoudo	BJ
+96973223	Dianzhen Village	TW
+10936260	Daheba Town	CN		Шэньси
+12999778	Dippakayalapadu	IN
+10938215	Dadaohe Town	CN
+97020463	Dafu Village	TW
+60469932	Dangra Dangri	IN
+97346673	Daye Village	TW		Таоюань
+60442892	Dakshin Harishchandrapur	IN
+96977815	Daxing Village	TW		Таоюань
+96974360	Denggong Village	TW
+64496106	Dongmen Village	TW		Гаосюн
+97020514	Dahong Village	TW
+97026746	Dongchang Village	TW
+13000224	Dosakayalapalle	IN
+15704615	Doddipalle	IN
+60615481	Dakshin Sarai	IN
+73361537	Decheng Village	TW
+60615788	Dopere	IN
+60795179	Debpara Tea Garden	IN
+28709775	Danao	PH
+60498117	Dwarbasini	IN
+60804273	Dwiparpar	IN
+60470266	Dharampur	IN
+60436471	Digha	IN		Западная Бенгалия
+60783409	Dasha Gram	IN
+60624437	Dhara	IN
+97022251	Dongqi Village	TW
+60795062	Dalgaon Tea Garden	IN
+96976875	Dashe Village	TW		Тайнань
+96972688	Dongning Village	TW
+60626234	Dakshin Jaykrishnapur	IN
+60654107	Daudpur	IN		Западная Бенгалия
+60436855	Dighirpahar	IN
+60783241	Dangalsa	IN
+60626124	Dakshin Mokamberia	IN
+97027588	Dingpu Village	TW		Синьчжу
+57839320	Dangona	NE
+60470984	Dwipnagar	IN
+12999876	Duppalapudi	IN
+106936281	Dampol I	PH
+96974519	Dingfu Village	TW		Новый Тайбэй
+60789388	Dooteria Tea Garden	IN
+64358467	Dongyang Village	TW
+60615211	Dharmpur	IN
+60471483	Delwarpur	IN
+96975162	Datong Village	TW		Тайчжун
+15704071	Dakamarri	IN
+32137704	Dongshan Village	TW
+19837067	Сельское поселение Дейское	RU	Deyskoye rural settlement
+96975018	Dangou Village	TW
+60436802	Daulatpur	IN		Западная Бенгалия
+57587162	Diambala	NE
+60624608	Dharmatala	IN
+127690689	Davie	TG
+96977503	Dagang Village	TW		Тайнань
+63982232	Ding'an Village	TW		Тайнань
+96977811	Dafeng Village	TW		Таоюань
+139719370	Doudoubeye Tchédia	NE
+97027380	Dongshi Village	TW		Синьчжу
+96976004	Delong Village	TW
+97020486	Dazheng Village	TW
+96974513	Da'An Village	TW
+96975622	Dundong Village	TW
+96975563	Doudi Village	TW
+96975465	Dingdian Village	TW
+96974604	Deyin Village	TW
+97027083	Ding'an Village	TW		Цзилун
+96977709	Dongpu Village	TW
+120798461	Domoit	PH
+97021127	Deyang Village	TW
+96974516	Dingpu Village	TW		Новый Тайбэй
+96973265	Dingcuo Village	TW
+97027618	Dingfu Village	TW		уезд Синьчжу
+60611637	Dighalgram	IN		Западная Бенгалия
+96975078	Dapeng Village	TW
+60795011	Dhanirampur	IN		Западная Бенгалия
+60443240	Durgapur	IN
+73359096	Daxiang Village	TW
+96975236	Dade Village	TW		Тайчжун
+64496141	Dade Village	TW		Гаосюн
+60436953	Dharmmapur	IN		Западная Бенгалия
+97022254	Dongshi Village	TW		уезд Чжанхуа
+60611500	Dubra	IN		Западная Бенгалия
+96975167	Daxing Village	TW		Тайчжун
+96975187	Dongguang Village	TW		Тайчжун
+97020466	Dayong Village	TW
+64358468	Dongsheng Village	TW
+96975653	Dashe Village	TW		Тайчжун
+108470383	Daguang Village	TW
+73356035	DaYa Village	TW
+97021756	Dazhuang Village	TW		уезд Мяоли
+96974973	Dazhong Village	TW
+97020372	Dagang Village	TW		Таоюань
+96977246	Dongzhi Village	TW
+97021358	Dayin Village	TW
